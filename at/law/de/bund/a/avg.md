@@ -327,10 +327,10 @@ language_status: "official"
 (5) Soweit in den Verwaltungsvorschriften nicht anderes bestimmt ist, gilt das Ermittlungsverfahren als nicht geschlossen, wenn der Bescheid nicht binnen acht Wochen ab jenem Zeitpunkt, zu dem erstmals einer Partei gegenüber das Ermittlungsverfahren für geschlossen erklärt worden ist, gegenüber einer Partei erlassen wird.
 
 ## § 39a
-<!-- {"label":"§ 39a","id":"NOR40095827","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
+<!-- {"label":"§ 39a","id":"NOR40272694","since":"2026-01-01","amended_by":"BGBl. I Nr. 82/2025"} -->
 
 **Dolmetscher und Übersetzer**
-§ 39a. (1) Ist eine Partei oder eine zu vernehmende Person der deutschen Sprache nicht hinreichend kundig, stumm, gehörlos oder hochgradig hörbehindert, so ist erforderlichenfalls der der Behörde beigegebene oder zur Verfügung stehende Dolmetscher (Amtsdolmetscher) beizuziehen. Die §§ 52 Abs. 2 bis 4 und 53 sind anzuwenden.
+§ 39a. (1) Ist eine Partei oder eine zu vernehmende Person der deutschen Sprache nicht hinreichend kundig, stumm, gehörlos oder hochgradig hörbehindert, so ist erforderlichenfalls der der Behörde beigegebene oder zur Verfügung stehende Dolmetscher (Amtsdolmetscher) beizuziehen. Die §§ 52 Abs. 2 und 3 und 53 sind anzuwenden.
 (2) Als Dolmetscher im Sinne dieses Bundesgesetzes gelten auch die Übersetzer.
 
 ## § 40
@@ -380,22 +380,23 @@ language_status: "official"
 (4) Niederschriften über Verhandlungen unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung bedürfen nur der Unterschrift des Verhandlungsleiters und der persönlich erschienenen beigezogenen Personen.
 
 ## § 44a
-<!-- {"label":"§ 44a","id":"NOR40148221","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 44a","id":"NOR40272695","since":"2026-01-01","amended_by":"BGBl. I Nr. 82/2025"} -->
 
 **Großverfahren**
-§ 44a. (1) Sind an einer Verwaltungssache oder an verbundenen Verwaltungssachen voraussichtlich insgesamt mehr als 100 Personen beteiligt, so kann die Behörde den Antrag oder die Anträge durch Edikt kundmachen.
+§ 44a. (1) Sind an einer Verwaltungssache oder an verbundenen Verwaltungssachen voraussichtlich insgesamt mehr als 50 Personen beteiligt, so kann die Behörde den Antrag oder die Anträge durch Edikt kundmachen.
 (2) Das Edikt hat zu enthalten:
 - 1. den Gegenstand des Antrages und eine Beschreibung des Vorhabens;
 - 2. eine Frist von mindestens sechs Wochen, innerhalb derer bei der Behörde schriftlich Einwendungen erhoben werden können;
 - 3. den Hinweis auf die Rechtsfolgen des § 44b;
 - 4. den Hinweis, daß die Kundmachungen und Zustellungen im Verfahren durch Edikt vorgenommen werden können.
-(3) Das Edikt ist im redaktionellen Teil zweier im Bundesland weitverbreiteter Tageszeitungen und im „Amtsblatt zur Wiener Zeitung“ zu verlautbaren. Ist in den Verwaltungsvorschriften für die Kundmachung der mündlichen Verhandlung eine besondere Form vorgesehen, so ist der Inhalt des Edikts darüber hinaus in dieser Form kundzumachen; im übrigen kann die Behörde jede geeignete Form der Kundmachung wählen. In der Zeit vom 15. Juli bis 25. August und vom 24. Dezember bis 6. Jänner ist die Kundmachung durch Edikt nicht zulässig.
+(3) Das Edikt ist im redaktionellen Teil zweier im Bundesland weitverbreiteter Tageszeitungen und im „Amtsblatt zur Wiener Zeitung“ zu verlautbaren. Ist in den Verwaltungsvorschriften für die Kundmachung der mündlichen Verhandlung eine besondere Form vorgesehen, so ist der Inhalt des Edikts darüber hinaus in dieser Form kundzumachen; im übrigen kann die Behörde jede geeignete Form der Kundmachung wählen.
 
 ## § 44b
-<!-- {"label":"§ 44b","id":"NOR40104716","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 44b","id":"NOR40272696","since":"2026-01-01","amended_by":"BGBl. I Nr. 82/2025"} -->
 
-§ 44b. (1) Wurde ein Antrag durch Edikt kundgemacht, so hat dies zur Folge, daß Personen ihre Stellung als Partei verlieren, soweit sie nicht rechtzeitig bei der Behörde schriftlich Einwendungen erheben. § 42 Abs. 3 ist sinngemäß anzuwenden.
+§ 44b. (1) Wurde ein Antrag durch Edikt kundgemacht, so hat dies zur Folge, dass Personen ihre Stellung als Partei verlieren, soweit sie nicht rechtzeitig bei der Behörde schriftlich Einwendungen erheben. § 42 Abs. 3 ist sinngemäß anzuwenden.
 (2) Der Antrag, die Antragsunterlagen und die vorliegenden Gutachten der Sachverständigen sind, soweit sie nicht von der Akteneinsicht ausgenommen sind, während der Einwendungsfrist bei der Behörde und bei der Gemeinde zur öffentlichen Einsicht aufzulegen. Die Beteiligten können sich hievon Abschriften selbst anfertigen oder auf ihre Kosten Kopien oder Ausdrucke erstellen lassen. Soweit die Behörde die die Sache betreffenden Akten elektronisch führt, kann den Beteiligten auf Verlangen die Akteneinsicht in jeder technisch möglichen Form gewährt werden. Erforderlichenfalls hat die Behörde der Gemeinde eine ausreichende Anzahl von Kopien oder Ausdrucken zur Verfügung zu stellen.
+(3) § 39 Abs. 3 ist mit der Maßgabe anzuwenden, dass der Schluss des Ermittlungsverfahrens auch für einzelne Teilbereiche der Sache erklärt werden kann. § 39 Abs. 4 erster und zweiter Satz und Abs. 5 ist nicht anzuwenden.
 
 ## § 44c
 <!-- {"label":"§ 44c","id":"NOR12066802","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
@@ -405,30 +406,31 @@ language_status: "official"
 (3) Über die öffentliche Erörterung ist eine Niederschrift nicht zu erstellen.
 
 ## § 44d
-<!-- {"label":"§ 44d","id":"NOR12066803","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 44d","id":"NOR40272697","since":"2026-01-01","amended_by":"BGBl. I Nr. 82/2025"} -->
 
 § 44d. (1) Die Behörde kann eine mündliche Verhandlung gemäß § 44a Abs. 3 durch Edikt anberaumen, wenn der Antrag gemäß § 44a Abs. 1 kundgemacht worden ist oder gleichzeitig kundgemacht wird.
 (2) Das Edikt hat zu enthalten:
 - 1. den Gegenstand der Verhandlung, eine Beschreibung des Vorhabens und einen etwaigen Zeitplan;
 - 2. Ort und Zeit der Verhandlung.
+(3) Die Behörde kann im Edikt eine angemessene, spätestens eine Woche vor dem Tag der mündlichen Verhandlung endende Frist bestimmen, innerhalb derer Parteien zu ihren Einwendungen gemäß § 44b Abs. 1 schriftlich weiteres Vorbringen erstatten können. Nach Ablauf dieser Frist erstattetes Vorbringen ist von der Behörde nicht zu berücksichtigen. Auf diese Rechtsfolge ist im Edikt hinzuweisen.
 
 ## § 44e
-<!-- {"label":"§ 44e","id":"NOR40148222","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 44e","id":"NOR40272698","since":"2026-01-01","amended_by":"BGBl. I Nr. 82/2025"} -->
 
 § 44e. (1) Die durch Edikt anberaumte mündliche Verhandlung ist öffentlich.
 (2) § 25 Abs. 1 bis 4 des Verwaltungsgerichtsverfahrensgesetzes – VwGVG, BGBl. I Nr. 33/2013, ist sinngemäß anzuwenden.
-(3) Die Verhandlungsschrift ist spätestens eine Woche nach Schluß der mündlichen Verhandlung bei der Behörde und bei der Gemeinde während der Amtsstunden mindestens drei Wochen zur öffentlichen Einsicht aufzulegen. Wurde eine Aufzeichnung oder ein Stenogramm in Vollschrift übertragen, so können die Beteiligten während der Einsichtsfrist bei der Behörde Einwendungen wegen behaupteter Unvollständigkeit oder Unrichtigkeit der Übertragung erheben. Die Beteiligten können sich von der Verhandlungsschrift Abschriften selbst anfertigen oder auf ihre Kosten Kopien oder Ausdrucke erstellen lassen. Erforderlichenfalls hat die Behörde der Gemeinde eine ausreichende Anzahl von Kopien oder Ausdrucken zur Verfügung zu stellen. Nach Maßgabe der vorhandenen technischen Möglichkeiten hat die Behörde die Verhandlungsschrift im Internet bereitzustellen.
+(3) Die Verhandlungsschrift ist spätestens zwei Wochen nach dem Schluss der mündlichen Verhandlung bei der Behörde und bei der Gemeinde während der Amtsstunden mindestens vier Wochen zur öffentlichen Einsicht aufzulegen. Wurde eine Aufzeichnung oder ein Stenogramm in Vollschrift übertragen, so können die Beteiligten während der Einsichtsfrist bei der Behörde Einwendungen wegen behaupteter Unvollständigkeit oder Unrichtigkeit der Übertragung erheben. Die Beteiligten können sich von der Verhandlungsschrift Abschriften selbst anfertigen oder auf ihre Kosten Kopien oder Ausdrucke erstellen lassen. Erforderlichenfalls hat die Behörde der Gemeinde eine ausreichende Anzahl von Kopien oder Ausdrucken zur Verfügung zu stellen. Nach Maßgabe der vorhandenen technischen Möglichkeiten hat die Behörde die Verhandlungsschrift im Internet bereitzustellen.
 
 ## § 44f
-<!-- {"label":"§ 44f","id":"NOR40000142","since":"1999-09-04","amended_by":"BGBl. I Nr. 194/1999"} -->
+<!-- {"label":"§ 44f","id":"NOR40272699","since":"2026-01-01","amended_by":"BGBl. I Nr. 82/2025"} -->
 
-§ 44f. (1) Ist der Antrag gemäß § 44a Abs. 1 kundgemacht worden, so kann die Behörde Schriftstücke durch Edikt zustellen. Hiezu hat sie gemäß § 44a Abs. 3 zu verlautbaren, daß ein Schriftstück bestimmten Inhalts bei der Behörde zur öffentlichen Einsicht aufliegt; auf die Bestimmungen des Abs. 2 ist hinzuweisen. Mit Ablauf von zwei Wochen nach dieser Verlautbarung gilt das Schriftstück als zugestellt.
-(2) Die Behörde hat das Schriftstück während der Amtsstunden mindestens acht Wochen zur öffentlichen Einsicht aufzulegen. Sie hat den Beteiligten auf Verlangen Ausfertigungen des Schriftstückes auszufolgen und den Parteien auf Verlangen unverzüglich zuzusenden. Nach Maßgabe der vorhandenen technischen Möglichkeiten hat sie das Schriftstück im Internet bereitzustellen.
+§ 44f. (1) Ist der Antrag gemäß § 44a Abs. 1 kundgemacht worden, so kann die Behörde Schriftstücke durch Edikt zustellen. Hiezu hat sie gemäß § 44a Abs. 3 zu verlautbaren, daß ein Schriftstück bestimmten Inhalts bei der Behörde zur öffentlichen Einsicht aufliegt; auf die Bestimmungen des Abs. 2 ist hinzuweisen. Mit Ablauf von zwei Wochen nach dieser Verlautbarung gilt das Schriftstück als zugestellt. Frühere Zustellungen desselben Schriftstückes werden damit unwirksam.
+(2) Die Behörde hat das Schriftstück während der Amtsstunden mindestens sechs Wochen zur öffentlichen Einsicht aufzulegen. Sie hat den Beteiligten auf Verlangen Ausfertigungen des Schriftstückes auszufolgen und den Parteien auf Verlangen unverzüglich zuzusenden. Nach Maßgabe der vorhandenen technischen Möglichkeiten hat sie das Schriftstück im Internet bereitzustellen.
 
 ## § 44g
-<!-- {"label":"§ 44g","id":"NOR12066806","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 44g","id":"NOR40272700","since":"2026-01-01","amended_by":"BGBl. I Nr. 82/2025"} -->
 
-§ 44g. Die Kosten der Verlautbarung des Edikts im „Amtsblatt zur Wiener Zeitung“ sind von Amts wegen zu tragen.
+§ 44g. Die Kosten der Verlautbarung des Edikts im „Amtsblatt zur Wiener Zeitung“ sind von Amts wegen zu tragen. Die Behörde kann nach Prüfung der sachlichen und rechnerischen Richtigkeit den Antragsteller auffordern, jene Kosten, die ihr sonst als Barauslagen erwachsen würden, binnen zwei Wochen direkt zu zahlen. Läuft diese Frist ohne Nachweis der Zahlung ab, kann die Behörde dem Antragsteller die direkte Zahlung mit Bescheid auftragen.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12063033","since":"1991-02-01"} -->
@@ -489,13 +491,15 @@ language_status: "official"
 § 51a. Nach Maßgabe der technischen Möglichkeiten kann eine Vernehmung unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung durchgeführt werden, es sei denn, das persönliche Erscheinen vor der Behörde ist unter Berücksichtigung der Verfahrensökonomie zweckmäßiger oder aus besonderen Gründen erforderlich.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12064988","since":"1998-07-01","amended_by":"BGBl. Nr. 471/1995"} -->
+<!-- {"label":"§ 52","id":"NOR40272701","since":"2026-01-01","amended_by":"BGBl. I Nr. 82/2025"} -->
 
 **Sachverständige**
 § 52. (1) Wird die Aufnahme eines Beweises durch Sachverständige notwendig, so sind die der Behörde beigegebenen oder zur Verfügung stehenden amtlichen Sachverständigen (Amtssachverständige) beizuziehen.
-(2) Wenn Amtssachverständige nicht zur Verfügung stehen oder es mit Rücksicht auf die Besonderheit des Falles geboten ist, kann die Behörde aber ausnahmsweise andere geeignete Personen als Sachverständige (nichtamtliche Sachverständige) heranziehen.
-(3) Liegen die Voraussetzungen des Abs. 2 nicht vor, so kann die Behörde dennoch nichtamtliche Sachverständige heranziehen, wenn davon eine wesentliche Beschleunigung des Verfahrens zu erwarten ist. Die Heranziehung ist jedoch nur zulässig, wenn sie von demjenigen, über dessen Ansuchen das Verfahren eingeleitet wurde, angeregt wird und die daraus entstehenden Kosten einen von dieser Partei bestimmten Betrag voraussichtlich nicht überschreiten.
-(4) Der Bestellung zum nichtamtlichen Sachverständigen hat Folge zu leisten, wer zur Erstattung von Gutachten der erforderten Art öffentlich bestellt ist oder wer die Wissenschaft, die Kunst oder das Gewerbe, deren Kenntnis die Voraussetzung der geforderten Begutachtung ist, öffentlich als Erwerb ausübt oder zu deren Ausübung öffentlich angestellt oder ermächtigt ist. Nichtamtliche Sachverständige sind zu beeiden, wenn sie nicht schon für die Erstattung von Gutachten der erforderten Art im allgemeinen beeidet sind. Die §§ 49 und 50 gelten auch für nichtamtliche Sachverständige.
+(2) Die Behörde kann ausnahmsweise andere geeignete Personen als Sachverständige (nichtamtliche Sachverständige) heranziehen, wenn
+- 1. Amtssachverständige nicht zur Verfügung stehen,
+- 2. es mit Rücksicht auf die Besonderheit des Falles geboten ist oder
+- 3. davon eine wesentliche Beschleunigung des Verfahrens zu erwarten ist, die Heranziehung von der Partei, die den verfahrenseinleitenden Antrag gestellt hat, angeregt wird und die daraus entstehenden Kosten einen von dieser Partei bestimmten Betrag voraussichtlich nicht überschreiten.
+(3) Der Bestellung zum nichtamtlichen Sachverständigen hat Folge zu leisten, wer zur Erstattung von Gutachten der erforderten Art öffentlich bestellt ist oder wer die Wissenschaft, die Kunst oder das Gewerbe, deren Kenntnis die Voraussetzung der geforderten Begutachtung ist, öffentlich als Erwerb ausübt oder zu deren Ausübung öffentlich angestellt oder ermächtigt ist. Nichtamtliche Sachverständige sind zu beeiden, wenn sie nicht schon für die Erstattung von Gutachten der erforderten Art im allgemeinen beeidet sind. Die §§ 49 und 50 gelten auch für nichtamtliche Sachverständige.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40270754","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
@@ -720,9 +724,9 @@ language_status: "official"
 (3) Die gesetzlichen Bestimmungen über die Stempel- und Rechtsgebühren des Bundes bleiben unberührt.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40024016","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
+<!-- {"label":"§ 76","id":"NOR40272702","since":"2026-01-01","amended_by":"BGBl. I Nr. 82/2025"} -->
 
-§ 76. (1) Erwachsen der Behörde bei einer Amtshandlung Barauslagen, so hat dafür, sofern nach den Verwaltungsvorschriften nicht auch diese Auslagen von Amts wegen zu tragen sind, die Partei aufzukommen, die den verfahrenseinleitenden Antrag gestellt hat. Als Barauslagen gelten auch die Gebühren, die den Sachverständigen und Dolmetschern zustehen. Kosten, die der Behörde aus ihrer Verpflichtung nach § 17a erwachsen, sowie die einem Gehörlosendolmetscher zustehenden Gebühren gelten nicht als Barauslagen. Im Falle des § 52 Abs. 3 hat die Partei für die Gebühren, die den nichtamtlichen Sachverständigen zustehen, nur soweit aufzukommen, als sie den von ihr bestimmten Betrag nicht überschreiten.
+§ 76. (1) Erwachsen der Behörde bei einer Amtshandlung Barauslagen, so hat dafür, sofern nach den Verwaltungsvorschriften nicht auch diese Auslagen von Amts wegen zu tragen sind, die Partei aufzukommen, die den verfahrenseinleitenden Antrag gestellt hat. Als Barauslagen gelten auch die Gebühren, die den Sachverständigen und Dolmetschern zustehen. Kosten, die der Behörde aus ihrer Verpflichtung nach § 17a erwachsen, sowie die einem Gehörlosendolmetscher zustehenden Gebühren gelten nicht als Barauslagen. Im Fall des § 52 Abs. 2 Z 3 hat die Partei für die Gebühren, die den nichtamtlichen Sachverständigen zustehen, nur so weit aufzukommen, als sie den von ihr bestimmten Betrag nicht überschreiten.
 (2) Wurde jedoch die Amtshandlung durch das Verschulden eines anderen Beteiligten verursacht, so sind die Auslagen von diesem zu tragen. Wurde die Amtshandlung von Amts wegen angeordnet, so belasten die Auslagen den Beteiligten dann, wenn sie durch sein Verschulden herbeigeführt worden sind.
 (3) Treffen die Voraussetzungen der vorangehenden Absätze auf mehrere Beteiligte zu, so sind die Auslagen auf die einzelnen Beteiligten angemessen zu verteilen.
 (4) Ist eine Amtshandlung nicht ohne größere Barauslagen durchführbar, so kann die Partei, die den verfahrenseinleitenden Antrag gestellt hat, zum Erlag eines entsprechenden Vorschusses verhalten werden.
