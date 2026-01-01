@@ -207,6 +207,12 @@ Die Pflichtversicherung endet jedenfalls mit dem Tod des Versicherten.
 - 3. mit dem Letzten des Kalendermonates, in dem ein Insolvenzverfahren über das Vermögen der versicherten Person mangels Kostendeckung rechtskräftig nicht eröffnet oder aufgehoben wurde. Dies gilt auch sinngemäß für Insolvenzen im Ausland.
 Die Pflichtversicherung endet jedenfalls mit dem Tod des Versicherten.
 
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR40275050","since":"2026-01-01","amended_by":"BGBl. I Nr. 107/2025"} -->
+
+**Ende der Pflichtversicherung bei Feststellung eines Scheinunternehmens**
+§ 7a. Die Pflichtversicherung in der Kranken- und Pensionsversicherung der im § 2 Abs. 1 Z 1 bis 4 bezeichneten Personen und die Pflichtversicherung in der Krankenversicherung der nach § 3 Abs. 1 Z 2 bezeichneten Personen, die nach den Feststellungen im rechtskräftigen Bescheid nach § 8 des Sozialbetrugsbekämpfungsgesetzes (SBBG), BGBl. I Nr. 113/2015, organschaftliche Vertreter bzw. Vertreterinnen oder Inhaber bzw. Inhaberinnen eines Scheinunternehmens waren, endet hinsichtlich dieser Funktion rückwirkend mit dem Ende des Kalendermonats, in den der Zeitpunkt fällt, ab dem das Unternehmen mit rechtskräftigem Bescheid nach § 8 SBBG als Scheinunternehmen gilt oder in dem die Vertretung oder Inhaberstellung eines solchen Unternehmens später übernommen wurde. Dies gilt sinngemäß für die Unfallversicherung nach § 8 Abs. 1 Z 3 lit. a ASVG. Die §§ 14 und 41 sind nicht anwendbar.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40178445","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
@@ -3215,6 +3221,16 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 - 3. rentenauszahlende Stelle.
 (2) Die übermittelten Daten dürfen nur zur Feststellung des Bestandes und des Umfanges von Leistungen und für die Feststellung von Beitragspflichten nach diesem Bundesgesetz verwendet werden.
 (3) Das Verfahren der Übermittlung sowie der Zeitpunkt der erstmaligen Übermittlung der in Abs. 1 genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz nach Maßgabe der technisch-organisatorischen Möglichkeiten festzulegen. Die Datenübermittlungen sind vollständig in elektronischer Form im Wege des Dachverbandes vorzunehmen.
+
+## § 229h
+<!-- {"label":"§ 229h","id":"NOR40275051","since":"2026-01-01","amended_by":"BGBl. I Nr. 107/2025"} -->
+
+**Zusammenwirken mit dem Amt für Betrugsbekämpfung hinsichtlich Scheinunternehmen**
+§ 229h. (1) Das Amt für Betrugsbekämpfung hat den Krankenversicherungsträgern zu übermitteln:
+- 1. Mitteilungen an Unternehmen über das vermutete Vorliegen eines Scheinunternehmens;
+- 2. die Widerlegung der Vermutung nach Z 1;
+- 3. Bescheide, mit denen das Vorliegen eine Scheinunternehmens festgestellt wird.
+(2) Der Versicherungsträger ist an die rechtskräftige Feststellung des Vorliegens eines Scheinunternehmens durch das Amt für Betrugsbekämpfung nach § 8 SBBG gebunden.
 
 ## § 232
 <!-- {"label":"§ 232","id":"NOR12098741","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
