@@ -1178,7 +1178,7 @@ längstens binnen 14 Tagen wahrheitsgemäß Auskunft über alle für das Versich
 - 3. die Dienstgeber oder ihre Bevollmächtigten verpflichtet, den Bediensteten der Versicherungsträger die zur Durchführung ihrer Aufgaben erforderlichen Auskünfte zu erteilen.
 Der Dienstgeber hat dafür zu sorgen, dass bei seiner Abwesenheit von der Betriebsstätte eine dort anwesende Person den Bediensteten der Versicherungsträger die erforderlichen Auskünfte nach Z 3 erteilt und Einsicht in die erforderlichen Unterlagen gewährt.
 (2) Die Bezirksverwaltungsbehörde kann auf Antrag des Versicherungsträgers die nach Abs. 1 auskunftspflichtigen Personen (Stellen) zur Erfüllung der dort angeführten Pflichten verhalten. Entstehen durch diese Maßnahmen der Bezirksverwaltungsbehörde dem Versicherungsträger besondere Auslagen (Kosten von Sachverständigen, Buchprüfern, Reiseauslagen u. dgl.), so kann die Bezirksverwaltungsbehörde diese Auslagen auf Antrag des Versicherungsträgers der auskunftspflichtigen Person (Stelle) auferlegen, wenn sie durch Vernachlässigung der ihr auferlegten Pflichten entstanden sind. Diese Auslagen sind wie Beiträge einzutreiben.
-(3) Reichen die zur Verfügung stehenden Unterlagen für die Beurteilung der für das Versicherungsverhältnis maßgebenden Umstände nicht aus, so ist der Versicherungsträger berechtigt, diese Umstände aufgrund anderer Ermittlungen oder unter Heranziehung von Daten anderer Versicherungsverhältnisse bei demselben Dienstgeber sowie von Daten gleichartiger oder ähnlicher Betriebe festzustellen. Der Versicherungsträger kann insbesondere die Höhe von Trinkgeldern, wenn solche in gleichartigen oder ähnlichen Betrieben üblich sind, anhand von Schätzwerten ermitteln.
+(3) Reichen die zur Verfügung stehenden Unterlagen für die Beurteilung der für das Versicherungsverhältnis maßgebenden Umstände nicht aus, so ist der Versicherungsträger berechtigt, diese Umstände aufgrund anderer Ermittlungen oder unter Heranziehung von Daten anderer Versicherungsverhältnisse bei demselben Dienstgeber sowie von Daten gleichartiger oder ähnlicher Betriebe festzustellen. Der Versicherungsträger kann insbesondere die Höhe von Trinkgeldern, wenn solche in gleichartigen oder ähnlichen Betrieben üblich sind, bis zur Höhe eines nach § 44 Abs. 3 festgesetzten Maximalbetrages anhand von Schätzwerten ermitteln.
 (4) Die Versicherungsträger sind berechtigt, die zuständigen Behörden zu verständigen, wenn sie im Rahmen ihrer Tätigkeit zu dem begründeten Verdacht gelangen, daß eine Übertretung arbeitsrechtlicher, gewerberechtlicher oder steuerrechtlicher Vorschriften vorliegt.
 
 ## § 42a
@@ -1255,7 +1255,7 @@ Der Dienstgeber hat dafür zu sorgen, dass bei seiner Abwesenheit von der Betrie
 - 20. bei den nach § 8 Abs. 1 Z 5 Pflichtversicherten das Überbrückungsgeld.
 An die Stelle des in den Z 15, 16 und 18 genannten Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2006, der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
 (2) Beitragszeitraum ist der Kalendermonat, der einheitlich mit 30 Tagen anzunehmen ist.
-(3) Der Versicherungsträger kann nach Anhörung der in Betracht kommenden Interessenvertretungen der Dienstnehmer und der Dienstgeber festsetzen, daß bei bestimmten Gruppen von Versicherten, die üblicherweise Trinkgelder erhalten, diese Trinkgelder der Bemessung der Beiträge pauschaliert zugrunde zu legen sind. Die Festsetzung hat unter Bedachtnahme auf die durchschnittliche Höhe der Trinkgelder, wie sie erfahrungsgemäß den Versicherten in dem betreffenden Erwerbszweig zufließen, zu erfolgen. Bei der Festsetzung ist auf Umstände, die erfahrungsgemäß auf die Höhe der Trinkgelder Einfluß haben (zB regionale Unterschiede, Standort und Größe der Betriebe, Art der Tätigkeit) Bedacht zu nehmen. Derartige Festsetzungen sind im Internet zu verlautbaren und haben sodann verbindliche Wirkung.
+(3) Der Versicherungsträger kann nach Anhörung der in Betracht kommenden Interessenvertretungen der Dienstnehmer/Dienstnehmerinnen und der Dienstgeber/Dienstgeberinnen festsetzen, dass bei bestimmten Gruppen von Versicherten, die üblicherweise Trinkgelder erhalten oder an Trinkgeldern beteiligt werden, diese Trinkgelder der Bemessung der Beiträge pauschaliert zugrunde zu legen sind. Die Festsetzung hat bundesweit einheitlich zu erfolgen und auf Umstände, die erfahrungsgemäß auf die Höhe der Trinkgelder Einfluss haben (Erwerbszweig, Arbeitszeitausmaß und Art der Tätigkeit) Bedacht zu nehmen. Die festgelegten Pauschalbeträge sind Maximalbeträge und sind jährlich, erstmals mit 1. Jänner 2029, mit der Aufwertungszahl zu vervielfachen. Derartige Festsetzungen sind im Internet zu verlautbaren und haben sodann verbindliche Wirkung.
 (4) Zur allgemeinen Beitragsgrundlage gehören bei den in einem Ausbildungsverhältnis stehenden Pflichtversicherten (§ 4 Abs. 1 Z 4 und 5) nicht Bezüge im Sinne des § 49 Abs. 3 und 4.
 (5) Die allgemeine Beitragsgrundlage erhöht sich um den Betrag der auf den Versicherten entfallenden Beiträge zu einer nach diesem Bundesgesetz geregelten Versicherung sowie der auf den Versicherten entfallenden Abgaben, soweit diese vom Dienstgeber zur Zahlung übernommen werden.
 (6) Als täglicher Arbeitsverdienst ist anzunehmen:
@@ -1272,7 +1272,8 @@ gemäß BGBl. II Nr. 576/2020 für 2021: 1 986,04 €
 gemäß BGBl. II Nr. 590/2021 für 2022: 2 027,75 €
 gemäß BGBl. II Nr. 459/2022 für 2023: 2 090,61 €
 gemäß BGBl. II Nr. 407/2023 für 2024: 2 163,78 €
-gemäß BGBl. II Nr. 417/2024 für 2025: 2 300,10 €,)
+gemäß BGBl. II Nr. 417/2024 für 2025: 2 300,10 €
+gemäß BGBl. II Nr. 263/2025 für 2026: 2 468,01 €
 Anm. 2: für 2019: 75,54 €
 für 2020: 77,88 €
 für 2021: 80,45 €
@@ -1280,6 +1281,7 @@ für 2022: 82,14 €
 für 2023: 84,69 €
 für 2024: 87,65 €
 für 2025: 93,17 €
+für 2026: 99,97 €
 Anm. 3: für 2019: 39,45 €
 für 2020: 40,67 €
 für 2021: 42,01 €
@@ -1287,13 +1289,15 @@ für 2022: 42,89 €
 für 2023: 44,22 €
 für 2024: 45,77 €
 für 2025: 48,65 €
+für 2026: 52,20 €
 Anm. 4: für 2019: 28,04 €
 für 2020: 28,91 €
 für 2021: 29,86 €
 für 2022: 30,49 €
 für 2023: 31,44 €
 für 2024: 32,54 €
-für 2025: 34,59 €)
+für 2025: 34,59 €
+für 2026: 37,12 €)
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12113450","since":"1997-04-23","amended_by":"BGBl. I Nr. 139/1997"} -->
