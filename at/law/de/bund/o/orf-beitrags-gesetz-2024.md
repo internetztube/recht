@@ -53,12 +53,6 @@ language_status: "official"
 - 6. über 90 Millionen Euro fünfzig ORFBeiträge.
 (4) Je Kalendermonat sind von einem Unternehmer maximal 100 ORFBeiträge zu entrichten.
 
-## § 4a
-<!-- {"label":"§ 4a","id":"NOR40255571","since":"2023-09-09"} -->
-
-**Befreiung von der Beitragspflicht**
-§ 4a. Vom ORFBeitrag sind auf Antrag jene Beitragsschuldner zu befreien, bei denen die in §§ 47 bis 49 der Anlage zum Fernmeldegebührengesetz (Fernmeldegebührenordnung), BGBl. Nr. 170/1970, genannten Voraussetzungen für eine Befreiung vorliegen.
-
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40271875","since":"2026-01-01","amended_by":"BGBl. I Nr. 59/2025"} -->
 
@@ -198,12 +192,6 @@ Die mit Zahlungsaufforderung festgesetzten Beiträge sind binnen 14 Tagen ab Zus
 (4) Wurde eine Meldung im Zentralen Melderegister mit hoher Wahrscheinlichkeit entgegen den Bestimmungen des MeldeG vorgenommen oderunterlassen, so kann die Gesellschaft die Meldebehörde um Prüfung und gegebenenfalls Berichtigung des lokalen Melderegisters gemäß § 15 Abs. 1 MeldeG ersuchen. Zu diesem Zweck ist die Gesellschaft berechtigt, Namen und Adressen an die Meldebehörde zu übermitteln.
 (5) Die Gesellschaft ist berechtigt, in begründeten Einzelfällen eine Kommunalsteuerprüfung durch den Prüfdienst für Lohnabgaben und Beiträge anzufordern.
 (6) Geänderte Bemessungsgrundlagen und sonstige Feststellungen aus einer Kommunalsteuerprüfung wirken sich erst ab dem auf den Abschluss der Kommunalsteuerprüfung folgenden Kalenderjahr auf die Beitragspflicht bzw. Befreiung nach diesem Bundesgesetz aus.
-
-## § 14a
-<!-- {"label":"§ 14a","id":"NOR40255582","since":"2023-09-09"} -->
-
-**Verfahren über Befreiungsanträge**
-§ 14a. Im Verfahren über Befreiungen nach § 4a sind die §§ 50, 51 und 53 der Anlage zum Fernmeldegebührengesetz (Fernmeldegebührenordnung), BGBl. Nr. 170/1970, anzuwenden.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40271883","since":"2026-01-01","amended_by":"BGBl. I Nr. 59/2025"} -->
