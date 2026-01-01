@@ -2366,6 +2366,17 @@ Gutschriften sind nur insoweit zu verzinsen, als der Überschuss in der Voranmel
 (5) Im Falle der Einziehung mittels SEPA-Lastschriftmandat gilt die Abgabe nicht als im Sinne des Abs. 1 Z 2 entrichtet, wenn die Abgabenschuld aus Gründen, die vom Abgabepflichtigen als Mandatsgeber zu vertreten sind, nicht gemäß § 213 verrechnet wird oder die Verrechnung rückwirkend zu korrigieren ist.
 (6) Die Entrichtung von Abgaben auf andere als in Abs. 1 angeführte Arten, mit Ausnahme der Verwendung sonstiger Gutschriften und Guthaben sowie der Aufrechnung (§ 1438 ff ABGB), ist unzulässig.
 (7) Zahlt oder überweist ein anderer als der Abgabepflichtige oder erfolgt die Entrichtung durch Umbuchung oder Überrechnung von Guthaben eines anderen Abgabepflichtigen, ist die Einlösung der Forderung (§ 1358 ABGB und § 1422 ABGB) ausgeschlossen.
+(8) Barzahlungen einer Person dürfen nur bis zu einem Betrag von höchstens 10 000 Euro pro Tag entgegengenommen werden; das gilt nicht bei Abnahme von Bargeld durch den Vollstrecker.
+
+## § 211a
+<!-- {"label":"§ 211a","id":"NOR40274684","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
+
+§ 211a. (1) Nach der Insolvenzordnung – IO, RGBl. Nr. 337/1914, können nach Maßgabe des Abs. 2 nicht angefochten werden:
+- 1. die entrichtete Umsatzsteuer,
+- 2. die im Abzugsweg zu erhebenden und von dem zum Steuerabzug Verpflichteten zu entrichtenden Abgaben, sofern der zum Steuerabzug Verpflichtete der Schuldner jener Leistungen ist, die zum Entstehen der Steuerschuld geführt hat, sowie
+- 3. Pfandrechte oder sonstige Sicherheiten, die für Abgaben im Sinn der Z 1 und Z 2 bestellt oder erworben wurden.
+(2) Wenn das Vermögen des Schuldners zumindest ausreicht, um die Anlaufkosten des Insolvenzverfahrens zu decken (§ 71 Abs. 2 IO), ist die Anfechtung der in Abs. 1 genannten Abgaben, Pfandrechte oder sonstigen Sicherheiten gänzlich ausgeschlossen. Fehlt es an einem solchen Vermögen, ist die Anfechtung ausgeschlossen, soweit die Abgaben, Pfandrechte oder sonstigen Sicherheiten den Betrag von 4 000 Euro übersteigen.
+(3) Der Erlös aus der Verwertung einer Liegenschaft, die Gegenstand eines Absonderungsanspruches gemäß § 48 Abs. 1 IO ist, bildet im Insolvenzverfahren eine Sondermasse. Aus dieser ist die Immobilienertragsteuer gemäß § 30b Abs. 1 EStG 1988 bzw. die besondere Vorauszahlung gemäß § 30b Abs. 4 EStG 1988 im Rang des § 216 Abs. 1 Z 2 der Exekutionsordnung – EO, RGBl. Nr. 79/1896, zu entrichten.
 
 ## § 212
 <!-- {"label":"§ 212","id":"NOR40254851","since":"2024-01-01","amended_by":"BGBl. I Nr. 110/2023"} -->
