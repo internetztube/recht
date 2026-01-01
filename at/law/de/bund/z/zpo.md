@@ -3911,7 +3911,7 @@ Insofern im Verfahren über eine Klage wegen Störung des Besitzstandes die wäh
 (2) Wird der angefochtene Beschluß in zweiter Instanz aufgehoben und dem Gericht erster Instanz eine neuerliche, nach Ergänzung des Verfahrens zu fällende Entscheidung aufgetragen, so ist ein Rekurs dagegen nur zulässig, wenn das Rekursgericht dies ausgesprochen hat. Das Rekursgericht darf dies nur aussprechen, wenn es die Voraussetzungen für die Zulässigkeit des Revisionsrekurses nach § 528 für gegeben erachtet; § 528 Abs. 2 Z 1a, Abs. 2a und 3 gilt nicht.
 
 ## § 528
-<!-- {"label":"§ 528","id":"NOR40106076","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 528","id":"NOR40273753","since":"2026-01-01","amended_by":"BGBl. I Nr. 112/2025"} -->
 
 § 528. (1) Gegen den Beschluß des Rekursgerichts ist der Revisionsrekurs nur zulässig, wenn die Entscheidung von der Lösung einer Rechtsfrage des materiellen Rechts oder des Verfahrensrechts abhängt, der zur Wahrung der Rechtseinheit, Rechtssicherheit oder Rechtsentwicklung erhebliche Bedeutung zukommt, etwa weil das Rekursgericht von der Rechtsprechung des Obersten Gerichtshofs abweicht oder eine solche Rechtsprechung fehlt oder uneinheitlich ist.
 (2) Der Revisionsrekurs ist jedoch jedenfalls unzulässig,
@@ -3924,6 +3924,7 @@ Insofern im Verfahren über eine Klage wegen Störung des Besitzstandes die wäh
 - 6. in Streitigkeiten wegen Besitzstörung (§ 49 Abs. 2 Z 4 JN).
 (2a) Die Bestimmungen über einen Antrag auf Abänderung des Ausspruchs nach § 500 Abs. 2 Z 3 verbunden mit einer ordentlichen Revision (§ 508) sind sinngemäß anzuwenden.
 (3) Hat das Rekursgericht ausgesprochen, daß der ordentliche Revisionsrekurs nicht nach Abs. 1 zulässig ist (§ 526 Abs. 3 in Verbindung mit § 500 Abs. 2 Z 3), so kann nur in den Fällen des § 505 Abs. 4 ein außerordentlicher Revisionsrekurs erhoben werden. Für diesen gelten die Bestimmungen über die außerordentliche Revision sinngemäß.
+(3a) In Verfahren über Streitigkeiten wegen Besitzstörung (§ 49 Abs. 2 Z 4 JN), in denen die Besitzstörungsklage nach dem 31. Dezember 2025 und vor dem 1. Jänner 2031 eingebracht wurde, ist ein Revisionsrekurs nur in den Fällen des Abs. 2 Z 3, 4 und 5 jedenfalls unzulässig. Abs. 2a und 3 sind nicht anzuwenden. Hat das Rekursgericht ausgesprochen, dass der ordentliche Revisionsrekurs nicht nach Abs. 1 zulässig ist (§ 526 Abs. 3 in Verbindung mit § 500 Abs. 2 Z 3), kann ein Revisionsrekurs (außerordentlicher Revisionsrekurs) erhoben werden. Für den außerordentlichen Revisionsrekurs gelten die Bestimmungen über die außerordentliche Revision sinngemäß.
 (4) Findet das Rekursgericht, daß ein gegen den Beschluß eines Gerichts zweiter Instanz erhobener Rekurs mutwillig oder nur zur Verzögerung der Sache angebracht wurde, so ist gegen den Beschwerdeführer auf eine Mutwillensstrafe zu erkennen.
 
 ## § 528a
