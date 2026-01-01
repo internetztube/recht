@@ -179,9 +179,9 @@ Tarifpost
 - 4. Ansuchen um Bewilligung, ausländische Orden anzunehmen und zu tragen, um Verleihung von Titeln und Auszeichnungen einschließlich jener für gewerbliche Unternehmungen;
 - 5. Anmeldungen einer Sorte nach dem Sortenschutzgesetz, BGBl. Nr. 108/1993, in der jeweils geltenden Fassung.
 (3) Der erhöhten Eingabengebühr
-- a) von 156 Euro, bei Kindern unter 6 Jahren von 97 Euro, unterliegen Ansuchen um Erteilung oder Neuausstellung eines Aufenthaltstitels. Der im Inland tätig werdenden Gebietskörperschaft steht je Ansuchen ein Pauschalbetrag von 19 Euro zu;
+(Anm.: lit. a aufgehoben durch Art. 6 Z 8, BGBl. I Nr. 97/2025)
 - b) von 163 Euro unterliegen Ansuchen um Verleihung oder Erstreckung der Verleihung der österreichischen Staatsbürgerschaft; bei Minderjährigen beträgt die Gebühr 89 Euro;
-- c) von 91 Euro, bei Personen, die bei der Antragstellung das 16. Lebensjahr noch nicht vollendet haben, von 39 Euro, unterliegen Ansuchen um Erteilung oder Neuausstellung eines Aufenthaltstitels „Artikel 50 EUV“. Erfolgt das Ansuchen um Erteilung oder Neuausstellung bei einer Behörde eines Landes oder einer Gemeinde, steht dieser Gebietskörperschaft je Ansuchen ein Pauschalbetrag in Höhe von 22 Euro zu. Die Erteilung oder Neuausstellung ist von den Verwaltungsabgaben des Bundes befreit.
+(Anm.: lit. c aufgehoben durch Art. 6 Z 8, BGBl. I Nr. 97/2025)
 - d) von 44 Euro je Feldstück unterliegen Ansuchen um rückwirkende Anerkennung früherer Zeiträume als Teil des Umstellungszeitraumes gemäß der Verordnung (EU) 2018/848. Die in dem Verfahren ausgestellten Schriften und vorgenommenen Amtshandlungen sind von den Verwaltungsabgaben des Bundes befreit. Erfolgt die rückwirkende Anerkennung durch eine Behörde eines Landes, steht dieser Gebietskörperschaft je bewilligtes Feldstück ein Pauschalbetrag in Höhe von 10 Euro zu.
 (4) Werden Eingaben in mehrfacher Ausfertigung überreicht, so unterliegen die zweite und jede weitere Gleichschrift nur der einfachen Eingabengebühr.
 (5) Der Eingabengebühr unterliegen nicht
@@ -197,10 +197,10 @@ Tarifpost
 - 7. Eingaben an Verwaltungsbehörden und an die Verwaltungsgerichte im Verwaltungsstrafverfahren;
 (Anm.: Z 8 aufgehoben durch BGBl. I Nr. 28/1999)
 - 9. Eingaben
-  - a) um Befreiung vom ORFBeitrag gemäß § 4a des ORFBeitrags-Gesetzes 2024, BGBl. I Nr. 112/2023;
+  - a) um Befreiung vom ORFBeitrag gemäß § 5 des ORFBeitrags-Gesetzes 2024, BGBl. I Nr. 112/2023;
   - b) um Zuschussleistung zum Fernsprechentgelt gemäß § 4 des Fernsprechentgeltzuschussgesetzes (FeZG), BGBl. I Nr. 142/2000;
   - c) um Kostenbefreiung für einkommensschwache Haushalte gemäß § 72 des Erneuerbaren-Ausbau-Gesetzes (EAG), BGBl. I Nr. 150/2021 und um Kostendeckelung für Haushalte gemäß § 72a EAG;
-  - d) an das Bundesverwaltungsgericht hinsichtlich der Befreiung gemäß § 4a des ORFBeitrags-Gesetzes 2024, der Zuschussleistung gemäß § 4 FeZG sowie hinsichtlich der Kostenbefreiung und Kostendeckelung gemäß § 72 und § 72a EAG;
+  - d) an das Bundesverwaltungsgericht hinsichtlich der Befreiung gemäß § 5 des ORFBeitrags-Gesetzes 2024, der Zuschussleistung gemäß § 5 FeZG sowie hinsichtlich der Kostenbefreiung und Kostendeckelung gemäß § 72 und § 72a EAG;
   - e) mit denen eine Änderung des Beitragsschuldners des ORFBeitrages am selben Hauptwohnsitz angezeigt wird oder
   - f) mit denen die Verlegung des Hauptwohnsitzes oder die Änderung von persönlichen Daten des Beitragsschuldners angezeigt wird.
 - 10. Ansuchen um Aufnahme in das öffentlich-rechtliche Dienstverhältnis und Eingaben öffentlich-rechtlich Bediensteter und ihrer Hinterbliebenen in Dienstrechtsangelegenheiten;
@@ -217,16 +217,12 @@ Tarifpost
 - 21. Eingaben an die parlamentarischen Organe und Einrichtungen (die Präsidenten des Nationalrates, die Präsidenten des Bundesrates, die parlamentarischen Ausschüsse, die Ausschußobmänner sowie die Parlamentsdirektion);
 - 22. Eingaben an gemäß § 40a KFG 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung, eingerichtete Zulassungsstellen;
 - 23. Anträge auf Bekanntgabe von Umweltdaten nach dem Umweltinformationsgesetz, BGBl. Nr. 495/1993, in der jeweils geltenden Fassung, und nach gleichartigen landesgesetzlichen Vorschriften;
-- 24. Ansuchen um Ausstellung und Vornahme der in § 14 Tarifpost 8 Abs. 1, 1a, 4a, 4b und 4c, Tarifpost 9 und Tarifpost 16 angeführten Schriften und Amtshandlungen;
+- 24. Ansuchen um Ausstellung und Vornahme der in § 14 Tarifpost 9 und Tarifpost 16 angeführten Schriften und Amtshandlungen;
 - 25. Anfragen über das Bestehen von Rechtsvorschriften oder deren Anwendung;
-- 26. Eingaben um Ausstellung von Genehmigungen oder Bescheinigungen in Angelegenheiten der Verordnung (EG) Nr. 338/97 über den Schutz von Exemplaren wildlebender Tier- und Pflanzenarten durch Überwachung des Handels, ABl. Nr. L 61 vom 03.03.1997 S. 1, zuletzt geändert durch die Verordnung (EU) 2021/2280, ABl. Nr. L 473 S. 1;
-- 27. Eingaben um Ausstellung von Strafregisterbescheinigungen für ehrenamtliche Sanitäter gemäß § 14 Abs. 1 Z 1 Sanitätergesetz;
-- 28. Eingaben um Ausstellung von Strafregisterbescheinigungen für freiwilliges Engagement im Rahmen von
-  - a) Freiwilligenorganisationen gemäß § 3 Abs. 1 des Freiwilligengesetzes (FreiwG), BGBl. I Nr. 17/2012,
-  - b) spendenbegünstigten Einrichtungen gemäß § 4a des Einkommensteuergesetzes 1988 (EStG 1988), BGBl. Nr. 400/1988, oder Stiftungen gemäß §§ 4b oder 4c EStG 1988,
-  - c) gesetzlich anerkannten Kirchen und Religionsgesellschaften sowie nach innerkirchlichem Recht mit Wirksamkeit für den staatlichen Bereich errichteten und mit Rechtspersönlichkeit ausgestatteten Einrichtungen;
-- 29. Anträge, die im Zusammenhang mit dem Register der wirtschaftlichen Eigentümer gestellt werden, und diesbezügliche Rechtsmittelverfahren, wenn der Rechtszug an das Bundesfinanzgericht geht;
-- 30. Ansuchen um Austausch einer bis zum Ablauf des Übergangszeitraumes ausgestellten Bescheinigung des Daueraufenthaltes (§ 53a NAG), einer Daueraufenthaltskarte (§ 54a NAG) oder eines Aufenthaltstitels „Daueraufenthalt – EU“ (§ 45 NAG) gegen den Aufenthaltstitel „Artikel 50 EUV“. Der Bundesminister für Finanzen wird davon abweichend ermächtigt, mittels Verordnung Pauschalgebühren für das Ansuchen um Austausch eines gültigen Daueraufenthaltsdokumentes oder inländischen Einwanderungsdokumentes gegen ein neues Aufenthaltsdokument festzusetzen.
+- 26. Eingaben um Ausstellung von Genehmigungen oder Bescheinigungen in Angelegenheiten der Verordnung (EG) Nr. 338/97 über den Schutz von Exemplaren wildlebender Tier- und Pflanzenarten durch Überwachung des Handels, ABl. Nr. L 61 vom 03.03.1997 S. 1, zuletzt geändert durch die Verordnung (EU) 2023/966, ABl. Nr. L 133 vom 17.05.2023 S. 1, sowie um Registrierung als Zuchtbetrieb, der mit bedrohten Tierarten international kommerziell handelt gemäß Art. 54a der Verordnung (EG) Nr. 865/2006 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 338/97 des Rates über den Schutz von Exemplaren wild lebender Tier- und Pflanzenarten durch Überwachung des Handels, ABl. Nr. L 166 vom 19.06.2006, S. 1, zuletzt geändert durch die Verordnung (EU) 2025/130, ABl. Nr. 2025/130 vom 29.01.2025;
+(Anm.: Z 27 und Z 28 aufgehoben durch Art. 6 Z 14, BGBl. I Nr. 97/2025)
+- 29. Anträge, die im Zusammenhang mit dem Register der wirtschaftlichen Eigentümer gestellt werden, und diesbezügliche Rechtsmittelverfahren, wenn der Rechtszug an das Bundesfinanzgericht geht.
+(Anm.: Z 30 aufgehoben durch Art. 6 Z 15, BGBl. I Nr. 97/2025)
 Tarifpost
 **7 Protokolle (Niederschriften)**
 | (1) 1. | Protokolle, die an Stelle einer Eingabe errichtet werden, unterliegen der für die Eingabe, die sie vertreten, in der Tarifpost 6 festgesetzten Gebühr. Dies gilt nicht für Protokolle, die Eingaben an die Gerichte vertreten; in Justizverwaltungsangelegenheiten jedoch nur, wenn hiefür eine Justizverwaltungsgebühr vorgesehen ist |
@@ -242,33 +238,63 @@ Tarifpost
 (3) Protokolle und Niederschriften, die für Zwecke der Verleihung oder Erstreckung der Verleihung der österreichischen Staatsbürgerschaft errichtet werden, sind gebührenfrei.
 Tarifpost
 **8 Einreise- und Aufenthaltstitel**
-(1) Einbringung eines Antrages auf Erteilung eines Einreisetitels als Aufenthaltsvisum (Visum für den längerfristigen Aufenthalt, Visum D) für Personen über 6 Jahren………………195 Euro
-(1a) Einbringung eines Antrages auf Erteilung eines Einreisetitels als Aufenthaltsvisum (Visum für den längerfristigen Aufenthalt, Visum D) für Kinder unter 6 Jahren………………97 Euro
-(2) 1. Gebührenfrei ist die Einbringung eines Antrages auf Erteilung eines Visums für:
-  - a) Forscher aus Drittstaaten, die sich im Sinne der Empfehlung 2005/761/EG, ABl. Nr. L 289 vom 03.11.2005 S. 23, zu Forschungszwecken innerhalb der Gemeinschaft bewegen,
-  - b) begünstigte Drittstaatsangehörige im Sinne des § 2 Abs. 4 Z 11 des Fremdenpolizeigesetzes 2005 (FPG);
-- 2. die Einbringung eines Antrages auf Erteilung eines Einreisetitels gemäß Abs. 1 und 1a, wenn diese der Wahrung kultureller, außenpolitischer, entwicklungspolitischer, humanitärer oder sonstiger erheblicher öffentlicher Interessen dienen oder dafür eine völkerrechtliche Verpflichtung besteht, sowie Diplomatenvisa und Dienstvisa, sofern Gegenseitigkeit besteht, sind von den Gebühren befreit.
-(3) Die Gebührenschuld für den Antrag auf Erteilung eines Einreisetitels gemäß Abs. 1 und 1a entsteht mit der Überreichung des Antrages. Gebührenschuldner ist derjenige, für den oder in dessen Interesse der Antrag gestellt wird.
-(4) Erteilung, Ausfolgung und Neuausstellung eines Aufenthaltstitels durch eine Behörde mit dem Sitz im Inland
-- 1. auf Antrag
-  - a) befristeter Aufenthaltstitel (§ 8 Abs. 1 Z 1 bis 6, 8 bis 12 NAG) 26 Euro,
-bei Kindern unter 6 Jahren 65 Euro,
-  - b) unbefristeter Aufenthaltstitel (§ 8 Abs. 1 Z 7 NAG) 91 Euro,
-bei Kindern unter 6 Jahren 130 Euro,
-- 2. von Amts wegen 182 Euro.
-(4a) Ausstellung
-- 1. einer Anmeldebescheinigung (§ 9 Abs. 1 Z 1 NAG) oder einer Bescheinigung des Daueraufenthalts (§ 9 Abs. 2 Z 1 NAG) 22 Euro,
-- 2. einer Daueraufenthaltskarte (§ 9 Abs. 2 Z 2 NAG) oder einer Aufenthaltskarte für Angehörige eines EWR-Bürgers (§ 9 Abs. 1 Z 2 NAG) 91 Euro,
-- 3. einer Daueraufenthaltskarte (§ 9 Abs. 2 Z 2 NAG) oder einer Aufenthaltskarte für Angehörige eines EWRBürgers (§ 9 Abs. 1 Z 2 NAG) für eine Person, die bei der Antragstellung das 16. Lebensjahr noch nicht vollendet hat 39 Euro.
-(4b) Abnahme der erforderlichen erkennungsdienstlichen Daten bei Antragstellung oder Erteilung von Amts wegen ausgenommen in Verfahren zur Erteilung oder Neuausstellung eines Aufenthaltstitels „Artikel 50 EUV“ und in Verfahren zur Ausstellung von Schriften gemäß Abs. 4a Z 2 und 3 oder Abs. 4c Z 3 und 4 ............................................................…………………………………………30 Euro.
-Erfolgt die Abnahme dieser Daten durch eine Behörde eines Landes oder einer Gemeinde, steht dieser Gebietskörperschaft der Betrag zur Gänze zu.
-(4c) Ausstellung
-- 1. einer Karte für Geduldete (§ 46a FPG) 39 Euro,
-- 2. einer Identitätskarte für Fremde (§ 94a FPG) 83 Euro,
-- 3. eines Lichtbildausweises für EWR-Bürger (§ 9 Abs. 3 NAG) 91 Euro,
-- 4. eines Lichtbildausweises für EWRBürger (§ 9 Abs. 3 NAG) für eine Person, die bei der Antragstellung das 16. Lebensjahr noch nicht vollendet hat 39 Euro.
-(5) Die Erteilung und Neuausstellung von Aufenthaltstiteln gemäß Abs. 4, die Dokumentationen des unionsrechtlichen Aufenthaltsrechts gemäß Abs. 4a und Schriften gemäß Abs. 4c sind von den Verwaltungsabgaben des Bundes befreit. Ausländische Schriften, die für Zwecke der Ausstellung einer Schrift gemäß Abs. 4a Z 2 und 3 oder Abs. 4c Z 3 und 4 zum amtlichen Gebrauch vorgelegt werden, sind von der Gebührenpflicht befreit.
-(6) Hinsichtlich des Entstehens der Gebührenschuld und des Gebührenschuldners bei Aufenthaltstiteln gemäß Abs. 4, bei Dokumentationen des unionsrechtlichen Aufenthaltsrechts gemäß Abs. 4a sowie bei Schriften gemäß Abs. 4c gilt der Abs. 3 sinngemäß. Erfolgt die Ausfolgung eines Aufenthaltstitels gemäß Abs. 4, einer Dokumentation des unionsrechtlichen Aufenthaltsrechts gemäß Abs. 4a oder einer Schrift gemäß Abs. 4c durch eine Behörde eines Landes oder einer Gemeinde, steht dieser Gebietskörperschaft je erteiltem Dokument ein Pauschalbetrag zu. Der Pauschalbetrag beträgt im Falle des Abs. 4 Z 1 lit. a 26 Euro, im Falle des Abs. 4 Z 1 lit. b 45 Euro und im Falle des Abs. 4 Z 2 45 Euro je erteiltem Aufenthaltstitel. Der Pauschalbetrag beträgt im Falle des Abs. 4a Z 1 4 Euro und im Falle des Abs. 4a Z 2 52 Euro je ausgestellter Dokumentation des unionsrechtlichen Aufenthaltsrechts. Im Falle des Abs. 4a Z 3 sowie Abs. 4c Z 1 und 4 steht der Gebietskörperschaft der gesamte Betrag, im Fall des Abs. 4c Z 2 und 3 ein Betrag von 52 Euro zu. Bei Abnahme der Daten nach Abs. 4b sind für das Entstehen der Gebührenschuld § 11 Abs. 1 Z 3 und für die Person des Gebührenschuldners § 13 Abs. 1 Z 3 anzuwenden. Die Behörde darf auf Antrag erteilte Aufenthaltstitel (Abs. 4 Z 1), Dokumentationen des unionsrechtlichen Aufenthaltsrechts (Abs. 4a), ausgenommen in jenen Fällen, in denen die Dokumentationen von Amts wegen ausgestellt werden, sowie Schriften gemäß Abs. 4c nur nach erfolgter Entrichtung der Gebühr aushändigen.
+(1) Einreisetitel
+- 1. Antrag auf Erteilung eines Einreisetitels
+  - a) als Aufenthaltsvisum (Visum für den längerfristigen Aufenthalt, Visum D) für Personen ab 6 Jahren 195 Euro
+  - b) als Aufenthaltsvisum (Visum für den längerfristigen Aufenthalt, Visum D) für Personen unter 6 Jahren 97 Euro
+- 2. Gebührenfrei ist der Antrag auf Erteilung eines Einreisetitels
+  - a) für Forscher aus Drittstaaten, die sich im Sinne der Empfehlung 2005/761/EG, ABl. Nr. L 289 vom 03.11.2005 S. 23, zu Forschungszwecken innerhalb der Gemeinschaft bewegen;
+  - b) für begünstigte Drittstaatsangehörige im Sinne des § 2 Abs. 4 Z 11 des Fremdenpolizeigesetzes 2005 (FPG), BGBl. I Nr. 100/2005;
+  - c) wenn der Einreisetitel gemäß Z 1 der Wahrung kultureller, außenpolitischer, entwicklungspolitischer, humanitärer oder sonstiger erheblicher öffentlicher Interessen dient oder dafür eine völkerrechtliche Verpflichtung besteht;
+  - d) zur Verwendung als Diplomatenvisum oder Dienstvisum, sofern Gegenseitigkeit besteht.
+(2) Aufenthaltstitel
+- 1. Antrag auf Ausstellung einer Karte über einen
+  - a) befristeten Aufenthaltstitel (§ 8 Abs. 1 Z 1 bis 6, 8 bis 12 Niederlassungs- und Aufenthaltsgesetz – NAG, BGBl. I Nr. 100/2005) 218 Euro
+  - b) unbefristeten Aufenthaltstitel (§ 8 Abs. 1 Z 7 NAG) 275 Euro
+  - c) Aufenthaltstitel „Artikel 50 EUV“ für Personen, die bei Antragstellung das 16. Lebensjahr noch nicht vollendet haben 39 Euro
+  - d) Aufenthaltstitel „Artikel 50 EUV“ für Personen, die bei Antragstellung das 16. Lebensjahr vollendet haben 91 Euro
+- 2. Ausstellung einer Karte oder eines Bescheides über einen Aufenthaltstitel gemäß Z 1 lit. a und b von Amts wegen 218 Euro
+(3) Dokumentationen des unionsrechtlichen Aufenthaltsrechts
+- 1. Erledigungsgebühr
+  - a) Anmeldebescheinigung (§ 9 Abs. 1 Z 1 NAG) oder einer Bescheinigung des Daueraufenthalts (§ 9 Abs. 2 Z 1 NAG) 44 Euro
+  - b) Daueraufenthaltskarte (§ 9 Abs. 2 Z 2 NAG) oder einer Aufenthaltskarte für Angehörige eines EWR-Bürgers (§ 9 Abs. 1 Z 2 NAG) 91 Euro
+  - c) Daueraufenthaltskarte (§ 9 Abs. 2 Z 2 NAG) oder einer Aufenthaltskarte für Angehörige eines EWR-Bürgers (§ 9 Abs. 1 Z 2 NAG) für eine Person, die bei der Antragstellung das 16. Lebensjahr noch nicht vollendet hat 39 Euro
+- 2. Der Gebührenschuldner hat bei Überreichung des Antrages auf Ausstellung von Dokumentationen des unionsrechtlichen Aufenthaltsrechts eine Vorauszahlung in Höhe der voraussichtlichen Gebühr zu entrichten. Die Vorauszahlung ist auf Antrag zu erstatten, wenn keine Gebührenschuld entsteht. § 241 Abs. 2 und 3 BAO gilt sinngemäß.
+(4) Sonstige Schriften nach NAG
+- 1. Antrag auf Ausstellung
+  - a) eines Lichtbildausweises für EWR-Bürger (§ 9 Abs. 3 NAG) 91 Euro
+  - b) eines Lichtbildausweises für EWR-Bürger (§ 9 Abs. 3 NAG) für eine Person, die bei der Antragstellung das 16. Lebensjahr noch nicht vollendet hat 39 Euro
+  - c) einer Bestätigung gemäß § 24 NAG 50 Euro
+- 2. Gebührenfrei ist der Antrag auf Ausstellung einer Bestätigung gemäß § 50a Abs. 5 NAG.
+(5) Sonstige Schriften nach FPG
+- 1. Erledigungsgebühr
+  - a) Karte für Geduldete (§ 46a FPG) 69 Euro
+  - b) Identitätskarte für Fremde (§ 94a FPG) 113 Euro
+(6) Die Gebührenschuld für Anträge gemäß Abs. 1 Z 1, Abs. 2 Z 1 und Abs. 4 Z 1 entsteht mit der Überreichung des Antrages. Die Gebührenschuld für die Schriften gemäß Abs. 2 Z 2, Abs. 3 Z 1 und Abs. 5 Z 1 entsteht mit deren Hinausgabe.
+(7) Gebührenschuldner ist in den Fällen der Abs. 1 Z 1, Abs. 2 Z 1 und Abs. 4 Z 1 derjenige, in dessen Interesse der Antrag gestellt wird. § 13 Abs. 3 gilt sinngemäß. Gebührenschuldner in den Fällen des Abs. 2 Z 2, Abs. 3 Z 1 und Abs. 5 Z 1 ist derjenige, für den oder in dessen Interesse die Schrift ausgestellt wird. Wird die Gebühr für eine Schrift gemäß Abs. 2 durch den Arbeitgeber entrichtet, ist dieser nicht berechtigt, diese Gebühr von seinem Arbeitnehmer zurückzufordern.
+(8) Von der Gebührenpflicht
+- 1. des § 14 Tarifpost 6 befreit sind Anträge auf Ausstellung der in Abs. 1 bis 5 genannten Schriften sowie Ansuchen um Ausstellung einer Bestätigung über die Antragstellung der in Abs. 2 und 3 genannten Schriften. Der Bundesminister für Finanzen wird davon abweichend ermächtigt, mittels Verordnung Pauschalgebühren für das Ansuchen um Austausch eines gültigen Daueraufenthaltsdokumentes oder inländischen Einwanderungsdokumentes gegen ein neues Aufenthaltsdokument festzusetzen, soweit das Vereinigte Königreich Großbritannien und Nordirland Gebühren für den Austausch eines gültigen Daueraufenthaltsdokumentes oder inländischen Einwanderungsdokumentes gegen ein neues Aufenthaltsdokument für Staatsbürger festsetzt.
+- 2. des § 14 Tarifpost 14 befreit sind die in Abs. 1 bis 5 genannten Schriften sowie Bestätigungen über die Antragstellung gemäß Artikel 18 Abs. 1 lit. b des Abkommens über den Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union und der Europäischen Atomgemeinschaft (Austrittsabkommen);
+- 3. befreit sind ausländische Schriften, die für Zwecke der Erteilung oder Ausstellung von den in Abs. 1 bis 5 genannten Schriften oder Bestätigungen zum amtlichen Gebrauch vorgelegt werden.
+(9) Von den Verwaltungsabgaben des Bundes befreit ist
+- 1. die Ausstellung der nach Abs. 1, Abs. 2 Z 1, Abs. 3 bis 5 beantragten Schriften und die Ausstellung der Schrift nach Abs. 2 Z 2 sowie die in diesen Verfahren vorgenommenen Amtshandlungen;
+- 2. die Bestätigung über die Antragstellung gemäß Artikel 18 Abs. 1 lit. b des Abkommens über den Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union und der Europäischen Atomgemeinschaft (Austrittsabkommen) sowie die Bestätigung über die Antragstellung der sonstigen in Abs. 2 und 3 genannten Schriften.
+(10) Erfolgt die Ausstellung einer Schrift nach Abs. 2 Z 2, Abs. 3 Z 1, Abs. 4 Z 1 lit. c oder Abs. 5 Z 1 durch eine Behörde eines Landes oder einer Gemeinde, steht dieser Gebietskörperschaft ein Pauschalbetrag zu. Dieser beträgt in den Fällen
+- 1. des Abs. 2 Z 2 je ausgestellter Karte oder ausgestelltem Bescheid 75 Euro,
+- 2. des Abs. 3 Z 1 lit. a je ausgestellter Bescheinigung 4 Euro,
+- 3. des Abs. 3 Z 1 lit. b je ausgestellter Karte 52 Euro,
+- 4. des Abs. 3 Z 1 lit. c je ausgestellter Karte 39 Euro,
+- 5. des Abs. 4 Z 1 lit. c je ausgestellter Bestätigung 2,10 Euro,
+- 6. des Abs. 5 Z 1 lit. a je ausgestellter Karte 69 Euro,
+- 7. des Abs. 5 Z 1 lit. b je ausgestellter Karte 82 Euro.
+(11) Erfolgt ein Antrag auf Ausstellung einer Schrift nach Abs. 2 Z 1 oder Abs. 4 Z 1 lit. a oder b bei einer Behörde eines Landes oder einer Gemeinde, steht dieser Gebietskörperschaft ein Pauschalbetrag für die bei ihr eingebrachten Anträge zu. Dieser beträgt in den Fällen
+- 1. des Abs. 2 Z 1 lit. a je Antrag 72 Euro,
+- 2. des Abs. 2 Z 1 lit. b je Antrag 91 Euro,
+- 3. des Abs. 2 Z 1 lit. c je Antrag 22 Euro,
+- 4. des Abs. 2 Z 1 lit. d je Antrag 22 Euro,
+- 5. des Abs. 4 Z 1 lit. a je Antrag 51 Euro,
+- 6. des Abs. 4 Z 1 lit. b je Antrag 38 Euro.
+(12) Die Behörde darf auf Antrag ausgestellte Schriften nur nach erfolgter Entrichtung der Gebühr aushändigen.
 Tarifpost
 **9 Reisedokumente**
 (1) Reisepässe
@@ -308,9 +334,9 @@ Tarifpost
 | 1. | Anmeldungen von Patenten, Gebrauchsmustern, Schutzzertifikaten oder Halbleiterschutzrechten, Schutzzertifikatsverlängerungen, Anträge auf Recherchen und Gutachten, Einsprüche oder Widersprüche, je Antrag …………........................ | 74 Euro |
 | 2. | Anmeldungen oder Warenerweiterungen von Marken, je Antrag ………….……… | 44 Euro |
 | 3. | Anmeldungen von Mustern, je Antrag ……………………………………………... | 30 Euro |
-| (Anm.: Z 4. aufgehoben durch BGBl. I Nr. 70/2013) |
+| (Anm.: Z 4 aufgehoben durch BGBl. I Nr. 70/2013) |
 | 5. | Anträge zur Einleitung von Verfahren vor der Nichtigkeitsabteilung, je Antrag …... | 341 Euro |
-| (Anm.: Z 6. aufgehoben durch BGBl. I Nr. 70/2013) |
+| (Anm.: Z 6 aufgehoben durch BGBl. I Nr. 70/2013) |
 | 7. | Anträge auf Änderung des Namens oder der Firma des Anmelders oder Rechtsinhabers, Anträge auf Änderung des Anmelders oder Rechtsinhabers, auf Eintragung oder Löschung einer Lizenz oder Lizenzübertragung, eines Pfandrechtes oder eines sonstigen, insbesondere dinglichen Rechtes, sowie Anträge auf Wiedereinsetzung in den vorigen Stand, je Antrag …………………… | 59 Euro |
 | 8. | Anträge auf Eintragung einer Streitanmerkung, je Antrag …………………………. | 22 Euro |
 | 9. | Anträge auf Veröffentlichung oder Berichtigung von Übersetzungen europäischer Patentschriften, je Antrag …………………………………………………...……… | 44 Euro |
@@ -389,16 +415,16 @@ Tarifpost
 - 21. Kursbesuchsbestätigungen, die von juristischen Personen im Sinne des § 4 des Bundesgesetzes über die Förderung der Erwachsenenbildung und des Volksbüchereiwesens aus Bundesmitteln, BGBl. Nr. 171/1973, ausgestellt werden;
 - 22. Zeugnisse, die von gemäß § 40a KFG 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung, eingerichteten Zulassungsstellen in Erfüllung der ihnen übertragenen Aufgaben ausgestellt werden;
 - 23. Verschlußanerkenntnisse, die auf Grund zollrechtlicher Vorschriften vom Zollamt Österreich ausgestellt oder anerkannt werden;
-- 24. Bescheinigungen in Angelegenheiten der Verordnung (EG) Nr. 338/97 über den Schutz von Exemplaren wildlebender Tier- und Pflanzenarten durch Überwachung des Handels, ABl. Nr. L 61 vom 03.03.1997 S. 1, zuletzt geändert durch die Verordnung (EU) 2021/2280, ABl. Nr. L 473 S. 1;
+- 24. Bescheinigungen in Angelegenheiten der Verordnung (EG) Nr. 338/97;
 - 25. Zeugnisse über Dienstleistungen;
 - 26. von inländischen Gerichten ausgestellte Zeugnisse; in Justizverwaltungsangelegenheiten jedoch nur, wenn hiefür eine Justizverwaltungsgebühr vorgesehen ist;
-- 27. Strafregisterbescheinigungen, die als Nachweis der persönlichen Eignung zur Verwendung als ehrenamtliche Sanitäter gemäß § 14 Abs. 1 Z 1 Sanitätergesetz dienen;
+(Anm.: Z 27 aufgehoben durch Art. 6 Z 27, BGBl. I Nr. 97/2025)
 - 28. Zeugnisse, die für Zwecke der Verleihung oder Erstreckung der Verleihung der österreichischen Staatsbürgerschaft ausgestellt werden;
 - 29. Diebstahls- und Verlustanzeigebestätigungen, die auch als Berechtigung verwendet werden können;
 - 30. Zeugnisse über die Ablegung einer Dienstprüfung im öffentlichen Dienst.
 (3) Von den Verwaltungsabgaben des Bundes befreit sind
 - 1. Bestätigungen der Meldung gemäß § 3 Abs. 4 MeldeG, in der jeweils geltenden Fassung.
-(Anm.: Tarifpost 15)
+(Anm.: Tarifpost)
 **15. Zulassungsscheine und Überstellungsfahrtscheine (§§ 41 und 46 KFG, BGBl. Nr. 267, in der jeweils geltenden Fassung)**
 (1) Bescheinigungen, die von einer gemäß § 40a KFG 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung, eingerichteten Zulassungsstelle
 | a) | aus Anlaß der Zulassung zum Verkehr über die erfolgte Zulassung ausgestellt werden (Zulassungsschein), feste Gebühr …….………………..…………....... | 178 Euro, |
@@ -426,9 +452,9 @@ Tarifpost
 (5) Hinsichtlich des Entstehens der Gebührenschuld, des Gebührenschuldners sowie des Pauschalbetrages gilt § 14 Tarifpost 9 Abs. 4 und 5 sinngemäß mit der Maßgabe, dass der Pauschalbetrag in den Fällen des Abs. 1 Z 1 und 3 je Schrift 32 Euro, in allen anderen Fällen 29 Euro je Schrift oder Amtshandlung beträgt. Die Behörde darf den Führerschein nur nach erfolgter Entrichtung der Gebühr aushändigen.
 Tarifpost
 **17 Eheschließung**
-- (1) Verfahren zur Ermittlung der Ehefähigkeit 74 Euro
+(1) Verfahren zur Ermittlung der Ehefähigkeit..……………………………………….74 Euro
 (2) Eingaben, Protokolle, und Zeugnisse, die sich im Verfahren gemäß Abs. 1 ergeben, sind von der Gebührenpflicht gemäß § 14 Tarifpost 6, 7 und 14 befreit. Heiratsurkunden, die unmittelbar im Zuge der Eheschließung ausgestellt werden, sind von der Gebührenpflicht gemäß § 14 Tarifpost 4 befreit.
-- (3) Ausländische Schriften, die im Verfahren zur Ermittlung der Ehefähigkeit vorgelegt werden (einschließlich darauf angebrachter Beglaubigungsvermerke) 119 Euro
+(3) Ausländische Schriften, die im Verfahren zur Ermittlung der Ehefähigkeit vorgelegt werden (einschließlich darauf angebrachter Beglaubigungsvermerke).………………..………119 Euro
 (4) Die gemäß Abs. 3 vergebührten Schriften sind von der Gebührenpflicht gemäß § 14 Tarifpost 4, 13 und 14 befreit.
 (5) Die Gebührenschuld entsteht mit der Einbringung des Antrages auf Ermittlung der Ehefähigkeit. Gebührenschuldner sind die Antragsteller zur ungeteilten Hand.
 Tarifpost
@@ -499,7 +525,7 @@ Tarifpost
 - 1. gemäß § 45 Abs. 2 StVO. 1960, die binnen 3 Monaten ab Einbringung zurückgezogen werden, und
 - 2. gemäß § 45 Abs. 4 StVO. 1960, die binnen 4 Wochen ab Einbringung zurückgezogen werden.
 Tarifpost
-**24 Verfahren nach dem Sprengmittelgesetz 2010**
+**24 Verfahren nach dem Pyrotechnikgesetz 2010 und Sprengmittelgesetz 2010**
 (1) Erledigungsgebühr
 - 1. Allgemeine Herstellungsbefugnis gemäß den §§ 13 bis 15 des Sprengmittelgesetzes 2010 (SprG), BGBl. I Nr. 121/2009 363 Euro
 - 2. Bewilligung der Bestellung des Verantwortlichen für die Herstellung sowie des Stellvertreters gemäß § 16 Abs. 2 SprG 52 Euro
@@ -512,16 +538,19 @@ Tarifpost
 - 9. Bewilligung der Verbringung, Ein- und Durchfuhr von Schieß- und Sprengmitteln gemäß den §§ 29 bis 32 SprG 52 Euro
 - 10. Genehmigung eines Lagers sowie Änderung eines bestehenden Lagers gemäß § 34 in Verbindung mit § 35 SprG 163 Euro
 - 11. Bewilligung der Herstellung von Sprengstoffen in Mischladegeräten gemäß § 36 SprG 385 Euro
+- 12. Pyrotechnik-Ausweis gemäß § 19 des Pyrotechnikgesetzes 2010 (PyroTG 2010), BGBl. I Nr. 131/2009 115 Euro
 (2) Die Gebührenschuld für Erledigungen gemäß Abs. 1 entsteht mit deren Hinausgabe.
 (3) Gebührenschuldner ist derjenige, für den oder in dessen Interesse die Erledigung ausgestellt wird.
+(3a) Der Antragsteller hat vor Ausstellung eines Pyrotechnik-Ausweises eine Vorauszahlung der Erledigungsgebühr gemäß Abs. 1 Z 12 zu entrichten. Die Vorauszahlung ist auf Antrag zu erstatten, wenn keine Gebührenschuld entstanden ist. § 241 Abs. 2 und 3 BAO gilt sinngemäß. Die Behörde darf den Pyrotechnik-Ausweis nur nach erfolgter Entrichtung der Gebühr aushändigen.
 (4) Die Anträge auf Ausstellung der in Abs. 1 aufgezählten Schriften sind von der Gebührenpflicht des § 14 Tarifpost 6 befreit. Schriften gemäß Abs. 1 sind von der Gebührenpflicht des § 14 Tarifposten 2 und 14 befreit. Protokolle (Niederschriften), die in den Verfahren zur Ausstellung der Schriften gemäß Abs. 1 errichtet werden, sind von der Gebührenpflicht des § 14 Tarifpost 7 befreit.
 (5) Die Ausstellung der in Abs. 1 angeführten Schriften und die in diesen Verfahren vorgenommenen Amtshandlungen sind von den Verwaltungsabgaben des Bundes befreit.
 (6) Erfolgt die Ausstellung einer Schrift gemäß Abs. 1 durch eine Behörde eines Landes oder einer Gemeinde, steht dieser Gebietskörperschaft ein Pauschalbetrag zu. Dieser beträgt in den Fällen
 - 1. des Abs. 1 Z 6 je Sprengmittelschein 30 Euro,
 - 2. des Abs. 1 Z 7 je Schießmittelschein 30 Euro,
-- 3. des Abs. 1 Z 8 je Bewilligung 30 Euro.
+- 3. des Abs. 1 Z 8 je Bewilligung 30 Euro;
+- 4. des Abs. 1 Z 12 je Pyrotechnik-Ausweis 61 Euro.
 Tarifpost
-**25 Verfahren zur Erteilung von Genehmigungen oder Bescheinigungen im Zusammenhang mit Exemplaren wildlebender Tier- und Pflanzenarten**
+**25 Verfahren zur Erteilung von Genehmigungen oder Bescheinigungen (Anm. 1) im Zusammenhang mit Exemplaren wildlebender Tier- und Pflanzenarten**
 (1) Antragsgebühr
 - 1. Antrag auf Erteilung von Genehmigungen oder Bescheinigungen nach der Verordnung (EG) Nr. 338/97, für
   - a) lebende Tiere des Anhangs A (Säugetiere und Vögel) 67 Euro
@@ -531,12 +560,125 @@ Tarifpost
   - e) Exemplare des Anhangs B für Jagdtrophäen und Antiquitäten 67 Euro
   - f) tote Tiere und tote Pflanzen des Anhangs B oder C, ihre Teile oder aus ihnen gewonnene Erzeugnisse 15 Euro
 - 2. Antrag auf Erteilung von Wanderausstellungsbescheinigungen, Reisebescheinigungen, Musterkollektionsbescheinigungen oder Musikinstrumentenbescheinigungen für Tiere und Pflanzen des Anhangs A, B oder C, ihre Teile oder aus ihnen gewonnene Erzeugnisse nach der Verordnung (EG) Nr. 338/97 67 Euro
-(2) Wurde bereits eine Genehmigung oder Bescheinigung erteilt und wird wegen eines Verlustes oder Diebstahls deren erneute Ausstellung beantragt, erhöht sich die in der entsprechenden Ziffer des Abs. 1 festgelegte Gebühr um 10 vH.
-(3) Die Antragsgebühr für beantragte Genehmigungen oder Bescheinigungen nach Abs. 1 ist je beantragter Art zu entrichten.
+- 3. Antrag auf Registrierung als Zuchtbetrieb, der mit bedrohten Tierarten international kommerziell handelt gemäß Art. 54a der Verordnung (EG) Nr. 865/2006 173 Euro
+(2) Wurde bereits eine Genehmigung oder Bescheinigung erteilt und wird wegen eines Verlustes oder Diebstahls deren erneute Ausstellung beantragt, erhöht sich die in Abs. 1 Z 1 und 2 festgelegte Gebühr um 10 vH.
+(3) Die Antragsgebühr für beantragte Genehmigungen oder Bescheinigungen nach Abs. 1 Z 1 und 2 ist je beantragter Art zu entrichten.
 (4) Die im Bundesministerium für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie registrierten wissenschaftlichen Einrichtungen sind von der Verpflichtung zur Gebührenentrichtung befreit.
 (5) Die Gebührenschuld für Anträge gemäß Abs. 1 entsteht mit der Einbringung des Antrages.
 (6) Gebührenschuldner ist derjenige, in dessen Interesse die Eingabe eingebracht wird.
 (7) Die Ausstellung der in Abs. 1 beantragten Schriften und die in diesen Verfahren vorgenommenen Amtshandlungen sind von den Verwaltungsabgaben des Bundes befreit.
+(8) Von der Gebührenpflicht befreit sind ausländische Schriften, die für Zwecke der Erteilung von Genehmigungen oder Bescheinigungen nach Abs. 1 Z 1 oder 2 sowie für Zwecke der Registrierung nach Abs. 1 Z 3 zum amtlichen Gebrauch vorgelegt werden.
+(__________
+Anm. 1: Art. 6 Z 34 des Abgabenänderungsgesetzes 2025, BGBl. I Nr. 97/2025, lautet: „In der Überschrift des § 14 Tarifpost 25 entfällt die Wortfolge „zur Erteilung von Genehmigungen und Bescheinigungen“.“ Diese Anordnung konnte nicht eingearbeitet werden.)
+Tarifpost
+**26 Strafregisterbescheinigungen**
+(1) Antragsgebühr
+- 1. Antrag auf Ausstellung oder Aufnahme einer Niederschrift über den Antrag auf Ausstellung einer Strafregisterbescheinigung gemäß § 10 Abs. 1 Strafregistergesetz 1968, BGBl. Nr. 277/1968 26 Euro
+- 2. Antrag auf Ausstellung einer „Strafregisterbescheinigung Kinder- und Jugendfürsorge“ gemäß § 10 Abs. 1a Strafregistergesetz 1968 29 Euro
+- 3. Antrag auf Ausstellung einer „Strafregisterbescheinigung Pflege und Betreuung“ gemäß § 10 Abs. 1c Strafregistergesetz 1968 29 Euro
+- 4. Antrag auf Ausstellung einer „Strafregisterbescheinigung terroristische und staatsfeindliche Strafsachen sowie Völkermord, Verbrechen gegen die Menschlichkeit, Kriegsverbrechen“ gemäß § 10 Abs. 1e Strafregistergesetz 1968 29 Euro
+- 5. Antrag um Auskunft über das Ende der Tilgungsfrist 33 Euro
+(2) Werden Anträge gemäß Abs. 1 Z 1 bis 4 auf elektronischem Weg unter Inanspruchnahme der Funktion Elektronischer Identitätsnachweis (EID) gemäß §§ 4 ff EGovG gestellt, ermäßigt sich die Antragsgebühr gemäß Abs. 1 jeweils um 8 Euro.
+(3) Die Gebührenschuld für Anträge gemäß Abs. 1 entsteht mit der Einbringung des Antrages.
+(4) Gebührenschuldner ist derjenige, in dessen Interesse der Antrag eingebracht wird.
+(5) Anträge gemäß Abs. 1 sind von der Gebührenpflicht des § 14 Tarifpost 6 befreit. Die gemäß Abs. 1 beantragten Strafregisterbescheinigungen sind von der Gebührenpflicht des § 14 Tarifpost 14 befreit. Ausländische Schriften, die für Zwecke der Ausstellung einer Strafregisterbescheinigung zum amtlichen Gebrauch vorgelegt werden, sind gebührenfrei.
+(6) Die Aufnahme einer Niederschrift über Anträge gemäß Abs. 1 und die Ausstellung der in Abs. 1 Z 1 bis 4 beantragten Strafregisterbescheinigungen sind von den Verwaltungsabgaben des Bundes befreit.
+(7) Der Antragsgebühr gemäß Abs. 1 Z 1 bis 4 unterliegen nicht
+- 1. Anträge auf Ausstellung von Strafregisterbescheinigungen für freiwilliges Engagement im Rahmen von
+  - a) Freiwilligenorganisationen gemäß § 3 Abs. 1 des Freiwilligengesetzes (FreiwG), BGBl. I Nr. 17/2012,
+  - b) spendenbegünstigten Einrichtungen gemäß § 4a und Stiftungen gemäß §§ 4b und 4c des Einkommensteuergesetzes 1988 (EStG 1988), BGBl. Nr. 400/1988,
+  - c) gesetzlich anerkannten Kirchen und Religionsgesellschaften sowie nach innerkirchlichem Recht mit Wirksamkeit für den staatlichen Bereich errichteten und mit Rechtspersönlichkeit ausgestatteten Einrichtungen;
+- 2. Anträge auf Ausstellung von Strafregisterbescheinigungen für ehrenamtliche Sanitäter gemäß § 14 Abs. 1 Z 1 Sanitätergesetz (SanG), BGBl. I Nr. 30/2002;
+- 3. Anträge gemäß §§ 10a und 10c Strafregistergesetz 1968.
+(8) Die Behörde darf die beantragten Schriften gemäß Abs. 1 Z 1 bis 4 nur nach erfolgter Entrichtung der Gebühr aushändigen.
+(9) Erfolgt die Ausstellung einer Strafregisterbescheinigung durch eine Behörde eines Landes oder einer Gemeinde, steht dieser Gebietskörperschaft je ausgestellter Strafregisterbescheinigung ein Pauschalbetrag in Höhe von 2,10 Euro zu. Dies gilt nicht in den Fällen des Abs. 7.
+(10) Wird die Ausstellung einer Strafregisterbescheinigung sowohl aufgrund eines Antrages als auch aufgrund einer Aufnahme einer Niederschrift über einen Antrag begehrt, fällt die jeweilige Gebühr nach Abs. 1 Z 1 bis 4 nur einmalig an.
+Tarifpost
+**27 Strahlenschutz**
+(1) Erledigungsgebühr für eine Errichtungsbewilligung gemäß § 16 des Strahlenschutzgesetzes 2020 (StrSchG 2020), BGBl. I Nr. 50/2020, oder eine Bewilligung für die Ausübung einer Tätigkeit gemäß § 17 StrSchG 2020,
+- 1. sofern es sich um umschlossene radioaktive Quellen handelt,
+  - a) je Quelle, die nicht als hoch radioaktive umschlossene Quelle gilt 120 Euro
+  - b) je Quelle, die als hoch radioaktive umschlossene Quelle gilt 201 Euro
+- 2. sofern es sich um offene radioaktive Stoffe handelt
+  - a) für jeden Arbeitsplatz der Type C oder im Fall einer Lagerung gemäß § 47 Abs. 3 AllgStrSchV 2020 71 Euro
+  - b) für jeden Arbeitsplatz der Type B 147 Euro
+  - c) für jeden Arbeitsplatz der Type A 310 Euro
+- 3. sofern es sich um Strahlengeneratoren handelt
+  - a) für jede Röntgeneinrichtung 71 Euro
+  - b) für jeden Teilchenbeschleuniger oder Neutronengenerator bis einschließlich 8 Megaelektronenvolt (8 MeV) 120 Euro
+  - c) für jeden Teilchenbeschleuniger oder Neutronengenerator über 8 Megaelektronenvolt (8 MeV) bis einschließlich 50 Megaelektronenvolt (50 MeV) 310 Euro
+  - d) für jeden Teilchenbeschleuniger oder Neutronengenerator über 50 Megaelektronenvolt (50 MeV) 473 Euro
+- 4. sofern es sich um eine kerntechnische Anlage oder eine Entsorgungsanlage handelt 473 Euro
+- 5. sofern es sich um eine Tätigkeit mit natürlich vorkommenden radioaktiven Materialien handelt 147 Euro
+(2) Erledigungsgebühr für die Bewilligung der Änderung einer Tätigkeit oder bautechnischer Strahlenschutzmaßnahmen gemäß § 18 StrSchG 2020
+50 vH der Gebührensätze des Abs. 1
+(3) Erledigungsgebühr für die Verlängerung von in Bewilligungsbescheiden gesetzten Fristen oder Verlängerung von Fristen gemäß § 22 Abs. 2 Z 4 StrSchG 2020
+25 vH der Gebührensätze des Abs. 1
+(4) Erledigungsgebühr für die Bewilligung zum Umgang mit Kernmaterial (§ 7 Abs. 1 Sicherheitskontrollgesetz 2013, BGBl. I Nr. 42/2013) im Fall von
+- 1. Plutonium oder Uran233 bei Mengen
+  - a) von mehr als 5 g bis 500 g 196 Euro
+  - b) von mehr als 500 g, aber weniger als 2 kg 305 Euro
+  - c) ab 2 kg 468 Euro
+- 2. Uran, dessen Uran235-Gehalt
+  - a) auf 20 oder mehr Prozent angereichert wurde, bei Mengen
+    - aa) von mehr als 10 g bis 1 kg 196 Euro
+    - bb) von mehr als 1 kg, aber weniger als 5 kg 305 Euro
+    - cc) ab 5 kg 468 Euro
+  - b) auf 10 oder weniger als 20 Prozent angereichert wurde, bei Mengen
+    - aa) von mehr als 100 g, aber weniger als 10 kg 196 Euro
+    - bb) ab 10 kg 305 Euro
+  - c) über den in natürlichem Uran, aber auf weniger als 10 Prozent angereichert wurde, bei Mengen ab 10 kg 196 Euro
+(5) Erledigungsgebühr für die Bewilligung der Änderung der bescheidmäßig vorgeschriebenen sicherungstechnischen Einrichtung oder Erweiterung von Anlagen für den Umgang mit Kernmaterial
+50 vH der Gebührensätze des Abs. 4
+(6) Erledigungsgebühr für die Verlängerung von in Bewilligungsbescheiden gemäß Abs. 4 gesetzten Fristen
+25 vH der Gebührensätze des Abs. 4
+(7) Erledigungsgebühr für Ausstellung sonstiger Schriften
+- 1. Zulassung zum Inverkehrbringen eines Verbraucherprodukts gemäß § 32 StrSchG 2020 196 Euro
+- 2. Zulassung einer Bauart gemäß § 33 StrSchG 2020 196 Euro
+- 3. bewilligungspflichtige Freigabe radioaktiver Materialien gemäß § 73 Abs. 1 StrSchG 2020 142 Euro
+- 4. Genehmigung von Arbeiten externer Arbeitskräfte gemäß § 77 StrSchG 2020 142 Euro
+- 5. Anerkennung einer Ausbildung gemäß § 126 StrSchG 2020 239 Euro
+- 6. Anerkennung der Gleichwertigkeit einer Medizinphysik-Ausbildung gemäß § 21 Abs. 2 der Medizinischen Strahlenschutzverordnung (MedStrSchV), BGBl. II Nr. 375/2017, 239 Euro
+- 7. Ermächtigung gemäß den §§ 127 bis 131 StrSchG 2020 66 Euro
+- 8. Genehmigung einer grenzüberschreitenden Verbringung von radioaktiven Abfällen und abgebrannten Brennelementen gemäß § 146 StrSchG 2020 66 Euro
+(8) Die Gebührenschuld für Erledigungen gemäß Abs. 1 bis 7 entsteht mit deren Hinausgabe.
+(9) Gebührenschuldner für Erledigungen gemäß Abs. 1 bis 7 ist derjenige, für den oder in dessen Interesse die Erledigung ausgestellt wird.
+(10) Ansuchen um Ausstellung der in Abs. 1 bis 7 aufgezählten Schriften sind von der Gebührenpflicht des § 14 Tarifpost 6 befreit.
+(11) Die Ausstellung der in Abs. 1 bis 7 angeführten Schriften und die Vornahme der darin angeführten Amtshandlungen sind von den Verwaltungsabgaben des Bundes befreit.
+(12) Erfolgt die Ausstellung einer Schrift durch eine Behörde eines Landes, steht dieser Gebietskörperschaft ein Pauschalbetrag zu. Dieser beträgt in den Fällen
+- 1. des Abs. 1 Z 1 lit. a 81,50 Euro,
+- 2. des Abs. 1 Z 1 lit. b 163 Euro,
+- 3. des Abs. 1 Z 2 lit. a 32,70 Euro,
+- 4. des Abs. 1 Z 2 lit. b 109 Euro,
+- 5. des Abs. 1 Z 2 lit. c 272 Euro,
+- 6. des Abs. 1 Z 3 lit. a 32,70 Euro,
+- 7. des Abs. 1 Z 3 lit. b 81,50 Euro,
+- 8. des Abs. 1 Z 3 lit. c 272 Euro,
+- 9. des Abs. 1 Z 3 lit. d 435 Euro,
+- 10. des Abs. 1 Z 4 435 Euro,
+- 11. des Abs. 1 Z 5 109 Euro,
+- 12. des Abs. 2 50 vH der Pauschalbeträge der Z 1 bis 11,
+- 13. des Abs. 3 25 vH der Pauschalbeträge der Z 1 bis 11,
+- 14. des Abs. 4 Z 1 lit. a 163 Euro,
+- 15. des Abs. 4 Z 1 lit. b 272 Euro,
+- 16. des Abs. 4 Z 1 lit. c 435 Euro,
+- 17. des Abs. 4 Z 2 lit. a sublit. aa 163 Euro,
+- 18. des Abs. 4 Z 2 lit. a sublit. bb 272 Euro,
+- 19. des Abs. 4 Z 2 lit. a sublit. cc 435 Euro,
+- 20. des Abs. 4 Z 2 lit. b sublit. aa 163 Euro,
+- 21. des Abs. 4 Z 2 lit. b sublit. bb 272 Euro,
+- 22. des Abs. 4 Z 2 lit. c 163 Euro,
+- 23. des Abs. 5 50 vH der Pauschalbeträge der Z 14 bis 22,
+- 24. des Abs. 6 25 vH der Pauschalbeträge der Z 14 bis 22,
+- 25. des Abs. 7 Z 1 163 Euro,
+- 26. des Abs. 7 Z 2 163 Euro,
+- 27. des Abs. 7 Z 3 109 Euro,
+- 28. des Abs. 7 Z 4 109 Euro,
+- 29. des Abs. 7 Z 5 32,70 Euro,
+- 30. des Abs. 7 Z 6 32,70 Euro,
+- 31. des Abs. 7 Z 7 32,70 Euro,
+- 32. des Abs. 7 Z 8 32,70 Euro.
+(13) Einrichtungen, die im Mehrheitseigentum des Bundes stehen und für die gemäß § 153 Abs. 1 Z 1 lit. a StrSchG 2020 der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft zuständige Behörde ist, sind von der Entrichtung der Gebühren gemäß Abs. 1 bis 3 sowie 7 befreit.
 
 ## § 14a
 <!-- {"label":"§ 14a","id":"NOR40269447","since":"2025-07-01","amended_by":"BGBl. I Nr. 20/2025"} -->
