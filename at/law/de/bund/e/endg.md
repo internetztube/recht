@@ -73,13 +73,13 @@ language_status: "official"
 § 6. Die Bundesanstalt „Statistik Österreich“ hat unter Verwendung der gemäß § 5 festgelegten Indikatoren sowie vorhandener Statistiken und Erhebungen (insbesondere Energiestatistiken, Mikrozensus und EUSILC) nach Rücksprache mit dem Bundesminister für Wirtschaft, Energie und Tourismus sowie der Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz bis Dezember 2026 und danach alle zwei Jahre jeweils eine statistische Analyse über Energiearmut durchzuführen und zu veröffentlichen. Empfehlungen der Regulierungsbehörde sowie der Koordinierungsstelle für die Bekämpfung von Energiearmut sind zu berücksichtigen. Die Vergleichbarkeit der Analysen im Zeitverlauf ist sicherzustellen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40274143","since":"2025-12-24"} -->
+<!-- {"label":"§ 7","id":"NOR40274129","since":"2026-01-01"} -->
 
 **3. Abschnitt**
 **Zielgruppen für Maßnahmen zur Bekämpfung von Energiearmut und für Förderungen klimarelevanter Investitionen**
 **Unterstützungswürdige Haushalte**
 (Anm.: Abs. 1 und Abs. 1a treten mit 1.4.2026 in Kraft)
-(Anm.: Abs. 2 tritt mit 1.1.2026 in Kraft)
+(2) Für die Berechnung des Nettoeinkommens ist das über die Transparenzdatenbank ermittelbare Einkommen gemäß § 5 Abs. 2 Z 1 des Transparenzdatenbankgesetzes 2012 (TDBG 2012), BGBl. I Nr. 99/2012, maßgeblich.
 (Anm.: Abs. 3 tritt mit 1.4.2026 in Kraft)
 
 ## § 8
@@ -95,11 +95,11 @@ language_status: "official"
 (Anm.: Abs. 1 bis 3 treten mit 1.4.2026 in Kraft)
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40274144","since":"2025-12-24"} -->
+<!-- {"label":"§ 10","id":"NOR40274132","since":"2026-01-01"} -->
 
 **Verfahren**
 (Anm.: Abs. 1 und 1a treten mit 1.4.2026 in Kraft)
-(Anm.: Abs. 2 tritt mit 1.1.2026 in Kraft)
+(2) Für das Verfahren, die Befristung, Auskunfts-, Vorlage- und Meldepflichten sowie die Datenübermittlung und Einmeldung in die Transparenzdatenbank gelten die §§ 13, 15 und 16 des ORFBeitrags-Gesetzes 2024 sinngemäß.
 (Anm.: Abs. 3 tritt mit 1.4.2026 in Kraft)
 
 ## § 11
