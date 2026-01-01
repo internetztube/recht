@@ -19,14 +19,10 @@ language_status: "official"
 Die Höchstbeiträge des Tourismusförderungsbeitrages gemäß § 33 Abs. 1 Burgenländisches Tourismusgesetz 2014 - Bgld. TG 2014, LGBl. Nr. 63/2014, in der Fassung des Gesetzes LGBl. Nr. 25/2020, betragen in der Beitragsgruppe B 602,29 Euro, in der Beitragsgruppe C 240,89 Euro und in der Beitragsgruppe D 110 565,20 Euro pro Jahr.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40023110","since":"2021-01-01"} -->
+<!-- {"label":"§ 2","id":"LBG40028892","since":"2026-01-01","amended_by":"LGBl. Nr. 101/2025"} -->
 
 **§ 2**
-Der Tourismusförderungsbeitrag für Privatzimmervermieter gemäß § 33 Abs. 3 Bgld. TG 2014 beträgt
-- 1. in der Ortsklasse I 72,33 Euro
-- 2. in der Ortsklasse II 54,17 Euro
-- 3. in der Ortsklasse III 36,08 Euro
-- 4. in der Ortsklasse IV 18,04 Euro
+(Anm.: entfallen mit LGBl. Nr. 101/2025)
 
 ## § 3
 <!-- {"label":"§ 3","id":"LBG40023111","since":"2021-01-01"} -->
@@ -41,8 +37,9 @@ Die Tourismusabgabe für Ferienwohnungen gemäß § 37 Abs. 5 Bgld. TG 2014 betr
 - 6. bei einer verbauten Fläche von mehr als 130 m2 240,89 Euro
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40023112","since":"2021-01-01"} -->
+<!-- {"label":"§ 4","id":"LBG40028893","since":"2026-01-01","amended_by":"LGBl. Nr. 101/2025"} -->
 
 **§ 4**
 (1) Diese Verordnung tritt mit 1. Jänner 2021 in Kraft.
 (2) Mit Inkrafttreten dieser Verordnung treten die Verordnungen über die Neufestsetzung der Tourismusabgaben, LGBl. Nr. 56/2013 und LGBl. Nr. 79/2017, außer Kraft.
+(3) Die Verordnung LGBl. Nr. 101/2025 tritt mit 1. Jänner 2026 in Kraft.
