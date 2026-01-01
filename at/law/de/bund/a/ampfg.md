@@ -127,6 +127,12 @@ language_status: "official"
 § 6b. (1) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat der Gebarung Arbeitsmarktpolitik ab dem Jahr 2023 jährlich 30 Millionen Euro für Zwecke der Förderung der Pflegeausbildung durch das Arbeitsmarktservice zu überweisen.
 (2) Zusätzlich hat der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz der Gebarung Arbeitsmarktpolitik im Jahr 2024 sieben Millionen Euro und ab dem Jahr 2025 jährlich zwanzig Millionen Euro zum Zweck der Förderung der Ausbildung der Diplomierten Gesundheits- und Krankenpflege (DGKP) durch das Arbeitsmarktservice zu überweisen.
 
+## § 6c
+<!-- {"label":"§ 6c","id":"NOR40273457","since":"2026-01-01","amended_by":"BGBl. I Nr. 119/2025"} -->
+
+**Überweisungsbetrag an den Tourismusbeschäftigtenfonds**
+§ 6c. Der Bund hat dem Tourismusbeschäftigtenfonds gemäß § 1 des Tourismusbeschäftigtenfondsgesetzes (TBFG) ab dem Jahr 2026 jährlich 6,5 Millionen Euro zur Erfüllung seiner Aufgaben (§ 3 TBFG) zu überweisen.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40059368","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
