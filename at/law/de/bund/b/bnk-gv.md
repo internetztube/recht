@@ -48,11 +48,12 @@ language_status: "official"
 (3) In regelmäßigen Abständen, zumindest aber alle drei Jahre, hat die Bundesministerin bzw. der Bundesminister für Innovation, Mobilität und Infrastruktur die Gebühren des 2. Abschnittes auf Grundlage der durch die Austro Control GmbH übermittelten Kostenaufstellung und der Anzahl der Luftfahrthindernisse, für die diese Leistung erbracht wird, anzupassen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40271840","since":"2025-09-23"} -->
+<!-- {"label":"§ 5","id":"NOR40271834","since":"2026-01-01"} -->
 
 **Fälligkeit der Gebühr**
 § 5. (1) Die Verpflichtung zur Entrichtung der Anschlussgebühr tritt zum Zeitpunkt der Aufnahme der bedarfsgerechten Steuerung der Nachtkennzeichnung des betreffenden Luftfahrthindernisses durch die Austro Control GmbH ein.
-(Anm.: Abs. 2 und 3 treten mit 1.1.2026 in Kraft)
+(2) Die Verpflichtung zur Entrichtung der jährlichen Pauschalgebühr tritt erstmals zum Zeitpunkt der Aufnahme der bedarfsgerechten Steuerung der Nachtkennzeichnung des betreffenden Luftfahrthindernisses durch die Austro Control GmbH ein. Liegt dieser Zeitpunkt im ersten Kalenderhalbjahr, ist für das betreffende Jahr die volle Pauschalgebühr gemäß Tarifpost I. 2. bzw. II. 2. des 2. Abschnittes zu entrichten. Bei Beginn im zweiten Kalenderhalbjahr ist die halbe Pauschalgebühr gemäß Tarifpost I. 2. bzw. II. 2. des 2. Abschnittes zu entrichten. In den Folgejahren tritt die Verpflichtung zur Entrichtung der Pauschalgebühr jeweils zum Jahresanfang ein.
+(3) Unbeschadet Abs. 2 kann die Pauschalgebühr von der Austro Control GmbH jährlich gesammelt betreffend alle Luftfahrthindernisse eines Gebührenschuldners vorgeschrieben werden.
 (4) Soweit eine Verpflichtung zur Entrichtung einer Gebühr nicht besteht oder nachträglich weggefallen ist, sind die bereits eingehobenen Beträge zurückzuerstatten.
 
 ## § 6
@@ -74,14 +75,14 @@ language_status: "official"
 § 8. Diese Verordnung, ausgenommen § 5 Abs. 2 und 3 sowie die Tarifposten I. 2. und II. 2. des 2. Abschnittes, tritt mit dem der Kundmachung folgenden Tag in Kraft. § 5 Abs. 2 und 3 sowie die Tarifposten I. 2. und II. 2. des 2. Abschnittes treten mit 1. Jänner 2026 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40271839","since":"2025-09-23"} -->
+<!-- {"label":"Anl. 1","id":"NOR40271841","since":"2026-01-01"} -->
 
 **2. Abschnitt**
 **Gebühren**
 | Gebühr in Euro |
 | I. Windkraftanlagen bzw. Windparks |
 | 1. Erstmaliger Anschluss einer Windkraftanlage bzw. eines Windparks (Anschlussgebühr) | 5000 |
-| 2. (Anm.: tritt mit 1.1.2026 in Kraft) |
+| 2. Jährliche Pauschale für die Erbringung der bedarfsgerechten Steuerung je Megawatt Nennleistung der einzelnen Windkraftanlage (Pauschalgebühr) | 50 |
 | II. Sonstige Luftfahrthindernisse |
 | 1. Erstmaliger Anschluss des Luftfahrthindernisses (Anschlussgebühr) | 5000 |
-| 2. (Anm.: tritt mit 1.1.2026 in Kraft) |
+| 2. Jährliche Pauschale für die Erbringung der bedarfsgerechten Steuerung (Pauschalgebühr) | 50 |

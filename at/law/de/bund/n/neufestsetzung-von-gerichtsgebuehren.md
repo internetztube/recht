@@ -13,7 +13,7 @@ language_status: "official"
 # Neufestsetzung von Gerichtsgebühren
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40269131","since":"2025-04-01"} -->
+<!-- {"label":"Art. 1","id":"NOR40269132","since":"2026-01-01"} -->
 
 **Artikel I**
 1. In § 21 Abs. 4 wird der Betrag von „9,40 Euro“ durch den Betrag von „11,60 Euro“ ersetzt.
@@ -205,7 +205,7 @@ von „706 Euro“ auf „869 Euro“,
 von „236 Euro“ auf „290 Euro“,
 von „117 Euro“ auf „144 Euro“ und
 von „10,70 Euro“ auf „13,20 Euro“;
-(Anm.: lit. b tritt mit 1.1.2026 in Kraft)
+b) wird in der Z 12 in der Spalte „Höhe der Gebühren“ der dort angeführte Betrag von „131 Euro“ durch den Betrag von „161 Euro“ ersetzt;
 c) wird in der Anmerkung 3 der Betrag von „2,47 Euro“ durch den Betrag von „3,04 Euro“ ersetzt.
 19. In der Tarifpost 15 werden in der Spalte „Höhe der Gebühren“ die dort angeführten Beträge geändert:
 von „1,30 Euro“ auf „1,60 Euro“,
