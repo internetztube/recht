@@ -1116,7 +1116,7 @@ betraut zu werden. Bei der Zuweisung eines Arbeitsplatzes einer anderen Dienstst
 (2) Die oder der Bedienstete, die oder der eines der in Abs. 1 aufgezählten Rechte geltend macht, darf als Reaktion darauf nicht benachteiligt werden. Dasselbe gilt für das Recht auf Zurverfügungstellung von Informationen zum Dienstverhältnis nach § 6 Abs. 2, 7 und 8.
 
 ## § 79
-<!-- {"label":"§ 79","id":"LBG40026573","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
+<!-- {"label":"§ 79","id":"LBG40029493","since":"2026-01-01","amended_by":"LGBl. Nr. 50/2026"} -->
 
 **9. Abschnitt**
 **Recht auf Besoldung**
@@ -1129,7 +1129,7 @@ betraut zu werden. Bei der Zuweisung eines Arbeitsplatzes einer anderen Dienstst
 (5) Die oder der Bedienstete ist im Zusammenhang mit der Aufnahme bzw. der Zuweisung eines Arbeitsplatzes der ersten Modellstelle nachweislich über die Möglichkeit der Berücksichtigung einer einschlägigen Berufstätigkeit bei der Anrechnung für den Erfahrungsanstieg gemäß Abs. 4 zu belehren. Teilt die oder der Bedienstete innerhalb von drei Monaten nach dieser Belehrung eine einschlägige Berufstätigkeit nicht mit, ist eine spätere Berücksichtigung unzulässig. Die oder der Bedienstete hat die einschlägige Berufstätigkeit und deren Zeiten (zB durch Dienstzeugnisse und Arbeitsplatzbeschreibungen) innerhalb eines Jahres nach der Belehrung nachzuweisen. Gelingt der Nachweis innerhalb dieser Frist nicht, ist eine Berücksichtigung unzulässig.
 (6) Soweit es zur Gewinnung einer besonders qualifizierten und erfahrenen Person (zB bei Vorliegen von Zusatzausbildungen oder -qualifikationen, die für die Aufgabenerfüllung besonders wertvoll sind) in Mangelberufen für eine bestimmte Modellstelle notwendig ist, kann die oder der Betreffende anlässlich der Aufnahme in das Dienstverhältnis in einer höheren Gehaltstufe des Gehaltsbandes der Modellstelle, der ihr oder sein Arbeitsplatz zugeordnet ist, eingereiht werden, als jene Gehaltsstufe, die sich bei Anwendung von Abs. 2 bis 4 ergibt.
 (7) Wird im Zuge einer Verwendungsänderung der oder dem Bediensteten ein gleichwertiger Arbeitsplatz (Umreihung) zugewiesen, ist die oder der Bedienstete in jene Gehaltsstufe des Gehaltsbandes der neuen Modellstelle einzustufen, die betragsmäßig der zu diesem Zeitpunkt gebührenden Gehaltstufe der bisherigen Verwendung entspricht oder, wenn betragsmäßig eine entsprechende Gehaltsstufe nicht besteht, im geringsten Ausmaß überschreitet. Eine Einstufung kann jedoch maximal in die letzte Gehaltsstufe des Gehaltsbandes der neuen Modellstelle erfolgen.
-(8) Im Falle einer Höherreihung (Verwendungsänderung durch Zuweisung eines höherwertigen Arbeitsplatzes) ist die oder der Bedienstete in jene Gehaltsstufe des Gehaltsbandes der neuen Modellstelle einzustufen, die betragsmäßig in den Gehaltsbändern 1 bis 5 um 1,5%, ab den Gehaltsbändern 6 um 3% und bei Zuordnung eines Arbeitsplatzes der Berufsfamilie „Führung“ oder der Berufsfamilie „Führung-Gesundheit“ im Gehaltsschema B1 sowie bei der Zuordnung eines Arbeitsplatzes der Berufsfamilie „Ärztinnen bzw. Ärzte“ in die Modellfunktionen „Erste Führungsebene Ärztinnen bzw. Ärzte“ und „Ärztliche Leitung“, bei der Berufsfamilie „Pflege“ in die Modellfunktion „Mittleres und Basales Pflegemanagement“ und bei der Berufsfamilie „Medizinisch-Technischer Dienst/Hebammen“ in die Modellfunktion „Leitung Gehobener Medizinisch-Technischer Dienst/Leitung Hebammen“ im Gehaltsschema B2 um 5%, über der zu diesem Zeitpunkt gebührenden Gehaltstufe der bisherigen Verwendung entspricht, oder, wenn betragsmäßig eine entsprechende Gehaltsstufe nicht besteht, im geringsten Ausmaß diese Prozentsätze überschreitet. Eine Einstufung kann jedoch maximal in die letzte Gehaltsstufe des Gehaltsbandes der neuen Modellstelle erfolgen.
+(8) Im Falle einer Höherreihung (Verwendungsänderung durch Zuweisung eines höherwertigen Arbeitsplatzes) ist die oder der Bedienstete in jene Gehaltsstufe des Gehaltsbandes der neuen Modellstelle einzustufen, die betragsmäßig in den Gehaltsbändern 1 bis 5 um 1,5%, ab den Gehaltsbändern 6 um 3% und bei Zuordnung eines Arbeitsplatzes der Berufsfamilie „Führung“ oder der Berufsfamilie „Führung-Gesundheit“ im Gehaltsschema B1 sowie bei der Zuordnung eines Arbeitsplatzes der Berufsfamilie „Ärztinnen bzw. Ärzte“ in die Modellfunktionen „Erste Führungsebene Ärztinnen bzw. Ärzte“ und „Ärztliche Leitung“, bei der Berufsfamilie „Pflege“ in die Modellfunktion „Mittleres und Basales Pflegemanagement“ und bei der Berufsfamilie „Medizinisch-Technischer Dienst/Hebammen“ in die Modellfunktion „Leitung medizinisch-therapeutisch-diagnostische Gesundheitsberufe (MTD-Berufe)/Leitung Hebammen“ im Gehaltsschema B2 um 5%, über der zu diesem Zeitpunkt gebührenden Gehaltstufe der bisherigen Verwendung entspricht, oder, wenn betragsmäßig eine entsprechende Gehaltsstufe nicht besteht, im geringsten Ausmaß diese Prozentsätze überschreitet. Eine Einstufung kann jedoch maximal in die letzte Gehaltsstufe des Gehaltsbandes der neuen Modellstelle erfolgen.
 (9) Im Falle einer Rückreihung (Verwendungsänderung durch Zuweisung eines niederwertigen Arbeitsplatzes) erhält die oder der Bedienstete im Gehaltsband der neuen Modellstelle
 - 1. jene Gehaltstufe, die sich ergibt, wenn die am Tag vor der Rückreihung maßgebende Arbeitszeit und eine einschlägige Berufstätigkeit gemäß Abs. 5 im neuen Gehaltsband berücksichtigt wird, und
 - 2. bei Rückreihung in ein Gehaltsband einer Modellstelle, in die sie oder er bereits früher eingereiht war, abweichend von Z 1, jene Gehaltsstufe, die sich ergibt, wenn die seither erfolgte(n) Verwendungsänderung(en) unterblieben wäre(n) und
@@ -2046,11 +2046,11 @@ Die Stundensätze erhöhen sich im selben Prozentsatz wie sich der Referenzbetra
 (5) Die Marktzulage gemäß Abs. 1 gebührt nur bei einem Beschäftigungsausmaß von mindestens 20 Wochenstunden. Abweichend davon gebührt die Marktzulage aliquot wenn ein Anspruch auf Teilzeitbeschäftigung nach dem Bgld. MVKG, auf Herabsetzung der regelmäßigen Wochenarbeitszeit zur Betreuung eines Kindes (§ 49), Pflegeteilzeit (§ 52) und Wiedereingliederungsteilzeit (§ 53) besteht.
 
 ## § 136b
-<!-- {"label":"§ 136b","id":"LBG40026585","since":"2024-01-01","amended_by":"LGBl. Nr. 34/2024"} -->
+<!-- {"label":"§ 136b","id":"LBG40029498","since":"2026-01-01","amended_by":"LGBl. Nr. 50/2026"} -->
 
 **§ 136b**
 **Marktzulage für bestimmte Gesundheitsberufe**
-(1) Im Gehaltsschema B2 gebührt - soweit im Folgenden nicht anderes bestimmt ist - den Bediensteten der Berufsfamilien „Pflege“ und „Medizinisch-Technischer Dienst/Hebammen“ eine Marktzulage gemäß Abs. 2.
+(1) Im Gehaltsschema B2 gebührt - soweit im Folgenden nicht anderes bestimmt ist - den Bediensteten der Berufsfamilien „Pflege“, „Medizinisch-Technischer Dienst/Hebammen“ sowie der Modellfunktion „Klinische Psychologinnen und Psychologen und Gesundheitspsychologinnen und Gesundheitspsychologen“ eine Marktzulage gemäß Abs. 2.
 (2) Die Marktzulage beträgt monatlich
 - 1. in den Gehaltsbändern B 2/6 € 135,50
 - 2. in den Gehaltsbändern B 2/7 bis B 2/8 € 150,00
@@ -2073,11 +2073,11 @@ Die Stundensätze erhöhen sich im selben Prozentsatz wie sich der Referenzbetra
 (5) Die Zulage gemäß Abs. 2 gebührt in aliquotem Ausmaß und bei einem Beschäftigungsausmaß von mindestens 20 Wochenstunden. Abweichend davon gebührt die Zulage aufgrund des Dienstalters aliquot, wenn ein Anspruch auf Teilzeitbeschäftigung nach dem Bgld. MVKG, Herabsetzung der regelmäßigen Wochenarbeitszeit zur Betreuung eines Kindes (§ 49), Pflegeteilzeit (§ 52) oder Wiedereingliederungsteilzeit (§ 53) besteht.
 
 ## § 136d
-<!-- {"label":"§ 136d","id":"LBG40026587","since":"2024-01-01","amended_by":"LGBl. Nr. 34/2024"} -->
+<!-- {"label":"§ 136d","id":"LBG40029499","since":"2026-01-01","amended_by":"LGBl. Nr. 50/2026"} -->
 
 **§ 136d**
 **Leitungszulage für bestimmte Gesundheitsberufe**
-(1) Im Gehaltsschema B2 gebührt - soweit im Folgenden nicht anderes bestimmt ist - Bediensteten der Modellfunktionen „Mittleres und Basales Pflegemanagement“ sowie „Leitung Gehobener Medizinisch-Technischer Dienst/Leitung Hebammen“ eine Leitungszulage gemäß Abs. 2.
+(1) Im Gehaltsschema B2 gebührt - soweit im Folgenden nicht anderes bestimmt ist - Bediensteten der Modellfunktionen „Mittleres und Basales Pflegemanagement“ sowie „Leitung medizinisch-therapeutisch-diagnostische Gesundheitsberufe (MTD-Berufe)/Leitung Hebammen“ eine Leitungszulage gemäß Abs. 2.
 (2) Die Leitungszulage beträgt monatlich
 - 1. für Leitungen € 300,00
 - 2. für Stellvertretungen € 150,00
@@ -2271,7 +2271,7 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 (21) Das Inhaltsverzeichnis, §§ 17, 33 Abs. 1 und § 138 in der Fassung des Gesetzes LGBl. Nr. 58/2025 treten mit 1. September 2025 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40026582","since":"2024-06-01","amended_by":"LGBl. Nr. 34/2024"} -->
+<!-- {"label":"Anl. 1","id":"LBG40029501","since":"2026-01-01","amended_by":"LGBl. Nr. 50/2026"} -->
 
 **Anlage 1**
 
