@@ -96,7 +96,7 @@ language_status: "official"
 (6) Für den Zeitpunkt der Prüfung gemäß Abs. 3 und die Übermittlungspflichten sind die §§ 9 und 10 sinngemäß anzuwenden. Eine frühere Prüfung (Vorabprüfung) ist auf Ersuchen des Mitglieds der Bundesregierung oder des haushaltsleitenden Organs zulässig.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40145763","since":"2013-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40276497","since":"2026-01-01","amended_by":"BGBl. II Nr. 42/2026"} -->
 
 **Wirkungsdimensionen**
 § 6. (1) Die in Anlage 1 näher ausgeführten Wirkungsdimensionen zu den in § 17 Abs. 1 BHG 2013 aufgezählten Auswirkungen sind:
@@ -108,6 +108,7 @@ language_status: "official"
 - 6. Soziales,
 - 7. Kinder und Jugend,
 - 8. Tatsächliche Gleichstellung von Frauen und Männern.
+- 9. Klima.
 (2) Die finanziellen Auswirkungen auf den Bundeshaushalt und andere öffentliche Haushalte sind gemäß § 17 Abs. 4 Z 3 BHG 2013 auf Grund der Verordnung der Bundesministerin für Finanzen über die Abschätzung der finanziellen Auswirkungen auf die öffentlichen Haushalte im Rahmen der wirkungsorientierten Folgenabschätzung bei Regelungsvorhaben und sonstigen Vorhaben (WFA-Finanzielle-Auswirkungen-Verordnung, WFA-FinAV), BGBl. II Nr. 490/2012, abzuschätzen.
 
 ## § 7
@@ -241,7 +242,7 @@ Für Vorhaben von außerordentlicher finanzieller Bedeutung gemäß § 58 Abs. 2
 (2) Das Inhaltsverzeichnis, § 1 Abs. 2, § 4 Z 1a, 4a und 10, § 5 Abs. 2, 2a und 10, § 5a samt Überschrift, § 10 Abs. 2, der 3. Abschnitt samt Überschrift, die Bezeichnungen der Abschnitte 4 bis 6, § 11 Abs. 1a und 1b, § 13 Abs. 1 und 2, jeweils in der Fassung der Verordnung BGBl. II Nr. 67/2015, treten mit 1. April 2015 in Kraft. § 11 Abs. 1a ist auch auf jene rechtsetzenden Maßnahmen, durchgeführten Vorhaben und Programme anzuwenden, für die vor dem Inkrafttreten der Verordnung BGBl. II Nr. 67/2015 eine wirkungsorientierte Folgenabschätzung durchgeführt wurde, die aber solcher Art sind, dass sie nach den Bestimmungen dieser Verordnung in der Fassung BGBl. II Nr. 67/2015 unter § 10a Abs. 1 fallen würden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40145772","since":"2013-01-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40276495","since":"2026-01-01","amended_by":"BGBl. II Nr. 42/2026"} -->
 
 **Anlage 1 zu § 6 Abs. 1**
 **Wesentlichkeitskriterien zu Wirkungsdimensionen**
@@ -250,12 +251,12 @@ Als Wesentlichkeitskriterien zu Wirkungsdimensionen werden festgelegt:
 | Öffentliche Haushalte | Bund, Länder, Gemeinden, Sozialversicherungsträger | Vorhandensein finanzieller Auswirkungen |
 | Gesamtwirtschaft | Nachfrage | Nachfrageveränderung in Höhe von 40 Mio. € (budgetwirksam oder durch private Nachfrage) |
 | Angebot und gesamtwirtschaftliche Rahmenbedingungen | 40 Mio. € Wertschöpfung oder 1 000 Jahresbeschäftigungsverhältnisse in zumindest einem der fünf untersuchten Jahre |
-| Unternehmen | Finanzielle Auswirkungen auf Unternehmen | Mindestens 10 000 betroffene Unternehmen oder 2,5 Mio. € Gesamtbe- bzw. entlastung pro Jahr |
+| Unternehmen | Finanzielle Auswirkungen auf Unternehmen | Mindestens 10 000 betroffene Unternehmen oder 2,5 Mio. € Gesamtbe- bzw. -entlastung pro Jahr |
 | Auswirkungen auf die Phasen des Unternehmenszyklus | Mindestens 500 betroffene Unternehmen |
-| Umwelt | Luft oder Klima | – Veränderung der gesamtösterreichischen Emissionen der Feinstaubfraktion PM10 um mehr als 3,5 Tonnen pro Jahr oder von Stickstoffoxiden um mehr als 14 Tonnen pro Jahr oder – Änderung der Treibhausgasemissionen um 10 000 Tonnen CO2-Äquivalent pro Jahr |
+| Umwelt | Luft | – Zu- oder Abnahme der gesamtösterreichischen Emissionen der Feinstaubfraktion PM10 um mehr als 3,5 Tonnen in zumindest einem der nächsten fünf Jahre oder von Stickstoffoxiden um mehr als 14 Tonnen in zumindest einem der nächsten fünf Jahre |
 | Wasser | – Auswirkungen auf den ökologischen oder chemischen Zustand von Seen und Fließgewässern oder – Auswirkungen auf Menge und Qualität des Grundwassers |
-| Ökosysteme, Tiere, Pflanzen oder Boden | – Eingriffe in den Lebensraum im Hinblick auf die Verringerung des Hochwasserschutzes oder des Schutzes vor Muren und Lawinen, Veränderungen hinsichtlich der Produktion von schadstofffreien Lebensmitteln oder Eingriffe in Naturschutzgebiete oder – Zerschneidung eines großflächig zusammenhängenden Waldgebietes oder einer regionstypischen Landschaft oder – Zunahme der versiegelten Flächen um 25 ha pro Jahr |
-| Energie oder Abfall | – Änderung des Energieverbrauchs um mehr als 100 TJ pro Jahr oder – Änderung des Ausmaßes an gefährlichen Abfällen von mehr als 1 000 Tonnen pro Jahr oder des Ausmaßes an nicht gefährlichen Abfällen, die einer Beseitigung (Deponierung) zuzuführen sind, von mehr als 10 000 Tonnen pro Jahr. |
+| Ökosysteme, Tiere, Pflanzen oder Boden | – Eingriffe in den Lebensraum im Hinblick auf die Verringerung des Hochwasserschutzes oder des Schutzes vor Muren und Lawinen, Veränderungen hinsichtlich der Produktion von schadstofffreien Lebensmitteln oder Eingriffe in Naturschutzgebiete oder – Zerschneidung eines großflächig zusammenhängenden Waldgebietes oder einer regionstypischen Landschaft oder – Versiegelung von mehr als 15 ha Fläche in Summe der nächsten fünf Jahre ab Realisierung des Vorhabens |
+| Energie oder Abfall | – Änderung des Energieverbrauchs um mehr als 100 TJ in zumindest einem der nächsten fünf Jahre oder – Änderung des Ausmaßes an gefährlichen Abfällen von mehr als 1 000 Tonnen in zumindest einem der nächsten fünf Jahre oder des Ausmaßes an nicht gefährlichen Abfällen, die einer Beseitigung (Deponierung) zuzuführen sind, von mehr als 10 000 Tonnen in zumindest einem der nächsten fünf Jahre. |
 | Verwaltungskosten für | Verwaltungskosten für Unternehmen | Mehr als 100 000 € an Verwaltungskosten für alle Betroffenen pro Jahr |
 | BürgerInnen und für Unternehmen | Verwaltungskosten für Bürgerinnen und Bürger | Mehr als 1 000 Stunden Zeitaufwand oder über 10 000 € an direkten Kosten für alle Betroffenen pro Jahr |
 | Soziales | Arbeitsbedingungen | Mehr als 150 000 ArbeitnehmerInnen sind aktuell oder potenziell betroffen |
@@ -275,6 +276,8 @@ Als Wesentlichkeitskriterien zu Wirkungsdimensionen werden festgelegt:
 | Öffentliche Einnahmen | – Direkte und indirekte Steuern (zB Einkommensteuer, Umsatzsteuer, Verbrauchssteuern) von natürlichen Personen: über 1 Mio. € pro Jahr – Direkte Steuern von Unternehmen/juristischen Personen (zB Körperschaftsteuer, Gebühren für Unternehmen): über 5 Mio. € pro Jahr und ein Geschlecht ist unterrepräsentiert: unter 30% bei den Beschäftigten bzw. 25% bei den Leitungspositionen oder unter 30% bei den Nutzerinnen/Nutzern/Begünstigten |
 | Entscheidungsprozesse und gremien | Jedenfalls bei der Neueinrichtung von Gremien oder Institutionen, oder wenn einer der folgenden Bereiche betroffen ist: – Gremien der Strategiebildung und strategischen Planung – Gremien, die für die Vergabe von Geldmitteln zuständig sind – Kontroll- und Leitungsgremien von Organisationen und Unternehmen (Aufsichtsräte, Vorstände, Kuratorien usw.), – Entscheidungspositionen und –gremien an Universitäten |
 | Körperliche und seelische Gesundheit | Mindestens 1 000 Betroffene |
+| Klima | Anpassungsfähigkeit | – Auswirkungen in den nächsten fünf Jahren auf die Erfüllung der übergeordneten Ziele von mindestens drei Aktivitätsfeldern in der aktuellen Österreichischen Strategie zur Anpassung an den Klimawandel, oder – Bei mehr als 2 000 Personen ändert sich das Risiko bezüglich der Folgen des Klimawandels in zumindest einem der nächsten fünf Jahre. |
+| Treibhausgase | Zu- oder Abnahme der Treibhausgasemissionen oder Kohlenstoffspeicherung in Österreich ab Realisierung des Vorhabens von mehr als – 8 500 Tonnen Kohlenstoffdioxid-Äquivalent in zumindest einem der nächsten fünf Jahre, oder – 35 000 Tonnen Kohlenstoffdioxid-Äquivalent in Summe der nächsten fünf Jahre. |
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40145773","since":"2013-01-01"} -->
