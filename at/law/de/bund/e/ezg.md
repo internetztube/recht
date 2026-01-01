@@ -13,7 +13,7 @@ language_status: "official"
 # Einsatzzulagengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40274721","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
+<!-- {"label":"§ 1","id":"NOR40274731","since":"2026-01-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Anspruch auf Einsatzzulage**
 § 1. (1) Eine Einsatzzulage gebührt Personen, die in einem Dienstverhältnis zum Bundesministerium für Landesverteidigung stehen, sofern sie einer Organisationseinheit des Bundesheeres zugeordnet sind und im Rahmen eines Einsatzes nach § 2 Abs. 1 lit. a bis c des Wehrgesetzes 2001 (WG 2001), BGBl. I Nr. 146, oder der unmittelbaren Vorbereitung eines Einsatzes verwendet werden.
@@ -56,12 +56,12 @@ des ihm nach dem Gehaltsgesetz 1956 gebührenden Monatsbezuges mit Ausnahme der 
 (2) Auszahlungsbeträge oder einzelne Bestandteile der Bezüge sind nötigenfalls auf ganze Cent kaufmännisch zu runden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40048896","since":"2005-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 5","id":"NOR40274722","since":"2026-01-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Beginn und Enden des Anspruches**
 § 5. (1) Der Anspruch auf die Einsatzzulage entsteht mit dem Tag der Verfügung des Einsatzes und besteht für die Dauer des Einsatzes.
 (2) Der Anspruch auf den Gefahrenzuschlag besteht nur für die Dauer der außergewöhnlichen Gefährdung gemäß § 2a Abs. 1.
-(3) Sind die Voraussetzungen für den Anspruch auf die Einsatzzulage oder den Gefahrenzuschlag nicht für den Zeitraum eines vollen Kalendermonats gegeben, so ist für jeden Kalendertag, an dem kein Anspruch besteht, der verhältnismäßige Teil des Monatsbetrages abzuziehen.
+(3) Sind die Voraussetzungen für den Anspruch auf die Einsatzzulage oder den Gefahrenzuschlag nicht für den Zeitraum eines vollen Kalendermonats gegeben, so ist für jeden Kalendertag, an dem kein Anspruch besteht, der verhältnismäßige Teil des Monatsbezugs abzuziehen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12063836","since":"1992-07-01"} -->
