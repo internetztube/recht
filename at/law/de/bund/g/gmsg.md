@@ -13,13 +13,19 @@ language_status: "official"
 # Gemeinsamer Meldestandard-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40225608","since":"2020-07-25","amended_by":"BGBl. I Nr. 96/2020"} -->
+<!-- {"label":"§ 1","id":"NOR40273329","since":"2026-01-01","amended_by":"BGBl. I Nr. 96/2025"} -->
 
 **1. Hauptstück**
 **Allgemeine Bestimmungen**
 **Umsetzung von Unionsrecht und der mehrseitigen Vereinbarung**
-§ 1. (1) Dieses Bundesgesetz regelt die Durchführung der Amtshilfe zwischen Österreich und den anderen Mitgliedstaaten der Europäischen Union (Mitgliedstaaten) im Rahmen des globalen Standards für den automatischen Informationsaustausch über Finanzkonten in Steuersachen auf Grund der Richtlinie 2011/16/EU über die Zusammenarbeit der Verwaltungsbehörden im Bereich der Besteuerung und zur Aufhebung der Richtlinie 77/799/EWG, ABl. Nr. L 64 vom 11.03.2011 S. 1, zuletzt geändert durch die Richtlinie (EU) 822/2018, ABl. Nr. L 139 vom 05.06.2018 S. 1 (im Folgenden: Amtshilferichtlinie).
+§ 1. (1) Dieses Bundesgesetz regelt die Durchführung der Amtshilfe zwischen Österreich und den anderen Mitgliedstaaten der Europäischen Union (Mitgliedstaaten) im Rahmen des globalen Standards für den automatischen Informationsaustausch über Finanzkonten in Steuersachen auf Grund der Richtlinie 2011/16/EU über die Zusammenarbeit der Verwaltungsbehörden im Bereich der Besteuerung und zur Aufhebung der Richtlinie 77/799/EWG, ABl. Nr. L 64 vom 11.03.2011 S. 1, zuletzt geändert durch die Richtlinie (EU) 2025/872, ABl. Nr. L vom 06.05.2025 S. 1 (im Folgenden: Amtshilferichtlinie).
 (2) Dieses Bundesgesetz regelt weiters die Durchführung der Amtshilfe zwischen Österreich und anderen Staaten, die nicht Mitgliedstaaten sind, im Rahmen des globalen Standards für den automatischen Informationsaustausch über Finanzkonten in Steuersachen.
+
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR40273334","since":"2026-01-01","amended_by":"BGBl. I Nr. 96/2025"} -->
+
+**An- und Abmeldungspflicht**
+§ 1a. Jedes meldende Finanzinstitut hat sich unaufgefordert beim zuständigen Finanzamt elektronisch anzumelden. Handelt es sich um ein zum 31. Dezember 2025 bereits meldepflichtiges Finanzinstitut, hat die Anmeldung bis zum 31.März 2026 zu erfolgen, in allen anderen Fällen innerhalb eines Monats ab Beginn der Tätigkeit. Nach Wegfall der Konzession oder nach rechtskräftigem Abschluss der vollständigen Liquidation hat sich ein meldendes Finanzinstitut innerhalb eines Monats beim zuständigen Finanzamt elektronisch abzumelden. Der Bundesminister für Finanzen wird ermächtigt, den Inhalt und das Verfahren mit Verordnung festzulegen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40174149","since":"2016-01-01"} -->
@@ -28,7 +34,7 @@ language_status: "official"
 § 2. Die Bestimmungen dieses Bundesgesetzes betreffend die Identifikation von meldepflichtigen Konten und die Meldung der entsprechenden Finanzinformationen sind ungeachtet anderer gesetzlicher Bestimmungen anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40218768","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 3","id":"NOR40273330","since":"2026-01-01","amended_by":"BGBl. I Nr. 96/2025"} -->
 
 **Allgemeine Meldepflichten**
 § 3. (1) Vorbehaltlich des § 6 meldet jedes meldende Finanzinstitut für jedes meldepflichtige Konto dieses meldenden Finanzinstitutes dem zuständigen Finanzamt die folgenden Informationen:
@@ -36,8 +42,9 @@ language_status: "official"
   - a) Name,
   - b) Adresse,
   - c) Ansässigkeitsstaat(en),
-  - d) ausländische Steueridentifikationsnummer(n), sowie
-  - e) Geburtsdatum und Geburtsort (bei natürlichen Personen),
+  - d) ausländische Steueridentifikationsnummer(n),
+  - e) Geburtsdatum und Geburtsort (bei natürlichen Personen), sowie
+  - f) die Information, ob der Kontoinhaber eine gültige Selbstauskunft vorgelegt hat,
 - 2. von jedem Rechtsträger, der Kontoinhaber ist und für den nach Anwendung der Verfahren zur Erfüllung der Sorgfaltspflichten nach den §§ 33 bis 53 eine oder mehrere beherrschende Person(en) ermittelt wurden, die meldepflichtige Personen sind
   - a) Name,
   - b) Adresse,
@@ -46,48 +53,69 @@ language_status: "official"
   - e) sowie von jeder meldepflichtigen Person
     - aa) Name,
     - bb) Adresse,
-    - cc) Ansässigkeitsstaat(en)
-    - dd) ausländische Steueridentifikationsnummer(n), sowie
-    - ee) Geburtsdatum und Geburtsort.
+    - cc) Ansässigkeitsstaat(en),
+    - dd) ausländische Steueridentifikationsnummer(n),
+    - ee) Geburtsdatum und Geburtsort,
+    - ff) die Funktion(en), aufgrund derer jede derartige meldepflichtige Person eine beherrschende Person des Rechtsträgers ist, sowie
+    - gg) ob für jede meldepflichtige Person eine gültige Selbstauskunft vorgelegt wurde.
+- 3. ob es sich bei dem Konto um ein gemeinschaftliches Konto handelt, einschließlich der Anzahl der gemeinsamen Kontoinhaber.
 (1a) Das zuständige Finanzamt ist das Finanzamt für Großbetriebe.
 (2) Weiters sind die folgenden Informationen zu melden:
-- 1. die Kontonummer oder deren funktionale Entsprechung, wenn keine Kontonummer vorhanden ist;
+- 1. die Kontonummer oder deren funktionale Entsprechung, wenn keine Kontonummer vorhanden ist, die Art des Kontos und ob es sich bei dem Konto um ein bestehendes Konto oder ein Neukonto handelt;
 - 2. der Name und die österreichische Steueridentifikationsnummer des meldenden Finanzinstituts;
 - 3. der Kontosaldo oder wert (einschließlich des Barwerts oder Rückkaufwerts bei rückkaufsfähigen Versicherungs- oder Rentenversicherungsverträgen) zum Ende des betreffenden Kalenderjahrs oder, wenn das Konto im Laufe des Jahres beziehungsweise Zeitraums aufgelöst wurde, die Auflösung des Kontos.
 (3) Zusätzlich zu den in den Abs. 1 und 2 angeführten Informationen sind bei Verwahrkonten zu melden:
 - 1. der Gesamtbruttobetrag der Zinsen, der Gesamtbruttobetrag der Dividenden und der Gesamtbruttobetrag anderer Einkünfte, die mittels der auf dem Konto vorhandenen Vermögenswerte erzielt und jeweils auf das Konto (oder in Bezug auf das Konto) im Laufe des Kalenderjahrs eingezahlt oder dem Konto gutgeschrieben wurden, sowie
 - 2. die Gesamtbruttoerlöse aus der Veräußerung oder dem Rückkauf von Finanzvermögen, die während des Kalenderjahrs auf das Konto eingezahlt oder dem Konto gutgeschrieben wurden und für die das meldende Finanzinstitut als Verwahrstelle, Makler, Bevollmächtigter oder anderweitig als Vertreter für den Kontoinhaber tätig war.
-(4) Zusätzlich zu den in den Abs. 1 und 2 angeführten Informationen ist bei Einlagenkonten der Gesamtbruttobetrag der Zinsen, die während des Kalenderjahrs auf das Konto eingezahlt oder dem Konto gutgeschrieben wurden, zu melden.
+(4) Zusätzlich zu den in den Abs. 1 und 2 angeführten Informationen ist zu melden:
+- 1. bei Einlagenkonten der Gesamtbruttobetrag der Zinsen, die während des Kalenderjahrs auf das Konto eingezahlt oder dem Konto gutgeschrieben wurden,
+- 2. bei Eigenkapitalbeteiligungen an einem Investmentunternehmen, bei dem es sich um ein Rechtsgebilde handelt, die Funktion(en), aufgrund derer die meldepflichtige Person ein Anteilseigner ist.
 (5) Zusätzlich zu den in den Abs. 1 und 2 angeführten Informationen ist bei allen anderen Konten, die nicht unter Abs. 3 oder 4 fallen, der Gesamtbruttobetrag, der in Bezug auf das Konto während des Kalenderjahrs an den Kontoinhaber gezahlt oder ihm gutgeschrieben wurde und für den das meldende Finanzinstitut Schuldner oder Verpflichteter ist, einschließlich der Gesamthöhe aller Einlösungsbeträge, die während des Kalenderjahrs an den Kontoinhaber geleistet wurden, zu melden.
 (6) In den gemeldeten Informationen muss die Währung genannt werden, auf die die Beträge lauten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40218469","since":"2020-01-01","amended_by":"BGBl. I Nr. 91/2019"} -->
+<!-- {"label":"§ 4","id":"NOR40273331","since":"2026-01-01","amended_by":"BGBl. I Nr. 96/2025"} -->
 
 **Zeitpunkt, Form und Übermittlung der Meldung**
-§ 4. (1) Meldende Finanzinstitute haben die Meldung jeweils bis Ende des Monates Juli eines Kalenderjahres für den davor liegenden Meldezeitraum zu übermitteln. Die Übermittlung hat elektronisch zu erfolgen. Der Bundesminister für Finanzen wird ermächtigt, den Inhalt und das Verfahren der elektronischen Übermittlung mit Verordnung festzulegen. Die Meldung gilt als Abgabenerklärung.
+§ 4. (1) Meldende Finanzinstitute haben die Meldung jeweils bis Ende des Monates Juli eines Kalenderjahres für den davor liegenden Meldezeitraum zu übermitteln. Meldende Finanzinstitute haben eine Meldung jedenfalls auch dann zu übermitteln, wenn sie im jeweiligen Meldezeitraum keine meldepflichtigen Konten unterhalten (Nullmeldung). Die Übermittlung hat elektronisch zu erfolgen. Der Bundesminister für Finanzen wird ermächtigt, den Inhalt und das Verfahren der elektronischen Übermittlung mit Verordnung festzulegen. Die Meldung gilt als Abgabenerklärung.
 (2) § 112 Abs. 2 ist sinngemäß anzuwenden.
 (3) Die meldenden Finanzinstitute melden dem zuständigen Finanzamt nur Informationen betreffend jene Staaten und Jurisdiktionen, die
 - 1. teilnehmende Staaten gemäß § 91 Z 1 und Z 3 sind, oder
 - 2. teilnehmende Staaten gemäß § 91 Z 2 sind, welche entweder die in § 7 der mehrseitigen Vereinbarung vom 29. Oktober 2014, BGBl. III Nr. 182/2017, über den automatischen Austausch von Informationen über Finanzkonten (OECD-MCAA) geforderten Voraussetzungen erfüllen oder ein anderes bilaterales Übereinkommen abgeschlossen haben. Eine Liste dieser Staaten und Jurisdiktionen findet sich in der Verordnung des Bundesministers für Finanzen zu § 91 Z 2 GMSG über die Liste der teilnehmenden Staaten in der jeweils gültigen Fassung.
 
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR40273335","since":"2026-01-01","amended_by":"BGBl. I Nr. 96/2025"} -->
+
+**Berichtigung der Meldung**
+§ 4a. Meldende Finanzinstitute haben dem zuständigen Finanzamt eine berichtigte Erklärung elektronisch zu übermitteln, wenn sie vom zuständigen Finanzamt dazu aufgefordert werden.
+
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40218470","since":"2020-01-01","amended_by":"BGBl. I Nr. 91/2019"} -->
+<!-- {"label":"§ 5","id":"NOR40273332","since":"2026-01-01","amended_by":"BGBl. I Nr. 96/2025"} -->
 
 **Identifikation von meldepflichtigen Konten und Information der zu meldenden Personen**
 § 5. (1) Zur Durchführung dieses Bundesgesetzes ist jedes meldende Finanzinstitut verpflichtet, die in § 3 bzw. § 12 genannten Informationen für alle Kontoinhaber und sonstigen Kunden hinsichtlich aller bestehenden Konten und aller Neukonten zu ermitteln, zu erfassen, zu speichern und zu verarbeiten, unabhängig davon, ob es sich bei dem Kontoinhaber oder dem sonstigen Kunden um eine meldepflichtige Person im Sinne dieses Gesetzes handelt.
 (2) Jedes meldende Finanzinstitut teilt vor der erstmaligen Übermittlung der Informationen an das zuständige Finanzamt jeder betroffenen Person in allgemeiner Form mit oder macht dieser zugänglich, dass die gemäß diesem Gesetz ermittelten Informationen, soweit aufgrund dieses Bundesgesetzes erforderlich, an das Finanzamt übermittelt werden.
+(2a) Jedes meldende Finanzinstitut stellt jeder betroffenen natürlichen Person alle Informationen, auf die sie seitens des für die Datenverarbeitung Verantwortlichen Anspruch hat, so rechtzeitig zur Verfügung, dass sie ihre Datenschutzrechte wahrnehmen kann, und in jedem Fall, bevor die Information gemeldet wird.
 (3) Jedes meldepflichtige Finanzinstitut hat die gemäß diesem Bundesgesetz übermittelten Informationen 5 Jahre nach Ablauf des Meldezeitraumes, auf den sich diese Informationen beziehen, zu löschen.
 
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR40273336","since":"2026-01-01","amended_by":"BGBl. I Nr. 96/2025"} -->
+
+**Pflichten der Kontoinhaber und der sonstigen Kunden**
+§ 5a. (1) Kontoinhaber und sonstige Kunden haben meldenden Finanzinstituten alle für Zwecke der Erfüllung der Melde- und Sorgfaltspflichten im Sinne dieses Bundesgesetzes erforderlichen Unterlagen und Informationen nach Aufforderung des Finanzinstitutes richtig und vollständig zur Verfügung zu stellen.
+(2) Wurde einem meldenden Finanzinstitut bereits eine Selbstauskunft erteilt, so ist diesem im Fall einer Änderung der Gegebenheiten eine berichtigte Selbstauskunft bis zum letzten Tag eines Kalenderjahres oder bis 90 Kalendertage nach dem Eintritt dieser Änderung der Gegebenheiten, je nachdem welches Datum später ist, zu übermitteln.
+
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40218471","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
+<!-- {"label":"§ 6","id":"NOR40273333","since":"2026-01-01","amended_by":"BGBl. I Nr. 96/2025"} -->
 
 **Entfall von Meldepflichten**
-§ 6. (1) Ungeachtet des § 3 Abs. 1 müssen die Steueridentifikationsnummer(n) oder das Geburtsdatum in Bezug auf meldepflichtige Konten, die bestehende Konten sind, nicht gemeldet werden, wenn diese Steueridentifikationsnummer(n) beziehungsweise dieses Geburtsdatum nicht in den Unterlagen des meldenden Finanzinstituts enthalten sind und nicht nach innerstaatlichem Recht oder anderen Rechtsinstrumenten der Union von diesem meldenden Finanzinstitut zu erfassen sind. Ein meldendes Finanzinstitut ist jedoch verpflichtet, angemessene Anstrengungen zu unternehmen, um bei bestehenden Konten die Steueridentifikationsnummer(n) und das Geburtsdatum bis zum Ende des zweiten Kalenderjahrs, das dem Jahr folgt, in dem bestehende Konten als meldepflichtige Konten identifiziert wurden, zu beschaffen.
+§ 6. (1) Ungeachtet des § 3 Abs. 1 müssen die Steueridentifikationsnummer(n) oder das Geburtsdatum in Bezug auf meldepflichtige Konten, die bestehende Konten sind, nicht gemeldet werden, wenn diese Steueridentifikationsnummer(n) beziehungsweise dieses Geburtsdatum nicht in den Unterlagen des meldenden Finanzinstituts enthalten sind und nicht nach innerstaatlichem Recht oder anderen Rechtsinstrumenten der Union von diesem meldenden Finanzinstitut zu erfassen sind. Ein meldendes Finanzinstitut ist jedoch verpflichtet, angemessene Anstrengungen zu unternehmen, um bei bestehenden Konten die Steueridentifikationsnummer(n) und das Geburtsdatum bis zum Ende des zweiten Kalenderjahrs, das dem Jahr folgt, in dem bestehende Konten als meldepflichtige Konten identifiziert wurden, zu beschaffen, und wann immer es dazu verpflichtet ist, die Informationen über das bereits bestehende Konto gemäß den innerstaatlichen Verfahren zur Bekämpfung der Geldwäsche (AML/KYC) zu aktualisieren.
 (2) Ungeachtet des § 3 Abs. 1 ist die Steueridentifikationsnummer nicht zu melden, wenn vom betreffenden Ansässigkeitsstaat keine Steueridentifikationsnummer ausgegeben wird.
 (3) Ungeachtet des § 3 Abs. 1 ist der Geburtsort nicht zu melden, es sei denn,
 - 1. das meldende Finanzinstitut hat oder hatte ihn nach innerstaatlichem Recht zu beschaffen und zu melden oder das meldende Finanzinstitut hat oder hatte ihn nach einem geltenden oder am 5. Jänner 2015 geltenden Rechtsinstrument der Union zu beschaffen und zu melden und
 - 2. er ist in den elektronisch durchsuchbaren Daten des meldenden Finanzinstituts verfügbar.
+(4) Ungeachtet des § 3 Abs. 1 Z 2 lit. ff und des § 3 Abs. 4 Z 2 müssen für jedes meldepflichtige Konto, das von einem meldenden Finanzinstitut zum 31. Dezember 2025 geführt wird, in Bezug auf Meldezeiträume, die spätestens am 31. Dezember 2027 enden, nur dann Angaben über die Funktion(en), aufgrund derer jede meldepflichtige Person eine beherrschende Person oder ein Anteilseigner des Rechtsträgers ist, gemeldet werden, wenn diese Informationen in den elektronisch durchsuchbaren Daten des meldenden Finanzinstituts verfügbar sind.
+(5) Ungeachtet des § 3 Abs. 3 Z 2 und sofern das meldende Finanzinstitut in Bezug auf eine eindeutig identifizierte Gruppe von Konten nicht anders entscheidet, müssen die Bruttoerlöse aus der Veräußerung oder Einlösung eines Finanzvermögens nicht nach diesem Gesetz gemeldet werden, soweit diese Bruttoerlöse aus der Veräußerung oder Einlösung dieses Finanzvermögens vom meldenden Finanzinstitut nach dem Krypto-Meldepflichtgesetz – Krypto-MPfG, BGBl. I Nr. 96/2025, gemeldet werden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40174154","since":"2016-01-01"} -->
@@ -391,12 +419,12 @@ language_status: "official"
 (2) Enthält die Selbstauskunft Hinweise darauf, dass der Kontoinhaber in einem teilnehmenden Staat ansässig ist, so muss das meldende Finanzinstitut das Konto als meldepflichtiges Konto betrachten, es sei denn, das meldende Finanzinstitut stellt anhand der in seinem Besitz befindlichen oder öffentlich verfügbaren Informationen in vertretbarer Weise fest, dass es sich bei dem Kontoinhaber nicht um eine meldepflichtige Person im Sinne dieses Gesetzes handelt.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40174193","since":"2016-01-01"} -->
+<!-- {"label":"§ 46","id":"NOR40273345","since":"2026-01-01","amended_by":"BGBl. I Nr. 96/2025"} -->
 
 **Feststellung, ob der Rechtsträger ein bestimmter passiver NFE ist**
 § 46. Bei einem Kontoinhaber eines Neukontos von Rechtsträgern (einschließlich eines Rechtsträgers, der eine meldepflichtige Person ist), muss das meldende Finanzinstitut feststellen, ob der Kontoinhaber ein passiver NFE mit einer oder mehreren beherrschenden Person(en) ist, bei denen es sich um meldepflichtige Personen handelt. Handelt es sich bei einer beherrschenden Person eines passiven NFE um eine meldepflichtige Person, so ist das Konto als meldepflichtiges Konto zu betrachten. Bei diesen Feststellungen soll das meldende Finanzinstitut die Z 1 bis 3 in der jeweils geeignetsten Reihenfolge befolgen.
 - 1. Feststellung, ob der Kontoinhaber ein passiver NFE ist: Zur Feststellung, ob der Kontoinhaber ein passiver NFE ist, muss sich das meldende Finanzinstitut auf eine Selbstauskunft des Kontoinhabers zum Nachweis seines Status verlassen, es sei denn, das meldende Finanzinstitut kann anhand von in seinem Besitz befindlichen oder öffentlich verfügbaren Informationen in vertretbarer Weise feststellen, dass der Kontoinhaber ein aktiver NFE ist oder ein anderes Finanzinstitut als ein Investmentunternehmen gemäß § 59 Abs. 1 Z 2, bei dem es sich nicht um ein Finanzinstitut eines teilnehmenden Staates handelt.
-- 2. Feststellung der beherrschenden Personen eines Kontoinhabers: Zur Feststellung der beherrschenden Personen eines Kontoinhabers kann sich ein meldendes Finanzinstitut auf die aufgrund von Verfahren zur Bekämpfung der Geldwäsche (AML/KYC) erhobenen und verwahrten Informationen verlassen.
+- 2. Feststellung der beherrschenden Personen eines Kontoinhabers: Zur Feststellung der beherrschenden Personen eines Kontoinhabers kann sich ein meldendes Finanzinstitut auf die aufgrund von Verfahren zur Bekämpfung der Geldwäsche (AML/KYC) erhobenen und verwahrten Informationen verlassen, solange diese im Einklang mit den der Richtlinie (EU) 2015/849 stehen. Ist das meldende Finanzinstitut rechtlich nicht verpflichtet, die Verfahren zur Bekämpfung der Geldwäsche (AML/KYC) im Einklang mit der Richtlinie (EU) 2015/849 anzuwenden, wendet es zur Feststellung der beherrschenden Personen im Wesentlichen ähnliche Verfahren an.
 - 3. Feststellung, ob eine beherrschende Person eines passiven NFE eine meldepflichtige Person ist: Zur Feststellung, ob eine beherrschende Person eines passiven NFE eine meldepflichtige Person ist, kann sich ein meldendes Finanzinstitut nur auf eine Selbstauskunft des Kontoinhabers oder dieser beherrschenden Person verlassen.
 
 ## § 47
@@ -498,38 +526,41 @@ Ist ein Finanzinstitut (mit Ausnahme von Trusts) in zwei oder mehr teilnehmenden
 je nachdem, welcher Zeitraum kürzer ist.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40174205","since":"2016-01-01"} -->
+<!-- {"label":"§ 58","id":"NOR40273346","since":"2026-01-01","amended_by":"BGBl. I Nr. 96/2025"} -->
 
 **Einlageninstitut**
-§ 58. Der Ausdruck „Einlageninstitut“ bedeutet einen Rechtsträger, der im Rahmen gewöhnlicher Bankgeschäfte oder einer ähnlichen Geschäftstätigkeit Einlagen entgegennimmt.
+§ 58. Der Ausdruck „Einlageninstitut“ bedeutet einen Rechtsträger, der
+- 1. im Rahmen gewöhnlicher Bankgeschäfte oder einer ähnlichen Geschäftstätigkeit Einlagen entgegennimmt oder
+- 2. EGeld oder digitale Zentralbankwährungen zugunsten seiner Kunden hält.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40218476","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
+<!-- {"label":"§ 59","id":"NOR40273347","since":"2026-01-01","amended_by":"BGBl. I Nr. 96/2025"} -->
 
 **Investmentunternehmen**
 § 59. (1) Der Ausdruck „Investmentunternehmen“ bedeutet einen Rechtsträger,
 - 1. der gewerblich vorwiegend eine oder mehrere der folgenden Tätigkeiten für einen Kunden ausübt:
   - a) Handel mit Geldmarktinstrumenten (zum Beispiel Schecks, Wechsel, Einlagenzertifikate, Derivate), Devisen, Wechselkurs-, Zins- und Indexinstrumenten, übertragbaren Wertpapieren oder Warentermingeschäfte,
   - b) individuelle und kollektive Vermögensverwaltung oder
-  - c) sonstige Arten der Anlage oder Verwaltung von Finanzvermögen oder Kapital im Auftrag Dritter
+  - c) sonstige Arten der Anlage oder Verwaltung von Finanzvermögen, Kapital oder meldepflichtigen Kryptowerten im Auftrag Dritter
 oder
-- 2. dessen Bruttoeinkünfte vorwiegend der Anlage oder Wiederanlage von Finanzvermögen oder dem Handel damit zuzurechnen sind, wenn der Rechtsträger von einem anderen Rechtsträger verwaltet wird, bei dem es sich um ein Einlageninstitut, ein Verwahrinstitut, eine spezifizierte Versicherungsgesellschaft oder ein Investmentunternehmen im Sinne der Z 1 handelt. Ein Rechtsträger wird von einem anderen Rechtsträger verwaltet, wenn letzterer selbst oder über einen Dienstleister für den verwalteten Rechtsträger die in Abs. 1 lit a bis c angeführten Tätigkeiten durchführt und dabei über das vollständige Ermessen verfügt, das Finanzvermögen des anderen Rechtsträgers zu verwalten.
-(2) Ein Rechtsträger übt gewerblich vorwiegend eine oder mehrere Tätigkeiten im Sinne des Abs. 1 Z 1 aus beziehungsweise die Bruttoeinkünfte eines Rechtsträgers sind vorwiegend der Anlage oder Wiederanlage von Finanzvermögen oder dem Handel damit im Sinne von Abs. 1 Z 2 zuzurechnen, wenn die den entsprechenden Tätigkeiten zuzurechnenden Bruttoeinkünfte des Rechtsträgers mindestens 50 % der Bruttoeinkünfte des Rechtsträgers entsprechen, und zwar entweder
+- 2. dessen Bruttoeinkünfte vorwiegend der Anlage oder Wiederanlage von Finanzvermögen oder meldepflichtigen Kryptowerten oder dem Handel damit zuzurechnen sind, wenn der Rechtsträger von einem anderen Rechtsträger verwaltet wird, bei dem es sich um ein Einlageninstitut, ein Verwahrinstitut, eine spezifizierte Versicherungsgesellschaft oder ein Investmentunternehmen im Sinne der Z 1 handelt. Ein Rechtsträger wird von einem anderen Rechtsträger verwaltet, wenn letzterer selbst oder über einen Dienstleister für den verwalteten Rechtsträger die in Abs. 1 lit a bis c angeführten Tätigkeiten durchführt und dabei über das vollständige Ermessen verfügt, das Finanzvermögen des anderen Rechtsträgers zu verwalten.
+(2) Ein Rechtsträger übt gewerblich vorwiegend eine oder mehrere Tätigkeiten im Sinne des Abs. 1 Z 1 aus beziehungsweise die Bruttoeinkünfte eines Rechtsträgers sind vorwiegend der Anlage oder Wiederanlage von Finanzvermögen oder meldepflichtigen Kryptowerten oder dem Handel damit im Sinne von Abs. 1 Z 2 zuzurechnen, wenn die den entsprechenden Tätigkeiten zuzurechnenden Bruttoeinkünfte des Rechtsträgers mindestens 50 % der Bruttoeinkünfte des Rechtsträgers entsprechen, und zwar entweder
 - 1. während des dreijährigen Zeitraums, der am 31. Dezember des Jahres vor dem Bestimmungsjahr endet, oder
 - 2. während des Zeitraums des Bestehens des Rechtsträgers,
 je nachdem, welcher Zeitraum kürzer ist.
+(2a) Im Sinne des Abs. 1 Z 1 lit. c schließt der Ausdruck „sonstige Arten der Anlage oder Verwaltung von Finanzvermögen, Kapital oder meldepflichtigen Kryptowerten im Auftrag Dritter“ nicht die Erbringung von Dienstleistungen ein, die Tauschgeschäfte für oder im Namen von Kunden bewirken.
 (3) Der Ausdruck „Investmentunternehmen“ umfasst nicht einen Rechtsträger, bei dem es sich aufgrund der Erfüllung der Kriterien in § 95 Z 4 bis 7 um einen aktiven NFE handelt.
-(4) Abs. 1 bis 3 sind auf eine Weise auszulegen, die mit dem ähnlichen Wortlaut der Definition von „Finanzinstitut“ in den Empfehlungen der Arbeitsgruppe Finanzielle Maßnahmen gegen Geldwäsche („Financial Action Task Force on Money Laundering“ – FATF) vereinbar ist.
+(4) Abs. 1 bis 3 sind auf eine Weise auszulegen, die mit dem ähnlichen Wortlaut der Definition von „Finanzinstitut“ in den FATFEmpfehlungen vereinbar ist.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40174207","since":"2016-01-01"} -->
+<!-- {"label":"§ 60","id":"NOR40273348","since":"2026-01-01","amended_by":"BGBl. I Nr. 96/2025"} -->
 
 **Finanzvermögen**
 § 60. (1) Der Ausdruck „Finanzvermögen“ umfasst
 - 1. Wertpapiere, wie zum Beispiel Anteile am Aktienkapital einer Kapitalgesellschaft, Beteiligungen oder wirtschaftliches Eigentum an den Beteiligungen an einer in Streubesitz befindlichen oder börsennotierten Personalgesellschaft oder einem Trust sowie Obligationen, Anleihen, Schuldverschreibungen oder sonstige Schuldurkunden,
 - 2. Beteiligungen an Personengesellschaften, Warengeschäften, Swaps (wie zum Beispiel Zinsswaps, Währungsswaps, Basisswaps, Zinscaps, Zinsfloors, Warenswaps, Aktienswaps, Aktienindexswaps und ähnliche Vereinbarungen),
 - 3. Versicherungs- oder Rentenversicherungsverträge oder
-- 4. Beteiligungen (darunter börsengehandelte und nicht börsengehandelte Termingeschäfte und Optionen) an Wertpapieren, Beteiligungen an Personengesellschaften, Warengeschäften, Swaps oder Versicherungs- oder Rentenversicherungsverträgen.
+- 4. Beteiligungen (darunter börsengehandelte und nicht börsengehandelte Termingeschäfte und Optionen) an Wertpapieren, meldepflichtigen Kryptowerten, Beteiligungen an Personengesellschaften, Warengeschäften, Swaps oder Versicherungs- oder Rentenversicherungsverträgen.
 (2) Der Ausdruck „Finanzvermögen“ umfasst keine nicht fremdfinanzierten unmittelbaren Immobilienbeteiligungen.
 
 ## § 61
@@ -537,6 +568,50 @@ je nachdem, welcher Zeitraum kürzer ist.
 
 **Spezifizierte Versicherungsgesellschaft**
 § 61. Der Ausdruck „spezifizierte Versicherungsgesellschaft“ bedeutet einen Rechtsträger, bei dem es sich um eine Versicherungsgesellschaft (oder die Holdinggesellschaft einer Versicherungsgesellschaft) handelt, die einen rückkaufsfähigen Versicherungsvertrag oder einen Rentenversicherungsvertrag abschließt oder zur Leistung von Zahlungen in Bezug auf einen solchen Vertrag verpflichtet ist.
+
+## § 61a
+<!-- {"label":"§ 61a","id":"NOR40273350","since":"2026-01-01","amended_by":"BGBl. I Nr. 96/2025"} -->
+
+**Elektronisches Geld oder EGeld**
+§ 61a. (1) Der Ausdruck „Elektronisches Geld“ oder „EGeld“ bedeutet jedes Produkt, das
+- 1. eine digitale Darstellung einer einzigen FiatWährung ist,
+- 2. gegen Zahlung eines Geldbetrags ausgestellt wird, um damit Zahlungsvorgänge durchzuführen,
+- 3. eine Forderung gegenüber dem Emittenten darstellt, die auf dieselbe FiatWährung lautet,
+- 4. von einer anderen natürlichen oder juristischen Person als dem Emittenten als Zahlungsmittel angenommen wird und
+- 5. kraft der für den Emittenten geltenden regulatorischen Anforderungen auf Antrag des Inhabers des Produkts für dieselbe FiatWährung jederzeit und zum Nennwert einlösbar ist.
+(2) Der Ausdruck ‚Elektronisches Geld‘ oder ‚EGeld‘ umfasst keine Produkte, die ausschließlich zum Zweck der Erleichterung der Übertragung von Geldmitteln von einem Kunden an eine andere Person gemäß den Anweisungen des Kunden geschaffen wurden. Ein Produkt wird nicht ausschließlich zum Zweck der Erleichterung der Übertragung von Geldmitteln geschaffen, wenn die mit diesem Produkt verbundenen Geldmittel im Rahmen der normalen Geschäftstätigkeit des übertragenden Rechtsträgers entweder länger als 60 Tage nach Erhalt von Anweisungen zur Erleichterung der Übertragung gehalten werden oder die mit diesem Produkt verbundenen Geldmittel bei fehlenden Anweisungen länger als 60 Tage nach Erhalt dieser Geldmittel gehalten werden.
+
+## § 61b
+<!-- {"label":"§ 61b","id":"NOR40273351","since":"2026-01-01","amended_by":"BGBl. I Nr. 96/2025"} -->
+
+**FiatWährung**
+§ 61b. Der Ausdruck „FiatWährung“ bedeutet die offizielle Währung Österreichs oder eines Staates, die von einem Staat oder der von einem Staat bestimmten Zentralbank oder Währungsbehörde ausgegeben wird, und zwar in Form von physischen Banknoten oder Münzen oder Geld in verschiedenen digitalen Formen, einschließlich Bankreserven und digitalen Zentralbankwährungen. Der Ausdruck umfasst auch Geschäftsbankgeld und elektronische Geld-Produkte (elektronisches Geld).
+
+## § 61c
+<!-- {"label":"§ 61c","id":"NOR40273352","since":"2026-01-01","amended_by":"BGBl. I Nr. 96/2025"} -->
+
+**Digitale Zentralbankwährung**
+§ 61c. Der Ausdruck „digitale Zentralbankwährung“ bedeutet jede digitale FiatWährung, die von einer Zentralbank oder einer anderen Währungsbehörde ausgegeben wird.
+
+## § 61d
+<!-- {"label":"§ 61d","id":"NOR40273353","since":"2026-01-01","amended_by":"BGBl. I Nr. 96/2025"} -->
+
+**Kryptowert**
+§ 61d. Der Ausdruck „Kryptowert“ bedeutet eine digitale Darstellung eines Werts oder eines Rechts, der bzw. das unter Verwendung der Distributed-Ledger-Technologie oder einer ähnlichen Technologie elektronisch übertragen und gespeichert werden kann.
+
+## § 61e
+<!-- {"label":"§ 61e","id":"NOR40273354","since":"2026-01-01","amended_by":"BGBl. I Nr. 96/2025"} -->
+
+**Meldepflichtiger Kryptowert**
+§ 61e. Der Ausdruck „meldepflichtiger Kryptowert“ bedeutet jegliche Kryptowerte außer digitaler Zentralbankwährungen, elektronischem Geld oder jegliche Kryptowerte, für die der meldende Anbieter von Krypto-Dienstleistungen hinreichend festgestellt hat, dass sie nicht für Zahlungs- oder Investitionszwecke verwendet werden können.
+
+## § 61f
+<!-- {"label":"§ 61f","id":"NOR40273355","since":"2026-01-01","amended_by":"BGBl. I Nr. 96/2025"} -->
+
+**Tauschgeschäft**
+§ 61f. Der Ausdruck „Tauschgeschäft“ bedeutet jeglichen
+- 1. Tausch zwischen meldepflichtigen Kryptowerten und Fiat-Währungen, und
+- 2. Tausch zwischen einer oder mehreren Formen von meldepflichtigen Kryptowerten.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40273349","since":"2025-12-24","amended_by":"BGBl. I Nr. 96/2025"} -->
@@ -644,10 +719,13 @@ je nachdem, welcher Zeitraum kürzer ist.
 (2) Der Ausdruck „Finanzkonto“ umfasst keine Konten, bei denen es sich um ausgenommene Konten im Sinne von § 87 handelt.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40174219","since":"2016-01-01"} -->
+<!-- {"label":"§ 72","id":"NOR40273357","since":"2026-01-01","amended_by":"BGBl. I Nr. 96/2025"} -->
 
 **Einlagenkonto**
-§ 72. Der Ausdruck „Einlagenkonto“ umfasst Geschäfts-, Giro-, Spar- und Terminkonten sowie Konten, die durch Einlagenzertifikate, Sparbriefe, Investmentzertifikate, Schuldtitel oder vergleichbare Instrumente verbrieft sind, die von einem Finanzinstitut im Rahmen gewöhnlicher Bankgeschäfte oder einer ähnlichen Geschäftstätigkeit geführt werden. Ein Einlagenkonto umfasst auch Beträge, die von einer Versicherungsgesellschaft aufgrund eines garantierten Kapitalanlagevertrags oder einer ähnlichen Vereinbarung zur Zahlung oder Gutschrift von Zinsen auf diese Beträge gehalten werden.
+§ 72. Der Ausdruck „Einlagenkonto“ umfasst Geschäfts-, Giro-, Spar- und Terminkonten sowie Konten, die durch Einlagenzertifikate, Sparbriefe, Investmentzertifikate, Schuldtitel oder vergleichbare Instrumente verbrieft sind, die von einem Einlageninstitut geführt werden. Ein Einlagenkonto umfasst auch:
+- 1. Beträge, die von einer Versicherungsgesellschaft aufgrund eines garantierten Kapitalanlagevertrags oder einer ähnlichen Vereinbarung zur Zahlung oder Gutschrift von Zinsen auf diese Beträge gehalten werden,
+- 2. ein Konto oder ein fiktives Konto, das sämtliches EGeld repräsentiert, das zugunsten eines Kunden gehalten wird, und
+- 3. ein Konto, auf dem eine oder mehrere digitale Zentralbankwährungen zugunsten eines Kunden gehalten werden.
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR40174220","since":"2016-01-01"} -->
@@ -694,11 +772,11 @@ je nachdem, welcher Zeitraum kürzer ist.
 - 5. in Form einer Rückerstattung einer Prämienvorauszahlung oder eines Prämiendepots für einen Versicherungsvertrag mit mindestens jährlich fälliger Prämienzahlung, sofern die Höhe der Prämienvorauszahlung oder des Prämiendepots die nächste vertragsgemäß fällige Jahresprämie nicht übersteigt.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40174226","since":"2016-01-01"} -->
+<!-- {"label":"§ 79","id":"NOR40273358","since":"2026-01-01","amended_by":"BGBl. I Nr. 96/2025"} -->
 
 **Bestehendes Konto**
 § 79. Der Ausdruck „bestehendes Konto“ bedeutet
-- 1. ein Finanzkonto, das zum 30. September 2016 von einem meldenden Finanzinstitut geführt wird;
+- 1. ein Finanzkonto, das zum 30. September 2016 von einem meldenden Finanzinstitut geführt wird, oder, wenn das Konto ausschließlich kraft der Änderungen dieses Gesetzes als Finanzkonto behandelt wird, zum 31. Dezember 2025 geführt wird;
 - 2. jedes Finanzkonto eines Kontoinhabers, ungeachtet des Zeitpunkts der Eröffnung dieses Finanzkontos, wenn
   - a) der Kontoinhaber auch Inhaber eines Finanzkontos bei dem meldenden Finanzinstitut (oder einem verbundenen Rechtsträger in demselben teilnehmenden Staat wie das meldende Finanzinstitut) ist, das ein bestehendes Konto nach Z 1 ist;
   - b) das meldende Finanzinstitut (und gegebenenfalls der verbundene Rechtsträger in demselben teilnehmenden Staat wie das meldende Finanzinstitut) diese beiden Finanzkonten und alle weiteren Finanzkonten des Kontoinhabers, die als bestehende Konten nach dieser Ziffer behandelt werden, für die Zwecke der Erfüllung der in § 47 genannten Anforderungen in Bezug auf den Kenntnisstand und für die Zwecke der Ermittlung des Saldos oder Werts eines der Finanzkonten bei der Anwendung eines der kontospezifischen Schwellenwerte als ein einziges Finanzkonto behandelt;
@@ -748,7 +826,7 @@ je nachdem, welcher Zeitraum kürzer ist.
 § 86. Der Ausdruck „Neukonto von Rechtsträgern“ bedeutet ein Neukonto, dessen Inhaber ein Rechtsträger ist oder mehrere Rechtsträger sind.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40218478","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
+<!-- {"label":"§ 87","id":"NOR40273360","since":"2026-01-01","amended_by":"BGBl. I Nr. 96/2025"} -->
 
 **Ausgenommenes Konto**
 § 87. Der Ausdruck „ausgenommenes Konto“ bedeutet eines der folgenden Konten:
@@ -784,6 +862,13 @@ Ein Finanzkonto, das die in lit. d genannte Voraussetzung grundsätzlich erfüll
     - ee) Das Konto steht nicht in Verbindung mit einem Konto gemäß Z 6;
   - c) einer Verpflichtung eines Finanzinstituts, das ein durch Immobilien besichertes Darlehen verwaltet, zur Zurücklegung eines Teils einer Zahlung ausschließlich zur Ermöglichung der Entrichtung von Steuern oder Versicherungsbeiträgen im Zusammenhang mit den Immobilien zu einem späteren Zeitpunkt oder
   - d) einer Verpflichtung eines Finanzinstituts ausschließlich zur Ermöglichung der Entrichtung von Steuern zu einem späteren Zeitpunkt;
+  - e) einer Gründung oder Kapitalerhöhung einer Gesellschaft, sofern das Konto die folgenden Anforderungen erfüllt:
+    - aa) das Konto wird ausschließlich zur Einlage von Kapital verwendet, das gemäß den gesetzlichen Vorschriften für die Gründung oder Kapitalerhöhung einer Gesellschaft verwendet werden soll,
+    - bb) alle auf dem Konto gehaltenen Beträge werden gesperrt, bis das meldende Finanzinstitut eine unabhängige Bestätigung über die Gründung oder Kapitalerhöhung erhält,
+    - cc) das Konto wird nach der Gründung oder Kapitalerhöhung geschlossen oder in ein Konto auf den Namen der Gesellschaft umgewandelt,
+    - dd) Rückzahlungen, die sich aus einer gescheiterten Gründung oder Kapitalerhöhung ergeben, werden ohne Gebühren für Dienstleister und ähnliche Gebühren ausschließlich an die Personen geleistet, die die Beträge eingebracht haben, und
+    - ee) das Konto wurde vor nicht mehr als zwölf Monaten eingerichtet.
+- 5a. Ein Einlagenkonto, das sämtliches elektronisches Geld repräsentiert, das zugunsten eines Kunden gehalten wird, wenn der gleitende durchschnittliche 90Tage-Gesamtkontosaldo oder wert während eines beliebigen Zeitraums von 90 aufeinanderfolgenden Tagen an keinem Tag im Kalenderjahr 10 000 US Dollar übersteigt.
 - 6. ein Einlagenkonto, das folgende Voraussetzungen erfüllt:
   - a) Das Konto besteht ausschließlich, weil ein Kunde eine Zahlung leistet, die einen in Bezug auf eine Kreditkarte oder eine sonstige revolvierende Kreditfazilität fälligen Saldo übersteigt, und die Überzahlung nicht unverzüglich an den Kunden zurücküberwiesen wird.
   - b) Spätestens ab dem 1. Oktober 2016 setzt das Finanzinstitut Maßnahmen und Verfahren um, die entweder verhindern, dass ein Kunde eine Überzahlung in Höhe eines auf die Landeswährung jedes teilnehmenden Staats lautenden Betrags im Gegenwert von mehr als 50 000 US-Dollar leistet, oder sicherstellen, dass jede Überzahlung eines Kunden, die über diesem Betrag liegt, dem Kunden innerhalb von 60 Tagen zurückerstattet wird. In beiden Fällen ist § 106 anzuwenden. Überzahlungen von Kunden in diesem Sinne umfassen nicht Guthaben im Zusammenhang mit strittigen Abbuchungen, schließen jedoch Guthaben infolge der Rückgabe von Waren ein.
@@ -804,12 +889,12 @@ Anm. 1: Art. 8 Z 11 lit. a der Novelle BGBl. I Nr. 91/2019 lautet: „Z 7 zweite
 § 88. Der Ausdruck „meldepflichtiges Konto“ bedeutet ein von einem meldenden Finanzinstitut eines teilnehmenden Staates geführtes Finanzkonto, dessen Inhaber eine oder mehrere meldepflichtige Person(en) oder ein passiver NFE, der von einer oder mehreren meldepflichtigen Personen(en) beherrscht wird, ist oder sind, sofern es nach den in den §§ 7 bis 53 beschriebenen Verfahren zur Erfüllung der Sorgfaltspflichten als solches identifiziert wurde.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40174236","since":"2016-01-01"} -->
+<!-- {"label":"§ 89","id":"NOR40273361","since":"2026-01-01","amended_by":"BGBl. I Nr. 96/2025"} -->
 
 **Meldepflichtige Person**
 § 89. Der Ausdruck „meldepflichtige Person“ bedeutet eine Person eines teilnehmenden Staates, jedoch nicht
-- 1. eine Kapitalgesellschaft, deren Aktien regelmäßig an einer oder mehreren anerkannten Wertpapierbörsen gehandelt werden,
-- 2. eine Kapitalgesellschaft, die ein verbundener Rechtsträger einer Kapitalgesellschaft nach Z 1 ist,
+- 1. einen Rechtsträger, dessen Anteile regelmäßig an einer oder mehreren anerkannten Wertpapierbörsen gehandelt werden,
+- 2. einen Rechtsträger, der ein verbundener Rechtsträger eines Rechtsträgers nach Z 1 ist,
 - 3. einen staatlichen Rechtsträger,
 - 4. eine internationale Organisation,
 - 5. eine Zentralbank oder
@@ -959,24 +1044,19 @@ Für diesen Zweck umfasst Beherrschung unmittelbares oder mittelbares Eigentum a
 § 106. Für Zwecke dieses Bundesgesetzes sind für die Währungsumrechnung die von der Europäischen Zentralbank veröffentlichten Wechselkurse (Euro foreign exchange reference rates) zum maßgeblichen Stichtag heranzuziehen. Wird von der Europäischen Zentralbank für eine Währung kein Wechselkurs veröffentlicht, so ist der letzte, vor dem jeweils maßgeblichen Stichtag veröffentlichte Kassenwert heranzuziehen.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40174254","since":"2016-01-01"} -->
+<!-- {"label":"§ 107","id":"NOR40273363","since":"2026-01-01","amended_by":"BGBl. I Nr. 96/2025"} -->
 
 **9. Hauptstück**
 **Strafbestimmungen**
 **Verletzung der Meldepflicht**
-§ 107. (1) Wer vorsätzlich eine Meldeverpflichtung nach § 3 dadurch verletzt, dass
-- 1. eine Meldung nicht fristgerecht erstattet wird, oder
-- 2. meldepflichtige Personen nicht gemeldet werden, oder
-- 3. Angaben, die zur Identifikation einer Person, insbesondere Angaben zum Namen, zur Adresse oder zum Geburtsdatum, erforderlich sind nicht oder unrichtig gemeldet werden, oder
-- 4. Angaben zur Ansässigkeit oder zum zu meldenden Betrag nicht oder unrichtig gemeldet werden,
-macht sich eines Finanzvergehens schuldig und ist mit Geldstrafe bis zu 200 000 Euro zu bestrafen.
-(2) Wer die Tat nach Abs. 1 grob fahrlässig begeht, ist mit Geldstrafe bis zu 100 000 Euro zu bestrafen.
+§ 107. (1) Eines Finanzvergehens macht sich schuldig, wer vorsätzlich oder grob fahrlässig eine Meldepflicht nach den §§ 3, 4 oder 4a dadurch verletzt, dass eine Meldung nicht, nicht richtig, nicht vollständig oder nicht fristgerecht erstattet wird.
+(2) Das Finanzvergehen wird mit Geldstrafe geahndet, deren Höchstmaß bei vorsätzlicher Begehung 200 000 Euro, bei grob fahrlässiger Begehung 100 000 Euro beträgt.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR40264226","since":"2024-07-20","amended_by":"BGBl. I Nr. 107/2024"} -->
+<!-- {"label":"§ 108","id":"NOR40273364","since":"2026-01-01","amended_by":"BGBl. I Nr. 96/2025"} -->
 
 **Verletzung der Sorgfaltsverpflichtung**
-§ 108. (1) Wer, ohne den Tatbestand des § 107 zu verwirklichen, vorsätzlich die Aufbewahrungspflicht nach § 7a oder die Sorgfaltsverpflichtungen nach den Hauptstücken 3 bis 7 verletzt, macht sich eines Finanzvergehens schuldig und ist mit einer Geldstrafe bis zu 20 000 Euro zu bestrafen.
+§ 108. (1) Wer, ohne den Tatbestand des § 107 zu verwirklichen, vorsätzlich die An- und Abmeldungspflicht nach § 1a, die Aufbewahrungspflicht nach § 7a oder die Sorgfaltsverpflichtungen nach den Hauptstücken 3 bis 7 verletzt, macht sich eines Finanzvergehens schuldig und ist mit einer Geldstrafe bis zu 20 000 Euro zu bestrafen.
 (2) Wer die Tat nach Abs. 1 grob fahrlässig begeht, ist mit Geldstrafe bis zu 10 000 Euro zu bestrafen.
 
 ## § 108a
@@ -1013,7 +1093,7 @@ macht sich eines Finanzvergehens schuldig und ist mit Geldstrafe bis zu 200 000 
 § 111. Die Kontrolle der Einhaltung der Vorschriften der §§ 3 bis 53 obliegt dem zuständigen Finanzamt. Hierbei sind die für die Erhebung der Abgaben geltenden Bestimmungen, wie insbesondere die Bundesabgabenordnung – BAO, BGBl. Nr. 194/1961, sinngemäß anzuwenden. Die Meldungen (§ 3) gelten als Abgabenerklärungen.
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR40205322","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 112","id":"NOR40273366","since":"2026-01-01","amended_by":"BGBl. I Nr. 96/2025"} -->
 
 **10. Hauptstück**
 **Übermittlung und Weiterleitung der Informationen**
@@ -1028,8 +1108,15 @@ macht sich eines Finanzvergehens schuldig und ist mit Geldstrafe bis zu 200 000 
   - b) Gesamtbruttoerlöse aus der Veräußerung oder dem Rückkauf von Finanzvermögen, die während des Kalenderjahrs auf das Konto eingezahlt oder dem Konto gutgeschrieben wurden und für die das meldende Finanzinstitut als Verwahrstelle, Makler, Bevollmächtigter oder anderweitig als Vertreter für den Kontoinhaber tätig war,
 - 6. bei Einlagenkonten der Gesamtbruttobetrag der Zinsen, die während des Kalenderjahrs auf das Konto eingezahlt oder dem Konto gutgeschrieben wurden, und
 - 7. bei allen anderen Konten, die nicht unter Z 5 oder Z 6 aufgeführt sind, der Gesamtbruttobetrag, der in Bezug auf das Konto während des Kalenderjahrs an den Kontoinhaber gezahlt oder ihm gutgeschrieben wurde und für den das meldende Finanzinstitut Schuldner ist, einschließlich der Gesamthöhe aller Einlösungsbeträge, die während des Kalenderjahrs an den Kontoinhaber geleistet wurden.
+(1a) Ungeachtet des Abs. 1 übermittelt der Bundesminister für Finanzen jährlich innerhalb von neun Monaten nach Ablauf des Kalenderjahres, auf das sich die Informationen beziehen, nach einem automatisierten Verfahren der zuständigen Behörde jedes teilnehmenden Staats folgende zusätzlichen Informationen:
+- 1. die Information, ob der Kontoinhaber eine gültige Selbstauskunft vorgelegt hat (§ 3 Abs. 1 Z 1 lit. f),
+- 2. die Funktion(en), aufgrund derer jede meldepflichtige Personen eine beherrschende Person des Rechtsträgers ist (§ 3 Abs. 1 Z 2 lit. e sublit. ff), und ob für jede meldepflichtige Person eine gültige Selbstauskunft vorgelegt wurde (§ 3 Abs. 1 Z 2 lit. e sublit. gg),
+- 3. die Information, ob es sich bei dem Konto um ein gemeinschaftliches Konto handelt, einschließlich der Anzahl der gemeinsamen Kontoinhaber (§ 3 Abs. 1 Z 3),
+- 4. die Art des Kontos und die Information, ob es sich bei dem Konto um ein bestehendes Konto oder ein Neukonto handelt (§ 3 Abs. 2 Z 1),
+- 5. bei Eigenkapitalbeteiligungen an einem Investmentunternehmen, bei dem es sich um ein Rechtsgebilde handelt, die Funktion(en), aufgrund derer die meldepflichtige Person ein Anteilseigner ist (§ 3 Abs. 4 Z 2).
 (2) Die nach Abs. 1 zu übermittelnden Informationen beziehen sich auf Besteuerungszeiträume ab dem 1. Jänner 2017. Abweichend davon sind in Bezug auf Neukonten im Sinne der §§ 82 und 86 bereits Informationen erfasst, die den Zeitraum zwischen 1. Oktober 2016 und 31. Dezember 2016 betreffen.
-(3) Ungeachtet des Abs. 1 erfolgt eine Übermittlung der Informationen gemäß § 3 nur an die zuständige Behörde jener teilnehmenden Staaten gemäß § 91 Z 2, welche die in § 7 der mehrseitigen Vereinbarung vom 29. Oktober 2014, BGBl. III Nr. 182/2017, über den automatischen Austausch von Informationen über Finanzkonten (OECD-MCAA) geforderten Voraussetzungen erfüllen.
+(2a) Die nach Abs. 1a zu übermittelnden Informationen beziehen sich auf Besteuerungszeiträume ab dem 1. Jänner 2026.
+(3) Ungeachtet der Abs. 1 und 1a erfolgt eine Übermittlung der Informationen gemäß § 3 nur an die zuständige Behörde jener teilnehmenden Staaten gemäß § 91 Z 2, welche die in § 7 der mehrseitigen Vereinbarung vom 29. Oktober 2014, BGBl. III Nr. 182/2017, über den automatischen Austausch von Informationen über Finanzkonten (OECD-MCAA) geforderten Voraussetzungen erfüllen.
 
 ## § 113
 <!-- {"label":"§ 113","id":"NOR40174260","since":"2016-01-01"} -->
