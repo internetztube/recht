@@ -29,7 +29,7 @@ language_status: "official"
 - 4. die als Gesandte fremder Mächte bestellten Angehörigen auswärtiger Staaten rücksichtlich der von ihnen selbst oder ihren Bevollmächtigten oder Vertretern statt ihrer ausgestellten Schriften, sofern diese sich nicht auf Rechtsgeschäfte über unbewegliche, im Inlande gelegene Sachen oder auf den letzteren haftende Forderungen beziehen. (BGBl. Nr. 116/1957, Z 1 lit. a.)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40254885","since":"2023-10-01","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 3","id":"NOR40273662","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 § 3. (1) Die Gebühren sind entweder feste Gebühren oder Hundertsatzgebühren.
 - (2) 1. Die festen Gebühren sind durch Barzahlung, durch Einzahlung mit Erlagschein, mittels Bankomat- oder Kreditkarte oder durch andere bargeldlose elektronische Zahlungsformen zu entrichten. Die über die Barzahlung und Einzahlung mit Erlagschein hinausgehenden zulässigen Entrichtungsarten sind bei der Behörde, bei der die gebührenpflichtigen Schriften oder Amtshandlungen anfallen, nach Maßgabe der technisch-organisatorischen Voraussetzungen zu bestimmen und entsprechend bekannt zu machen. Die Behörde hat die Höhe der entrichteten oder zu entrichtenden Gebühr im bezughabenden Verwaltungsakt in nachprüfbarer Weise festzuhalten. Im Übrigen gelten § 203 BAO und § 241 Abs. 2 und 3 BAO sinngemäß.
@@ -78,7 +78,7 @@ language_status: "official"
 § 10. Unter Schriften im Sinne des § 1 sind die in den Tarifbestimmungen (§ 14) angeführten Eingaben und Beilagen, amtlichen Ausfertigungen, Protokolle und Zeugnisse sowie sonstigen Anträge und Erledigungen zu verstehen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40269445","since":"2025-07-01","amended_by":"BGBl. I Nr. 20/2025"} -->
+<!-- {"label":"§ 11","id":"NOR40273664","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 § 11. (1) Die Gebührenschuld entsteht
 - 1. bei Ansuchen um Erteilung oder Neuausstellung eines Aufenthaltstitels sowie bei den im § 14 Tarifpost 10 Abs. 1 Z 1 bis 9 angeführten Schriften in Patent-, Gebrauchsmuster-, Marken- und Musterangelegenheiten mit Überreichung, bei den übrigen Eingaben sowie bei Beilagen und Protokollen gemäß § 14 Tarifpost 7 Abs. 1 Z 1 und 2 in dem Zeitpunkt, in dem die das Verfahren in einer Instanz schriftlich ergehende abschließende Erledigung über die in der Eingabe enthaltenen Anbringen zugestellt wird;
@@ -113,7 +113,7 @@ language_status: "official"
 (4) Der Gebührenschuldner hat die Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 an die Urkundsperson (§ 3 Abs. 5), bei den übrigen Schriften und Amtshandlungen an die Behörde, bei der die gebührenpflichtige Schrift anfällt oder von der die gebührenpflichtige Amtshandlung vorgenommen wird, zu entrichten. Die Urkundsperson oder die Behörde haben auf der gebührenpflichtigen Schrift einen Vermerk über die Höhe der entrichteten oder zu entrichtenden Gebühr anzubringen. Ist die Anbringung des Vermerkes auf der Schrift selbst nicht möglich, muss die Gebührenentrichtung aus dem Verwaltungsakt nachvollziehbar sein. Verbleibt die gebührenpflichtige Schrift nicht im Verwaltungsakt, hat der Vermerk außerdem die Bezeichnung der Behörde oder der Urkundsperson sowie das Datum, an dem diese den Vermerk angebracht hat, zu enthalten. Für die Urkundsperson sind hinsichtlich der Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 die Vorschriften des § 34 Abs. 1 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40273672","since":"2025-12-24","amended_by":"BGBl. I Nr. 97/2025"} -->
+<!-- {"label":"§ 14","id":"NOR40273679","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -802,7 +802,7 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 (Anm.: Abs. 3 aufgehoben durch § 264 Z 6 BG, BGBl. Nr. 129/1958)
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40263534","since":"2025-01-01","amended_by":"BGBl. I Nr. 113/2024"} -->
+<!-- {"label":"§ 35","id":"NOR40269448","since":"2026-01-01","amended_by":"BGBl. I Nr. 20/2025"} -->
 
 § 35. (1) Stempel- und Rechtsgebührenbefreiungen, die in österreichischen Gesetzen vorgesehen waren, die vor dem 13. März 1938 erlassen wurden, finden, sofern diese Gesetze in Kraft stehen oder wieder in Kraft gesetzt werden, sinngemäß Anwendung.
 (2) Bis zur Neuregelung der Arbeitsvermittlung sind alle Rechtsgeschäfte, Schriften und Amtshandlungen, die mittelbar oder unmittelbar zur Begründung und Abwicklung der Rechtsverhältnisse zwischen den Behörden der Arbeitsvermittlung einerseits und den Arbeit(Dienst)gebern und Versicherten anderseits erforderlich sind, von den Stempel- und Rechtsgebühren befreit.
@@ -816,7 +816,7 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
   - a) im Falle der Z 1 der Antrag auf Ausstellung der Schrift innerhalb eines Jahres ab Schadenseintritt bei der die Schrift ausstellenden Stelle einlangt und dieser ein entsprechender Nachweis des Schadens vorgelegt wird,
   - b) im Falle der Z 2 die Rechtsgeschäfte innerhalb von zwei Jahren ab Schadenseintritt abgeschlossen werden und der Eintritt sowie die Höhe des Schadens bei Selbstberechnung dem gemäß § 3 Abs. 4 und 4a zur Selbstberechnung Befugten, bei Selbstberechnung gemäß § 33 TP 5 Abs. 5 Z 1 und 5 dem zur Selbstberechnung Verpflichteten und im Übrigen dem Finanzamt Österreich nachgewiesen wird.
 - 4. Auf den Schriften und Urkunden über Rechtsgeschäfte, die nach Z 1 bis 3 befreit sind, ist der Vermerk „Gebührenfrei gemäß § 35 Abs. 5 GebG 1957“ anzubringen. Ist die Anbringung des Vermerkes nicht möglich, hat die die Schrift ausstellende Stelle die Gebührenfreiheit im bezughabenden Verwaltungsakt festzuhalten.
-(6) Schriften, die unmittelbar durch die Geburt eines Kindes veranlasst sind (insbesondere Geburtsurkunde, Staatsbürgerschaftsnachweis, Reisedokument), sofern sie innerhalb von zwei Jahren ab der Geburt ausgestellt werden, sind von den Stempelgebühren und den Verwaltungsabgaben des Bundes befreit; dies gilt auch für jene ausländischen Schriften, die in diesem Zusammenhang zum amtlichen Gebrauch vorgelegt werden. Die Befreiung ist auf Schriften gemäß § 14 Tarifpost 2 Abs. 1 Z 3 sowie auf Reisedokumente gemäß § 14 Tarifpost 9 Abs. 1 Z 4 und 4a nicht anzuwenden. Den Städten mit eigenem Statut (einschließlich Wien) sowie den Gemeinden Leoben und Schwechat steht für die Ausstellung von gebührenfreien Reisedokumenten und Aufenthaltstiteln ein Pauschalbetrag zu, der für die Städte mit eigenem Statut 0,12 Euro jährlich je Einwohner und für die Gemeinden Leoben und Schwechat 0,20 Euro jährlich je Einwohner (§ 9 Abs. 9 des Finanzausgleichsgesetzes 2008, BGBl. I Nr. 103/2007, in der jeweils geltenden Fassung) beträgt.
+(6) Schriften, die unmittelbar durch die Geburt eines Kindes veranlasst sind (insbesondere Geburtsurkunde, Staatsbürgerschaftsnachweis, Reisedokument), sofern sie innerhalb von zwei Jahren ab der Geburt ausgestellt werden, sind von den Stempelgebühren und den Verwaltungsabgaben des Bundes befreit; dies gilt auch für jene ausländischen Schriften, die in diesem Zusammenhang zum amtlichen Gebrauch vorgelegt werden. Die Befreiung ist auf Schriften gemäß § 14 Tarifpost 2 Abs. 1 Z 3 sowie auf Reisedokumente gemäß § 14 Tarifpost 9 Abs. 1 Z 4 und 4a nicht anzuwenden. Den Städten mit eigenem Statut (einschließlich Wien) sowie den Gemeinden Leoben und Schwechat steht für die Ausstellung von gebührenfreien Reisedokumenten und Aufenthaltstiteln ein Pauschalbetrag zu, der für die Städte mit eigenem Statut 0,16 Euro jährlich je Einwohner und für die Gemeinden Leoben und Schwechat 0,27 Euro jährlich je Einwohner (§ 9 Abs. 9 des Finanzausgleichsgesetzes 2008, BGBl. I Nr. 103/2007, in der jeweils geltenden Fassung) beträgt.
 (7) Entgelte in Zusammenhang mit
 - 1. dem einem Infrastrukturbetreiber (§ 107 Abs. 2 Z 1 EStG 1988) eingeräumten Recht, Grund und Boden zur Errichtung und zum Betrieb von ober- oder unterirdischen Leitungen im öffentlichen Interesse (§ 107 Abs. 3 Z 1 EStG 1988) zu nutzen, sowie
 - 2. dem einem Rechtsträger (§ 107 Abs. 2 Z 2 EStG 1988) eingeräumten Recht, Grund und Boden nach Maßgabe der Bestimmungen des Wasserrechtsgesetzes – WRG 1959, BGBl. Nr. 215/1959 zur Abwehr von Hochwasserschäden durch Retentionsflächen, Retentionsanlagen und Schutz- und Regulierungswasserbauten (Hochwasserschutzanlagen) im öffentlichen Interesse (§ 107 Abs. 3 Z 2 EStG 1988) zu nutzen,
