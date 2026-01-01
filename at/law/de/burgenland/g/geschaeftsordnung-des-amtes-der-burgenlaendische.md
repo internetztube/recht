@@ -53,22 +53,23 @@ language_status: "official"
 (4) Weisungen an die Abteilung ergehen an den Abteilungsvorstand, bei dessen Abwesenheit an seinen Stellvertreter; im Falle der Abwesenheit beider sowie gegebener Dringlichkeit an jeden anwesenden Bediensteten. Wird eine Weisung bei Vorliegen der Tatbestandsvoraussetzungen des ersten Satzes ausnahmsweise an nicht unmittelbar nachgeordnete Bedienstete gerichtet, haben die angewiesenen Bediensteten unverzüglich ihre unmittelbaren Vorgesetzten in Kenntnis zu setzen.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"LBG40025811","since":"2023-10-01"} -->
+<!-- {"label":"§ 4a","id":"LBG40028773","since":"2026-01-01","amended_by":"LGBl. Nr. 89/2025"} -->
 
 **§ 4a**
 **Gruppenvorstände**
 (1) Soweit nach der Geschäftseinteilung des Amtes der Landesregierung Gruppen eingerichtet sind, stehen diesen Gruppen Bedienstete des Amtes der Landesregierung vor, welche die Bezeichnung “Gruppenvorstand“ führen. Sofern für den Gruppenvorstand ein Stellvertreter bestellt wurde, vertritt dieser im Falle seiner Verhinderung.
 (2) Der Gruppenvorstand ist Vorgesetzter aller seiner Gruppe und zugeordneten Abteilungen zugehörenden Bediensteten und ist diesen gegenüber weisungsbefugt.
-(3) Dem Gruppenvorstand obliegt die fachliche Koordination der den Abteilungen zugewiesenen Geschäfte innerhalb der Gruppe sowie die Unterstützung des Landesamtsdirektors bei der Besorgung der Angelegenheiten des inneren Dienstes im Bereich der Gruppe. Zu diesem Zweck hat er insbesondere für den geregelten, einheitlichen und den Grundsätzen der Gesetzmäßigkeit, der Sparsamkeit, der Wirtschaftlichkeit und der Zweckmäßigkeit entsprechenden Geschäftsgang in der Gruppe zu sorgen. Dabei hat er auf Gruppen- oder Abteilungsebene ein den Anforderungen der Gruppe sowie der ihr unterstellten Abteilungen angemessenes internes Kontrollsystem einzurichten. Der Gruppenvorstand kann in seinem Zuständigkeitsbereich auch Vorlagepflichten für Eingangs- und Ausgangsstücke festlegen.
+(3) Dem Gruppenvorstand obliegt die fachliche Koordination der den Abteilungen zugewiesenen Geschäfte innerhalb der Gruppe sowie die Unterstützung des Landesamtsdirektors bei der Besorgung der Angelegenheiten des inneren Dienstes im Bereich der Gruppe. Zu diesem Zweck hat er insbesondere für den geregelten, einheitlichen und den Grundsätzen der Gesetzmäßigkeit, der Sparsamkeit, der Wirtschaftlichkeit und der Zweckmäßigkeit entsprechenden Geschäftsgang in der Gruppe zu sorgen. Dabei hat er auf Gruppen- oder Abteilungsebene einen den Anforderungen der Gruppe sowie der ihr unterstellten Abteilungen entsprechenden adäquaten Einsatz von Instrumenten der Qualitätssicherung (wie zB Kennzahlensysteme, Prozessmanagement, Controlling und geeignete Methoden der Kosten- und Leistungsrechnung) sicherzustellen und ein angemessenes internes Kontroll- und Risikomanagementsystem einzurichten. Der Gruppenvorstand kann in seinem Zuständigkeitsbereich auch Vorlagepflichten für Eingangs- und Ausgangsstücke festlegen.
 (4) Der Gruppenvorstand kann sich in Angelegenheiten, die nach der Geschäftseinteilung des Amtes der Landesregierung den Abteilungen und Dienststellen der Gruppe zur Besorgung zugewiesen und von besonderer Bedeutung sind, die Erledigung vorbehalten. Das zuständige Mitglied der Landesregierung ist hiervon zu verständigen.
+(5) Die Bestimmungen des § 5 Abs. 4 gelten sinngemäß für die Gruppenvorstände.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40025812","since":"2023-10-01"} -->
+<!-- {"label":"§ 5","id":"LBG40028774","since":"2026-01-01","amended_by":"LGBl. Nr. 89/2025"} -->
 
 **§ 5**
 **Abteilungsvorstände**
 (1) Den Abteilungen stehen Bedienstete des Amtes der Landesregierung vor, welche die Bezeichnung „Abteilungsvorstand“ führen. Den Abteilungsvorstand vertritt im Falle seiner Verhinderung sein zugeteilter Stellvertreter. Der Abteilungsvorstand ist den seiner Abteilung zugeteilten Bediensteten gegenüber weisungsbefugt.
-(2) Der Abteilungsvorstand hat den Dienstbetrieb der Abteilung zu leiten und den Landesamtsdirektor und den Gruppenvorstand bei der Besorgung der Angelegenheiten des inneren Dienstes im Bereich der Abteilung zu unterstützen. Er hat die von der Abteilung zu besorgenden Aufgaben, soweit er diese nicht selbst erledigt, auf die Bediensteten aufzuteilen und für die rechtzeitige und sachgemäße Besorgung dieser Aufgaben nach den Grundsätzen der Gesetzmäßigkeit, der Sparsamkeit, der Wirtschaftlichkeit und der Zweckmäßigkeit zu sorgen. Zu diesem Zweck hat er ein angemessenes internes Kontrollsystem einzurichten. Der Abteilungsvorstand kann die Aufgaben auf die Bediensteten im Einzelfall oder nach im Voraus festgelegten Aufgabengebieten aufteilen. Erfolgt die Aufteilung nach im Voraus festgelegten Aufgabengebieten, so sind diese vom Abteilungsvorstand für die einzelnen Bediensteten schriftlich festzulegen.
+(2) Der Abteilungsvorstand hat den Dienstbetrieb der Abteilung zu leiten und den Landesamtsdirektor und den Gruppenvorstand bei der Besorgung der Angelegenheiten des inneren Dienstes im Bereich der Abteilung zu unterstützen. Er hat die von der Abteilung zu besorgenden Aufgaben, soweit er diese nicht selbst erledigt, auf die Bediensteten aufzuteilen und für die rechtzeitige und sachgemäße Besorgung dieser Aufgaben nach den Grundsätzen der Gesetzmäßigkeit, der Sparsamkeit, der Wirtschaftlichkeit und der Zweckmäßigkeit zu sorgen. Zu diesem Zweck hat er einen entsprechenden adäquaten Einsatz von Instrumenten der Qualitätssicherung (wie zB Kennzahlensysteme, Prozessmanagement, Controlling und geeignete Methoden der Kosten- und Leistungsrechnung) sicherzustellen und ein angemessenes internes Kontroll- und Risikomanagementsystem einzurichten. Der Abteilungsvorstand kann die Aufgaben auf die Bediensteten im Einzelfall oder nach im Voraus festgelegten Aufgabengebieten aufteilen. Erfolgt die Aufteilung nach im Voraus festgelegten Aufgabengebieten, so sind diese vom Abteilungsvorstand für die einzelnen Bediensteten schriftlich festzulegen.
 (3) Unbeschadet der Überwachung durch sonstige Vorgesetzte obliegt jedem unmittelbar Vorgesetzen die Kontrolle der Aufgabenbesorgung unter Bedachtnahme auf die festgelegten Ziele sowie die Überwachung der Einhaltung der allgemeinen Dienstpflichten.
 (4) Sofern die Abteilung in weitere Gliederungseinheiten (zB Hauptreferate, Referate) sowie allfällige nachgeordnete Dienststellen und Außenstellen gegliedert ist, gelten die Abs. 1 bis 3 sinngemäß für die jeweiligen Leiter der weiteren Gliederungseinheiten.
 
@@ -118,7 +119,7 @@ Das Ausmaß der Tätigkeit der Mitglieder für Aufgaben der Arbeitsgruppe oder d
 (3) Die Bestimmungen der Abs. 1 und 2 gelten sinngemäß für die Einrichtung von Stabsorganisationen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40025817","since":"2023-10-01"} -->
+<!-- {"label":"§ 10","id":"LBG40028775","since":"2026-01-01","amended_by":"LGBl. Nr. 89/2025"} -->
 
 **§ 10**
 **Genehmigung der Geschäftsstücke,**
@@ -126,7 +127,7 @@ Das Ausmaß der Tätigkeit der Mitglieder für Aufgaben der Arbeitsgruppe oder d
 (1) Die Genehmigung der Geschäftsstücke (worunter immer auch Zahlungsaufträge zu verstehen sind) obliegt den Mitgliedern der Landesregierung im Rahmen des ihnen nach der Referatseinteilung (§ 3 der Geschäftsordnung der Burgenländischen Landesregierung, LGBl. Nr. 35/2015, in der Fassung der Verordnung LGBl. Nr. 92/2022) zustehenden Wirkungsbereichs. Die Mitglieder der Landesregierung können sich bei Amtshandlungen und Erledigungen, bei denen die Bundesverfassung oder die Landesverfassung die Amtshandlung nicht dem Landeshauptmann oder der Landesregierung oder einem Mitglied derselben vorbehält, durch den Landesamtsdirektor bzw. durch den Gruppenvorstand, den Abteilungsvorstand sowie durch einzelne geeignete Bedienstete, jeweils in deren Zuständigkeitsbereich, vertreten lassen.
 (2) Der Abteilungsvorstand ist zur Genehmigung der Geschäftsstücke seiner Abteilung innerhalb der ihm vom zuständigen Mitglied der Landesregierung übertragenen Befugnis berechtigt. Er hat jene Geschäftsstücke, deren Genehmigung außerhalb dieser Befugnis liegt, nach vorbereitender Bearbeitung abzuzeichnen und sodann an das zuständige Mitglied der Landesregierung zu leiten. Der Abteilungsvorstand kann im Interesse einer raschen und zweckmäßigen Geschäftsbehandlung geeigneten Bediensteten die Genehmigung von Geschäftsstücken im Bereich der von ihnen zu besorgenden Aufgaben übertragen. Eine solche Übertragung bedarf der Schriftform. Sofern die Abteilung in weitere Gliederungseinheiten (zB Hauptreferate, Referate) sowie allfällige nachgeordnete Dienststellen und Außenstellen gegliedert ist, kann der Abteilungsvorstand zudem die Leiter der jeweiligen weiteren Gliederungseinheiten ermächtigen, mit seiner Zustimmung die Befugnis zur Genehmigung von Geschäftsstücken an geeignete Bedienstete dieser Gliederungseinheit zu übertragen. Eine solche Übertragung bedarf außer in dringenden Ausnahmefällen der Schriftform. Eine mündliche Erteilung ist ehestmöglich schriftlich festzuhalten.
 (3) Die Formen der Fertigung sind vom Landesamtsdirektor in der Büroordnung festzulegen.
-(4) Die Bestimmungen der Abs. 2 bis 4 gelten sinngemäß auch für den Landesamtsdirektor und den Gruppenvorstand.
+(4) Die Bestimmungen des Abs. 2 gelten sinngemäß für den Landesamtsdirektor und die Gruppenvorstände.
 
 ## § 11
 <!-- {"label":"§ 11","id":"LBG40025818","since":"2023-10-01"} -->
@@ -148,6 +149,13 @@ Für die Aktenführung und den Kanzleidienst gilt die vom Landesamtsdirektor zu 
 **§ 13**
 **Geschlechtsspezifische Begriffe und Bezeichnungen**
 Die in dieser Verordnung verwendeten geschlechtsspezifischen Begriffe und Bezeichnungen schließen alle Geschlechter gleichermaßen ein.
+
+## § 13a
+<!-- {"label":"§ 13a","id":"LBG40028779","since":"2026-01-01","amended_by":"LGBl. Nr. 89/2025"} -->
+
+**§ 13a**
+**Ausnahme vom Anwendungsbereich**
+Die vorstehenden Bestimmungen gelten nicht für Eigenbetriebe, soweit laut Statuten eigene Regelungen getroffen worden sind und nicht Agenden der Hoheitsverwaltung vollzogen werden.
 
 ## § 14
 <!-- {"label":"§ 14","id":"LBG40028776","since":"2025-11-26","amended_by":"LGBl. Nr. 89/2025"} -->
