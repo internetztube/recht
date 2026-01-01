@@ -69,7 +69,7 @@ language_status: "official"
 (6) Meldepflichtige Kredit- und Finanzinstitute haben dem Bundesminister für Finanzen eine berichtigte Meldung elektronisch zu übermitteln, wenn sie vom zuständigen Finanzamt dazu aufgefordert werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40266430","since":"2024-12-30","amended_by":"BGBl. I Nr. 5/2025"} -->
+<!-- {"label":"§ 4","id":"NOR40273384","since":"2026-01-01","amended_by":"BGBl. I Nr. 96/2025"} -->
 
 **2. Teil**
 **Einsicht in das Kontenregister**
@@ -81,7 +81,7 @@ language_status: "official"
 - 4. für die Zwecke der Verhinderung und Bekämpfung der Geldwäscherei und damit zusammenhängender Vortaten sowie der Terrorismusfinanzierung der Geldwäschemeldestelle gemäß § 4 Abs. 2 Z 1 und 2 des Bundeskriminalamt-Gesetzes – BKA-G, BGBl. I Nr. 22/2002 und der Direktion Staatsschutz und Nachrichtendienst gemäß § 1 Abs. 3 des Staatsschutz- und Nachrichtendienst-Gesetzes – SNG, BGBl. I Nr. 5/2016;
 - 5. für Zwecke der Verhinderung der Geldwäscherei und der Terrorismusfinanzierung gemäß § 25 Abs. 1 FMGwG, der Finanzmarktaufsichtsbehörde;
 - 6. für Zwecke der Verhütung, Aufdeckung, Untersuchung oder Verfolgung von Straftaten im Sinne des Anhangs I der Verordnung (EU) Nr. 2016/794 über die Agentur der Europäischen Union für die Zusammenarbeit auf dem Gebiet der Strafverfolgung (Europol) ABl. Nr. L 135 vom 24.05.2016 S. 53, dem Bundeskriminalamt, dem Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung und der Direktion Staatsschutz und Nachrichtendienst;
-- 7. für sanktionenrechtliche Zwecke der Oesterreichischen Nationalbank, der Finanzmarktaufsichtsbehörde und dem Bundesminister für Inneres.
+- 7. für sanktionenrechtliche Zwecke der Finanzmarktaufsichtbehörde, dem Bundesminister für Finanzen und dem Bundesminister für Inneres.
 (1a) Die Geldwäschemeldestelle hat dem Europäischen Polizeiamt (Europol) im Rahmen seiner Zuständigkeiten für Zwecke der Aufgabenerfüllung von Europol und nach Bundes- und Landesgesetzen für die Verhinderung von Geldwäscherei und Terrorismusfinanzierung zuständigen Behörden auf deren Ersuchen Auskünfte aus dem Kontenregister zugänglich zu machen, sofern letztere die Auskünfte für die Zwecke der Verhinderung der Geldwäscherei und Terrorismusfinanzierung benötigen. Die Geldwäschemeldestelle hat die Auskünfte gemäß Abs. 1 Z 4 oder Z 6 einzuholen und auf einem sicheren Übertragungsweg zu übermitteln.
 (2) Suchbegriffe dürfen nur konkrete Personen, Konten oder Schließfächer sein.
 (3) Jede Abfrage und Übermittlung personenbezogener Daten aus dem Kontenregister ist so zu protokollieren, dass eine Zuordnung der Abfrage oder Übermittlung zu einem bestimmten Organwalter möglich ist. Die Protokollaufzeichnungen sind zehn Jahre aufzubewahren und dann zu löschen.
