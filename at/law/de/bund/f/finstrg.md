@@ -121,14 +121,14 @@ umgesetzt.
 (3) Der Versuch und die Beteiligung daran sind nicht strafbar, wenn die Vollendung der Tat nach der Art der Handlung oder des Gegenstands, an dem die Tat begangen wurde, unter keinen Umständen möglich war.
 
 ## Art. 1 § 14
-<!-- {"label":"Art. 1 § 14","id":"NOR40144873","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"Art. 1 § 14","id":"NOR40273557","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 **Rücktritt vom Versuch.**
 § 14. (1) Der Täter wird wegen des Versuches oder der Beteiligung daran nicht bestraft, wenn er die Ausführung aufgibt oder, falls mehrere daran beteiligt sind, verhindert oder wenn er den Erfolg abwendet. Ein Rücktritt vom Versuch ist bei Betretung auf frischer Tat ausgeschlossen.
 (2) Straffreiheit tritt nicht ein, wenn zum Zeitpunkt des Rücktritts vom Versuch
 - a) Verfolgungshandlungen (Abs. 3) gesetzt waren und dies dem Täter, einem anderen an der Tat Beteiligten oder einem Hehler bekannt war oder
 - b) anläßlich der Durchführung eines Zollverfahrens bereits eine Erklärung über ein- oder auszuführende Waren abgegeben wurde.
-(3) Verfolgungshandlung ist jede nach außen erkennbare Amtshandlung eines Gerichtes, einer Staatsanwaltschaft, einer Finanzstrafbehörde, des Bundesfinanzgerichtes oder eines im § 89 Abs. 2 genannten Organs, die sich gegen eine bestimmte Person als den eines Finanzvergehens Verdächtigen, Beschuldigten oder Angeklagten richtet, und zwar auch dann, wenn das Gericht, die Staatsanwaltschaft, die Finanzstrafbehörde, das Bundesfinanzgericht oder das Organ zu dieser Amtshandlung nicht zuständig war, die Amtshandlung ihr Ziel nicht erreicht oder die Person, gegen die sie gerichtet war, davon keine Kenntnis erlangt hat.
+(3) Verfolgungshandlung ist jede nach außen erkennbare Amtshandlung eines Gerichtes, einer Staatsanwaltschaft, einer Finanzstrafbehörde, des Bundesfinanzgerichtes oder der Organe der Abgabenbehörden oder des öffentlichen Sicherheitsdienstes, die sich gegen eine bestimmte Person als den eines Finanzvergehens Verdächtigen, Beschuldigten oder Angeklagten richtet, und zwar auch dann, wenn das Gericht, die Staatsanwaltschaft, die Finanzstrafbehörde, das Bundesfinanzgericht oder das Organ zu dieser Amtshandlung nicht zuständig war, die Amtshandlung ihr Ziel nicht erreicht oder die Person, gegen die sie gerichtet war, davon keine Kenntnis erlangt hat.
 
 ## Art. 1 § 15
 <!-- {"label":"Art. 1 § 15","id":"NOR40123208","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
@@ -305,10 +305,11 @@ erlitten hat, jedoch in beiden Fällen nur, soweit die Haft nicht bereits auf ei
 (3) Wird die im § 15 BAO vorgeschriebene Anzeige innerhalb der dort vorgeschriebenen Frist ordnungsgemäß erstattet, so ist sie einer Selbstanzeige derjenigen, welche die im § 15 BAO bezeichnete Erklärung abzugeben unterlassen oder unrichtig oder unvollständig abgegeben haben, gleichzuhalten; die Bestimmungen des § 29 gelten sinngemäß.
 
 ## Art. 1 § 30a
-<!-- {"label":"Art. 1 § 30a","id":"NOR40264215","since":"2024-07-20","amended_by":"BGBl. I Nr. 107/2024"} -->
+<!-- {"label":"Art. 1 § 30a","id":"NOR40273558","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 **Strafaufhebung in besonderen Fällen (Verkürzungszuschlag)**
-§ 30a. (1) Die Abgabenbehörden sind berechtigt, eine Abgabenerhöhung von 10 % der im Zuge einer abgabenrechtlichen Überprüfungsmaßnahme festgestellten Nachforderungen, soweit hinsichtlich der diese begründenden Unrichtigkeiten der Verdacht eines Finanzvergehens besteht, festzusetzen, sofern dieser Betrag in Summe 33 000 Euro nicht übersteigt, sich der Abgabe- oder Abfuhrpflichtige spätestens 14 Tage nach Festsetzung der Abgabennachforderung mit dem Verkürzungszuschlag einverstanden erklärt oder diesen beantragt und er auf die Erhebung eines Rechtsmittels gegen die Festsetzung der Abgabenerhöhung wirksam verzichtet. Werden die Abgabenerhöhung und die dieser zugrundeliegenden Abgabennachforderungen innerhalb eines Monats nach deren Festsetzung tatsächlich mit schuldbefreiender Wirkung zur Gänze entrichtet, so tritt Straffreiheit hinsichtlich der im Zusammenhang mit diesen Abgabennachforderungen begangenen Finanzvergehen ein. Für die der Abgabenerhöhung zugrundeliegenden Abgabennachforderungen kann die Monatsfrist durch Gewährung von Zahlungserleichterungen (§ 212 BAO) auf höchstens sechs Monate verlängert werden. Für die Abgabenerhöhung darf ein Zahlungsaufschub nicht gewährt werden.
+§ 30a. (1) Die Abgabenbehörden sind berechtigt, eine Abgabenerhöhung von im Zuge einer abgabenrechtlichen Überprüfungsmaßnahme festgestellten Nachforderungen, soweit hinsichtlich der diese begründenden Unrichtigkeiten der Verdacht eines Finanzvergehens besteht, festzusetzen, sofern dieser Betrag für ein Jahr (einen Veranlagungszeitraum) insgesamt 33 000 Euro, in Summe jedoch 100 000 Euro nicht übersteigt, sich der Abgabe- oder Abfuhrpflichtige spätestens 14 Tage nach Festsetzung der Abgabennachforderung mit dem Verkürzungszuschlag einverstanden erklärt oder diesen beantragt und er auf die Erhebung eines Rechtsmittels gegen die Festsetzung der Abgabenerhöhung wirksam verzichtet. Werden die Abgabenerhöhung und die dieser zugrundeliegenden Abgabennachforderungen innerhalb eines Monats nach deren Festsetzung tatsächlich mit schuldbefreiender Wirkung zur Gänze entrichtet, so tritt Straffreiheit hinsichtlich der im Zusammenhang mit diesen Abgabennachforderungen begangenen Finanzvergehen ein. Für die der Abgabenerhöhung zugrundeliegenden Abgabennachforderungen kann die Monatsfrist durch Gewährung von Zahlungserleichterungen (§ 212 BAO) auf höchstens sechs Monate verlängert werden. Für die Abgabenerhöhung darf ein Zahlungsaufschub nicht gewährt werden.
+(1a) Die Abgabenerhöhung beträgt 10 % der Summe der festgestellten Nachforderungen. Übersteigt die Summe der festgestellten Nachforderungen 50 000 Euro, ist die Abgabenerhöhung mit 15 % zu bemessen.
 (2) Werden mehrere Überprüfungsmaßnahmen gleichzeitig oder in unmittelbarer Folge durchgeführt, so ist die Summe aller Verkürzungsbeträge für die Zulässigkeit der Festsetzung einer Abgabenerhöhung nach Abs. 1 maßgeblich.
 (3) Tritt wegen Nichteinhaltung der Erfordernisse des Abs. 1 Straffreiheit nicht ein, so entfällt ab diesem Zeitpunkt die Verpflichtung zur Entrichtung der Abgabenerhöhung. Allenfalls bis dahin entrichtete Beträge sind gutzuschreiben.
 (4) Im Falle einer nachträglichen Herabsetzung der Abgabenschuld hat die Berechnung der Abgabenerhöhung unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen.
@@ -349,12 +350,12 @@ erlitten hat, jedoch in beiden Fällen nur, soweit die Haft nicht bereits auf ei
 (5) Die Bestimmungen der Abs. 1 und 3 gelten dem Sinne nach auch für den Haftungsbeteiligten (§ 76 lit. b).
 
 ## Art. 1 § 33
-<!-- {"label":"Art. 1 § 33","id":"NOR40216013","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"Art. 1 § 33","id":"NOR40273559","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 **II. Hauptstück.**
 **Besonderer Teil.**
 **Abgabenhinterziehung.**
-§ 33. (1) Der Abgabenhinterziehung macht sich schuldig, wer vorsätzlich unter Verletzung einer abgabenrechtlichen Anzeige-, Offenlegungs- oder Wahrheitspflicht eine Abgabenverkürzung bewirkt.
+§ 33. (1) Der Abgabenhinterziehung macht sich schuldig, wer vorsätzlich unter Verletzung einer abgabenrechtlichen Anzeige-, Offenlegungs- oder Wahrheitspflicht eine Abgabenverkürzung bewirkt oder zu Unrecht Verluste erklärt, die in zukünftigen Veranlagungszeiträumen einkommensmindernd geltend gemacht werden könnten.
 (2) Der Abgabenhinterziehung macht sich weiters schuldig, wer vorsätzlich
 - a) unter Verletzung der Verpflichtung zur Abgabe von dem § 21 des Umsatzsteuergesetzes 1994 entsprechenden Voranmeldungen eine Verkürzung von Umsatzsteuer (Vorauszahlungen oder Gutschriften) oder
 - b) unter Verletzung der Verpflichtung zur Führung von dem § 76 des Einkommensteuergesetzes 1988 sowie dazu ergangener Verordnungen entsprechenden Lohnkonten eine Verkürzung von Lohnsteuer, Dienstgeberbeiträgen zum Ausgleichsfonds für Familienbeihilfen oder Zuschlägen zum Dienstgeberbeitrag
@@ -366,17 +367,18 @@ bewirkt und dies nicht nur für möglich, sondern für gewiß hält.
 - d) wenn Abgabengutschriften, die nicht bescheidmäßig festzusetzen sind, zu Unrecht oder zu hoch geltend gemacht wurden,
 - e) wenn eine Abgabe zu Unrecht erstattet oder vergütet oder eine außergewöhnliche Belastung zu Unrecht abgegolten wurde, oder
 - f) wenn auf einen Abgabenanspruch zu Unrecht ganz oder teilweise verzichtet oder eine Abgabenschuldigkeit zu Unrecht ganz oder teilweise nachgesehen wurde.
+(3a) Im Fall zu Unrecht erklärter Verluste ist die Abgabenhinterziehung mit Bekanntgabe des den zu Unrecht erklärten Verlust ausweisenden Bescheides oder Erkenntnisses bewirkt.
 (4) Der Abgabenhinterziehung macht sich ferner schuldig, wer vorsätzlich eine Abgabenverkürzung dadurch bewirkt, daß er Sachen, für die eine Abgabenbegünstigung gewährt wurde, zu einem anderen als jenem Zweck verwendet, der für die Abgabenbegünstigung zur Bedingung gemacht war, und es unterläßt, dies der Abgabenbehörde vor der anderweitigen Verwendung anzuzeigen.
-(5) Die Abgabenhinterziehung wird mit einer Geldstrafe bis zum Zweifachen des für den Strafrahmen maßgeblichen Verkürzungsbetrages (der ungerechtfertigten Abgabengutschrift) geahndet. Dieser umfasst nur jene Abgabenbeträge (ungerechtfertigte Gutschriften), deren Verkürzung im Zusammenhang mit den Unrichtigkeiten bewirkt wurde, auf die sich der Vorsatz des Täters bezieht. Neben der Geldstrafe ist nach Maßgabe des § 15 auf Freiheitsstrafe bis zu vier Jahren zu erkennen.
+(5) Die Abgabenhinterziehung wird mit einer Geldstrafe bis zum Zweifachen des für den Strafrahmen maßgeblichen Verkürzungsbetrages (der ungerechtfertigten Abgabengutschrift) geahndet. Im Fall zu Unrecht erklärter Verluste gilt als maßgeblicher Verkürzungsbetrag jener Abgabenbetrag, der sich bei sinngemäßer Anwendung des für das Jahr geltenden Tarifs gemäß § 102 Abs. 3 EStG 1988 oder § 22 Abs. 1 KStG 1988 auf den Absolutbetrag des zu Unrecht erklärten Verlustes im Sinne des Absatz 1 ergibt. Der maßgebliche Verkürzungsbetrag umfasst nur jene Abgabenbeträge (ungerechtfertigte Gutschriften), deren Verkürzung im Zusammenhang mit den Unrichtigkeiten bewirkt wurde, auf die sich der Vorsatz des Täters bezieht; dies gilt sinngemäß im Fall zu Unrecht erklärter Verluste. Neben der Geldstrafe ist nach Maßgabe des § 15 auf Freiheitsstrafe bis zu vier Jahren zu erkennen.
 (6) Betrifft die Abgabenhinterziehung eine Verbrauchsteuer, so ist auf Verfall nach Maßgabe des § 17 zu erkennen. Der Verfall umfaßt auch die Rohstoffe, Hilfsstoffe, Halbfabrikate, Geräte und Vorrichtungen.
 
 ## Art. 1 § 34
-<!-- {"label":"Art. 1 § 34","id":"NOR40173950","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"Art. 1 § 34","id":"NOR40273560","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 **Grob fahrlässige Abgabenverkürzung**
-§ 34. (1) Der grob fahrlässigen Abgabenverkürzung macht sich schuldig, wer die im § 33 Abs. 1 bezeichnete Tat grob fahrlässig begeht; § 33 Abs. 3 gilt entsprechend.
+§ 34. (1) Der grob fahrlässigen Abgabenverkürzung macht sich schuldig, wer die im § 33 Abs. 1 bezeichnete Tat grob fahrlässig begeht; § 33 Abs. 3 und Abs. 3a gelten entsprechend.
 (2) Der grob fahrlässigen Abgabenverkürzung macht sich auch schuldig, wer die im § 33 Abs. 4 bezeichnete Tat grob fahrlässig begeht.
-(3) Die grob fahrlässige Abgabenverkürzung wird mit einer Geldstrafe bis zum Einfachen des maßgeblichen Verkürzungsbetrages (der ungerechtfertigten Abgabengutschrift) geahndet. § 33 Abs. 5 zweiter Satz ist sinngemäß anzuwenden.
+(3) Die grob fahrlässige Abgabenverkürzung wird mit einer Geldstrafe bis zum Einfachen des maßgeblichen Verkürzungsbetrages (der ungerechtfertigten Abgabengutschrift) geahndet. § 33 Abs. 5 zweiter und dritter Satz sind sinngemäß anzuwenden.
 
 ## Art. 1 § 35
 <!-- {"label":"Art. 1 § 35","id":"NOR40264217","since":"2024-07-20","amended_by":"BGBl. I Nr. 107/2024"} -->
@@ -612,9 +614,9 @@ Die Finanzordnungswidrigkeit wird mit einer Geldstrafe bis zu 50 000 Euro geahnd
 (2) Die Finanzordnungswidrigkeit wird mit einer Geldstrafe bis zu 5 000 Euro geahndet.
 
 ## Art. 1 § 51a
-<!-- {"label":"Art. 1 § 51a","id":"NOR40173955","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"Art. 1 § 51a","id":"NOR40273561","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
 
-§ 51a. (1) Einer Finanzordnungswidrigkeit macht sich schuldig, wer, ohne hiedurch den Tatbestand eines anderen Finanzvergehens zu erfüllen, vorsätzlich abgaben- oder monopolrechtlich zu führende Bücher, Aufzeichnungen oder Aufzeichnungssysteme, die automatisationsunterstützt geführt werden, durch Gestaltung oder Einsatz eines Programms, mit dessen Hilfe Daten verändert, gelöscht oder unterdrückt werden können, verfälscht.
+§ 51a. (1) Einer Finanzordnungswidrigkeit macht sich schuldig, wer, ohne hiedurch den Tatbestand eines anderen Finanzvergehens mit Ausnahme eines solchen nach § 51 zu erfüllen, vorsätzlich abgaben- oder monopolrechtlich zu führende Bücher, Aufzeichnungen oder Aufzeichnungssysteme, die automatisationsunterstützt geführt werden, durch Gestaltung oder Einsatz eines Programms, mit dessen Hilfe Daten verändert, gelöscht oder unterdrückt werden können, verfälscht.
 (2) Die Finanzordnungswidrigkeit wird mit einer Geldstrafe bis zu 25 000 Euro geahndet.
 
 ## Art. 1 § 51b
@@ -631,7 +633,7 @@ Die Finanzordnungswidrigkeit wird mit einer Geldstrafe bis zu 50 000 Euro geahnd
 (2) Die selbstverschuldete Berauschung wird mit einer Geldstrafe bis zu 2 000 Euro geahndet; die Geldstrafe darf jedoch nicht höher bemessen werden, als sie das Gesetz für das im Rausch begangene Finanzvergehen androht. Daneben ist nach Maßgabe des § 17 auf Verfall zu erkennen; der Umfang des Verfalls richtet sich nach den Strafbestimmungen des Finanzvergehens, das dem Berauschten nicht zugerechnet werden kann.
 
 ## Art. 1 § 53
-<!-- {"label":"Art. 1 § 53","id":"NOR40254860","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"Art. 1 § 53","id":"NOR40273562","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 **ZWEITER ABSCHNITT.**
 **Finanzstrafverfahren.**
@@ -645,6 +647,7 @@ Die Finanzordnungswidrigkeit wird mit einer Geldstrafe bis zu 50 000 Euro geahnd
 - b) der Abgabenhehlerei nach § 37 Abs. 1 mit Sachen oder mit Erzeugnissen aus Sachen, hinsichtlich derer ein Schmuggel, eine Verzollungsumgehung oder eine Verkürzung von Eingangs- oder Ausgangsabgaben begangen wurde.
 (3) Ist das Gericht nach den Abs. 1, 1a oder 2 zur Ahndung von Finanzvergehen zuständig, so ist es auch zur Ahndung von mit diesen zusammentreffenden anderen Finanzvergehen zuständig, wenn alle diese Vergehen in die sachliche Zuständigkeit derselben Finanzstrafbehörde fielen.
 (4) Die Zuständigkeit des Gerichts zur Ahndung von Finanzvergehen des Täters begründet auch dessen Zuständigkeit zur Ahndung von Finanzvergehen der anderen vorsätzlich an der Tat Beteiligten. Wird jemand nach dieser Bestimmung ausschließlich wegen eines sonst in die Zuständigkeit der Finanzstrafbehörde fallenden Finanzvergehens rechtskräftig verurteilt, so sind mit dieser Verurteilung nicht die Folgen einer gerichtlichen Verurteilung, sondern nur die einer Ahndung durch die Finanzstrafbehörde verbunden; dies ist im Urteil festzustellen.
+(4a) Die Zuständigkeit des Gerichts nach den Abs. 1, 1a, 2 oder 3 zur Ahndung von Finanzvergehen des Täters begründet auch dessen Zuständigkeit zur Ahndung der Verantwortlichkeit von Verbänden für diese Finanzvergehen. Abs. 4 zweiter Satz gilt sinngemäß.
 (5) Finanzordnungswidrigkeiten und die selbstverschuldete Berauschung (§ 52) hat das Gericht niemals zu ahnden.
 (6) Finanzvergehen, deren Ahndung nicht dem Gericht zukommt, sind von den Finanzstrafbehörden zu ahnden.
 (7) Hat sich jemand durch dieselbe Tat einer strafbaren Handlung schuldig gemacht, die dem Gericht, und eines Finanzvergehens, das der Finanzstrafbehörde zufällt, so hat das Gericht die gerichtlich strafbare Handlung, die Finanzstrafbehörde das Finanzvergehen gesondert zu ahnden; die Bestimmungen des Abs. 3 und des § 22 Abs. 2 und 3 werden hievon nicht berührt. Die vorangegangene rechtskräftige Bestrafung ist bei der Bemessung der Geldstrafe und der Freiheitsstrafe angemessen zu berücksichtigen.
@@ -661,7 +664,7 @@ Die Finanzordnungswidrigkeit wird mit einer Geldstrafe bis zu 50 000 Euro geahnd
 (6) Wird das gerichtliche Verfahren anders als durch Unzuständigkeitsentscheidung rechtskräftig beendet, so hat die Finanzstrafbehörde ihr Verfahren endgültig einzustellen.
 
 ## Art. 1 § 56
-<!-- {"label":"Art. 1 § 56","id":"NOR40218772","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"Art. 1 § 56","id":"NOR40273563","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 **ZWEITER UNTERABSCHNITT.**
 **Verwaltungsbehördliches Finanzstrafverfahren.**
@@ -675,7 +678,7 @@ Die Finanzordnungswidrigkeit wird mit einer Geldstrafe bis zu 50 000 Euro geahnd
 - 1. Der Verband hat in dem gegen ihn und auch in dem gegen den beschuldigten Entscheidungsträger oder Mitarbeiter geführten Verfahren die Rechte eines Beschuldigten (belangter Verband); auch die der Tat verdächtigen Entscheidungsträger und Mitarbeiter haben in beiden Verfahren die Rechtsstellung eines Beschuldigten.
 - 2. Soweit sich die im ersten Satz dieses Absatzes genannten Verfahrensvorschriften auf Verdächtige, Beschuldigte oder Strafen beziehen, sind darunter der belangte Verband oder die Verbandsgeldbuße zu verstehen.
 - 3. Verfahren gegen den Beschuldigten und den belangten Verband sind in der Regel gemeinsam zu führen.
-- 4. Die Finanzstrafbehörde kann von der Verfolgung eines Verbandes absehen, wenn in Abwägung der Schwere der Tat, des Gewichts der Pflichtverletzung oder des Sorgfaltsverstoßes, der Folgen der Tat und der zu erwartenden Höhe der Verbandsgeldbuße eine Verfolgung und Sanktionierung verzichtbar erscheint, es sei denn, dass die Verfolgung geboten ist, um der Begehung von Taten im Rahmen der Tätigkeit anderer Verbände entgegenzuwirken oder wegen eines sonstigen besonderen öffentlichen Interesses.
+- 4. Die Finanzstrafbehörde kann von der Verfolgung eines Verbandes absehen, wenn in Abwägung der Schwere der Tat, des Gewichts der Pflichtverletzung oder des Sorgfaltsverstoßes, der Folgen der Tat und der zu erwartenden Höhe der Verbandsgeldbuße sowie allfälliger bereits eingetretener oder unmittelbar absehbarer rechtlicher Nachteile des Verbandes oder seiner Eigentümer aus der Tat eine Verfolgung und Sanktionierung verzichtbar erscheint, es sei denn, dass die Verfolgung geboten ist, um der Begehung von Taten im Rahmen der Tätigkeit anderer Verbände entgegenzuwirken oder wegen eines sonstigen besonderen öffentlichen Interesses.
 
 ## Art. 1 § 56a
 <!-- {"label":"Art. 1 § 56a","id":"NOR40246340","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
@@ -817,10 +820,10 @@ Die Durchführung des Beschwerdeverfahrens vor der mündlichen Verhandlung oblie
 (2) Zur organisatorischen Abwicklung der Spruchsenatsverfahren sind jeweils Geschäftsstellen einzurichten.
 
 ## Art. 1 § 66
-<!-- {"label":"Art. 1 § 66","id":"NOR40144974","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"Art. 1 § 66","id":"NOR40273564","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 § 66. (1) (Verfassungsbestimmung) Die Mitglieder der Spruchsenate sind in Ausübung ihres Amtes an keine Weisungen gebunden.
-(Anm.: (2)) Die Spruchsenate bestehen aus drei Mitgliedern. Den Vorsitz im Spruchsenat führt ein Richter des Dienststandes, die weiteren Mitglieder sind ein Finanzbeamter der Verwendungsgruppe A oder A1 oder ein Finanzbediensteter der Entlohnungsgruppe a oder v1 als Behördenbeisitzer und ein Laienbeisitzer.
+(2) Die Spruchsenate bestehen aus drei Mitgliedern. Den Vorsitz im Spruchsenat führt ein Richter, die weiteren Mitglieder sind ein Finanzbeamter oder Finanzbediensteter als Behördenbeisitzer und ein Laienbeisitzer.
 
 ## Art. 1 § 67
 <!-- {"label":"Art. 1 § 67","id":"NOR40218777","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
@@ -830,21 +833,23 @@ Die Durchführung des Beschwerdeverfahrens vor der mündlichen Verhandlung oblie
 (3) Die Bestellung gemäß Abs. 1 gilt jeweils für die Dauer von sechs Jahren. Eine Wiederbestellung ist zulässig. Die infolge Ablaufes der Amtsdauer ausscheidenden Senatsmitglieder haben bis zur Wiederbesetzung der Stellen im Amt zu bleiben.
 
 ## Art. 1 § 68
-<!-- {"label":"Art. 1 § 68","id":"NOR40144886","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"Art. 1 § 68","id":"NOR40273565","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 § 68. (1) Vor Ablauf jedes Jahres sind für die Dauer des nächsten Jahres unter Berücksichtigung des voraussichtlichen Bedarfes die Anzahl der Spruchsenate, deren Vorsitzende und die übrigen Mitglieder sowie die Reihenfolge, in der diese im Falle der Verhinderung des zunächst berufenen Senatsmitgliedes einzutreten haben, zu bestimmen. Jedes Mitglied kann auch mehreren Senaten angehören.
 (2) Bei der Einrichtung der Spruchsenate ist jeweils vorzusehen
 - a) mindestens ein Senat, dessen Laienbeisitzer von gesetzlichen Berufsvertretungen selbständiger Berufe entsendet sind, und
 - b) mindestens ein Senat, dessen Laienbeisitzer von gesetzlichen Berufsvertretungen unselbständiger Berufe entsendet sind.
 (3) Die Geschäfte sind für jedes Jahr im Voraus unter die Senate so zu verteilen, dass die Durchführung des Verfahrens und die Fällung der Entscheidung bei selbständig berufstätigen Beschuldigten einem nach Abs. 2 lit. a zusammengesetzten Senat oder dessen Mitglied und bei unselbständig berufstätigen Beschuldigten einem nach Abs. 2 lit. b zusammengesetzten Senat oder dessen Mitglied obliegt. Die Zuordnung zu einer Berufsgruppe bleibt bei Pensionierung oder Arbeitslosigkeit bestehen. Wird gegen einen Beschuldigten, der beiden oder keiner der vorgenannten Berufsgruppen angehört, oder wird im selben Verfahren gegen mehrere Beschuldigte verhandelt, die verschiedenen der vorgenannten Berufsgruppen angehören, so obliegt die Führung des Verfahrens einem nach Abs. 2 lit. a zusammengesetzten Senat; gleiches gilt, wenn gegen ein Mitglied eines zur gesetzlichen Vertretung berufenen Organs einer juristischen Person (§ 36 Abs. 2 Z 1 des Arbeitsverfassungsgesetzes) oder gegen einen leitenden Angestellten (§ 36 Abs. 2 Z 3 des Arbeitsverfassungsgesetzes) wegen eines im Rahmen dieser Funktion begangenen Finanzvergehens verhandelt wird.
+(3a) Die Geschäfte betreffend die Aufgaben der Vorsitzenden der Spruchsenate nach den §§ 85 Abs. 2, 86 Abs. 1, 89 Abs. 5, 92b Abs. 3, 93 Abs. 1 und 99 Abs. 3a und Abs. 6 sowie nach § 8g Abs. 4 Finanzstrafzusammenarbeitsgesetz – FinStrZG, BGBl. I Nr. 105/2014, sind für jedes Jahr im Voraus unter diesen zu verteilen. Abs. 4 und 5 gelten sinngemäß.
 (4) Soweit dies für den ordentlichen Geschäftsgang erforderlich ist, kann die Zusammensetzung der Senate und deren Geschäftsverteilung für den Rest des Jahres geändert werden, wenn Veränderungen im Stand der Senatsmitglieder eingetreten sind oder wenn dies wegen Überlastung eines Senates oder einzelner Mitglieder notwendig ist.
 (5) Bedarf die Zusammensetzung der Senate und deren Geschäftsverteilung in den folgenden Jahren keiner Änderung, so bleibt die nach Abs. 1 bis 4 bestimmte Zusammensetzung und Geschäftsverteilung bis zu ihrer Änderung in Kraft.
 (6) Die Zusammensetzung der Spruchsenate und deren Geschäftsverteilung hat der Vorstand der Finanzstrafbehörde, bei der die Spruchsenate eingerichtet sind, zu bestimmen.
+(7) Die Verteilung der Geschäfte unter die Vorsitzenden der Spruchsenate nach Abs. 3a hat der Vorstand der Finanzstrafbehörde, bei der die Spruchsenate eingerichtet sind, zu bestimmen.
 
 ## Art. 1 § 69
-<!-- {"label":"Art. 1 § 69","id":"NOR40218778","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"Art. 1 § 69","id":"NOR40273566","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
 
-§ 69. Die Zusammensetzung der Senate und deren Geschäftsverteilung sind auf der Internet-Seite des Bundesministeriums für Finanzen (www.bmf.gv.at) zu veröffentlichen. Sie sind auch zur Einsicht in der jeweils gemäß § 65 Abs. 2 eingerichteten Geschäftsstelle aufzulegen oder an einer dortigen Amtstafel anzuschlagen.
+§ 69. Die Zusammensetzung der Senate und deren Geschäftsverteilung sowie die Verteilung der Geschäfte unter die Vorsitzenden der Spruchsenate sind auf der Internet-Seite des Bundesministeriums für Finanzen (www.bmf.gv.at) zu veröffentlichen. Sie sind auch zur Einsicht in der jeweils gemäß § 65 Abs. 2 eingerichteten Geschäftsstelle aufzulegen oder an einer dortigen Amtstafel anzuschlagen.
 
 ## Art. 1 § 70
 <!-- {"label":"Art. 1 § 70","id":"NOR40218779","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
@@ -853,9 +858,9 @@ Die Durchführung des Beschwerdeverfahrens vor der mündlichen Verhandlung oblie
 (2) Die Laienbeisitzer haben Anspruch auf Vergütung der Reise(Fahrt)auslagen und der Aufenthaltskosten, die ihnen durch ihre Tätigkeit in den Spruchsenaten erwachsen. Sie haben ferner Anspruch auf Entschädigung für die durch diese Tätigkeit verursachte Zeitversäumnis. Hinsichtlich der Höhe der Vergütungen und Entschädigungen und hinsichtlich der Voraussetzungen, unter denen sie zu leisten sind, sind die für Schöffen im gerichtlichen Strafverfahren geltenden Bestimmungen anzuwenden. Die Bemessung der Vergütung obliegt dem Amt für Betrugsbekämpfung und dem Zollamt Österreich für die bei ihnen eingerichteten Spruchsenate.
 
 ## Art. 1 § 71
-<!-- {"label":"Art. 1 § 71","id":"NOR40144889","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"Art. 1 § 71","id":"NOR40273567","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
 
-§ 71. Die Angelobung der Mitglieder der Spruchsenate ist durch den Vorstand der Finanzstrafbehörde, bei der der Senat eingerichtet ist, nach den Angelobungsbestimmungen des Bundesfinanzgerichtsgesetzes (BFGG), BGBl. I Nr. 14/2013, vorzunehmen.
+§ 71. Die Laienbeisitzer haben vor ihrer ersten Verwendung als Beisitzer vor dem Vorsitzenden des Spruchsenates zu geloben: „Ich gelobe, dass ich die Gesetze der Republik Österreich befolgen und alle mit meinem Amte verbundenen Pflichten treu und gewissenhaft erfüllen werde.“
 
 ## Art. 1 § 71a
 <!-- {"label":"Art. 1 § 71a","id":"NOR40149212","since":"2014-01-01","amended_by":"BGBl. I Nr. 70/2013"} -->
@@ -868,14 +873,14 @@ Die Durchführung des Beschwerdeverfahrens vor der mündlichen Verhandlung oblie
 (5) Die fachkundigen Laienrichter der Senate für Finanzstrafrecht beim Bundesfinanzgericht haben Anspruch auf Vergütung gemäß § 70. Die Bemessung obliegt dem Bundesfinanzgericht.
 
 ## Art. 1 § 72
-<!-- {"label":"Art. 1 § 72","id":"NOR40205280","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"Art. 1 § 72","id":"NOR40273568","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 **C. Befangenheit von Organen.**
 § 72. (1) Die Organe der Finanzstrafbehörden und des Bundesfinanzgerichtes haben sich der Ausübung ihres Amtes zu enthalten und ihre Vertretung zu veranlassen:
 - a) wenn es sich um ihre eigene Finanzstrafsache oder um jene eines ihrer Angehörigen (§ 72 StGB) oder jene einer Person unter ihrer gesetzlichen Vertretung handelt;
 - b) wenn sie als Vertreter des Beschuldigten oder eines Nebenbeteiligten bestellt sind oder innerhalb der letzten fünf Jahre bestellt waren, als Zeugen oder Sachverständige vernommen wurden oder vernommen werden sollen oder als Anzeiger aufgetreten sind.
-- c) als Mitglieder eines Spruchsenates in jenen Strafsachen, in denen sie im Untersuchungsverfahren, insbesondere auch nach den §§ 85 Abs. 2, 86 Abs. 1, 89 Abs. 5 und 93 Abs. 1, oder in dem damit im Zusammenhang stehenden Abgabenverfahren tätig waren;
-- d) bei der Entscheidung über Rechtsmittel in jenen Strafsachen, in denen sie im Untersuchungsverfahren, insbesondere auch nach den §§ 85 Abs. 7, 87 Abs. 2, 89 Abs. 6 und 93 Abs. 7, oder in dem damit im Zusammenhang stehenden Abgabenverfahren tätig waren oder an der Erlassung des angefochtenen Erkenntnisses (Bescheides) mitgewirkt haben;
+- c) als Mitglieder eines Spruchsenates in jenen Strafsachen, in denen sie im Untersuchungsverfahren, insbesondere auch nach den §§ 85 Abs. 2, 86 Abs. 1, 89 Abs. 5, 92b Abs. 3 und 93 Abs. 1, oder in dem damit im Zusammenhang stehenden Abgabenverfahren tätig waren;
+- d) bei der Entscheidung über Rechtsmittel in jenen Strafsachen, in denen sie im Untersuchungsverfahren, insbesondere auch nach den §§ 92b Abs. 9, 92h Abs. 4 und 93 Abs. 7, oder in dem damit im Zusammenhang stehenden Abgabenverfahren tätig waren oder an der Erlassung des angefochtenen Erkenntnisses (Bescheides) mitgewirkt haben;
 - e) wenn sonstige wichtige Gründe vorliegen, die geeignet sind, ihre volle Unbefangenheit in Zweifel zu ziehen.
 (2) Bei Gefahr im Verzug hat, wenn die Vertretung durch ein anderes Organ nicht sogleich bewirkt werden kann, auch das befangene Organ die unaufschiebbaren Amtshandlungen vozunehmen; dies gilt nicht in den im Abs. 1 lit. a bezeichneten Fällen.
 
@@ -893,20 +898,20 @@ Die Durchführung des Beschwerdeverfahrens vor der mündlichen Verhandlung oblie
 (4) Gegen die gemäß Abs. 1 bis 3 über die Ablehnung ergehenden Entscheidungen ist ein abgesondertes Rechtsmittel nicht zulässig. Wird die Ablehnung als begründet anerkannt, so hat sich der Abgelehnte von diesem Zeitpunkt an der Ausübung seines Amtes zu enthalten.
 
 ## Art. 1 § 74a
-<!-- {"label":"Art. 1 § 74a","id":"NOR40271137","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"Art. 1 § 74a","id":"NOR40273569","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 **D. Rechtsschutzbeauftragter**
-§ 74a. (1) Zur Wahrnehmung des besonderen Rechtsschutzes im verwaltungsbehördlichen Finanzstrafverfahren ist beim Bundesminister für Finanzen ein Rechtsschutzbeauftragter mit zwei Stellvertretern eingerichtet. Sie sind bei der Besorgung der ihnen nach dem Finanzstrafgesetz zukommenden Aufgaben unabhängig und weisungsfrei. Sie sind verpflichtet, die ihnen ausschließlich aus ihrer amtlichen Tätigkeit bekannt gewordenen Tatsachen geheim zu halten, soweit und solange dies aus den in § 6 Abs. 1 des IFG genannten Gründen erforderlich und verhältnismäßig ist, und sie unterliegen der abgabenrechtlichen Geheimhaltungspflicht (§ 48a BAO).
+§ 74a. (1) Zur Wahrnehmung des besonderen Rechtsschutzes im verwaltungsbehördlichen Finanzstrafverfahren ist beim Bundesminister für Finanzen ein Rechtsschutzbeauftragter mit der erforderlichen Anzahl an Stellvertretern eingerichtet. Sie sind bei der Besorgung der ihnen nach dem Finanzstrafgesetz zukommenden Aufgaben unabhängig und weisungsfrei. Sie sind verpflichtet, die ihnen ausschließlich aus ihrer amtlichen Tätigkeit bekannt gewordenen Tatsachen geheim zu halten, soweit und solange dies aus den in § 6 Abs. 1 des IFG genannten Gründen erforderlich und verhältnismäßig ist, und sie unterliegen der abgabenrechtlichen Geheimhaltungspflicht (§ 48a BAO).
 (2) Der Rechtsschutzbeauftragte und seine Stellvertreter müssen besondere Kenntnisse und Erfahrungen auf dem Gebiet der Grund- und Freiheitsrechte aufweisen und mindestens fünf Jahre in einem Beruf tätig gewesen sein, in dem der Abschluss des Studiums der Rechtswissenschaften Berufsvoraussetzung ist. Beamte des Dienststandes und Vertragsbedienstete des Bundesministeriums für Finanzen sowie dessen nachgeordneter Dienststellen, Richter und Staatsanwälte des Dienststandes, Rechtsanwälte, die in die Liste der Rechtsanwälte eingetragen sind, und andere Personen, die vom Amt eines Geschworenen oder Schöffen ausgeschlossen oder zu diesem nicht zu berufen sind (§§ 2 und 3 des Geschworenen- und Schöffengesetzes 1990) dürfen nicht bestellt werden.
 (3) Die Bestellung des Rechtsschutzbeauftragten und seiner Stellvertreter erlischt bei Verzicht, im Todesfall oder mit Wirksamkeit der Neu- oder Wiederbestellung. Bei Vorliegen von Befangenheitsgründen im Sinne des § 72 Abs. 1 hat sich der Rechtsschutzbeauftragte von dem Zeitpunkt, zu dem ihm der Grund bekannt geworden ist, des Einschreitens in der Sache zu enthalten.
 (4) Der Rechtsschutzbeauftragte und seine Stellvertreter haben gleiche Rechte und Pflichten. Sie werden vom Bundesminister für Finanzen nach Anhörung der Präsidenten des Nationalrates sowie der Präsidenten des Verfassungsgerichtshofes und des Verwaltungsgerichtshofes auf die Dauer von fünf Jahren bestellt. Wiederbestellungen sind zulässig.
 (5) Der Bundesminister für Finanzen stellt dem Rechtsschutzbeauftragten die zur Bewältigung der administrativen Tätigkeit notwendigen Personal- und Sacherfordernisse zur Verfügung. Dem Rechtsschutzbeauftragten und seinen Stellvertretern gebührt für die Erfüllung ihrer Aufgaben eine Entschädigung. Der Bundesminister für Finanzen ist ermächtigt, mit Verordnung Pauschalsätze für die Bemessung dieser Entschädigung festzusetzen.
 
 ## Art. 1 § 74b
-<!-- {"label":"Art. 1 § 74b","id":"NOR40271138","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"Art. 1 § 74b","id":"NOR40273570","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 § 74b. (1) Die Finanzstrafbehörden sind verpflichtet, den Rechtsschutzbeauftragten über Auskunftsverlangen (§ 99 Abs. 3a) und die Information Betroffener darüber ehestmöglich zu informieren. Dem Rechtschutzbeauftragten obliegt die Prüfung der nach diesem Absatz erstatteten Meldungen. Dem Rechtsschutzbeauftragten steht gegen die Anordnung nach § 99 Abs. 3a Beschwerde an das Bundesfinanzgericht zu; dieses Recht erlischt mit dem Ablauf der Beschwerdefrist des Beschuldigten.
-(2) Wurde gemäß § 99 Abs. 6 die Zustellung an den Beschuldigten und die Verfügungsberechtigten vorläufig aufgeschoben, ist dies dem Rechtsschutzbeauftragten unter Anschluss der Anordnung samt Auskunftsersuchen unverzüglich mitzuteilen. Dem Rechtsschutzbeauftragten steht in diesem Fall gegen die Anordnung nach § 99 Abs. 6 erster Satz Beschwerde an das Bundesfinanzgericht zu. Die Beschwerde-frist (§ 150 Abs. 2) beginnt mit dem Einlangen der Mitteilung zu laufen.
+(2) Wurde gemäß § 99 Abs. 6 die Zustellung an den Beschuldigten und die Verfügungsberechtigten vorläufig aufgeschoben, ist dies dem Rechtsschutzbeauftragten unter Anschluss der Anordnung samt Auskunftsersuchen unverzüglich mitzuteilen. Dem Rechtsschutzbeauftragten steht in diesem Fall gegen die Anordnung nach § 99 Abs. 6 erster Satz Beschwerde an das Bundesfinanzgericht zu. Die Beschwerdefrist (§ 150 Abs. 2) beginnt mit dem Einlangen der Mitteilung zu laufen.
 (3) Die Finanzstrafbehörden haben dem Rechtsschutzbeauftragten bei der Wahrnehmung seiner Aufgaben jederzeit Einblick in alle erforderlichen Unterlagen und Aufzeichnungen zu gewähren, ihm auf Verlangen Abschriften (Ablichtungen) einzelner Aktenstücke unentgeltlich auszufolgen und alle erforderlichen Auskünfte zu erteilen; insofern kann ihm gegenüber eine gesetzliche Pflicht zur Geheimhaltung nicht geltend gemacht werden.
 (4) Der Rechtsschutzbeauftragte erstattet dem Bundesminister für Finanzen jährlich bis spätestens 31. März des Folgejahres einen Bericht über seine Tätigkeit und Wahrnehmungen im Rahmen seiner Aufgabenerfüllung nach dem Finanzstrafgesetz.
 
@@ -925,12 +930,12 @@ Die Durchführung des Beschwerdeverfahrens vor der mündlichen Verhandlung oblie
 - b) Personen, die nach § 28 zur Haftung herangezogen werden können (Haftungsbeteiligte).
 
 ## Art. 1 § 77
-<!-- {"label":"Art. 1 § 77","id":"NOR40261205","since":"2024-04-18","amended_by":"BGBl. I Nr. 34/2024"} -->
+<!-- {"label":"Art. 1 § 77","id":"NOR40273571","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 § 77. (1) Beschuldigte haben das Recht, in jeder Lage des Verfahrens den Beistand eines Verteidigers in Anspruch zu nehmen oder über ausdrückliche Erklärung auf die Inanspruchnahme eines Verteidigers zu verzichten und sich selbst zu verteidigen. Die Erklärung ist für das weitere Verfahren nicht bindend. Im Falle des Verzichts ist der Beschuldigte auf die Folgen dieses Verzichts und die jederzeitige Möglichkeit, diesen zu widerrufen, hinzuweisen. Die Erklärung ist in der Niederschrift über die Vernehmung festzuhalten Beschuldigte können sich durch Verteidiger auch vertreten lassen, soweit nicht ihr persönliches Erscheinen ausdrücklich gefordert wird. Als Verteidiger sind die in § 48 Abs. 1 Z 5 StPO genannten Personen sowie Steuerberater zugelassen. Bevollmächtigte Gesellschaften dürfen nur durch selbständig berufsbefugte natürliche Personen handeln. Nicht zugelassen sind Personen, gegen die ein Verfahren wegen Beteiligung an demselben Finanzvergehen oder wegen Begünstigung hinsichtlich dieses Finanzvergehens anhängig ist. Nebenbeteiligte können sich durch voll handlungsfähige Personen (Bevollmächtigte) vertreten lassen, soweit nicht ihr persönliches Erscheinen ausdrücklich gefordert wird. Widersprechen Erklärungen des Beschuldigten jenen des Verteidigers, so gelten die Erklärungen des Beschuldigten; Entsprechendes gilt für einander widersprechende Erklärungen des Nebenbeteiligten und des Bevollmächtigten.
 (2) Die Vorschriften der Bundesabgabenordnung über die Bevollmächtigung gelten mit Ausnahme von § 83 Abs. 4 sinngemäß.
-(3) Ist in Verfahren, in denen die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses gemäß § 58 Abs. 2 einem Spruchsenat obliegt, der Beschuldigte außerstande, ohne Beeinträchtigung des für ihn und seine Familie, für deren Unterhalt er zu sorgen hat, zu einer einfachen Lebensführung notwendigen Unterhalts die Kosten der Verteidigung zu tragen, so hat die Finanzstrafbehörde auf Antrag des Beschuldigten, wenn und soweit dies im Interesse der Rechtspflege, vor allem im Interesse einer zweckentsprechenden Verteidigung, erforderlich ist, dem Beschuldigten für das gesamte Verfahren oder für einzelne Verfahrenshandlungen einen Verteidiger beizugeben, dessen Kosten er nicht zu tragen hat.
-(3a) Im Falle der Entscheidung über die Verwahrung nach § 85 oder einer Untersuchungshaft nach § 86 hat die Finanzstrafbehörde dem im Sinne des § 77 Abs. 3 bedürftigen Beschuldigten auf dessen Antrag einen Verteidiger beizugeben, dessen Kosten er nicht zu tragen hat.
+(3) Ist in Verfahren, in denen die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses gemäß § 58 Abs. 2 einem Spruchsenat obliegt, der Beschuldigte außerstande, ohne Beeinträchtigung des für ihn und seine Familie, für deren Unterhalt er zu sorgen hat, zu einer einfachen Lebensführung notwendigen Unterhalts die Kosten der Verteidigung zu tragen, so hat die Finanzstrafbehörde auf Antrag des Beschuldigten, wenn und soweit dies im Interesse der Rechtspflege, vor allem im Interesse einer zweckentsprechenden Verteidigung, erforderlich ist, dem Beschuldigten für das gesamte Verfahren oder für einzelne Verfahrenshandlungen einen Verteidiger beizugeben, dessen Kosten er nicht zu tragen hat. Über den Antrag des Beschuldigten hat die Finanzstrafbehörde unverzüglich zu entscheiden; die Beigebung eines Verteidigers hat stets vor der Vernehmung des Beschuldigten zu erfolgen. Die Beigebung eines Verteidigers ist im Sinne dieser Bestimmung jedenfalls erforderlich, wenn der Beschuldigte schutzbedürftig (§ 61 Abs. 2 Z 2 StPO) ist.
+(3a) Im Falle der Entscheidung über die Festnahme und vorläufige Verwahrung nach § 85 oder über die Verhängung der Untersuchungshaft nach § 86 hat die Finanzstrafbehörde dem im Sinne des Abs. 3 bedürftigen Beschuldigten auf dessen Antrag einen Verteidiger, im Fall eines entsprechenden Antrages für die gesamte Zeit der Verwahrung oder Untersuchungshaft, beizugeben, dessen Kosten er nicht zu tragen hat. Über einen solchen Antrag hat die Finanzstrafbehörde unverzüglich zu entscheiden; die Beigebung eines Verteidigers hat stets vor der Vernehmung des Beschuldigten zu erfolgen. Abs. 3 letzter Satz gilt sinngemäß.
 (4) Ist ein Verteidiger beizugeben, so hat die Finanzstrafbehörde dies der Kammer der Steuerberater und Wirtschaftsprüfer mitzuteilen, damit diese einen Steuerberater als Verteidiger bestelle. Von der Bestellung hat die Kammer die Finanzstrafbehörde zu verständigen. Die Kosten der Verteidigung trägt die Kammer.
 (5) Mehreren Beschuldigten eines Verfahrens kann ein gemeinsamer Verteidiger beigegeben werden, doch ist für eine abgesonderte Verteidigung der Beschuldigten zu sorgen, bei denen sich ein Widerstreit der Interessen zeigt.
 (6) Beantragt der Beschuldigte die Beigabe eines Verteidigers innerhalb einer für eine Verfahrenshandlung offenstehenden Frist, so beginnt diese Frist mit der Zustellung der Mitteilung, wen die Kammer als Verteidiger bestellt hat, oder des Bescheides, mit dem der Antrag abgewiesen wurde, von neuem zu laufen.
@@ -944,9 +949,9 @@ Die Durchführung des Beschwerdeverfahrens vor der mündlichen Verhandlung oblie
 (3) Der verhaftete Beschuldigte kann sich mit seinem Verteidiger verständigen, ohne dabei überwacht zu werden.
 
 ## Art. 1 § 79
-<!-- {"label":"Art. 1 § 79","id":"NOR12057319","since":"1999-08-18","amended_by":"BGBl. I Nr. 164/1999"} -->
+<!-- {"label":"Art. 1 § 79","id":"NOR40273572","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
 
-§ 79. (1) Die Finanzstrafbehörde hat dem Beschuldigten und den Nebenbeteiligten in jeder Lage des Verfahrens und auch nach dessen Abschluß die Einsicht und Abschriftnahme der Akten oder Aktenteile zu gestatten, deren Kenntnis zur Geltendmachung oder Verteidigung ihrer finanzstrafrechtlichen oder abgabenrechtlichen Interessen oder zur Erfüllung solcher Pflichten erforderlich ist; sie kann ihnen statt dessen auch Abschriften (Ablichtungen) ausfolgen. Sind Beschuldigte oder Nebenbeteiligte blind oder hochgradig sehbehindert und nicht durch Verteidiger oder Bevollmächtigte vertreten, so hat ihnen die Finanzstrafbehörde auf Verlangen den Inhalt der Akten oder Aktenteile durch Verlesung oder nach Maßgabe der vorhandenen technischen Möglichkeiten in sonst geeigneter Weise zur Kenntnis zu bringen.
+§ 79. (1) Die Finanzstrafbehörde hat dem Beschuldigten und den Nebenbeteiligten in jeder Lage des Verfahrens und auch nach dessen Abschluss die Einsicht und Abschriftnahme der ihre Sache betreffenden Akten oder Aktenteile zu gestatten; sie kann ihnen stattdessen auch Abschriften (Kopien) ausfolgen. Sind Beschuldigte oder Nebenbeteiligte blind oder hochgradig sehbehindert und nicht durch Verteidiger oder Bevollmächtigte vertreten, so hat ihnen die Finanzstrafbehörde auf Verlangen den Inhalt der Akten oder Aktenteile durch Verlesung oder nach Maßgabe der vorhandenen technischen Möglichkeiten in sonst geeigneter Weise zur Kenntnis zu bringen.
 (2) Von der Akteneinsicht ausgenommen sind Beratungsprotokolle, Amtsvorträge, Erledigungsentwürfe und sonstige Schriftstücke (Mitteilungen anderer Behörden, Meldungen, Berichte und dergleichen), deren Einsichtnahme eine Schädigung berechtigter Interessen dritter Personen herbeiführen würde.
 (3) Im Untersuchungsverfahren können Aktenstücke vorläufig von der Einsichtnahme ausgenommen werden, wenn besondere Umstände befürchten lassen, daß durch eine sofortige Kenntnisnahme die Untersuchung erschwert werden könnte; die Einsichtnahme ist jedoch noch vor Abschluß des Untersuchungsverfahrens zu gestatten.
 (4) Gegen die Verweigerung der Akteneinsicht ist ein abgesondertes Rechtsmittel nicht zulässig.
@@ -985,16 +990,16 @@ Die Durchführung des Beschwerdeverfahrens vor der mündlichen Verhandlung oblie
 (3) Der Einleitung eines Strafverfahrens ist die erste Vernehmung einer Person als Beschuldigter durch eine andere Dienststelle der Finanzverwaltung als durch die Finanzstrafbehörde gleichzuhalten.
 
 ## Art. 1 § 84
-<!-- {"label":"Art. 1 § 84","id":"NOR40267248","since":"2025-01-01","amended_by":"BGBl. I Nr. 157/2024"} -->
+<!-- {"label":"Art. 1 § 84","id":"NOR40273573","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 § 84. (1) Dem Beschuldigten ist vor Beginn der ersten Vernehmung mitzuteilen, welcher Tat er verdächtig ist; er ist im Sinne des Abs. 2 und darüber zu informieren, dass er berechtigt sei, sich zur Sache zu äußern oder nicht auszusagen und sich zuvor mit einem Verteidiger zu beraten. Der Beschuldigte ist auch darauf aufmerksam zu machen, dass seine Aussage seiner Verteidigung dienen, aber auch als Beweis gegen ihn Verwendung finden könne.
-(2) Der Beschuldigte hat das Recht, seiner Vernehmung einen Verteidiger beizuziehen. § 77 Abs. 1 gilt sinngemäß. Der Verteidiger darf sich an der Vernehmung beteiligen, indem er nach deren Abschluss oder nach thematisch zusammenhängenden Abschnitten ergänzende Fragen an den Beschuldigten richtet oder Erklärungen abgibt. Während der Vernehmung darf sich der Beschuldigte nicht mit dem Verteidiger über die Beantwortung einzelner Fragen beraten. Von der Beiziehung eines Verteidigers darf nur abgesehen werden, soweit dies auf Grund besonderer Umstände unbedingt erforderlich erscheint, um eine erhebliche Gefährdung der Ermittlungen oder eine Beeinträchtigung von Beweismitteln abzuwenden. In diesem Fall ist dem Beschuldigten sogleich oder innerhalb von 24 Stunden eine Begründung bekanntzugeben. Gegen die Absehung von der Beiziehung eines Verteidigers ist eine Beschwerde an das Bundesfinanzgericht zulässig.
+(2) Der Beschuldigte hat das Recht, seiner Vernehmung einen Verteidiger beizuziehen. § 77 Abs. 1 gilt sinngemäß. Nimmt der Beschuldigte dieses Recht in Anspruch, so ist die Vernehmung bis zum Eintreffen des Verteidigers aufzuschieben. Der Verteidiger darf sich an der Vernehmung beteiligen, indem er nach deren Abschluss oder nach thematisch zusammenhängenden Abschnitten ergänzende Fragen an den Beschuldigten richtet oder Erklärungen abgibt. Während der Vernehmung darf sich der Beschuldigte nicht mit dem Verteidiger über die Beantwortung einzelner Fragen beraten. Von der Beiziehung eines Verteidigers darf nur abgesehen werden, soweit dies auf Grund besonderer Umstände unbedingt erforderlich erscheint, um eine erhebliche Gefährdung der Ermittlungen oder eine Beeinträchtigung von Beweismitteln abzuwenden. In diesem Fall ist dem Beschuldigten sogleich oder innerhalb von 24 Stunden eine Begründung bekanntzugeben. Gegen die Absehung von der Beiziehung eines Verteidigers ist eine Beschwerde an das Bundesfinanzgericht zulässig.
 (3) Beschuldigte und Nebenbeteiligte sind bei Beginn ihrer ersten Vernehmung über Vor- und Zunamen, Tag und Ort der Geburt, Staatsbürgerschaft, Familienstand, Beschäftigung und Wohnort, die Beschuldigten überdies über Vermögens-, Einkommens- und Familienverhältnisse sowie über allfällige Vorstrafen wegen Finanzvergehen zu befragen. Sind die Angaben hierüber schon in den Akten enthalten, so sind sie zur Anerkennung oder Richtigstellung vorzuhalten.
 (4) Beschuldigte und Nebenbeteiligte dürfen zur Beantwortung der an sie gestellten Fragen nicht gezwungen werden. Sie dürfen nicht durch Zwangsmittel, Drohungen, Versprechungen oder Vorspiegelungen zu Äußerungen genötigt oder bewogen werden. Die Stellung von Fragen, in welchen eine nicht zugestandene Tatsache als bereits zugestanden angenommen wird, ist nicht zulässig. Fragen, wodurch Umstände vorgehalten werden, die erst durch die Antwort festgestellt werden sollen, dürfen erst dann gestellt werden, wenn die Befragten nicht in anderer Weise zu einer Erklärung über dieselben geführt werden konnten; die Fragen sind in solchen Fällen wörtlich in die Niederschrift über die Vernehmung aufzunehmen. Beschuldigte und Nebenbeteiligte dürfen nicht durch Zwangsstrafen zur Herausgabe von Tatgegenständen und Beweismitteln verhalten werden.
 (5) Der Vernehmung ist ein Dolmetscher gemäß § 57 Abs. 4 beizuziehen, wenn der Beschuldigte oder ein Nebenbeteiligter der Verhandlungssprache nicht hinreichend kundig, gehörlos oder hochgradig hör- oder sprachbehindert ist.
 
 ## Art. 1 § 85
-<!-- {"label":"Art. 1 § 85","id":"NOR40261207","since":"2024-04-18","amended_by":"BGBl. I Nr. 34/2024"} -->
+<!-- {"label":"Art. 1 § 85","id":"NOR40273574","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 **B. Festnahme, Vorführung, vorläufige Verwahrung und Untersuchungshaft.**
 § 85. (1) Die Finanzstrafbehörde kann zum Zweck der Vorführung und vorläufigen Verwahrung die Festnahme des eines vorsätzlichen Finanzvergehens, mit Ausnahme einer Finanzordnungswidrigkeit, Verdächtigen anordnen:
@@ -1002,7 +1007,7 @@ Die Durchführung des Beschwerdeverfahrens vor der mündlichen Verhandlung oblie
 - b) wenn er flüchtig ist oder sich verborgen hält oder wenn auf Grund bestimmter Tatsachen die Gefahr besteht, er werde wegen der Größe der ihm mutmaßlich bevorstehenden Strafe oder aus anderen Gründen flüchten oder sich verborgen halten;
 - c) wenn er andere an der Tat Beteiligte, Hehler, Zeugen oder Sachverständige zu beeinflussen, die Spuren der Tat zu beseitigen oder sonst die Ermittlung der Wahrheit zu erschweren versucht hat oder wenn auf Grund bestimmter Tatsachen die Gefahr besteht, er werde dies versuchen; oder
 - d) wenn auf Grund bestimmter Tatsachen anzunehmen ist, er werde das ihm angelastete versuchte Finanzvergehen ausführen oder in unmittelbarer Folge ein weiteres gleichartiges Finanzvergehen begehen.
-(2) Die Anordnung der Festnahme bedarf eines Bescheides des Vorsitzenden des Spruchsenates, dem gemäß § 58 Abs. 2 unter den dort vorgesehenen Voraussetzungen die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses obliegen würde. Auf Grund dieser Anordnung sind die Organe der Finanzstrafbehörden, des Zollamtes Österreich und des öffentlichen Sicherheitsdienstes zur Festnahme der verdächtigen Personen befugt. Der Bescheid muß sogleich bei der Festnahme oder doch innerhalb der nächsten 24 Stunden dem Festgenommenen zugestellt werden.
+(2) Die Anordnung der Festnahme bedarf eines Bescheides des Vorsitzenden eines Spruchsenates (§ 65 Abs. 1). Auf Grund dieser Anordnung sind die Organe der Finanzstrafbehörden, des Zollamtes Österreich und des öffentlichen Sicherheitsdienstes zur Festnahme der verdächtigen Personen befugt. Der Bescheid muß sogleich bei der Festnahme oder doch innerhalb der nächsten 24 Stunden dem Festgenommenen zugestellt werden.
 (3) Ausnahmsweise kann die Festnahme durch die im Abs. 2 genannten Organe auch ohne schriftliche Anordnung vorgenommen werden
 - a) in den Fällen des Abs. 1 lit. a sowie
 - b) in den Fällen des Abs. 1 lit. b bis d, wenn die Einholung der schriftlichen Anordnung wegen Gefahr im Verzug nicht tunlich ist.
@@ -1014,9 +1019,9 @@ Dem Festgenommenen sind die Gründe für die Festnahme und für die Annahme von 
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 14/2013)
 
 ## Art. 1 § 86
-<!-- {"label":"Art. 1 § 86","id":"NOR12043117","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
+<!-- {"label":"Art. 1 § 86","id":"NOR40273575","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
 
-§ 86. (1) Die Untersuchungshaft ist vom Vorsitzenden des Spruchsenates zu verhängen, dem gemäß § 58 Abs. 2 unter den dort vorgesehenen Voraussetzungen die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses obliegen würde. Sie darf nur verhängt werden, wenn der Verwahrte auch nach seiner Vernehmung dringend eines vorsätzlichen Finanzvergehens, mit Ausnahme einer Finanzordnungswidrigkeit, verdächtig bleibt und auf Grund bestimmter Tatsachen die Gefahr besteht, er werde auf freiem Fuße
+§ 86. (1) Die Untersuchungshaft ist vom Vorsitzenden eines Spruchsenates (§ 65 Abs. 1) zu verhängen. Sie darf nur verhängt werden, wenn der Verwahrte auch nach seiner Vernehmung dringend eines vorsätzlichen Finanzvergehens, mit Ausnahme einer Finanzordnungswidrigkeit, verdächtig bleibt und auf Grund bestimmter Tatsachen die Gefahr besteht, er werde auf freiem Fuße
 - a) wegen der Größe der ihm mutmaßlich bevorstehenden Strafe oder aus anderen Gründen flüchten oder sich verborgen halten (Fluchtgefahr),
 - b) andere an der Tat Beteiligte, Hehler, Zeugen oder Sachverständige zu beeinflussen, die Spuren der Tat zu beseitigen oder sonst die Ermittlung der Wahrheit zu erschweren versuchen (Verdunkelungsgefahr) oder
 - c) das ihm angelastete versuchte Finanzvergehen ausführen (Ausführungsgefahr) oder in unmittelbarer Folge ein weiteres gleichartiges Finanzvergehen begehen (Begehungsgefahr).
@@ -1055,16 +1060,17 @@ Die Anwendung gelinderer Mittel ist aufzuheben, sobald ihre Voraussetzungen nich
 - d) wenn der Vollzug einer verhängten Freiheitsstrafe begonnen hat.
 
 ## Art. 1 § 89
-<!-- {"label":"Art. 1 § 89","id":"NOR40205284","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"Art. 1 § 89","id":"NOR40273576","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 **C. Beschlagnahme.**
+**1. Beschlagnahme von Gegenständen.**
 § 89. (1) Die Finanzstrafbehörde hat mit Bescheid die Beschlagnahme von verfallsbedrohten Gegenständen und von Gegenständen, die als Beweismittel in Betracht kommen, anzuordnen, wenn dies zur Sicherung des Verfalls oder zur Beweissicherung geboten ist. Der Bescheid ist dem anwesenden Inhaber des in Beschlag zu nehmenden Gegenstandes bei der Beschlagnahme zuzustellen; ist der Inhaber nicht anwesend, so ist der Bescheid nach § 23 des Zustellgesetzes zu hinterlegen.
 (2) Bei Gefahr im Verzug sind neben den Organen der Finanzstrafbehörden auch die Organe der Abgabenbehörden und des öffentlichen Sicherheitsdienstes berechtigt, die im Abs. 1 bezeichneten Gegenstände auch dann in Beschlag zu nehmen, wenn eine Anordnung der Finanzstrafbehörde nicht vorliegt. In diesem Fall sind dem anwesenden Inhaber die Gründe für die Beschlagnahme und für die Annahme von Gefahr im Verzug mündlich bekanntzugeben und in einer Niederschrift festzuhalten. Die beschlagnahmten Gegenstände sind, falls nicht nach § 90 Abs. 1 zweiter Satz vorgegangen wird, der zuständigen Finanzstrafbehörde abzuführen.
 (3) Beweismittel, auf die sich eine gesetzlich anerkannte Pflicht zur Verschwiegenheit erstreckt, unterliegen bei dem zur Verschwiegenheit Verpflichteten der Beschlagnahme nur,
 - a) soweit begründeter Verdacht besteht, daß dieser selbst Beteiligter, Hehler oder Begünstigender in bezug auf das Finanzvergehen ist, oder
 - b) wenn es sich um Bücher oder Aufzeichnungen nach den §§ 124 bis 130 BAO oder um dazugehörende Belege oder um solche Gegenstände, welche zur Begehung des Finanzvergehens bestimmt waren oder diese erleichtert haben oder die aus dem Finanzvergehen herrühren, handelt.
 (4) In den Fällen des Abs. 3 lit. b unterliegen Gegenstände, die zum Zwecke der Beratung oder Verteidigung des Beschuldigten durch eine gemäß § 77 Abs. 1 als Verteidiger zugelassene Person zu deren Information von dieser oder vom Beschuldigten hergestellt wurden, in keinem Fall der Beschlagnahme, auch wenn sich diese Gegenstände in der Verfügungsmacht des Beschuldigten oder anderer an der Tat Beteiligten befinden. Bei Kreditinstituten und den im § 38 Abs. 4 des Bankwesengesetzes genannten Unternehmen unterliegen Gegenstände, die Geheimnisse im Sinne des § 38 Abs. 1 des genannten Gesetzes betreffen, der Beschlagnahme nur für Finanzvergehen, für die das Bankgeheimnis gemäß § 38 Abs. 2 Z 1 des genannten Gesetzes oder in Amtshilfefällen gem. § 2 Abs. 2 ADG aufgehoben ist und für vorsätzliche Finanzvergehen, ausgenommen Finanzordnungswidrigkeiten, die mit Finanzvergehen, für die das Bankgeheimnis aufgehoben ist, unmittelbar zusammenhängen.
-(5) Behauptet der zur Verschwiegenheit Verpflichtete oder der Beschuldigte, daß die Voraussetzungen für eine Beschlagnahme nach Abs. 3 und 4 nicht vorliegen, oder ist er bei der Beschlagnahme nicht anwesend, so ist der Gegenstand ohne weitere Untersuchung unter Siegel zu nehmen und ohne Verzug dem Vorsitzenden des Spruchsenates vorzulegen, dem gemäß § 58 Abs. 2 unter den dort vorgesehenen Voraussetzungen die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses obliegen würde. Der Vorsitzende des Spruchsenates hat mit Bescheid festzustellen, ob die Beweismittel der Beschlagnahme unterliegen.
+(5) Behauptet der zur Verschwiegenheit Verpflichtete oder der Beschuldigte, daß die Voraussetzungen für eine Beschlagnahme nach Abs. 3 und 4 nicht vorliegen, oder ist er bei der Beschlagnahme nicht anwesend, so ist der Gegenstand ohne weitere Untersuchung unter Siegel zu nehmen und ohne Verzug dem Vorsitzenden eines Spruchsenates (§ 65 Abs. 1) vorzulegen. Der Vorsitzende des Spruchsenates hat mit Bescheid festzustellen, ob die Beweismittel der Beschlagnahme unterliegen.
 (Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 14/2013)
 (7) Von der Beschlagnahme verfallsbedrohter Gegenstände kann abgesehen und eine bereits erfolgte Beschlagnahme solcher Gegenstände kann aufgehoben werden, wenn ein Geldbetrag erlegt wird, der dem Wert dieser Gegenstände entspricht (Freigabe). Der Geldbetrag tritt an die Stelle dieser Gegenstände und unterliegt nach Maßgabe des § 17 dem Verfall. Eine Freigabe hat insbesondere zu unterbleiben,
 - a) solange die Gegenstände auch für Beweiszwecke benötigt werden,
@@ -1094,11 +1100,89 @@ Die Anwendung gelinderer Mittel ist aufzuheben, sobald ihre Voraussetzungen nich
 
 § 92. Beschlagnahmte Geschäftsbücher, Aufzeichnungen und Belege sind dem Eigentümer oder einer von diesem hiezu bevollmächtigten Person auf Verlangen zur Einsicht zugänglich zu machen, sofern hiedurch die Tatbestandsermittlung nicht beeinträchtigt und das Verfahren nicht ungebührlich verzögert wird. Die Abschriftnahme ist zu bewilligen, wenn nicht Verdunkelungsgefahr oder Verabredungsgefahr besteht. Gegen die Verweigerung der Einsichtnahme oder der Abschriftnahme ist ein abgesondertes Rechtsmittel nicht zulässig.
 
+## Art. 1 § 92a
+<!-- {"label":"Art. 1 § 92a","id":"NOR40273583","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
+
+**2. Beschlagnahme von Datenträgern und Daten.**
+**Grundsätze**
+§ 92a. (1) Soweit im Folgenden nicht etwas Besonderes vorgeschrieben ist oder soweit es sich um punktuelle Daten oder Daten, die mittels Bild- und Tonaufzeichnungsgeräten an öffentlichen oder öffentlich zugänglichen Orten aufgenommen wurden, handelt, gelten für die Beschlagnahme von Datenträgern und Daten, die Bestimmungen der §§ 89 bis 92.
+(2) Im Sinne dieses Hauptstückes bedeutet
+- 1. „Aufbereitung von Daten“ eine aus Beweisgründen erfolgende technische Aufbereitung, einschließlich der Wiederherstellung von Daten, und deren Einschränkung auf den der Anordnung des Vorsitzenden des Spruchsenates nach § 92b Abs. 2 in Bezug auf die Datenkategorien und den Zeitraum entsprechenden Umfang;
+- 2. „Originalsicherung“ eine unter Verwendung forensischer Sicherungsmechanismen gewonnene Kopie des Originaldatenbestandes;
+- 3. „Arbeitskopie“ eine Kopie der Originalsicherung, anhand derer die Aufbereitung von Daten (Z 1) erfolgt;
+- 4. „Ergebnis der Datenaufbereitung“ ein der Anordnung des Vorsitzenden des Spruchsenates (§ 92b Abs. 3) in Bezug auf die Datenkategorien und den Zeitraum entsprechender Datensatz.
+
+## Art. 1 § 92b
+<!-- {"label":"Art. 1 § 92b","id":"NOR40273584","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
+
+**Beschlagnahme von Datenträgern und Daten**
+§ 92b. (1) Die Beschlagnahme von Datenträgern und Daten ist zulässig, wenn sie aus Beweisgründen erforderlich scheint und aufgrund bestimmter Tatsachen anzunehmen ist, dass dadurch Informationen ermittelt werden können, die für die Aufklärung eines Finanzvergehens wesentlich sind.
+(2) Gegenstand der Beschlagnahme nach Abs. 1 sind
+- 1. Datenträger und darauf gespeicherte Daten,
+- 2. Daten, die an anderen Speicherorten als einem Datenträger gespeichert sind, soweit auf sie von diesem zugegriffen werden kann, oder
+- 3. Daten, die auf Datenträgern oder an anderen Speicherorten gespeichert sind, die zuvor nach § 89 Abs. 1 beschlagnahmt wurden,
+zum Zweck der Auswertung von Daten.
+(3) Die Beschlagnahme von Datenträgern und Daten bedarf einer schriftlichen Anordnung des Vorsitzenden eines Spruchsenates (§ 65 Abs. 1). Die Anordnung richtet sich an die mit der Durchführung betraute Finanzstrafbehörde. Kann die Übermittlung einer Ausfertigung der schriftlichen Anordnung an die mit der Beschlagnahme beauftragten Organe wegen Gefahr im Verzug nicht abgewartet werden, kann die Anordnung vorerst mündlich erteilt werden. Die Kopie der Anordnung ist in diesem Fall innerhalb der nächsten 24 Stunden zuzustellen.
+(4) Die Anordnung des Vorsitzenden des Spruchsenates der Beschlagnahme von Datenträgern und Daten hat die Bezeichnung des Verfahrens, den Namen des Beschuldigten, das Finanzvergehen, dessen der Beschuldigte verdächtig ist sowie die Tatsachen, aus denen sich ergibt, dass die Anordnung zur Aufklärung der Tat voraussichtlich erforderlich und verhältnismäßig ist, anzuführen und über die Rechte des von der Anordnung Betroffenen zu informieren; darüber hinaus hat sie die Umschreibung der Datenkategorien und Dateninhalte, die zu beschlagnahmen sind, und in Bezug auf welchen Zeitraum dies zu erfolgen hat, zu enthalten. Eine Kopie dieser Anordnung ist der Person, deren Datenträger und Daten beschlagnahmt werden, bei der Beschlagnahme zuzustellen. Ist diese Person nicht anwesend, so ist die Kopie nach § 23 des Zustellgesetzes zu hinterlegen. Auch dem Beschuldigten ist eine Kopie dieser Anordnung zuzustellen.
+(5) Ist wegen Gefahr im Verzug die Einholung weder einer schriftlichen noch einer mündlichen Anordnung gemäß Abs. 3 möglich, sind die Organe der Finanzstrafbehörden, der Abgabenbehörden und des öffentlichen Sicherheitsdienstes berechtigt, Datenträger, die einer Beschlagnahme nach Abs. 1 und Abs. 2 unterliegen, von sich aus zu beschlagnahmen, wenn andernfalls der Verlust des Datenträgers und der darauf oder an anderen Speicherorten (Abs. 1 Z 2) gespeicherten Daten zu befürchten wäre. In diesem Fall sind die genannten Organe von sich aus zu einem Zugriff auf und Einsicht in die Daten vorläufig ohne Anordnung berechtigt, wobei sie die ausgewerteten Daten zu protokollieren haben. Der von der Beschlagnahme von Datenträgern und Daten betroffenen Person sind im Falle ihrer Anwesenheit die Gründe für die Beschlagnahme und für die Annahme von Gefahr im Verzug mündlich bekanntzugeben und in einer Niederschrift festzuhalten. Die beschlagnahmten Datenträger und Daten sind an die zuständige Finanzstrafbehörde abzuführen. Dem Vorsitzenden des Spruchsenates (Abs. 3) ist ohne unnötigen Aufschub, längstens jedoch binnen 14 Tagen, über die Beschlagnahme zu berichten. Dieser hat nachträglich eine Anordnung nach § 92b Abs. 3 zu erlassen oder, wenn deren Voraussetzungen nicht vorgelegen oder weggefallen sind, die Aufhebung der Beschlagnahme anzuordnen. Kopien dieser Anordnungen sind der Person, deren Datenträger und Daten beschlagnahmt wurden, und dem Beschuldigten zuzustellen.
+(6) Eine neuerliche Anordnung nach Abs. 3 ist zulässig, soweit auf Grund bestimmter Tatsachen oder Umstände anzunehmen ist, dass ein weiterer Zugriff auf die Originalsicherung oder Arbeitskopie erforderlich ist und die Voraussetzungen nach Abs. 1 vorliegen.
+(7) Die Beschlagnahme von Datenträgern und Daten ist aufzuheben, soweit und sobald der Beweiszweck durch Bild-, Ton- oder sonstige Aufnahmen oder durch Kopien automationsunterstützt verarbeiteter Daten erfüllt werden kann.
+(8) Ein sofortiger Zugriff auf Datenträger und Daten und Einsichtnahme in diese ist zulässig, um im Rahmen der Anordnung des Vorsitzenden des Spruchsenates (Abs. 3) die erforderlichen Daten zu sichern.
+(9) Die Person, deren Datenträger und Daten beschlagnahmt wurden, sowie der Beschuldigte sind berechtigt, sowohl gegen die Anordnung als auch gegen die Durchführung der Beschlagnahme Beschwerde an das Bundesfinanzgericht zu erheben.
+(10) Wenn und sobald die Voraussetzungen der Beschlagnahme nicht oder nicht mehr bestehen, hat die Finanzstrafbehörde die Beschlagnahme aufzuheben. Wird einer Beschwerde Folge gegeben, weil festgestellt wird, dass kein Verdacht vorgelegen ist, so sind alle durch diese Ermittlungsmaßnahme gewonnenen Ergebnisse für das Finanzstrafverfahren zu vernichten. § 92d Abs. 3 gilt sinngemäß.
+
+## Art. 1 § 92c
+<!-- {"label":"Art. 1 § 92c","id":"NOR40273585","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
+
+§ 92c. Sollen Datenträger und Daten beschlagnahmt werden, so ist jede Person verpflichtet, Zugang zu diesen zu gewähren und auf Verlangen Daten in einem allgemein gebräuchlichen Dateiformat auszufolgen oder eine Kopie herstellen zu lassen. Überdies hat sie die Herstellung einer Originalsicherung der auf den Datenträgern oder an anderen Speicherorten gespeicherten Daten zu dulden.
+
+## Art. 1 § 92d
+<!-- {"label":"Art. 1 § 92d","id":"NOR40273586","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
+
+**Aufbereitung von Daten**
+§ 92d. (1) Eine Originalsicherung (§ 92a Abs. 2 Z 2) ist herzustellen, eine Arbeitskopie (§ 92a Abs. 2 Z 3) zu erstellen und anhand dieser die Daten im Umfang der Anordnung des Vorsitzenden des Spruchsenates (§ 92b Abs. 3) aufzubereiten. Das Ergebnis der Datenaufbereitung (§ 92 Abs 2 Z 4) ist in einem allgemein gebräuchlichen Dateiformat in strukturierter Form herzustellen, sodass die Daten elektronisch weiterverarbeitet werden können. Es ist ein Aufbereitungsbericht zu erstellen, der jedenfalls den Ablauf der Aufbereitung von Daten zu dokumentieren sowie den Umstand einer Wiederherstellung von Daten und die Kriterien für die erfolgte Einschränkung von Daten festzuhalten hat.
+(2) In den Fällen des § 124 Abs. 2 hat der Amtsbeauftragte dem Spruchsenat das Ergebnis der Datenaufbereitung bei Einbringung der schriftlichen Stellungnahme zu den Ergebnissen des Untersuchungsverfahrens zu übermitteln.
+(3) Die Finanzstrafbehörde hat nach rechtskräftiger Beendigung des Verfahrens das Ergebnis der Datenaufbereitung, die Originalsicherung sowie die Arbeitskopie zu löschen, soweit sie nicht in einem anderen, bereits anhängigen Strafverfahren Verwendung finden. Mit der Löschung ist bis zum Ablauf der Fristen zur Einbringung einer Beschwerde an den Verfassungsgerichtshof oder einer Revision an den Verwaltungsgerichtshof bezüglich des Finanzstrafverfahrens oder der mit diesem im Zusammenhang stehenden Abgaben- oder Monopolverfahren zuzuwarten. Wird eine Beschwerde an den Verfassungsgerichtshof oder eine Revision an den Verwaltungsgerichtshof eingebracht, ist jeweils mit der Löschung bis zu deren Erledigung zuzuwarten.
+
+## Art. 1 § 92e
+<!-- {"label":"Art. 1 § 92e","id":"NOR40273587","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
+
+**Auswertung von Daten**
+§ 92e. (1) Das Ergebnis der Datenaufbereitung (§ 92a Abs. 2 Z 4) ist inhaltlich auszuwerten; zu diesem Zweck können Suchparameter festgelegt werden. Die Suchparameter und die Anzahl der durch diese erzielten Suchtreffer sind im Akt zu dokumentieren. Die Finanzstrafbehörde hat diejenigen Ergebnisse der Auswertung zu den Akten zu nehmen, die für das Verfahren von Bedeutung sind und als Beweismittel verwendet werden dürfen (§ 92f Abs. 1, § 98 Abs. 1 und 4).
+(2) Der Beschuldigte hat das Recht, die Auswertung von Daten anhand weiterer Suchparameter zu beantragen (§ 114 Abs. 2). Wurden seine Datenträger und Daten beschlagnahmt, ist ihm zu ermöglichen, das Ergebnis der Datenaufbereitung (§ 92a Abs. 2 Z 4) einzusehen; anderen Personen steht eine solche Einsichtnahme nicht zu.
+(3) Auf Antrag des Beschuldigten sind weitere Ergebnisse der Auswertung zu den Akten zu nehmen, wenn diese für das weitere Verfahren von Bedeutung sind und als Beweismittel verwendet werden dürfen (§ 92f Abs. 1, § 98 Abs. 1 und 4).
+(4) Bei der Auswertung von Daten sind die Persönlichkeitsrechte so weit wie möglich zu wahren; die Auswertung ist auf das unvermeidbare Maß zu beschränken. Die von der Auswertung der Daten betroffenen Personen haben das Recht, das Ergebnis der Auswertung von Daten insoweit einzusehen, als ihre Daten betroffen sind. Über dieses und das ihnen nach Abs. 5 zustehende Recht hat die Finanzstrafbehörde diese Personen, sofern ihre Identität bekannt oder ohne besonderen Verfahrensaufwand feststellbar ist, zu informieren. Die Information kann unterbleiben, wenn es sich um Betroffene handelt, deren Daten lediglich aus aufgrund von abgaben- oder monopolrechtlichen Pflichten zu führenden Büchern oder sonstigen Aufzeichnungen hervorgehen und deren Verständigung nur mit besonderem Verfahrensaufwand möglich wäre.
+(5) Auf Antrag des Beschuldigten oder von Amts wegen sind Daten aus dem Ergebnis der Datenaufbereitung zu vernichten, wenn sie für ein Strafverfahren nicht von Bedeutung sein können oder als Beweismittel nicht verwendet werden dürfen. Dieses Antragsrecht steht auch den in Abs. 4 genannten betroffenen Personen zu.
+(6) Gegen die Entscheidung über die Anträge nach den Abs. 2 bis 5 ist ein abgesondertes Rechtsmittel nicht zulässig.
+
+## Art. 1 § 92f
+<!-- {"label":"Art. 1 § 92f","id":"NOR40273588","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
+
+§ 92f. (1) Als Beweismittel im Finanzstrafverfahren dürfen Ergebnisse einer Auswertung nur verwendet werden, wenn die Ermittlungsmaßnahme rechtmäßig angeordnet (§ 92b Abs. 3 und Abs. 5) wurde.
+(2) Ergeben sich bei der Auswertung von Daten Hinweise auf die Begehung einer anderen strafbaren Handlung als derjenigen, die Anlass zur Beschlagnahme von Datenträgern und Daten war, so ist mit diesen ein gesonderter Akt anzulegen, soweit die Verwendung der Daten als Beweismittel zulässig ist (Abs. 1, § 98 Abs. 1 und 4).
+
+## Art. 1 § 92g
+<!-- {"label":"Art. 1 § 92g","id":"NOR40273589","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
+
+**Verwahrung von Datenträgern und Daten**
+§ 92g. Die Originalsicherung (§ 92a Abs. 2 Z 2) und die Arbeitskopie (§ 92a Abs. 2 Z 3) sind auf geeignete Art und Weise gegen unbefugte Einsichtnahme oder Veränderung zu sichern und bis zur rechtskräftigen Beendigung des Strafverfahrens (§ 92d Abs. 3) aufzubewahren; auf die Originalsicherung und Arbeitskopie darf außer im Fall des § 92b Abs. 5 nicht zugegriffen werden; im Übrigen ist eine Einsichtnahme unzulässig. Für die Verwahrung von Datenträgern, sofern sie nicht zurückgestellt werden können, und des Ergebnisses der Datenaufbereitung hat die Finanzstrafbehörde zu sorgen.
+
+## Art. 1 § 92h
+<!-- {"label":"Art. 1 § 92h","id":"NOR40273590","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
+
+**Rechtsschutz**
+§ 92h. (1) Dem Rechtsschutzbeauftragten obliegt die Prüfung und Kontrolle der Anordnung und Durchführung einer Beschlagnahme von Datenträgern und Daten. Im Fall der Anordnung nach § 92b Abs. 3 hat die Finanzstrafbehörde den Rechtsschutzbeauftragten samt einer Ausfertigung dieser Anordnung ehestmöglich zu informieren. Richtet sich die Beschlagnahme von Datenträgern und Daten gegen eine Person, die gemäß § 103 lit. b nicht als Zeuge vernommen werden darf, oder die gemäß § 104 Abs. 1 lit. d oder Abs. 2 berechtigt ist, die Aussage zu verweigern, hat die Finanzstrafbehörde dem Rechtsschutzbeauftragten zugleich mit der Anordnung Kopien aller Aktenstücke, die für die Beurteilung der Anordnungsgründe von Bedeutung sein können, zu übermitteln.
+(2) Die Finanzstrafbehörde hat dem Rechtsschutzbeauftragten bei der Wahrnehmung seiner Aufgaben jederzeit Einblick in alle erforderlichen Akten, Unterlagen und Daten zu gewähren, die der Dokumentation der Durchführung dienen, ihm auf Verlangen Kopien oder Ausfertigungen einzelner Aktenstücke unentgeltlich auszufolgen und alle erforderlichen Auskünfte zu erteilen; insofern kann ihm gegenüber eine gesetzliche Pflicht zur Geheimhaltung nicht geltend gemacht werden.
+(3) Dem Rechtsschutzbeauftragten ist jederzeit Gelegenheit zu geben, die Aufbereitung von Daten und die Auswertung von Daten zu überwachen sowie alle Räume zu betreten, in denen Originalsicherungen, Arbeitskopien, Datenträger und Ergebnisse der Datenaufbereitung aufbewahrt sowie die Aufbereitung von Daten vorgenommen werden. Er hat insbesondere darauf zu achten, dass bei der Aufbereitung und der Auswertung von Daten die Anordnung nicht überschritten wird. Auf Anregung der Finanzstrafbehörde kann der Rechtsschutzbeauftragte die in dieser Bestimmung genannten Prüfungen vornehmen; ein Recht auf Anregung kommt auch dem Beschuldigten und dem von der Ermittlungsmaßnahme Betroffenen zu.
+(4) Dem Rechtsschutzbeauftragten steht gegen die Anordnung und die Durchführung der Beschlagnahme von Datenträgern und Daten Beschwerde an das Bundesfinanzgericht zu.
+(5) Der Rechtsschutzbeauftragte ist berechtigt, die Vernichtung von Daten (§ 92e Abs. 5) zu beantragen. Beabsichtigt die Finanzstrafbehörde, einem solchen Antrag des Rechtsschutzbeauftragten nicht nachzukommen, so hat sie unverzüglich die Entscheidung des Vorsitzenden des Spruchsenates einzuholen.
+(6) Nach Beendigung der Ermittlungsmaßnahme ist dem Rechtsschutzbeauftragten Gelegenheit zu geben, den Aufbereitungsbericht und das Ergebnis der Datenaufbereitung einzusehen. Nach Beendigung des Strafverfahrens ist ihm Gelegenheit zu geben, sich von der ordnungsgemäßen Vernichtung der Originalsicherung, der Arbeitskopie und des Ergebnisses der Datenaufbereitung zu überzeugen.
+
 ## Art. 1 § 93
-<!-- {"label":"Art. 1 § 93","id":"NOR40144902","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"Art. 1 § 93","id":"NOR40273577","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 **D. Hausdurchsuchung und Personendurchsuchung.**
-§ 93. (1) Die Durchführung einer Hausdurchsuchung (Abs. 2) oder einer Personendurchsuchung (Abs. 3) bedarf einer mit Gründen versehenen schriftlichen Anordnung des Vorsitzenden des Spruchsenates, dem gemäß § 58 Abs. 2 unter den dort vorgesehenen Voraussetzungen die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses obliegen würde. Die Anordnung richtet sich an die mit der Durchführung betraute Finanzstrafbehörde. Eine Kopie dieser Anordnung ist einem anwesenden Betroffenen bei Beginn der Durchsuchung auszuhändigen. Ist kein Betroffener anwesend, so ist die Kopie nach § 23 des Zustellgesetzes zu hinterlegen. Wurde jedoch die Anordnung vorerst mündlich erteilt, weil die Übermittlung der schriftlichen Ausfertigung an die mit der Durchsuchung beauftragten Organe wegen Gefahr im Verzug nicht abgewartet werden konnte, so ist die Kopie innerhalb der nächsten 24 Stunden zuzustellen.
+§ 93. (1) Die Durchführung einer Hausdurchsuchung (Abs. 2) oder einer Personendurchsuchung (Abs. 3) bedarf einer mit Gründen versehenen schriftlichen Anordnung des Vorsitzenden eines Spruchsenates (§ 65 Abs. 1). Die Anordnung richtet sich an die mit der Durchführung betraute Finanzstrafbehörde. Eine Kopie dieser Anordnung ist einem anwesenden Betroffenen bei Beginn der Durchsuchung auszuhändigen. Ist kein Betroffener anwesend, so ist die Kopie nach § 23 des Zustellgesetzes zu hinterlegen. Wurde jedoch die Anordnung vorerst mündlich erteilt, weil die Übermittlung der schriftlichen Ausfertigung an die mit der Durchsuchung beauftragten Organe wegen Gefahr im Verzug nicht abgewartet werden konnte, so ist die Kopie innerhalb der nächsten 24 Stunden zuzustellen.
 (2) Hausdurchsuchungen, das sind Durchsuchungen von Wohnungen und sonstigen zum Hauswesen gehörigen Räumlichkeiten sowie von Wirtschafts-, Gewerbe- oder Betriebsräumen, dürfen nur dann vorgenommen werden, wenn begründeter Verdacht besteht, daß sich darin eine eines Finanzvergehens, mit Ausnahme einer Finanzordnungswidrigkeit, verdächtige Person aufhält oder daß sich daselbst Gegenstände befinden, die voraussichtlich dem Verfall unterliegen oder die im Finanzstrafverfahren als Beweismittel in Betracht kommen.
 (3) Personen dürfen nur dann durchsucht werden, wenn hohe Wahrscheinlichkeit für die Innehabung von Gegenständen der in Abs. 2 bezeichneten Art spricht oder die zu durchsuchende Person eines Finanzvergehens verdächtig ist.
 (4) Ist wegen Gefahr im Verzug die Einholung weder einer schriftlichen noch einer mündlichen Anordnung gemäß Abs. 1 möglich, so stehen die im Abs. 2 und 3 geregelten Befugnisse den im § 89 Abs. 2 genannten Organen ausnahmsweise auch ohne Anordnung zu. In diesem Fall sind dem anwesenden Betroffenen die Gründe für die Durchsuchung und für die Annahme von Gefahr im Verzug mündlich bekanntzugeben und in einer Niederschrift festzuhalten.
@@ -1444,10 +1528,10 @@ Die Öffentlichkeit ist auszuschließen:
 (2) Im Verfahren vor dem Spruchsenat kann dieser im Spruch des Erkenntnisses aussprechen, dass im Falle einer nach § 15 Abs. 3 verhängten Freiheitsstrafe eine Anhaltung im elektronisch überwachten Hausarrest (§ 156b StVG) zur Gänze oder für einen bestimmten Zeitraum nicht in Betracht kommt, wenn auf Grund bestimmter Tatsachen anzunehmen ist, dass eine solche Anhaltung nicht genügen werde, um den Bestraften von weiteren strafbaren Handlungen abzuhalten, oder es ausnahmsweise der Vollstreckung der Strafe in einer Anstalt bedarf, um der Begehung strafbarer Handlungen durch andere entgegen zu wirken. Dabei sind insbesondere die Art der Tat, die Person des Täters, der Grad seiner Schuld, sein Vorleben und sein Verhalten nach der Tat zu berücksichtigen.
 
 ## Art. 1 § 137
-<!-- {"label":"Art. 1 § 137","id":"NOR40205292","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"Art. 1 § 137","id":"NOR40273579","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 § 137. Die Urschrift und die Ausfertigung des Erkenntnisses haben zu enthalten:
-- a) Die Bezeichnung der Finanzstrafbehörde; wenn eine mündliche Verhandlung stattgefunden hat, die Namen des Verhandlungsleiters und des Schriftführers; bei Erkenntnissen eines Spruchsenates auch die Namen der Senatsmitglieder und des Amtsbeauftragten;
+- a) Die Bezeichnung der Finanzstrafbehörde; wenn eine mündliche Verhandlung stattgefunden hat, die Namen des Verhandlungsleiters und des Schriftführers; bei Erkenntnissen eines Spruchsenates die Bezeichnung des erkennenden Spruchsenates sowie die Namen der Senatsmitglieder und des Amtsbeauftragten;
 - b) Vor- und Zunamen, Tag und Ort der Geburt sowie Beschäftigung und Wohnort des Beschuldigten; Vor- und Zunamen sowie Wohnort der Nebenbeteiligten; die Namen des Verteidigers und der Bevollmächtigten;
 - c) den Spruch;
 - d) die Begründung;
@@ -2126,9 +2210,9 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 (3) Die Verwertung nach dem ersten Absatz hat jedoch so lange zu unterbleiben, als die verfallsbedrohten Gegenstände für Beweiszwecke benötigt werden.
 
 ## Art. 1 § 207a
-<!-- {"label":"Art. 1 § 207a","id":"NOR40166775","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"Art. 1 § 207a","id":"NOR40273580","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
 
-§ 207a. (1) Eine Sicherstellung gemäß § 109 Z 1 und § 110 Abs. 1 Z 3 StPO und eine Beschlagnahme ge-mäß § 109 Z 2 und § 115 Abs. 1 Z 3 StPO ist auch zur Sicherung der Geldstrafe und des Ausspruches der Haftung gemäß § 28 zulässig.
+§ 207a. (1) Eine Sicherstellung gemäß § 109 Z 1 und § 110 Abs. 1 Z 3 StPO und eine Beschlagnahme gemäß § 109 Z 2 und § 115 Abs. 1 Z 3 StPO ist auch zur Sicherung der Geldstrafe und des Ausspruches der Haftung gemäß § 28 zulässig.
 (2) In dem Beschluss, mit dem eine Beschlagnahme bewilligt wird, ist ein Geldbetrag zu bestimmen, durch dessen Erlag die Vollziehung der Beschlagnahme gehemmt wird. Nach dem Erlag ist die Beschlagnahme auf Antrag des Betroffenen aufzuheben. Der Geldbetrag ist so zu bestimmen, dass darin die voraussichtliche Geldstrafe, der voraussichtliche Wertersatz oder der Wert eines verfallsbedrohten Gegenstandes Deckung findet.
 (3) Folgt eine Beschlagnahme auf eine Sicherstellungsmaßnahme der Finanzstrafbehörde, so bleibt deren Rangordnung für die gerichtliche Sicherstellung gewahrt.
 (4) Gegen den Beschluss, mit dem eine Beschlagnahme abgelehnt wird, steht auch der Finanzstrafbehörde die Beschwerde nach § 87 StPO zu.
@@ -2438,7 +2522,7 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 § 256. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## Art. 4 § 257
-<!-- {"label":"Art. 4 § 257","id":"NOR40218697","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
+<!-- {"label":"Art. 4 § 257","id":"NOR40273581","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 **Umsetzung von Unionsrecht**
 § 257. (1) Mit den §§ 57 Abs. 4 und 4a, 84 Abs. 5 und 127 Abs. 1 dieses Bundesgesetzes wird die Richtlinie 2010/64/EU über das Recht auf Dolmetschleistungen und Übersetzungen in Strafverfahren, ABl. Nr. L 280 vom 26.10.2010 S. 1, umgesetzt.
@@ -2446,7 +2530,7 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 (3) Mit den §§ 77 Abs. 1, 78 Abs. 3, 84 Abs. 2, 85 Abs. 4 und 6 sowie 89 Abs. 4 dieses Bundesgesetzes wird die Richtlinie 2013/48/EU über das Recht auf Zugang zu einem Rechtsbeistand in Strafverfahren und in Verfahren zur Vollstreckung des Europäischen Haftbefehls sowie über das Recht auf Benachrichtigung eines Dritten bei Freiheitsentzug und das Recht auf Kommunikation mit Dritten und mit Konsularbehörden während des Freiheitsentzugs, ABl. Nr. L 294 vom 6.11.2013 S. 1, umgesetzt.
 (4) Mit den §§ 57a bis 57e, § 80, § 120 Abs. 3 und 5, § 194c, § 194d Abs. 3, § 194e Abs. 2 und 195 Abs. 4 dieses Bundesgesetzes wird die Richtlinie (EU) 2016/680 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten durch die zuständigen Behörden zum Zwecke der Verhütung, Ermittlung, Aufdeckung oder Verfolgung von Straftaten oder der Strafvollstreckung sowie zum freien Datenverkehr und zur Aufhebung des Rahmenbeschlusses 2008/977/JI des Rates, ABl. Nr. L 119 vom 4.5.2016 S. 89, für den Bereich des Finanzstrafrechtes umgesetzt.
 (5) Mit den §§ 2, 35 Abs. 4, 37 Abs. 2, 40 und 53 Abs. 1a dieses Bundesgesetzes wird die Richtlinie (EU) 2017/1371 über die strafrechtliche Bekämpfung von gegen die finanziellen Interessen der Union gerichtetem Betrug, ABl. Nr. L 198 vom 28.7.2017 S. 29, für den Bereich des Finanzstrafrechtes umgesetzt.
-(6) Mit § 77 Abs. 3a dieses Bundesgesetzes wird die Richtlinie (EU) 2016/1919 über Prozesskostenhilfe für Verdächtige und beschuldigte Personen in Strafverfahren sowie für gesuchte Personen in Verfahren zur Vollstreckung eines Europäischen Haftbefehls, ABl. Nr. L 297 vom 04.11.2016 S. 1, für den Bereich des Finanzstrafrechtes umgesetzt.
+(6) Mit den §§ 77 Abs. 3, 77 Abs. 3a und 84 Abs. 2 dieses Bundesgesetzes wird die Richtlinie (EU) 2016/1919 über Prozesskostenhilfe für Verdächtige und beschuldigte Personen in Strafverfahren sowie für gesuchte Personen in Verfahren zur Vollstreckung eines Europäischen Haftbefehls, ABl. Nr. L 297 vom 04.11.2016 S. 1, für den Bereich des Finanzstrafrechtes umgesetzt.
 (7) Mit den §§ 180, 181 und 182 dieses Bundesgesetzes wird die Richtlinie (EU) 2016/800 über Verfahrensgarantien in Strafverfahren für Kinder, die Verdächtige oder beschuldigte Personen in Strafverfahren sind, ABl. Nr. L 132 vom 21.05.2016 S. 1, für den Bereich des Finanzstrafrechtes umgesetzt.
 (8) Mit § 49c dieses Bundesgesetzes wird die Richtlinie (EU) 2018/822 des Rates vom 25. Mai 2018 zur Änderung der Richtlinie 2011/16/EU bezüglich des verpflichtenden automatischen Informationsaustauschs im Bereich der Besteuerung über meldepflichtige grenzüberschreitende Gestaltungen, ABl. Nr. L 139 vom 5.6.2018 S. 1-13 für den Bereich des Finanzstrafrechtes umgesetzt.
 
