@@ -297,6 +297,108 @@ language_status: "official"
 | 6.3.4 Entwässerungsanlagen und deren Komponenten (zB Rinnen, Abläufe, Drainage, Zisternen) warten. | x |
 | 6.3.5 systematisch Fehler, Mängel und Störungen an Entwässerungsanlagen und deren Komponenten aufsuchen, eingrenzen und beseitigen. | x |
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR40262895","since":"2026-01-01"} -->
+
+**Lehrabschlussprüfung**
+**Allgemeine Bestimmungen**
+§ 4. (1) Die Lehrabschlussprüfung gliedert sich in eine theoretische und praktische Prüfung.
+(2) Die theoretische Prüfung ist im Regelfall vor der praktischen Prüfung abzuhalten.
+(3) Die theoretische Prüfung entfällt, wenn die zur Lehrabschlussprüfung antretende Person die letzte Klasse der fachlichen Berufsschule positiv absolviert oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
+(4) Die Aufgaben der Lehrabschlussprüfung haben nach Umfang und Niveau deren Zweck und den Anforderungen der Berufspraxis zu entsprechen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40262896","since":"2026-01-01"} -->
+
+**Theoretische Prüfung**
+§ 5. Die Prüfung besteht aus den Gegenständen „Fachkunde“ und „Fachzeichnen“ und hat schriftlich zu erfolgen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40262897","since":"2026-01-01"} -->
+
+**Gegenstand „Fachkunde“**
+§ 6. (1) Die zur Prüfung antretende Person hat kompetenzorientierte Aufgaben aus sämtlichen nachfolgenden Bereichen zu bearbeiten:
+- 1. Morphologie, Anatomie und Physiologie von Pflanzen,
+- 2. ökologische und klimatische Zusammenhänge und deren Einflüsse auf Siedlungsräume,
+- 3. Böden, Vegetationstragschichten sowie deren Aufbauten, Eigenschaften und Bestandteile,
+- 4. Nährelemente und deren Wirkung in der Pflanze,
+- 5. integrierter Pflanzenschutz,
+- 6. Pflanzen für Sonderstandorte im Siedlungsraum,
+- 7. Bauwerksbegrünungen (Vertikal- und Dachbegrünungen) inklusive Berechnungen,
+- 8. Begrünung im Siedlungsraum,
+- 9. Wege-, Mauer-, Holzbau und Wasserflächen inklusive Berechnungen.
+(2) Für die Bewertung sind folgende Kriterien maßgebend:
+- 1. fachliche Richtigkeit,
+- 2. Vollständigkeit der Aufgabenlösung.
+(3) Die Aufgaben sind so zu stellen, dass sie im Regelfall in 120 Minuten durchgeführt werden können. Die Prüfung ist nach 150 Minuten zu beenden.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40262898","since":"2026-01-01"} -->
+
+**Gegenstand „Fachzeichnen“**
+§ 7. (1) Die zur Prüfung antretende Person hat eine technische Skizze (zB eines Wegeaufbaus, eines Trogaufbaus) per Hand zu erstellen.
+(2) Für die Bewertung sind folgende Kriterien maßgebend:
+- 1. fachliche Richtigkeit,
+- 2. Vollständigkeit.
+(3) Die Aufgabe ist so zu konzipieren, dass sie im Regelfall in 30 Minuten bearbeitet werden kann. Die Prüfung ist nach 40 Minuten zu beenden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40262899","since":"2026-01-01"} -->
+
+**Praktische Prüfung**
+§ 8. Die praktische Prüfung umfasst die Gegenstände „Pflanzenerkennung“, „Gestaltungsarbeiten“ und „Fachgespräch“.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40262900","since":"2026-01-01"} -->
+
+**Gegenstand „Pflanzenerkennung“**
+§ 9. (1) Die Prüfung ist nach Angabe der Prüfungskommission in Form der Bearbeitung eines betrieblichen Arbeitsauftrages durchzuführen, um die berufliche Kompetenz der zur Prüfung antretenden Person festzustellen.
+(2) Der Arbeitsauftrag hat das Erkennen von 50 Pflanzen und Pflanzenteilen nach Gattung und Art zu umfassen. Dabei sind folgende Kompetenzen nachzuweisen. Die zur Prüfung antretende Person hat
+- 1. Pflanzen (inklusive invasiven Pflanzen) und Pflanzenteile zu erkennen,
+- 2. die Pflanzen und Pflanzenteile mit dem deutschen und dem lateinischen Namen anzusprechen.
+(3) Für die Bewertung sind folgende Kriterien maßgebend:
+- 1. Erkennen der Pflanzen und Pflanzenteile,
+- 2. fachgerechte Ansprache mit dem deutschen und dem lateinischen Namen.
+(4) Die Aufgabe ist von der Prüfungskommission so zu konzipieren, dass sie in 25 Minuten bearbeitet werden kann.
+(5) Die Prüfung ist nach 30 Minuten zu beenden.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40262901","since":"2026-01-01"} -->
+
+**Gegenstand „Gestaltungsarbeiten“**
+§ 10. (1) Die Prüfung ist nach Angabe der Prüfungskommission in Form der Bearbeitung von betrieblichen Arbeitsaufträgen durchzuführen, um die berufliche Kompetenz der zur Prüfung antretenden Person festzustellen
+(2) Die Aufgabe hat sich auf Arbeitsproben im Bereich der Gestaltung von Bauwerken oder Siedlungsflächen unter Einschluss von Arbeitsplanung, Maßnahmen zur Sicherheit und zum Gesundheitsschutz bei der Arbeit, allenfalls erforderliche Maßnahmen zum Umweltschutz und Maßnahmen der Qualitätskontrolle zu erstrecken. Die einzelnen Schritte bei der Ausführung der Aufgabe sind von Hand oder rechnergestützt zu dokumentieren. Die zur Prüfung antretende Person hat zum Nachweis der entsprechenden Kompetenzen
+- 1. Pflanzen für eine Bauwerksbegrünung auszuwählen,
+- 2. unterschiedliche Vegetationstragschichten (zB Substrate und Substratersatzstoffe) einzubauen,
+- 3. boden-, trog- oder wandgebundene Vertikalbegrünungen zu errichten,
+- 4. für Grünflächen (zB begrünte Randstreifen und Verkehrsinseln) geeignete Pflanzen unter Beachtung des Standortes und der Biodiversität auszuwählen und zu setzen,
+- 5. den ressourcenschonenden Einsatz von Wasser zu berücksichtigen,
+- 6. gärtnerische Holz- und Steinarbeiten auszuführen.
+(3) Für die Bewertung sind folgende Kriterien maßgebend:
+- 1. fachgerechte Auswahl der Pflanzen,
+- 2. fachgerechte Arbeitsweise und Ausführung,
+- 3. fachgerechtes Gestalten.
+(4) Die Aufgaben sind von der Prüfungskommission so zu konzipieren, dass sie in sieben Stunden bearbeitet werden können.
+(5) Die Prüfung ist nach acht Stunden zu beenden.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40262902","since":"2026-01-01"} -->
+
+**Gegenstand „Fachgespräch“**
+§ 11. (1) Das Fachgespräch ist vor der gesamten Prüfungskommission abzulegen.
+(2) Im Fachgespräch ist im Rahmen eines Gesprächs, das sich auf konkrete Situationen aus dem beruflichen Alltag bezieht, die berufliche Kompetenz der zur Prüfung antretenden Person festzustellen. Dabei sind die Besonderheiten des Lehrbetriebs der zur Prüfung antretenden Person zu berücksichtigen. Inhalte aus den Bereichen Sicherheit und Umweltschutz sind miteinzubeziehen.
+(3) Für die Bewertung sind folgende Kriterien maßgebend:
+- 1. fachliche Richtigkeit und Praxistauglichkeit,
+- 2. professionelle Gesprächsführung.
+(4) Das Fachgespräch dauert im Regelfall für jede zur Prüfung antretende Person zumindest 15 Minuten. Es ist nach 20 Minuten zu beenden. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung der zur Prüfung antretenden Person nicht möglich ist.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40262903","since":"2026-01-01"} -->
+
+**Wiederholungsprüfung**
+§ 12. (1) Die Lehrabschlussprüfung kann wiederholt werden.
+(2) Bei der Wiederholung der Lehrabschlussprüfung sind nur die mit „Nicht genügend“ bewerteten Gegenstände zu prüfen.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40262904","since":"2024-07-01"} -->
 
