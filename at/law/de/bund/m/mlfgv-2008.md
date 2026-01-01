@@ -13,18 +13,18 @@ language_status: "official"
 # Militärluftfahrzeug- und Militärluftfahrtgerätverordnung 2008
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40102252","since":"2008-11-01"} -->
+<!-- {"label":"§ 1","id":"NOR40273188","since":"2026-01-01","amended_by":"BGBl. II Nr. 281/2025"} -->
 
 **1. Abschnitt**
 **Allgemeines**
 **Anwendungsbereich**
 § 1. Diese Verordnung ist anzuwenden auf
-- 1. Militärluftfahrzeuge, die das Kennzeichen eines österreichischen Militärluftfahrzeuges tragen, einschließlich der nicht nur für die Eigenrettung bestimmten Fallschirme und
-- 2. militärisches Luftfahrtgerät, einschließlich der nur für die Eigenrettung bestimmten Fallschirme (Rettungsschirme).
-Sie ist nicht auf Militärluftfahrzeuge anzuwenden, die über die Z 1 hinaus im Dienste des Bundesheeres verwendet werden. Für diese sind hinsichtlich der Kennzeichnung und Lufttüchtigkeit die für die Zivil- oder Militärluftfahrt jeweils geltenden nationalen Bestimmungen anzuwenden.
+- 1. Militärluftfahrzeuge, die das Kennzeichen eines österreichischen Militärluftfahrzeuges tragen, einschließlich der nicht nur für die Eigenrettung bestimmten Fallschirme,
+- 2. militärisches Luftfahrtgerät, einschließlich der nur für die Eigenrettung bestimmten Fallschirme (Rettungsschirme) und
+- 3. Militärluftfahrzeuge, die über Z 1 hinaus im Dienste des Bundesheeres verwendet werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40102253","since":"2008-11-01"} -->
+<!-- {"label":"§ 2","id":"NOR40273189","since":"2026-01-01","amended_by":"BGBl. II Nr. 281/2025"} -->
 
 **2. Abschnitt**
 **Kennzeichnung von Militärluftfahrzeugen**
@@ -32,7 +32,7 @@ Sie ist nicht auf Militärluftfahrzeuge anzuwenden, die über die Z 1 hinaus im 
 § 2. (1) Militärluftfahrzeuge nach § 1 Z 1 haben ein Militärluftfahrzeugkennzeichen zu führen. Dieses hat zu bestehen aus
 - 1. dem Hoheitszeichen als Staatszugehörigkeitszeichen und
 - 2. der Dienstbezeichnung als Eintragungszeichen.
-(2) Hinsichtlich des Hoheitszeichens ist § 1 der Verordnung des Bundesministers für Landesverteidigung über das militärische Hoheitszeichen, BGBl. II Nr. 308/2005, mit der Maßgabe anzuwenden, dass der Durchmesser dieses Zeichens mindestens 30 cm und bei Fallschirmen mindestens 5 cm zu betragen hat.
+(2) Hinsichtlich des Hoheitszeichens ist § 1 der Verordnung des Bundesministers für Landesverteidigung über das militärische Hoheitszeichen, BGBl. II Nr. 308/2005, mit der Maßgabe anzuwenden, dass der Durchmesser dieses Zeichens mindestens 30 cm und bei Fallschirmen mindestens 5 cm zu betragen hat. Sofern die Anbringung konstruktionsbedingt im definierten Mindestdurchmesser nicht erfolgen kann, ist die Größe des militärischen Hoheitszeichens entsprechend anzupassen.
 (3) Militärluftfahrzeuge sind unter der Dienstbezeichnung im Militärluftfahrzeugregister einzutragen, das im Vollziehungsbereich des Bundesministers für Landesverteidigung zu führen ist. Die Dienstbezeichnung hat grundsätzlich aus mehreren lateinischen Buchstaben oder mehreren arabischen Ziffern oder einer Kombination aus diesen zu bestehen, bei Fallschirmen jedoch aus einer zweckmäßigen Kombination aus der Typenbezeichnung und der Serialnummer.
 
 ## § 3
@@ -170,7 +170,7 @@ Bei der Anordnung von Erprobungsflügen sind das zu erprobende Militärluftfahrz
 (5) Für Erprobungs- und Prüfflüge können das Hoheitszeichen und eine von § 2 Abs. 3 abweichende Dienstbezeichnung angebracht werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40273194","since":"2025-12-11","amended_by":"BGBl. II Nr. 281/2025"} -->
+<!-- {"label":"§ 13","id":"NOR40273192","since":"2026-01-01","amended_by":"BGBl. II Nr. 281/2025"} -->
 
 **8. Abschnitt**
 **Schlussbestimmungen**
@@ -178,9 +178,17 @@ Bei der Anordnung von Erprobungsflügen sind das zu erprobende Militärluftfahrz
 § 13. Die vor Inkrafttreten dieser Verordnung ausgestellten Lufttüchtigkeits- und Betriebstüchtigkeitsbescheinigungen sowie Fallschirmprüfscheine gelten unabhängig von einem darauf vermerkten Gültigkeitsdatum als nach dieser Verordnung ausgestellt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40273193","since":"2025-12-11","amended_by":"BGBl. II Nr. 281/2025"} -->
+<!-- {"label":"§ 14","id":"NOR40273190","since":"2026-01-01","amended_by":"BGBl. II Nr. 281/2025"} -->
 
 **In- und Außerkrafttreten**
 § 14. (1) Diese Verordnung tritt mit 1. November 2008 in Kraft.
+(2) Mit Ablauf des 31. Oktober 2008 tritt die Militärluftfahrzeug-Kennzeichen-Verordnung, BGBl. Nr. 93/1984, außer Kraft.
+(3) § 1, § 2 Abs. 2, der 7. Abschnitt sowie die neuen Paragrafenbezeichnungen des § 14 und § 15, jeweils in der Fassung der Verordnung BGBl. II Nr. 281/2025, treten mit 1. Jänner 2026 in Kraft.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40273191","since":"2026-01-01","amended_by":"BGBl. II Nr. 281/2025"} -->
+
+**In- und Außerkrafttreten**
+§ 15. (1) Diese Verordnung tritt mit 1. November 2008 in Kraft.
 (2) Mit Ablauf des 31. Oktober 2008 tritt die Militärluftfahrzeug-Kennzeichen-Verordnung, BGBl. Nr. 93/1984, außer Kraft.
 (3) § 1, § 2 Abs. 2, der 7. Abschnitt sowie die neuen Paragrafenbezeichnungen des § 14 und § 15, jeweils in der Fassung der Verordnung BGBl. II Nr. 281/2025, treten mit 1. Jänner 2026 in Kraft.
