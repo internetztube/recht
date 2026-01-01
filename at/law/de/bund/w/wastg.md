@@ -163,7 +163,7 @@ Für diese Aufgaben besteht Betriebspflicht, die unter dem Grundsatz der Gleichm
 (4) Beschlüsse des Aufsichtsrates, zu deren Umsetzung zusätzliche Bundesmittel zu den in § 18 vorgesehenen aufzuwenden sind, bedürfen der Zustimmung sämtlicher seitens der Bundesminister bestellten bzw. entsandten Aufsichtsratsmitglieder.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40272785","since":"2025-12-13","amended_by":"BGBl. I Nr. 86/2025"} -->
+<!-- {"label":"§ 16","id":"NOR40272797","since":"2026-01-01","amended_by":"BGBl. I Nr. 86/2025"} -->
 
 **3. Abschnitt: Allgemeine Rechte und Pflichten der Gesellschaft**
 **Unternehmenskonzept, Rechnungs- und Berichtswesen**
@@ -174,16 +174,26 @@ Für diese Aufgaben besteht Betriebspflicht, die unter dem Grundsatz der Gleichm
 (5) Im Rechnungswesen der Gesellschaft sind die Mittelflüsse für die in § 18 Abs. 1 bis 3 definierten Aufgabenbereiche in jeweils getrennten Rechnungskreisen darzustellen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40061849","since":"2004-12-31"} -->
+<!-- {"label":"§ 17","id":"NOR40272786","since":"2026-01-01","amended_by":"BGBl. I Nr. 86/2025"} -->
 
 **Entgeltlichkeit**
 § 17. (1) Die Gesellschaft erbringt ihre Leistungen gegen Entgelt.
 (2) Von der Gesellschaft in Erfüllung der Bundesaufgaben gemäß § 2 erhobene Daten sind dem Bund zur uneingeschränkten weiteren Verwendung unentgeltlich in einer vom Bund definierten Form zur Verfügung zu stellen.
 (3) Die Nutzung von Liegenschaften, welche im Eigentum der Gesellschaft stehen und zur Erfüllung gesetzlicher Aufgaben des Bundes benötigt werden, ist dem Bund unentgeltlich zu ermöglichen.
+(3a) Der Bund hat die Erhaltung der von ihm allein genutzten Liegenschaften zur Gänze, bei teilweiser Nutzung anteilig, zu tragen. Überträgt er die Erhaltungspflicht dauerhaft ganz oder teilweise auf die Gesellschaft, ist mit dieser ein kostendeckendes Entgelt zu vereinbaren.
+(3b) Errichtet die Gesellschaft im Einvernehmen mit dem Bund Räumlichkeiten auf einer in ihrem Eigentum oder Fruchtgenuss stehenden Liegenschaft neu, die zur Erfüllung gesetzlicher Aufgaben des Bundes benötigt werden, gilt Abs. 3a sinngemäß.
 (4) Für Leistungen im Auftrag der Donauhochwasserschutz-Konkurrenz gemäß § 2 Abs. 1 Z 8 sind kostendeckende Entgelte zu verrechnen.
 
+## § 17a
+<!-- {"label":"§ 17a","id":"NOR40272796","since":"2026-01-01","amended_by":"BGBl. I Nr. 86/2025"} -->
+
+**Entgelt für die Schleusenaufsicht**
+§ 17a. (1) Der Gesellschaft steht für die Durchführung ihrer Aufgaben gemäß § 10 Abs. 2 Z 1 (Schleusenaufsicht) ein Entgelt zu, das sämtliche Kosten dieser Tätigkeit deckt. Das Entgelt ist dem Inhaber der schifffahrtsanlagenrechtlichen Bewilligung zuzüglich einer gesetzlichen Umsatzsteuer in Rechnung zu stellen (Kostenersatz gemäß § 39 Abs. 1 des Schifffahrtsgesetzes).
+(2) Der Inhaber der schifffahrtsanlagenrechtlichen Bewilligung hat monatlich bis zum 15. des Monats eine von der Gesellschaft, entsprechend den zu erwartenden Aufwendungen festzusetzende Akontozahlung zu leisten. Die Gesellschaft hat jeweils bis zum 31. Mai des Folgejahres eine vom Jahresabschlussprüfer der Gesellschaft geprüfte Jahresendabrechnung vorzulegen. Ein allfälliger Differenzbetrag zu den geleisteten Akontozahlungen des Vorjahres ist binnen 30 Tagen nach erfolgter Rechnungslegung auszugleichen.
+(3) Der Inhaber der schifffahrtsanlagenrechtlichen Bewilligung kann von der Gesellschaft im Zuge der Jahresendabrechnung eine Offenlegung der entstandenen Kosten sowie den Prüfbericht gemäß Abs. 2 verlangen
+
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40272787","since":"2025-12-13","amended_by":"BGBl. I Nr. 86/2025"} -->
+<!-- {"label":"§ 18","id":"NOR40272798","since":"2026-01-01","amended_by":"BGBl. I Nr. 86/2025"} -->
 
 **Abgeltung durch den Bund**
 § 18. (1) Der Bund, vertreten durch den Bundesminister für Innovation, Mobilität und Infrastruktur, hat an die Gesellschaft für die jährlichen Ausgaben, die für die Durchführung und Aufrechterhaltung im öffentlichen Interesse gelegener Betriebszwecke (Planungs- und Überwachungsaufgaben, Hydrografie, Kennzeichnung der Wasserstraße, Datenmanagement und Grundlagen des Messwesens, Verwaltungsagenden der Donauhochwasserschutzkonkurrenz, Wehraufsicht, den Betrieb von Binnenschifffahrts-Informationsdiensten (RIS) und ständige Binnenschifffahrts-Entwicklungsaufgaben für das Bundesministerium für Innovation, Mobilität und Infrastruktur) entstehen, ab dem Zeitpunkt ihres Entstehens jährlich einen Jahrespauschalbetrag in der Höhe von 5 500 000 Euro zu leisten.
