@@ -38,27 +38,26 @@ language_status: "official"
 § 4. Diese Verordnung tritt mit 1. Jänner 2013 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40146104","since":"2013-01-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40276499","since":"2026-01-01","amended_by":"BGBl. II Nr. 43/2026"} -->
 
 **Anlage 1 zu § 2**
 **Vereinfachte Abschätzung der Auswirkungen auf die Umwelt**
 Die vereinfachte Abschätzung umfasst die Beantwortung der folgenden Fragen:
 | Wirkungsdimension Umwelt | Fragen |
-| Luft oder Klima | Hat das Vorhaben Auswirkungen auf die Emissionen von Staub, Stickstoffoxiden oder Treibhausgasen? |
+| Luft | Hat das Vorhaben Auswirkungen auf die Emissionen von Staub oder Stickstoffoxiden? |
 | Wasser | Hat das Vorhaben Auswirkungen auf Seen, Fließgewässer oder das Grundwasser? |
 | Ökosysteme, Tiere, Pflanzen oder Boden | Hat das Vorhaben Auswirkungen auf Ökosysteme, Tiere, Pflanzen oder den Boden? |
 | Energie oder Abfall | Hat das Vorhaben Auswirkungen auf Energieverbrauch oder Abfallaufkommen? |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40146105","since":"2013-01-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40276500","since":"2026-01-01","amended_by":"BGBl. II Nr. 43/2026"} -->
 
 **Anlage 2 zu § 3**
 **Vertiefende Abschätzung der Auswirkungen auf die Umwelt**
 Die vertiefende Abschätzung umfasst die Beantwortung der folgenden Fragen:
-**1. Luft oder Klima**
+**1. Luft**
 1.1. Ändern sich die Emissionen für die Luftschadstoffe Staub oder Stickstoffoxide?
 1.2. Welches Gebiet ist von diesen Emissionen betroffen?
-1.3. Um welche Größenordnung ändern sich die Treibhausgasemissionen?
 **2. Wasser**
 2.1. Wodurch wird der Zustand von Seen oder Fließgewässern verändert?
 2.2. Welche Stoffe werden in Seen oder Fließgewässer eingeleitet oder eingetragen?
