@@ -13,16 +13,20 @@ language_status: "official"
 # Mindestbesteuerungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40258633","since":"2023-12-31"} -->
+<!-- {"label":"§ 1","id":"NOR40273513","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
 **Regelungsgegenstand**
-§ 1. (1) Mit diesem Bundesgesetz wird die Richtlinie (EU) 2022/2523 zur Gewährleistung einer globalen Mindestbesteuerung für multinationale Unternehmensgruppen und große inländische Gruppen in der Union, ABl. Nr. L 328 vom 22.12.2022 S. 1, berichtigt in ABl. L 13 vom 16.1.2023 S. 9 (nachfolgend: „die Richtlinie“), in österreichisches Recht umgesetzt.
+§ 1. (1) Mit diesem Bundesgesetz werden
+- 1. die Richtlinie (EU) 2022/2523 zur Gewährleistung einer globalen Mindestbesteuerung für multinationale Unternehmensgruppen und große inländische Gruppen in der Union, ABl. Nr. L 328 vom 22.12.2022 S. 1, berichtigt in ABl. Nr. L 13 vom 16.01.2023 S. 9 (nachfolgend: „die Richtlinie“), und
+- 2. die Richtlinie (EU) 2025/872, zur Änderung der Richtlinie 2011/16/EU über die Zusammenarbeit der Verwaltungsbehörden im Bereich der Besteuerung hinsichtlich des automatischen Austausches von Informationen aus dem Mindeststeuerbericht, ABl. Nr. L 39 vom 06.05.2025 S. 1,
+in österreichisches Recht umgesetzt.
+(1a) Dieses Bundesgesetz regelt weiters die Durchführung der Amtshilfe aufgrund der mehrseitigen Vereinbarung zwischen den zuständigen Behörden über den Austausch von Informationen aus dem Mindeststeuerbericht zwischen Österreich und anderen Staaten, die nicht Mitgliedstaaten sind.
 (2) Die Erhebung der Mindeststeuer von in Österreich gelegenen Geschäftseinheiten einer Unternehmensgruppe gemäß § 3 erfolgt im Wege der nationalen Ergänzungssteuer (NES) nach Maßgabe des § 6, der Primär-Ergänzungssteuer (PES) nach Maßgabe der §§ 7 bis 11 und der Sekundär-Ergänzungssteuer (SES) nach Maßgabe der §§ 12 und 13.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40263434","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
+<!-- {"label":"§ 2","id":"NOR40273514","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Begriffsbestimmungen**
 § 2. Für die Zwecke dieses Bundesgesetzes gelten folgende Begriffsbestimmungen:
@@ -68,17 +72,19 @@ sofern es sich nicht um eine ausgenommene Einheit gemäß § 4 handelt.
     - – als Zahlung in Höhe des Marktwerts eines von der Einheit erworbenen Vermögensgegenstands und
   - e) bei der Schließung, Abwicklung oder Auflösung der Einheit sind alle ihre Vermögenswerte an eine NonProfit-Organisation oder an den Staat, in dem sie gelegen ist, staatliche Einheiten oder eine ihrer Gebietskörperschaften auszuschütten oder zurückzugeben;
   - f) sie beinhaltet keine Einheiten, die gewerbliche Tätigkeiten ausüben, die nicht in direktem Zusammenhang mit den Zwecken stehen, für die sie eingerichtet wurden;
-  - 12. a) „Transparente Einheit“ bezeichnet eine Einheit, die in Bezug auf ihre Erträge, Aufwendungen, Gewinne oder Verluste in dem Steuerhoheitsgebiet ihrer Gründung als steuerlich transparent gilt, es sei denn, sie ist in einem anderen Steuerhoheitsgebiet steuerlich ansässig und unterliegt dort in Bezug auf ihre Erträge oder Gewinne einer erfassten Steuer.
-Als transparente Einheit gilt
-    - – eine in Bezug auf ihre Erträge, Aufwendungen, Gewinne oder Verluste „volltransparente Einheit“, sofern sie in dem Steuerhoheitsgebiet, in dem ihr Gesellschafter gelegen ist, als steuerlich transparent gilt;
-    - – eine in Bezug auf ihre Erträge, Aufwendungen, Gewinne oder Verluste „umgekehrt hybride Einheit“, sofern sie in dem Steuerhoheitsgebiet, in dem ihr Gesellschafter gelegen ist, nicht als steuerlich transparent gilt.
-  - b) „Steuerlich transparent“ bezeichnet eine Einheit, deren Erträge, Aufwendungen, Gewinne oder Verluste nach den Rechtsvorschriften eines Steuerhoheitsgebiets so behandelt werden, als hätte der direkte Gesellschafter dieser Einheit deren Erträge proportional zu seinem Anteil an dieser Einheit erzielt oder als seien sie ihm proportional zu seinem Anteil an dieser Einheit entstanden.
+  - 12. a) „Transparente Einheit“ bezeichnet eine Einheit, die in dem Steuerhoheitsgebiet ihrer Gründung als steuerlich transparent gilt, es sei denn, sie ist in einem anderen Steuerhoheitsgebiet steuerlich ansässig und unterliegt dort in Bezug auf ihre Erträge oder Gewinne einer erfassten Steuer. Eine Einheit gilt als steuerlich transparent in einem Steuerhoheitsgebiet, wenn deren Erträge, Aufwendungen, Gewinne oder Verluste nach den Rechtsvorschriften dieses Steuerhoheitsgebiets so behandelt werden, als hätte der Gesellschafter dieser Einheit deren Erträge proportional zu seinem Anteil an dieser Einheit erzielt oder als seien sie ihm proportional zu seinem Anteil an dieser Einheit entstanden. Eine transparente Einheit gilt insoweit als
+    - – „volltransparente Einheit“, als sie im Belegenheitsstaat ihrer Referenzeinheit (lit. b) als steuerlich transparent gilt. Hält die Referenzeinheit die Beteiligung mittelbar, gilt dies nur, wenn alle der zwischengeschalteten Einheiten im Belegenheitsstaat der Referenzeinheit als steuerlich transparent gelten.
+    - – „umgekehrt hybride Einheit“, als sie im Belegenheitsstaat ihrer Referenzeinheit (lit. b) nicht als steuerlich transparent gilt. Hält die Referenzeinheit die Beteiligung mittelbar, gilt dies auch, wenn zumindest eine der zwischengeschalteten Einheiten im Belegenheitsstaat der Referenzeinheit nicht als steuerlich transparent gilt.
+Die Beurteilung, inwieweit eine transparente Einheit als volltransparent oder umgekehrt hybrid gilt, hat gesondert für jede Beteiligung zu erfolgen.
+  - b) „Referenzeinheit“ bezeichnet die Geschäftseinheit, die in der Beteiligungskette am nächsten an der transparenten Einheit beteiligt ist, und die entweder
+    - – selbst keine transparente Einheit ist oder,
+    - – wenn es keine solche Geschäftseinheit gibt, eine transparente Einheit ist, die selbst die oberste Muttergesellschaft der Unternehmensgruppe ist.
   - c) Eine Beteiligung an einer Einheit oder einer Betriebsstätte, die eine Geschäftseinheit darstellt, wird als von einer „volltransparenten Struktur“ gehalten behandelt, wenn diese Beteiligung mittelbar über eine Kette volltransparenter Einheiten gehalten wird.
   - d) Eine Geschäftseinheit, die aufgrund des Ortes ihrer Geschäftsleitung, ihres Gründungsortes oder ähnlicher Kriterien weder steuerlich ansässig ist noch einer erfassten Steuer oder einer anerkannten nationalen Ergänzungssteuer unterliegt, wird in Bezug auf ihre Erträge, Aufwendungen, Gewinne oder Verluste als „transparente Einheit“ und „volltransparente Einheit“ behandelt, sofern
     - – ihre Gesellschafter in einem Steuerhoheitsgebiet gelegen sind, in dem die Einheit als steuerlich transparent behandelt wird,
     - – sie keinen Ort der Geschäftstätigkeit im Steuerhoheitsgebiet ihrer Gründung hat und
     - – die Erträge, Aufwendungen, Gewinne oder Verluste nicht einer Betriebsstätte zuzuordnen sind.
-  - e) „Hybride Einheit“ bezeichnet eine Einheit, die ertragsteuerlich als selbständige steuerpflichtige Person in dem Steuerhoheitsgebiet behandelt wird, in dem sie gelegen ist, jedoch als steuerlich transparent in dem Steuerhoheitsgebiet gilt, in dem ihr Gesellschafter gelegen ist.
+  - e) „Hybride Einheit“ bezeichnet eine Einheit, die keine transparente Einheit (lit. a) ist, soweit sie als steuerlich transparent in dem Steuerhoheitsgebiet gilt, in dem ihr unmittelbarer oder mittelbarer Gesellschafter gelegen ist.
 - 13. „Betriebsstätte“ bezeichnet
   - a) einen Ort der Geschäftstätigkeit oder einen fiktiven Ort der Geschäftstätigkeit, der in einem Steuerhoheitsgebiet gelegen ist, in dem er gemäß einem anwendbaren Doppelbesteuerungsabkommen als Betriebsstätte behandelt wird, vorausgesetzt, dass die dieser Betriebsstätte zuzuordnenden Erträge nach den steuerlichen Vorschriften dieses Steuerhoheitsgebiets und nach Maßgabe des anwendbaren Doppelbesteuerungsabkommens entsprechend den Grundsätzen einer des Art. 7 des OECDMusterabkommens zur Vermeidung der Doppelbesteuerung von Einkommen und Vermögen in der jeweils geltenden Fassung ähnlichen Bestimmung besteuert werden;
   - b) bei Fehlen eines anwendbaren Doppelbesteuerungsabkommens einen Ort der Geschäftstätigkeit oder einen fiktiven Ort der Geschäftstätigkeit, der in einem Steuerhoheitsgebiet gelegen ist, welches die diesem Ort der Geschäftstätigkeit zuzuordnenden Erträge nach den steuerlichen Vorschriften dieses Steuerhoheitsgebiets auf Nettobasis besteuert, die der Besteuerung der in diesem Steuerhoheitsgebiet ansässigen Steuerpflichtigen entspricht;
@@ -167,6 +173,17 @@ Eine anerkannte auszahlbare Steuergutschrift umfasst keine Steuerbeträge, die a
 - 45. „Als berichtspflichtig benannte Einheit“ bezeichnet eine Geschäftseinheit, bei der es sich nicht um die oberste Muttergesellschaft handelt und die von der Unternehmensgruppe benannt wurde, um im Namen der Unternehmensgruppe die in den §§ 69 bis 75 genannten Berichtspflichten zu erfüllen.
 - 46. „GloBEMustervorschriften“ bezeichnet die im von der OECD veröffentlichten Bericht: „Tax Challenges Arising from Digitalisation of the Economy – Global Anti Base Erosion Model Rules (Pillar Two), OECD/G20 Inclusive Framework on BEPS“ enthaltenen Mustervorschriften.
 - 47. „Versicherungsinvestmenteinheit“ bezeichnet eine Einheit, die unter die Definition eines Investmentfonds gemäß Z 31 oder eines Immobilieninvestmentvehikels gemäß Z 32 fallen würde, wenn sie nicht im Zusammenhang mit Verbindlichkeiten im Rahmen eines Versicherungs- oder Rentenvertrags gegründet worden wäre und sich nicht vollständig im Eigentum einer Einheit befände, die als Versicherungsgesellschaft den aufsichtsrechtlichen Vorschriften ihres Belegenheitsstaates unterliegt.
+- 48. „Verbriefungszweckgesellschaft“ bezeichnet eine Einheit, die an einer Verbriefungsvereinbarung (Z 49) beteiligt ist und die
+  - a) ausschließlich Tätigkeiten zur Durchführung einer oder mehrerer Verbriefungsvereinbarungen ausübt,
+  - b) ihren Gläubigern oder den Gläubigern einer anderen Verbriefungszweckgesellschaft Sicherheiten an ihren Vermögenswerten gewährt und
+  - c) alle in Bezug auf ihre Vermögenswerte erhaltenen finanziellen Mittel jährlich oder häufiger an ihre Gläubiger oder die Gläubiger einer anderen Verbriefungszweckgesellschaft auskehrt; davon ausgenommen sind finanzielle Mittel, die aufgrund der Verbriefungsvereinbarung einzubehalten sind, um
+    - – einen festgelegten Gewinn zu erzielen, der an die Gesellschafter oder Berechtigen der Verbriefungszweckgesellschaft oder hiermit vergleichbare Personen ausgeschüttet werden soll,
+    - – Rückstellungen für künftige Zahlungsverpflichtungen in angemessener Höhe zu bilden oder
+    - – die Kreditwürdigkeit der Verbriefungszweckgesellschaft in angemessener Weise zu verbessern oder aufrechtzuerhalten.
+Eine Einheit gilt nur dann als Verbriefungszweckgesellschaft, wenn der festgelegte Gewinn (lit. c 1. Teilstrich) für ein bestimmtes Geschäftsjahr im Verhältnis zum Umsatz der Einheit unwesentlich ist.
+- 49. „Verbriefungsvereinbarung“ bezeichnet eine Vereinbarung, die
+  - a) Vermögenswerte oder Risiken aus Vermögenswerten für Anleger, die keine Geschäftseinheiten der Unternehmensgruppe sind, so bündelt und strukturiert, dass eine oder mehrere Tranchen von Vermögenswerten rechtlich getrennt sind, und
+  - b) dazu dient, das Insolvenzrisiko der Verbriefungszweckgesellschaft für die Anleger zu begrenzen, indem bestimmte Gläubiger der Verbriefungszweckgesellschaft (oder einer anderen Verbriefungszweckgesellschaft der Vereinbarung) durch vertragliche Vereinbarungen daran gehindert werden, Ansprüche gegenüber der Verbriefungszweckgesellschaft zu erheben.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40258635","since":"2023-12-31"} -->
@@ -619,14 +636,14 @@ Der Marktbasispreis ist 80 % des Kapitalwerts der Steuergutschrift, wobei
 (6) Mindeststeuer-Gewinne der Betriebsstätte in späteren Geschäftsjahren werden bis zur Höhe des Mindeststeuer-Verlusts, der zuvor gemäß Abs. 5 beim Stammhaus berücksichtigt wurde, als Mindeststeuer-Gewinne des Stammhauses berücksichtigt.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40258668","since":"2023-12-31"} -->
+<!-- {"label":"§ 36","id":"NOR40273515","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Zurechnung der Gewinne oder Verluste einer transparenten Einheit**
-§ 36. (1) Der Jahresüberschuss oder Jahresfehlbetrag einer transparenten Einheit (§ 2 Z 12 lit. a) ist um den Betrag zu vermindern, der ihren Gesellschaftern zuzurechnen ist, die nicht Einheiten der Unternehmensgruppe sind und die ihre Eigenkapitalbeteiligung an der transparenten Einheit unmittelbar oder über eine volltransparente Struktur (§ 2 Z 12 lit. c) mittelbar halten. Dies gilt nicht für eine transparente Einheit, die
-- 1. selbst oberste Muttergesellschaft ist oder
-- 2. unmittelbar oder über eine volltransparente Struktur (§ 2 Z 12 lit. c) mittelbar von einer transparenten obersten Muttergesellschaft im Sinne der Z 1 gehalten wird.
+§ 36. (1) Der Jahresüberschuss oder Jahresfehlbetrag einer transparenten Einheit (§ 2 Z 12 lit. a) ist um den Betrag zu vermindern, der ihren Gesellschaftern zuzurechnen ist, die nicht Einheiten der Unternehmensgruppe sind und die ihre Eigenkapitalbeteiligung an der transparenten Einheit unmittelbar oder über eine volltransparente Struktur (§ 2 Z 12 lit. c) mittelbar halten. Dies gilt nicht für eine transparente Einheit,
+- 1. die selbst oberste Muttergesellschaft ist oder
+- 2. soweit diese unmittelbar oder über eine volltransparente Struktur (§ 2 Z 12 lit. c) mittelbar von einer transparenten obersten Muttergesellschaft im Sinne der Z 1 gehalten wird.
 (2) Übt eine transparente Einheit ihre Tätigkeiten über eine Betriebsstätte (§ 2 Z 13) aus, ist der nach Anwendung von Abs. 1 verbleibende Jahresüberschuss oder Jahresfehlbetrag insoweit gemäß § 35 dieser Betriebsstätte zuzurechnen und bei der transparenten Einheit um den entsprechenden Betrag zu vermindern.
-(3) Handelt es sich bei der transparenten Einheit um eine volltransparente Einheit, die keine oberste Muttergesellschaft ist, ist der nach Anwendung der Abs. 1 und 2 verbleibende Jahresüberschuss oder Jahresfehlbetrag der transparenten Einheit ihren gruppenzugehörigen Gesellschaftern entsprechend der Höhe ihrer jeweiligen Eigenkapitalbeteiligung an ihr zuzurechnen und bei der transparenten Einheit um den entsprechenden Betrag zu vermindern.
+(3) Handelt es sich bei der transparenten Einheit um eine volltransparente Einheit, die keine oberste Muttergesellschaft ist, ist der nach Anwendung der Abs. 1 und 2 verbleibende Jahresüberschuss oder Jahresfehlbetrag der transparenten Einheit ihren gruppenzugehörigen Gesellschaftern, die Referenzeinheiten (§ 2 Z 12 lit. b) sind, entsprechend der Höhe ihrer jeweiligen Eigenkapitalbeteiligung an ihr zuzurechnen und bei der transparenten Einheit um den entsprechenden Betrag zu vermindern.
 (4) Handelt es sich bei der transparenten Einheit um
 - 1. eine volltransparente Einheit, die oberste Muttergesellschaft ist, oder
 - 2. eine umgekehrt hybride Einheit,
@@ -704,15 +721,16 @@ Der Bundesminister für Finanzen kann im Einklang mit internationalen Vereinbaru
 (6) Die Abs. 4 und 5 sind nicht anzuwenden, soweit der Differenzbetrag (Abs. 4) oder negative Betrag (Abs. 5) aufgrund eines steuerlichen Verlustrücktrages nach Maßgabe des § 45 Abs. 2 entsteht.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40258674","since":"2023-12-31"} -->
+<!-- {"label":"§ 42","id":"NOR40273516","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Gesamtbetrag der angepassten latenten Steuern**
-§ 42. (1) Zur Ermittlung des Gesamtbetrages der angepassten latenten Steuern einer Geschäftseinheit für ein Geschäftsjahr werden die in ihrem Jahresüberschuss oder Jahresfehlbetrag abgegrenzten latenten Steuern um Beträge gemäß Abs. 2 bereinigt, um Beträge gemäß Abs. 3 erhöht und um Beträge gemäß Abs. 4 vermindert. Der so ermittelte Gesamtbetrag der angepassten latenten Steuern ist auf den Mindeststeuersatz (§ 2 Z 15) umzurechnen und mit dem umgerechneten Betrag anzusetzen, wenn der für Zwecke der Berechnung der abgegrenzten latenten Steuern angewendete Steuersatz über dem Mindeststeuersatz liegt; in allen anderen Fällen hat keine Umrechnung des Gesamtbetrags der angepassten latenten Steuern zu erfolgen.
+§ 42. (1) Zur Ermittlung des Gesamtbetrages der angepassten latenten Steuern einer Geschäftseinheit für ein Geschäftsjahr werden die in ihrem Jahresüberschuss oder Jahresfehlbetrag abgegrenzten latenten Steuern vorbehaltlich der Neuberechnung und Anpassung gemäß Abs. 1a um Beträge gemäß Abs. 2 bereinigt, um Beträge gemäß Abs. 3 erhöht und um Beträge gemäß Abs. 4 vermindert. Der so ermittelte Gesamtbetrag der angepassten latenten Steuern ist auf den Mindeststeuersatz (§ 2 Z 15) umzurechnen und mit dem umgerechneten Betrag anzusetzen, wenn der für Zwecke der Berechnung der abgegrenzten latenten Steuern angewendete Steuersatz über dem Mindeststeuersatz liegt; in allen anderen Fällen hat keine Umrechnung des Gesamtbetrags der angepassten latenten Steuern zu erfolgen.
+(1a) Latente Steuern einer Geschäftseinheit dürfen nur auf der Grundlage des für die Mindeststeuer-Gewinnermittlung maßgeblichen Buchwerts für einen Vermögenswert oder eine Schuld berücksichtigt werden (Mindeststeuer-Buchwert). Weicht der Mindeststeuer-Buchwert eines Vermögenswerts oder einer Schuld von dem der Ermittlung des Jahresüberschusses oder Jahresfehlbetrags gemäß § 14 zugrundeliegenden Buchwert ab, sind die nach den einschlägigen Bilanzierungsmethoden des maßgeblichen Rechnungslegungsstandards (§ 14) erfassten latenten Steuern auf der Grundlage des Mindeststeuer-Buchwerts neu zu berechnen (Neuberechnung). Die im Jahresüberschuss oder Jahresfehlbetrag abgegrenzten latenten Steuern sind dementsprechend anzupassen (Anpassung).
 (2) Die angepassten latenten Steuern umfassen nicht die Beträge folgender ausgenommener Posten:
 - 1. Latente Steuern betreffend Posten, die von der Berechnung der Mindeststeuer-Gewinne oder -Verluste nach dem 3. Abschnitt ausgenommen werden;
 - 2. latenter Steueraufwand in Bezug auf nicht zulässige Abgrenzungen (Abs. 8) und nicht beanspruchte Abgrenzungen (Abs. 9);
 - 3. Auswirkungen einer Wertberichtigung oder einer Ansatzanpassung im Abschluss in Bezug auf einen latenten Steueranspruch;
-- 4. neu bewertete latente Steuern aufgrund einer Änderung des geltenden lokalen Steuersatzes und
+- 4. neu bewertete latente Steuern aufgrund einer Änderung des geltenden lokalen Steuersatzes;
 - 5. latente Steuern in Bezug auf die Entstehung und die Nutzung von Steuergutschriften, es sei denn, es handelt sich um einen qualifizierten gebietsfremden Steueranrechnungsbetrag.
 Ein qualifizierter gebietsfremder Steueranrechnungsbetrag einer Geschäftseinheit liegt vor:
   - a) Sofern nach dem Recht des Belegenheitsstaats der Geschäftseinheit vorgesehen ist, dass
@@ -723,15 +741,16 @@ Ein qualifizierter gebietsfremder Steueranrechnungsbetrag einer Geschäftseinhei
 Als qualifizierter gebietsfremder Steueranrechnungsbetrag ist, vorbehaltlich der weiteren in dieser Bestimmung geregelten Ausnahmen und Anpassungen, höchstens der niedrigere der beiden folgenden Beträge anzusetzen:
     - – Betrag, der bezogen auf den gebietsfremden Gewinn gezahlten gebietsfremden Steuern,
     - – verrechneter Verlust multipliziert dem Steuersatz, der für Berechnung der gebietsfremden Steuer maßgebend ist.
-Gebietsfremde Gewinne der Geschäftseinheit im Sinne dieser Vorschrift sind Einkünfte aufgrund einer Hinzurechnungsbesteuerung.
+Gebietsfremde Gewinne der Geschäftseinheit im Sinne dieser Vorschrift sind Einkünfte aufgrund einer Hinzurechnungsbesteuerung, der Besteuerung gebietsfremder Betriebsstätten, hybrider Einheiten oder umgekehrt hybrider Einheiten; und
+- 6. latente Steuern in Bezug auf ein gemischtes Hinzurechnungsbesteuerungsregime (§ 82).
 (3) Die abgegrenzten latenten Steuern sind um die Beträge folgender Posten zu erhöhen:
 - 1. Während des Geschäftsjahres tatsächlich angefallene nicht zulässige Abgrenzungen (Abs. 8) oder nicht beanspruchte Abgrenzungen (Abs. 9) und
 - 2. eine in einem früheren Geschäftsjahr nachversteuerte latente Steuerschuld (Abs. 6), die in dem laufenden Geschäftsjahr beglichen wurde.
 (4) Die abgegrenzten latenten Steuern werden um den Betrag vermindert, um den sich der Gesamtbetrag der angepassten latenten Steuern gemäß Abs. 1 verringert hätte, wenn ein latenter Steueranspruch für steuerliche Verlustvorträge im laufenden Geschäftsjahr im Abschluss angesetzt worden wäre, jedoch hiefür die Ansatzkriterien nicht erfüllt waren.
 (5) Ein latenter Steueranspruch, der für ein Geschäftsjahr zu einem niedrigeren Steuersatz als dem Mindeststeuersatz verbucht wurde, kann in demselben Geschäftsjahr auf den Mindeststeuersatz umgerechnet werden, sofern die Geschäftseinheit nachweisen kann, dass der latente Steueranspruch auf einen Mindeststeuer-Verlust zurückzuführen ist (Neuberechnungswahlrecht). Erhöht sich ein latenter Steueranspruch aufgrund der Inanspruchnahme des Neuberechnungswahlrechts, wird der Gesamtbetrag der angepassten latenten Steuern entsprechend verringert.
-(6) Eine latente Steuerschuld, die nicht binnen der fünf folgenden Geschäftsjahre aufgelöst oder beglichen wird, ist in dem Ausmaß nachzuversteuern, in dem sie im Gesamtbetrag der angepassten latenten Steuern gemäß Abs. 1 berücksichtigt worden war. Der Nachversteuerungsbetrag für das laufende Geschäftsjahr entspricht dem Differenzbetrag zwischen der im Gesamtbetrag der angepassten latenten Steuern gemäß Abs. 1 im fünften vorangegangenen Geschäftsjahr berücksichtigten latenten Steuerschuld und der bis zum letzten Tag des laufenden Geschäftsjahres nicht wieder aufgelösten latenten Steuerschuld. Der für das laufende Geschäftsjahr ermittelte Nachversteuerungsbetrag ist als Senkung der erfassten Steuern im fünften vorangegangenen Geschäftsjahr zu erfassen und der Effektivsteuersatz und die Ergänzungssteuerbeträge dieses Geschäftsjahres sind gemäß § 49 neu zu berechnen.
-(7) Abweichend von Abs. 6 sind latente Steuerschulden in Bezug auf folgende Posten nicht nachzuversteuern:
-- 1. Abschreibungen für materielle Vermögenswerte;
+(6) Eine latente Steuerschuld, die nicht binnen der fünf folgenden Geschäftsjahre aufgelöst oder beglichen wird, ist in dem Ausmaß nachzuversteuern, in dem sie im Gesamtbetrag der angepassten latenten Steuern gemäß Abs. 1 berücksichtigt worden war. Der Nachversteuerungsbetrag für das laufende Geschäftsjahr entspricht dem Differenzbetrag zwischen der im Gesamtbetrag der angepassten latenten Steuern gemäß Abs. 1 im fünften vorangegangenen Geschäftsjahr berücksichtigten latenten Steuerschuld und der bis zum letzten Tag des laufenden Geschäftsjahres bereits aufgelösten latenten Steuerschuld. Der für das laufende Geschäftsjahr ermittelte Nachversteuerungsbetrag ist als Senkung der erfassten Steuern im fünften vorangegangenen Geschäftsjahr zu erfassen und der Effektivsteuersatz und die Ergänzungssteuerbeträge dieses Geschäftsjahres sind gemäß § 49 neu zu berechnen.
+(7) Abweichend von Abs. 6 sind latente Steuerschulden in Bezug auf folgende Kategorien nicht nachzuversteuern (Nachversteuerungsausnahme):
+- 1. Abschreibungen auf materielle Vermögenswerte sowie auf Nutzungsrechte hierauf und Abschreibungen auf Forderungen des Leasinggebers für überlassene materielle Vermögenswerte;
 - 2. Kosten einer Lizenz oder ähnlichen Regelung eines Staates für die Nutzung von unbeweglichem Vermögen oder natürlichen Ressourcen, die mit erheblichen Investitionen in materielle Vermögenswerte verbunden ist;
 - 3. Forschungs- und Entwicklungskosten;
 - 4. Stilllegungs- und Sanierungskosten;
@@ -743,9 +762,47 @@ Gebietsfremde Gewinne der Geschäftseinheit im Sinne dieser Vorschrift sind Eink
 (8) „Nicht zulässige Abgrenzung“ bezeichnet jede Veränderung eines latenten Steueraufwands im Abschluss einer Geschäftseinheit in Bezug auf
 - 1. eine unsichere Steuerposition oder
 - 2. Ausschüttungen einer Geschäftseinheit.
-(9) „Nicht beanspruchte Abgrenzung“ bezeichnet jede Erhöhung einer im Abschluss einer Geschäftseinheit für ein Geschäftsjahr verbuchten latenten Steuerschuld, die
-- 1. voraussichtlich nicht innerhalb des in Abs. 6 genannten Zeitraums beglichen wird und
-- 2. für die jährlich gemäß § 74 das Wahlrecht in Anspruch genommen wird, sie nicht in den Gesamtbetrag der angepassten latenten Steuern für das betreffende Geschäftsjahr aufzunehmen.
+(9) Auf Antrag bleiben Erhöhungen latenter Steuerschulden bei der Ermittlung des Gesamtbetrags der angepassten latenten Steuern für das betreffende Geschäftsjahr außer Ansatz (nicht beanspruchte Abgrenzung). Dieser Antrag ist zulässig für jede Erhöhung bei einer Geschäftseinheit:
+- 1. von einzelnen oder zusammengefassten latenten Steuerschulden, sofern jede diese Steuerschulden voraussichtlich nicht innerhalb des in Abs. 6 genannten Zeitraums vollständig aufgelöst wird (Wahlrecht gemäß § 74 Abs. 2), oder
+- 2. von sämtlichen latenten Steuerschulden einer zusammengefassten Gruppe gemäß § 42a Abs. 1 (Wahlrecht gemäß § 74 Abs. 1).
+
+## § 42a
+<!-- {"label":"§ 42a","id":"NOR40273523","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
+
+**Zusammenfassung latenter Steuerschulden**
+§ 42a. (1) Die Ermittlung des Nachversteuerungsbetrages gemäß § 42 Abs. 6 hat für jede einzelne latente Steuerschuld in Bezug auf den jeweiligen Vermögenswert oder die jeweilige Schuld zu erfolgen. Abweichend davon können für die Ermittlung des Nachversteuerungsbetrags latente Steuerschulden einer Geschäftseinheit in folgende Gruppen zusammengefasst werden:
+- 1. Sämtliche latente Steuerschulden in Bezug auf Vermögenswerte oder Schulden, die im selben Sachkonto erfasst sind (sachkontenbasierte Zusammenfassung).
+- 2. Sämtliche latente Steuerschulden in Bezug auf Vermögenswerte oder Schulden, wenn diese in mindestens zwei Sachkonten desselben Bilanzpostens gemäß dem im Konzernabschluss verwendeten Kontenplan erfasst sind, der der Ermittlung des Jahresüberschusses oder Jahresfehlbetrags zu Grunde gelegt wurde (kategorienbasierte Zusammenfassung). In die Zusammenfassung dürfen latente Steuerschulden in Bezug auf folgende Sachkonten nicht einbezogen werden:
+  - a) Sachkonten, die insgesamt stets zu einem latenten Steueranspruch führen oder im Zeitablauf abwechselnd zu einem latenten Steueranspruch oder einer latenten Steuerschuld führen können.
+  - b) Sachkonten, die folgende Vermögenswerte oder Schulden enthalten:
+    - – nicht abnutzbare immaterielle Vermögenswerte, einschließlich eines Geschäfts- oder Firmenwerts,
+    - – abnutzbare immaterielle Vermögenswerte mit einer Nutzungsdauer von mehr als fünf Jahren oder
+    - – Forderungen und Verbindlichkeiten gegenüber verbundenen Unternehmen.
+(2) Im Falle der Zusammenfassung latenter Steuerschulden gemäß Abs. 1 gilt Folgendes:
+- 1. Latente Steuerschulden in Bezug auf Posten, die nach dem 3. Abschnitt bei der Ermittlung des Mindeststeuer-Gewinns oder -Verlusts ausgenommen werden, dürfen nicht einbezogen werden.
+- 2. Die Nachversteuerungsausnahme gemäß § 42 Abs. 7 ist nur anzuwenden, wenn ausschließlich latente Steuerschulden zusammengefasst werden, die nach § 42 Abs. 7 von der Nachversteuerung auszunehmen sind.
+(3) Für zusammengefasste latente Steuerschulden ist zum Ende des laufenden Geschäftsjahres die Differenz zwischen dem offenen Nachversteuerungssaldo (Z 1) und dem zulässigen Höchstbetrag (Z 2) zu bilden (Nachversteuerungsdifferenz). Ergibt sich bei der Berechnung ein negativer Betrag, ist die Nachversteuerungsdifferenz mit null anzusetzen. Die Nachversteuerungsdifferenz des vorangegangenen Geschäftsjahres ist von der Nachversteuerungsdifferenz des laufenden Geschäftsjahres abzuziehen. Ist der so ermittelte Unterschiedsbetrag positiv, ist er als Nachversteuerungsbetrag gemäß § 42 Abs. 6 anzusetzen. Ein negativer Unterschiedsbetrag ist als Erhöhung des Gesamtbetrags der angepassten latenten Steuern gemäß § 42 Abs. 3 anzusetzen. Für die Berechnung des Unterschiedsbetrages gilt Folgendes:
+- 1. Der offene Nachversteuerungssaldo ist der Saldo der jährlichen Erhöhungen und Minderungen der zusammengefassten latenten Steuerschulden seit ihrer erstmaligen Zusammenfassung gemäß Abs. 1.
+- 2. Der zulässige Höchstbetrag ist
+  - a) der Saldo der jährlichen Erhöhungen und Minderungen der zusammengefassten latenten Steuerschulden des aktuellen Geschäftsjahres sowie der vier vorangegangenen Geschäftsjahre bei Anwendung der LIFOMethode; bei einem negativen Saldo ist er mit null anzusetzen oder
+  - b) die Summe der Erhöhungen der zusammengefassten latenten Steuerschulden des aktuellen Geschäftsjahres sowie der vier vorangegangenen Geschäftsjahre bei Anwendung der FIFOMethode.
+(4) Die Berechnung des zulässigen Höchstbetrages (Abs. 3 Z 2) kann nur in folgenden Fällen nach der FIFOMethode (Abs. 3 Z 2 lit. b) erfolgen:
+- 1. Bei der sachkontenbasierten Zusammenfassung gemäß Abs. 1 Z 1;
+- 2. bei der kategorienbasierten Zusammenfassung gemäß Abs. 1 Z 2, wenn die Geschäftseinheit nachweist, dass
+  - a) die zusammengefassten latenten Steuerschulden einen ähnlichen Umkehrtrend haben. Ein ähnlicher Umkehrtrend liegt vor, wenn die latenten Steuerschulden höchstens in einem Abstand von zwei Geschäftsjahren aufgelöst werden; oder
+  - b) es bei zusammengefassten latenten Steuerschulden ohne ähnlichen Umkehrtrend, der sich über einen Zeitraum von mehr als fünf Jahren erstreckt, entsprechend den Grundsätzen des § 42 Abs. 6 zu einer angemessenen Nachversteuerung dieser latenten Steuerschulden kommt.
+(5) Soweit latente Steuerschulden aus Geschäftsjahren vor dem Übergangsjahr gemäß § 80 Abs. 6 (Vor-Übergangsjahren) einer Gruppe nach Abs. 1 zugeordnet werden, gilt Folgendes:
+  - 1. Bei Anwendung der LIFOMethode (Abs. 3 Z 2 lit. a): Soweit die Beträge der jährlichen Minderungen der zusammengefassten latenten Steuerschulden den offenen Nachversteuerungssaldo überschreiten, sind diese Minderungen bis zur Höhe der latenten Steuerschulden aus Vor-Übergangsjahren den latenten Steuerschulden aus Vor-Übergangsjahren zuzurechnen.
+  - 2. Bei Anwendung der FIFOMethode (Abs. 3 Z 2 lit. b): Die jährlichen Minderungen der zusammengefassten latenten Steuerschulden sind bis zur Höhe der in der Nachversteuerungsgruppe zusammengefassten latenten Steuerschulden aus Vor-Übergangsjahren den latenten Steuerschulden aus Vor-Übergangsjahren zuzurechnen.
+Die nach Z 1 oder 2 den Vor-Übergangsjahren zugerechneten Beträge sind bei der Ermittlung des offenen Nachversteuerungssaldos nicht als jährliche Minderung im Sinne des Abs. 3 Z 1 zu berücksichtigen.
+(6) Zusammengefasste latente Steuerschulden, die in vorangegangenen Geschäftsjahren aufgrund von § 42 Abs. 9 (nicht beanspruchte Abgrenzung) nicht nach § 42 Abs. 1 einbezogen wurden, sind den betreffenden zusammengefassten Gruppen zuzuordnen. Erhöhungen der zusammengefassten latenten Steuerschulden, die den latenten Steuerschulden aus nicht beanspruchten Abgrenzungen zuzurechnen sind, sind bei der Berechnung des offenen Nachversteuerungssaldos nicht zu berücksichtigen. Für die Beurteilung, ob Minderungen den latenten Steuerschulden aus nicht beanspruchten Abgrenzungen zuzurechnen sind, ist Abs. 5 sinngemäß mit der Maßgabe anzuwenden, dass die latenten Steuerschulden aus nicht beanspruchten Abgrenzungen zeitlich nach den latenten Steuerschulden aus Vor-Übergangsjahren entstanden sind. Bei einem Wechsel eines der Wahlrechte nach § 42 Abs. 9 ist für die weitere Zurechnung der Minderungen auf die zeitliche Abfolge der Erhöhungen abzustellen.
+(7) Die Nachversteuerung gemäß § 42 Abs. 6 kann für sämtliche latenten Steuerschulden einer zusammengefassten Gruppe gemäß Abs. 1 unterbleiben, wenn die Geschäftseinheit unter Berücksichtigung objektiver Umstände darlegt, dass die latenten Steuerschulden bis zum Ende des fünften der Berücksichtigung folgenden Geschäftsjahres aufgelöst sein werden (Vereinfachung für kurzfristige latente Steuerschulden). In diesem Fall können auch latente Steueransprüche in diese zusammengefassten Gruppen einbezogen werden. Ist aufgrund einer wesentlichen Änderung der objektiven Umstände nicht mehr davon auszugehen, dass diese latenten Steuerschulden bis zum Ende des fünften der Berücksichtigung folgenden Geschäftsjahres aufgelöst sein werden, sind Satz 1 und 2 nicht mehr anzuwenden. Der Saldo der jährlichen Erhöhungen und Minderungen der zusammengefassten latenten Steuerschulden der zusammengefassten Gruppe zu Beginn des Geschäftsjahres der Änderung gilt als latente Steuerschuld aus Vor-Übergangsjahren im Sinne des Abs. 5.
+(8) Werden latente Steuerschulden von der Geschäftseinheit nicht mehr oder abweichend von den vorangegangenen Geschäftsjahren nach Maßgabe des Abs. 1 zusammengefasst, ist der Betrag der Nachversteuerungsattribute der bisherigen zusammengefassten Gruppe zu ermitteln und sachgerecht auf die einzelnen latenten Steuerschulden oder die neu gebildeten zusammengefassten Gruppen zu verteilen. Die Nachversteuerungsattribute sind:
+- 1. die Nachversteuerungsdifferenz des laufenden Geschäftsjahres (Abs. 3 erster Satz),
+- 2. der offene Nachversteuerungssaldo (Abs. 3 Z 1),
+- 3. der Betrag der noch nicht umgekehrten latenten Steuerschulden aus Vor-Übergangsjahren und
+- 4. die Erhöhungen des offenen Nachversteuerungssaldos während des fünfjährigen Zeitraums vor der Anwendung des Satzes 1.
+(9) Latente Steuerschulden der zusammengefassten Gruppe gemäß Abs. 1 Z 2 dürfen bei der Ermittlung des Gesamtbetrags der angepassten latenten Steuern nach § 42 Abs. 1 nur berücksichtigt werden, wenn die Geschäftseinheit das Vorliegen der Voraussetzungen für die kategorienbasierte Zusammenfassung gemäß Abs. 1 Z 2 oder die Vereinfachung für kurzfristige latente Steuerschulden gemäß Abs. 7 nachweist.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40258675","since":"2023-12-31"} -->
@@ -759,20 +816,21 @@ Gebietsfremde Gewinne der Geschäftseinheit im Sinne dieser Vorschrift sind Eink
 (6) Übt eine transparente Einheit, die oberste Muttergesellschaft ist, das Wahlrecht gemäß Abs. 1 aus, wird der verlustbedingte latente Steueranspruch unter Berücksichtigung der Mindeststeuer-Verluste der transparenten Gesellschaft nach der Kürzung gemäß § 63 Abs. 2 berechnet.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40263441","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
+<!-- {"label":"§ 44","id":"NOR40273517","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Besondere Zurechnung von erfassten Steuern einer Geschäftseinheit zu einer anderen Geschäftseinheit**
-§ 44. (1) Die erfassten Steuern (§ 38) einer Geschäftseinheit im Zusammenhang mit Betriebsstätten (Z 1), volltransparenten Einheiten (Z 2), hybriden Einheiten (Z 3), einer Hinzurechnungsbesteuerung (Z 4) und einer Ausschüttung (Z 5) werden anderen Geschäftseinheiten wie folgt zugerechnet:
+§ 44. (1) Die erfassten Steuern (§ 38) einer Geschäftseinheit im Zusammenhang mit Betriebsstätten (Z 1), volltransparenten Einheiten (Z 2), einer Hinzurechnungsbesteuerung (Z 3), hybriden und umgekehrt hybriden Einheiten (Z 4), und einer Ausschüttung (Z 5) werden anderen Geschäftseinheiten wie folgt zugerechnet:
 - 1. Der im Abschluss einer Geschäftseinheit enthaltene Betrag der erfassten Steuern, der sich auf die Mindeststeuer-Gewinne oder -Verluste einer Betriebsstätte bezieht, wird dieser Betriebsstätte zugerechnet.
-- 2. Der im Abschluss einer volltransparenten Einheit enthaltene Betrag der erfassten Steuern, der sich auf die Mindeststeuer-Gewinne oder -Verluste bezieht, die gemäß § 36 Abs. 3 ihrem gruppenzugehörigen Gesellschafter zugerechnet werden, wird diesem gruppenzugehörigen Gesellschafter ebenfalls zugerechnet.
-- 3. Der im Abschluss eines unmittelbar oder mittelbar gruppenzugehörigen Gesellschafters gemäß einer Hinzurechnungsbesteuerung (§ 2 Z 17) enthaltene Betrag der erfassten Steuern, wird einer Geschäftseinheit, deren Einkünfte bei einem gruppenzugehörigen Gesellschafter der Hinzurechnungsbesteuerung unterliegen, entsprechend dem Anteil an den hinzugerechneten Einkünften nach Maßgabe von Abs. 2 zugerechnet.
-- 4. Der im Abschluss eines gruppenzugehörigen Gesellschafters enthaltene Betrag der erfassten Steuern, der sich auf die Mindeststeuer-Gewinne einer hybriden Einheit (§ 2 Z 12 lit. e) bezieht, wird dieser hybriden Einheit nach Maßgabe von Abs. 2 zugerechnet.
+- 2. Der im Abschluss einer volltransparenten Einheit enthaltene Betrag der erfassten Steuern, der sich auf die Mindeststeuer-Gewinne oder -Verluste bezieht, die gemäß § 36 Abs. 3 ihrem gruppenzugehörigen Gesellschafter zugerechnet werden, wird diesem gruppenzugehörigen Gesellschafter ebenfalls zugerechnet; dies gilt auch für einen der volltransparenten Einheit nach Z 3 zugerechneten Betrag.
+- 3. Der im Abschluss eines unmittelbaren oder mittelbaren gruppenzugehörigen Gesellschafters gemäß einer Hinzurechnungsbesteuerung (§ 2 Z 17) enthaltene Betrag der erfassten Steuern, wird einer Geschäftseinheit, deren Einkünfte bei einem gruppenzugehörigen Gesellschafter der Hinzurechnungsbesteuerung unterliegen, entsprechend dem Anteil an den hinzugerechneten Einkünften nach Maßgabe von Abs. 2 zugerechnet.
+- 4. Der im Abschluss eines unmittelbaren oder mittelbaren gruppenzugehörigen Gesellschafters enthaltene Betrag der erfassten Steuern, der sich auf die Mindeststeuer-Gewinne einer hybriden Einheit (§ 2 Z 12 lit. e) oder umgekehrt hybriden Einheit (§ 2 Z 12 lit. a) bezieht, wird dieser Einheit nach Maßgabe von Abs. 2 zugerechnet.
 - 5. Einer Geschäftseinheit, die in dem Geschäftsjahr eine Ausschüttung vorgenommen hat, wird der Betrag aller erfassten Steuern zugerechnet, die in den Abschlüssen ihrer unmittelbaren gruppenzugehörigen Gesellschafter auf diese Ausschüttung entfallen.
+Auf Antrag der berichtspflichtigen Geschäftseinheit sind die latenten Steuern sämtlicher im selben Steuerhoheitsgebiet gelegenen Geschäftseinheiten einheitlich nicht anderen Geschäftseinheiten gemäß Z 1, 3, 4 und 5 zuzurechnen und bleiben bei der Ermittlung der angepassten erfassten Steuern unberücksichtigt.
 (2) Die einer Geschäftseinheit gemäß Abs. 1 Z 3 und 4 in Bezug auf passive Einkünfte (Abs. 3) zuzurechnenden erfassten Steuern sind auf den niedrigeren der beiden folgenden Beträge zu begrenzen:
 - 1. Den Betrag an erfassten Steuern in Bezug auf diese passiven Einkünfte oder
 - 2. den Betrag der passiven Einkünfte der Geschäftseinheit, die aufgrund einer Hinzurechnungsbesteuerung oder Steuertransparenzregelung einzubeziehen sind, multipliziert mit dem Ergänzungssteuersatz für das Steuerhoheitsgebiet der Geschäftseinheit, der ohne Berücksichtigung der vom gruppenzugehörigen Gesellschafter der Geschäftseinheit zu entrichtenden erfassten Steuern bestimmt wird.
 Sodann verbleibende erfasste Steuern sind von der Zurechnung gemäß Abs. 1 Z 3 und 4 auszunehmen.
-(3) Für Zwecke dieser Bestimmung gelten als passive Einkünfte folgende im Mindeststeuer-Gewinn berücksichtigte Erträge, sofern ein gruppenzugehöriger Gesellschafter einer Geschäftseinheit aufgrund einer Hinzurechnungsbesteuerung oder aufgrund einer Eigenkapitalbeteiligung an einer hybriden Einheit besteuert wurde:
+(3) Für Zwecke dieser Bestimmung gelten als passive Einkünfte folgende im Mindeststeuer-Gewinn berücksichtigte Erträge, sofern ein gruppenzugehöriger Gesellschafter einer Geschäftseinheit aufgrund einer Hinzurechnungsbesteuerung oder aufgrund einer Eigenkapitalbeteiligung an einer hybriden oder umgekehrt hybriden Einheit besteuert wurde:
 - 1. Dividenden oder dividendenähnliche Erträge,
 - 2. Zinsen oder zinsähnliche Erträge,
 - 3. Mieten,
@@ -919,7 +977,7 @@ Alle berücksichtigungsfähigen Lohnkosten und berücksichtigungsfähigen materi
 - 4. eine im Minderheitseigentum stehende Tochtergesellschaft bezeichnet eine im Minderheitseigentum stehende Geschäftseinheit, deren Kontrollbeteiligung unmittelbar oder mittelbar von einer in im Minderheitseigentum stehenden Muttergesellschaft gehalten wird.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40258684","since":"2023-12-31"} -->
+<!-- {"label":"§ 52","id":"NOR40273518","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **6. Abschnitt**
 **Safe-Harbour-Regelungen**
@@ -927,7 +985,7 @@ Alle berücksichtigungsfähigen Lohnkosten und berücksichtigungsfähigen materi
 § 52. (1) Der Ergänzungssteuerbetrag gemäß § 47 wird für ein Steuerhoheitsgebiet (SafeHarbour-Steuerhoheitsgebiet) in folgenden Fällen auf null reduziert (Safe-Harbour):
 - 1. Für das betreffende Geschäftsjahr ist im jeweiligen Steuerhoheitsgebiet eine anerkannte NESRegelung in Geltung, die die Voraussetzungen des NESSafe-Harbour gemäß § 53 erfüllt.
 - 2. Bei Inanspruchnahme einer der vereinfachten Berechnungen nach §§ 54 bis 56 wird einer der folgenden Tests für das jeweilige Steuerhoheitsgebiet erfüllt:
-  - a) Im jeweiligen Steuerhoheitsgebiet betragen die Mindeststeuer-Umsatzerlöse weniger als 10 Millionen Euro und der Mindeststeuer-Nettogewinn beträgt weniger als 1 Million Euro Gewinn oder es liegt ein Mindeststeuer-Nettoverlust vor (De-minimis-Test);
+  - a) Im jeweiligen Steuerhoheitsgebiet betragen die Mindeststeuer-Umsatzerlöse weniger als 10 Millionen Euro und der Mindeststeuer-Nettogewinn beträgt weniger als 1 Million Euro Gewinn oder es liegt ein Mindeststeuer-Nettoverlust vor (De-minimis-Test), wobei bei der vereinfachten Berechnung nach § 54 die durchschnittlichen Beträge iSd § 50 (Durchschnittsbetrachtung) und bei der vereinfachten Berechnung nach § 55 die Beträge des laufenden Geschäftsjahres (Jahresbetrachtung) maßgeblich sind;
   - b) der für das jeweilige Steuerhoheitsgebiet ermittelte Effektivsteuersatz entspricht zumindest dem Mindeststeuersatz, jedoch bei Inanspruchnahme der vereinfachten Berechnung nach § 55 zumindest dem maßgeblichen Referenzsteuersatz (Effektivsteuersatz-Test);
   - c) der für das jeweilige Steuerhoheitsgebiet ermittelte Mindeststeuer-Nettogewinn ist gleich oder geringer als der Substanzfreibetrag gemäß § 48 (Routinegewinn-Test).
 - 3. Für das betreffende Geschäftsjahr sind im jeweiligen Steuerhoheitsgebiet die Voraussetzungen des temporären SESSafe-Harbour gemäß § 57 erfüllt; die Reduktion des Ergänzungssteuerbetrages auf null gilt jedoch lediglich für Zwecke der SES.
@@ -938,7 +996,7 @@ Alle berücksichtigungsfähigen Lohnkosten und berücksichtigungsfähigen materi
 - 3. die abgabepflichtige Geschäftseinheit die Anspruchsberechtigung nicht innerhalb von sechs Monaten nach der Aufforderung nachweist.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40258685","since":"2023-12-31"} -->
+<!-- {"label":"§ 53","id":"NOR40273519","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **NESSafe-Harbour**
 § 53. (1) Der Ergänzungssteuerbetrag gemäß § 47 wird auf Antrag für ein Steuerhoheitsgebiet auf null reduziert, wenn für das betreffende Geschäftsjahr im jeweiligen Steuerhoheitsgebiet eine anerkannte NESRegelung in Geltung ist, die
@@ -966,19 +1024,21 @@ Dabei gilt, dass innerhalb einer Unternehmensgruppe sämtliche Geschäftseinheit
 - 2. Investmenteinheiten, die in den Anwendungsbereich der § 66 bis 68 fallen, haben keine NES zu entrichten.
 - 3. Eine § 81 entsprechende Regelung ist für Zwecke der NES ohne Einschränkungen für alle im jeweiligen Steuerhoheitsgebiet gelegene Geschäftseinheiten in der Anfangsphase ihrer internationalen Tätigkeit vorgesehen.
 - 4. Die für Joint Ventures und ihre Geschäftseinheiten zu entrichtende NES ist nicht von den Mitgliedern der Joint Venture-Gruppe im jeweiligen Steuerhoheitsgebiet zu entrichten, sondern von im jeweiligen Steuerhoheitsgebiet gelegenen Geschäftseinheiten der Unternehmensgruppe der am Joint Venture beteiligten Muttergesellschaft.
+- 5. Im jeweiligen Steuerhoheitsgebiet ist für Verbriefungszweckgesellschaften (§ 2 Z 48) keine NES zu entrichten.
+- 6. Es werden für die im jeweiligen Steuerhoheitsgebiet belegenen Geschäftseinheiten der Unternehmensgruppe latente Steueransprüche sowie der aus deren Umkehrung resultierende latente Steueraufwand in den in § 80a Abs. 1 Z 4 bis 6 genannten Fällen bei der Berechnung des Effektivsteuersatzes des Übergangsjahres und der Folgejahre oder der vereinfacht berechneten Steuern berücksichtigt, weil in diesem Steuerhoheitsgebiet keine mit § 80a und § 55 Abs. 1 Z 2 lit. a vergleichbaren Regelungen Anwendung finden.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40263442","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
+<!-- {"label":"§ 54","id":"NOR40273520","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Vereinfachte Berechnung für unwesentliche Geschäftseinheiten**
 § 54. Für Zwecke des § 52 Abs. 1 Z 2 gilt für unwesentliche Geschäftseinheiten folgende vereinfachte Berechnung:
 - 1. Die Mindeststeuer-Umsatzerlöse und der Mindeststeuer-Gewinn oder -Verlust der Geschäftseinheit entsprechen den im länderbezogenen Bericht auszuweisenden Erträgen der Geschäftseinheit, gekürzt um von anderen Geschäftseinheiten der Unternehmensgruppe erhaltene Gewinnausschüttungen und den im sonstigen Ergebnis erfassten Umsatzerlösen und Erträgen.
 - 2. Die angepassten erfassten Steuern entsprechen den im länderbezogenen Bericht auszuweisenden für dieses Geschäftsjahr gezahlten und rückgestellten Ertragsteuern. Nicht darunter fallen Erträge oder Aufwendungen aus der Bildung oder Auflösung aktiver und passiver latenter Steuern, Erträge oder Aufwendungen im Zusammenhang mit unsicheren Steuerpositionen sowie sonstige periodenfremde Steueraufwands- oder Steuerertragspositionen.
 - 3. Die Z 1 und 2 sind auf unwesentliche Geschäftseinheiten mit Erträgen über 50 Millionen Euro nur anzuwenden, wenn die Daten aus dem länderbezogenen Bericht aus Finanzkonten stammen, die auf Basis eines anerkannten Rechnungslegungsstandards (§ 2 Z 25) oder eines zugelassenen Rechnungslegungsstandards (§ 2 Z 26) erstellt worden sind.
-„Unwesentliche Geschäftseinheiten“ sind alle Geschäftseinheiten einer Unternehmensgruppe, die aufgrund von Wesentlichkeitserwägungen für das Geschäftsjahr nicht in einen durch einen externen Prüfer testierten Konzernabschluss einbezogen worden sind.
+„Unwesentliche Geschäftseinheiten“ sind alle Geschäftseinheiten einer Unternehmensgruppe, die aufgrund von Wesentlichkeitserwägungen für das Geschäftsjahr nicht in einen durch einen externen Prüfer testierten Konzernabschluss einbezogen worden sind. Für große inländische Gruppen (§ 2 Z 5) und multinationale Unternehmensgruppen, die nicht zur Erstellung eines länderbezogenen Berichts verpflichtet sind, sind die Mindeststeuer-Umsatzerlöse, der Mindeststeuer-Gewinn oder -Verlust und die angepassten erfassten Steuern unwesentlicher Geschäftseinheiten auf Basis der qualifizierten Finanzberichterstattung (§ 55 Abs. 3 Z 1) zu ermitteln. Die vereinfachte Berechnung kann auch lediglich für einzelne unwesentliche Geschäftseinheiten vorgenommen werden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40263443","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
+<!-- {"label":"§ 55","id":"NOR40273521","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Vereinfachte Berechnung anhand eines länderbezogenen Berichts (temporärer CbCRSafe-Harbour)**
 § 55. (1) Für Geschäftsjahre, die am oder vor dem 31. Dezember 2026 beginnen, aber vor dem 1. Juli 2028 enden (Übergangszeitraum), gilt für Zwecke des § 52 Abs. 1 Z 2 Folgendes:
@@ -986,7 +1046,7 @@ Dabei gilt, dass innerhalb einer Unternehmensgruppe sämtliche Geschäftseinheit
   - a) Die Mindeststeuer-Umsatzerlöse entsprechen den im qualifizierten länderbezogenen Bericht auszuweisenden Erträgen, zuzüglich der Erträge von zum Verkauf stehenden Einheiten, die nicht im qualifizierten länderbezogenen Bericht erfasst sind.
   - b) Der Mindeststeuer-Nettogewinn oder -verlust entspricht dem im qualifizierten länderbezogenen Bericht auszuweisenden Vorsteuergewinn (-verlust), erhöht um einen nicht realisierten Nettoverlust aus der Bewertung zum beizulegenden Zeitwert.
 - 2. Für Zwecke des Effektivsteuersatztests gilt:
-  - a) Der Gesamtbetrag der angepassten erfassten Steuern der Geschäftseinheiten im Steuerhoheitsgebiet entspricht dem in der qualifizierten Finanzberichterstattung der Unternehmensgruppe auszuweisenden Ertragsteueraufwand, nach Bereinigung um alle nicht erfassten Steuern und unsichere Steuerpositionen.
+  - a) Der Gesamtbetrag der angepassten erfassten Steuern der Geschäftseinheiten im Steuerhoheitsgebiet entspricht dem in der qualifizierten Finanzberichterstattung der Unternehmensgruppe auszuweisenden Ertragsteueraufwand, nach Bereinigung um alle nicht erfassten Steuern und unsichere Steuerpositionen. Zu den erfassten Steuern zählt nicht der aus der Umkehrung von latenten Steueransprüchen in den in § 80a Abs. 1 Z 4 bis 6 genannten Fällen resultierende latente Steueraufwand. Dies gilt nicht, soweit dieser latente Steueraufwand in sinngemäßer Anwendung von § 80a Abs. 4 zu berücksichtigen wäre.
   - b) Der Mindeststeuer-Nettogewinn oder -verlust entspricht dem im qualifizierten länderbezogenen Bericht auszuweisenden Vorsteuergewinn oder -verlust, erhöht um einen nicht realisierten Nettoverlust aus der Bewertung zum beizulegenden Zeitwert.
   - c) Es sind folgende Referenzsteuersätze maßgeblich:
     - – 15 % für Geschäftsjahre, die in 2023 und 2024 beginnen,
@@ -1051,13 +1111,13 @@ Der Bundesminister für Finanzen kann im Einklang mit internationalen Vereinbaru
 - 2. „Teilung“ bezeichnet eine Vereinbarung, bei der die Einheiten einer einzigen Unternehmensgruppe in zwei oder mehr unterschiedliche Unternehmensgruppen aufgeteilt werden, die nicht länger von derselben obersten Muttergesellschaft konsolidiert werden.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40258691","since":"2023-12-31"} -->
+<!-- {"label":"§ 59","id":"NOR40273522","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Beitritt und Austritt von Geschäftseinheiten**
 § 59. (1) Wird eine Einheit Geschäftseinheit einer Unternehmensgruppe oder oberste Muttergesellschaft einer neuen Unternehmensgruppe, oder ist eine Einheit nicht länger Geschäftseinheit einer solchen, gilt diese Einheit als Geschäftseinheit jener Unternehmensgruppe, die im Geschäftsjahr des Beitritts oder Austritts einen Teil der Vermögenswerte, Verbindlichkeiten, Erträge, Aufwendungen und Zahlungsströme der beitretenden oder austretenden Geschäftseinheit im Konzernabschluss der obersten Muttergesellschaft ausweist.
 (2) Für die Berechnung des Effektivsteuersatzes und des Ergänzungssteuerbetrages der beitretenden oder austretenden Geschäftseinheit gilt:
 - 1. Im Geschäftsjahr des Beitritts oder Austritts berücksichtigt eine Unternehmensgruppe Mindeststeuer-Gewinne, Mindeststeuer-Verluste und angepasste erfasste Steuern der bei- oder austretenden Geschäftseinheit nur insoweit, als diese im Konzernabschluss der obersten Muttergesellschaft berücksichtigt sind.
-- 2. Im Geschäftsjahr des Beitritts oder Austritts und in jedem nachfolgenden Geschäftsjahr werden die Mindeststeuer-Gewinne oder -Verluste und die angepassten erfassten Steuern der bei- oder austretenden Geschäftseinheit auf der Grundlage der historischen Buchwerte ihrer Vermögenswerte und Schulden berechnet.
+- 2. Im Geschäftsjahr des Beitritts oder Austritts und in jedem nachfolgenden Geschäftsjahr werden die Mindeststeuer-Gewinne oder -Verluste und die angepassten erfassten Steuern der bei- oder austretenden Geschäftseinheit auf der Grundlage der historischen Mindeststeuer-Buchwerte (§ 50 Abs. 1a) ihrer Vermögenswerte und Schulden berechnet. Dies gilt auch bei einem Beitritt oder Austritt vor dem Übergangsjahr (§ 80 Abs. 6); dabei ist § 14 Abs. 1 dritter Satz zu berücksichtigen.
 - 3. Im Geschäftsjahr des Beitritts oder Austritts werden bei der Berechnung der berücksichtigungsfähigen Lohnkosten gemäß § 48 Abs. 5 nur im Konzernabschluss der obersten Muttergesellschaft ausgewiesenen Lohnkosten der bei- oder austretenden Geschäftseinheit berücksichtigt.
 - 4. Im Geschäftsjahr des Beitritts oder Austritts werden bei der Berechnung der berücksichtigungsfähigen materiellen Vermögenswerte gemäß § 48 Abs. 6 die Buchwerte zeitanteilig im Verhältnis des Zeitraums der Zugehörigkeit der bei- oder austretenden Geschäftseinheit zur Unternehmensgruppe zum gesamten Geschäftsjahr berücksichtigt.
 - 5. Mit Ausnahme der verlustbedingten latenten Steueransprüche aufgrund des Mindeststeuer-Verlustwahlrechts gemäß § 43 sind die latenten Steueransprüche und -schulden einer bei- oder austretenden Geschäftseinheit, die zwischen Unternehmensgruppen übertragen werden, von der erwerbenden Unternehmensgruppe so zu berücksichtigen, als ob sie die diese Geschäftseinheit zum Zeitpunkt des Entstehens der latenten Steueransprüche und -schulden bereits beherrscht hätte.
@@ -1263,21 +1323,26 @@ Dabei gilt Folgendes:
 (7) Wird das Wahlrecht gemäß Abs. 1 widerrufen, wird der Anteil des gruppenzugehörigen Gesellschafters an den nicht ausgeschütteten Mindeststeuer-Nettogewinnen der Investmenteinheit für das Prüfjahr am Ende des Geschäftsjahres, das dem Geschäftsjahr des Widerrufs vorausgeht, als Mindeststeuer-Gewinn dieser Investmenteinheit für das Geschäftsjahr behandelt. Der Betrag dieses Mindeststeuer-Gewinnes multipliziert mit dem Mindeststeuersatz ist für Zwecke des 2. Abschnitts als Ergänzungssteuerbetrag einer niedrig besteuerten Geschäftseinheit für das Geschäftsjahr zu behandeln.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40258701","since":"2023-12-31"} -->
+<!-- {"label":"§ 69","id":"NOR40273524","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **9. Abschnitt**
 **Verwaltungsvorschriften**
 **Pflicht zur Einreichung des Mindeststeuerberichts durch eine in Österreich gelegene Geschäftseinheit**
 § 69. (1) Jede in Österreich gelegene Geschäftseinheit hat beim Finanzamt für Großbetriebe einen Mindeststeuerbericht einzureichen.
 (2) Die in Österreich gelegenen Geschäftseinheiten können die Verpflichtung zur Einreichung eines Mindeststeuerberichts gemeinsam auf eine andere in Österreich gelegene Geschäftseinheit derselben Unternehmensgruppe („benannte örtliche Einheit“) übertragen.
-(3) Die Übertragung ist dem Finanzamt für Großbetriebe innerhalb der in § 72 vorgesehenen Fristen für die Einreichung des Mindeststeuerberichts nachzuweisen.
+(3) Eine in Österreich gelegene benannte örtliche Einheit (Abs. 2) oder eine in Österreich gelegene als berichtspflichtig benannte Einheit (§ 2 Z 45) hat den Umstand ihrer Benennung dem Finanzamt für Großbetriebe innerhalb der in § 72 vorgesehenen Fristen für die Einreichung des Mindeststeuerberichts mitzuteilen („Mitteilung 1“).
+(4) Wurde ein Mindeststeuerbericht durch eine in Österreich gelegene Einheit eingereicht, die
+- 1. oberste Muttergesellschaft oder
+- 2. als berichtspflichtig benannte Einheit (§ 2 Z 45) oder
+- 3. benannte örtliche Einheit (Abs. 2)
+ist, entfällt die Einreichverpflichtung gemäß Abs. 1 für alle anderen im Inland gelegenen Geschäftseinheiten.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40258702","since":"2023-12-31"} -->
+<!-- {"label":"§ 70","id":"NOR40273525","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Entfall der Pflicht zur Einreichung des Mindeststeuerberichts durch eine in Österreich gelegene Geschäftseinheit**
 § 70. (1) Wurde ein Mindeststeuerbericht von der obersten Muttergesellschaft (§ 2 Z 14) oder einer als berichtspflichtig benannten Einheit (§ 2 Z 45) in ihrem jeweiligen Steuerhoheitsgebiet eingereicht, ist abweichend von § 69 Abs. 1 und Abs. 2 weder die in Österreich gelegene Geschäftseinheit noch die in Österreich gelegene benannte örtliche Einheit zur Einreichung des Mindeststeuerberichts verpflichtet. Dies gilt nur, wenn diese jeweils in einem Steuerhoheitsgebiet gelegen ist, das für das Geschäftsjahr mit Österreich ein in Kraft befindliches anerkanntes Abkommen zwischen den zuständigen Behörden geschlossen hat. Als solches gilt ein bilaterales oder multilaterales Abkommen, das eine Verpflichtung zum grenzüberschreitenden automatischen Austausch von jährlichen Mindeststeuerberichten enthält.
-(2) An die Stelle der Pflicht zur Einreichung des Mindeststeuerberichts der in Österreich gelegenen Geschäftseinheit oder der benannten örtlichen Einheit tritt die Pflicht, dem Finanzamt für Großbetriebe die Identität der Einheit, die den Mindeststeuerbericht einreichen wird, sowie das Steuerhoheitsgebiet, in dem diese gelegen ist, mitzuteilen („Mitteilung“).
+(2) An die Stelle der Pflicht zur Einreichung des Mindeststeuerberichts der in Österreich gelegenen Geschäftseinheit oder der benannten örtlichen Einheit tritt die Pflicht, dem Finanzamt für Großbetriebe die Identität der Einheit, die den Mindeststeuerbericht einreichen wird, sowie das Steuerhoheitsgebiet, in dem diese gelegen ist, mitzuteilen („Mitteilung 2“).
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR40263445","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
@@ -1289,33 +1354,76 @@ Dabei gilt Folgendes:
 (4) Der Mindeststeuerbericht hat Angaben zu jeder der Gruppen, aus denen sich die Mehrmüttergruppe zusammensetzt, zu enthalten.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40258704","since":"2023-12-31"} -->
+<!-- {"label":"§ 72","id":"NOR40273526","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Frist für die Einreichung des Mindeststeuerberichts und der Mitteilung**
 § 72. (1) Die Frist für die Einreichung des Mindeststeuerberichts und der Mitteilung gemäß § 70 Abs. 2 beträgt fünfzehn Monate nach dem letzten Tag des Geschäftsjahres im Sinne des § 2 Z 7.
-(2) Abweichend von Abs. 1 beträgt die Frist für die Einreichung des Mindeststeuerberichts und der Mitteilung gemäß § 70 Abs. 2 achtzehn Monate nach dem letzten Tag des Geschäftsjahres, wenn das Geschäftsjahr ein Übergangsjahr gemäß § 80 darstellt.
-(3) Die Frist zur Einreichung des ersten Mindeststeuerberichts endet nicht vor dem 30. Juni 2026.
+(2) Abweichend von Abs. 1 beträgt die Frist für die Einreichung des Mindeststeuerberichts und der Mitteilung gemäß § 70 Abs. 2 achtzehn Monate nach dem letzten Tag des Geschäftsjahres, wenn das Geschäftsjahr ein Übergangsjahr gemäß § 80 Abs. 6 erster Satz darstellt.
+(3) Die Frist zur Einreichung des ersten Mindeststeuerberichts und der Mitteilung gemäß § 70 Abs. 2 endet nicht vor dem 30. Juni 2026.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40258705","since":"2023-12-31"} -->
+<!-- {"label":"§ 73","id":"NOR40273527","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Inhalt des Mindeststeuerberichts**
-§ 73. Der Mindeststeuerbericht ist mithilfe einer Standardvorlage einzureichen und hat die folgenden Angaben zur Unternehmensgruppe zu enthalten:
-- 1. Identifizierung der Geschäftseinheiten, einschließlich ihrer Steueridentifikationsnummern, das Steuerhoheitsgebiet, in dem sie gelegen sind, und ihre Qualifikation im Sinne der Bestimmungen dieses Bundesgesetzes,
-- 2. Informationen über die Gesamtstruktur der Unternehmensgruppe, einschließlich der Kontrollbeteiligungen an Geschäftseinheiten, die von anderen Geschäftseinheiten gehalten werden,
-- 3. die Angaben, die erforderlich sind für
-  - a) die Berechnung des Effektivsteuersatzes für jedes Steuerhoheitsgebiet und des Ergänzungssteuerbetrags für jede Geschäftseinheit,
-  - b) die Berechnung des Ergänzungssteuerbetrags eines Mitglieds einer Joint-Venture-Gruppe,
-  - c) die Zurechnung des Ergänzungssteuerbetrags im Rahmen der PES und der SES zu jedem Steuerhoheitsgebiet und
-- 4. eine Aufzeichnung der in Anspruch genommenen Wahlrechte (§ 74).
+§ 73. (1) Der Mindeststeuerbericht ist elektronisch mithilfe einer Standardvorlage einzureichen, die aus einem allgemeinen und einem steuerhoheitsgebietsspezifischen Abschnitt besteht.
+(2) Der Mindeststeuerbericht hat folgende Angaben zur Unternehmensgruppe zu enthalten:
+- 1. Im allgemeinen Abschnitt
+  - a) die Identifizierung der Geschäftseinheiten, einschließlich ihrer Steueridentifikationsnummern, das Steuerhoheitsgebiet, in dem sie gelegen sind, und ihre Qualifikation im Sinne der Bestimmungen dieses Bundesgesetzes,
+  - b) Informationen über die Gesamtstruktur der Unternehmensgruppe, einschließlich der Kontrollbeteiligungen an Geschäftseinheiten, die von anderen Geschäftseinheiten gehalten werden,
+  - c) eine zusammenfassende Übersicht.
+- 2. Im steuerhoheitsgebietsspezifischen Abschnitt
+  - a) die Inanspruchnahme der Safe-Harbour-Regelungen und Befreiungen,
+  - b) die Berechnung des Effektivsteuersatzes für jedes Steuerhoheitsgebiet und des Ergänzungssteuerbetrags für jede Geschäftseinheit,
+  - c) die Berechnung des Ergänzungssteuerbetrags eines Mitglieds einer Joint-Venture-Gruppe,
+  - d) die Zurechnung des Ergänzungssteuerbetrags im Rahmen der PES und der SES zu jedem Steuerhoheitsgebiet und
+  - e) die in Anspruch genommenen Wahlrechte (§ 74).
+(3) Die berichtspflichtige Geschäftseinheit hat im Mindeststeuerbericht anzugeben, welche Abschnitte an welche Steuerhoheitsgebiete nach dem in § 73a Abs. 2 festgelegten Verteilungsansatz zu übermitteln sind.
+(4) Für Geschäftsjahre, die am oder vor dem 31. Dezember 2028 beginnen, aber vor dem 1. Juli 2030 enden, kann im steuerhoheitsgebietsspezifischen Abschnitt des Mindeststeuerberichtes auf Antrag eine vereinfachte Meldung in Bezug auf ein Steuerhoheitsgebiet erfolgen, wenn für dieses Steuerhoheitsgebiet
+- 1. keine Mindeststeuer im Wege der NES, PES oder SES zu entrichten ist oder
+- 2. eine zu entrichtende Mindeststeuer einzelnen Geschäftseinheiten oder einzelnen Mitgliedern einer Joint-Venture-Gruppe nicht zugeordnet werden muss.
+
+## § 73a
+<!-- {"label":"§ 73a","id":"NOR40273533","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
+
+**Informationsaustausch**
+§ 73a. (1) Die inländische zuständige Behörde hat der ausländischen zuständigen Behörde eines umsetzenden Staates oder eines Staates, der nur eine anerkannte NES umgesetzt hat, jene Informationen aus einem von einer inländischen obersten Muttergesellschaft (§ 2 Z 14) oder einer inländischen als berichtspflichtig benannten Einheit (§ 2 Z 45) eingereichten Mindeststeuerbericht zu übermitteln, die für diesen Staat nach dem Verteilungsansatz (Abs. 2) einschlägig sind. Die Übermittlung der einschlägigen Informationen aus dem Mindeststeuerbericht hat nach einem automatisierten Verfahren unter Verwendung des elektronischen Standardformats spätestens drei Monate nach Ablauf der Einreichfrist für das Geschäftsjahr, auf das sich die Informationen beziehen, zu erfolgen.
+(2) Die inländische zuständige Behörde übermittelt im Wege des automatischen Austauschs die Informationen aus dem Mindeststeuerbericht nach folgendem Verteilungsansatz:
+- 1. den allgemeinen Abschnitt des Mindeststeuerberichts an den umsetzenden Staat, in dem die oberste Muttergesellschaft oder Geschäftseinheiten der Unternehmensgruppe gelegen sind;
+- 2. den allgemeinen Abschnitt des Mindeststeuerberichts, mit Ausnahme der zusammenfassenden Übersicht (§ 73 Abs. 2 Z 1 lit. c), an die Staaten, die nur eine anerkannte NES umgesetzt haben und
+  - a) in denen Geschäftseinheiten der Unternehmensgruppe gelegen sind,
+  - b) in denen ein Joint Venture oder ein Mitglied einer Joint-Venture-Gruppe der Unternehmensgruppe gelegen ist, sofern Joint Ventures der anerkannten NES in dem Staat unterliegen,
+  - c) in denen eine staatenlose Geschäftseinheit oder ein staatenloses Joint Venture der Unternehmensgruppe der anerkannten NES in dem Staat unterliegt;
+- 3. einen oder mehrere steuerhoheitsgebietsspezifische Abschnitte des Mindeststeuerberichts an die Staaten, die aufgrund von anerkannten PES-, SES- oder NESRegelungen Besteuerungsrechte in Bezug auf die Steuerhoheitsgebiete haben, auf die sich diese Abschnitte beziehen. Abweichend davon erhält
+  - a) ein SESSteuerhoheitsgebiet mit einem SESProzentsatz von null nur den Teil des Mindeststeuerberichts, der Informationen über die Zurechnung der Mindeststeuer im Rahmen der SES in Bezug auf dieses Steuerhoheitsgebiet enthält (§ 73 Abs. 2 Z 2 lit. d);
+  - b) der umsetzende Staat, in dem die oberste Muttergesellschaft gelegen ist, alle steuerhoheitsgebietsspezifischen Abschnitte.
+(3) Erhält die inländische zuständige Behörde den Mindeststeuerbericht erst nach Ablauf der Einreichfrist, hat sie der ausländischen zuständigen Behörde die einschlägigen Informationen abweichend von Abs. 1 innerhalb von drei Monaten nach deren Erhalt zu übermitteln.
+(4) Das erste Geschäftsjahr, für das die Informationsübermittlung nach dieser Bestimmung zu erfolgen hat, ist das erste Geschäftsjahr, das ab dem 31. Dezember 2023 beginnt. In Bezug auf dieses Geschäftsjahr hat die inländische zuständige Behörde der ausländischen zuständigen Behörde nach dem Verteilungsansatz (Abs. 2) einschlägige Informationen aus dem Mindeststeuerbericht abweichend von Abs. 1 spätestens sechs Monate nach Ablauf der Einreichfrist für dieses Geschäftsjahr zu übermitteln.
+(5) Die erstmalige Informationsübermittlung nach dieser Bestimmung hat frühestens am 1. Dezember 2026 zu erfolgen.
+(6) „Inländische zuständige Behörde“ bezeichnet die in § 3 Abs. 1 EU-Amtshilfegesetz – EUAHG, BGBl. I Nr. 112/2012, genannte Behörde.
+(7) „Ausländische zuständige Behörde“ bezeichnet eine Behörde, die als solche von einem anderen Staat für Zwecke des Austausches von Informationen aus dem Mindeststeuerbericht benannt worden ist.
+(8) „Umsetzender Staat“ bezeichnet
+- 1. einen Mitgliedstaat der Europäischen Union, der entweder die PES oder die SES oder beide umgesetzt hat, oder
+- 2. ein Steuerhoheitsgebiet, das entweder die PES oder die SES oder beide umgesetzt und die von Österreich am 26. Juni 2025 unterzeichnete mehrseitige Vereinbarung zwischen den zuständigen Behörden über den Austausch von Informationen aus dem Mindeststeuerbericht unterzeichnet hat sowie die Voraussetzungen des § 8 dieser Vereinbarung erfüllt.
+(9) „Staat, der nur eine anerkannte NES umgesetzt hat“ bezeichnet
+- 1. einen Mitgliedstaat der Europäischen Union, der nur eine anerkannte NES umgesetzt hat, oder
+- 2. ein Steuerhoheitsgebiet, das nur eine anerkannte NES umgesetzt und die von Österreich am 26. Juni 2025 unterzeichnete mehrseitige Vereinbarung zwischen den zuständigen Behörden über den Austausch von Informationen aus dem Mindeststeuerbericht unterzeichnet hat sowie die Voraussetzungen des § 8 dieser Vereinbarung erfüllt.
+
+## § 73b
+<!-- {"label":"§ 73b","id":"NOR40273534","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
+
+**Berichtigungen und Unterrichtungspflicht im Rahmen des Informationsaustausches**
+§ 73b. (1) Besteht Grund zur Annahme, dass ein von einer ausländischen obersten Muttergesellschaft (§ 2 Z 14) oder einer ausländischen als berichtspflichtig benannten Einheit (§ 2 Z 45) eingereichter und nach § 73a übermittelter Mindeststeuerbericht offensichtlich fehlerhafte Informationen enthält, die berichtigt werden müssen, hat die inländische zuständige Behörde die ausländische zuständige Behörde davon unverzüglich zu unterrichten.
+(2) Wird die inländische zuständige Behörde von einer ausländischen zuständigen Behörde im Sinn des Abs. 1 unterrichtet, ist zu prüfen, ob der von einer inländischen obersten Muttergesellschaft oder einer inländischen als berichtspflichtig benannten Einheit übermittelte Mindeststeuerbericht offensichtlich fehlerhafte Informationen enthält, die berichtigt werden müssen. In diesem Fall sind unverzüglich geeignete Maßnahmen zu ergreifen, um einen berichtigten Mindeststeuerbericht von der inländischen obersten Muttergesellschaft oder der inländischen als berichtspflichtig benannten Einheit zu erhalten. Die berichtigten Informationen aus dem Mindeststeuerbericht sind den ausländischen zuständigen Behörden nach Maßgabe des § 73a unverzüglich zu übermitteln.
+(3) Wurde von einer oder mehreren in Österreich gelegenen Geschäftseinheiten gemäß § 70 Abs. 2 mitgeteilt, dass der Mindeststeuerbericht für diese Geschäftseinheiten von der ausländischen obersten Muttergesellschaft oder der ausländischen als berichtspflichtig benannten Einheit im Sinn des § 70 Abs. 1 einzureichen ist, und wurden die für Österreich nach dem Verteilungsansatz (§ 73a Abs. 2) einschlägigen Informationen aus dem Mindeststeuerbericht nicht innerhalb der in § 73a genannten Fristen übermittelt, hat die inländische zuständige Behörde die ausländische zuständige Behörde unverzüglich darüber zu unterrichten, dass die Informationen nicht bei ihr eingegangen sind.
+(4) Wird die inländische zuständige Behörde von einer ausländischen zuständigen Behörde im Sinn des Abs. 3 darüber unterrichtet, dass die Informationen nicht bei ihr eingegangen sind, ist unverzüglich der Grund für die ausgebliebene Übermittlung der Informationen aus dem Mindeststeuerbericht zu ermitteln und der ausländischen zuständigen Behörde innerhalb eines Monats nach Eingang der Mitteilung mitzuteilen. Dies hat gegebenenfalls unter Angabe des voraussichtlichen Datums des Austauschs der Informationen aus dem Mindeststeuerbericht zu erfolgen. Als voraussichtliches Datum des Austauschs ist ein Tag innerhalb von drei Monaten nach Eingang der Mitteilung über den ausgebliebenen Austausch festzulegen.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40263446","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
+<!-- {"label":"§ 74","id":"NOR40273528","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Wahlrechte**
-§ 74. (1) Die in § 4 Abs. 2, § 17 Abs. 2 Z 2, § 18 Abs. 3 und 4, §§ 25, 28, 31 sowie §§ 67 und 68 genannten Wahlrechte gelten jeweils für fünf Jahre, beginnend in dem Jahr, in dem das Wahlrecht in Anspruch genommen wurde. Das Wahlrecht wird automatisch erneuert, sofern die berichtspflichtige Geschäftseinheit (§ 2 Z 8) das Wahlrecht nicht am Ende des Fünfjahreszeitraums widerruft. Ein Widerruf eines Wahlrechts gilt für fünf Jahre, beginnend mit dem Ende des Jahres, in dem der Widerruf erfolgt.
-(2) Die in § 24, § 29 Z 1, § 41 Abs. 4, § 42 Abs. 9, § 45 Abs. 3, § 48 Abs. 2, § 50 Abs. 1, § 65 Abs. 1 und § 80 Abs. 4 und 5 genannten Wahlrechte gelten jeweils für ein Jahr. Das Wahlrecht wird automatisch erneuert, sofern die berichtspflichtige Geschäftseinheit das Wahlrecht nicht am Ende des Jahres widerruft.
-(3) Ist eine in Österreich gelegene Geschäftseinheit berichtspflichtig, hat sie die Inanspruchnahme oder den Widerruf eines der in den Abs. 1 und 2 genannten Wahlrechte sowie der Wahlrechte gemäß §§ 43, 52 und 60 gegenüber dem Finanzamt für Großbetriebe zu erklären.
+§ 74. (1) Die in § 4 Abs. 2, § 17 Abs. 2 Z 2, § 18 Abs. 3 und 4, §§ 25, 28, 31, § 42 Abs. 9 Z 2 und § 44 Abs. 1 sowie §§ 67 und 68 genannten Wahlrechte gelten jeweils für fünf Jahre, beginnend in dem Jahr, in dem das Wahlrecht in Anspruch genommen wurde. Das Wahlrecht wird automatisch erneuert, sofern die berichtspflichtige Geschäftseinheit (§ 2 Z 8) das Wahlrecht nicht am Ende des Fünfjahreszeitraums widerruft. Ein Widerruf eines Wahlrechts gilt für fünf Jahre, beginnend mit dem Ende des Jahres, in dem der Widerruf erfolgt.
+(2) Die in § 24, § 29 Z 1, § 41 Abs. 4, § 42 Abs. 9 Z 1, § 45 Abs. 3, § 48 Abs. 2, § 50 Abs. 1, § 65 Abs. 1 und § 80 Abs. 4 und 5 genannten Wahlrechte gelten jeweils für ein Jahr. Das Wahlrecht wird automatisch erneuert, sofern die berichtspflichtige Geschäftseinheit das Wahlrecht nicht am Ende des Jahres widerruft.
+(3) Ist eine in Österreich gelegene Geschäftseinheit berichtspflichtig, hat sie die Inanspruchnahme oder den Widerruf eines der in den Abs. 1 und 2 genannten Wahlrechte sowie der Wahlrechte gemäß §§ 43, 52, 60 und 73 Abs. 4 im Mindeststeuerbericht gegenüber dem Finanzamt für Großbetriebe zu erklären.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR40263447","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
@@ -1326,7 +1434,7 @@ Dabei gilt Folgendes:
 (3) Wer die Tat nach Abs. 1 grob fahrlässig begeht, ist mit Geldstrafe bis zu 50 000 Euro zu bestrafen.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40263448","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
+<!-- {"label":"§ 76","id":"NOR40273529","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Entstehung des Abgabenanspruchs, Abgabenschuld und Haftung**
 § 76. (1) Der Abgabenanspruch für die Mindeststeuer eines Geschäftsjahres entsteht mit Ablauf des Kalenderjahres, in dem das Geschäftsjahr endet. Besteuert werden alle Geschäftsjahre, die im jeweiligen Kalenderjahr enden (Voranmeldungszeitraum).
@@ -1334,12 +1442,12 @@ Dabei gilt Folgendes:
 - 1. Die von der obersten Muttergesellschaft beauftragte in Österreich gelegene Geschäftseinheit oder,
 - 2. wenn keine in Österreich gelegene Geschäftseinheit im Sinne der Z 1 beauftragt wurde, die oberste in Österreich gelegene Geschäftseinheit (Abs. 3) oder,
 - 3. wenn keine in Österreich gelegene Geschäftseinheit im Sinne der Z 1 beauftragt wurde und es keine oberste in Österreich gelegene Geschäftseinheit im Sinne der Z 2 gibt, die wirtschaftlich bedeutendste in Österreich gelegene Geschäftseinheit.
-Für diese Beurteilung sind die Verhältnisse zum Ablauf des Voranmeldungszeitraums (Abs. 1) maßgeblich. Geschäftseinheiten, die Investmenteinheiten (§ 2 Z 30) sind, können keine Abgabepflichtigen im Sinne der Z 1 bis Z 3 sein.
+Für diese Beurteilung sind die Verhältnisse zum Ablauf des Voranmeldungszeitraums (Abs. 1) maßgeblich. Geschäftseinheiten, die Investmenteinheiten (§ 2 Z 30) sind, können keine Abgabepflichtigen im Sinne der Z 1 bis Z 3 sein; dies gilt jedoch hinsichtlich der Abgabepflicht für die NES nicht, wenn sämtliche im Inland gelegene Geschäftseinheiten Investmenteinheiten sind.
 (3) „Oberste in Österreich gelegene Geschäftseinheit“ bezeichnet eine in Österreich gelegene Geschäftseinheit, die entweder
 - 1. unmittelbar oder mittelbar eine Eigenkapitalbeteiligung an sämtlichen anderen in Österreich gelegenen Geschäftseinheiten hält und an der keine andere in Österreich gelegene Geschäftseinheit unmittelbar oder mittelbar eine Eigenkapitalbeteiligung hält, oder
 - 2. das Stammhaus einer Unternehmensgruppe im Sinne von § 2 Z 3 lit. b in Österreich ist.
 Eine staatliche Einheit mit dem Hauptzweck der Verwaltung oder Anlage der Vermögenswerte des Staates oder des Steuerhoheitsgebietes (§ 2 Z 9 lit. b zweiter Teilstrich) kann keine oberste in Österreich gelegene Geschäftseinheit sein.
-(4) Bei Ausscheiden der abgabepflichtigen Geschäftseinheit aus der Unternehmensgruppe oder Untergang der abgabepflichtigen Geschäftseinheit nach Ablauf des Voranmeldungszeitraums kann die oberste Muttergesellschaft innerhalb von drei Monaten ab Ausscheiden oder Untergang eine andere in Österreich gelegene Geschäftseinheit beauftragen. Erfolgt keine Beauftragung, ist die abgabepflichtige Geschäftseinheit nach Maßgabe von Abs. 2 Z 2 und Z 3 zum Ablauf des jeweiligen Voranmeldungszeitraumes zu bestimmen. Die nunmehr abgabepflichtige Geschäftseinheit tritt für abgelaufene Voranmeldungszeiträume an die Stelle der bis zum Ausscheiden oder Untergang abgabepflichtigen Geschäftseinheit; im Fall des rückwirkenden Ereignisses (§ 77 Abs. 4) gilt dies auch für Voranmeldungszeiträume, für die eine Voranmeldung bereits eingereicht wurde.
+(4) Bei Ausscheiden der abgabepflichtigen Geschäftseinheit aus der Unternehmensgruppe oder Untergang der abgabepflichtigen Geschäftseinheit nach Ablauf des Voranmeldungszeitraums kann die oberste Muttergesellschaft innerhalb von drei Monaten ab Ausscheiden oder Untergang eine andere in Österreich gelegene Geschäftseinheit beauftragen. Erfolgt keine Beauftragung, ist die abgabepflichtige Geschäftseinheit nach Maßgabe von Abs. 2 Z 2 und Z 3 zum Ablauf des jeweiligen Voranmeldungszeitraumes zu bestimmen. Die nunmehr abgabepflichtige Geschäftseinheit tritt für abgelaufene Voranmeldungszeiträume an die Stelle der bis zum Ausscheiden oder Untergang abgabepflichtigen Geschäftseinheit.
 (5) Der Nachweis über die Beauftragung der abgabepflichtigen Einheit durch die oberste Muttergesellschaft oder über deren Widerruf ist vor Ablauf des Voranmeldungszeitraums (Abs. 2) bzw. vor Ablauf der Dreimonatsfrist (Abs. 4) von der abgabepflichtigen Geschäftseinheit zu erbringen. Das Ausscheiden oder der Untergang einer abgabepflichtigen Geschäftseinheit sind dem Finanzamt für Großbetriebe unverzüglich anzuzeigen.
 (6) Nach Maßgabe der gesellschaftsrechtlichen Erfordernisse kann die abgabepflichtige Geschäftseinheit von anderen Geschäftseinheiten einen Ausgleich für die von ihr entrichtete Mindeststeuer fordern. Dieser Ausgleich ist steuerneutral.
 (7) Jede in Österreich gelegene Geschäftseinheit haftet für die Mindeststeuer. Bei der Ermessensübung hat das Finanzamt für Großbetriebe insbesondere die hierarchische Stellung der haftungspflichtigen Geschäftseinheiten in der Unternehmensgruppe, ihre rechtliche und wirtschaftliche Verflechtung mit der abgabepflichtigen Geschäftseinheit, das Beteiligungsausmaß nicht gruppenzugehöriger Gesellschafter an diesen sowie deren Beitrag zur Höhe der Mindeststeuer zu berücksichtigen.
@@ -1360,13 +1468,13 @@ Eine staatliche Einheit mit dem Hauptzweck der Verwaltung oder Anlage der Vermö
 § 78. Die Erhebung der Mindeststeuer obliegt dem Finanzamt für Großbetriebe.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40258711","since":"2023-12-31"} -->
+<!-- {"label":"§ 79","id":"NOR40273530","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Verordnungsermächtigung**
 § 79. (1) Der Bundesminister für Finanzen kann mit Verordnung den Inhalt des Mindeststeuerberichts und der Voranmeldung für die Mindeststeuer näher bestimmen – insbesondere ist er ermächtigt, im Einklang mit internationalen Vereinbarungen im Mindeststeuerbericht zusätzliche Angaben zu verlangen.
 (2) Der Bundesminister für Finanzen kann mit Verordnung bestimmen, dass
 - 1. der Mindeststeuerbericht,
-- 2. der Nachweis der Benennung gemäß § 69 Abs. 2 und 3,
+- 2. die Mitteilung 1 gemäß § 69 Abs. 3,
 - 3. die Mitteilung gemäß § 70 Abs. 2,
 - 4. der Nachweis der Beauftragung bzw. deren Widerrufs sowie die Anzeige gemäß § 76 Abs. 5,
 - 5. die Voranmeldung für die Mindeststeuer gemäß § 77 Abs. 1,
@@ -1382,7 +1490,7 @@ elektronisch im Verfahren FinanzOnline einzubringen sind.
 (2) Wird der Ergänzungssteuerbetrag für das betroffene Geschäftsjahr nicht in Euro ermittelt, ist dieser zum Devisenkurs der Europäischen Zentralbank des letzten Monats des betroffenen Geschäftsjahres umzurechnen.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40258712","since":"2023-12-31"} -->
+<!-- {"label":"§ 80","id":"NOR40273536","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **10. Abschnitt**
 **Übergangsbestimmungen**
@@ -1392,7 +1500,9 @@ elektronisch im Verfahren FinanzOnline einzubringen sind.
 - 2. Ein latenter Steueranspruch, der zu einem unter dem Mindeststeuersatz liegenden Steuersatz erfasst wurde, kann zum Mindeststeuersatz berücksichtigt werden, wenn der Steuerpflichtige nachweisen kann, dass der latente Steueranspruch einem Mindeststeuer-Verlust zuzurechnen ist.
 - 3. Ein latenter Steueranspruch, der zu einem über dem Mindeststeuersatz liegenden Steuersatz erfasst wurde und die Nutzung von Steuergutschriften betrifft, ist nur in Höhe des Verhältnisses vom Mindeststeuersatz zu dem im Steuerhoheitsgebiet geltenden Steuersatz zu berücksichtigen. Bei einer späteren Steuersatzänderung ist der berücksichtigungsfähige Betrag bezogen auf den noch ausstehenden Betrag entsprechend anzupassen.
 - 4. Die Auswirkungen einer Wertberichtigung oder einer Ansatzanpassung in Bezug auf einen latenten Steueranspruch dürfen nicht berücksichtigt werden.
-(2) Latente Steueransprüche, die sich aus Posten ergeben, welche von der Berechnung der Mindeststeuer-Gewinne oder -Verluste nach dem 3. Abschnitt ausgenommen sind, sind von der Berechnung nach Abs. 1 auszunehmen, wenn diese latenten Steueransprüche durch eine Transaktion entstehen, die nach dem 30. November 2021 stattfindet.
+- 5. Bei einem Beitritt oder Austritt von Geschäftseinheiten vor dem Übergangsjahr sind die latenten Steuern auf Grundlage der historischen Mindeststeuer-Buchwerte nach Maßgabe von § 42 Abs. 1a iVm § 59 Abs. 2 Z 2 zu berücksichtigen.
+- 6. Latente Steuern in Bezug auf ein gemischtes Hinzurechnungsbesteuerungsregime (§ 82) dürfen nicht berücksichtigt werden.
+(2) Latente Steuern sind nach Maßgabe von § 80a von der Berechnung nach Abs. 1 auszunehmen (ausgenommene Steuerattribute); dies gilt nicht für latente Steuern gemäß Abs. 1 Z 5.
 (3) Bei Übertragungen von Vermögenswerten zwischen Geschäftseinheiten, die nach dem 30. November 2021 und vor Beginn eines Übergangsjahres stattfinden, basiert die Bemessungsgrundlage der erworbenen Vermögenswerte, mit Ausnahme der Vorräte, auf dem Buchwert der übertragenen Vermögenswerte der veräußernden Geschäftseinheit zum Zeitpunkt der Veräußerung. Dabei werden latente Steueransprüche und latente Steuerschulden so berechnet, als wäre diese Bemessungsgrundlage auch für steuerliche Zwecke maßgeblich. Als Übertragung von Vermögenswerten zwischen Geschäftseinheiten gelten auch andere Geschäftsvorfälle zwischen Geschäftseinheiten oder innerhalb einer Geschäftseinheit, die für steuerliche oder unternehmensrechtliche Zwecke wie eine Übertragung von Vermögenswerten erfasst werden.
 (4) Abweichend von Abs. 3 zweiter Satz kann auf Antrag ein latenter Steueranspruch von der erwerbenden Geschäftseinheit auf Grundlage der von der veräußernden Geschäftseinheit auf den Veräußerungsgewinn gezahlten erfassten Steuern, einschließlich ihr zugerechneter Steuern im Sinne des § 43, ermittelt werden. Dabei können auch solche latenten Steueransprüche der veräußernden Geschäftseinheit angesetzt werden, die bei Anwendung von Abs. 1 berücksichtigt worden wären, wenn der Veräußerungsgewinn bei ihr aufgrund anderer steuerlicher Effekte nicht tatsächlich besteuert worden ist. Der nach den vorstehenden Sätzen angesetzte latente Steueranspruch
 - 1. darf die positive Differenz zwischen dem steuerlichen Buchwert des Vermögenswerts bei der erwerbenden Geschäftseinheit und dem nach Abs. 3 erster Satz anzusetzenden Wert multipliziert mit dem Mindeststeuersatz nicht übersteigen (Höchstbetrag),
@@ -1400,6 +1510,32 @@ elektronisch im Verfahren FinanzOnline einzubringen sind.
 - 3. ist entsprechend der Wertentwicklung des Buchwerts fortzuschreiben.
 (5) Abweichend von Abs. 3 kann auf Antrag die erwerbende Geschäftseinheit ihren Buchwert beibehalten, wenn sie bei Anwendung des Abs. 4 einen latenten Steueranspruch in Höhe des Höchstbetrages (Abs. 4) beanspruchen könnte.
 (6) Ein Übergangsjahr im Sinne dieser Bestimmung bezeichnet für ein Steuerhoheitsgebiet das erste Geschäftsjahr, in dem eine Unternehmensgruppe in Bezug auf dieses Steuerhoheitsgebiet in den Anwendungsbereich dieses Bundesgesetzes oder vergleichbarer ausländischer Regelungen fällt. Sofern die Unternehmensgruppe die De-minimis-Ausnahme gemäß § 50 oder den temporären CbCRSafe-Harbour nach Maßgabe der §§ 55 bis 56 in Anspruch nimmt, verschiebt sich das Übergangsjahr entsprechend.
+
+## § 80a
+<!-- {"label":"§ 80a","id":"NOR40273535","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
+
+**Ausgenommene Steuerattribute**
+§ 80a. (1) Folgende Steuerattribute sind von der Berechnung gemäß § 80 Abs. 1 auszunehmen (ausgenommene Steuerattribute):
+- 1. Latente Steueransprüche betreffend Posten, die von der Berechnung des Mindeststeuer-Gewinnes oder -Verlustes nach dem 3. Abschnitt ausgenommen sind;
+- 2. latente Steueransprüche, die mit steuerlichen Abzügen oder steuerlichen Verlusten im Zusammenhang stehen, soweit diesen keine tatsächlichen Aufwendungen gegenüberstehen;
+- 3. latente Steueransprüche im Zusammenhang mit einer Steuervorauszahlung für Einkünfte, die nicht in den Mindeststeuer-Gewinn oder -Verlust einbezogen werden,
+- 4. latente Steueransprüche im Zusammenhang mit einer Steuergutschrift oder einem ähnlichen steuerlichen Vorteil, wie etwa einer Aufstockung des steuerlichen Buchwertes, die die auf einer staatlichen Maßnahme (Abs. 3) beruhen;
+- 5. latente Steueransprüche im Zusammenhang mit einem Wahlrecht einer Geschäftseinheit, das rückwirkend die steuerliche Behandlung eines Vorgangs für einen Besteuerungszeitraum ändert, für den bereits eine Steuerfestsetzung erfolgt oder eine Steuererklärung eingereicht worden ist;
+- 6. latente Steueransprüche oder latente Steuerschulden aufgrund von Unterschieden zwischen der steuerlichen und unternehmensrechtlichen Bewertung, wenn diese Unterschiede auf einem erstmalig vor dem Übergangsjahr (§ 80 Abs. 6) in Kraft getretenen Körperschaftsteuerregime eines Steuerhoheitsgebiets beruhen; oder
+- 7. latente Steueransprüche im Zusammenhang mit einem steuerlichen Verlust aus einem Geschäftsjahr, das vor dem erstmaligen Inkrafttreten eines Körperschaftsteuerregimes eines Steuerhoheitsgebiets endet; dies gilt jedoch nicht für Verluste der fünf dem Inkrafttreten vorangegangenen Geschäftsjahre.
+(2) Ausgenommene Steuerattribute (Abs. 1) liegen nur vor, wenn diese durch einen Geschäftsvorfall entstehen, der nach dem 30. November 2021 stattfindet. Als Geschäftsvorfälle gelten auch in Fällen des
+- 1. Abs. 1 Z 4 eine getroffene oder geänderte staatliche Maßnahme (Abs. 3),
+- 2. Abs. 1 Z 5 ein ausgeübtes oder geändertes Wahlrecht,
+- 3. Abs. 1 Z 6 und 7 ein erstmalig in Kraft getretenes Körperschaftsteuerregime.
+(3) Eine staatliche Maßnahme ist jede Vereinbarung, verbindliche Auskunft, Verfügung, Beihilfe oder ähnliche Maßnahme eines Staates oder deren nachträgliche Änderung, die einer Geschäftseinheit einen selektiven Steuervorteil gewährt, den die Geschäftseinheit ohne die staatliche Maßnahme nicht erhalten hätte. Eine staatliche Maßnahme liegt insbesondere dann nicht vor, wenn die Gewährung des selektiven Steuervorteils nicht im Ermessen des Staates liegt.
+(4) Latente Steuern im Zusammenhang mit ausgenommenen Steuerattributen (Abs. 1 iVm Abs. 2) dürfen weder im Übergangsjahr noch in den Folgejahren bei der Ermittlung der angepassten latenten Steuern gemäß § 42 berücksichtigt werden. Abweichend davon ist ein latenter Steueraufwand aufgrund der Auflösung von latenten Steueransprüchen in den begünstigten Geschäftsjahren gemäß Abs. 5 insgesamt bis zur Höhe des Toleranzbetrages gemäß Abs. 6 zu berücksichtigen, sofern in Fällen des
+- 1. Abs. 1 Z 4 die staatliche Maßnahme vor dem 19. November 2024 getroffen oder erweitert worden ist,
+- 2. Abs. 1 Z 5 das Wahlrecht vor dem 19. November 2024 ausgeübt oder geändert worden ist, oder
+- 3. Abs. 1 Z 6 das Körperschaftsteuerregime vor dem 19. November 2024 in Kraft getreten ist.
+(5) Begünstigte Geschäftsjahre sind:
+- 1. In Fällen des Abs. 1 Z 4 und Z 5 alle Geschäftsjahre, die nach dem 31. Dezember 2023 und vor dem 1. Jänner 2026 beginnen sowie vor dem 1. Juli 2027 enden.
+- 2. In Fällen des Abs. 2 Z 3 alle Geschäftsjahre, die nach dem 31. Dezember 2024 und vor dem 1. Jänner 2027 beginnen sowie vor dem 1. Juli 2028 enden.
+(6) Der Toleranzbetrag beträgt 20 Prozent des jeweiligen latenten Steueranspruchs bei dessen erstmaliger Bilanzierung. Der latente Steueranspruch ist auf den Mindeststeuersatz (§ 2 Z 15) umzurechnen, wenn der für Zwecke der Berechnung angewendete Steuersatz über dem Mindeststeuersatz liegt; in allen anderen Fällen hat keine Umrechnung zu erfolgen. Der Toleranzbetrag darf nicht den Betrag übersteigen, den er bei Zugrundelegung der tatsächlichen und rechtlichen Verhältnisse am 18. November 2024 gehabt hätte; Änderungen in den rechtlichen Rahmenbedingungen, der Ausübung von Wahlrechten, Rechnungslegungsmethoden und staatliche Maßnahmen, die nach dem 18. November 2024 erfolgen und die zu einer Erhöhung des latenten Steueranspruchs führen, sind nicht zu berücksichtigen. Der Toleranzbetrag ist um jenen latenten Steueraufwand zu kürzen, der zuvor bereits im Rahmen der vereinfachten Berechnung gemäß § 55 Abs. 1 Z 2 lit. a letzter Satz berücksichtigt wurde.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40258713","since":"2023-12-31"} -->
@@ -1414,18 +1550,25 @@ Für Zwecke der Z 2 ist Referenzsteuerhoheitsgebiet einer multinationalen Untern
 (4) Die in Österreich gelegene berichtspflichtige Geschäftseinheit (§ 2 Z 8) hat das Finanzamt für Großbetriebe über den Beginn der Anfangsphase der internationalen Tätigkeit der multinationalen Unternehmensgruppe zu unterrichten.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40258714","since":"2023-12-31"} -->
+<!-- {"label":"§ 82","id":"NOR40273531","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Gemischtes Hinzurechnungsbesteuerungsregime**
-§ 82. (1) Für Geschäftsjahre, die am oder vor dem 31. Dezember 2025 beginnen, aber vor dem 1. Juli 2027 enden, ist bei gemischten Hinzurechnungsbesteuerungsregime (Abs. 2) die Zurechnung des im Jahresabschluss eines gruppenzugehörigen Gesellschafters berücksichtigten Betrags an erfassten Steuern zu den jeweiligen Geschäftseinheiten, deren Einkommen beim gruppenzugehörigen Gesellschafter einer solchen Hinzurechnungsbesteuerung unterliegt, abweichend von § 44 Abs. 1 Z 3 und Abs. 2 nach folgender Formel vorzunehmen:
+§ 82. (1) Für Geschäftsjahre, die am oder vor dem 31. Dezember 2025 beginnen, aber vor dem 1. Juli 2027 enden, ist bei einem gemischten Hinzurechnungsbesteuerungsregime (Abs. 2) die Zurechnung des im Jahresabschluss eines gruppenzugehörigen Gesellschafters berücksichtigten Betrags an erfassten Steuern zu den jeweiligen Geschäftseinheiten, deren Einkommen beim gruppenzugehörigen Gesellschafter einer solchen Hinzurechnungsbesteuerung unterliegt, abweichend von § 44 Abs. 1 Z 3 und Abs. 2 nach folgender Formel vorzunehmen:
 | Zurechnungsschlüssel Summe aller Zurechnungsschlüssel |
 | × | zuzurechnende Steuern |
 (2) Ein „gemischtes Hinzurechnungsbesteuerungsregime“ ist eine Form der Hinzurechnungsbesteuerung im Sinne des § 2 Z 17, bei der Gewinne, Verluste sowie anrechenbare Steuern aller ausländischen Einheiten für Zwecke der Berechnung des Hinzurechnungsbetrages des unmittelbar oder mittelbar beteiligten Gesellschafters dieser ausländischen Einheiten aggregiert betrachtet werden und der Hinzurechnungsbetrag einem anwendbaren Steuersatz unterhalb von 15% unterliegt. Der anwendbare Steuersatz entspricht dem Steuersatz, bei dem unter Anrechnung ausländischer Steuern keine Steuer auf den Hinzurechnungsbetrag mehr verbleibt.
 (3) Der Zurechnungsschlüssel nach Abs. 1 ermittelt sich wie folgt:
 | Zuzurechnendes Einkommen der ausländischen Geschäftseinheit |
 | × | (anwendbarer Steuersatz − Effektivsteuersatz) |
-Dabei entspricht das zuzurechnende Einkommen der Einheit dem betragsmäßigen Anteil des beteiligten Gesellschafters an dem Einkommen der ausländischen Einheit. Der Effektivsteuersatz entspricht dem gemäß § 46 Abs. 1 ermittelten Effektivsteuersatz ohne Berücksichtigung von Steuern auf Hinzurechnungsbeträge. Entspricht der Effektivsteuersatz mindestens dem anwendbaren Steuersatz, beträgt der Zurechnungsschlüssel nach Abs. 1 null. Steuern aufgrund einer anerkannten NESRegelung sind bei der Berechnung des Effektivsteuersatzes zu berücksichtigen, soweit für deren Anrechnung im Rahmen des gemischten Hinzurechnungsbesteuerungsregimes dieselben Voraussetzungen wie für alle andere erfassten Steuern gelten.
-(4) Findet das gemischte Hinzurechnungsbesteuerungsregime auch auf Einheiten Anwendung, die keine Geschäftseinheiten im Sinne dieses Bundesgesetzes sind, ist für die Anwendung des Abs. 1 insoweit ebenfalls eine Zurechnung zu diesen Einheiten vorzunehmen.
+Dabei entspricht das zuzurechnende Einkommen der Einheit dem betragsmäßigen Anteil des beteiligten Gesellschafters an dem nach Maßgabe des gemischten Hinzurechnungsbesteuerungsregimes ermittelten Einkommen der ausländischen Einheit. Der Effektivsteuersatz entspricht dem für in einem Steuerhoheitsgebiet gelegene Einheiten gemäß § 46 Abs. 1 ermittelten Effektivsteuersatz ohne Berücksichtigung von Steuern auf Hinzurechnungsbeträge. Entspricht der Effektivsteuersatz mindestens dem anwendbaren Steuersatz, beträgt der Zurechnungsschlüssel nach Abs. 1 null. Steuern aufgrund einer anerkannten NESRegelung sind bei der Berechnung des Effektivsteuersatzes zu berücksichtigen, soweit für deren Anrechnung im Rahmen des gemischten Hinzurechnungsbesteuerungsregimes dieselben Voraussetzungen wie für alle andere erfassten Steuern gelten.
+(4) Hat für eine Unternehmensgruppe für ein Steuerhoheitsgebiet keine Berechnung des Effektivsteuersatzes gemäß § 46 Abs. 1 zu erfolgen, ist der Berechnung gemäß Abs. 3 ein wie folgt ermittelter Effektivsteuersatz zugrunde zu legen:
+- 1. Bei Inanspruchnahme des temporären CbCRSafe-Harbour (§ 55) der für das Steuerhoheitsgebiet gemäß § 55 Abs. 1 Z 2 lit. a vereinfacht ermittelte Effektivsteuersatz;
+- 2. bei Inanspruchnahme des NESSafe-Harbour (§ 53) der für das Steuerhoheitsgebiet wie folgt ermittelte Effektivsteuersatz:
+/Dokumente/Bundesnormen/NOR40273531/hauptdokument.img1is.png
+- 3. in allen anderen Fällen der für das Steuerhoheitsgebiet wie folgt vereinfacht ermittelte Effektivsteuersatz:
+/Dokumente/Bundesnormen/NOR40273531/hauptdokument.img2is.png
+(5) Sind für eine Unternehmensgruppe für unterschiedliche Untergruppen gesonderte Effektivsteuersätze zu ermitteln, hat für die jeweilige Untergruppe eine gesonderte Berechnung gemäß Abs. 3 zu erfolgen. Bei der Berechnung des Effektivsteuersatzes gemäß Abs. 3 zu berücksichtigende Steuern aufgrund einer anerkannten NESRegelung sind der jeweiligen Untergruppe zuzuordnen. Die Berechnung des Zurechnungsschlüssels für eine Einheit erfolgt anhand des gemäß § 46 Abs. 1 oder Abs. 4 dieser Bestimmung ermittelten Effektivsteuersatzes jener Untergruppe, der diese Einheit angehört.
+(6) Unterliegt eine Geschäftseinheit einem gemischten Hinzurechnungsbesteuerungsregime auf das Einkommen von nicht gruppenzugehörigen Einheiten, hat eine Zurechnung der entsprechenden erfassten Steuern auf die Hinzurechnungsbeträge zu diesen Einheiten zu erfolgen. Hierfür ist für jede nicht gruppenzugehörige Einheit ein Zurechnungsschlüssel nach Abs. 3 anhand des gemäß § 46 Abs. 1 oder Abs. 4 dieser Bestimmung für die Unternehmensgruppe im Steuerhoheitsgebiet dieser Einheit ermittelten Effektivsteuersatzes zu berechnen. In Fällen des Abs. 5 ist für die Berechnung nach Abs. 3 der Effektivsteuersatz jener Untergruppe mit dem höchsten aggregierten Betrag an zurechenbarem Einkommen nach dem gemischten Hinzurechnungsbesteuerungsregime maßgeblich. Ist eine nicht gruppenzugehörige Einheit in einem Steuerhoheitsgebiet gelegen, für das weder eine Berechnung des Effektivsteuersatzes gemäß § 46 Abs. 1 noch gemäß Abs. 4 dieser Bestimmung erfolgt, ist der Berechnung nach Abs. 3 der Effektivsteuersatz zugrunde zu legen, der sich für alle in diesem Steuerhoheitsgebiet gelegenen nicht gruppenzugehörigen Einheiten auf Basis ihrer aggregierten Gewinne und Steuern in ihren Jahresabschlüssen ergibt; dabei sind nur jene Einheiten einzubeziehen, auf deren Einkommen die Geschäftseinheit dem gemischten Hinzuberechnungsbesteuerungsregime unterliegt.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40258715","since":"2023-12-31"} -->
