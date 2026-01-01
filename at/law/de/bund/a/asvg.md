@@ -446,7 +446,7 @@ Anm. 1: Soweit auf den Begriff „fachmännischer Laienrichter“ in der jeweili
 - 4. Hörer (Lehrgangsteilnehmer) der Diplomatischen Akademie in Wien
 mit der Maßgabe, daß an die Stelle des Wohnsitzes im Inland der gewöhnliche Aufenthalt im Inland tritt; zum Studien(Lehr)gang zählt auch ein angemessener Zeitraum für die Vorbereitung auf die Ablegung der entsprechenden Abschlußprüfungen und auf die Erwerbung eines akademischen Grades.
 (2a) Abweichend von Abs. 1 können sich Personen, die sich der Pflege eines behinderten Kindes widmen und die Voraussetzungen des § 18a Abs. 1 und 3 erfüllen, auf Antrag bei sozialer Schutzbedürftigkeit selbstversichern, sofern sie nicht in der Krankenversicherung pflichtversichert und nicht anspruchsberechtigte Angehörige einer in der Krankenversicherung pflichtversicherten Person sind. Die im Abs. 3 Z 2 genannte Frist von 60 Kalendermonaten ist nicht anzuwenden.
-(2b) Abweichend von Abs. 1 können sich Personen, die einen nahen Angehörigen oder eine nahe Angehörige nach § 123 Abs. 7b mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 3 nach § 5 des Bundespflegegeldgesetzes unter ganz überwiegender Beanspruchung ihrer Arbeitskraft im Inland pflegen, auf Antrag bei sozialer Schutzbedürftigkeit selbstversichern, sofern sie nicht in der Krankenversicherung pflichtversichert und nicht anspruchsberechtigte Angehörige einer in der Krankenversicherung pflichtversicherten Person sind. Die im Abs. 3 Z 2 genannte Frist von 60 Kalendermonaten ist nicht anzuwenden.
+(2b) Abweichend von Abs. 1 können sich Personen, die einen nahen Angehörigen oder eine nahe Angehörige nach § 123 Abs. 7a mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 3 nach § 5 des Bundespflegegeldgesetzes unter ganz überwiegender Beanspruchung ihrer Arbeitskraft im Inland pflegen, auf Antrag bei sozialer Schutzbedürftigkeit selbstversichern, sofern sie nicht in der Krankenversicherung pflichtversichert und nicht anspruchsberechtigte Angehörige einer in der Krankenversicherung pflichtversicherten Person sind. Die im Abs. 3 Z 2 genannte Frist von 60 Kalendermonaten ist nicht anzuwenden.
 (3) Die Selbstversicherung beginnt
 - 1. unmittelbar im Anschluß an die Krankenversicherung oder Anspruchsberechtigung in der Krankenversicherung nach diesem oder einem anderen Bundesgesetz, mit Ausnahme des GSVG und des BSVG, wenn der Antrag binnen sechs Wochen nach dem Ende der Versicherung oder Anspruchsberechtigung gestellt wird,
 - 2. sonst mit dem der Antragstellung folgenden Tag, im Falle des Ausscheidens
@@ -1484,7 +1484,7 @@ der allgemeinen Beitragsgrundlage.
 § 51d. (1) Für Angehörige (§ 123) ist ein Zusatzbeitrag im Ausmaß von 3,4% der für den Versicherten (die Versicherte) heranzuziehenden Beitragsgrundlage (Pension) zu leisten. Der Zusatzbetrag entfällt zur Gänze auf den (die) Versicherte(n).
 (2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind, sofern nichts anderes bestimmt wird, auf den Zusatzbeitrag nach Abs. 1 anzuwenden. Der (die) Versicherte schuldet jedoch den Zusatzbeitrag selbst und hat ihn auf seine (ihre) Gefahr und Kosten selbst einzuzahlen. Davon abweichend ist bei Pensionsbeziehern auf Antrag der Zusatzbeitrag von der jeweiligen Pension (Pensionssonderzahlung) einzubehalten und an den zuständigen Krankenversicherungsträger zu überweisen.
 (3) Kein Zusatzbeitrag nach Abs. 1 ist einzuheben
-- 1. für Personen nach § 123 Abs. 2 Z 2 bis 6 sowie Abs. 4 und 7b;
+- 1. für Personen nach § 123 Abs. 2 Z 2 bis 6 sowie Abs. 4 und 7a;
 - 2. wenn und solange sich der (die) Angehörige der Erziehung eines oder mehrerer im gemeinsamen Haushalt lebender Kinder nach § 123 Abs. 4 erster Satz widmet oder durch mindestens vier Jahre hindurch der Kindererziehung gewidmet hat;
 - 3. wenn und solange der (die) Angehörige Anspruch auf Pflegegeld zumindest in Höhe der Stufe 3 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze hat.
 (Anm.: Z 4 aufgehoben durch BGBl. I Nr. 84/2009)
@@ -2409,7 +2409,7 @@ zu entsenden. Bei der Entsendung ist das Verhältnis der Finanzierungsverantwort
 <!-- {"label":"§ 90","id":"NOR40275017","since":"2026-01-01","amended_by":"BGBl. I Nr. 105/2025"} -->
 
 **Zusammentreffen eines Pensionsanspruches aus eigener Pensionsversicherung mit einem Anspruch auf Krankengeld**
-§ 90. Trifft ein Pensionsanspruch aus eigener Pensionsversicherung, ausgenommen ein Anspruch auf Teilpension oder auf Alterspension (Knappschaftsalterspension), mit einem Anspruch auf Krankengeld zusammen, so ruht der Pensionsanspruch für die weitere Dauer des Krankengeldanspruches mit dem Betrag des Krankengeldes. Das Ruhen des Pensionsanspruches tritt auch dann ein, wenn während der Dauer der Verwirkung (§ 88 Abs. 1) oder Versagung (§ 142) des Krankengeldanspruches die Pension anfällt oder wieder auflebt.
+§ 90. Trifft ein Pensionsanspruch aus eigener Pensionsversicherung, ausgenommen ein Anspruch auf Anteilspension, auf Teilpension nach § 4a APG oder auf Alterspension (Knappschaftsalterspension), mit einem Anspruch auf Krankengeld zusammen, so ruht der Pensionsanspruch für die weitere Dauer des Krankengeldanspruches mit dem Betrag des Krankengeldes. Das Ruhen des Pensionsanspruches tritt auch dann ein, wenn während der Dauer der Verwirkung (§ 88 Abs. 1) oder Versagung (§ 142) des Krankengeldanspruches die Pension anfällt oder wieder auflebt.
 
 ## § 90a
 <!-- {"label":"§ 90a","id":"NOR40190878","since":"2017-01-19","amended_by":"BGBl. I Nr. 30/2017"} -->
@@ -2437,9 +2437,9 @@ zu entsenden. Bei der Entsendung ist das Verhältnis der Finanzierungsverantwort
 ## § 92
 <!-- {"label":"§ 92","id":"NOR40275018","since":"2026-01-01","amended_by":"BGBl. I Nr. 105/2025"} -->
 
-**Jahresausgleich bei Anspruch auf Teilpension**
-§ 92. (1) Besteht in einem Kalenderjahr Anspruch auf Teilpension, so ist deren Höhe unter Berücksichtigung des während des gesamten Kalenderjahres erzielten Erwerbseinkommens – nach den in Betracht kommenden Bestimmungen über die Teilpension – von Amts wegen neu zu ermitteln, wenn der (die) Pensionsberechtigte in Kalendermonaten, in denen Anspruch auf Teilpension bestand, ein unterschiedlich hohes Erwerbseinkommen erzielte. Als monatlich erzieltes Erwerbseinkommen gilt dabei das durchschnittliche Erwerbseinkommen aus jenen Kalendermonaten, in denen Teilpensionsanspruch bestand.
-(2) Ist die gemäß Abs. 1 ermittelte Teilpension höher als die bereits ausgezahlte, so ist der Unterschiedsbetrag dem (der) Pensionsberechtigten zu erstatten; ist die gemäß Abs. 1 ermittelte Teilpension niedriger als die bereits ausgezahlte, so ist der Unterschiedsbetrag aufzurechnen (§ 103 Abs. 1 Z 4).
+**Jahresausgleich bei Anspruch auf Anteilspension**
+§ 92. (1) Besteht in einem Kalenderjahr Anspruch auf Anteilspension, so ist deren Höhe unter Berücksichtigung des während des gesamten Kalenderjahres erzielten Erwerbseinkommens – nach den in Betracht kommenden Bestimmungen über die Anteilspension – von Amts wegen neu zu ermitteln, wenn der (die) Pensionsberechtigte in Kalendermonaten, in denen Anspruch auf Anteilspension bestand, ein unterschiedlich hohes Erwerbseinkommen erzielte. Als monatlich erzieltes Erwerbseinkommen gilt dabei das durchschnittliche Erwerbseinkommen aus jenen Kalendermonaten, in denen Anteilspensionsanspruch bestand.
+(2) Ist die gemäß Abs. 1 ermittelte Anteilspension höher als die bereits ausgezahlte, so ist der Unterschiedsbetrag dem (der) Pensionsberechtigten zu erstatten; ist die gemäß Abs. 1 ermittelte Anteilspension niedriger als die bereits ausgezahlte, so ist der Unterschiedsbetrag aufzurechnen (§ 103 Abs. 1 Z 4).
 
 ## § 95
 <!-- {"label":"§ 95","id":"NOR40134254","since":"2012-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
@@ -2992,18 +2992,20 @@ Die ständige Hausgemeinschaft im Sinne der Z. 5 besteht weiter, wenn sich das K
 Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für die Dauer von 24 Monaten ab den in Z 2 genannten Zeitpunkten gewahrt.
 (5) Kinder und Enkel (Abs. 2 Z 2 bis 6) gelten im Rahmen der Altersgrenzen des Abs. 4 Z 1 auch dann als Angehörige, wenn sie sich im Ausland in einer Schul- oder Berufsausbildung befinden; dies gilt auch bei nur vorübergehendem Aufenthalt im Inland.
 (6) Kommt eine mehrfache Angehörigeneigenschaft in Betracht, so wird die Leistung nur einmal gewährt. Leistungspflichtig ist der Versicherungsträger, bei dem die Leistung zuerst in Anspruch genommen wird.
-(7) Als Angehöriger gilt jeweils auch eine Person aus dem Kreis der Eltern, Wahl-, Stief- und Pflegeeltern, der Kinder, Wahl-, Stief- und Pflegekinder, der Enkel oder der Geschwister des (der) Versicherten, die seit mindestens zehn Monaten mit ihm (ihr) in Hausgemeinschaft lebt und ihm (ihr) seit dieser Zeit unentgeltlich den Haushalt führt, wenn ein/eine im gemeinsamen Haushalt lebender/lebende arbeitsfähiger/arbeitsfähige Ehegatte/Ehegattin oder eingetragener Partner/eingetragene Partnerin nicht vorhanden ist. Die Angehörigeneigenschaft bleibt auch dann gewahrt, wenn die als Angehörige/r geltende Person nicht mehr in der Lage ist, den Haushalt zu führen. Angehöriger aus diesem Grund kann nur eine einzige Person sein.
-(7a) Als Angehörige/r gilt auch eine mit der/dem Versicherten nicht verwandte Person, die seit mindestens zehn Monaten mit ihm/ihr in Hausgemeinschaft lebt und ihm/ihr seit dieser Zeit unentgeltlich den Haushalt führt, wenn eine/ein im gemeinsamen Haushalt lebende/r arbeitsfähige/r Ehegattin/Ehegatte oder eingetragene/r Partnerin/Partner nicht vorhanden ist. Die Angehörigeneigenschaft bleibt auch dann gewahrt, wenn die als Angehörige/r geltende Person nicht mehr in der Lage ist, den Haushalt zu führen. Angehörige/r aus diesem Grund (Abs. 7 und 7a) kann nur eine einzige Person sein.
-(7b) Als Angehörige gelten auch Personen, die eine/n Versicherte/n mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 3 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze unter ganz überwiegender Beanspruchung ihrer Arbeitskraft nicht erwerbsmäßig in häuslicher Umgebung pflegen. Als Angehörige gelten die/der Ehegattin/Ehegatte, eingetragene/r Partnerin/Partner und Personen, die mit der pflegebedürftigen Person in gerader Linie oder bis zum vierten Grad der Seitenlinie verwandt oder verschwägert sind, ferner Wahl-, Stief- und Pflegekinder, Wahl-, Stief- und Pflegeeltern sowie Angehörige nach Abs. 7a.
+(7) Als Angehörige/r gilt jeweils auch eine Person aus dem Kreis der Eltern, Wahl-, Stief- und Pflegeeltern, der Kinder, Wahl-, Stief- und Pflegekinder, der Enkel oder der Geschwister des/der Versicherten oder eine mit dem/der Versicherten nicht verwandte Person, die seit mindestens zehn Monaten mit ihm/ihr in Hausgemeinschaft lebt und
+- a) sich der Erziehung eines oder mehrerer im gemeinsamen Haushalt lebender Kinder nach Abs. 4 erster Satz widmet, oder
+- b) seit dieser Zeit unentgeltlich den Haushalt führt,
+wenn ein/e im gemeinsamen Haushalt lebende/r arbeitsfähige/r Ehegatte/Ehegattin oder eingetragene/r Partner/in nicht vorhanden ist. Die Angehörigeneigenschaft bleibt auch dann gewahrt, wenn die als Angehörige/r geltende Person nicht mehr in der Lage ist, sich der Kindererziehung zu widmen (lit. a) oder den Haushalt zu führen (lit. b). Angehörige/r aus diesen Gründen (lit. a und b) kann nur eine einzige Person sein.
+(7a) Als Angehörige gelten auch Personen, die eine/n Versicherte/n mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 3 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze unter ganz überwiegender Beanspruchung ihrer Arbeitskraft nicht erwerbsmäßig in häuslicher Umgebung pflegen. Als Angehörige gelten die/der Ehegattin/Ehegatte, eingetragene/r Partnerin/Partner und Personen, die mit der pflegebedürftigen Person in gerader Linie oder bis zum vierten Grad der Seitenlinie verwandt oder verschwägert sind, ferner Wahl-, Stief- und Pflegekinder, Wahl-, Stief- und Pflegeeltern sowie die übrigen Angehörigen nach Abs. 7.
 (8) Durch die Satzung kann nach Maßgabe der finanziellen Leistungsfähigkeit des Versicherungsträgers bestimmt werden, dass auch andere als die in den Abs. 2 und 4 bis 7 bezeichneten Verwandten und die Wahl- und Stiefeltern der versicherten Person als Angehörige gelten, wenn sie mit der versicherten Person in Hausgemeinschaft leben und von ihr ganz oder überwiegend erhalten werden.
-(9) Eine im Abs. 2 Z 1 sowie Abs. 7, 7a, 7b und 8 genannte Person gilt nur als Angehöriger, soweit es sich nicht um eine Person handelt, die
+(9) Eine im Abs. 2 Z 1 sowie Abs. 7, 7a und 8 genannte Person gilt nur als Angehöriger, soweit es sich nicht um eine Person handelt, die
 - a) einer Berufsgruppe angehört, die gemäß § 5 Abs. 1 GSVG von der Pflichtversicherung ausgenommen ist, oder
 - b) zu den im § 4 Abs. 2 Z 2 GSVG genannten Personen gehört oder
 - c) im § 2 Abs. 1 des Bundesgesetzes über die Sozialversicherung freiberuflich selbständig Erwerbstätiger, BGBl. Nr. 624/1978, in der am 31. Dezember 1997 geltenden Fassung angeführt ist oder
 - d) eine Pension nach dem in lit. c genannten Bundesgesetz bezieht oder
 - e) in die Vorsorge nach dem Notarversorgungsgesetz einbezogen ist oder eine Pension nach dem Notarversicherungsgesetz 1972 oder dem Notarversorgungsgesetz bezieht oder
 - f) einer Berufsgruppe angehörte, die nach § 5 Abs. 1 auch von der Pflichtversicherung in der Krankenversicherung ausgenommen ist, und eine Alters-, Berufsunfähigkeits- oder Todesversorgungsleistung aus einer Einrichtung ihrer gesetzlichen beruflichen Vertretung bezieht. Besondere Pensionsleistungen nach den §§ 20c, 20d und 20e FSVG gelten als Versorgungsleistungen.
-(10) Eine im Abs. 2 und 4 sowie Abs. 7, 7a, 7b und 8 genannte Person gilt nicht als Angehöriger, wenn sie im Ausland eine Erwerbstätigkeit ausübt, die, würde sie im Inland ausgeübt werden, nach den Bestimmungen dieses oder eines anderen Bundesgesetzes die Versicherungspflicht in der Krankenversicherung begründet, oder eine Pension auf Grund dieser Erwerbstätigkeit bezieht; dies gilt entsprechend für eine Beschäftigung bei einer internationalen Organisation und den Bezug einer Pension auf Grund dieser Beschäftigung.
+(10) Eine im Abs. 2 und 4 sowie Abs. 7, 7a und 8 genannte Person gilt nicht als Angehöriger, wenn sie im Ausland eine Erwerbstätigkeit ausübt, die, würde sie im Inland ausgeübt werden, nach den Bestimmungen dieses oder eines anderen Bundesgesetzes die Versicherungspflicht in der Krankenversicherung begründet, oder eine Pension auf Grund dieser Erwerbstätigkeit bezieht; dies gilt entsprechend für eine Beschäftigung bei einer internationalen Organisation und den Bezug einer Pension auf Grund dieser Beschäftigung.
 (11) Als Pflegekinder gemäß Abs. 2 Z 6 gelten auch Kinder, die von einem (einer) Versicherten gepflegt und erzogen werden, wenn sie mit dem (der) Versicherten
 - 1. bis zum dritten Grad verwandt oder verschwägert sind und
 - 2. ständig in Hausgemeinschaft leben.
@@ -5043,7 +5045,7 @@ Dabei sind Versicherungsmonate nach § 8 Abs. 1 Z 2 lit. a, d und e als Pflichtv
 ## § 254
 <!-- {"label":"§ 254","id":"NOR40275020","since":"2026-01-01","amended_by":"BGBl. I Nr. 105/2025"} -->
 
-**Invaliditätsrente.**
+**Invaliditätspension**
 § 254. (1) Anspruch auf Invaliditätspension hat der (die) Versicherte, wenn
 - 1. die Invalidität (§ 255) auf Grund des körperlichen oder geistigen Zustandes voraussichtlich dauerhaft vorliegt,
 - 2. kein Rechtsanspruch auf zumutbare und zweckmäßige Maßnahmen im Sinne des § 253e besteht,
@@ -5058,10 +5060,10 @@ Dabei sind Versicherungsmonate nach § 8 Abs. 1 Z 2 lit. a, d und e als Pflichtv
 - 4. er zu den in dieser Beschäftigung ausgeübten Berufen durch die Rehabilitation in der Unfallversicherung oder in der Pensionsversicherung befähigt wurde.
 Für die Feststellung des Eintrittes des Versicherungsfalles gilt § 223 Abs. 1 Z. 2 lit. a entsprechend.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 132/2005)
-(6) Bezieht eine Person, die Anspruch auf Invaliditätspension hat, in einem Kalendermonat ein Erwerbseinkommen (§ 91), das den Betrag gemäß § 5 Abs. 2 übersteigt, so wandelt sich der Anspruch auf die gemäß § 261 ermittelte Pension für diesen Kalendermonat in einen Anspruch auf Teilpension.
-(7) Die Höhe der Teilpension wird wie folgt ermittelt:
+(6) Bezieht eine Person, die Anspruch auf Invaliditätspension hat, in einem Kalendermonat ein Erwerbseinkommen (§ 91), das den Betrag gemäß § 5 Abs. 2 übersteigt, so wandelt sich der Anspruch auf die gemäß § 261 ermittelte Pension für diesen Kalendermonat in einen Anspruch auf Anteilspension.
+(7) Die Höhe der Anteilspension wird wie folgt ermittelt:
 - 1. Zunächst ist das Gesamteinkommen zu ermitteln, das ist die Summe aus der gemäß § 261 ohne den besonderen Steigerungsbetrag (§ 248) ermittelten Pension und dem Erwerbseinkommen.
-- 2. Die Teilpension gebührt in Höhe der gemäß § 261 ohne den besonderen Steigerungsbetrag (§ 248) ermittelten Pension, wenn das Gesamteinkommen 897,58 € (Anm. 1) nicht übersteigt; andernfalls ist die gemäß § 261 ohne den besonderen Steigerungsbetrag (§ 248) ermittelte Pension um einen Anrechnungsbetrag zu vermindern.
+- 2. Die Anteilspension gebührt in Höhe der gemäß § 261 ohne den besonderen Steigerungsbetrag (§ 248) ermittelten Pension, wenn das Gesamteinkommen 897,58 € (Anm. 1) nicht übersteigt; andernfalls ist die gemäß § 261 ohne den besonderen Steigerungsbetrag (§ 248) ermittelte Pension um einen Anrechnungsbetrag zu vermindern.
 - 3. Der Anrechnungsbetrag gemäß Z 2 setzt sich aus Teilen des Gesamteinkommens zusammen: Für Gesamteinkommensteile von
   - a) über 897,58 € (Anm. 1) bis 1 346,41 € (Anm. 2) sind 30%,
   - b) über 1 346,41 € (Anm. 2) bis 1 795,16 € (Anm. 3) sind 40% und
@@ -5069,41 +5071,14 @@ Für die Feststellung des Eintrittes des Versicherungsfalles gilt § 223 Abs. 1 
 dieser Gesamteinkommensteile anzurechnen.
 - 4. Der Anrechnungsbetrag darf jedoch weder 50% der gemäß § 261 ohne den besonderen Steigerungsbetrag (§ 248) ermittelten Pension noch das Erwerbseinkommen übersteigen.
 An die Stelle dieser Eurobeträge treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1999, die unter Bedachtnahme auf § 108 Abs. 6 mit dem Anpassungsfaktor (§ 108f) vervielfachten Beträge.
-(8) Der Prozentsatz der Teilpension gemäß Abs. 7 ist erstmalig auf Grund des Pensionsantrages festzustellen. Neufeststellungen dieses Prozentsatzes erfolgen sodann
+(8) Der Prozentsatz der Anteilspension gemäß Abs. 7 ist erstmalig auf Grund des Pensionsantrages festzustellen. Neufeststellungen dieses Prozentsatzes erfolgen sodann
 - 1. aus Anlaß jeder Anpassung von Pensionen gemäß § 108h;
 - 2. bei jeder Neuaufnahme einer Erwerbstätigkeit;
 - 3. auf besonderen Antrag des Pensionisten.
 (________________________
-Anm. 1: gemäß BGBl. II Nr. 391/2016 für 2017: 1 177,25 €
-gemäß BGBl. II Nr. 339/2017 für 2018: 1 196,09 €
-gemäß BGBl. II Nr. 329/2018 für 2019: 1 220,01 €
-gemäß BGBl. II Nr. 348/2019 für 2020: 1 241,97 €
-gemäß BGBl. II Nr. 576/2020 für 2021: 1 260,60 €
-gemäß BGBl. II Nr. 590/2021 für 2022: 1 283,29 €
-gemäß BGBl. II Nr. 459/2022 für 2023: 1 357,72 €
-gemäß BGBl. II Nr. 407/2023 für 2024: 1 489,42 €
-gemäß BGBl. II Nr. 417/2024 für 2025: 1 557,93 €
-gemäß BGBl. II Nr. 263/2025 für 2026: 1 599,99 €
-Anm. 2: für 2017: 1 765,94 €
-für 2018: 1 794,20 €
-für 2019: 1 830,08 €
-für 2020: 1 863,02 €
-für 2021: 1 890,97 €
-für 2022: 1 925,01 €
-für 2023: 2 036,66 €
-für 2024: 2 234,22 €
-für 2025: 2 336,99 €
-für 2026: 2 400,09 €
-Anm. 3: für 2017: 2 354,50 €
-für 2018: 2 392,17 €
-für 2019: 2 440,01 €
-für 2020: 2 483,93 €
-für 2021: 2 521,19 €
-für 2022: 2 566,57 €
-für 2023: 2 715,43 €
-für 2024: 2 978,83 €
-für 2025: 3 115,86 €
-für 2026: 3 199,99 €)
+Anm. 1: gemäß BGBl. II Nr. 263/2025 für 2026: 1 599,99 €
+Anm. 2: für 2026: 2 400,09 €
+Anm. 3: für 2026: 3 199,99 €)
 
 ## § 255
 <!-- {"label":"§ 255","id":"NOR40178781","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
@@ -5202,7 +5177,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 <!-- {"label":"§ 261c","id":"NOR40275021","since":"2026-01-01","amended_by":"BGBl. I Nr. 105/2025"} -->
 
 **Erhöhung der Alterspension bei Aufschub der Geltendmachung des Anspruches**
-§ 261c. (1) Anspruch auf erhöhte Alterspension haben Versicherte, die die Alterspension nach § 253 Abs. 1 nicht schon mit der Erreichung des Regelpensionsalters, sondern erst zu einem späteren Zeitpunkt in Anspruch nehmen, wenn vor diesem Zeitpunkt nicht schon ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung – ausgenommen Pensionen aus dem Versicherungsfall des Todes – besteht oder bestand. Für je zwölf Monate der späteren Inanspruchnahme der Alterspension gebührt frühestens ab dem Zeitpunkt der Erfüllung der Wartezeit (§ 236) eine Erhöhung um 5,1% der nach § 261 errechneten Leistung. Bleibt ein Rest von weniger als zwölf Monaten, so beträgt das Ausmaß der Erhöhung für jeden Restmonat ein Zwölftel von 5,1%. Die so erhöhte Leistung, mit Ausnahme eines besonderen Steigerungsbetrages, darf höchstens 94,28% der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 238 Abs. 1, 239 Abs. 1, 241) betragen.
+§ 261c. (1) Anspruch auf erhöhte Alterspension haben Versicherte, die die Alterspension nach § 253 Abs. 1 nicht schon mit der Erreichung des Regelpensionsalters, sondern erst zu einem späteren Zeitpunkt in Anspruch nehmen, wenn vor diesem Zeitpunkt nicht schon ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung – ausgenommen Pensionen aus dem Versicherungsfall des Todes sowie Teilpension nach § 4a APG – besteht oder bestand. Für je zwölf Monate der späteren Inanspruchnahme der Alterspension gebührt frühestens ab dem Zeitpunkt der Erfüllung der Wartezeit (§ 236) eine Erhöhung um 5,1% der nach § 261 errechneten Leistung. Bleibt ein Rest von weniger als zwölf Monaten, so beträgt das Ausmaß der Erhöhung für jeden Restmonat ein Zwölftel von 5,1%. Die so erhöhte Leistung, mit Ausnahme eines besonderen Steigerungsbetrages, darf höchstens 94,28% der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 238 Abs. 1, 239 Abs. 1, 241) betragen.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 145/2003)
 
 ## § 262
@@ -7453,10 +7428,7 @@ nur dann fassen, wenn ein Bedarf für das jeweilige Bauvorhaben besteht. Die Bed
 
 **Sitzungen**
 § 435. (1) Die Sitzungen der Verwaltungskörper sind nichtöffentlich und grundsätzlich in physischer Anwesenheit der Sitzungsteilnehmer/innen abzuhalten. Der/Die leitende Angestellte und seine/ihre Stellvertreter/innen sind berechtigt, an den Sitzungen der Verwaltungskörper mit beratender Stimme teilzunehmen. Der Obmann/Die Obfrau kann die Teilnahme von Bediensteten des Versicherungsträgers verfügen.
-(1a) Die Teilnahme an Sitzungen der Verwaltungskörper kann mittels einer akustischen und optischen Zweiweg-Verbindung in Echtzeit (Videoteilnahme) erfolgen. Für stimmberechtigte Sitzungsteilnehmer/innen ist die Videoteilnahme zulässig, sofern sie an Sitzungen der Verwaltungskörper
-- 1. der Versicherungsträger in den Räumlichkeiten des jeweiligen Versicherungsträgers,
-- 2. des Dachverbandes in den Räumlichkeiten eines Versicherungsträgers
-über eine dort eingerichtete Schnittstelle erfolgt.
+(1a) Die Teilnahme an Sitzungen der Verwaltungskörper kann mittels einer akustischen und optischen Zweiweg-Verbindung in Echtzeit (Videoteilnahme) erfolgen.
 (2) Der ordnungsmäßig einberufene Verwaltungskörper ist bei Anwesenheit des/der Vorsitzenden und von mindestens der Hälfte der Versicherungsvertreter/innen beschlussfähig. Der/Die Vorsitzende ist auf die erforderliche Mindestzahl von anwesenden Versicherungsvertreter/inne/n anzurechnen. Ein gültiger Beschluss bedarf – wenn gesetzlich nichts anderes bestimmt ist – der Zustimmung der Mehrheit der gültig abgegebenen Stimmen.
 (3) In den Sitzungen der Verwaltungskörper hat auch der/die Vorsitzende Stimmrecht. Bei Stimmengleichheit gibt seine/ihre Stimme den Ausschlag; dies gilt nicht für die im § 430 Abs. 2, 3a und 4 genannten Vorsitzenden.
 (4) Die im § 426 Abs. 2 Z 3 und 4 genannten Mitglieder nehmen an den Sitzungen der Hauptversammlung mit beratender Stimme teil.
@@ -12568,7 +12540,7 @@ bei sonstigem Anspruchsverlust vorzulegen. In begründeten Fällen, insbesondere
 Auf den so ermittelten Erhöhungsbetrag ist § 108h Abs. 1a erster Satz entsprechend anzuwenden.
 (2) Das Gesamtpensionseinkommen einer Person ist die Summe aller ihrer Pensionen aus der gesetzlichen Pensionsversicherung, auf die nach den am 31. Dezember 2025 in Geltung gestandenen Vorschriften Anspruch bestand, jedoch vor Anwendung von Ruhens- und Wegfallsbestimmungen sowie der Bestimmungen nach § 86 Abs. 3 Z 2 dritter Satz. Ausgenommen sind Kinderzuschüsse, die Ausgleichszulage, der Bonus nach § 299a, befristete Pensionen, deren Anspruchsdauer mit Ablauf des 31. Dezember 2025 endet, sowie Hinterbliebenenpensionen, für die sich am 31. Dezember 2025 durch die Anwendung des § 264 Abs. 2 oder 6a kein Auszahlungsbetrag ergibt. Als Teil des Gesamtpensionseinkommens gelten auch alle Leistungen, die vom Sonderpensionenbegrenzungsgesetz, BGBl. I Nr. 46/2014, erfasst sind, wenn die pensionsbeziehende Person am 31. Dezember 2025 darauf Anspruch hat und die Leistung nach dem jeweiligen Materiengesetz für das bzw. im Jahr 2026 anzupassen ist. Zum Gesamtpensionseinkommen sind heranzuziehen:
 - 1. eine Hinterbliebenenpension in der Höhe, in der sie im Dezember 2025 bei Zutreffen der Voraussetzungen unter Berücksichtigung einer Erhöhung nach § 264 Abs. 6 oder einer Verminderung nach § 264 Abs. 6a gebührt hat;
-- 2. eine Invaliditäts(Berufsunfähigkeits)pension in der Höhe, in der sie im Dezember 2025 bei Zutreffen der Voraussetzungen unter Berücksichtigung einer sich nach § 254 Abs. 6 und 7 ergebenden Teilpension gebührt hat.
+- 2. eine Invaliditäts(Berufsunfähigkeits)pension in der Höhe, in der sie im Dezember 2025 bei Zutreffen der Voraussetzungen unter Berücksichtigung einer sich nach § 254 Abs. 6 und 7 ergebenden Anteilspension gebührt hat.
 Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach dem Bundestheaterpensionsgesetz, BGBl. Nr. 159/1958, und nach dem Bundesbahn-Pensionsgesetz, BGBl. I Nr. 86/2001, die im Dezember 2025 gebühren und der Pensionsanpassung zum 1. Jänner 2026 unterliegen.
 (3) Bezieht eine Person eine oder mehrere Pensionen aus der gesetzlichen Pensionsversicherung, die zum Gesamtpensionseinkommen nach Abs. 2 zählen, so ist jede einzelne Pension entweder mit dem Prozentsatz nach Abs. 1 Z 1 oder – im Fall des Abs. 1 Z 2 – mit jenem Prozentsatz zu erhöhen, der dem Anteil von 67,50 € am Gesamtpensionseinkommen entspricht.
 (4) Bei Hinterbliebenenpensionen, für die sich am 31. Dezember 2025 durch die Anwendung des § 264 Abs. 2 oder 6a kein Auszahlungsbetrag ergibt, ist abweichend von den Abs. 1 und 2 die mit dem Hundertsatz von 60 bemessene Pension mit dem Anpassungsfaktor für das Kalenderjahr 2026 zu vervielfachen.
