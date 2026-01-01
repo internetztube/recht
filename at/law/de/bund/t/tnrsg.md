@@ -13,14 +13,14 @@ language_status: "official"
 # Tabak- und Nichtraucherinnen- bzw. Nichtraucherschutzgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40270515","since":"2025-07-24","amended_by":"BGBl. I Nr. 36/2025"} -->
+<!-- {"label":"§ 1","id":"NOR40273290","since":"2026-01-01","amended_by":"BGBl. I Nr. 109/2025"} -->
 
 **Begriffsbestimmungen**
 § 1. Im Sinne dieses Bundesgesetzes gilt als
 - 1. „Tabakerzeugnis“ jedes Erzeugnis, das zum Rauchen, Schnupfen, Lutschen oder Kauen bestimmt ist, sofern es ganz oder teilweise aus Tabak, und zwar unabhängig davon, ob es sich um Tabak in gentechnisch veränderter oder unveränderter Form handelt, besteht,
 - 1a. „neuartiges Tabakerzeugnis“ jedes Tabakerzeugnis, das nicht in eine der Kategorien Zigaretten, Tabak zum Selbstdrehen, Pfeifentabak, Wasserpfeifentabak, Zigarren, Zigarillos, Kautabak, Schnupftabak und Tabak zum oralen Gebrauch fällt und erstmals nach dem 19. Mai 2014 in Verkehr gebracht wurde,
 - 1b. „elektronische Zigarette“ ein Erzeugnis, das zum Konsum nikotinhältigen oder nikotinfreien Dampfes (Nebels) mittels eines Mundstücks verwendet werden kann, oder jeder Bestandteil dieses Produkts, einschließlich einer Kartusche, eines Tanks, und des Gerätes ohne Kartusche oder Tank. Elektronische Zigaretten können Einwegprodukte oder mittels eines Nachfüllbehälters oder Tanks nachfüllbar sein oder mit Einwegkartuschen nachgeladen werden,
-- 1c. „Nachfüllbehälter“ ein Behältnis, das eine nikotinhältige oder nikotinfreie Flüssigkeit enthält, die zum Nachfüllen einer elektronischen Zigarette verwendet werden kann,
+- 1c. „Nachfüllbehälter“ ein Behältnis, das eine nikotinhaltige oder nikotinfreie Flüssigkeit enthält, die zum Nachfüllen einer elektronischen Zigarette verwendet werden kann,
 - 1d. „pflanzliches Raucherzeugnis“ ein Erzeugnis auf der Grundlage von Pflanzen, Kräutern oder Früchten, das keinen Tabak enthält und mittels eines Verbrennungsprozesses konsumiert werden kann,
 - 1e. „verwandtes Erzeugnis“ jedes neuartige Tabakerzeugnis, pflanzliche Raucherzeugnis, die elektronische Zigarette und deren Liquids,
 - 1f. „Wasserpfeifentabak“ ein Tabakerzeugnis, das mit Hilfe einer Wasserpfeife verwendet werden kann. Kann ein Erzeugnis sowohl in Wasserpfeifen als auch als Tabak zum Selbstdrehen verwendet werden, so gilt es als Tabak zum Selbstdrehen,
@@ -339,25 +339,19 @@ zu beauftragen.
 (3) Keine der in Abs. 2 genannten Einrichtungen darf im Besitz oder unter direkter oder indirekter Kontrolle der Tabakindustrie stehen.
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR40181097","since":"2016-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
+<!-- {"label":"§ 10a","id":"NOR40273291","since":"2026-01-01","amended_by":"BGBl. I Nr. 109/2025"} -->
 
-**Zulassung neuartiger Tabakerzeugnisse**
-§ 10a. (1) Wird beabsichtigt, ein neuartiges Tabakerzeugnis in Österreich in Verkehr zu bringen, ist dafür eine Zulassung beim Bundesministerium für Gesundheit zu beantragen.
-(2) Die Zulassungswerberin bzw. der Zulassungswerber hat dem Bundesministerium für Gesundheit alle notwendigen Unterlagen und Aufzeichnungen zur Verfügung zu stellen und erforderliche Auskünfte zu erteilen. Die Herstellerinnen bzw. Hersteller und Importeurinnen bzw. Importeure haben Folgendes in elektronischer Form bereitzustellen:
-- 1. detaillierte Beschreibung des betreffenden neuartigen Tabakerzeugnisses sowie eine Gebrauchsanweisung dafür;
-- 2. Informationen über Inhaltsstoffe und Emissionen gemäß der §§ 8, 8c und 10b;
-- 3. verfügbare wissenschaftliche Studien zu Toxizität, Suchtpotential und Attraktivität des neuartigen Tabakerzeugnisses, insbesondere was seine Inhaltsstoffe und Emissionen anbelangt;
-- 4. verfügbare Studien, Zusammenfassungen davon und Marktforschung zu den Präferenzen verschiedener Verbraucherinnen- bzw. Verbrauchergruppen, einschließlich junger Menschen und derzeitiger Raucherinnen bzw. Raucher;
-- 5. sonstige verfügbare und sachdienliche Informationen, darunter eine Risiko-Nutzen-Analyse des Produkts, dessen erwartete Auswirkungen auf den Ausstieg und den Einstieg in den Tabakkonsum sowie erwartete Verbraucherinnen- bzw. Verbraucherwahrnehmungen.
-(3) Die Herstellerinnen bzw. Hersteller und Importeurinnen bzw. Importeure haben dem Bundesministerium für Gesundheit neue oder aktualisierte Informationen gemäß Abs. 2 Z 3 bis 5 unverzüglich zu übermitteln. Das Bundesministerium für Gesundheit kann den Herstellerinnen bzw. Herstellern und Importeurinnen bzw. Importeuren zusätzliche Tests und die Vorlage zusätzlicher Informationen vorschreiben.
-(4) Die Zulassung ist von der Bundesministerin bzw. des Bundesministers für Gesundheit zu erteilen, wenn den jeweils geltenden Vorschriften dieses Bundesgesetzes für das betroffene neuartige Tabakerzeugnis entsprochen wird.
-(5) Bei Nichteinhaltung der in den Abs. 2, 3 und 8 festgelegten Anforderungen ist die Zulassung nicht zu erteilen bzw. zu widerrufen.
-(6) Das Bundesministerium für Gesundheit hat der Europäischen Kommission alle gemäß der Abs. 2 und 3 erhaltenen Informationen elektronisch zur Verfügung zu stellen.
-(7) Die Kosten der Zulassung sind von der Zulassungswerberin bzw. vom Zulassungswerber zu tragen. Die Bundesministerin oder der Bundesminister für Gesundheit hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen durch Verordnung nähere Bestimmungen hinsichtlich:
-- 1. kostendeckender Gebühren für das Zulassungsverfahren, und
-- 2. der Voraussetzungen der Zulassung sowie des Zulassungsverfahrens
-zu erlassen.
-(8) Neuartige Tabakerzeugnisse, die in Verkehr gebracht werden, müssen den Anforderungen dieses Gesetzes genügen. Welche der Bestimmungen dieses Gesetzes auf neuartige Tabakerzeugnisse anwendbar sind, richtet sich danach, ob diese Erzeugnisse unter die Definition der rauchlosen Tabakerzeugnisse oder des Rauchtabakerzeugnisses fallen.
+**Meldung neuartiger Tabakerzeugnisse**
+§ 10a. (1) Die Herstellerinnen bzw. Hersteller oder Importeurinnen bzw. Importeure von neuartigen Tabakerzeugnissen haben der Bundesministerin oder dem Bundesminister für Gesundheit alle neuartigen Tabakerzeugnisse, die sie in Verkehr zu bringen beabsichtigen, zu melden. Die Meldung muss in elektronischer Form mindestens sechs Monate vor dem beabsichtigten Inverkehrbringen erfolgen und eine detaillierte Beschreibung des gemeldeten neuartigen Tabakerzeugnisses sowie eine Gebrauchsanweisung dafür und Informationen über Inhaltsstoffe und Emissionen gemäß § 8 enthalten. Das Produkt darf frühestens sechs Monate nach der Meldung in Verkehr gebracht werden.
+(2) Die Meldepflichtigen gemäß Abs. 1 haben der Bundesministerin oder dem Bundesminister für Gesundheit außerdem Folgendes elektronisch bereitzustellen:
+- 1. verfügbare wissenschaftliche Studien zu Toxizität, Suchtpotenzial und Attraktivität des neuartigen Tabakerzeugnisses, insbesondere was seine Inhaltsstoffe und Emissionen anbelangt,
+- 2. verfügbare Studien, Zusammenfassungen davon und Marktforschung zu den Präferenzen verschiedener Verbrauchergruppen, einschließlich junger Menschen und derzeitiger Raucher,
+- 3. sonstige verfügbare und sachdienliche Informationen, darunter eine Risiko-Nutzen-Analyse des Produkts, dessen erwartete Auswirkungen auf den Ausstieg und den Einstieg in den Tabakkonsum sowie erwartete Verbraucherwahrnehmungen.
+(3) Der Bundesministerin oder dem Bundesminister für Gesundheit sind neue oder aktualisierte Informationen gemäß Abs. 2 Z 1 bis 3 elektronisch zu übermitteln.
+(4) Die Bundesministerin oder der Bundesminister für Gesundheit kann bei einer unvollständigen oder fehlerhaften Meldung gemäß Abs. 1 die fehlenden Unterlagen oder Richtigstellungen unter Setzung einer angemessenen Nachfrist verlangen.
+(5) Die Bundesministerin oder der Bundesminister für Gesundheit hat der Europäischen Kommission alle gemäß Abs. 1 bis 4 erhaltenen Informationen elektronisch zur Verfügung zu stellen.
+(6) Neuartige Tabakerzeugnisse, die in Verkehr gebracht werden, müssen den Anforderungen dieses Bundesgesetzes genügen. Welche Bestimmungen dieses Bundesgesetzes auf neuartige Tabakerzeugnisse anwendbar sind, richtet sich danach, ob diese Erzeugnisse unter die Definition der rauchlosen Tabakerzeugnisse oder der Rauchtabakerzeugnisse fallen.
+(7) Die Kosten der Meldung sind von den Meldepflichtigen zu tragen. Die Bundesministerin oder der Bundesminister für Gesundheit hat im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung nähere Bestimmungen hinsichtlich der kostendeckenden Gebühren für das Meldeverfahren zu erlassen.
 
 ## § 10b
 <!-- {"label":"§ 10b","id":"NOR40203729","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
