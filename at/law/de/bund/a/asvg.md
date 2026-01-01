@@ -352,7 +352,7 @@ Anm. 1: Soweit auf den Begriff „fachmännischer Laienrichter“ in der jeweili
 Anm. 1: Soweit auf den Begriff „fachmännischer Laienrichter“ in der jeweiligen grammatikalischen Form Bezug genommen wird, tritt mit Wirkung vom 1. Mai 2022 an dessen Stelle der Begriff „fachkundiger Laienrichter“ in der jeweiligen grammatikalisch richtigen Form (vgl. § 123 Abs. 2 Z 3 JN).)
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40211015","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 11","id":"NOR40275033","since":"2026-01-01","amended_by":"BGBl. I Nr. 107/2025"} -->
 
 **Ende der Pflichtversicherung.**
 § 11. (1) Die Pflichtversicherung der im § 10 Abs. 1 bezeichneten Personen erlischt, soweit in den Abs. 2 bis 6 nichts anderes bestimmt wird, mit dem Ende des Beschäftigungs-, Lehr- oder Ausbildungsverhältnisses. Fällt jedoch der Zeitpunkt, an dem der Anspruch auf Entgelt endet, nicht mit dem Zeitpunkt des Endes des Beschäftigungsverhältnisses zusammen, so erlischt die Pflichtversicherung mit dem Ende des Entgeltanspruches.
@@ -433,7 +433,7 @@ Anm. 1: Soweit auf den Begriff „fachmännischer Laienrichter“ in der jeweili
 (5) Zur knappschaftlichen Pensionsversicherung gehören auch die nach § 8 Abs. 1 Z 2 lit. a bis g sowie lit. j und k versicherten Personen, die zuletzt in diesem Zweig der Pensionsversicherung pflichtversichert waren.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40264330","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
+<!-- {"label":"§ 16","id":"NOR40275015","since":"2026-01-01","amended_by":"BGBl. I Nr. 105/2025"} -->
 
 **3. UNTERABSCHNITT.**
 **Freiwillige Versicherung.**
@@ -724,7 +724,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (3) Die vom Dachverband beschlossenen Richtlinien und im Rahmen seines gesetzlichen Wirkungskreises gefassten Beschlüsse sind für die dem Dachverband angehörenden Versicherungsträger verbindlich.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR40259097","since":"2024-01-01","amended_by":"BGBl. I Nr. 200/2023"} -->
+<!-- {"label":"§ 30a","id":"NOR40269462","since":"2026-01-01","amended_by":"BGBl. I Nr. 20/2025"} -->
 
 **Beschlussfassung von Richtlinien**
 § 30a. (1) Zur Förderung der Zweckmäßigkeit und der Einheitlichkeit der Vollzugspraxis der Sozialversicherungsträger sind folgende Richtlinien zu beschließen:
@@ -742,7 +742,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 12. über die ökonomische Verschreibweise von Heilmitteln und Heilbehelfen; in diesen Richtlinien, die für die Vertragspartner/innen (§§ 338 ff) verbindlich sind, soll insbesondere auch unter Bedachtnahme auf die Art und Dauer der Erkrankung bestimmt werden, inwieweit Arzneispezialitäten für Rechnung der Sozialversicherungsträger abgegeben werden können; für Arzneispezialitäten im gelben Bereich des Erstattungskodex, die an Stelle der ärztlichen Bewilligung des chef- und kontrollärztlichen Dienstes einer nachfolgenden Kontrolle unterliegen, ist in diesen Richtlinien eine einheitliche Dokumentation unter Beachtung einer Rahmenvereinbarung oder Verordnung nach § 609 Abs. 9 festzulegen; durch die Richtlinien darf der Heilzweck nicht gefährdet werden; die Richtlinien sind vom Dachverband im übertragenen Wirkungsbereich zu erlassen; bei der Erlassung unterliegt der Dachverband den Weisungen der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz;
 - 13. für das Zusammenwirken der Versicherungsträger untereinander und mit dem Dachverband auf dem Gebiet der maschinellen (automationsunterstützten) Heilmittelabrechnung einschließlich Retaxierung und bei der Auswertung der Ergebnisse dieser Abrechnung mit dem Ziel der Vereinfachung des Abrechnungsvorganges und der Verbesserung der Überprüfungsmöglichkeiten;
 - 14. für das Zusammenwirken der Versicherungsträger untereinander und mit dem Dachverband im Bereich des Vertragspartnerrechtes, der Leistungserbringung und Leistungsverrechnung sowie mit den Abgabenbehörden bei der Sozialversicherungsprüfung nach § 41a;
-- 15. für die Befreiung von der Rezeptgebühr (Herabsetzung der Rezeptgebühr) sowie für die Befreiung vom Service-Entgelt bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit der versicherten Person; in diesen Richtlinien ist der für die Befreiung (Herabsetzung) in Betracht kommende Personenkreis nach allgemeinen Gruppenmerkmalen zu umschreiben; darüber hinaus ist eine Befreiungs(Herabsetzungs)möglichkeit im Einzelfall in Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse der versicherten Person sowie der Art und Dauer der Erkrankung vorzusehen; weiters ist nach Einbindung der Österreichischen Apothekerkammer und der Österreichischen Ärztekammer eine Obergrenze für die Entrichtung von Rezeptgebühren vorzusehen; diese ist ohne Berücksichtigung der Sonderzahlungen mit zwei Prozent am jährlichen Nettoeinkommen der versicherten Person für diese und ihre anspruchsberechtigten Angehörigen zu bemessen und über ein vom Dachverband einzurichtendes Rezeptgebührenkonto zu verwalten;
+- 15. für die Befreiung von der Rezeptgebühr (Herabsetzung der Rezeptgebühr) sowie für die Befreiung vom Service-Entgelt bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit der versicherten Person; in diesen Richtlinien ist der für die Befreiung (Herabsetzung) in Betracht kommende Personenkreis nach allgemeinen Gruppenmerkmalen zu umschreiben; darüber hinaus ist eine Befreiungs(Herabsetzungs)möglichkeit im Einzelfall in Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse der versicherten Person sowie der Art und Dauer der Erkrankung vorzusehen; weiters ist nach Einbindung der Österreichischen Apothekerkammer und der Österreichischen Ärztekammer eine Obergrenze für die Entrichtung von Rezeptgebühren vorzusehen; diese ist ohne Berücksichtigung der Sonderzahlungen mit 1,5% am jährlichen Nettoeinkommen der versicherten Person für diese und ihre anspruchsberechtigten Angehörigen zu bemessen und über ein vom Dachverband einzurichtendes Heilmittelkostenkonto zu verwalten; bei der Ermittlung des Erreichens der Obergrenze sind entrichtete Rezeptgebühren und bei im Rahmen der Krankenbehandlung verordneten und erstattungsfähigen Heilmitteln, deren Kassenverkaufspreis inklusive Umsatzsteuer niedriger als die Rezeptgebühr ist, ein Betrag in dieser Höhe zu berücksichtigen;
 - 16. für die Befreiung vom Zusatzbeitrag (Herabsetzung des Zusatzbeitrages) für Angehörige nach § 51d bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit der versicherten Person; in diesen Richtlinien ist der für die Befreiung (Herabsetzung) in Betracht kommende Personenkreis nach allgemeinen Gruppenmerkmalen zu umschreiben; darüber hinaus ist eine Befreiungs-(Herabsetzungs-)möglichkeit im Einzelfall in Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse der versicherten Person vorzusehen;
 - 17. für Gesundheitsförderung und Prävention mit Bezug auf gesundheitsrelevante Verhaltensweisen oder Verhältnisse sowie Krankheitsrisiken, präventiv beeinflussbare Krankheiten oder Bedarfe spezifischer Bevölkerungsgruppen nach § 9 des Gesundheits-Zielsteuerungsgesetzes (G-ZG), BGBl. I Nr. 26/2017;
 - 18. für die Durchführung und Auswertung der Ergebnisse der Jugendlichenuntersuchungen (§ 132a);
@@ -841,7 +841,7 @@ Arzneispezialitäten und Stoffe für magistrale Zubereitungen können nur dann a
 § 31. Der Dachverband hat für die Krankenversicherungsträger nach diesem Bundesgesetz jährlich eine Verordnung zu erlassen, in der festgestellt wird, ob und in welcher Höhe ein Kostenbeitrag bei Inanspruchnahme ärztlicher Hilfe (§ 135), bei Inanspruchnahme chirurgischer oder konservierender Zahnbehandlung (§ 153) und bei Behandlung in einer Spitalsambulanz (§ 26 KAKuG) im nächstfolgenden Kalenderjahr zu entrichten ist. Er hat hiebei insbesondere auf die wirtschaftlichen Verhältnisse der Versicherten Bedacht zu nehmen. Der Kostenbeitrag ist für die genannten Versicherungsträger einheitlich unter Zugrundelegung der von ihnen im Durchschnitt des vorangegangenen Kalenderjahres erbrachten tariflichen Leistungen festzusetzen. Diese Verordnung bedarf zu ihrer Wirksamkeit der Genehmigung der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"NOR40272340","since":"2025-12-31","amended_by":"BGBl. I Nr. 71/2025"} -->
+<!-- {"label":"§ 31a","id":"NOR40272339","since":"2026-01-01","amended_by":"BGBl. I Nr. 71/2025"} -->
 
 **4. Unterabschnitt**
 **Elektronisches Verwaltungssystem und Elektronische Gesundheitsakte**
@@ -992,7 +992,7 @@ bereit zu stellen und zu betreiben oder betreiben zu lassen. Er ist dabei an die
 § 32h. Die Krankenversicherungsträger haben gemeinsam die Auswirkungen der Vertragspartner-Regelungen einem Controlling durch eine strukturierte Analyse jedenfalls mit dem Ziel zu unterziehen, eine Vergleichbarkeit der Kennzahlen (Benchmarking) und der verschiedenen Honorierungssysteme, insbesondere hinsichtlich ihrer Anreiz- und Steuerungswirkung zu ermöglichen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40181325","since":"2019-01-01","amended_by":"BGBl. I Nr. 44/2016"} -->
+<!-- {"label":"§ 33","id":"NOR40269755","since":"2026-01-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **ABSCHNITT IV.**
 **Meldungen und Auskunftspflicht.**
@@ -1031,7 +1031,7 @@ bereit zu stellen und zu betreiben oder betreiben zu lassen. Er ist dabei an die
 - c) wenn das Beschäftigungsverhältnis dem Dienstleistungsscheckgesetz unterliegt.
 
 ## § 35a
-<!-- {"label":"§ 35a","id":"NOR40174084","since":"2016-01-01","amended_by":"BGBl. I Nr. 113/2015"} -->
+<!-- {"label":"§ 35a","id":"NOR40275034","since":"2026-01-01","amended_by":"BGBl. I Nr. 107/2025"} -->
 
 **Scheinunternehmen**
 § 35a. (1) Die Krankenversicherungsträger sind an die rechtskräftige Feststellung des Vorliegens eines Scheinunternehmens durch die Abgabenbehörden des Bundes nach § 8 des Sozialbetrugsbekämpfungsgesetzes (SBBG), BGBl. I Nr. 113/2015, gebunden.
@@ -1118,7 +1118,7 @@ bereit zu stellen und zu betreiben oder betreiben zu lassen. Er ist dabei an die
 § 39. Die nach den §§ 16 bis 20 freiwillig Versicherten haben alle für die Versicherung bedeutsamen Änderungen dem zuständigen Versicherungsträger binnen einer Woche zu melden. Die gemäß § 19a Selbstversicherten haben die Meldungen dem zuständigen Krankenversicherungsträger zu erstatten. Diese Meldungen wirken auch für den Bereich der Pensionsversicherung.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40190875","since":"2017-07-01","amended_by":"BGBl. I Nr. 30/2017"} -->
+<!-- {"label":"§ 40","id":"NOR40270804","since":"2026-01-01","amended_by":"BGBl. I Nr. 47/2025"} -->
 
 **Meldung der Zahlungsempfänger (Leistungswerber)**
 § 40. (1) Die Zahlungsempfänger (§ 106) sind verpflichtet, jede Änderung in den für den Fortbestand der Bezugsberechtigung maßgebenden Verhältnissen sowie jede Änderung ihres Wohnsitzes bzw. des Wohnsitzes des Anspruchsberechtigten, soweit im folgenden nichts anderes bestimmt wird, binnen zwei Wochen dem zuständigen Versicherungsträger anzuzeigen. Personen, die Anspruch haben
@@ -1161,7 +1161,7 @@ Für die Sozialversicherungsprüfung gelten die für Außenprüfungen maßgeblic
 (5) Die Österreichische Gesundheitskasse hat den Finanzämtern und den Gemeinden alle für das Versicherungsverhältnis und die Beitragsentrichtung bedeutsamen Daten zur Verfügung zu stellen. Diese Daten dürfen nur in der Art und dem Umfang verarbeitet werden, als dies zur Wahrnehmung der gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40174072","since":"2016-01-01","amended_by":"BGBl. I Nr. 113/2015"} -->
+<!-- {"label":"§ 42","id":"NOR40272321","since":"2026-01-01","amended_by":"BGBl. I Nr. 77/2025"} -->
 
 **Auskünfte zwischen Versicherungsträgern und Dienstgebern**
 § 42. (1) Auf Anfrage des Versicherungsträgers haben
@@ -1216,7 +1216,7 @@ Der Dienstgeber hat dafür zu sorgen, dass bei seiner Abwesenheit von der Betrie
 (2) Die Österreichische Gesundheitskasse hat der Landwirtschaftskammer Österreich auf ihre Anfrage zur Erfüllung der gesetzlichen Beobachtungspflicht der Arbeitgeberzusammenschlüsse nach § 415 des Landarbeitsgesetzes 2021, BGBl. I Nr. 78/2021, schriftlich längstens binnen 14 Tagen Auskunft zu geben über die Anzahl der Dienstnehmer/innen von Arbeitgeberzusammenschlüssen und die Summe der Beitragsgrundlagen aufgeschlüsselt nach Bundesländern.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40262580","since":"2022-09-01","amended_by":"BGBl. I Nr. 64/2024"} -->
+<!-- {"label":"§ 44","id":"NOR40272322","since":"2026-01-01","amended_by":"BGBl. I Nr. 77/2025"} -->
 
 **ABSCHNITT V.**
 **Mittel der Sozialversicherung.**
@@ -1474,7 +1474,7 @@ der allgemeinen Beitragsgrundlage.
 (2) Alle für die Beiträge zur Pflichtversicherung in der Pensionsversicherung geltenden Rechtsvorschriften sind, soweit nichts anderes bestimmt wird, auf den Zusatzbeitrag nach Abs. 1 anzuwenden.
 
 ## § 51d
-<!-- {"label":"§ 51d","id":"NOR40211041","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 51d","id":"NOR40275016","since":"2026-01-01","amended_by":"BGBl. I Nr. 105/2025"} -->
 
 **Zusatzbeitrag für Angehörige**
 § 51d. (1) Für Angehörige (§ 123) ist ein Zusatzbeitrag im Ausmaß von 3,4% der für den Versicherten (die Versicherte) heranzuziehenden Beitragsgrundlage (Pension) zu leisten. Der Zusatzbetrag entfällt zur Gänze auf den (die) Versicherte(n).
@@ -1706,7 +1706,7 @@ eingezahlt, so sind von diesen rückständigen Beiträgen, wenn nicht gemäß §
 (4) Als Nebengebühren kann der Versicherungsträger in den Rückstandsausweis einen pauschalierten Kostenersatz für die durch die Einleitung und Durchführung der zwangsweisen Eintreibung bedingten Verwaltungsauslagen mit Ausnahme der im Verwaltungsweg oder im gerichtlichen Weg zuzusprechenden Kosten aufnehmen; der Anspruch auf die im Verwaltungsweg oder im gerichtlichen Weg zuzusprechenden Kosten wird hiedurch nicht berührt. Der pauschalierte Kostenersatz beträgt ein Halbes vom Hundert des einzutreibenden Betrages, mindestens jedoch 1,45 €. Der Ersatz kann für dieselbe Schuldigkeit nur einmal vorgeschrieben werden. Allfällige Anwaltskosten des Verfahrens zur Eintreibung der Beiträge dürfen nur insoweit beansprucht werden, als sie im Verfahren über Rechtsmittel auflaufen. Die vorgeschriebenen und eingehobenen Verwaltungskostenersätze verbleiben dem Versicherungsträger, der das Verfahren durchgeführt hat.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40119798","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 65","id":"NOR40275035","since":"2026-01-01","amended_by":"BGBl. I Nr. 107/2025"} -->
 
 **Behandlung der Beiträge im Insolvenzverfahren sowie bei der Zwangsverwaltung und Zwangsverpachtung im Exekutions- und Sicherungsverfahren.**
 § 65. (1) Für die Behandlung der Beiträge im Insolvenzverfahren sind die Vorschriften der Insolvenzordnung maßgebend.
@@ -1743,7 +1743,7 @@ eingezahlt, so sind von diesen rückständigen Beiträgen, wenn nicht gemäß §
 (10) Die zur Vertretung juristischer Personen oder Personenhandelsgesellschaften (offene Gesellschaft, Kommanditgesellschaft) berufenen Personen und die gesetzlichen Vertreter natürlicher Personen haften im Rahmen ihrer Vertretungsmacht neben den durch sie vertretenen Beitragsschuldnern für die von diesen zu entrichtenden Beiträge insoweit, als die Beiträge infolge schuldhafter Verletzung der den Vertretern auferlegten Pflichten nicht eingebracht werden können. Vermögensverwalter haften, soweit ihre Verwaltung reicht, entsprechend.
 
 ## § 67a
-<!-- {"label":"§ 67a","id":"NOR40218979","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 67a","id":"NOR40275036","since":"2026-01-01","amended_by":"BGBl. I Nr. 107/2025"} -->
 
 **Haftung bei Beauftragung zur Erbringung von Bauleistungen**
 § 67a. (1) Wird die Erbringung von Bauleistungen nach § 19 Abs. 1a des Umsatzsteuergesetzes 1994 von einem Unternehmen (Auftrag gebendes Unternehmen) an ein anderes Unternehmen (beauftragtes Unternehmen) ganz oder teilweise weitergegeben, so haftet das Auftrag gebende Unternehmen für alle Beiträge und Umlagen (§ 58 Abs. 6), die das beauftragte Unternehmen an österreichische Krankenversicherungsträger abzuführen hat oder für die es nach dieser Bestimmung haftet, bis zum Höchstausmaß von 20 % des geleisteten Werklohnes, wenn kein Befreiungsgrund nach Abs. 3 vorliegt.
@@ -2402,7 +2402,7 @@ zu entsenden. Bei der Entsendung ist das Verhältnis der Finanzierungsverantwort
 § 89a. Für die Dauer des Präsenz- oder Ausbildungsdienstes nach dem Wehrgesetz 2001 ruht der Anspruch des/der Versicherten auf Leistungen der Krankenversicherung für die eigene Person; ausgenommen davon sind die im § 8 Abs. 1 Z 1 lit. e genannten Personen.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40023527","since":"2000-10-01","amended_by":"BGBl. I Nr. 99/2001"} -->
+<!-- {"label":"§ 90","id":"NOR40275017","since":"2026-01-01","amended_by":"BGBl. I Nr. 105/2025"} -->
 
 **Zusammentreffen eines Pensionsanspruches aus eigener Pensionsversicherung mit einem Anspruch auf Krankengeld**
 § 90. Trifft ein Pensionsanspruch aus eigener Pensionsversicherung, ausgenommen ein Anspruch auf Teilpension oder auf Alterspension (Knappschaftsalterspension), mit einem Anspruch auf Krankengeld zusammen, so ruht der Pensionsanspruch für die weitere Dauer des Krankengeldanspruches mit dem Betrag des Krankengeldes. Das Ruhen des Pensionsanspruches tritt auch dann ein, wenn während der Dauer der Verwirkung (§ 88 Abs. 1) oder Versagung (§ 142) des Krankengeldanspruches die Pension anfällt oder wieder auflebt.
@@ -2431,7 +2431,7 @@ zu entsenden. Bei der Entsendung ist das Verhältnis der Finanzierungsverantwort
 (2) Bei der Anwendung des § 254 Abs. 6 bis 8 ist ein im Anschluss an einen Entgeltbezug bestehender Anspruch auf Krankengeld dem Erwerbseinkommen im Ausmaß des vorher bezogenen Entgeltes gleichgestellt; weiters zählen bei der Anwendung dieser Bestimmungen Beträge, die für einen größeren Zeitraum als den Kalendermonat gebühren (zB Weihnachts- und Urlaubsgeld, Sonderzahlungen, Belohnungen), nicht zum Erwerbseinkommen.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR40018066","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 92","id":"NOR40275018","since":"2026-01-01","amended_by":"BGBl. I Nr. 105/2025"} -->
 
 **Jahresausgleich bei Anspruch auf Teilpension**
 § 92. (1) Besteht in einem Kalenderjahr Anspruch auf Teilpension, so ist deren Höhe unter Berücksichtigung des während des gesamten Kalenderjahres erzielten Erwerbseinkommens – nach den in Betracht kommenden Bestimmungen über die Teilpension – von Amts wegen neu zu ermitteln, wenn der (die) Pensionsberechtigte in Kalendermonaten, in denen Anspruch auf Teilpension bestand, ein unterschiedlich hohes Erwerbseinkommen erzielte. Als monatlich erzieltes Erwerbseinkommen gilt dabei das durchschnittliche Erwerbseinkommen aus jenen Kalendermonaten, in denen Teilpensionsanspruch bestand.
@@ -2495,7 +2495,7 @@ zu entsenden. Bei der Entsendung ist das Verhältnis der Finanzierungsverantwort
 (4) Die Entziehung einer Leistung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit ist nach der Erreichung des Anfallsalters für die Alterspension bzw. Knappschaftsalterspension (§§ 253 bzw. 276) nicht mehr zulässig.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40261467","since":"2024-07-01","amended_by":"BGBl. I Nr. 46/2024"} -->
+<!-- {"label":"§ 100","id":"NOR40270807","since":"2026-01-01","amended_by":"BGBl. I Nr. 47/2025"} -->
 
 **Erlöschen von Leistungsansprüchen.**
 § 100. (1) Der Anspruch auf eine laufende Leistung erlischt ohne weiteres Verfahren
@@ -2549,7 +2549,7 @@ zu entsenden. Bei der Entsendung ist das Verhältnis der Finanzierungsverantwort
 (7) Die Träger der Pensionsversicherung können sich verpflichten, Geldleistungen der Länder (zB Heizkostenzuschüsse) gegen entsprechende Abgeltung der vollen Kosten zusammen mit den Pensionen auszuzahlen.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40216118","since":"2020-01-01","amended_by":"BGBl. I Nr. 84/2019"} -->
+<!-- {"label":"§ 105","id":"NOR40270808","since":"2026-01-01","amended_by":"BGBl. I Nr. 47/2025"} -->
 
 **Pensions(Renten)sonderzahlungen**
 § 105. (1) Zu Pensionen aus der Pensionsversicherung, die in den Monaten April bzw. Oktober bezogen werden, und zu Renten aus der Unfallversicherung, die in den Monaten April bzw. September bezogen werden, gebührt je eine Sonderzahlung.
@@ -2687,7 +2687,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 1,073)
 (6) Bei der Anwendung des Abs. 5 und der §§ 207 Abs. 1, 210 Abs. 2, 213 Abs. 2 und 220 sowie in Fällen des § 183, die mit einer Änderung der Bemessungsgrundlage gemäß § 181 Abs. 2 in Verbindung stehen, tritt an die Stelle der Bemessungsgrundlage der mit dem Anpassungsfaktor vervielfachte Betrag der Bemessungsgrundlage. Diese Vervielfachung ist ab 1. Jänner eines jeden Jahres in der Weise vorzunehmen, daß der Vervielfachung der für das vorangegangene Jahr ermittelte Betrag zugrunde zu legen ist.
 
 ## § 108h
-<!-- {"label":"§ 108h","id":"NOR40269756","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 108h","id":"NOR40270809","since":"2026-01-01","amended_by":"BGBl. I Nr. 47/2025"} -->
 
 **Anpassung der Pensionen aus der Pensionsversicherung**
 § 108h. (1) Mit Wirksamkeit ab 1. Jänner eines jeden Jahres sind
@@ -2962,7 +2962,7 @@ gemäß BGBl. II Nr. 417/2024 für 2025: 660,52 €
 gemäß BGBl. II Nr. 263/2025 für 2026: 708,74 €)
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR40211064","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 123","id":"NOR40275019","since":"2026-01-01","amended_by":"BGBl. I Nr. 105/2025"} -->
 
 **Anspruchsberechtigung für Angehörige.**
 § 123. (1) Anspruch auf die Leistungen der Krankenversicherung besteht für Angehörige,
@@ -3176,13 +3176,15 @@ durch einen Klinischen Psychologen oder eine Klinische Psychologin nach § 25 Ab
 (6) In den Fällen der Inanspruchnahme einer Leistung eines Psychotherapeuten (Abs. 1 Z 3) hat der (die) Versicherte an den Vertragspartner für Rechnung des Versicherungsträgers einen Behandlungsbeitrag in der Höhe von 20% des jeweiligen Vertragshonorares zu zahlen, wenn Gesamtverträge nach § 349 Abs. 2 bestehen.
 
 ## § 136
-<!-- {"label":"§ 136","id":"NOR40264345","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
+<!-- {"label":"§ 136","id":"NOR40269464","since":"2026-01-01","amended_by":"BGBl. I Nr. 20/2025"} -->
 
 **Heilmittel.**
 § 136. (1) Die Heilmittel umfassen
 - a) die notwendigen Arzneien und
 - b) die sonstigen Mittel, die zur Beseitigung oder Linderung der Krankheit oder zur Sicherung des Heilerfolges dienen.
-(2) Die Kosten der Heilmittel werden vom Träger der Krankenversicherung durch Abrechnung mit den Apotheken übernommen. Die Apotheken übermitteln zum Zweck der Versorgungsforschung auch die der Abrechnung entsprechenden Daten, wenn keine Abrechnung des Heilmittels mit dem Träger der Krankenversicherung erfolgt, da die Rezeptgebühr nach Abs. 3 höher ist als der sonst der Krankenversicherung (inklusive Umsatzsteuer) verrechnete Preis.
+(2) Die Kosten der Heilmittel werden vom Träger der Krankenversicherung durch Abrechnung mit den Apotheken und Hausapotheken führenden Ärztinnen und Ärzten übernommen. Erfolgt keine Abgabe auf Rechnung eines Trägers der Krankenversicherung, weil der Kassenverkaufspreis inklusive Umsatzsteuer niedriger ist als die Rezeptgebühr, übermitteln die Apotheken und Hausapotheken führenden Ärztinnen und Ärzte an den Dachverband mittels elektronischer Datenfernübertragung
+- 1. für die Ermittlung der in den Richtlinien nach § 30a Abs. 1 Z 15 vorgesehenen Obergrenze täglich die fortlaufende Nummer zur Identifikation des Rezepts, den Kassenverkaufspreis inklusive Umsatzsteuer des abgegeben Produkts, das Datum der Abgabe, den zuständigen Träger der Krankenversicherung, die Sozialversicherungsnummer und im Falle einer/eines anspruchsberechtigten Angehörigen die Sozialversicherungsnummer der versicherten Person,
+- 2. zum Zweck der Versorgungsforschung monatlich die fortlaufende Nummer zur Identifikation des Rezepts, die Vertragspartnernummer der verordnenden und der abgebenden Stelle, die Pharmazentralnummer und den Kassenverkaufspreis inklusive Umsatzsteuer des abgegebenen Produkts, die Anzahl der abgegebenen Packungen mit derselben Pharmazentralnummer, das Datum der Abgabe, den zuständigen Träger der Krankenversicherung, die Sozialversicherungsnummer und im Falle einer/eines anspruchsberechtigten Angehörigen die Sozialversicherungsnummer der versicherten Person.
 (3) Für jedes auf einem Rezept verordnete und auf Rechnung des Versicherungsträgers bezogene Heilmittel ist, soweit im Folgenden nichts anderes bestimmt wird, eine Rezeptgebühr in der Höhe von 4,35 € (Anm. 1) zu zahlen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag. Der vervielfachte Betrag ist auf fünf Cent zu runden. Die Rezeptgebühr ist bei Abgabe des Heilmittels an die abgebende Stelle auf Rechnung des Versicherungsträgers zu zahlen. Die Zahlung ist von dieser Stelle auf dem Rezept zu vermerken.
 (4) Bei anzeigepflichtigen übertragbaren Krankheiten darf eine Rezeptgebühr nicht eingehoben werden.
 (5) Der Versicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten nach Maßgabe der vom Dachverband hiezu erlassenen Richtlinien von der Einhebung der Rezeptgebühr abzusehen.
@@ -3344,7 +3346,7 @@ in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verha
 (4) Die Pensionsversicherungsträger haben an die Krankenversicherungsträger und die Krankenfürsorgeeinrichtungen einen pauschalen Krankenversicherungsbeitrag in der Höhe von 7,65 % der Aufwendungen für das Rehabilitationsgeld zu entrichten.
 
 ## § 143d
-<!-- {"label":"§ 143d","id":"NOR40206229","since":"2018-07-01","amended_by":"BGBl. I Nr. 54/2018"} -->
+<!-- {"label":"§ 143d","id":"NOR40270810","since":"2026-01-01","amended_by":"BGBl. I Nr. 47/2025"} -->
 
 **3b. Unterabschnitt**
 **Wiedereingliederungsgeld**
@@ -5035,7 +5037,7 @@ Dabei sind Versicherungsmonate nach § 8 Abs. 1 Z 2 lit. a, d und e als Pflichtv
 (3) Werden die Maßnahmen nach Abs. 1 durch Unterbringung in Krankenanstalten, die vorwiegend der Rehabilitation dienen, erbracht, so ist § 302 Abs. 4 anzuwenden.
 
 ## § 254
-<!-- {"label":"§ 254","id":"NOR40190815","since":"2017-01-01","amended_by":"BGBl. I Nr. 29/2017"} -->
+<!-- {"label":"§ 254","id":"NOR40275020","since":"2026-01-01","amended_by":"BGBl. I Nr. 105/2025"} -->
 
 **Invaliditätsrente.**
 § 254. (1) Anspruch auf Invaliditätspension hat der (die) Versicherte, wenn
@@ -5193,7 +5195,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 (7) Besteht bei Eintritt eines Versicherungsfalles der geminderten Arbeitsfähigkeit oder des Alters ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus eigener Pensionsversicherung, so gilt die Verminderung nach Abs. 4 für diese Pension auch für die hinzutretende Leistung.
 
 ## § 261c
-<!-- {"label":"§ 261c","id":"NOR40259024","since":"2024-01-01","amended_by":"BGBl. I Nr. 189/2023"} -->
+<!-- {"label":"§ 261c","id":"NOR40275021","since":"2026-01-01","amended_by":"BGBl. I Nr. 105/2025"} -->
 
 **Erhöhung der Alterspension bei Aufschub der Geltendmachung des Anspruches**
 § 261c. (1) Anspruch auf erhöhte Alterspension haben Versicherte, die die Alterspension nach § 253 Abs. 1 nicht schon mit der Erreichung des Regelpensionsalters, sondern erst zu einem späteren Zeitpunkt in Anspruch nehmen, wenn vor diesem Zeitpunkt nicht schon ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung – ausgenommen Pensionen aus dem Versicherungsfall des Todes – besteht oder bestand. Für je zwölf Monate der späteren Inanspruchnahme der Alterspension gebührt frühestens ab dem Zeitpunkt der Erfüllung der Wartezeit (§ 236) eine Erhöhung um 5,1% der nach § 261 errechneten Leistung. Bleibt ein Rest von weniger als zwölf Monaten, so beträgt das Ausmaß der Erhöhung für jeden Restmonat ein Zwölftel von 5,1%. Die so erhöhte Leistung, mit Ausnahme eines besonderen Steigerungsbetrages, darf höchstens 94,28% der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 238 Abs. 1, 239 Abs. 1, 241) betragen.
@@ -5218,7 +5220,7 @@ Anm. 1: gemäß BGBl. II Nr. 417/2024 für 2025: 1,14 €
 gemäß BGBl. II Nr. 263/2025 für 2026: 1,22 €)
 
 ## § 264
-<!-- {"label":"§ 264","id":"NOR40188794","since":"2017-01-01","amended_by":"BGBl. I Nr. 139/2013"} -->
+<!-- {"label":"§ 264","id":"NOR40270818","since":"2026-01-01","amended_by":"BGBl. I Nr. 47/2025"} -->
 
 **Witwen(Witwer)pension, Ausmaß**
 § 264. (1) Das Ausmaß der Witwen(Witwer)pension ergibt sich aus einem Hundertsatz der Pension des (der) Versicherten. Als Pension gilt, wenn der (die) Versicherte im Zeitpunkt des Todes
@@ -7441,7 +7443,7 @@ nur dann fassen, wenn ein Bedarf für das jeweilige Bauvorhaben besteht. Die Bed
 (5) Die Landesstellenausschüsse sind bei ihrer Geschäftsführung an die Weisungen des Verwaltungsrates gebunden; der Verwaltungsrat kann Beschlüsse der Landesstellenausschüsse aufheben oder ändern.
 
 ## § 435
-<!-- {"label":"§ 435","id":"NOR40265290","since":"2024-11-01","amended_by":"BGBl. I Nr. 145/2024"} -->
+<!-- {"label":"§ 435","id":"NOR40275022","since":"2026-01-01","amended_by":"BGBl. I Nr. 105/2025"} -->
 
 **Sitzungen**
 § 435. (1) Die Sitzungen der Verwaltungskörper sind nichtöffentlich und grundsätzlich in physischer Anwesenheit der Sitzungsteilnehmer/innen abzuhalten. Der/Die leitende Angestellte und seine/ihre Stellvertreter/innen sind berechtigt, an den Sitzungen der Verwaltungskörper mit beratender Stimme teilzunehmen. Der Obmann/Die Obfrau kann die Teilnahme von Bediensteten des Versicherungsträgers verfügen.
@@ -8304,7 +8306,7 @@ die vom ehemaligen Dienstgeber bis zum Ablauf des 31. Oktober 2013 ausgewählt w
 (2) Renten und Pensionen, auf die der Anspruch nach Abs. 1 wieder auflebt, sind, soweit sie nicht nach den bezogenen Vorschriften Angehörigen des Berechtigten überwiesen worden sind, ab dem Zeitpunkt, in dem sie aberkannt oder zum Ruhen gebracht worden sind, frühestens jedoch ab dem 4. März 1933, nachzuzahlen. Zu den Rentennachzahlungen für die Zeit vor dem 10. April 1945 kann der Versicherungsträger, wenn der Rentenberechtigte bedürftig ist, aus den Mitteln des Unterstützungsfonds (§ 84) einen Zuschlag bis zu 500 v. H. der nachzuzahlenden Rente gewähren.
 
 ## § 502
-<!-- {"label":"§ 502","id":"NOR40188800","since":"2017-01-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 502","id":"NOR40275010","since":"2026-01-01","amended_by":"BGBl. I Nr. 103/2025"} -->
 
 **Begünstigte Erwerbung von Anwartschaften und Ansprüchen.**
 § 502. (1) Zeiten einer aus den Gründen des § 500 veranlaßten Untersuchungshaft, Verbüßung einer Freiheitsstrafe, Anhaltung oder Arbeitslosigkeit, ferner Zeiten der Ausbürgerung (§ 501 Abs. 1) gelten für Personen, die vorher in der Zeit seit dem 1. Juli 1927 Beitragszeiten gemäß § 226, Ersatzzeiten gemäß §§ 228 oder 229 oder Zeiten nach dem Auslandsrenten-Übernahmegesetz, BGBl. Nr. 290/1961, erworben haben, als Pflichtbeitragszeiten mit der höchstzulässigen Beitragsgrundlage, und zwar in der Pensions(renten)versicherung, in der der Versicherte vor der Haft, Strafe, Anhaltung, Arbeitslosigkeit oder Ausbürgerung zuletzt Beitrags- oder Ersatzzeiten nachweist; lassen sich auf Grund dieser Bestimmung die Pflichtbeitragszeiten keinem Zweig der Pensionsversicherung zuordnen, gelten sie als Beitragszeiten der Pensionsversicherung der Angestellten. Als Zeiten der Arbeitslosigkeit gelten auch Zeiten einer nachweisbaren Arbeitslosigkeit im Ausland bis zum ersten Antritt einer Beschäftigung im Ausland, soweit sie nicht das Ausmaß von zwei Jahren übersteigen. Solche als Pflichtbeitragszeiten geltende Zeiten sind beitragsfrei zu berücksichtigen. Amtlich bestätigte Zeiten des Militärdienstes in der bewaffneten Macht einer der alliierten Armeen in der Zeit vom 26. August 1939 bis 31. Dezember 1948 sind in sozialversicherungsrechtlicher Hinsicht geleistetem Wehrdienst gleichzustellen. § 228 Abs. 1 Z. 1 ist mit der Maßgabe anzuwenden, daß für begünstigte Personen (§ 500) das Erfordernis der österreichischen Staatsbürgerschaft entfällt. Zeiten der Auswanderung gemäß Abs. 4 bis 31. März 1959 gelten ab Vollendung des 15. Lebensjahres der in Betracht kommenden Person als Ersatzzeiten, wenn ihnen eine Beitrags- oder Ersatzzeit vorangeht oder nachfolgt, und zwar in dem Zweig der Pensionsversicherung, in dem die letzte vorangegangene Beitrags- oder Ersatzzeit vorliegt, bzw. beim Fehlen einer solchen in dem Zweig der Pensionsversicherung, in dem die erste nachfolgende Beitrags- oder Ersatzzeit vorliegt.
@@ -12560,7 +12562,7 @@ bei sonstigem Anspruchsverlust vorzulegen. In begründeten Fällen, insbesondere
 (2) § 31d Abs. 3 Z 3 in der Fassung BGBl. I Nr. 71/2025 tritt am auf die Kundmachung folgendem Tag in Kraft.
 
 ## § 814
-<!-- {"label":"§ 814","id":"NOR40272324","since":"2025-11-04","amended_by":"BGBl. I Nr. 72/2025"} -->
+<!-- {"label":"§ 814","id":"NOR40275023","since":"2026-01-01","amended_by":"BGBl. I Nr. 105/2025"} -->
 
 **Pensionsanpassung 2026**
 § 814. (1) Abweichend von § 108h Abs. 1 erster Satz sowie Abs. 2 und 2a ist die Pensionserhöhung für das bzw. im Kalenderjahr 2026 nicht mit dem Anpassungsfaktor, sondern wie folgt vorzunehmen: Das Gesamtpensionseinkommen (Abs. 2) ist zu erhöhen
