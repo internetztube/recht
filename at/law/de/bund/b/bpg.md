@@ -39,7 +39,7 @@ Alterspensionen sind lebenslang, Hinterbliebenenpensionen entsprechend der im Pe
 - 3. Prämien für eine zugunsten des Arbeitnehmers und seiner Hinterbliebenen abgeschlossenen Lebensversicherung zu zahlen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40154006","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40270654","since":"2026-01-01","amended_by":"BGBl. I Nr. 47/2025"} -->
 
 **ABSCHNITT 2**
 **Pensionskasse**
@@ -63,7 +63,7 @@ werden die Regelungen des Kollektivvertrages über eine Pensionskassenzusage Inh
 - 1. in den in § 6 genannten Fällen oder
 - 2. in den Fällen, in denen der Arbeitnehmer zusätzlich zu einer leistungsorientierten Zusage des Arbeitgebers eigene Beiträge (beitragsorientiert) leistet und die Beiträge des Arbeitgebers sich zulässigerweise vermindern, ohne dass die Zusage verändert wird, oder
 - 3. der Arbeitnehmer eigene Beiträge bis zu der in § 108a des Einkommensteuergesetzes, BGBl. Nr. 400/1988, genannten Höhe leistet, wobei der Erstattungsbetrag nach § 108a EStG, der dem Konto für Arbeitnehmerbeiträge gutgeschrieben werden kann, auf diesen Betrag nicht anzurechnen ist.
-Für die Dauer einer Karenz im Sinne des Mutterschutzgesetzes 1979 (MSchG), BGBl. Nr. 221, oder des Väter-Karenzgesetzes (VKG), BGBl. Nr. 651/1989, einer Bildungskarenz nach § 11 des Arbeitsvertragsrechts-Anpassungsgesetzes (AVRAG), BGBl. Nr. 459/1993, sowie einer Freistellung gegen Entfall des Entgelts nach den §§ 12, 14a oder 14b, 14c AVRAG kann der/die Arbeitnehmer/in seine/ihre Beiträge in der bisherigen Höhe weiterzahlen oder auch die Beiträge des/der Arbeitgebers/in übernehmen. Werden infolge einer Herabsetzung der Normalarbeitszeit gemäß den §§ 11a, 13, 14, 14a oder 14b, 14d AVRAG oder einer Teilzeitbeschäftigung im Sinne des MSchG oder VKG die Beiträge des/der Arbeitgebers/in vermindert, kann der/die Arbeitnehmer/in seine/ihre Beiträge in der bisherigen Höhe weiterzahlen oder für die Dauer der Arbeitszeitreduktion auch die entfallenden Beiträge des/der Arbeitgebers/in übernehmen.
+Für die Dauer einer Karenz im Sinne des Mutterschutzgesetzes 1979 (MSchG), BGBl. Nr. 221, oder des Väter-Karenzgesetzes (VKG), BGBl. Nr. 651/1989, einer Bildungskarenz nach § 11 des Arbeitsvertragsrechts-Anpassungsgesetzes (AVRAG), BGBl. Nr. 459/1993, sowie einer Freistellung gegen Entfall des Entgelts nach den §§ 12, 14a oder 14b, 14c AVRAG kann der/die Arbeitnehmer/in seine/ihre Beiträge in der bisherigen Höhe weiterzahlen oder auch die Beiträge des/der Arbeitgebers/in übernehmen. Werden infolge einer Herabsetzung der Normalarbeitszeit gemäß den §§ 11a, 13, 14, 14a oder 14b, 14d AVRAG oder einer Teilzeitbeschäftigung im Sinne des MSchG oder VKG die Beiträge des/der Arbeitgebers/in vermindert, kann der/die Arbeitnehmer/in seine/ihre Beiträge in der bisherigen Höhe weiterzahlen oder für die Dauer der Arbeitszeitreduktion auch die entfallenden Beiträge des/der Arbeitgebers/in übernehmen. Bei Inanspruchnahme einer Teilpension nach § 4a des Allgemeinen Pensionsgesetzes, BGBl. I Nr. 142/2004, finden die beiden vorgenannten Sätze sinngemäß Anwendung.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12088313","since":"1997-01-01","amended_by":"BGBl. Nr. 754/1996"} -->
