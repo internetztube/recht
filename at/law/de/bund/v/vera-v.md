@@ -13,23 +13,25 @@ language_status: "official"
 # Vermögens-, Erfolgs- und Risikoausweis-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40188517","since":"2017-03-31","amended_by":"BGBl. II Nr. 372/2016"} -->
+<!-- {"label":"§ 1","id":"NOR40272432","since":"2026-01-01","amended_by":"BGBl. II Nr. 235/2025"} -->
 
 **Vermögensausweis**
 § 1. (1) Kreditinstitute haben den Vermögensausweis gemäß § 74 Abs. 1 BWG entsprechend folgender Anlagen zu gliedern:
 - 1. Anlage A1a;
 (Anm.: Z 2 gemäß § 17 Abs. 14 außer Kraft getreten)
 - 3. Anlage A1c;
-- 4. Anlage A1d, sofern es sich um ein Kreditinstitut gemäß Art. 4 Abs. 1 Nr. 1 der Verordnung (EU) Nr. 575/2013 handelt.
+- 4. Anlage A1d, sofern es sich um ein Kreditinstitut gemäß Art. 4 Abs. 1 Nr. 1 der Verordnung (EU) Nr. 575/2013 handelt;
+- 5. Anlage A1e.
 (2) Kreditinstitute, die über Zweigstellen in Mitgliedstaaten (§ 10 Abs. 1 BWG) oder über Zweigstellen in Drittländern tätig werden, haben die Meldung gemäß der Anlage A1c zusätzlich bezogen auf jeden Mitgliedstaat und jedes Drittland, in dem das Kreditinstitut über eine Zweigstelle tätig wird und diesbezüglich einer österreichischen Sicherungseinrichtung unterliegt, zu erstatten.
 (3) Kreditinstitute aus Mitgliedstaaten, die in Österreich gemäß § 9 Abs. 1 BWG über eine Zweigstelle tätig werden, haben den Vermögensausweis gemäß § 74 Abs. 1 BWG entsprechend der Anlage A1a zu gliedern.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40198565","since":"2017-12-31","amended_by":"BGBl. II Nr. 277/2017"} -->
+<!-- {"label":"§ 2","id":"NOR40272433","since":"2026-01-01","amended_by":"BGBl. II Nr. 235/2025"} -->
 
 § 2. (1) Der Vermögensausweis gemäß der Anlage A1a ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum zwanzigsten Bankarbeitstag des Folgemonats zu übermitteln.
 (2) Der Vermögensausweis gemäß der Anlage A1c ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum sechzehnten Bankarbeitstag des Folgemonats zu übermitteln.
 (3) Der Vermögensausweis gemäß der Anlage A1d ist unverzüglich nach Ablauf eines jeden Kalenderhalbjahres, spätestens aber bis zum zwanzigsten Bankarbeitstag des Folgemonats zu übermitteln.
+(4) Der Vermögensausweis gemäß der Anlage A1e ist mit Stand an den Meldestichtagen gemäß Art. 2 Abs. 1 Buchstabe b der Durchführungsverordnung (EU) 2021/451 unverzüglich, spätestens aber bis zu den in Art. 3 Abs. 1 Buchstabe b der Durchführungsverordnung (EU) 2021/451 festgelegten Einreichungsterminen zu übermitteln.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40085467","since":"2007-01-01"} -->
@@ -179,10 +181,10 @@ ist der in Abs. 2 Z 14 genannte Betrag (50 000 Euro). Bei neu vereinbarten Finan
 (3) Die Meldung gemäß Abs. 1 Z 1 und 2 ist unverzüglich nach Ablauf eines jeden Geschäftsjahres, spätestens aber bis zum 15. des drittfolgenden Monats zu übermitteln. Die Meldung gemäß Abs. 1 Z 3 ist unverzüglich nach Ablauf eines jeden Geschäftsjahres, spätestens aber bis zum 11. des zweitfolgenden Monats zu übermitteln. Die Meldung gemäß Abs. 2 ist unverzüglich nach Ablauf eines jeden Kalenderhalbjahres, spätestens aber bis zum 11. des zweitfolgenden Kalendermonats zu übermitteln.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40238247","since":"2021-10-15","amended_by":"BGBl. II Nr. 432/2021"} -->
+<!-- {"label":"§ 7","id":"NOR40272434","since":"2026-01-01","amended_by":"BGBl. II Nr. 235/2025"} -->
 
 **Konsolidierter Vermögens-, Erfolgs- und Risikoausweis**
-§ 7. (1) Verantwortliche Unternehmen gemäß § 30 Abs. 6 BWG haben den Vermögens- und Erfolgsausweis gemäß § 74 Abs. 1 BWG für die im Konzernabschluss nach § 59 BWG dargestellte Kreditinstitutsgruppe entsprechend der Anlage B1 zu gliedern.
+§ 7. (1) Verantwortliche Unternehmen gemäß § 30 Abs. 6 BWG haben den Vermögens- und Erfolgsausweis gemäß § 74 Abs. 1 BWG für die im Konzernabschluss nach § 59 BWG dargestellte Kreditinstitutsgruppe entsprechend den Anlagen A1e und B1 zu gliedern.
 (2) Die Daten des Vermögensausweises sind auf Basis des entsprechenden Meldestichtages, jene des Erfolgsausweises sind unterjährig auf kumulierter Basis zu melden.
 
 ## § 8
@@ -289,25 +291,25 @@ Die Meldungen gemäß dieser Ziffer sind mit Stand an den Meldestichtagen gemä�
 § 16. Die Meldungen sind in standardisierter Form mittels elektronischer Übermittlung an die Oesterreichische Nationalbank zu erstatten. Die Übermittlung muss bestimmten, von der FMA nach Anhörung der Oesterreichischen Nationalbank bekannt gegebenen Mindestanforderungen entsprechen.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR40269288","since":"2025-07-01","amended_by":"BGBl. II Nr. 83/2025"} -->
+<!-- {"label":"§ 16a","id":"NOR40272435","since":"2026-01-01","amended_by":"BGBl. II Nr. 235/2025"} -->
 
 **Verweise**
 § 16a. Für Verweise auf Rechtsakte in dieser Verordnung gilt Folgendes:
-- 1. soweit auf Bestimmungen des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2025 anzuwenden;
-- 2. soweit auf Bestimmungen der Verordnung (EU) Nr. 575/2013 verwiesen wird, bezieht sich dies auf die Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, in der Fassung der Verordnung (EU) 2024/2987, ABl. Nr. L 2024/2987 vom 04.12.2024;
+- 1. soweit auf Bestimmungen des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2025 anzuwenden;
+- 2. soweit auf Bestimmungen der Verordnung (EU) Nr. 575/2013 verwiesen wird, bezieht sich dies auf die Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, in der Fassung der Verordnung (EU) 2025/1215, ABl. Nr. L 2025/1215 vom 25.06.2025;
 - 3. soweit auf Bestimmungen der Durchführungsverordnung (EU) 2021/451 verwiesen wird, bezieht sich dies auf die Durchführungsverordnung (EU) 2021/451 zur Festlegung technischer Durchführungsstandards für die Anwendung der Verordnung (EU) Nr. 575/2013 auf die aufsichtlichen Meldungen der Institute und zur Aufhebung der Durchführungsverordnung (EU) Nr. 680/2014, ABl. Nr. L 97 vom 19.03.2021 S. 1, in der Fassung der Durchführungsverordnung (EU) 2024/855, ABl. Nr. L 2024/855 vom 24.04.2024;
 - 4. soweit auf Bestimmungen der Verordnung (EU) Nr. 1024/2013 verwiesen wird, bezieht sich dies auf die Verordnung (EU) Nr. 1024/2013 zur Übertragung besonderer Aufgaben im Zusammenhang mit der Aufsicht über Kreditinstitute auf die Europäische Zentralbank, ABl. Nr. L 287 vom 29.10.2013 S. 63, in der Fassung der Berichtigung ABl. Nr. L 218 vom 19.08.2015 S. 82;
 - 5. soweit auf Bestimmungen der Verordnung (EG) Nr. 1606/2002 verwiesen wird, bezieht sich dies auf die Verordnung (EG) Nr. 1606/2002 betreffend die Anwendung internationaler Rechnungslegungsstandards, ABl. Nr. L 243 vom 11.09.2002 S. 1, in der Fassung der Verordnung (EG) Nr. 297/2008, ABl. Nr. L 97 vom 09.04.2008 S. 62;
 - 6. soweit auf Bestimmungen der Verordnung (EU) 2015/534 verwiesen wird, bezieht sich dies auf die Verordnung (EU) 2015/534 über die Meldung aufsichtlicher Finanzinformationen (EZB/2015/13), ABl. Nr. L 86 vom 31.03.2015 S. 13, in der Fassung der Verordnung (EU) 2023/1678, ABl. Nr. L 216 vom 01.09.2023 S. 93;
-- 7. soweit auf Bestimmungen des Wertpapieraufsichtsgesetzes 2018 – WAG 2018, BGBl. I Nr. 107/2017, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2024 anzuwenden;
+- 7. soweit auf Bestimmungen des Wertpapieraufsichtsgesetzes 2018 – WAG 2018, BGBl. I Nr. 107/2017, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2025 anzuwenden;
 - 8. soweit auf Bestimmungen des Zahlungsdienstegesetzes 2018 – ZaDiG 2018, BGBl. I Nr. 17/2018, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2024 anzuwenden;
 - 9. soweit auf Bestimmungen des E-Geldgesetzes 2010, BGBl. I Nr. 107/2010, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2025 anzuwenden;
 - 10. soweit auf Bestimmungen des Konsumentenschutzgesetzes – KSchG, BGBl. Nr. 140/1979, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2024 anzuwenden;
 - 11. soweit auf Bestimmungen des Strafgesetzbuches – StGB, BGBl. Nr. 60/1974, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2023 anzuwenden;
 - 12. soweit auf Bestimmungen des Bausparkassengesetzes – BSpG, BGBl. Nr. 532/1993, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 199/2021 anzuwenden;
 - 13. soweit auf Bestimmungen des Allgemeinen Grundbuchsgesetzes 1955 – GBG 1955, BGBl. Nr. 39/1955, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2020 anzuwenden;
-- 14. soweit auf Bestimmungen des Allgemeinen bürgerlichen Gesetzbuchs – ABGB, JGS Nr. 946/1811, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2024 anzuwenden;
-- 15. soweit auf Bestimmungen des Einkommensteuergesetzes 1988 – EStG 1988, BGBl. Nr. 400/1988, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025 anzuwenden.
+- 14. soweit auf Bestimmungen des Allgemeinen bürgerlichen Gesetzbuchs – ABGB, JGS Nr. 946/1811, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2025 anzuwenden;
+- 15. soweit auf Bestimmungen des Einkommensteuergesetzes 1988 – EStG 1988, BGBl. Nr. 400/1988, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2025 anzuwenden.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40272436","since":"2025-10-31","amended_by":"BGBl. II Nr. 235/2025"} -->
@@ -371,6 +373,61 @@ Anm. 1: richtig wäre „§ 14a Abs. 2 vorletzter und letzter Satz“)
 **Meldung gemäß § 1 Abs. 1 Z 4 VERA-V**
 **Informationen gemäß § 29 Abs. 7 Z 3 und 4 Verbraucherzahlungskontogesetz – VZKG**
 (Anm.: Anlage A1d als PDF dokumentiert)
+
+## Anl. 1/1e
+<!-- {"label":"Anl. 1/1e","id":"NOR40272437","since":"2026-01-01","amended_by":"BGBl. II Nr. 235/2025"} -->
+
+**Anlage A1e**
+**zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
+**Stille Reserven und Lasten gemäß § 1 Abs. 1 Z 5 und § 7 Abs. 1 VERA-V**
+**A. UGB-Meldung**
+| Grundgeschäfte | Sicherungsderivate2 |
+| Stille Reserven (+) /Stille Lasten (-) | Buchwert | Beizulegender Zeitwert gemäß § 189a Z 4 UGB1 | Absicherungen von Wertänderungen3 | Absicherung zukünftiger Zahlungsströme und erwarteter Transaktionen4 |
+| Beizulegender Zeitwert abzüglich etwaiger Drohverlust-rückstellungen (+/-) |
+| Aktiva |
+| Schuldtitel öffentlicher Stellen und Wechsel, die zur Refinanzierung bei der Zentralnotenbank zugelassen sind | 5 | xxx |
+| Forderungen an Kreditinstitute | 5 | xxx |
+| Forderungen an Kunden | 5 | xxx |
+| Schuldverschreibungen und andere festverzinsliche Wertpapiere | 5 | xxx |
+| Aktien und andere nicht festverzinsliche Wertpapiere | 5 | xxx |
+| Beteiligungen | 5 | xxx |
+| Anteile an verbundenen Unternehmen | 5 | xxx |
+| Grundstücke und Gebäude | 5 | xxx | xxx |
+| Gruppen-Hedge zur Absicherung von Wertänderungen der Aktivseite | xxx | xxx | xxx | xxx |
+| Absicherung zukünftig erwarteter Zahlungsströme | xxx | xxx | xxx | xxx |
+| Aktiva mit stillen Reserven/Lasten, zugerechnet dem LCR HQLA-Puffer zum Stichtag | xxx | xxx |
+| Aktiva mit stillen Reserven/Lasten, nicht zugerechnet dem LCR HQLA-Puffer, aber handelbar | xxx | xxx |
+| Passiva |
+| Verbindlichkeiten gegenüber Kreditinstituten | 5 | xxx |
+| Verbindlichkeiten gegenüber Kunden | 5 | xxx |
+| Verbriefte Verbindlichkeiten | 5 | xxx |
+| Abfertigungs- und Pensionsrückstellungen | xxx | xxx |
+| Gruppen-Hedge zur Absicherung von Wertänderungen der Passivseite | xxx | xxx | xxx | xxx |
+| Absicherung zukünftig erwarteter Zahlungsströme | xxx | xxx | xxx | xxx |
+| Sonstige Informationen |
+| Macro-Hedge | xxx | xxx | xxx | xxx |
+1 Angabe inklusive allfälliger Zinsabgrenzungen.
+2 Interne Derivate werden bei der Erfüllung der entsprechenden Voraussetzungen für Sicherungsderivate gemäß AFRAC 15 externen Derivaten gleichgestellt. Beispiel: Ein Sicherungsderivat weist einen negativen Marktwert ("clean present value") von 11 GE auf. Davon entfallen 10 GE auf den effektiven und 1 GE auf den ineffektiven Teil der Sicherungsbeziehung. Da für den Erfolg aus dem ineffektiven Teil der Sicherungsbeziehung eine Drohverlustrückstellung zu bilden ist, ist in den beiden Spalten ein Wert von -10 GE (= -11+1) zu berücksichtigen.
+3 Angabe exklusive allfälliger Zinsabgrenzungen. Unterscheidung von Mikro- und Gruppen-Hedges: Handelt es sich bei einer Sicherungsbeziehung um eine Micro-Hedge Beziehung gemäß AFRAC-Stellungnahme 15 sind die entsprechenden Werte in der Zeile des korrespondierenden Grundgeschäfts anzugeben. Handelt es sich bei einer Sicherungsbeziehung um einen Gruppen-Hedge gemäß AFRAC Stellungnahme 15 oder einen Macro-Hedge gemäß FMA-Rundschreiben 06/2012, sind die entsprechenden Werte aus den entsprechenden Sicherungsderivaten in den dafür vorgesehenen Zeilen, „Gruppen-Hedge zur Absicherung von Wertänderungen der Aktivseite“ bzw. „Macro-Hedge“, anzugeben.
+4 Angabe exklusive allfälliger Zinsabgrenzungen. Keine Unterscheidung von Mikro- und Gruppen-Hedges.
+5 Entspricht Anlage A1a der VERA-V Meldung und ist daher nicht nochmals zu übermitteln.
+**B. IFRS-Meldung**
+| Stille Reserven (+) / Stille Lasten (-) | Buchwert | Beizulegender Zeitwert1 |
+| Aktiva |
+| Zu fortgeführten Anschaffungskosten bewertete Vermögenswerte | 2 |
+| hievon: Schuldverschreibungen | 2 |
+| hievon: Darlehen und Kredite | 2 |
+| Assoziierte Unternehmen | 2 |
+| Sachanlagen und Investment Property | 2 |
+| Aktiva mit stillen Reserven/Lasten, zugerechnet dem LCR HQLA-Puffer zum Stichtag |
+| Aktiva mit stillen Reserven/Lasten, nicht zugerechnet dem LCR HQLA-Puffer, aber handelbar |
+| Passiva |
+| Zu fortgeführten Anschaffungskosten bewertete Verbindlichkeiten | 2 |
+| hievon: Einlagen | 2 |
+| hievon: Begebene Schuldverschreibungen | 2 |
+| hievon: Sonstige finanzielle Verbindlichkeiten | 2 |
+1 Angabe inklusive allfälliger Zinsabgrenzungen.
+2 Entspricht der Verordnung (EU) 2015/534 (F01.01, F01.02) und ist daher nicht nochmals zu übermitteln.
 
 ## Anl. 1/2
 <!-- {"label":"Anl. 1/2","id":"NOR40161214","since":"2014-02-20","amended_by":"BGBl. II Nr. 28/2014"} -->
