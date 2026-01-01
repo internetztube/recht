@@ -22,7 +22,7 @@ language_status: "official"
 - 2. der Ansprüche nach der Reisegebührenvorschrift 1955, BGBl. Nr. 133, und
 - 3. des Freizeitausgleiches gemäß § 49 BDG 1979, BGBl. Nr. 333 (bei Vertragsbediensteten in Verbindung mit § 20 des Vertragsbedienstetengesetzes 1948).
 (3) Durch die Einsatzzulage werden bestehende Ansprüche auf monatlich pauschalierte Nebengebühren nach den §§ 18, 19a, 19b und 20 des Gehaltsgesetzes 1956 nicht berührt, sofern die jeweils anspruchsbegründende Tätigkeit auch im Einsatz oder bei der unmittelbaren Vorbereitung eines Einsatzes weiter ausgeübt wird.
-(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 119/2002)
+(4) Bei Maßnahmen zur Krisenvorsorge und -bewältigung gemäß § 12 des Bundesgesetzes über die Sicherstellung der staatlichen Resilienz und Koordination in Krisen (Bundes-Krisensicherheitsgesetz – BKSG), BGBl. I Nr. 89/2023, besteht kein Anspruch auf Einsatzzulage.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40172089","since":"2015-06-30","amended_by":"BGBl. I Nr. 65/2015"} -->
