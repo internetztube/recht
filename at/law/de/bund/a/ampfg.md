@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitsmarktpolitik-Finanzierungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40257465","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
+<!-- {"label":"§ 1","id":"NOR40272314","since":"2026-01-01","amended_by":"BGBl. I Nr. 76/2025"} -->
 
 **Gebarung Arbeitsmarktpolitik**
 § 1. (1) Durch die Einnahmen aus
@@ -46,6 +46,7 @@ language_status: "official"
 (3) Beihilfen bei Kurzarbeit gemäß § 37b AMSG und Beihilfen bei Kurzarbeit mit Qualifizierung gemäß § 37c AMSG sowie sonstige Beihilfen nach dem AMSG wie insbesondere Aktivierungsbeihilfen und Fachkräftestipendien gemäß § 34b AMSG können aus dem für Leistungen nach dem AlVG vorgesehenen Aufwand bedeckt werden. Insbesondere sind Beihilfen und Maßnahmen für Personen, die das 50. Lebensjahr vollendet haben und länger als 180 Tage beim Arbeitsmarktservice vorgemerkt sind, aus dem für Leistungen nach dem AlVG vorgesehenen Aufwand zu bedecken.
 (4) Abgänge in der Gebarung Arbeitsmarktpolitik sind vom Bund zu tragen.
 (5) Die Mittel der Gebarung Arbeitsmarktpolitik sind insbesondere auch zur Förderung der Beschäftigung älterer Personen mit dem Ziel, eine dem Anteil älterer Personen an der Bevölkerung im erwerbsfähigen Alter entsprechende Beschäftigungsquote älterer Personen zu erreichen, einzusetzen.
+(6) Die Ausgaben für die Weiterbildungsbeihilfe gemäß § 37e AMSG sind jährlich mit 150 Millionen Euro begrenzt.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40257466","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
