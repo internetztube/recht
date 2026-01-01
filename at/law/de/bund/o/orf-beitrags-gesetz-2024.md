@@ -59,6 +59,12 @@ language_status: "official"
 **Befreiung von der Beitragspflicht**
 § 4a. Vom ORFBeitrag sind auf Antrag jene Beitragsschuldner zu befreien, bei denen die in §§ 47 bis 49 der Anlage zum Fernmeldegebührengesetz (Fernmeldegebührenordnung), BGBl. Nr. 170/1970, genannten Voraussetzungen für eine Befreiung vorliegen.
 
+## § 6
+<!-- {"label":"§ 6","id":"NOR40255573","since":"2026-01-01"} -->
+
+**Befreiung von der Beitragspflicht im betrieblichen Bereich**
+§ 6. Unternehmer sind von der Beitragspflicht im betrieblichen Bereich nach § 4 Abs. 1 befreit, wenn diese im vorangegangenen Kalenderjahr von der Kommunalsteuer gemäß § 8 Z 2 KommStG 1993 befreit waren.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40255574","since":"2024-01-01"} -->
 
@@ -178,6 +184,16 @@ Die mit Zahlungsaufforderung festgesetzten Beiträge sind binnen 14 Tagen ab Zus
 
 **Verfahren über Befreiungsanträge**
 § 14a. Im Verfahren über Befreiungen nach § 4a sind die §§ 50, 51 und 53 der Anlage zum Fernmeldegebührengesetz (Fernmeldegebührenordnung), BGBl. Nr. 170/1970, anzuwenden.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40255584","since":"2026-01-01"} -->
+
+**Einmeldung in die Transparenzdatenbank**
+§ 16. (1) Die Gesellschaft ist verpflichtet, folgende Daten zu Personen, die von der Beitragspflicht im privaten Bereich befreit sind, unverzüglich in die Transparenzdatenbank nach dem TDBG 2012 einzumelden:
+- 1. das verschlüsselte bereichsspezifische Personenkennzeichen (vbPKZPTD) für die Verarbeitung in der Transparenzdatenbank und das verschlüsselte bereichsspezifische Personenkennzeichen Amtliche Statistik (vbPKAS),
+- 2. die jährliche Höhe der Befreiung nach § 5 sowie
+- 3. den Beginn und das Ende der Befreiung nach § 5.
+(2) Die Datenübermittlung nach Abs. 1 erfolgt zu Zwecken des § 2 TDBG 2012. Die Befreiung nach § 5 gilt zu diesem Zweck als Leistung nach § 4 TDBG 2012. Im Übrigen gelten für die Einmeldung und die Datenverarbeitung in der Transparenzdatenbank die Bestimmungen des TDBG 2012.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40271884","since":"2025-10-17","amended_by":"BGBl. I Nr. 59/2025"} -->
