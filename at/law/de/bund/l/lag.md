@@ -43,7 +43,7 @@ der Arbeitgeberin bzw. des Arbeitgebers, wenn sie mit ihr bzw. ihm in Hausgemein
 (4) Auf Arbeitnehmerinnen und Arbeitnehmer nach Abs. 3 sind § 13 sowie die Abschnitte 19, 20, 21 und 22 anzuwenden. Abweichend davon sind die §§ 242 bis 255 auf diese Arbeitnehmerinnen und Arbeitnehmer nicht anzuwenden, wenn die Arbeitgeberin bzw. der Arbeitgeber keine sonstigen Arbeitnehmerinnen oder Arbeitnehmer beschäftigt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40232622","since":"2021-07-01"} -->
+<!-- {"label":"§ 3","id":"NOR40272252","since":"2026-01-01","amended_by":"BGBl. I Nr. 75/2025"} -->
 
 **Freie Dienstnehmerinnen**
 § 3. Auf freie Dienstnehmerinnen im Sinne des § 4 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, sind § 170 sowie § 172 Abs. 1 und 3 anzuwenden.
@@ -670,7 +670,7 @@ Der Wiedereingliederungsplan muss bei der Gestaltung der Wiedereingliederungstei
 (8) Die §§ 58 Abs. 4 und 6 sowie 62 Abs. 4 sind sinngemäß anzuwenden. Im Übrigen darf für die Dauer einer Altersteilzeit gemäß § 27 des Arbeitslosenversicherungsgesetzes (AlVG), BGBl. Nr. 609/1977, sowie für die Dauer einer Teilpension gemäß § 27a AlVG (erweiterte Altersteilzeit) eine Wiedereingliederungsteilzeit nach Abs. 1 nicht vereinbart werden.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40268876","since":"2025-04-01","amended_by":"BGBl. I Nr. 7/2025"} -->
+<!-- {"label":"§ 58","id":"NOR40272316","since":"2026-01-01","amended_by":"BGBl. I Nr. 76/2025"} -->
 
 **Bildungskarenz und Bildungsteilzeit**
 § 58. (1) Arbeitnehmerin bzw. Arbeitnehmer und Arbeitgeberin bzw. Arbeitgeber können eine Bildungskarenz gegen Entfall des Arbeitsentgeltes für die Dauer von mindestens zwei Monaten bis zu einem Jahr vereinbaren, sofern das Arbeitsverhältnis ununterbrochen sechs Monate gedauert hat. Eine neuerliche Bildungskarenz kann frühestens nach dem Ablauf von vier Jahren ab dem Antritt der letzten Bildungskarenz (Rahmenfrist) vereinbart werden. Die Bildungskarenz kann auch in Teilen vereinbart werden, wobei die Dauer eines Teils mindestens zwei Monate zu betragen hat und die Gesamtdauer der einzelnen Teile innerhalb der Rahmenfrist, die mit Antritt des ersten Teils der Bildungskarenz zu laufen beginnt, ein Jahr nicht überschreiten darf. Bei der Vereinbarung über die Bildungskarenz ist auf die Interessen der Arbeitnehmerin bzw. des Arbeitnehmers und auf die Erfordernisse des Betriebes Rücksicht zu nehmen. In Betrieben, in denen ein für die Arbeitnehmerin bzw. den Arbeitnehmer zuständiger Betriebsrat errichtet ist, ist dieser auf Verlangen der Arbeitnehmerin bzw. des Arbeitnehmers den Verhandlungen beizuziehen.
@@ -1072,7 +1072,7 @@ Anm. 1: Art. 7 Z 2 der Novelle BGBl. I Nr. 64/2024 lautet: „Im § 87 Abs. 5 wi
 § 92. Die Arbeitgeberinnen und Arbeitgeber sowie die Anwartschaftsberechtigten sind verpflichtet, den BVKassen über alle für das Vertragsverhältnis und für die Verwaltung der Anwartschaft sowie für die Prüfung von Auszahlungsansprüchen maßgebenden Umstände unverzüglich wahrheitsgemäß Auskunft zu erteilen.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40232712","since":"2021-07-01"} -->
+<!-- {"label":"§ 93","id":"NOR40270679","since":"2026-01-01","amended_by":"BGBl. I Nr. 47/2025"} -->
 
 **Anspruch auf Abfertigung**
 § 93. (1) Anwartschaftsberechtigte haben bei Beendigung des Arbeitsverhältnisses gegen die BVKasse Anspruch auf eine Abfertigung.
@@ -1083,7 +1083,7 @@ Anm. 1: Art. 7 Z 2 der Novelle BGBl. I Nr. 64/2024 lautet: „Im § 87 Abs. 5 wi
 - 4. sofern noch keine drei Einzahlungsjahre (36 Beitragsmonate) seit der ersten Beitragszahlung gemäß § 86 oder § 87 nach der erstmaligen Aufnahme der Erwerbstätigkeit im Rahmen eines Arbeitsverhältnisses oder der letztmaligen Verfügung (ausgenommen Verfügungen nach § 95 Abs. 1 Z 2 oder Z 3 oder Abs. 3) einer Abfertigung vergangen sind. Beitragszeiten nach § 86 oder § 87 sind zusammenzurechnen, unabhängig davon, ob sie bei einem oder mehreren Arbeitgeberinnen und Arbeitgebern zurückgelegt worden sind. Beitragszeiten nach § 86 oder § 87 aus zum Zeitpunkt der Geltendmachung des Anspruchs weiterhin aufrechten Arbeitsverhältnissen sind nicht einzurechnen. Für Abfertigungsbeiträge auf Grund einer Kündigungsentschädigung, einer Ersatzleistung gemäß § 105 oder auf Grund eines gemäß § 23 fortgezahlten Entgelts sind als Beitragszeiten auch Zeiten nach der Beendigung des Arbeitsverhältnisses in dem sich aus § 11 Abs. 2 ASVG ergebenden Ausmaß anzurechnen.
 (3) Die Verfügung über diese Abfertigung (Abs. 2) kann von den Anwartschaftsberechtigten erst bei Anspruch auf Verfügung über eine Abfertigung bei Beendigung eines oder mehrerer darauffolgender Arbeitsverhältnisse verlangt werden.
 (4) Die Verfügung über die Abfertigung kann, sofern die Arbeitnehmerin bzw. der Arbeitnehmer in keinem Arbeitsverhältnis steht, jedenfalls verlangt werden
-- 1. nach Vollendung des Anfallsalters für die vorzeitige Alterspension aus der gesetzlichen Pensionsversicherung oder nach Vollendung des 62. Lebensjahres (Korridorpension nach § 4 Abs. 2 des Allgemeinen Pensionsgesetzes (APG), BGBl. I Nr. 142/2004), wenn dieses Anfallsalter zum Zeitpunkt der Beendigung des Arbeitsverhältnisses niedriger ist als das Anfallsalter für die vorzeitige Alterspension aus der gesetzlichen Pensionsversicherung oder gleichartigen Rechtsvorschriften der Mitgliedstaaten des Europäischen Wirtschaftsraumes oder
+- 1. nach Vollendung des Anfallsalters für die vorzeitige Alterspension aus der gesetzlichen Pensionsversicherung oder nach Vollendung des Anfallsalters für die Korridorpension nach § 4 Abs. 2 des Allgemeinen Pensionsgesetzes - APG, BGBl. I Nr. 142/2004, wenn dieses Anfallsalter zum Zeitpunkt der Beendigung des Arbeitsverhältnisses niedriger ist als das Anfallsalter für die vorzeitige Alterspension aus der gesetzlichen Pensionsversicherung oder gleichartigen Rechtsvorschriften der Mitgliedstaaten des Europäischen Wirtschaftsraumes oder
 - 2. ab der Inanspruchnahme einer Eigenpension aus der gesetzlichen Pensionsversicherung oder gleichartigen Rechtsvorschriften der Mitgliedstaaten des Europäischen Wirtschaftsraumes (Zeitpunkt der Zustellung des rechtskräftigen Bescheides), oder
 - 3. wenn für die Arbeitnehmerin bzw. den Arbeitnehmer seit mindestens fünf Jahren keine Beiträge nach diesem Bundesgesetz oder gleichartigen österreichischen Rechtsvorschriften zu leisten sind.
 (5) Besteht bei Beendigung eines Arbeitsverhältnisses, das nach Inanspruchnahme einer Eigenpension aus einer gesetzlichen Pensionsversicherung oder gleichartigen Rechtsvorschriften der Mitgliedstaaten des Europäischen Wirtschaftsraumes begründet wurde, Anspruch auf eine Abfertigung, kann nur noch eine Verfügung nach § 95 Abs. 1 Z 1 oder 4 über die Abfertigung verlangt werden, ohne dass die in Abs. 2 festgelegten Voraussetzungen für die Verfügung über die Abfertigung vorliegen müssen. Gleiches gilt bei Beendigung eines geringfügigen Beschäftigungsverhältnisses gemäß § 5 Abs. 2 ASVG, nach der Inanspruchnahme einer Eigenpension aus einer gesetzlichen Pensionsversicherung oder gleichartigen Rechtsvorschriften der Mitgliedstaaten des Europäischen Wirtschaftsraumes, das vor diesem Zeitpunkt begründet wurde.
@@ -1249,7 +1249,7 @@ ist der Berechnung der Ersatzleistung im Sinne des Abs. 1 jene Arbeitszeit zugru
 (3) Die einvernehmliche Lösung des Arbeitsverhältnisses wird durch die vorstehenden Bestimmungen nicht berührt.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40273797","since":"2025-07-01","amended_by":"BGBl. I Nr. 111/2025"} -->
+<!-- {"label":"§ 107","id":"NOR40273796","since":"2026-01-01","amended_by":"BGBl. I Nr. 111/2025"} -->
 
 **Kündigung**
 § 107. (1) Ist das Arbeitsverhältnis ohne Zeitbestimmung eingegangen oder fortgesetzt worden, so kann es durch Kündigung nach folgenden Bestimmungen gelöst werden.
@@ -1323,6 +1323,13 @@ das Arbeitsverhältnis auflösen.
 - 2. Bei Kündigung durch die Arbeitgeberin bzw. den Arbeitgeber, unverschuldeter Entlassung, begründetem vorzeitigen Austritt oder einvernehmlicher Auflösung ist bei Ermittlung des Entgelts (Abs. 3) die volle Arbeitszeit zugrunde zu legen.
 - 3. Bei Kündigung durch die Arbeitnehmerin bzw. den Arbeitnehmer während einer Teilzeitbeschäftigung nach den §§ 44, 45 oder 51 ist für die Berechnung des für die Höhe der Abfertigung maßgeblichen Monatsentgelts von der in den letzten fünf Jahren geleisteten Arbeitszeit unter Außerachtlassung der Zeiten einer Karenz auszugehen.
 (10) Wird das Arbeitsverhältnis durch den Tod der Arbeitnehmerin bzw. des Arbeitnehmers aufgelöst, so gebührt dessen gesetzlichen Erben, zu deren Erhaltung die Arbeitnehmerin bzw. der Arbeitnehmer im Zeitpunkt des Todes gesetzlich verpflichtet war, eine Abfertigung nach Maßgabe der Abs. 3 und 4.
+
+## § 111a
+<!-- {"label":"§ 111a","id":"NOR40270681","since":"2026-01-01","amended_by":"BGBl. I Nr. 47/2025"} -->
+
+**Abfertigung bei Teilpension**
+§ 111a. (1) Bei Inanspruchnahme einer Teilpension nach § 4a APG ist zum Zeitpunkt der Beendigung des Arbeitsverhältnisses bei der Berechnung einer nach dem § 111 zustehenden Abfertigung das Ausmaß der vereinbarten wöchentlichen Normalarbeitszeit der Arbeitnehmerin bzw. des Arbeitnehmers bei derselben Arbeitgeberin bzw. demselben Arbeitgeber vor der Inanspruchnahme der Teilpension zugrunde zu legen. Wird die Teilpension nach § 4a APG im Anschluss an eine Altersteilzeit nach § 27 AlVG, eine Wiedereingliederungsteilzeit nach § 57, eine Bildungsteilzeit nach § 58, eine Herabsetzung der Normalarbeitszeit nach den §§ 63, 65 oder 66 in Anspruch genommen, ist für die Berechnung der Abfertigung nach Maßgabe des ersten Satzes das Ausmaß der vereinbarten wöchentlichen Normalarbeitszeit der Arbeitnehmerin bzw. des Arbeitnehmers bei derselben Arbeitgeberin bzw. demselben Arbeitgeber vor Antritt einer dieser Maßnahmen heranzuziehen.
+(2) Ein Anspruch auf Abfertigung besteht auch dann, wenn das laufende Arbeitsverhältnis durch die Arbeitnehmerin bzw. den Arbeitnehmer gelöst wird (ausgenommen durch vorzeitigen Austritt ohne wichtigen Grund) um im Rahmen eines Arbeitsverhältnisses zu einer anderen Arbeitgeberin bzw. einem anderen Arbeitgeber eine Teilpension nach § 4a APG in Anspruch zu nehmen.
 
 ## § 112
 <!-- {"label":"§ 112","id":"NOR40232731","since":"2021-07-01"} -->
@@ -1466,7 +1473,7 @@ das Arbeitsverhältnis auflösen.
 (4) Das Erlöschen des Kollektivvertrages hat die Obereinigungskommission im Kataster der Kollektivverträge vorzumerken. Die Obereinigungskommission, die den Abschluss des Kollektivvertrages kundgemacht hat, hat auf Kosten der Kollektivvertragsparteien das Erlöschen des Kollektivvertrages binnen zwei Wochen nach Einlangen der Anzeige (Abs. 2) bzw. nach dem im Abs. 3 bezeichneten Tag im Verlautbarungsorgan des jeweiligen Landes kundzumachen. § 122 Abs. 4 und 5 ist entsprechend anzuwenden.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR40272483","since":"2025-11-04","amended_by":"BGBl. I Nr. 75/2025"} -->
+<!-- {"label":"§ 127","id":"NOR40272254","since":"2026-01-01","amended_by":"BGBl. I Nr. 75/2025"} -->
 
 **Satzung**
 § 127. (1) Auf Antrag einer kollektivvertragsfähigen Körperschaft (§ 118) kann durch Beschluss der Obereinigungskommission ausgesprochen werden, dass ein gehörig kundgemachter gültiger Kollektivvertrag, dem überwiegende Bedeutung zukommt, in allen oder in einzelnen seiner Bestimmungen, die die Rechtsverhältnisse zwischen den Arbeitgeberinnen und Arbeitgebern und den Arbeitnehmerinnen und Arbeitnehmern regeln, auch außerhalb seines Geltungsbereiches für solche Arbeitsverhältnisse maßgebend zu sein hat, die mit dem durch den Kollektivvertrag erfassten im Wesentlichen gleichartig und nicht schon durch einen Kollektivvertrag erfasst sind. Die in den Beschluss aufgenommenen Bestimmungen werden als Satzung bezeichnet. Ein Kollektivvertrag oder ein Teil eines solchen, der lediglich für Arbeitsverhältnisse gemäß § 1 Abs. 1 Z 1 gilt, darf auf die in § 3 Abs. 2 bezeichneten freien Dienstverhältnisse nur hinsichtlich der Mindestentgelte und Mindestbeträge für den Ersatz von Auslagen gesatzt werden.
