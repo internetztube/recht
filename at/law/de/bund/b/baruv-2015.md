@@ -22,10 +22,10 @@ language_status: "official"
 (4) Wenn die vereinfachte Losungsermittlung nach den §§ 2 bis 4 zulässig ist, besteht weder eine Registrierkassenpflicht gemäß § 131b BAO noch eine Belegerteilungspflicht nach § 132a BAO.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40185800","since":"2016-08-04","amended_by":"BGBl. II Nr. 209/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40274671","since":"2026-01-01","amended_by":"BGBl. II Nr. 321/2025"} -->
 
 **Umsätze im Freien, Hütten-, Buschenschank- und Kantinenumsätze**
-§ 2. (1) Für Umsätze, bzw. Umsatzteile gemäß § 131 Abs. 4 Z 1 BAO in der Fassung BGBl. I Nr. 77/2016 kann die vereinfachte Losungsermittlung gemäß § 1 Abs. 2 in Anspruch genommen werden. Ob die jeweilige Jahresumsatzgrenze überschritten wird, ist gemäß § 1 Abs. 3 zu ermitteln.
+§ 2. (1) Für Umsätze, bzw. Umsatzteile gemäß § 131 Abs. 4 Z 1 BAO kann die vereinfachte Losungsermittlung gemäß § 1 Abs. 2 in Anspruch genommen werden. Ob die jeweilige Jahresumsatzgrenze überschritten wird, ist gemäß § 1 Abs. 3 zu ermitteln.
 (2) Die Verpflichtungen zur Losungsermittlung mit elektronischem Aufzeichnungssystem gemäß § 131b BAO und zur Belegerteilung gemäß § 132a BAO bestehen mit Beginn des viertfolgenden Monats nach Ablauf des Voranmeldungszeitraums, in dem die Umsatzgrenze (Abs. 1) erstmalig überschritten wurde.
 (3) Wird die Umsatzgrenze (Abs. 1) in einem Folgejahr nicht überschritten und ist aufgrund besonderer Umstände absehbar, dass diese Grenze auch künftig nicht überschritten wird, so fallen die Verpflichtungen zur Losungsermittlung mit elektronischem Aufzeichnungssystem gemäß § 131b BAO und zur Belegerteilung gemäß § 132a BAO mit Beginn des nächstfolgenden Kalenderjahres weg.
 
@@ -76,3 +76,9 @@ von der Registrierkassenpflicht nach § 131b BAO ausgenommen.
 (3) § 2 Abs. 1, § 3 Abs. 2 und § 7 Abs. 1, jeweils in der Fassung des BGBl. II Nr. 209/2016, treten mit 1. Jänner 2016 in Kraft.“
 (4) Abweichend davon tritt § 7 Abs. 2 in der Fassung des BGBl. II Nr. 209/2016 am Tag nach der Kundmachung in Kraft.
 (5) § 2 Abs. 1 und § 10, jeweils in der Fassung der Verordnung BGBl. II Nr. 321/2025, treten am 1. Jänner 2026 in Kraft.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40274673","since":"2026-01-01","amended_by":"BGBl. II Nr. 321/2025"} -->
+
+**Schlussbestimmung**
+§ 10. Wenn in dieser Verordnung auf andere Rechtsvorschriften verwiesen wird, sind diese, sofern nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
