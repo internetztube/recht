@@ -532,7 +532,7 @@ höchstens zwei Fernsehprogramme im Inland mit speziell für die mobile Nutzung 
 (9) Der Stiftungsrat kann für die kommerzielle Kommunikation weitere inhaltliche und zeitliche Beschränkungen festlegen. Derart festgelegte Richtlinien sind leicht, unmittelbar und ständig zugänglich zu veröffentlichen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40254108","since":"2024-01-01","amended_by":"BGBl. I Nr. 112/2023"} -->
+<!-- {"label":"§ 14","id":"NOR40271864","since":"2026-01-01","amended_by":"BGBl. I Nr. 58/2025"} -->
 
 **Fernseh- und Hörfunkwerbung, Werbezeiten**
 § 14. (1) Werbung muss leicht als solche erkennbar und somit vom redaktionellen Inhalt unterscheidbar sein. Sie ist durch optische, akustische oder räumliche Mittel eindeutig von anderen Programmteilen zu trennen.
@@ -544,7 +544,7 @@ höchstens zwei Fernsehprogramme im Inland mit speziell für die mobile Nutzung 
 - 1. Länder und Gemeinden;
 - 2. sonstige juristische Personen des öffentlichen Rechts, soweit sie landesweit tätig sind;
 - 3. gemeinnützige Rechtsträger (§§ 34 ff Bundesabgabenordnung, BGBl. Nr. 194/1961);
-- 4. Unternehmen, die ausschließlich gemeinwirtschaftliche Aufgaben in den im ersten Satz genannten Bereichen wahrnehmen und an denen ein Land allein oder mit anderen der Kontrolle des Rechnungshofs unterliegenden Rechtsträgern mit mindestens 50 vH des Stamm-, Grund, oder Eigenkapitals beteiligt ist, oder die ein Land allein oder gemeinsam mit anderen solchen Rechtsträgern betreibt.
+- 4. Unternehmen, die ausschließlich gemeinwirtschaftliche Aufgaben in den im ersten Satz genannten Bereichen wahrnehmen und an denen ein Land allein oder mit anderen der Kontrolle des Rechnungshofs unterliegenden Rechtsträgern mit mindestens 50 vH des Stamm-, Grund- oder Eigenkapitals beteiligt ist, oder die ein Land allein oder gemeinsam mit anderen solchen Rechtsträgern betreibt.
 Die Werbung darf darüber hinaus vom Österreichischen Rundfunk nur dann ausgestrahlt werden, wenn der Auftraggeber nachweist, dass er für den Gegenstand der Werbung auch kommerzielle Kommunikation im zumindest gleichen Ausmaß bei anderen, zu Rundfunk komplementären Medienunternehmen in Auftrag gegeben hat oder geben wird.
 (5b) Der Österreichische Rundfunk hat die Regulierungsbehörde über sämtliche Vereinbarungen zur Ausstrahlung von Werbung unter Angabe von Art und Umfang der Leistung und unter Angabe des Entgelts nach Abs. 5a, einschließlich der Kooperationen nach dem letzten Satz, quartalsweise zu unterrichten.
 (6) Nicht in die jeweilige höchstzulässige Werbedauer einzurechnen ist die Dauer von
@@ -726,7 +726,7 @@ Anm. 1: Art. 3 Z 24 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 15 Abs. 3 
 (5) Der Generaldirektor kann vom Stiftungsrat nur mit Zweidrittelmehrheit abberufen werden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40254111","since":"2024-01-01","amended_by":"BGBl. I Nr. 112/2023"} -->
+<!-- {"label":"§ 23","id":"NOR40271865","since":"2026-01-01","amended_by":"BGBl. I Nr. 58/2025"} -->
 
 **Aufgaben des Generaldirektors**
 § 23. (1) Der Generaldirektor besorgt die Führung der Geschäfte des Österreichischen Rundfunks und vertritt ihn gerichtlich und außergerichtlich.
@@ -734,7 +734,7 @@ Anm. 1: Art. 3 Z 24 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 15 Abs. 3 
 - 1. die Festlegung allgemeiner Richtlinien für die Programmgestaltung, Programmerstellung und Programmkoordinierung im Hörfunk und Fernsehen und für das Online-Angebot sowie die Erstellung der Jahressendeschemen und Jahresangebotsschemen jeweils mit Zustimmung des Stiftungsrates (§ 21 Abs. 2 Z 1 und 2); dabei hat der Generaldirektor eine detaillierte Darstellung der entsprechend den gesetzlichen Aufträgen geplanten Maßnahmen und Tätigkeiten vorzulegen und zu begründen, inwieweit diese den im Rahmen des Qualitätssicherungssystems definierten Kriterien entsprechen;
 - 1a. die Erstellung eines Qualitätssicherungssystems, welches Kriterien und Verfahren zur Erfüllung des gemäß § 4 erteilten öffentlich-rechtlichen Kernauftrags zu definieren hat;
 - 2. die Ausschreibung der Posten von Direktoren und Landesdirektoren;
-- 3. die Erstattung von Vorschlägen für die Bestellung und Abberufung von Direktoren und Landesdirektoren, bei Letzteren nach Einholung einer Stellungnahme des betreffenden Landes;
+- 3. die Erstattung von Vorschlägen für die Bestellung und Abberufung von Direktoren und Landesdirektoren;
 - 4. die Erteilung von Prokura und Handlungsvollmacht an Direktoren und leitende Angestellte;
 - 5. die Kontrolle der Tätigkeit der Direktoren und Landesdirektoren sowie die Koordinierung ihrer Tätigkeit, vor allem auch hinsichtlich der Programmpläne für Hörfunk und Fernsehen unter Berücksichtigung der bundesstaatlichen Gliederung durch die Mitwirkung aller Studios;
 - 6. die Ausarbeitung von Vorschlägen an den Stiftungsrat für langfristige Pläne für Programm, Technik, Finanzen und für Stellenpläne im Zusammenwirken mit den Direktoren und Landesdirektoren;
