@@ -50,7 +50,7 @@ language_status: "official"
 § 4. Die Jahresmeldung hat die gemäß § 2 zu erfassenden Daten sowie jene Daten zu enthalten, die auf Grund der Kostenrechnungsverordnung für landesfondsfinanzierte Krankenanstalten, BGBl. II Nr. 638/2003, in der jeweils geltenden Fassung, und der Krankenanstalten-Rechnungsabschluss-Berichtsverordnung, BGBl. II Nr. 405/2009, in der jeweils geltenden Fassung, zu melden sind.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40267058","since":"2024-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40267071","since":"2026-01-01"} -->
 
 **Datenübermittlungen**
 § 5. (1) Sämtliche Datenübermittlungen haben verschlüsselt zu erfolgen. Darüber hinaus hat
@@ -62,18 +62,18 @@ zu erfolgen.
 (4) Die Jahresmeldung gemäß § 4 besteht für die Träger von nicht-landesgesundheitsfondsfinanzierten Krankenanstalten aus den in der Anlage 2 definierten Satzarten X01 bis X07, L01 bis L04, K01 bis K08, G01 und G02 sowie S11. Im Falle, dass Intensivdaten gemäß § 3 gemeldet werden, sind auch diese Daten (Satzarten I11 und I12) Teil der Jahresmeldung.
 (5) Die Datenübermittlung zwischen dem Dachverband und dem für das Gesundheitswesen zuständigen Bundesministerium besteht aus den in der Anlage 2 definierten Satzarten X01 bis X04 und E01.
 (6) Die Datenübermittlung zwischen der beim Dachverband eingerichteten Pseudonymisierungsstelle und dem für das Gesundheitswesen zuständigen Bundesministerium besteht aus der in der Anlage 2 definierten Satzart P01.
-(Anm.: Abs. 7 tritt mit 1.1.2026 in Kraft)
+(7) Die Leistungserbringerinnen/Leistungserbringer aus dem extramuralen ambulanten Bereich sowie die Träger der Sozialversicherung und der Krankenfürsorgeanstalten – letztere, wenn sie die Daten ihrer Versicherten EDV-unterstützt verwalten – haben die Daten so zu übermitteln, dass zu jedem Kontakt eines Patienten/einer Patientin eine Befüllung der Satzarten X01 bis X03 und E01 durch den Dachverband sowie eine Befüllung der Satzart P01 durch die beim Dachverband eingerichtete Pseudonymisierungsstelle möglich ist, selbst wenn zum Kontakt keine Leistungsabrechnung, und somit Befüllung der Satzart X04, erfolgt.
 (8) Die Meldung der Daten zum Berichtswesen über den Krankenanstalten-Rechnungsabschluss besteht aus den in Anlage 2 definierten Satzarten B01 bis B06.
 (9) Im Fall von fehlenden Daten sind diese umgehend zu übermitteln.
 (10) Im Fall von nachträglich zu korrigierenden Daten ist die entsprechende Meldung zu korrigieren und umgehend in vollständigem Umfang nochmals zu übermitteln.
 (11) Im Fall von nachträglich zu löschenden Daten ist die entsprechende Meldung zu bereinigen und umgehend in vollständigem Umfang nochmals zu übermitteln.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40267059","since":"2024-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40267072","since":"2026-01-01"} -->
 
 **Dokumentationsgrundlagen**
 § 6. (1) Für die Meldung der Diagnosen ist als Diagnosenschlüssel die Internationale statistische Klassifikation der Krankheiten und verwandter Gesundheitsprobleme (ICD) in der jeweils vom für das Gesundheitswesen zuständigen Bundesministerium herausgegebenen Version zu verwenden.
-(Anm.: Abs. 2 tritt mit 1.1.2026 in Kraft)
+(2) Unabhängig von den verwendeten Dokumentationssystemen (z. B. durch Nutzung geeigneter Terminologiesysteme wie Snomed CT), ist bei der Dokumentation der Diagnosen im extramuralen ambulanten Bereich durch die Leistungserbringerinnen/Leistungserbringer sicherzustellen, dass die Meldung gemäß der in Abs. 1 genannten Klassifikation vollständig erfolgt.
 (3) Für die Meldung der ausgewählten medizinischen Leistungen ist der vom für das Gesundheitswesen zuständigen Bundesministerium herausgegebene Leistungskatalog zu verwenden.
 (4) Zum richtigen Gebrauch des Diagnosenschlüssels und des Leistungskataloges sind die im „Handbuch medizinische Dokumentation“ des für das Gesundheitswesen zuständigen Bundesministeriums zusammengefassten Regelungen anzuwenden.
 (5) Sowohl die Dokumentation der Daten als auch sämtliche Feldausprägungen der Datenmeldungen haben nach den Vorschriften des vom für das Gesundheitswesen zuständigen Bundesministerium herausgegebenen „Handbuchs zur Dokumentation – Organisation Datenverwaltung“ einschließlich seiner Anhänge in der jeweils geltenden Fassung zu erfolgen.
