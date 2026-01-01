@@ -219,17 +219,17 @@ Bei den Codes 01 und 44 sind Untercodes jedenfalls zu verwenden.
 § 5. Der Antrag auf Erteilung oder Ausdehnung einer Lenkberechtigung ist mit einem Formblatt, das die in der Anlage 2 dargestellten Textblöcke enthält, einzubringen, der Antrag auf Umschreibung oder Verlängerung einer Lenkberechtigung, der Antrag auf Ausstellung eines neuen Führerscheines gemäß § 15 FSG oder der Antrag auf Eintragung des Zahlencodes 111 ist mit einem Formblatt, das die in der Anlage 3 dargestellten Textblöcke enthält, einzubringen. Der Antragsteller hat die von ihm auszufüllenden Rubriken dieses Formblattes vollständig und wahrheitsgetreu auszufüllen. Bei der Erteilung oder Ausdehnung einer Lenkberechtigung ist eine Anfrage an den Zentralnachweis für Lenkberechtigungen (§ 78 Abs. 2 KFG 1967) gemäß § 41 Abs. 4 letzter Satz FSG nicht mehr zu stellen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40228842","since":"2021-01-01","amended_by":"BGBl. II Nr. 570/2020"} -->
+<!-- {"label":"§ 6","id":"NOR40274491","since":"2026-01-01","amended_by":"BGBl. II Nr. 318/2025"} -->
 
 **Nachweis über die Unterweisung in lebensrettenden Sofortmaßnahmen**
-§ 6. (1) Die Unterweisung in lebensrettenden Sofortmaßnahmen hat den Bewerbern um eine Lenkberechtigung für alle Klassen mit Ausnahme der Klasse AM und D(DE) durch theoretische Unterweisung von mindestens einer Stunde und praktischen Übungen von mindestens vier Stunden die Grundzüge der Erstversorgung von Unfallverletzten im Straßenverkehr zu vermitteln; die Gesamtdauer der Unterweisung in lebensrettenden Sofortmaßnahmen darf jedoch sechs Stunden nicht unterschreiten. Sie hat folgende Sachgebiete zu umfassen:
+§ 6. (1) Die Unterweisung in lebensrettenden Sofortmaßnahmen hat den Bewerbern um eine Lenkberechtigung für alle Klassen mit Ausnahme der Klasse AM und D(DE) durch theoretische Unterweisung von mindestens einer Stunde und praktischen Übungen von mindestens drei Stunden die Grundzüge der Erstversorgung von Unfallverletzten im Straßenverkehr zu vermitteln; die Gesamtdauer der Unterweisung in lebensrettenden Sofortmaßnahmen darf jedoch sechs Stunden nicht unterschreiten. Sie hat folgende Sachgebiete zu umfassen:
 - 1. Sicherheit und Selbstschutz,
 - 2. Rettung aus akuter Gefahr,
 - 3. Notruf,
 - 4. Wiederbelebung (inklusive Defibrillation),
 - 5. Blutstillung,
 - 6. Betreuung bis zum Eintreffen des Rettungsdienstes.
-(1a) Die theoretische Unterweisung im Ausmaß von höchstens zwei Stunden kann durch Absolvieren eines computerunterstützten E-learning-Programmes ersetzt werden, mit dem alle wesentlichen Inhalte der theoretischen Unterweisung behandelt werden. Dieses E-learning Programm hat sicherzustellen, dass folgende Kriterien eingehalten werden:
+(1a) Die theoretische Unterweisung im Ausmaß von höchstens drei Stunden kann durch Absolvieren eines computerunterstützten E-learning-Programmes ersetzt werden, mit dem alle wesentlichen Inhalte der theoretischen Unterweisung behandelt werden. Dieses E-learning Programm hat sicherzustellen, dass folgende Kriterien eingehalten werden:
 - 1. eine Identitätskontrolle durch eine entsprechend dem Stand der Technik anerkannte elektronische Authentifizierung oder Identifikation (2-Faktor-Authentifizierung, Bürgerkarte oä), mit der sichergestellt wird, dass der Bewerber persönlich das Programm durchgearbeitet hat,
 - 2. eine nachvollziehbare Dokumentation, dass das Programm vollständig durchgearbeitet wurde und
 - 3. die positive Absolvierung eines Abschlusstests.
@@ -394,66 +394,88 @@ Die Perfektionsfahrt und das Gespräch sind nach Möglichkeit in Gruppen durchzu
 (5) Eine Unterrichtseinheit im Sinne der §§ 13a bis 13c hat 50 Minuten zu betragen.
 
 ## § 13b
-<!-- {"label":"§ 13b","id":"NOR40169661","since":"2015-03-13","amended_by":"BGBl. II Nr. 54/2015"} -->
+<!-- {"label":"§ 13b","id":"NOR40274493","since":"2026-01-01","amended_by":"BGBl. II Nr. 318/2025"} -->
 
 **Fahrsicherheitstraining**
-§ 13b. (1) Im Rahmen des Fahrsicherheitstrainings ist den Teilnehmern die Bedeutung fahrphysikalischer Grenzen im Hinblick auf die daraus resultierenden Unfallgefahren zu demonstrieren. Dabei ist der Zusammenhang zwischen Geschwindigkeit und Bremsweg je nach Fahrzeugzustand und Fahrbahnbeschaffenheit praktisch vor Augen zu führen. Weiters hat eine individuelle Unterweisung in den wichtigsten Notreaktionen (insbesondere Notbremsung) zu erfolgen. Der Instruktor hat auf individuelle fahrsicherheitsrelevante Defizite einzelner Teilnehmer einzugehen. Im Rahmen des Fahrsicherheitstrainings sind Übungen, die zur Selbstüberschätzung des Teilnehmers führen können, zu vermeiden. Das Fahrsicherheitstraining ist in Gruppen von mindestens sechs und höchstens zwölf Teilnehmern durchzuführen und hat sechs Unterrichtseinheiten zu umfassen.
+§ 13b. (1) Im Rahmen des Fahrsicherheitstrainings ist den Teilnehmern die Bedeutung fahrphysikalischer Grenzen im Hinblick auf die daraus resultierenden Unfallgefahren zu demonstrieren. Dabei ist der Zusammenhang zwischen Geschwindigkeit und Bremsweg je nach Fahrzeugzustand und Fahrbahnbeschaffenheit praktisch vor Augen zu führen. Weiters hat eine individuelle Unterweisung in den wichtigsten Notreaktionen (insbesondere Notbremsung) zu erfolgen. Der Instruktor hat auf individuelle fahrsicherheitsrelevante Defizite einzelner Teilnehmer einzugehen. Im Rahmen des Fahrsicherheitstrainings sind Übungen, die zur Selbstüberschätzung des Teilnehmers führen können, zu vermeiden. Das Fahrsicherheitstraining ist in Gruppen von mindestens vier und höchstens zwölf Teilnehmern durchzuführen und hat sechs Unterrichtseinheiten zu umfassen.
 (2) Das Fahrsicherheitstraining für die Klasse B besteht aus einem theoretischen Teil in der Dauer von höchstens einer Unterrichtseinheit und einem praktischen Teil in der Dauer von fünf Unterrichtseinheiten und hat folgende Inhalte zu umfassen:
 - 1. Theoretischer Teil:
-  - a) fahrphysikalische Grundlagen,
-  - b) Bremstechnik,
-  - c) mögliche Fahrzeugreaktionen und deren Ursachen beim Durchfahren einer Kurve,
-  - d) Ursachen, die zum Über- und Untersteuern eines Kraftfahrzeuges führen,
-  - e) passive und aktive Sicherheitseinrichtungen im und am Kraftfahrzeug;
-  - f) Personenbeförderung, insbesondere richtige Kindersicherung.
+  - a) fahrphysikalische Grundlagen (Kräfte beim Durchfahren einer Kurve wie zB: Fliehkräfte, Seitenführungskräfte, Kraftübertragung Reifen-Fahrbahn im Zusammenhang mit Fahrbahnverhältnissen wie z. B. Nässe),
+  - b) Bremstechnik, insbesondere Notbremstechnik,
+  - c) Begriffsbestimmung von Über- und Untersteuern und Ursachen, die zum Über- und Untersteuern eines Kraftfahrzeuges führen,
+  - d) passive und aktive Sicherheitseinrichtungen im und am Kraftfahrzeug,
+  - e) Personenbeförderung, insbesondere richtige Kindersicherung,
+  - f) richtiges Abstandhalten (Erläuterung der Sekundenmethode auch anhand von Praxisbeispielen),
+  - g) Assistenzsysteme;
 - 2. Praktischer Teil:
   - a) Überprüfen der richtigen Sitzposition und Durchführen von Lenkübungen,
-  - b) Bremsübungen (Gefahrenbremsung, Notbremsung und Bremswegvergleich),
+  - b) Bremsübungen (Notbremsung und Bremswegvergleich),
   - c) Bremsausweichübung,
-  - d) Bremsen auf einseitig glatter Fahrbahn,
-  - e) richtiges Kurvenfahren und Bremsen in Kurven und
-  - f) Korrigieren eines über- und untersteuernden Kraftfahrzeuges;
-  - g) richtige Kindersicherung.
+  - d) Notbremsen in Kurven,
+  - e) Korrigieren eines rutschenden Kraftfahrzeuges,
+  - f) richtige Personenbeförderung, insbesondere richtige Kindersicherung,
+  - g) Übungen zur Auswirkung von Ablenkung während der Lenktätigkeit,
+  - h) eine optionale Demofahrt durch den Instruktor.
+Jeder Teilnehmer muss während der gesamten Dauer des praktischen Teils zur alleinigen Nutzung über ein Fahrzeug verfügen, welches vom Umfang seiner Lenkberechtigung für die Klasse B erfasst ist.
 (3) Das Fahrsicherheitstraining für die Klassen A1, A2 und A besteht aus einem theoretischen Teil in der Dauer von höchstens einer Unterrichtseinheit und einem praktischen Teil in der Dauer von fünf Unterrichtseinheiten und hat folgende Inhalte zu umfassen:
 - 1. Theoretischer Teil:
   - a) fahrphysikalische Grundlagen,
   - b) Blicktechnik,
-  - c) Bremstechnik, einschließlich der Vorteile eines Antiblockiersystems,
+  - c) Bremstechnik,
   - d) Kurvenfahrstile,
   - e) Sicherheitstipps, darunter Fahren mit Beifahrer, Sichtbarkeit und Nachteile hoher Geschwindigkeit,
-  - f) richtiges Abstandhalten;
+  - f) richtiges Abstandhalten,
+  - g) Assistenzsysteme;
 - 2. Praktischer Teil:
   - a) Blicktechnik, diese ist bei allen Übungen zu berücksichtigen,
   - b) Lenktechnik,
-  - c) Bremsübungen, einschließlich einer Demonstration oder Übung zu den Vorteilen eines Antiblockiersystems,
-  - d) Bremsausweichübung,
-  - e) Kurventechnik,
+  - c) Bremsübungen bis zum Stillstand des Fahrzeuges, einschließlich einer Demonstration oder Übung zu den Vorteilen eines Antiblockiersystems,
+  - d) Ausweichübungen und Bremsausweichübungen,
+  - e) Kurventechnik (Drücken, Legen), sicheres Kurvenfahren (Tempowahl, Kurvenlinie) und Verlangsamen in Kurven,
   - f) Handlingtraining,
   - g) Demonstration oder Übung zum richtigen Abstandhalten.
-Jeder Teilnehmer muss während der gesamten Dauer des praktischen Teils zur alleinigen Nutzung über ein Motorrad verfügen, zu dessen Lenken er aufgrund seiner Lenkberechtigung befugt ist. Dabei sollte nach Möglichkeit unter Berücksichtigung der Fähigkeiten des Teilnehmers ein Fahrzeug der jeweils höchsten Lenkberechtigungsklasse verwendet werden, die der Betreffende besitzt.
+Jeder Teilnehmer muss während der gesamten Dauer des praktischen Teils zur alleinigen Nutzung über ein Motorrad verfügen, das vom Umfang seiner Lenkberechtigung erfasst ist. Dabei sollte nach Möglichkeit unter Berücksichtigung der Fähigkeiten des Teilnehmers ein Fahrzeug der jeweils höchsten Lenkberechtigungsklasse verwendet werden, die der Betreffende besitzt.
 (4) Zur Durchführung des Fahrsicherheitstrainings sind Instruktoren berechtigt, die folgende Voraussetzungen erfüllen:
 - 1. Vollendung des 24. Lebensjahres;
-- 2. mindestens fünfjähriger Besitz der Lenkberechtigungsklasse, für die Fahrsicherheitstrainings durchgeführt werden sollen;
-- 3. keine Bestrafung gemäß § 99 Abs. 1, 1a, 1b und 2 StVO 1960 innerhalb der letzten fünf Jahre;
+- 2. mindestens dreijähriger Besitz der Lenkberechtigungsklasse, für die Fahrsicherheitstrainings durchgeführt werden sollen;
+- 3. kein Entzug der Lenkberechtigung wegen eines der in § 7 Abs. 3 FSG genannten Delikte innerhalb der letzten fünf Jahre;
 - 4. keine Bestrafung wegen gerichtlicher Delikte, die mit einer Freiheitsstrafe von mehr als sechs Monaten bedroht sind;
 - 5. Ausbildung in den Fachbereichen Psychologie und Pädagogik, die zu umfassen hat:
-  - a) im psychologischen Bereich im Ausmaß von acht Stunden:
+  - a) im psychologischen Bereich im Ausmaß von acht Unterrichtseinheiten:
     - aa) wahrnehmungspsychologische und leistungsspezifische Phänomene im Straßenverkehr,
     - bb) lerntheoretische Prinzipien im Rahmen des Fahrsicherheitstrainings
     - cc) verkehrspsychologische Grundlagen, insbesondere wie Unfallursachenforschung mit Schwerpunkt auf Fahranfänger, spezifische Lenkerrisikogruppen, Beeinträchtigung der Verkehrstüchtigkeit und Bedeutung der realistischen Selbsteinschätzung als Kraftfahrer;
-  - b) im pädagogischen Bereich im Ausmaß von 15 Stunden:
+  - b) im pädagogischen Bereich im Ausmaß von 15 Unterrichtseinheiten:
     - aa) pädagogische Aufgaben des Fahrinstruktors, insbesondere Vorbildfunktion sowie positive und negative Imageseiten des Fahrinstruktors,
     - bb) Didaktik des Fahrtechnikunterrichts mit Darbietungsmöglichkeiten von Unterrichtsinhalten sowie Präsentations- und Moderationstechniken;
 - 6. theoretische und praktische Ausbildung entsprechend der angestrebten Instruktorenqualifikation in folgendem Ausmaß:
-  - a) 16 Stunden allgemeine Ausbildung,
-  - b) je acht Stunden Ausbildung pro angestrebter Klasse
+  - a) 16 Unterrichtseinheiten allgemeine Ausbildung mit folgenden Inhalten:
+    - aa) rechtliche Grundlagen der zweiten Ausbildungsphase,
+    - bb) physikalische Grundlagen,
+    - cc) fahrdynamische Grundlagen,
+    - dd) Fahrzeugtechnik,
+    - ee) Assistenzsysteme,
+  - b) je acht Unterrichtseinheiten Ausbildung pro angestrebter Klasse mit folgenden Inhalten:
+    - aa) Vermitteln der Inhalte des entsprechenden Lehrplanes
+    - bb) praktisches Durchführen der Übungen,
   - c) Teilnahme an mindestens drei Fahrsicherheitstrainings pro angestrebter Klasse.
-Die Ausbildung gemäß Z 5 lit. a ist von Verkehrspsychologen durchzuführen, die gemäß § 7 Abs. 2 der Verordnung über verkehrspsychologische Nachschulungen (Nachschulungsverordnung – FSG-NV), BGBl. II Nr. 357/2002, zur Ausbildung von Psychologen zur Durchführung von Nachschulungen befugt sind. Die Ausbildung gemäß Z 5 lit. b ist von Personen durchzuführen, die zur Ausbildung des Fachgebietes „Pädagogik II“ im Rahmen der Fahrschullehrerausbildung gemäß Anlage 10d Z 1 Abschnitt 13 der Kraftfahrgesetz-Durchführungsverordnung 1967 (BGBl. Nr. 399/1967 in der Fassung BGBl. II Nr. 376/2002) befugt sind. Die Ausbildung gemäß Z 6 hat in einer der in § 4a Abs. 6 Z 1 FSG genannten Institutionen oder beim Fachverband der Fahrschulen zu erfolgen. Für Fahrlehrer entfällt die Voraussetzung gemäß Z 5. Für Instruktoren und Fahrlehrer entfällt die Voraussetzung gemäß Z 6 lit.c, wenn sie in den letzten zwei Jahren bereits Fahrsicherheitstrainingskurse der angestrebten Klasse geleitet haben. Die Voraussetzungen gemäß Z 5 und 6 entfallen für Instruktoren oder Fahrlehrer, die bereits mindestens 40 Kurse je angestrebter Klasse als Instruktor für Fahrsicherheitstrainings geleitet haben.
+Die Ausbildung gemäß Z 5 lit. a ist durchzuführen
+- 1. von Kursleitern gemäß § 7 Abs. 1 der Verordnung über verkehrspsychologische Nachschulungen (Nachschulungsverordnung – FSG-NV), BGBl. II Nr. 357/2002 in der Fassung BGBl. II Nr. 208/2024,
+- 2. von Verkehrspsychologen, die gemäß § 7 Abs. 2 FSG-NV zur Ausbildung von Psychologen zur Durchführung von Nachschulungen befugt sind,
+- 3. von Verkehrspsychologen gemäß § 20 Abs. 1 der Führerscheingesetz-Gesundheitsverordnung (FSG-GV), BGBl. II Nr. 322/1997 in der Fassung BGBl. II Nr. 209/2024 oder
+- 4. von Personen, die Lehrkräfte gemäß § 64d Abs. 4 Z 5 und 7 KDV 1967 sind.
+Die Ausbildung gemäß Z 5 lit. b ist von Instruktoren, die zumindest 75 Fahrsicherheitstrainings geleitet haben (unabhängig davon, ob diese für Klasse A oder B durchgeführt wurden) oder von Fahrschullehrern durchzuführen. Die Ausbildung gemäß Z 6 hat in einer der in § 4a Abs. 6 Z 1 FSG genannten Institutionen oder beim Fachverband der Fahrschulen zu erfolgen, wobei diese Stellen die genannten persönlichen Voraussetzungen der Ausbildner nachweislich zu überprüfen haben. Die genannten Institutionen und der Fachverband der Fahrschulen haben dafür Sorge zu tragen, dass für die Ausbildung gemäß Z 6 lit. a und b nur geeignete Personen herangezogen werden, die zumindest 75 Fahrsicherheitstrainings geleitet haben, unabhängig davon, ob diese für Klasse A oder B durchgeführt wurden. Für Fahrlehrer entfällt die Voraussetzung gemäß Z 5. Für Instruktoren und Fahrlehrer entfällt die Voraussetzung gemäß Z 6 lit.c, wenn sie in den letzten zwei Jahren bereits Fahrsicherheitstrainingskurse der angestrebten Klasse geleitet haben. Die Voraussetzungen gemäß Z 5 und 6 entfallen für Instruktoren oder Fahrlehrer, die bereits mindestens 40 Kurse je angestrebter Klasse als Instruktor für Fahrsicherheitstrainings geleitet haben.
+(4a) Instruktoren, deren zehnjähriger Bestellungszeitraum gemäß Abs. 6 dritter Satz im Zeitraum von 1. Jänner 2030 bis 31. Dezember 2034 endet, haben anlässlich der Verlängerung ihrer Bestellung aufgrund der Entscheidung der Kommission gemäß § 4a Abs. 6 FSG die Absolvierung einer Weiterbildung im Ausmaß von 20 Unterrichtseinheiten nachzuweisen. Endet dieser Bestellungszeitraum nach dem 31. Dezember 2034, ist anlässlich der Verlängerung ihrer Bestellung die Absolvierung einer Weiterbildung im Ausmaß von 40 Unterrichtseinheiten nachzuweisen. Das Ausmaß der Weiterbildung richtet sich nach dem Zeitpunkt des Endes des zehnjährigen Bestellungszeitraumes. Die Weiterbildung ist nach den Richtlinien der in § 4a Abs. 6 FSG genannten Institutionen oder des Fachverbandes der Fahrschulen durchzuführen. Die Absolvierung der Weiterbildung ist ausschließlich durch die in § 4a Abs. 6 FSG genannte Kommission zu beurteilen. Instruktoren, die gleichzeitig Fahr(schul)lehrer sind, haben die Weiterbildung zusätzlich zu der Weiterbildung gemäß § 116 Abs. 9 KFG 1967 zu absolvieren.
 (5) Das Fahrsicherheitstraining darf nur auf einem im Bundesgebiet gelegenen Übungsplatz durchgeführt werden, dessen Absicherung eine Gefährdung von nicht mit dem Übungsbetrieb in Verbindung stehenden Personen oder eine Beschädigung solcher Sachen ausschließt und der hinsichtlich der Größe und Ausstattung folgenden Mindestkriterien entspricht:
-- 1. Vorhandensein eines Platzes mit einer Länge von mindestens 150 Metern und einer Breite von mindestens 40 Metern (nutzbare Fläche von mindestens 6000 m²);
-- 2. Vorhandensein einer permanenten Rutschfläche mit einer Länge von mindestens 40 Metern und einer Breite von mindestens vier Metern, um Bremsübungen mit einer Geschwindigkeit von mindestens 50 km/h am Beginn der Rutschfläche durchführen zu können. Vor der Rutschfläche muss eine mindestens 50 Meter lange und mindestens 3 Meter breite Anlaufspur vorhanden sein, wobei die unmittelbar vor der Rutschfläche befindlichen 30 Meter der Anlaufspur eine gerade Verlängerung derselben darstellen müssen. Ab Beginn dieser Rutschfläche muss beidseitig ein befestigter (asphaltierter oder betonierter) Sturzraum von mindestens 3 Metern Breite vorhanden sein, der sich nach höchstens 15 Metern auf mindestens 8 Meter verbreitert und sich in der gesamten Breite (Breite der Rutschfläche und des Sturzraumes zu beiden Seiten) entlang der Rutschfläche und bis 30 Meter nach dem Ende der Rutschfläche erstreckt;
-- 3. Vorhandensein einer Rutschfläche in einer Kreisbahn in einem Sektor von mindestens 90 Grad, einem Außenradius von mindestens 20 Metern und einer Breite von mindestens vier Metern, um mit einer Geschwindigkeit von mindestens 30 km/h am Beginn der Rutschfläche Kurvenfahrten und Kurvenbremsübungen durchführen zu können. Ab Beginn dieser Rutschfläche muss beidseitig ein befestigter (asphaltierter oder betonierter) Sturzraum von mindestens 2 Metern Breite vorhanden sein, der sich auf der Kurvenaußenseite nach höchstens 10 Metern auf mindestens 8 Meter verbreitert und sich in der gesamten Breite (Breite der Rutschfläche und des Sturzraumes zu beiden Seiten) entlang der Rutschfläche und bis 15 Meter nach Ende der Rutschfläche erstreckt. Diese Rutschfläche ist nicht erforderlich, wenn die Übungen gemäß Abs. 2 Z 2 lit. e und f mit einem Skid-car durchgeführt werden können;
-- 4. Für die Abhaltung von Fahrsicherheitstrainings der Klasse A ist innerhalb des Übungsplatzes ein rutschflächenfreier befestigter (asphaltierter oder betonierter) Bereich von mindestens 1.500 m² mit einer Mindestlänge von 120 Metern notwendig, der die gefahrlose Durchführung der in Abs. 3 Z 2 vorgeschriebenen Übungen ermöglicht;
+- 1. Vorhandensein eines Platzes mit einer für das Fahrsicherheitstraining nutzbaren Übungsfläche von mindestens 6 000 m² (ohne Einbeziehung sonstiger nicht für das Training zu Verfügung stehende Flächen wie Parkflächen, Gebäude, Container oder dgl.), innerhalb der eine befestigte (asphaltierte oder betonierte) rechteckige Fläche mit einer Länge von mindestens 70 Metern und einer Breite von mindestens 21 Metern integriert ist, in welcher eine permanente Rutschfläche vorhanden ist;
+- 2. Die in Z 1 genannte permanente Rutschfläche hat einer Länge von mindestens 40 Metern und einer Breite von mindestens fünf Metern zu entsprechen, um Bremsübungen mit einer Geschwindigkeit von mindestens 50 km/h am Beginn der Rutschfläche durchführen zu können. Vor der Rutschfläche muss eine mindestens 50 Meter lange und mindestens 3 Meter breite Anlaufspur vorhanden sein, wobei die unmittelbar vor der Rutschfläche befindlichen 30 Meter der Anlaufspur eine gerade Verlängerung derselben darstellen müssen. Ab Beginn dieser Rutschfläche muss beidseitig ein befestigter (asphaltierter oder betonierter) Sturzraum von mindestens 3 Metern Breite vorhanden sein, der sich nach höchstens 15 Metern auf mindestens 8 Meter verbreitert und sich in der gesamten Breite (Breite der Rutschfläche und des Sturzraumes zu beiden Seiten) entlang der Rutschfläche und bis 30 Meter nach dem Ende der Rutschfläche erstreckt. Weiters haben Markierungen (Bodenmarkierungen, Pylonen oder dgl.) vorhanden zu sein, die es ermöglichen einen Bremswegvergleich durchzuführen.
+- 3. Vorhandensein einer Kreisbahn mit einem Außenradius von mindestens 20 Metern. Innerhalb dieser Kreisbahn muss sich eine Rutschfläche befinden, die folgende Merkmale aufweist:
+  - a) Innenradius von mindestens 5 Metern,
+  - b) Breite der Rutschfläche von mindestens 5 Metern,
+  - c) die Rutschfläche muss sich mindestens über einen Sektor von 150 Grad erstrecken,
+  - d) ab Beginn der Rutschfläche muss ein beidseitig befestigter (asphaltierter oder betonierter) Sturzraum von mindestens 2 Metern Breite vorhanden sein, der sich auf der Kurvenaußenseite nach höchstens 10 Metern auf mindestens 8 Meter verbreitert und sich in der gesamten Breite (Breite der Rutschfläche und des Sturzraumes zu beiden Seiten) entlang der Rutschfläche und bis 15 Meter nach Ende der Rutschfläche erstreckt,
+um mit einer Geschwindigkeit von mindestens 30 km/h am Beginn der Rutschfläche Kurvenfahrten und Kurvenbremsübungen durchführen zu können.
+- 4. Für die Abhaltung von Fahrsicherheitstrainings der Klasse A ist innerhalb des Übungsplatzes ein rutschflächenfreier befestigter (asphaltierter oder betonierter) Bereich von mindestens 2 000 m² mit einer Mindestlänge von 150 Metern notwendig, der die gefahrlose Durchführung der in Abs. 3 Z 2 vorgeschriebenen Übungen ermöglicht, weiters muss eine Kurve mit einem Innenradius von zumindest 6 Metern und einem anschließenden Fahrstreifen mit einer Mindestbreite von 2,5 Metern, die sich in einem Sektor von mindestens 180 Grad erstreckt, zumindest mittels Pylonen darstellbar sein;
 - 5. Vorhandensein einer Bewässerungsanlage, mit der die ständige Bewässerung der Rutschfläche möglich ist, wobei die Verwendung von chemischen Gleitmitteln nicht gestattet ist;
 - 6. Vorhandensein einer Geschwindigkeitsmessanlage mit Großanzeige, die es dem Teilnehmer und dem Instruktor ermöglicht, die am Beginn der Rutschfläche gefahrene Geschwindigkeit abzulesen;
 - 7. Vorhandensein von Sprechfunk in jedem teilnehmenden Fahrzeug und für den Instruktor;
@@ -468,11 +490,11 @@ Während der Durchführung der praktischen Übungen des Fahrsicherheitstrainings
 zu entscheiden. Die Entscheidung der Kommission über die im ersten Satz genannten Berechtigungen darf nur für die Dauer von zehn Jahren erfolgen. Danach ist eine neuerliche Entscheidung der Kommission erforderlich. Weiters sind die Inhalte des Fahrsicherheitstrainings gemäß Abs. 2 und 3 von dieser Kommission konkret festzulegen. Liegen die Voraussetzungen gemäß Z 1 und 2 nicht mehr vor, ist die zuständige Behörde zu verständigen. Diese hat die jeweilige Berechtigung durch einen Bescheid zu widerrufen. Die Kommission entscheidet mit Stimmenmehrheit, wobei die in § 4a Abs. 6 Z 1 FSG genannten Vereine nur eine Stimme haben.
 
 ## § 13c
-<!-- {"label":"§ 13c","id":"NOR40169662","since":"2015-03-13","amended_by":"BGBl. II Nr. 54/2015"} -->
+<!-- {"label":"§ 13c","id":"NOR40274494","since":"2026-01-01","amended_by":"BGBl. II Nr. 318/2025"} -->
 
 **Verkehrspsychologisches Gruppengespräch und Gefahrenwahrnehmungstraining**
 § 13c. (1) Im Rahmen des verkehrspsychologischen Gruppengesprächs sind die für Fahranfänger klassenspezifischen typischen Unfalltypen, insbesondere der Alleinunfall und die zugrunde liegenden Unfallrisiken, wie beispielsweise Selbstüberschätzung, geringe soziale Verantwortungsbereitschaft oder Auslebenstendenzen unter aktiver Mitarbeit der Teilnehmer zu erarbeiten. Darüber hinaus hat auch eine individuelle Risikobetrachtung zu erfolgen, wobei die Teilnehmer dahin gehend anzuleiten sind, sich über potentiell unfallkausale persönliche Schwächen im Allgemeinen, aber vor allem auch im speziellen Zusammenhang mit situationsspezifischen Außenreizen (die zu erhöhter Irritierbarkeit, erhöhter Impulsivität, situationsspezifischer reaktiver Aggressivität oder Selbstüberforderung führen können) sowie mit Alkohol- oder Suchtmittelmissbrauch bewusst zu werden und darauf aufbauend individuelle unfallpräventive Lösungsstrategien zu erarbeiten.
-(2) Das verkehrspsychologische Gruppengespräch ist in Gruppen von mindestens sechs und höchstens zwölf Teilnehmern durchzuführen und hat bei Besitzern einer Lenkberechtigung der Klasse B zwei, bei Besitzern einer Lenkberechtigung der Klassen A1, A2 oder A eineinhalb Unterrichtseinheiten zu umfassen.
+(2) Das verkehrspsychologische Gruppengespräch ist in Gruppen von mindestens vier und höchstens zwölf Teilnehmern durchzuführen und hat bei Besitzern einer Lenkberechtigung der Klasse B zwei, bei Besitzern einer Lenkberechtigung der Klassen A1, A2 oder A eineinhalb Unterrichtseinheiten zu umfassen.
 (3) Zur Durchführung des verkehrspsychologischen Gruppengesprächs befugt sind unbeschadet der Bestimmungen des Abs. 4 Psychologen gemäß § 4 des Psychologengesetzes 2013, BGBl. I Nr. 182/2013 in der Fassung BGBl. I Nr. 32/2014, die eine Ausbildung zum
 - 1. Kursleiter gemäß § 7 Abs. 1 der Verordnung über verkehrspsychologische Nachschulungen (Nachschulungsverordnung – FSG-NV), BGBl. II Nr. 357/2002, oder
 - 2. Verkehrspsychologen gemäß § 20 Abs. 1 und 2 der Führerscheingesetz-Gesundheitsverordnung (FSG-GV), BGBl. II Nr. 322/1997 in der Fassung BGBl. II Nr. 427/2002
