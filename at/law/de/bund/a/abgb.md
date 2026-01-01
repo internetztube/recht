@@ -4867,6 +4867,11 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 - 4. wenn jemand den Leichtsinn, die Zwangslage, Verstandesschwäche, Unerfahrenheit oder Gemütsaufregung eines anderen dadurch ausbeutet, daß er sich oder einem Dritten für eine Leistung eine Gegenleistung versprechen oder gewähren läßt, deren Vermögenswert zu dem Werte der Leistung in auffallendem Mißverhältnisse steht.
 (3) Eine in Allgemeinen Geschäftsbedingungen oder Vertragsformblättern enthaltene Vertragsbestimmung, die nicht eine der beiderseitigen Hauptleistungen festlegt, ist jedenfalls nichtig, wenn sie unter Berücksichtigung aller Umstände des Falles einen Teil gröblich benachteiligt.
 
+## § 879a
+<!-- {"label":"§ 879a","id":"NOR40274259","since":"2026-01-01","amended_by":"BGBl. I Nr. 110/2025"} -->
+
+§ 879a. Bei Wertsicherungsvereinbarungen für Dauerschuldverhältnisse ist bei der Beurteilung der Frage, ob durch Bezugnahme auf eine vor dem Vertragsabschlusszeitpunkt liegende Indexzahl eine gröbliche Benachteiligung nach § 879 Abs. 3 vorliegt, neben dem zeitlichen Abstand auch zu berücksichtigen, ob wegen einer Vielzahl gleichartiger Verträge eine parallel laufende Wertsicherung all dieser Verträge zweckmäßig ist. Von einer gröblichen Benachteiligung nach § 879 Abs. 3 ist jedenfalls dann nicht auszugehen, wenn wegen zwingender gesetzlicher Vorgaben die bis zum Vertragsabschlusszeitpunkt verstrichene Zeit bei der Entgeltbemessung nicht berücksichtigt werden konnte.
+
 ## § 880
 <!-- {"label":"§ 880","id":"NOR12018603","since":"1812-01-01"} -->
 

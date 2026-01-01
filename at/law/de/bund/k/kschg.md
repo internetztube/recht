@@ -127,7 +127,7 @@ language_status: "official"
 § 5c. Unternehmer, die Gewinnzusagen oder andere vergleichbare Mitteilungen an bestimmte Verbraucher senden und durch die Gestaltung dieser Zusendungen den Eindruck erwecken, daß der Verbraucher einen bestimmten Preis gewonnen habe, haben dem Verbraucher diesen Preis zu leisten; er kann auch gerichtlich eingefordert werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40045312","since":"2004-01-01","amended_by":"BGBl. I Nr. 91/2003"} -->
+<!-- {"label":"§ 6","id":"NOR40274264","since":"2026-01-01","amended_by":"BGBl. I Nr. 110/2025"} -->
 
 **Unzulässige Vertragsbestandteile**
 § 6. (1) Für den Verbraucher sind besonders solche Vertragsbestimmungen im Sinn des § 879 ABGB jedenfalls nicht verbindlich, nach denen
@@ -150,7 +150,7 @@ language_status: "official"
 - 1. der Unternehmer ohne sachliche Rechtfertigung vom Vertrag zurücktreten kann;
 - 2. dem Unternehmer das Recht eingeräumt wird, seine Pflichten oder den gesamten Vertrag mit schuldbefreiender Wirkung einem Dritten zu überbinden, der im Vertrag nicht namentlich genannt ist;
 - 3. der Unternehmer eine von ihm zu erbringende Leistung einseitig ändern oder von ihr abweichen kann, es sei denn, die Änderung beziehungsweise Abweichung ist dem Verbraucher zumutbar, besonders weil sie geringfügig und sachlich gerechtfertigt ist;
-- 4. dem Unternehmer auf sein Verlangen für seine innerhalb von zwei Monaten nach der Vertragsschließung zu erbringende Leistung ein höheres als das ursprünglich bestimmte Entgelt zusteht;
+- 4. dem Unternehmer auf sein Verlangen für seine innerhalb von zwei Monaten nach der Vertragsschließung zu erbringende Leistung ein höheres als das ursprünglich bestimmte Entgelt zusteht, es sei denn, es handelt sich um ein Dauerschuldverhältnis, das darauf angelegt ist, dass die Leistung des Unternehmers nicht innerhalb von zwei Monaten nach der Vertragsschließung vollständig zu erbringen ist;
 - 5. eine Pflicht des Unternehmers zum Ersatz eines Schadens an einer Sache, die er zur Bearbeitung übernommen hat, ausgeschlossen oder beschränkt wird;
 - 6. Ansprüche des Verbrauchers aus § 908 ABGB eingeschränkt oder ausgeschlossen werden;
 - 7. ein Rechtsstreit zwischen dem Unternehmer und dem Verbraucher durch einen oder mehrere Schiedsrichter entschieden werden soll.
