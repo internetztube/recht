@@ -166,7 +166,7 @@ Der Bundesminister für Finanzen hat im Einvernehmen mit dem Bundeskanzler unter
 Weist ein Steuerschuldner nach, dass der gemeine Wert des Grundstückes im Zeitpunkt des Entstehens der Steuerschuld geringer ist als der nach der Verordnung ermittelte Grundstückswert, gilt der geringere gemeine Wert als Grundstückswert. Erfolgt dieser Nachweis durch Vorlage eines Schätzungsgutachtens, das von einem allgemein beeideten und gerichtlich zertifizierten Immobiliensachverständigen erstellt wurde, hat der von diesem festgestellte Wert die Vermutung der Richtigkeit für sich.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40273539","since":"2025-12-24","amended_by":"BGBl. I Nr. 97/2025"} -->
+<!-- {"label":"§ 7","id":"NOR40273538","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Tarif**
 § 7. (1) 1. a) Ein Erwerb gilt als
@@ -203,7 +203,7 @@ Folgende Erwerbsvorgänge eines Erwerbers innerhalb der letzten fünf Jahre sind
 (4) Bei Erwerben durch Erbanfall entsteht die Steuerschuld mit der Rechtskraft des Beschlusses über die Einantwortung und bei Erwerben durch Vermächtnis mit Bestätigung des Verlassenschaftsgerichts gemäß § 182 Abs. 3 Außerstreitgesetz, BGBl. I Nr. 111/2003, in der jeweils geltenden Fassung.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40269932","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 9","id":"NOR40273543","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Steuerschuldner**
 § 9. Steuerschuldner sind
@@ -211,8 +211,9 @@ Folgende Erwerbsvorgänge eines Erwerbers innerhalb der letzten fünf Jahre sind
 - 2. beim Enteignungsverfahren und beim Zuschlag im Zwangsversteigerungsverfahren
 der Erwerber,
 - 2a. bei Erwerben gemäß § 1 Abs. 1 Z 4 jene Person, die das Kaufanbot annimmt und jene Person, die das Kaufanbot unmittelbar an diese Person übertragen hat,
-  - 3. a) bei der Änderung des Gesellschafterbestandes gemäß § 1 Abs. 3 Z 1 die Gesellschaft,
-  - b) bei der Vereinigung der Anteile gemäß § 1 Abs. 3 Z 2, derjenige, in dessen Hand die Anteile vereinigt werden.
+- 3. bei einem Erwerbsvorgang aufgrund eines Vorganges
+  - a) der sowohl die Voraussetzungen des § 1 Abs. 3 Z 1 als auch Z 2 erfüllt oder ausschließlich die Voraussetzungen des § 1 Abs. 3 Z 2 erfüllt, derjenige in dessen Hand die Anteile vereinigt werden, oder
+  - b) der ausschließlich die Voraussetzungen des § 1 Abs. 3 Z 1 erfüllt, die Gesellschaft,
 - 4. bei allen übrigen Erwerbsvorgängen
 die am Erwerbsvorgang beteiligten Personen.
 
