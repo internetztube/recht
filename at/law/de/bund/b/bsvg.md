@@ -634,7 +634,7 @@ bei Einheitswerten
 (6) Die Gutschriften sind jeweils im Rahmen der Beitragsvorschreibung für das zweite Quartal auf den Beitragskonten der Betriebsführer flüssig zu machen.
 
 ## § 24g
-<!-- {"label":"§ 24g","id":"NOR40261488","since":"2024-05-01","amended_by":"BGBl. I Nr. 46/2024"} -->
+<!-- {"label":"§ 24g","id":"NOR40259163","since":"2024-01-01","amended_by":"BGBl. I Nr. 189/2023"} -->
 
 **Beitragsübernahme des Bundes für erwerbstätige Pensionsbezieher/innen**
 § 24g. (1) Wird neben dem Bezug einer Pensionsleistung aus eigener Pensionsversicherung ab dem Monatsersten nach Erreichung des Regelpensionsalters eine die Pflichtversicherung nach diesem Bundesgesetz begründende Erwerbstätigkeit ausgeübt, so trägt der Bund abweichend von § 24 Abs. 2 Z 1 den auf die Pflichtversicherten entfallenden Teil des Beitrages zur Pensionsversicherung bis zum Ausmaß von 10,25% des zweifachen Betrages nach § 5 Abs. 2 ASVG.
@@ -1016,14 +1016,14 @@ mit dem Anpassungsfaktor (§ 45) zu vervielfachen. Lit. b ist nicht anzuwenden, 
 (2) Bei der Anwendung des § 123 Abs. 5 bis 7 ist ein im Anschluss an einen Entgeltbezug bestehender Anspruch auf Krankengeld dem Erwerbseinkommen im Ausmaß des vorher bezogenen Entgeltes gleichgestellt; weiters zählen bei der Anwendung dieser Bestimmungen Beträge, die für einen größeren Zeitraum als den Kalendermonat gebühren (zB Weihnachts- und Urlaubsgeld, Sonderzahlungen, Belohnungen), nicht zum Erwerbseinkommen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40018024","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 57","id":"NOR40275088","since":"2026-01-01","amended_by":"BGBl. I Nr. 105/2025"} -->
 
 **Jahresausgleich bei Anspruch auf Teilpension**
 § 57. (1) Besteht in einem Kalenderjahr Anspruch auf Teilpension, so ist deren Höhe unter Berücksichtigung des während des gesamten Kalenderjahres erzielten Erwerbseinkommens – nach den in Betracht kommenden Bestimmungen über die Teilpension – von Amts wegen neu zu ermitteln, wenn der (die) Pensionsberechtigte in Kalendermonaten, in denen Anspruch auf Teilpension bestand, ein unterschiedlich hohes Erwerbseinkommen erzielte. Als monatlich erzieltes Erwerbseinkommen gilt dabei das durchschnittliche Erwerbseinkommen aus jenen Kalendermonaten, in denen Teilpensionsanspruch bestand.
 (2) Ist die gemäß Abs. 1 ermittelte Teilpension höher als die bereits ausgezahlte, so ist der Unterschiedsbetrag dem (der) Pensionsberechtigten zu erstatten; ist die gemäß Abs. 1 ermittelte Teilpension niedriger als die bereits ausgezahlte, so ist der Unterschiedsbetrag aufzurechnen (§ 67 Abs. 1 Z 5).
 
 ## § 57a
-<!-- {"label":"§ 57a","id":"NOR40022591","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2001"} -->
+<!-- {"label":"§ 57a","id":"NOR40275089","since":"2026-01-01","amended_by":"BGBl. I Nr. 105/2025"} -->
 
 **Zusammentreffen eines Pensionsanspruches aus eigener Pensionsversicherung mit einem Anspruch auf Krankengeld aus der Allgemeinen Sozialversicherung**
 § 57a. Trifft ein Pensionsanspruch aus eigener Pensionsversicherung, ausgenommen ein Anspruch auf Teilpension oder auf Alterspension, mit einem Anspruch auf Krankengeld zusammen, so ruht der Pensionsanspruch für die weitere Dauer des Krankengeldanspruches mit dem Betrag des Krankengeldes. Das Ruhen des Pensionsanspruches tritt auch dann ein, wenn während der Dauer der Verwirkung (§ 88 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes) oder Versagung (§ 142 des Allgemeinen Sozialversicherungsgesetzes) des Krankengeldanspruches die Pension anfällt oder wieder auflebt.
@@ -1244,7 +1244,7 @@ gewährt werden.
 (2) Über die Bestimmungen des Abs. 1 hinaus sind weiters Leistungen aus dem Versicherungsfall der Krankheit sowie Leistungen der chirurgischen und konservierenden Zahnbehandlung zu gewähren, wenn Versicherungsschutz aufgrund einer Pflichtversicherung oder einer Anspruchsberechtigung als Angehörige/r bestanden hat, die Erkrankung innerhalb von sechs Wochen nach dem Ende der Anspruchsberechtigung eintritt und kein anderer Anspruch auf Leistungen einer gesetzlichen Krankenversicherung oder einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers gegeben ist.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40211471","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 78","id":"NOR40275090","since":"2026-01-01","amended_by":"BGBl. I Nr. 105/2025"} -->
 
 **Anspruchsberechtigung für Angehörige**
 § 78. (1) Anspruch auf die Leistungen besteht für Angehörige,
@@ -1393,13 +1393,15 @@ durch einen Klinischen Psychologen oder eine Klinische Psychologin nach § 25 Ab
 (5) Die Satzung bestimmt unter Bedachtnahme auf Abs. 4, unter welchen Voraussetzungen für gehunfähig erkrankte Versicherte und Angehörige der Transport mit einem Krankentransportwagen zur Inanspruchnahme ärztlicher Hilfe sowie der Ersatz der Kosten für die Inanspruchnahme eines Lohnfuhrwerkes bzw. privaten Kraftfahrzeuges gewährt werden können. Die medizinische Notwendigkeit eines solchen Transportes muß ärztlich bescheinigt sein.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40264417","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
+<!-- {"label":"§ 86","id":"NOR40269478","since":"2026-01-01","amended_by":"BGBl. I Nr. 20/2025"} -->
 
 **Heilmittel**
 § 86. (1) Die Heilmittel umfassen
 - a) die notwendigen Arzneien und
 - b) die sonstigen Mittel, die zur Beseitigung oder Linderung der Krankheit oder zur Sicherung des Heilerfolges dienen.
-(2) Die Kosten der Heilmittel sind vom Versicherungsträger durch Abrechnung mit den Apotheken zu übernehmen. Ein Kostenanteil des Versicherten (§ 80 Abs. 2) ist nicht einzuheben. Die Apotheken übermitteln zum Zweck der Versorgungsforschung auch die der Abrechnung entsprechenden Daten, wenn keine Abrechnung des Heilmittels mit dem Träger der Krankenversicherung erfolgt, da die Rezeptgebühr nach Abs. 3 höher ist als der sonst der Krankenversicherung (inklusive Umsatzsteuer) verrechnete Preis.
+(2) Die Kosten der Heilmittel sind vom Versicherungsträger durch Abrechnung mit den Apotheken und Hausapotheken führenden Ärztinnen und Ärzten zu übernehmen. Ein Kostenanteil der/des Versicherten (§ 80 Abs. 2) ist nicht einzuheben. Erfolgt keine Abgabe auf Rechnung eines Trägers der Krankenversicherung, weil der Kassenverkaufspreis inklusive Umsatzsteuer niedriger ist als die Rezeptgebühr, übermitteln die Apotheken und Hausapotheken führenden Ärztinnen und Ärzte an den Dachverband mittels elektronischer Datenfernübertragung
+- 1. für die Ermittlung der in den Richtlinien nach § 30a Abs. 1 Z 15 ASVG vorgesehenen Obergrenze täglich die fortlaufende Nummer zur Identifikation des Rezepts, den Kassenverkaufspreis inklusive Umsatzsteuer des abgegeben Produkts, das Datum der Abgabe, den zuständigen Träger der Krankenversicherung, die Sozialversicherungsnummer und im Falle einer/eines anspruchsberechtigten Angehörigen die Sozialversicherungsnummer der versicherten Person,
+- 2. zum Zweck der Versorgungsforschung monatlich die fortlaufende Nummer zur Identifikation des Rezepts, die Vertragspartnernummer der verordnenden und der abgebenden Stelle, die Pharmazentralnummer und den Kassenverkaufspreis inklusive Umsatzsteuer des abgegebenen Produkts, die Anzahl der abgegebenen Packungen mit derselben Pharmazentralnummer, das Datum der Abgabe, den zuständigen Träger der Krankenversicherung, die Sozialversicherungsnummer und im Falle einer/eines anspruchsberechtigten Angehörigen die Sozialversicherungsnummer der versicherten Person.
 (3) Für jedes auf einem Rezept verordnete und auf Rechnung des Versicherungsträgers bezogene Heilmittel ist als Kostenbeteiligung eine Rezeptgebühr in der Höhe von 4,35 € (Anm. 1) zu zahlen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag. Der vervielfachte Betrag ist auf fünf Cent zu runden. Die Satzung kann, soweit dies für die Sicherstellung der finanziellen Leistungsfähigkeit des Versicherungsträgers erforderlich ist, die Rezeptgebühr im Fall des Abs. 5 als verminderte Rezeptgebühr, deren Höchstausmaß 50% der jeweils geltenden Rezeptgebühr nicht übersteigen darf, festsetzen. Die Rezeptgebühr ist bei Abgabe des Heilmittels an die abgebende Stelle für Rechnung des Versicherungsträgers zu zahlen. Die Zahlung ist von dieser Stelle auf dem Rezept zu vermerken.
 (4) Bei anzeigepflichtigen übertragbaren Krankheiten darf eine Rezeptgebühr nicht eingehoben werden.
 (5) Der Versicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten nach Maßgabe der vom Dachverband der Sozialversicherungsträger hiezu erlassenen Richtlinien von der Einhebung der Rezeptgebühr dann abzusehen, wenn durch die Satzung gemäß Abs. 3 nichts anderes bestimmt wird.
@@ -2076,7 +2078,7 @@ Ist ein Pensionist gleichzeitig Versicherter, so gilt er für die Feststellung d
 (6) Die §§ 155 bis 160 sind anzuwenden.
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR40172576","since":"2017-01-01","amended_by":"BGBl. I Nr. 79/2015"} -->
+<!-- {"label":"§ 123","id":"NOR40275091","since":"2026-01-01","amended_by":"BGBl. I Nr. 105/2025"} -->
 
 **Erwerbsunfähigkeitspension**
 § 123. (1) Anspruch auf Erwerbsunfähigkeitspension hat der (die) Versicherte, wenn
@@ -5266,7 +5268,7 @@ vermindert wird.
 Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die aus einer bereits zuerkannten Leistung abgeleitet sind, der Stichtag dieser Leistung maßgebend.
 
 ## § 337
-<!-- {"label":"§ 337","id":"NOR40200489","since":"2018-04-01","amended_by":"BGBl. I Nr. 7/2018"} -->
+<!-- {"label":"§ 337","id":"NOR40275092","since":"2026-01-01","amended_by":"BGBl. I Nr. 105/2025"} -->
 
 **Übergangsbestimmungen zur Hauptfeststellung 2014**
 § 337. (1) Personen, die am 31. März 2018 nicht der Pflichtversicherung in der Kranken- und Pensionsversicherung nach diesem Bundesgesetz unterliegen und nur durch das sozialversicherungsrechtliche Wirksamwerden der Hauptfeststellung der Einheitswerte für wirtschaftliche Einheiten des land- und forstwirtschaftlichen Vermögens zum 1. Jänner 2014 gemäß § 20c des Bewertungsgesetzes 1955 die Versicherungsgrenze von 1 500 Euro gemäß § 2 Abs. 2 dieses Bundesgesetzes erreichen oder überschreiten, bleiben weiterhin aus der Kranken- und Pensionsversicherung ausgenommen, solange nicht eine flächenmäßige Vergrößerung der am 31. März 2018 bewirtschafteten Betriebsfläche erfolgt. Gleiches gilt für Personen, die zum 31. März 2018 eine Korridorpension, eine Schwerarbeitspension oder eine vorzeitige Alterspension nach diesem oder einem anderen Bundesgesetz beziehen, hinsichtlich der für diese Pensionen maßgeblichen Grenze (§ 4 Abs. 6 Z 2 APG). Als flächenmäßige Vergrößerung ist dabei nur jener Sachverhalt anzusehen, bei dem die nach dem 31. März 2018 eingetretene Vergrößerung einen Ertragswert von zumindest 100 Euro erreicht oder übersteigt. Einer solchen flächenmäßigen Vergrößerung ist die Erhöhung des ideellen Anteils an einer bewirtschafteten Fläche gleichzuhalten.
@@ -6014,7 +6016,7 @@ bei sonstigem Anspruchsverlust vorzulegen. In begründeten Fällen, insbesondere
 § 415. Die §§ 140 Abs. 2 und Abs. 7 dritter Satz, 141 Abs. 1, 142 Abs. 4, 144 Abs. 4 zweiter Satz und § 147a Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 40/2025 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## § 416
-<!-- {"label":"§ 416","id":"NOR40272265","since":"2025-11-04","amended_by":"BGBl. I Nr. 72/2025"} -->
+<!-- {"label":"§ 416","id":"NOR40275093","since":"2026-01-01","amended_by":"BGBl. I Nr. 105/2025"} -->
 
 **Pensionsanpassung 2026**
 § 416. (1) Abweichend von § 46 Abs. 1 erster Satz sowie Abs. 2 und 2a ist die Pensionserhöhung für das bzw. im Kalenderjahr 2026 nicht mit dem Anpassungsfaktor, sondern wie folgt vorzunehmen: Das Gesamtpensionseinkommen (Abs. 2) ist zu erhöhen
