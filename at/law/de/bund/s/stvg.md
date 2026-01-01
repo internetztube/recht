@@ -332,6 +332,31 @@ automationsunterstützt verarbeiten, soweit dies in den Fällen des § 38 DSG er
 - 4. ein Verhalten setzt, das mit dem Ansehen des Amtes unvereinbar ist.
 (4) Über die Enthebung nach Abs. 3 Z 1, 2 und 4 hat das Gericht, das im Sinne des § 90 RStDG, BGBl. Nr. 305/1961, Dienstgericht wäre, in dem nach § 93 Abs. 1 RStDG vorgesehenen Verfahren, über die Enthebung nach Abs. 3 Z 3 das Gericht, das im Sinne des § 111 RStDG Disziplinargericht wäre, in dem nach §§ 112 bis 120, 122 bis 149, 151, 152 lit. a, 153, 154, 155 Abs. 1, 157, 161 bis 165 RStDG vorgesehenen Verfahren mit der Maßgabe zu entscheiden, dass außer der Enthebung keine Strafe verhängt werden darf.
 
+## § 18c
+<!-- {"label":"§ 18c","id":"NOR40269750","since":"2026-01-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+
+**Senate für bedingte Entlassungen**
+§ 18c. (1) In Verfahren nach § 16 Abs. 2 Z 12, sofern die Strafzeit mehr als drei Jahre beträgt oder bei lebenslangen Freiheitsstrafen, steht die Entscheidung einem Senat zu. Der Senat setzt sich aus einem Richter, welcher den Vorsitz führt, und zwei fachkundigen Laienrichtern zusammen.
+(2) Von der Entscheidung in Verfahren gemäß Abs. 1 ist ausgeschlossen:
+- 1. ein fachkundiger Laienrichter, der sich in diesem Verfahren nach § 152 Abs. 2 geäußert hat oder nach § 152a Abs. 2 gehört wurde, oder der gegenüber einer Person, die eine solche Stellungnahme abgegeben hat, weisungsgebunden ist;
+- 2. ein Mitglied des Senates, wenn andere Gründe vorliegen, die geeignet sind, seine volle Unbefangenheit in Zweifel zu ziehen.
+(3) Der Vorsitzende hat für jedes Verfahren die Sitzungen des Senates nach Bedarf anzuberaumen, die zur Vorbereitung der Sitzung dienenden Verfügungen zu treffen und die Sitzungen zu leiten.
+(4) Ein Senat ist beschlussfähig, wenn alle Mitglieder anwesend sind. Verhinderte Mitglieder des Senates sind durch die Ersatzmitglieder in der in der Geschäftsverteilung festgelegten Reihenfolge zu vertreten.
+(5) Jeder Abstimmung hat eine Beratung vorauszugehen. Die fachkundigen Laienrichter geben ihre Stimme vor dem Richter ab. Das Gericht entscheidet mit der Mehrheit der Stimmen. Eine Stimmenthaltung ist unzulässig.
+(6) Über die Beratung und Abstimmung ist ein Protokoll zu führen.
+(7) Über eine Zurückweisung eines Antrags, welcher die zeitliche Voraussetzung (§ 46 Abs. 1 StGB) nicht erfüllt oder von einer nicht berechtigten Person eingebracht wurde (§ 152 Abs. 1), entscheidet der Vorsitzende mit Beschluss.
+
+## § 18d
+<!-- {"label":"§ 18d","id":"NOR40269751","since":"2026-01-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+
+**Fachkundige Laienrichter für bedingte Entlassungen**
+§ 18d. (1) Die Tätigkeit als fachkundiger Laienrichter gemäß Abs. 2 Z 1 ist eine dienstliche Aufgabe. Das Amt des fachkundigen Laienrichters gemäß Abs. 2 Z 2 ist ein Ehrenamt. Die fachkundigen Laienrichter und Ersatzlaienrichter sind in Ausübung ihres Amtes unabhängig; sie haben hiebei die mit dem Richteramt verbundenen Befugnisse in vollem Umfang.
+(2) Fachkundige Laienrichter müssen österreichische Staatsbürger sein. Sie dürfen nicht wegen einer vorsätzlich begangenen strafbaren Handlung rechtskräftig verurteilt worden sein, außer die Strafe ist getilgt. Als fachkundige Laienrichter sind zu bestellen:
+- 1. ein Bundesbediensteter des Dienststandes aus dem Kreis der Anstaltsleiter, deren Stellvertreter oder sonstiger erfahrener Strafvollzugsbediensteter sowie
+- 2. eine im Geschäftsfeld der Bewährungshilfe erfahrene und hauptamtlich tätige Person aus einer Dienst- und Geschäftsstelle für Bewährungshilfe oder einer Vereinigung, die mit Aufgaben der Bewährungshilfe betraut ist.
+(3) § 18a Abs. 3, Abs. 4 zweiter bis vierter Satz und Abs. 5 sowie § 18b Abs. 4 sind anzuwenden, bei fachkundigen Laienrichtern gemäß Abs. 2 Z 1 zusätzlich auch § 18a Abs. 6 und § 18b Abs. 1 bis 3. Für fachkundige Laienrichter gemäß Abs. 2 Z 2 gilt § 18b Abs. 1 bis 3 sinngemäß. Die erste Funktionsperiode beginnt mit 1. Jänner 2026.
+(4) Fachkundige Laienrichter gemäß Abs. 2 Z 2 haben Anspruch auf Ersatz der Reise- und Aufenthaltskosten entsprechend den für Zeugen geltenden Bestimmungen des GebAG.
+
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12028179","since":"1970-01-01"} -->
 
@@ -1532,13 +1557,15 @@ die den in Abs. 1 bezeichneten Organen zur Erfüllung ihrer Aufgaben von ihrer v
 (4) Im übrigen gilt § 134 dem Sinne nach.
 
 ## § 144
-<!-- {"label":"§ 144","id":"NOR12037148","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 144","id":"NOR40269740","since":"2026-01-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Dritter Unterabschnitt**
 **Vorbereitung der Entlassung**
 **Entlassungsvollzug**
 § 144. (1) Vor der Entlassung sind die Strafgefangenen zur Vorbereitung auf das Leben in Freiheit im vermehrten Ausmaß erzieherisch (§ 56) und fürsorgerisch zu betreuen.
 (2) Soweit dies nach den Einrichtungen der Anstalt möglich ist, sind Strafgefangenen, von denen zu erwarten ist, daß sie die Lockerungen nicht mißbrauchen werden, im Entlassungsvollzug eine oder mehrere der im § 126 erwähnten Lockerungen zu gewähren.
+(3) Zur Vorbereitung einer Entscheidung nach den §§ 144 und 145 oder einer bedingten Entlassung sollen die Vollzugsbehörde erster Instanz, die Staatsanwaltschaft und das Vollzugsgericht im Einzelfall die hierzu notwendigen Informationen zeitgerecht austauschen. Zu diesem Zweck hat zumindest vierteljährlich ein gemeinsamer Austausch stattzufinden, sofern eine der beteiligten Justizbehörden dies für erforderlich hält.
+(4) Vor Beginn des Entlassungsvollzugs ist seitens der Justizanstalt zu prüfen, ob der Strafgefangene die Reststrafe im elektronisch überwachten Hausarrest verbüßen kann. Sofern die Voraussetzungen des § 156c Abs. 1 und 1a vorliegen, ist der Strafgefangene darüber zu informieren und gegebenenfalls zur Antragstellung anzuleiten.
 
 ## § 144a
 <!-- {"label":"§ 144a","id":"NOR40235961","since":"2022-01-01","amended_by":"BGBl. I Nr. 159/2021"} -->
@@ -1549,10 +1576,10 @@ die den in Abs. 1 bezeichneten Organen zur Erfüllung ihrer Aufgaben von ihrer v
 (3) Entlassungskonferenzen bedürfen der Zustimmung des Verurteilten.
 
 ## § 145
-<!-- {"label":"§ 145","id":"NOR40114292","since":"2010-01-01","amended_by":"BGBl. I Nr. 142/2009"} -->
+<!-- {"label":"§ 145","id":"NOR40269741","since":"2026-01-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Beginn des Entlassungsvollzuges**
-§ 145. (1) Der Entlassungsvollzug beginnt je nach dem Ausmaß der zu vollziehenden Freiheitsstrafe drei bis zwölf Monate vor der voraussichtlichen Entlassung.
+§ 145. (1) Der Entlassungsvollzug beginnt je nach dem Ausmaß der zu vollziehenden Freiheitsstrafe drei bis 24 Monate vor der voraussichtlichen Entlassung.
 (2) Ist der Anstaltsleiter der Auffassung, dass der Strafgefangene voraussichtlich bedingt entlassen wird, so ist im Sinne des Abs. 1 der Zeitpunkt der voraussichtlichen bedingten Entlassung maßgebend.
 (3) Sind im Entlassungsvollzug nach § 144 Abs. 2 Lockerungen gewährt worden, so dürfen sie dem Strafgefangenen nicht lediglich deshalb entzogen werden, weil seine bedingte Entlassung abgelehnt worden ist.
 
@@ -1574,13 +1601,14 @@ die den in Abs. 1 bezeichneten Organen zur Erfüllung ihrer Aufgaben von ihrer v
 (4) Die Entscheidung über die Nichteinrechnung der Zeit des Ausganges oder der außerhalb der Strafe verbrachten Zeit in die Strafzeit (§ 99 Abs. 4) steht dem Vollzugsgericht zu (§ 16 Abs. 2 Z 3a).
 
 ## § 148
-<!-- {"label":"§ 148","id":"NOR12037149","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 148","id":"NOR40269742","since":"2026-01-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Vierter Unterabschnitt**
 **Entlassung**
 **Zeitpunkt der Entlassung**
 § 148. (1) Hat ein Strafgefangener die Strafzeit abzüglich des davon etwa unbedingt oder bedingt nachgesehenen oder nachgelassenen Teiles in Strafhaft zugebracht, so ist er zu entlassen.
-(2) Die Strafgefangenen sind jeweils innerhalb der ersten beiden Amtsstunden des Entlassungstages zu entlassen. Endet die Strafzeit (Abs. 1) jedoch vor dem Beginn der Amtsstunden oder an einem Tag, an dem keine Amtsstunden abgehalten werden, so ist so vorzugehen, als ob die Strafzeit an dem letzten vorangehenden Tag endete, an dem Amtsstunden abgehalten werden.
+(2) Die Strafgefangenen sind jeweils innerhalb der ersten beiden Amtsstunden des Entlassungstages zu entlassen. Endet die Strafzeit (Abs. 1) jedoch vor dem Beginn der Amtsstunden oder an einem Tag, an dem keine Amtsstunden abgehalten werden, so ist so vorzugehen, als ob die Strafzeit an dem letzten vorangehenden Tag endete, an dem Amtsstunden abgehalten werden. Dies gilt auch, wenn die Strafzeit am Karfreitag, am 2. November, sofern dieser Tag auf einen Freitag fällt, am 24. Dezember oder am 31. Dezember endet.
+(3) Erfolgt die Entlassung auf richterliche Anordnung, so ist der Strafgefangene zur Durchführung der unbedingt erforderlichen Entlassungsformalitäten unverzüglich in die nächstgelegene Justizanstalt, im Falle seiner Zustimmung in die Anstalt, in der die bisherige Anhaltung vollzogen wurde, zu verbringen. In diesen Fällen ist die Entlassung erforderlichenfalls auch außerhalb der Amtsstunden vorzunehmen.
 
 ## § 149
 <!-- {"label":"§ 149","id":"NOR40180956","since":"2016-06-01","amended_by":"BGBl. I Nr. 26/2016"} -->
@@ -1630,19 +1658,25 @@ Die Entscheidung steht in jedem Fall dem Vollzugsgericht zu (§ 16 Abs. 2 Z 12).
 (3) Ist die Unterbringung des Strafgefangenen in einer Anstalt für gefährliche Rückfallstäter angeordnet, so ist vor der Entscheidung über eine bedingte Entlassung auch den Sicherheitsbehörden, in deren Sprengel sich der Entlassene zuletzt aufgehalten hat und voraussichtlich aufhalten wird, Gelegenheit zur Stellungnahme zu geben.
 
 ## § 152a
-<!-- {"label":"§ 152a","id":"NOR40114294","since":"2010-01-01","amended_by":"BGBl. I Nr. 142/2009"} -->
+<!-- {"label":"§ 152a","id":"NOR40269743","since":"2026-01-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
-§ 152a. (1) Vor der Entscheidung hat das Gericht den Strafgefangenen zu hören, es sei denn, daß eine solche Anhörung nach den Umständen des Falles nicht erforderlich erscheint. Beantragt der Strafgefangene zum Zwecke einer bedingten Entlassung zum ersten Mal selbst seine Anhörung, so darf diese nur unterbleiben, wenn das Gericht die Entlassung bewilligt. Im Fall seiner Anhörung ist dem Strafgefangenen womöglich auch die Entscheidung durch das Gericht mündlich zu verkünden.
+§ 152a. (1) Vor der Entscheidung hat das Gericht den Strafgefangenen zu hören, es sei denn, daß eine solche Anhörung nach den Umständen des Falles nicht erforderlich erscheint. Beantragt der Strafgefangene zum Zwecke einer bedingten Entlassung zum ersten Mal selbst seine Anhörung, so darf diese nur unterbleiben, wenn das Gericht die Entlassung bewilligt. Im Fall seiner Anhörung ist dem Strafgefangenen womöglich auch die Entscheidung durch das Gericht mündlich zu verkünden. Die Anhörung ist unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung durchzuführen, sofern keine besonderen Gründe vorliegen, die eine Vorführung vor das zuständige Gericht unbedingt erforderlich machen.
 (2) Soweit es zur Vorhersage über das künftige Verhalten des Verurteilten zweckmäßig erscheint, hat das Gericht hiezu geeignete Auskunftspersonen wie den Anstaltsleiter oder einen von diesem dazu besonders bestellten Strafvollzugsbediensteten und andere im Strafvollzug oder in der Bewährungshilfe tätige Personen sowie erforderlichenfalls auch einen ärztlichen, psychotherapeutischen oder psychologischen Sachverständigen zu hören.
 (3) Meldet im Falle der mündlichen Verkündung der Entscheidung der Verurteilte oder die Staatsanwaltschaft, sofern sie bei der Verkündung vertreten war, binnen drei Tagen nach der Verkündung eine Beschwerde an, so ist dem Beschwerdeführer und auf Verlangen des Verurteilten dessen Verteidiger eine Abschrift des Beschlusses zuzustellen. In diesem Fall kann er die Beschwerde binnen vierzehn Tagen nach Zustellung näher ausführen. Verzichten die Staatsanwaltschaft und der Verurteilte auf Rechtsmittel gegen den Beschluß oder melden sie innerhalb der hiefür offenstehenden Frist kein Rechtsmittel an, so können das Protokoll über die Vernehmungen nach Abs. 1 und 2 und die Ausfertigung des Beschlusses durch einen vom Vorsitzenden und vom Schriftführer zu unterschreibenden Vermerk ersetzt werden, der die Namen der vernommenen und bei der Vernehmung anwesenden Personen sowie in Schlagworten die für die Entscheidung maßgebenden Umstände zu enthalten hat.
 
+## § 152b
+<!-- {"label":"§ 152b","id":"NOR40269753","since":"2026-01-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+
+**Neufestsetzung des Zeitpunkts der bedingten Entlassung**
+§ 152b. Kehrt ein Strafgefangener nach Bewilligung der bedingten Entlassung nicht rechtzeitig von einem Ausgang oder einer Unterbrechung zurück oder flüchtet er in diesem Zeitraum, so hat das Gericht über die Nichteinrechnung dieser Zeiten zu entscheiden und den Zeitpunkt der bedingten Entlassung neu festzusetzen.
+
 ## § 153
-<!-- {"label":"§ 153","id":"NOR40114295","since":"2010-01-01","amended_by":"BGBl. I Nr. 142/2009"} -->
+<!-- {"label":"§ 153","id":"NOR40269744","since":"2026-01-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Vierter Abschnitt**
 **VOLLZUG VON FREIHEITSSTRAFEN, DEREN STRAFZEIT ACHTZEHN MONATE NICHT ÜBERSTEIGT**
 **Allgemeine Vorschrift**
-§ 153. Für den Vollzug von Freiheitsstrafen, deren Strafzeit achtzehn Monate nicht übersteigt, gelten die §§ 131 bis 133a und 147 bis 152 dem Sinne nach, soweit im folgenden nichts anderes bestimmt wird.
+§ 153. Für den Vollzug von Freiheitsstrafen, deren Strafzeit achtzehn Monate nicht übersteigt, gelten die §§ 131 bis 133a und 147 bis 152b dem Sinne nach, soweit im folgenden nichts anderes bestimmt wird.
 
 ## § 154
 <!-- {"label":"§ 154","id":"NOR12037157","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
@@ -1652,11 +1686,11 @@ Die Entscheidung steht in jedem Fall dem Vollzugsgericht zu (§ 16 Abs. 2 Z 12).
 (2) Strafgefangene, an denen Freiheitsstrafen vollzogen werden, deren Strafzeit mehr als drei Monate beträgt, sind auf ihre Entlassung im Sinne des § 146 vorzubereiten.
 
 ## § 156
-<!-- {"label":"§ 156","id":"NOR12028319","since":"1975-01-01","amended_by":"BGBl. Nr. 424/1974"} -->
+<!-- {"label":"§ 156","id":"NOR40269745","since":"2026-01-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Entlassung**
 § 156. (1) Die Entlassung von Strafgefangenen, deren Strafzeit zwei Wochen nicht übersteigt, darf nicht gemäß § 148 Abs. 2 vor dem Ende der Strafzeit vorgenommen werden. Wäre darnach ein Strafgefangener in der Zeit zwischen achtzehn und acht Uhr zu entlassen, so ist ihm auf sein Verlangen zu gestatten, bis acht Uhr in der Anstalt zu bleiben.
-(2) Strafgefangene, an denen Freiheitsstrafen vollzogen werden, deren Strafzeit nicht mehr als einen Monat beträgt, sind vor der Entlassung nur dann ärztlich zu untersuchen, wenn sie offenbar krank, verletzt oder schwanger sind.
+(2) Auf Strafgefangene, an denen Freiheitsstrafen vollzogen werden, deren Strafzeit nicht mehr als einen Monat beträgt, ist § 148 Abs. 2 letzter Satz nicht anzuwenden. Sie sind im Übrigen vor der Entlassung nur dann ärztlich zu untersuchen, wenn sie offenbar krank, verletzt oder schwanger sind.
 (3) Strafgefangenen, an denen Freiheitsstrafen vollzogen werden, deren Strafzeit drei Monate übersteigt, ist unter den im § 150 Abs. 3 bezeichneten Voraussetzungen ein Zuschuß bis zur Höhe eines Viertels des dort genannten Geldbetrages zu gewähren, übersteigt die Strafzeit aber sechs Monate, bis zur Höhe der Hälfte dieses Betrages, und übersteigt die Strafzeit neun Monate, bis zur Höhe von drei Vierteln. Strafgefangenen, deren Strafzeit nicht mehr als drei Monate beträgt, ist ein Zuschuß nicht zu gewähren.
 
 ## § 156a
