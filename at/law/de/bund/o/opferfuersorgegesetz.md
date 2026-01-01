@@ -104,10 +104,11 @@ Als Hinterbliebene nach Opfern gelten ferner die in lit. a und b angeführten Pe
 § 5. Inhabern einer Amtsbescheinigung oder eines Opferausweises werden besondere Begünstigungen auf dem Gebiete der Unfall- und Pensionsversicherung nach Maßgabe der einschlägigen Sozialversicherungsvorschriften gewährt.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40016483","since":"2002-03-01","amended_by":"BGBl. I Nr. 12/2001"} -->
+<!-- {"label":"§ 5a","id":"NOR40274866","since":"2026-01-01","amended_by":"BGBl. I Nr. 103/2025"} -->
 
 § 5a. (1) Die Ansprüche von Berechtigten nach diesem Bundesgesetz auf Pflegegeld werden durch das Bundespflegegeldgesetz (BPGG), BGBl. Nr. 110/1993, geregelt.
 (2) Personen im Sinne der Z 1 bis 6 des § 3 Abs. 1 BPGG, die in der im § 500 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, angeführten Zeit und aus den dort angeführten Gründen auswanderten, haben auf Antrag und unter den sonstigen Voraussetzungen des BPGG Anspruch auf eine monatliche Leistung in der jeweiligen Höhe eines Pflegegeldes der Stufen 1 bis 7, wenn sich ihr gewöhnlicher Aufenthalt auf Grund dieser Auswanderung im Ausland befindet. Die Zuständigkeit zur Entscheidung über diese Ansprüche und das Verfahren richten sich nach dem BPGG.
+(3) Abs. 2 gilt entsprechend auch für Personen, welche die in § 502 Abs. 5 ASVG angeführten Kriterien einer Auswanderung erfüllen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40019734","since":"2002-01-01","amended_by":"BGBl. I Nr. 70/2001"} -->
