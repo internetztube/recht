@@ -13,7 +13,7 @@ language_status: "official"
 # Sanktionengesetz 2024
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40268336","since":"2025-02-11"} -->
+<!-- {"label":"§ 1","id":"NOR40268362","since":"2026-01-01","amended_by":"BGBl. I Nr. 5/2025"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -77,7 +77,7 @@ und dies zur Wahrung der außen- und sicherheitspolitischen Interessen Österrei
 (3) § 2 Abs. 3 ist sinngemäß anzuwenden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40268340","since":"2025-02-11"} -->
+<!-- {"label":"§ 5","id":"NOR40268363","since":"2026-01-01","amended_by":"BGBl. I Nr. 5/2025"} -->
 
 **Ausnahmen**
 § 5. (1) Die Freigabe oder Bereitstellung von Vermögenswerten, Verkehrsmitteln und Waren sowie die Erbringung von Dienstleistungen, die durch einen Rechtsakt gemäß den §§ 2 oder 4 eingefroren, beschlagnahmt, für verfallen erklärt oder verboten wurden, kann im Einzelfall aufgrund eines begründeten Antrags, falls erforderlich unter Erteilung bestimmter Auflagen, genehmigt werden, wenn dies dem Ziel der Sanktionsmaßnahme nicht entgegensteht und die betreffenden Vermögenswerte, Verkehrsmittel, Waren oder die Erbringung von Dienstleistungen ausschließlich bestimmt und erforderlich sind, um
@@ -98,7 +98,7 @@ sofern solche Zinsen, sonstigen Erträge und Zahlungen eingefroren werden.
 (3) Finanzmarktteilnehmer haben Eingänge, die von Dritten in Auftrag gegeben wurden, auf ein Konto oder Depot einer von einem Rechtsakt gemäß den §§ 2 oder 4 betroffenen Person oder Einrichtung gutzuschreiben und diese Beträge ebenfalls einzufrieren. Der Finanzmarktteilnehmer hat den Eingang unverzüglich der Oesterreichischen Nationalbank anzuzeigen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40268341","since":"2025-02-11"} -->
+<!-- {"label":"§ 6","id":"NOR40268364","since":"2026-01-01","amended_by":"BGBl. I Nr. 5/2025"} -->
 
 **Zuständigkeit zur Erteilung von Genehmigungen**
 § 6. (1) Für die Erteilung oder Nichterteilung von Genehmigungen gemäß § 5 sowie von Genehmigungen, die in unmittelbar anwendbaren Sanktionsmaßnahmen der Europäischen Union vorgesehen sind und für welche die Zuständigkeit nicht durch ein anderes Bundesgesetz einer anderen Behörde zugewiesen wird, ist zuständig:
@@ -118,7 +118,7 @@ sofern solche Zinsen, sonstigen Erträge und Zahlungen eingefroren werden.
 (6) Über die Erteilung oder Nichterteilung einer Genehmigung hat die gemäß Abs. 1 zuständige Behörde andere Behörden zu informieren, sofern es für diese eine wesentliche Voraussetzung zur Wahrnehmung einer ihr gesetzlich übertragenen Aufgabe bildet. Die nach unmittelbar anwendbaren Sanktionsmaßnahmen der Europäischen Union bestehenden Mitteilungspflichten an die Europäische Union oder an andere Mitgliedstaaten der Europäischen Union sind von der gemäß Abs. 1 zuständigen Behörde zu erfüllen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40268342","since":"2024-12-30"} -->
+<!-- {"label":"§ 7","id":"NOR40268365","since":"2026-01-01","amended_by":"BGBl. I Nr. 5/2025"} -->
 
 **Interne Organisation von Finanzmarktteilnehmern**
 § 7. Finanzmarktteilnehmer haben in schriftlicher Form Strategien, Kontrollen und Verfahren zur wirksamen Einhaltung von Rechtsakten gemäß den §§ 2 oder 4 oder von unmittelbar anwendbaren Sanktionsmaßnahmen der Europäischen Union entsprechend den Voraussetzungen des § 23a des Finanzmarkt-Geldwäschegesetzes – FMGwG, BGBl. I Nr. 118/2016, festzulegen.
@@ -153,7 +153,7 @@ sofern solche Zinsen, sonstigen Erträge und Zahlungen eingefroren werden.
 § 11. Soweit gegen Personen in völkerrechtlich verpflichtenden Sanktionsmaßnahmen der Vereinten Nationen oder der Europäischen Union Reise- oder Aufenthaltsbeschränkungen erlassen wurden, ist dies von den zuständigen Behörden bei Entscheidungen über die Ein- und Durchreise, den Aufenthalt, aufenthaltsbeendende Maßnahmen und arbeitsmarktbehördliche Bewilligungen oder Bescheinigungen zu berücksichtigen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40268347","since":"2025-02-11"} -->
+<!-- {"label":"§ 12","id":"NOR40268366","since":"2026-01-01","amended_by":"BGBl. I Nr. 5/2025"} -->
 
 **2. Abschnitt**
 **Verfahrensbestimmungen**
@@ -189,7 +189,7 @@ sofern solche Zinsen, sonstigen Erträge und Zahlungen eingefroren werden.
 (4) Die nach dieser Bestimmung verarbeiteten personenbezogenen Daten sind unverzüglich zu löschen, wenn sie für die Erfüllung des Zwecks gemäß Abs. 1 nicht mehr benötigt werden, spätestens jedoch fünfzig Jahre nach Aufhebung der Sanktionsmaßnahmen. Eine durch ein anderes Bundesgesetz oder eine Verordnung vorgesehene oder im Hinblick auf die Durchführung völkerrechtlich verpflichtender Sanktionsmaßnahmen der Vereinten Nationen oder der Europäischen Union erforderliche längere Aufbewahrung oder Archivierung geht dieser Bestimmung vor. Auf Grundlage von Abs. 1 verarbeitete peronenbezogene Daten hat die Behörde mindestens einmal jährlich daraufhin zu überprüfen, ob sie zu berichtigen oder zu löschen sind.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40268350","since":"2025-02-11"} -->
+<!-- {"label":"§ 15","id":"NOR40268367","since":"2026-01-01","amended_by":"BGBl. I Nr. 5/2025"} -->
 
 **Rechtsmittel**
 § 15. (1) Beschwerden gegen Bescheide nach diesem Bundesgesetz sowie Vorlageanträge haben, außer in Verfahren gemäß § 18, keine aufschiebende Wirkung.
@@ -206,7 +206,7 @@ sofern solche Zinsen, sonstigen Erträge und Zahlungen eingefroren werden.
 (2) Wer entgegen einer Verordnung nach § 2 Abs. 1 Z 7 oder § 4 Abs. 1 in Verbindung mit § 2 Abs. 1 Z 7 oder einem nach diesen Bestimmungen gegen ihn erlassenen Bescheid oder entgegen unmittelbar anwendbaren Sanktionsmaßnahmen der Europäischen Union Dienstleistungen in einem 100 000 Euro übersteigenden Wert an natürliche oder juristische Personen zum Zweck der Ausübung geschäftlicher Tätigkeiten in einem bestimmten Staat erbringt, ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroht ist, mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40268352","since":"2025-02-11"} -->
+<!-- {"label":"§ 17","id":"NOR40268368","since":"2026-01-01","amended_by":"BGBl. I Nr. 5/2025"} -->
 
 **Verwaltungsstrafbestimmungen**
 § 17. (1) Wer entgegen einer Verordnung nach § 2 Abs. 1 Z 1 oder 2 oder § 4 Abs. 1 in Verbindung mit § 2 Abs. 1 Z 1 oder 2 oder einem nach diesen Bestimmungen gegen ihn erlassenen Bescheid oder entgegen unmittelbar anwendbaren Sanktionsmaßnahmen der Europäischen Union eine Transaktion oder ein sonstiges Rechtsgeschäft durchführt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde – im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion – mit Geldstrafe bis zu 150 000 Euro zu bestrafen.
@@ -215,7 +215,7 @@ sofern solche Zinsen, sonstigen Erträge und Zahlungen eingefroren werden.
 (4) Für Verwaltungsübertretungen gemäß den Abs. 1 und 2 gilt anstelle der Verjährungsfrist von einem Jahr gemäß § 31 Abs. 1 des Verwaltungsstrafgesetzes 1991 – VStG, BGBl. Nr. 52/1991, eine Verjährungsfrist von drei Jahren sowie anstelle der Verjährungsfrist von drei Jahren gemäß § 31 Abs. 2 VStG eine Verjährungsfrist von fünf Jahren. In die Frist für die Strafbarkeitsverjährung wird neben den in § 31 Abs. 2 Z 1 bis 4 VStG genannten Zeiten auch die Zeit eines Verfahrens vor dem Bundesverwaltungsgericht nicht eingerechnet.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40268353","since":"2025-02-11"} -->
+<!-- {"label":"§ 18","id":"NOR40268369","since":"2026-01-01","amended_by":"BGBl. I Nr. 5/2025"} -->
 
 § 18. (1) Wer eine in § 5 oder in einer unmittelbar anwendbaren Sanktionsmaßnahme der Europäischen Union vorgesehene Genehmigung durch unrichtige oder unvollständige Angaben erschleicht, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 150 000 Euro zu bestrafen.
 (2) Wer seinen in § 5 Abs. 3, § 6 Abs. 4 oder 5 oder in unmittelbar anwendbaren Sanktionsmaßnahmen der Europäischen Union normierten Anzeigepflichten oder seinen Pflichten gemäß § 7 oder seinen in § 12 oder in unmittelbar anwendbaren Sanktionsmaßnahmen der Europäischen Union normierten Verpflichtungen zur Erteilung von Auskünften, zur Übermittlung oder Meldung von Daten, zur Vorlage von Unterlagen und Nachweisen oder zur Einsichtsgewährung nicht vollständig und fristgerecht nachkommt oder wer vorsätzlich unvollständige oder unrichtige Angaben macht, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 150 000 Euro zu bestrafen. Bei schwerwiegenden, wiederholten oder systematischen Verstößen beträgt die Geldstrafe bis zu 5 000 000 Euro oder bis zu dem Zweifachen des aus der Pflichtverletzung gezogenen Nutzens, soweit sich dieser beziffern lässt.
@@ -223,8 +223,24 @@ sofern solche Zinsen, sonstigen Erträge und Zahlungen eingefroren werden.
 (4) Für Verwaltungsübertretungen gemäß den Abs. 1 und 2 gilt anstelle der Verjährungsfrist von einem Jahr gemäß § 31 Abs. 1 VStG eine Verjährungsfrist von drei Jahren sowie anstelle der Verjährungsfrist von drei Jahren gemäß § 31 Abs. 2 VStG eine Verjährungsfrist von fünf Jahren. In die Frist für die Strafbarkeitsverjährung wird neben den in § 31 Abs. 2 Z 1 bis 4 VStG genannten Zeiten auch die Zeit eines Verfahrens vor dem Bundesverwaltungsgericht nicht eingerechnet.
 (5) Zur Verfolgung der Verwaltungsübertretungen gemäß Abs. 1 und 2 ist die Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, die Landespolizeidirektion, zuständig.
 
+## § 18a
+<!-- {"label":"§ 18a","id":"NOR40268373","since":"2026-01-01","amended_by":"BGBl. I Nr. 5/2025"} -->
+
+**Veröffentlichung durch die Finanzmarktaufsichtsberhörde**
+§ 18a. (1) Die Finanzmarktaufsichtsbehörde kann innerhalb ihrer Zuständigkeit zur Verfolgung von Verwaltungsübertretungen gemäß diesem Bundesgesetz den Namen der natürlichen oder juristischen Person bei einer Pflichtverletzung gemäß § 17 Abs. 1 oder 2 oder § 18 Abs. 1 oder 2 unter Anführung der begangenen Pflichtverletzung auf ihrer Homepage veröffentlichen, sofern eine solche Veröffentlichung die Stabilität der Finanzmärkte nicht ernstlich gefährdet oder den Beteiligten keinen unverhältnismäßig hohen Schaden zufügt.
+(2) Die Finanzmarktaufsichtsbehörde hat innerhalb ihrer Zuständigkeit zur Verfolgung von Verwaltungsübertretungen gemäß diesem Bundesgesetz rechtskräftig verhängte Geldstrafen wegen Pflichtverletzungen gemäß § 17 Abs. 1 oder 2 oder § 18 Abs. 1 oder 2 und rechtskräftige Maßnahmen wegen Verstößen gegen die in § 18 Abs. 1 oder 2 angeführten Pflichten mitsamt der Identität der sanktionierten beziehungsweise von der Maßnahme betroffenen natürlichen oder juristischen Person und den Informationen zu Art und Charakter der zu Grunde liegenden Pflichtverletzung unverzüglich, nachdem die betroffene Person von der Rechtskraft der Geldstrafe oder Maßnahme informiert wurde, auf ihrer Homepage zu veröffentlichen.
+(3) Wenn die Finanzmarktaufsichtsbehörde nach einer fallbezogenen Prüfung der Verhältnismäßigkeit der Veröffentlichung der Identität oder personenbezogener Daten der in Abs. 2 genannten betroffenen natürlichen oder juristischen Person die Veröffentlichung dieser Daten für unverhältnismäßig hält, die Veröffentlichung dieser Daten die Stabilität der Finanzmärkte eines Mitgliedstaats oder mehrerer Mitgliedstaaten oder die Durchführung laufender Ermittlungen gefährden würde, so hat die Finanzmarktaufsichtsbehörde die Entscheidung:
+- 1. erst dann zu veröffentlichen, wenn die Gründe für ihre Nichtveröffentlichung weggefallen sind,
+- 2. auf anonymer Basis zu veröffentlichen, wenn diese anonymisierte Veröffentlichung einen wirksamen Schutz der betreffenden personenbezogenen Daten gewährleistet; wird die Veröffentlichung auf anonymer Basis beschlossen, so kann die Finanzmarktaufsichtsbehörde die Veröffentlichung der diesbezüglichen Daten um einen angemessenen Zeitraum verschieben, wenn davon auszugehen ist, dass die Gründe für eine anonymisierte Veröffentlichung innerhalb dieses Zeitraums wegfallen werden oder
+- 3. nicht zu veröffentlichen, wenn die Möglichkeiten nach Z 1 und 2 nicht ausreichen, um zu gewährleisten,
+  - a) dass die Stabilität von Finanzmärkten nicht gefährdet wird, oder
+  - b) dass bei Maßnahmen, die als geringfügig angesehen werden, bei der Bekanntmachung der Entscheidungen die Verhältnismäßigkeit gewahrt ist.
+(4) Der von einer Veröffentlichung Betroffene kann eine Überprüfung der Rechtmäßigkeit der Veröffentlichung gemäß Abs. 1 bis 3 in einem bescheidmäßig zu erledigenden Verfahren bei der Finanzmarktaufsichtsbehörde beantragen. Die Finanzmarktaufsichtsbehörde hat in diesem Falle die Einleitung eines solchen Verfahrens in gleicher Weise wie die ursprüngliche Veröffentlichung bekannt zu machen. Wird im Rahmen der Überprüfung die Rechtswidrigkeit der Veröffentlichung festgestellt, so hat die Finanzmarktaufsichtsbehörde die Veröffentlichung richtig zu stellen oder gemäß dem Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen.
+(5) Wird ein Rechtsmittel gegen den der Veröffentlichung gemäß Abs. 1 bis 3 zugrunde liegenden Bescheid erhoben, so ist dies sowie das Ergebnis dieses Verfahrens in gleicher Weise wie die ursprüngliche Veröffentlichung bekannt zu machen. Wird einem solchen Rechtsmittel in einem gerichtlichen Verfahren aufschiebende Wirkung zuerkannt, so hat die Finanzmarktaufsichtsbehörde dies ebenso bekannt zu machen. Wird einem Rechtsmittel gegen eine der Veröffentlichung gemäß Abs. 1 bis 3 zugrunde liegende Entscheidung stattgegeben, kann die Veröffentlichung auf Antrag des Betroffenen aus dem Internetauftritt entfernt werden.
+(6) Ist eine Veröffentlichung nicht aufgrund einer Entscheidung gemäß Abs. 4 und 5 zu widerrufen oder aus den Internetauftritt zu entfernen, so ist sie für fünf Jahre aufrecht zu erhalten. Dabei ist die Veröffentlichung personenbezogener Daten jedoch nur so lange aufrecht zu erhalten, so lange nicht die Kriterien für eine anonymisierte Veröffentlichung vorliegen.
+
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40268354","since":"2025-02-11"} -->
+<!-- {"label":"§ 19","id":"NOR40268370","since":"2026-01-01","amended_by":"BGBl. I Nr. 5/2025"} -->
 
 **4. Abschnitt**
 **Schlussbestimmungen**
@@ -249,7 +265,7 @@ sofern solche Zinsen, sonstigen Erträge und Zahlungen eingefroren werden.
 § 21. Soweit sich die in diesem Bundesgesetz verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für alle Geschlechter. Bei der Anwendung dieser Bezeichnungen auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40268357","since":"2025-02-11"} -->
+<!-- {"label":"§ 22","id":"NOR40268371","since":"2026-01-01","amended_by":"BGBl. I Nr. 5/2025"} -->
 
 **Vollziehung**
 § 22. Mit der Vollziehung dieses Bundesgesetzes sind der Bundesminister für europäische und internationale Angelegenheiten, der Bundesminister für Arbeit und Wirtschaft, der Bundesminister für Finanzen, der Bundesminister für Inneres und die Bundesministerin für Justiz im Rahmen ihres jeweiligen Wirkungsbereichs nach dem Bundesministeriengesetz 1986, BGBl. Nr. 76/1986, hinsichtlich § 6 Abs. 1 Z 4 der nach dem Bundesministeriengesetz 1986 jeweils zuständige Bundesminister und hinsichtlich § 6 Abs. 4 und 5 die Bundesregierung betraut.
