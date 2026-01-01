@@ -85,13 +85,13 @@ language_status: "official"
 (2) Die für die Entscheidung gemäß Abs. 1 erforderlichen Grundlagen sind der Behörde vom jeweiligen Verkehrsträger zur Verfügung zu stellen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40140450","since":"2012-09-01"} -->
+<!-- {"label":"§ 6","id":"NOR40256166","since":"2026-01-01","amended_by":"BGBl. II Nr. 300/2023"} -->
 
 **Behandlung als eine Eisenbahnkreuzung**
 § 6. (1) Ist der Abstand der Achsen der zueinander nächstgelegenen Gleise zweier oder mehrerer Eisenbahnkreuzungen, die im Verlauf einer Straße hintereinander gelegen sind,
-- 1. für den Fahrzeugverkehr kleiner als 27,5 m oder
-- 2. für den Radfahrverkehr allein oder für den kombinierten Radfahr- und Fußgängerverkehr kleiner als 10,5 m oder
-- 3. für den Fußgängerverkehr allein kleiner als 7,5 m,
+- 1. für den Fahrzeugverkehr kleiner als 32 m oder
+- 2. für den Fußgängerverkehr allein, für den Radfahrverkehr allein oder für den Fußgänger- und Radfahrverkehr allein kleiner als 13,5 m,
+(Anm.: Z 3 aufgehoben durch BGBl. II Nr. 300/2023)
 sind diese Eisenbahnkreuzungen wie eine Eisenbahnkreuzung zu behandeln.
 (2) Von den Bestimmungen des Abs. 1 kann abgesehen werden, wenn diese Eisenbahnkreuzung aus Hauptgleisen und Nebengleisen oder aus Hauptgleisen und Anschlussbahngleisen gebildet wird und für Fahrten von Schienenfahrzeugen auf den Nebengleisen oder auf den Anschlussbahngleisen eine Bewachung angeordnet wird und dagegen im Hinblick auf die Sicherheit des sich kreuzenden Verkehrs keine Bedenken bestehen.
 
