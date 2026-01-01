@@ -1026,7 +1026,7 @@ Ein festes Gehalt gebührt:
 (4) Abweichend von Abs. 3 kann die Richterin oder der Richter an einem Tag pro Kalenderjahr Erholungsurlaub einseitig in Anspruch nehmen, sofern sie oder er für diesen Tag für ihre oder seine Vertretung in geeigneter Weise Vorsorge getroffen hat („persönlicher Feiertag“). Die Richterin oder der Richter hat das Datum der Inanspruchnahme drei Monate im Vorhinein bekannt zu geben.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40265503","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
+<!-- {"label":"§ 72","id":"NOR40274286","since":"2026-01-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Urlaubsausmaß**
 § 72. (1) In jedem Kalenderjahr gebührt ein Erholungsurlaub im Ausmaß von 200 Stunden. Das Urlaubsausmaß erhöht sich ab dem Kalenderjahr, in dem der 43. Geburtstag vor dem 1. Juli liegt, auf 240 Stunden. Liegt der 43. Geburtstag in diesem Kalenderjahr nach dem 30. Juni, erhöht sich das Urlaubsausmaß ab dem darauf folgenden Kalenderjahr.
@@ -1259,7 +1259,7 @@ bis auf die Hälfte zu ermäßigen (Herabsetzung der Auslastung).
 (5) Soweit für eine neuerliche Herabsetzung der Auslastung nur mehr weniger als ein Jahr zur Verfügung steht, kann abweichend vom § 76a Abs. 2 die Auslastung für diesen kürzeren Zeitraum herabgesetzt werden.
 
 ## § 76d
-<!-- {"label":"§ 76d","id":"NOR40265505","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
+<!-- {"label":"§ 76d","id":"NOR40274287","since":"2026-01-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 § 76d. (1) Der Monatsbezug und die Aufwandsentschädigung des Richters nach den §§ 68c oder 170a gebühren im aliquoten Ausmaß, wenn
 - 1. seine Auslastung nach den §§ 75e, 75g Abs. 2, 76a, 76b, 76e oder 76f herabgesetzt worden ist oder
@@ -1408,7 +1408,7 @@ ist für die Dauer dieser Funktion oder Mandatsausübung unter Entfall der Bezü
 (2) Wurde der Richter mit Abfertigung in den zeitlichen Ruhestand versetzt und während des der Berechnung der Abfertigung zugrunde gelegten Zeitraumes reaktiviert, so ist der Mehrbezug binnen zwei Jahren im Wege der Aufrechnung hereinzubringen.
 
 ## § 87a
-<!-- {"label":"§ 87a","id":"NOR40220253","since":"2020-04-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 87a","id":"NOR40269726","since":"2026-01-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Vorzeitige Versetzung in den Ruhestand auf Antrag**
 § 87a. (1) Der Richter ist auf seinen Antrag in den Ruhestand zu versetzen, wenn er sein 62. Lebensjahr vollendet hat und er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine ruhegenussfähige Gesamtdienstzeit (pensionswirksame Zeit) von 480 Monaten aufweist.
@@ -2098,6 +2098,33 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 
 **Übergangsbestimmung zur Novelle BGBl. I Nr. 210/2013**
 § 166k. Auf Richterinnen und Richter, deren Auslastung am 31. Dezember 2013 gemäß § 76b herabgesetzt ist, ist § 76b in der bis zum 31. Dezember 2013 geltenden Fassung weiter anzuwenden.
+
+## § 166l
+<!-- {"label":"§ 166l","id":"NOR40269728","since":"2026-01-01"} -->
+
+**Übergangsbestimmung zu BGBl. I Nr. 25/2025**
+§ 166l. § 87a Abs. 1 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, ist auf vorzeitige Versetzungen in den Ruhestand auf Antrag, die nach Ablauf des 31. Dezember 2025 wirksam werden, so anzuwenden, dass
+- 1. an die Stelle des vollendeten 63. Lebensjahres das in der rechten Spalte genannte Alter (in vollendeten Jahren und Monaten) tritt, wenn die Richterin oder der Richter in dem in der linken Spalte genannten Zeitraum geboren ist:
+| Vor dem 1. Jänner 1964 | 62 Jahre |
+| 1. Jänner 1964 bis 31. März 1964 | 62 Jahre und 2 Monate |
+| 1. April 1964 bis 30. Juni 1964 | 62 Jahre und 4 Monate |
+| 1. Juli 1964 bis 30. September 1964 | 62 Jahre und 6 Monate |
+| 1. Oktober 1964 bis 31. Dezember 1964 | 62 Jahre und 8 Monate |
+| 1. Jänner 1965 bis 31. März 1965 | 62 Jahre und 10 Monate |
+und
+- 2. an die Stelle der ruhegenussfähigen Gesamtdienstzeit (pensionswirksamen Zeit) von 504 Monaten die in der rechten Spalte genannte Anzahl an Monaten tritt, wenn die Richterin oder der Richter in dem in der linken Spalte genannten Zeitraum geboren ist:
+| Vor dem 1. Jänner 1964 | 480 Monate |
+| 1. Jänner 1964 bis 31. März 1964 | 482 Monate |
+| 1. April 1964 bis 30. Juni 1964 | 484 Monate |
+| 1. Juli 1964 bis 30. September 1964 | 486 Monate |
+| 1. Oktober 1964 bis 31. Dezember 1964 | 488 Monate |
+| 1. Jänner 1965 bis 31. März 1965 | 490 Monate |
+| 1. April 1965 bis 30. Juni 1965 | 492 Monate |
+| 1. Juli 1965 bis 30. September 1965 | 494 Monate |
+| 1. Oktober 1965 bis 31. Dezember 1965 | 496 Monate |
+| 1. Jänner 1966 bis 31. März 1966 | 498 Monate |
+| 1. April 1966 bis 30. Juni 1966 | 500 Monate |
+| 1. Juli 1966 bis 30. September 1966 | 502 Monate |
 
 ## § 167
 <!-- {"label":"§ 167","id":"NOR12116621","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
@@ -3014,7 +3041,7 @@ Richterinnen und Richter im Sinne dieses Bundesgesetzes sind die gemäß Artikel
 (3) Im Sinne des § 1 Abs. 3 Beamten-Dienstrechtsgesetzes 1979 – BDG 1979, BGBl. Nr. 333/1979, gelten für Staatsanwältinnen und Staatsanwälte der Allgemeine Teil des BDG 1979 mit Ausnahme der §§ 4, 5a, 17 bis 19, 22, 43, 43a, 46, 53a, 65 und 78e, des 5. Unterabschnitts und 5a. Unterabschnitts des 6. Abschnitts, des 7. und des 8. Abschnitts.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR40267049","since":"2024-12-28","amended_by":"BGBl. I Nr. 155/2024"} -->
+<!-- {"label":"Art. 3","id":"NOR40274280","since":"2026-01-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **ARTIKEL III**
 **Richteramtsanwärterinnen und Richteramtsanwärter**
