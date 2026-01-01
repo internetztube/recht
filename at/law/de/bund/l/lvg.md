@@ -20,7 +20,7 @@ language_status: "official"
 § 1. Dieses Bundesgesetz ist auf Landesvertragslehrpersonen an öffentlichen Volksschulen, Mittelschulen, Sonderschulen, Polytechnischen Schulen sowie Berufsschulen mit Ausnahme der land- und forstwirtschaftlichen Berufsschulen, sofern diese Schulen nicht vom Bund erhalten werden, anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40267070","since":"2025-09-01","amended_by":"BGBl. I Nr. 155/2024"} -->
+<!-- {"label":"§ 2","id":"NOR40274471","since":"2026-01-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **2. Abschnitt**
 **Pädagogischer Dienst**
@@ -44,6 +44,12 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 (12) Auf Landesvertragslehrpersonen ist § 121 Abs. 1 Z 2 und 3 LDG 1984 anzuwenden.
 (13) §§ 6 und 7b Abs. 5 sind auch auf Landeslehrer gemäß § 1 LDG 1984 und auf Landesvertragslehrpersonen im Sinne des § 26 Abs. 1a anzuwenden, wenn sie der Bestellung zur Mentorin oder zum Mentor zustimmen.
 (14) § 20c VBG ist auf Landesvertragslehrpersonen mit der Maßgabe anzuwenden, dass während der Wiedereingliederungsteilzeit die regelmäßige Wochendienstzeit 30vH der Lehrverpflichtung nicht unterschreiten darf, wobei eine Werteinheit 1,2 Wochenstunden entspricht. Im Anwendungsbereich des § 8 Abs. 8 steht hinsichtlich der Heranziehung einer Landesvertragslehrperson zur anteiligen Supplierverpflichtung (gemäß § 23 Abs. 4) § 20c Abs. 3 VBG nicht entgegen.
+(15) Wenn die Herabsetzung der regelmäßigen Wochendienstzeit zur Erlangung einer Teilpension um 25 %, 50% oder 75% des für die Vollbeschäftigung vorgesehenen Ausmaßes im Hinblick auf das Erfordernis der Abhaltung ganzer Unterrichtsstunden nicht möglich ist, ist § 20d mit den Maßgaben anzuwenden, dass
+- 1. an die Stelle der Herabsetzung auf 25% der regelmäßigen Wochendienstzeit die Herabsetzung auf mindestens 25% und höchstens 35% der Lehrverpflichtung tritt,
+- 2. an die Stelle der Herabsetzung auf 50% der regelmäßigen Wochendienstzeit die Herabsetzung auf mindestens 45% und höchstens 55% der Lehrverpflichtung tritt und
+- 3. an die Stelle der Herabsetzung auf 75% der regelmäßigen Wochendienstzeit die Herabsetzung auf mindestens 65% und höchstens 75% tritt,
+wobei eine Werteinheit 1,2 Wochenstunden entspricht. Die verbleibende Unterrichtstätigkeit muss ganze Unterrichtsstunden umfassen, wobei stets auf die nächsthöhere bzw. nächstniedrigere Unterrichtsstundenanzahl abzustellen ist.
+(16) Eine Landesvertragslehrperson, deren Lehrverpflichtung zur Erlangung einer Teilpension nach § 20d VBG herabgesetzt worden ist, kann zu Dienstleistungen über die für sie maßgebliche Lehrverpflichtung hinaus nur dann herangezogen werden, wenn dies zur Vermeidung eines Schadens unverzüglich notwendig ist und eine Landesvertragslehrperson, deren Lehrverpflichtung nicht herabgesetzt ist, nicht zur Verfügung steht.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40274472","since":"2025-09-01","amended_by":"BGBl. I Nr. 100/2025"} -->
