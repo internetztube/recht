@@ -69,7 +69,7 @@ language_status: "official"
 - 2. bei Zusammenarbeit, Informationsaustausch oder sonstiger Unterstützung der federführenden Aufsichtsbehörde gemäß Art. 3 Nr. 61 der Verordnung (EU) 2022/2554.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40264162","since":"2025-01-17"} -->
+<!-- {"label":"§ 6","id":"NOR40264176","since":"2026-01-01"} -->
 
 **Erweiterte Tests**
 § 6. (1) Vor Ausstellung einer Bescheinigung gemäß Art. 26 Abs. 7 der Verordnung (EU) 2022/2554 hat die FMA eine gutachterliche Äußerung der Oesterreichischen Nationalbank einzuholen. Die Oesterreichische Nationalbank hat dabei zu beurteilen, ob ein erweiterter Test im Einklang mit den Anforderungen von Art. 26 und 27 der Verordnung (EU) 2022/2554 durchgeführt wurde. Der Gutachtensauftrag ist von der FMA in Abstimmung mit der OeNB auf Teilaspekte von Art. 26 und 27 der Verordnung (EU) 2022/2554 einzuschränken, soweit dies angesichts des Umfangs der Einbindung der OeNB in die Beaufsichtigung des getesteten Finanzunternehmens angezeigt ist.
@@ -79,7 +79,7 @@ language_status: "official"
 - 2. die geprüfte Aufstellung dem Bundesminister für Finanzen und der FMA bis zum 30. April des jeweils folgenden Geschäftsjahres zu übermitteln,
 - 3. die geprüfte Aufstellung nach der Übermittlung gemäß Z 2 auf ihrer Internetseite zu veröffentlichen,
 - 4. auf Basis einer von der FMA rechtzeitig übermittelten Testplanung für das Folgejahr die geschätzten Kosten aus Aufgaben und Tätigkeiten in Zusammenhang mit gutachtlichen Äußerungen gemäß Abs. 1 nebst Aufschlüsselung nach den einzelnen Kategorien von Rechtsträgern gemäß § 2 Z 4, 5 und 8 bis 15 sowie die geschätzte Anzahl der im Jahresdurchschnitt mit gutachterlichen Äußerungen gemäß Abs. 1 beschäftigten Bediensteten, jeweils für das folgende Geschäftsjahr dem Bundesminister für Finanzen und der FMA bis zum 30. September jeden Jahres mitzuteilen und
-(Anm.: Z 5 tritt mit 1.1.2026 in Kraft)
+- 5. den Bundesminister für Finanzen und die FMA einmal jährlich über die Anzahl der mit gutachtlichen Äußerungen gemäß Abs. 1 im Jahresdurchschnitt beschäftigten Bediensteten zu informieren; diese Information kann auch im Wege einer Veröffentlichung erfolgen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40264163","since":"2025-01-17"} -->
