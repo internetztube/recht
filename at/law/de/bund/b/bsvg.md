@@ -633,14 +633,6 @@ bei Einheitswerten
 (5) Die Prüfung des Vorliegens der Voraussetzungen erfolgt jeweils zum 1. Juni. Nachträgliche Sachverhaltsänderungen sowie Änderungen der Beitragsgrundlage haben keinen Einfluss auf den Anspruch bzw. die Höhe der Beitragsgutschrift.
 (6) Die Gutschriften sind jeweils im Rahmen der Beitragsvorschreibung für das zweite Quartal auf den Beitragskonten der Betriebsführer flüssig zu machen.
 
-## § 24g
-<!-- {"label":"§ 24g","id":"NOR40259163","since":"2024-01-01","amended_by":"BGBl. I Nr. 189/2023"} -->
-
-**Beitragsübernahme des Bundes für erwerbstätige Pensionsbezieher/innen**
-§ 24g. (1) Wird neben dem Bezug einer Pensionsleistung aus eigener Pensionsversicherung ab dem Monatsersten nach Erreichung des Regelpensionsalters eine die Pflichtversicherung nach diesem Bundesgesetz begründende Erwerbstätigkeit ausgeübt, so trägt der Bund abweichend von § 24 Abs. 2 Z 1 den auf die Pflichtversicherten entfallenden Teil des Beitrages zur Pensionsversicherung bis zum Ausmaß von 10,25% des zweifachen Betrages nach § 5 Abs. 2 ASVG.
-(2) Bei gleichzeitiger Ausübung mehrerer die Pflichtversicherung nach diesem oder einem anderen Bundesgesetz begründenden Erwerbstätigkeiten ist die Beitragsübernahme durch den Bund für den jeweiligen Kalendermonat mit dem Ausmaß nach Abs. 1 begrenzt. Die versicherte Person hat Beitragsteile, die infolge dieser Begrenzung nicht durch die Beitragsübernahme gedeckt sind und auch sonst nicht entrichtet wurden, auf Grund der Vorschreibung durch den zuständigen Versicherungsträger nachzuentrichten. Das Nähere über den für die Vorschreibung der Nachentrichtung zuständigen Versicherungsträger sowie die Nachentrichtung in Teilbeträgen bei Vorliegen berücksichtigungswürdiger Umstände im Sinne des § 72 Abs. 3 ist in den Richtlinien nach § 30a Abs. 1 Z 33 ASVG festzulegen. Aus verwaltungsökonomischen Gründen kann darin lediglich eine stichprobenartige Kontrolle bei gleichzeitiger Ausübung mehrerer Erwerbstätigkeiten vorgesehen werden.
-(3) Der Bund hat die von ihm nach Abs. 1 zu tragenden Beitragsteile dem Pensionsversicherungsträger monatlich im erforderlichen Ausmaß unter Bedachtnahme auf die Kassenlage des Bundes zu bevorschussen.
-
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40125262","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
