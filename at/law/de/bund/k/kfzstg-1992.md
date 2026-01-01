@@ -79,7 +79,7 @@ der Tag, an dem die Hinterlegung erfolgt, und der Tag der Wiederausfolgung werde
 (3) Kommt es zu einer Änderung der für die Steuerbemessung maßgeblichen Verhältnisse, so ist dies ab dem Tag der Änderung zu berücksichtigen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40273408","since":"2025-12-24","amended_by":"BGBl. I Nr. 97/2025"} -->
+<!-- {"label":"§ 5","id":"NOR40273400","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Steuersatz**
 § 5. (1) Die Steuer beträgt je Monat bei
@@ -90,14 +90,14 @@ der Tag, an dem die Hinterlegung erfolgt, und der Tag der Wiederausfolgung werde
     - bb) nach dem 30. September 2020 erstmalig zugelassen werden, 0,014 Euro je Kubikzentimeter des um 52 Kubikzentimeter verringerten Hubraums sowie 0,20 Euro je Gramm des um 52 verringerten Wertes der CO2-Emissionen in Gramm pro Kilometer gemäß Abs. 2 Z 1; es sind mindestens 10 Gramm pro Kilometer anzusetzen;
 - 2. Kraftfahrzeugen der Klasse M1 mit einem höchsten zulässigen Gesamtgewicht bis 3,5 Tonnen, ausgenommen Wohnmobile der Aufbauart „SA“, bei denen das Basisfahrzeug ein Kraftfahrzeug der Klasse N ist, mit
   - a) rein elektrischem Antrieb je Kilowatt der um 45 Kilowatt verringerten Leistung des Elektromotors in Kilowatt
-    - – für die ersten 35 Kilowatt 0,35 Euro,
-    - – für die nächsten 25 Kilowatt 0,40 Euro,
+    - – für die ersten 35 Kilowatt 0,25 Euro,
+    - – für die nächsten 25 Kilowatt 0,35 Euro,
     - – und für die darüber hinausgehenden Kilowatt 0,45 Euro;
 es sind aber mindestens 10 Kilowatt anzusetzen;
 sowie je Kilogramm des um 900 Kilogramm verringerten Eigengewichts in Kilogramm
     - – für die ersten 500 Kilogramm 0,015 Euro,
-    - – für die nächsten 700 Kilogramm 0,025 Euro,
-    - – und für die darüber hinausgehenden Kilogramm 0,035 Euro;
+    - – für die nächsten 700 Kilogramm 0,030 Euro,
+    - – und für die darüber hinausgehenden Kilogramm 0,045 Euro;
 es sind aber mindestens 200 Kilogramm anzusetzen;
   - b) anderem Antrieb, die vor dem 1. Oktober 2020 erstmalig zugelassen wurden, je Kilowatt der um 24 Kilowatt verringerten Leistung des Verbrennungsmotors in Kilowatt
     - – für die ersten 66 Kilowatt 0,682 Euro,
