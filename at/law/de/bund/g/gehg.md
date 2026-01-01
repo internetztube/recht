@@ -265,11 +265,11 @@ Bei sonstigen Studien bestimmt sich die Regelstudiendauer nach den jeweils gelte
 (5) Bei der Bemessung der Bezüge gemäß Abs. 1 erster Satz ist für jene Beamte, für die gesetzlich keine Wochenarbeitszeit festgelegt ist, von der Erfüllung der Dienstpflichten im Ausmaß der durchschnittlichen Auslastung durch die hauptberufliche Funktion auszugehen. Ist durch die Ausübung des Mandates die vollständige Erfüllung der Dienstpflichten nicht möglich, so verringern sich die Bezüge im selben Ausmaß, um das die durchschnittliche Auslastung unterschritten wird.
 
 ## § 12e
-<!-- {"label":"§ 12e","id":"NOR40246050","since":"2022-09-01","amended_by":"BGBl. I Nr. 137/2022"} -->
+<!-- {"label":"§ 12e","id":"NOR40274313","since":"2026-01-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Bezüge bei Teilbeschäftigung und teilweiser Dienstfreistellung**
 § 12e. (1) Einer Beamtin oder einem Beamten,
-- 1. deren oder dessen regelmäßige Wochendienstzeit nach den §§ 50a, 50b oder 50e BDG 1979 herabgesetzt worden ist, oder
+- 1. deren oder dessen regelmäßige Wochendienstzeit nach den §§ 50a, 50b, 50e oder 50g BDG 1979 herabgesetzt worden ist, oder
 - 2. der oder dem unter anteiliger Kürzung der Bezüge eine Dienstfreistellung gemäß § 78a Abs. 1 oder § 78d Abs. 1 Z 2 BDG 1979 gewährt wurde, oder
 - 3. die oder der eine Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG in Anspruch nimmt,
 gebührt der Monatsbezug in dem Ausmaß, das dem Anteil der herabgesetzten Wochendienstzeit an der für eine Vollbeschäftigung vorgesehenen Dienstzeit entspricht. Wird das Ausmaß der Dienstfreistellung nicht einheitlich für alle Wochen eines Kalendervierteljahres festgelegt, ist für das Ausmaß der Kürzung der Monatsdurchschnitt des jeweiligen Kalendervierteljahres heranzuziehen.
@@ -471,10 +471,10 @@ erst nach dem ersten Arbeitstag eines Kalendermonats den Dienst wieder an, so ge
 (8) Die Bundeskanzlerin oder der Bundeskanzler hat, soweit ihr oder ihm eine Mitwirkung bei der Zuerkennung oder Bemessung von Nebengebühren zukommt, dafür zu sorgen, dass eine gleichmäßige Behandlung der Bundesbeamtinnen und Bundesbeamten im Bereich sämtlicher Bundesdienststellen gewährleistet ist.
 
 ## § 15a
-<!-- {"label":"§ 15a","id":"NOR40246052","since":"2022-07-29","amended_by":"BGBl. I Nr. 137/2022"} -->
+<!-- {"label":"§ 15a","id":"NOR40274349","since":"2026-01-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 § 15a. (1) Für Zeiträume, in denen
-- 1. die regelmäßige Wochendienstzeit nach den §§ 50a, 50b, 50e oder 50f BDG 1979 herabgesetzt ist oder
+- 1. die regelmäßige Wochendienstzeit nach den §§ 50a, 50b, 50e, 50f oder 50g BDG 1979 herabgesetzt ist oder
 - 2. der Beamte eine Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG in Anspruch nimmt,
 gebühren dem Beamten abweichend vom § 15 Abs. 2 bis 5 keine pauschalierten Nebengebühren der im § 15 Abs. 1 Z 1 und 3 bis 5 angeführten Art. Laufende pauschalierte Nebengebühren dieser Art erlöschen abweichend vom § 15 Abs. 6 mit dem Wirksamwerden einer Maßnahme nach den Z 1 oder 2.
 (2) Sonstige pauschalierte Nebengebühren gebühren in dem Ausmaß, das sich bei Anwendung des § 15 Abs. 2 bis 5 durch die auf Grund der Herabsetzung der Wochendienstzeit oder der Teilzeitbeschäftigung geänderten Verhältnisse ergibt. Die sich daraus ergebende Verringerung solcher pauschalierter Nebengebühren wird abweichend vom § 15 Abs. 6 für den Zeitraum wirksam, für den die Maßnahme nach Abs. 1 Z 1 oder 2 gilt. Dies gilt nicht während einer Wiedereingliederungsteilzeit nach § 50f BDG 1979, die in Folge eines Dienstunfalles oder einer akuten psychischen Belastungsreaktion im Zusammenhang mit einem außergewöhnlichen Ereignis im Zuge der Dienstausübung gewährt wurde. In diesen Fällen gebühren die sonstigen pauschalierten Nebengebühren in ungekürzter Höhe.
@@ -775,7 +775,7 @@ bleiben außer Betracht. Liegen die Voraussetzungen der Z 1 für einen länger a
 (3) Ist im Zuge der Anmietung einer Wohnung im Sinne des § 21c Abs. 1 eine Kaution zu hinterlegen, kann dem Beamten auf seinen Antrag ein Vorschuss bis zur Höhe der ortsüblichen Kaution gezahlt werden. Diesen Vorschuss hat der Beamte in allen Fällen längstens binnen 30 Tagen nach Enden der Verwendung am ausländischen Dienstort oder, wenn das Mietverhältnis früher endet, binnen 30 Tagen nach Enden des Mietverhältnisses zur Gänze zurück zu zahlen. Die Rückzahlung des ausgezahlten Vorschusses zuzüglich allenfalls erzielter Zinserträge hat entweder in jener Währung zu erfolgen, in der die Kaution entrichtet wurde, oder, wenn dies unzweckmäßig ist, in Euro zum Gegenwert dieser Währung zum Zeitpunkt der Rückzahlung oder deren Fälligkeit. Kommt der Beamte der Rückzahlungspflicht innerhalb der jeweiligen Frist nicht oder nur teilweise nach, ist der aushaftende Betrag binnen kürzestmöglicher Zeit durch Abzug von den Bezügen des Beamten hereinzubringen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40274353","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
+<!-- {"label":"§ 22","id":"NOR40274314","since":"2026-01-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Pensionsbeitrag**
 § 22. (1) Der Beamte, der Anwartschaft auf Pensionsversorgung hat und auf den Abschnitt XIV des Pensionsgesetzes 1965 nicht anzuwenden ist, hat, soweit gesetzlich nicht anderes bestimmt ist, für jeden Kalendermonat seiner ruhegenussfähigen Bundesdienstzeit im voraus einen monatlichen Pensionsbeitrag zu entrichten.
@@ -909,18 +909,23 @@ in unmittelbarer Ausübung ihrer oder seiner dienstlichen Pflichten erleidet, un
 - 3. der Beamtin oder dem Beamten dadurch Heilungskosten erwachsen oder ihre oder seine Erwerbsfähigkeit voraussichtlich durch mindestens zehn Kalendertage gemindert ist.
 
 ## § 23b
-<!-- {"label":"§ 23b","id":"NOR40265638","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
+<!-- {"label":"§ 23b","id":"NOR40274356","since":"2026-01-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Vorschuss zur besonderen Hilfeleistung**
 § 23b. (1) Der Bund leistet als besondere Hilfeleistung einen Vorschuss (vorläufige Übernahme von Ansprüchen), wenn
 - 1. sich die Beamtin oder der Beamte im Zusammenhang mit einem Dienst- oder Arbeitsunfall im Sinne des § 23a Z 1 an einem Strafverfahren beteiligt, das nach Prüfung des Bestandes der Ansprüche mit einer rechtskräftigen Entscheidung über Ersatzansprüche der Beamtin oder des Beamten oder der Hinterbliebenen gegen den Täter abgeschlossen wird, oder
 - 2. solche Ersatzansprüche der Beamtin oder des Beamten im Zivilrechtsweg nach Prüfung des Bestandes der Ansprüche rechtskräftig zugesprochen werden.
-(2) Ein Vorschuss nach Abs. 1 Z 1 und Z 2 ist höchstens bis zum 27-fachen Referenzbetrag gemäß § 3 Abs. 4 für Heilungskosten, Schmerzengeld sowie für jenes Einkommen, das der Beamtin oder dem Beamten wegen der erlittenen Körperverletzung oder Gesundheitsschädigung entgangen ist oder künftig entgeht, zu leisten.
+- 3. Für die Gewährung der besonderen Hilfeleistung gemäß Abs. 2 gilt ein Anspruch auch dann als übernehmbar, wenn die Voraussetzungen des § 23a vorliegen und
+  - a) die Schadensverursacherin oder der Schadensverursacher zurechnungsunfähig war,
+  - b) unbekannt oder flüchtig ist,
+  - c) sich im Ausland aufhält und die Rechtsverfolgung offensichtlich aussichtslos oder unzumutbar ist, oder
+  - d) mangels Verschuldens eines Dritten keine Ersatzansprüche gegen Dritte bestehen.
+(2) Ein Vorschuss nach Abs. 1 Z 1 bis 3 ist höchstens bis zum 27-fachen Referenzbetrag gemäß § 3 Abs. 4 für Heilungskosten, Schmerzengeld sowie für jenes Einkommen, das der Beamtin oder dem Beamten wegen der erlittenen Körperverletzung oder Gesundheitsschädigung entgangen ist oder künftig entgeht, zu leisten.
 (2a) Abweichend von § 23a Z 3 gebührt der Vorschuss auf Schmerzengeld auch dann, wenn die Erwerbsfähigkeit der oder des Bediensteten nicht durch mindestens zehn Kalendertage gemindert ist.
 (3) Das Schmerzengeld und das Einkommen gemäß Abs. 2 umfassen auch die jeweils bis zur rechtskräftigen Entscheidung über Ersatzansprüche anfallenden Zinsen.
-(4) Ist eine gerichtliche Entscheidung über die Ansprüche gemäß Abs. 2 unzulässig, kann diese nicht erfolgen oder ist diese ohne Prüfung des Bestandes der Ansprüche erfolgt, hat die Dienstbehörde nach Prüfung des Bestandes der Ansprüche die Heilungskosten sowie jenes Einkommen, das der Beamtin oder dem Beamten wegen der erlittenen Körperverletzung oder Gesundheitsschädigung entgangen ist oder künftig entgeht, zu ersetzen. Die Zahlung von Schmerzengeld ist nach Prüfung des Bestandes der Ansprüche höchstens bis zum fünffachen Referenzbetrag gemäß § 3 Abs. 4 möglich. Die Gesamtkosten dürfen jedoch jene gemäß Abs. 2 nicht überschreiten.
+(4) Sofern die Voraussetzungen des Abs. 1 Z 3 nicht vorliegen, hat die Dienstbehörde nach Prüfung des Bestandes der Ansprüche die Heilungskosten sowie jenes Einkommen, das der Beamtin oder dem Beamten wegen der erlittenen Körperverletzung oder Gesundheitsschädigung entgangen ist oder künftig entgeht, zu ersetzen, wenn eine gerichtliche Entscheidung über die Ansprüche gemäß Abs. 2 unzulässig ist, nicht erfolgen kann oder ohne Prüfung des Bestandes der Ansprüche erfolgt ist. Die Zahlung von Schmerzengeld ist nach Prüfung des Bestandes der Ansprüche höchstens bis zum fünffachen Referenzbetrag gemäß § 3 Abs. 4 möglich. Die Gesamtkosten dürfen jedoch jene gemäß Abs. 2 nicht überschreiten.
 (5) Die vorläufige Leistungspflicht des Bundes besteht nur insoweit, als die Ansprüche der Beamtin oder des Beamten nicht durch die gesetzliche Unfallversicherung oder nach dem Bundesgesetz über die Gewährung von Hilfeleistungen an Opfer von Verbrechen, BGBl. Nr. 288/1972, gedeckt sind.
-(6) Die Ansprüche der Beamtin oder des Beamten gegen die Täterin oder den Täter gehen, soweit sie vom Bund bezahlt werden, durch Legalzession auf den Bund über.
+(6) Die Ansprüche der Beamtin oder des Beamten gegen die Täterin oder den Täter gehen, soweit sie vom Bund bezahlt werden, durch Legalzession auf den Bund über. Ergeben sich die anspruchsbegründenden Umstände nachträglich (insbesondere die Identifizierung der Schadensverursacherin oder des Schadensverursachers oder die Herbeiführung der Durchsetzbarkeit eines Anspruchs), geht der Anspruch gegen den Dritten in Höhe des geleisteten Vorschusses von Gesetzes wegen auf den Bund über.
 
 ## § 23c
 <!-- {"label":"§ 23c","id":"NOR40274354","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
@@ -1463,7 +1468,7 @@ des Referenzbetrages gemäß § 3 Abs. 4.
 (5) Auf die Vergütung nach den Abs. 3 und 4 sind die für Beamte des Exekutivdienstes geltenden Bestimmungen des § 82 Abs. 2 und 4 bis 8 mit der Maßgabe anzuwenden, dass für die im Abs. 3 Z 3 und 4 angeführten Beamten die Bestimmungen für die Beamten der Bundespolizei gelten.
 
 ## § 40b
-<!-- {"label":"§ 40b","id":"NOR40266960","since":"2025-01-01","amended_by":"BGBl. I Nr. 155/2024"} -->
+<!-- {"label":"§ 40b","id":"NOR40274350","since":"2026-01-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Vergütung im militärluftfahrttechnischen Dienst**
 § 40b. (1) Den Beamten des Allgemeinen Verwaltungsdienstes gebührt eine monatliche Vergütung, wenn sie
@@ -1481,12 +1486,12 @@ des Referenzbetrages gemäß § 3 Abs. 4.
 (3) Auf die Vergütung nach Abs. 1 ist § 15 Abs. 1 letzter Satz und Abs. 5 anzuwenden.
 (4) Anfall, Änderung und Einustellung dieser Vergütung werden mit dem auf den maßgebenden Tag folgenden Monatsersten oder, wenn der maßgebende Tag der Monatserste ist, mit diesem Tag wirksam. Die Vergütung fällt auch dann mit dem Monatsersten an, wenn der maßgebende Tag zwar nach dem Monatsersten, nicht aber nach dem ersten Arbeitstag des betreffenden Monats liegt. Maßgebend ist der Tag des Ereignisses, das den Anfall, die Änderung oder die Einstellung bewirkt. Die Bestimmungen der §§ 12c bis 13 über die Kürzung und den Entfall der Bezüge bleiben unberührt.
 (5) Die Vergütung gebührt dem Beamten
-- 1. bei Herabsetzung der regelmäßigen Wochendienstzeit nach den §§ 50a, 50b, 50e oder 50f BDG 1979 oder
+- 1. bei Herabsetzung der regelmäßigen Wochendienstzeit nach den §§ 50a, 50b, 50e, 50f oder 50g BDG 1979 oder
 - 2. bei Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG
 in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verringerung der Vergütung wird abweichend vom Abs. 4 für den Zeitraum wirksam, für den die Maßnahme nach Z 1 oder 2 gilt.
 
 ## § 40c
-<!-- {"label":"§ 40c","id":"NOR40266961","since":"2025-01-01","amended_by":"BGBl. I Nr. 155/2024"} -->
+<!-- {"label":"§ 40c","id":"NOR40274315","since":"2026-01-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Vergütung für die Erfüllung von ärztlichen oder zahnärztlichen Aufgaben im Rahmen einer öffentlichen Krankenanstalt**
 § 40c. (1) Den an der Universität in ärztlicher oder zahnärztlicher Verwendung stehenden Beamten des Allgemeinen Verwaltungsdienstes gebührt für ihre Mitwirkung gemäß § 155 Abs. 5 BDG 1979 eine monatliche Vergütung. Die Vergütung beträgt 539,9 €. Diese Vergütung erhöht sich für die Dauer der Wirksamkeit einer Vereinbarung gemäß § 3 Abs. 4 und § 4 Krankenanstalten-Arbeitszeitgesetz (KA-AZG), BGBl. I Nr. 8/1997, die die nach diesen Bestimmungen zulässigen Arbeitszeitgrenzen voll ausschöpft, auf 737,0 €.
@@ -1497,7 +1502,7 @@ in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verringerung der Vergütun
   - b) Zeiträume einer Freistellung gemäß § 160 BDG 1979 unter Beibehaltung der Bezüge wie die in § 15 Abs. 5 genannten Zeiträume zu behandeln sind.
 (3) Anfall und Einstellung der Vergütung nach Abs. 1 werden mit dem auf den maßgebenden Tag folgenden Monatsersten oder, wenn der maßgebende Tag der Monatserste ist, mit diesem Tag wirksam. Die Vergütung fällt auch dann mit dem Monatsersten an, wenn der maßgebende Tag zwar nach dem Monatsersten, nicht aber nach dem ersten Arbeitstag des betreffenden Monats liegt. Maßgebend ist der Tag des Ereignisses, das den Anfall oder die Einstellung bewirkt. Die Bestimmungen der §§ 12c bis 13 über die Kürzung und den Entfall der Bezüge bleiben unberührt.
 (4) Die Vergütung nach Abs. 1 gebührt dem Beamten
-- 1. bei Herabsetzung der regelmäßigen Wochendienstzeit nach den §§ 50a, 50b oder 50e BDG 1979 oder
+- 1. bei Herabsetzung der regelmäßigen Wochendienstzeit nach den §§ 50a, 50b, 50e oder 50g BDG 1979 oder
 - 2. bei Teilzeitbeschäftigung nach dem MSchG oder
 - 3. bei Teilzeitbeschäftigung nach dem VKG
 in dem Ausmaß, das der Wochendienstzeit entspricht. Diese Verringerung der Vergütung wird abweichend vom Abs. 3 für den Zeitraum wirksam, für den die Maßnahme nach Z 1, 2 oder 3 gilt.
@@ -1733,7 +1738,7 @@ Diese Beträge erhöhen sich mit 1. Oktober 2002 und jeweils mit 1. Oktober der 
 (8) Die in den Abs. 3 und 4 angeführten Beträge erhöhen sich mit 1. Oktober 2002 und jeweils mit 1. Oktober der folgenden Jahre um den Prozentsatz, um den das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung bzw. der Referenzbetrag nach § 3 Abs. 4, einschließlich einer allfälligen Teuerungszulage, in dem dem jeweiligen 1. Oktober vorangegangenen Jahr angestiegen ist.
 
 ## § 53b
-<!-- {"label":"§ 53b","id":"NOR40266967","since":"2025-01-01","amended_by":"BGBl. I Nr. 155/2024"} -->
+<!-- {"label":"§ 53b","id":"NOR40274316","since":"2026-01-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Vergütung für die Erfüllung von ärztlichen oder zahnärztlichen Aufgaben im Rahmen einer öffentlichen Krankenanstalt**
 § 53b. (1) Den an der Universität in ärztlicher oder zahnärztlicher Verwendung stehenden Universitätsassistenten und Universitätsdozenten gebührt für ihre Mitwirkung gemäß § 155 Abs. 5 BDG 1979 eine monatliche Vergütung. Die Vergütung beträgt 539,9 €. Diese Vergütung erhöht sich für die Dauer der Wirksamkeit einer Vereinbarung gemäß § 3 Abs. 4 und § 4 KA-AZG, die die nach diesen Bestimmungen zulässigen Arbeitszeitgrenzen voll ausschöpft, auf 737,0 €.
@@ -1744,7 +1749,7 @@ Diese Beträge erhöhen sich mit 1. Oktober 2002 und jeweils mit 1. Oktober der 
   - b) Zeiträume einer Freistellung gemäß § 160 BDG 1979 unter Beibehaltung der Bezüge wie die in § 15 Abs. 5 genannten Zeiträume zu behandeln sind.
 (3) Anfall und Einstellung der Vergütung nach Abs. 1 werden mit dem auf den maßgebenden Tag folgenden Monatsersten oder, wenn der maßgebende Tag der Monatserste ist, mit diesem Tag wirksam. Die Vergütung fällt auch dann mit dem Monatsersten an, wenn der maßgebende Tag zwar nach dem Monatsersten, nicht aber nach dem ersten Arbeitstag des betreffenden Monats liegt. Maßgebend ist der Tag des Ereignisses, das den Anfall oder die Einstellung bewirkt. Die Bestimmungen der §§ 12c bis 13 über die Kürzung und den Entfall der Bezüge bleiben unberührt.
 (4) Die Vergütung nach Abs. 1 gebührt dem Beamten
-- 1. bei Herabsetzung der regelmäßigen Wochendienstzeit nach den §§ 50a, 50b oder 50e BDG 1979 oder
+- 1. bei Herabsetzung der regelmäßigen Wochendienstzeit nach den §§ 50a, 50b, 50e oder 50g BDG 1979 oder
 - 2. bei Teilzeitbeschäftigung nach dem MSchG oder
 - 3. bei Teilzeitbeschäftigung nach dem VKG
 in dem Ausmaß, das der Wochendienstzeit entspricht. Diese Verringerung der Vergütung wird abweichend vom Abs. 3 für den Zeitraum wirksam, für den die Maßnahme nach Z 1, 2 oder 3 gilt.
@@ -2302,7 +2307,7 @@ als Erzieher an Internatsschulen oder Schülerheimen des Bundes oder an gleichar
 (2) Der mit Leitungsaufgaben teilbetrauten Lehrperson (§ 213a Abs. 1 oder 2 BDG 1979) gebührt für die Dauer dieser Teilbetrauung eine Vergütung. Diese ist nach den Bestimmungen über die Dienstzulage nach § 57 und dem Ausmaß der Teilbetrauung zu bemessen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40274386","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
+<!-- {"label":"§ 61","id":"NOR40274317","since":"2026-01-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Vergütung für Mehrdienstleistung**
 § 61. (1) Überschreitet der Lehrer durch
@@ -2998,12 +3003,12 @@ Die Verordnung bedarf der Zustimmung der Bundeskanzlerin oder des Bundeskanzlers
 - 2. der Beamte für diesen Nachtdienst anstelle des Zeitguthabens eine Abgeltung beantragt.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40266998","since":"2025-01-01","amended_by":"BGBl. I Nr. 155/2024"} -->
+<!-- {"label":"§ 83","id":"NOR40274351","since":"2026-01-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Vergütung für Beamte des Exekutivdienstes**
 § 83. (1) Dem Beamten des Exekutivdienstes gebührt für wachespezifische Belastungen eine monatliche Vergütung. Diese Vergütung beträgt 150,9 €.
 (2) Die Vergütung nach Abs. 1 gebührt dem Beamten des Exekutivdienstes
-- 1. bei Herabsetzung der regelmäßigen Wochendienstzeit nach den §§ 50a, 50b, 50e oder 50f BDG 1979 oder
+- 1. bei Herabsetzung der regelmäßigen Wochendienstzeit nach den §§ 50a, 50b, 50e, 50f oder 50g BDG 1979 oder
 - 2. bei Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG
 in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verminderung wird für den Zeitraum wirksam, für den die Maßnahme nach den Z 1 und 2 gilt.
 (3) Auf die Vergütung nach Abs. 1 sind anzuwenden:
@@ -3956,7 +3961,7 @@ und dem für die vertretungsweise ausgeübte Funktion vorgesehenen, insgesamt h�
 - 3. für Oberinnen (Pflegevorsteher), Direktorinnen (Direktoren) einer Schule für Gesundheits- und Krankenpflege, und Leitende medizinisch-technische Oberassistentinnen (Leitende medizinisch-technische Oberassistenten) 477,0 €.
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR40267011","since":"2025-01-01","amended_by":"BGBl. I Nr. 155/2024"} -->
+<!-- {"label":"§ 112","id":"NOR40274352","since":"2026-01-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Vergütung für Beamte des Krankenpflegedienstes**
 § 112. (1) Den Beamten des Krankenpflegedienstes gebührt für die mit ihrer Dienstleistung verbundenen besonderen Belastungen eine monatliche Vergütung. Diese Vergütung beträgt:
@@ -3970,7 +3975,7 @@ und dem für die vertretungsweise ausgeübte Funktion vorgesehenen, insgesamt h�
 (3) Auf die Vergütung nach Abs. 1 ist § 15 Abs. 1 letzter Satz und Abs. 5 anzuwenden.
 (3a) Anfall, Änderung und Einstellung dieser Vergütung werden mit dem auf den maßgebenden Tag folgenden Monatsersten oder, wenn der maßgebende Tag der Monatserste ist, mit diesem Tag wirksam. Die Vergütung fällt auch dann mit dem Monatsersten an, wenn der maßgebende Tag zwar nach dem Monatsersten, nicht aber nach dem ersten Arbeitstag des betreffenden Monats liegt. Maßgebend ist der Tag des Ereignisses, das den Anfall, die Änderung oder die Einstellung bewirkt. Die Bestimmungen der §§ 12c bis 13 über die Kürzung und den Entfall der Bezüge bleiben unberührt.
 (4) Die Vergütung nach Abs. 1 gebührt dem Beamten
-- 1. bei Herabsetzung der regelmäßigen Wochendienstzeit nach den §§ 50a, 50b, 50e oder 50f BDG 1979 oder
+- 1. bei Herabsetzung der regelmäßigen Wochendienstzeit nach den §§ 50a, 50b, 50e, 50f oder 50g BDG 1979 oder
 - 2. bei Teilzeitbeschäftigung nach dem MSchG oder
 - 3. bei Teilzeitbeschäftigung nach dem VKG
 in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verringerung der Vergütung wird abweichend von Abs. 3a für den Zeitraum wirksam, für den die Maßnahme nach Z 1, 2 oder 3 gilt.
@@ -4233,12 +4238,13 @@ nicht anzuwenden.
 § 116c. Auf Lehrer der Verwendungsgruppe L PA sind die für Lehrer der Verwendungsgruppe L PH geltenden Gehaltsansätze anzuwenden.
 
 ## § 116d
-<!-- {"label":"§ 116d","id":"NOR40172425","since":"2015-03-01","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 116d","id":"NOR40274421","since":"2026-01-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Übergangsbestimmungen zum Budgetbegleitgesetz 2009**
 § 116d. (1) Die für die Besorgung von zusätzlichen Tätigkeiten im Rahmen der Schulpartnerschaft an Schulen gemäß § 19 GehG (in Verbindung mit § 22 VBG) zuerkannte Belohnung entfällt mit Ablauf des 31. August 2009.
 (2) Die unter der Bezeichnung Bildungszulage gemäß § 20 Abs. 1 GehG (in Verbindung mit § 22 VBG) zuerkannte Aufwandsentschädigung entfällt mit Ablauf des 31. August 2009.
 (3) Auf Antrag des Lehrers umfasst die Bemessungsgrundlage für den Pensionsbeitrag auch die durch die Herabsetzung entfallenen Bezüge und Sonderzahlungen. Die Maßnahme darf – ausgenommen in den Fällen von § 213b dritter und vierter Satz BDG 1979, § 58d Abs. 7 LDG 1984 und § 65d Abs. 7 LLDG 1985 – nur für ein ganzes Schuljahr wirksam werden. Der diesbezügliche Antrag ist bei sonstiger Unwirksamkeit vor dem Wirksamwerden der Maßnahme zu stellen.
+(4) Abs. 3 gilt nicht für die Herabsetzung zur Erlangung einer Teilpension.
 
 ## § 116e
 <!-- {"label":"§ 116e","id":"NOR40197600","since":"2017-07-01","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -5844,12 +5850,22 @@ mit 1. Jänner 2025 um 3,5 v.H., mindestens jedoch um 82,40 € und höchstens u
 (2) Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach § 169c Abs. 7 oder 9 sind bei Beamtinnen und Beamten des Post- und Fernmeldewesens gemeinsam mit der Gehaltsanpassung vom jeweils zuständigen Vorsitzenden des Vorstands nach § 17a Abs. 3 Z 2 PTSG anzupassen.
 
 ## § 170b
-<!-- {"label":"§ 170b","id":"NOR40267035","since":"2025-01-01","amended_by":"BGBl. I Nr. 155/2024"} -->
+<!-- {"label":"§ 170b","id":"NOR40274446","since":"2026-01-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
-**Bezugsanpassung für das Jahr 2026**
-§ 170b. (1) Die in diesem Bundesgesetz, im VBG, im RStDG, im LDG 1984, im LVG und im LLVG zum Ablauf des 31. Dezember 2025 angeführten Gehälter und Monatsentgelte, die in Eurobeträgen ausgedrückten Zulagen und Vergütungen, mit Ausnahme des Kinderzuschusses, sowie die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage gemäß § 169c Abs. 7 oder 9 erhöhen sich, soweit sie nicht gemäß § 17 Abs. 1a PTSG zugewiesene Beamtinnen und Beamte betreffen, für Zeiten ab 1. Jänner 2026 um die volle Jahresinflation zuzüglich drei Zehntelprozentpunkte.
-(2) Die volle Jahresinflation gemäß Abs. 1 ist das kaufmännisch auf einen Zehntelprozentpunkt gerundete arithmetische Mittel der prozentuellen Veränderungen der von der Bundesanstalt Statistik Österreich verlautbarten Indexwerte für den Verbraucherpreisindex 2020 für die einzelnen Monate gegenüber den jeweiligen Monaten des Vorjahres, wobei die Monate von Oktober 2024 bis September 2025 herangezogen werden.
-(3) Die Erhöhung gemäß Abs. 1 und 2 gilt auch für in vor dem 1. Jänner 2026 abgeschlossenen Sonderverträgen vereinbarte monatliche Sonderentgelte, für die keine andere Art der Valorisierung vorgesehen ist. Bei teilbeschäftigten Vertragsbediensteten ist dabei zunächst jenes Sonderentgelt zu ermitteln, das ihnen im Falle der Vollbeschäftigung gebühren würde. Auf dieses Sonderentgelt sind hierauf die in Abs. 1 und 2 vorgesehenen Berechnungsvorschriften anzuwenden. Von dem auf diese Weise errechneten Betrag ist schließlich jener Teil zu ermitteln, der sich unter Berücksichtigung des Beschäftigungsausmaßes ergibt. Dieser Teil gilt ab 1. Jänner 2026 als neues Sonderentgelt der oder des teilbeschäftigten Vertragsbediensteten.
+**Bezugsanpassung für die Jahre 2027 und 2028**
+§ 170b. (1) Die in diesem Bundesgesetz, im VBG, im RStDG, im LDG 1984, im LVG und im LLVG zum Ablauf des 31. Juli 2027 angeführten Gehälter und Monatsentgelte sowie die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage gemäß § 169c Abs. 7 oder 9 erhöhen sich, soweit sie nicht gemäß § 17 Abs. 1a PTSG zugewiesene Beamtinnen und Beamte betreffen, für Zeiten ab 1. August 2027 abhängig von der Betragshöhe um einen festen Eurobetrag. Dabei erhöhen sich
+- 1. Beträge bis zu 3 010,0 € um 58,3 €,
+- 2. Beträge von mehr als 3 010,0 € bis 6 163,0 € um 40,4 € und
+- 3. Beträge von mehr als 6 163,0 € um 20,6 €.
+Die in Eurobeträgen ausgedrückten Zulagen und Vergütungen, mit Ausnahme des Kinderzuschusses, erhöhen sich für Zeiten ab 1. August 2027 um 1,0%.
+(2) Die gemäß Abs. 1 erster und zweiter Satz erhöhten Gehälter und Monatsentgelte sowie die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage gemäß § 169c Abs. 7 oder 9, erhöhen sich, soweit sie nicht gemäß § 17 Abs. 1a PTSG zugewiesene Beamtinnen und Beamte betreffen, für Zeiten ab 1. September 2028 abhängig von der Betragshöhe um einen festen Eurobetrag. Dabei erhöhen sich
+- 1. Beträge bis zu 3 068,3 € um 59,2 €,
+- 2. Beträge von mehr als 3 068,3 € bis 4 311,0 € um 45,2 €,
+- 3. Beträge von mehr als 4 311,0 € bis 6 203,4 € um 33,2 € und
+- 4. Beträge von mehr als 6 203,4 € um 21,2 €.
+Die gemäß Abs. 1 erhöhten, in Eurobeträgen ausgedrückten Zulagen und Vergütungen, mit Ausnahme des Kinderzuschusses, erhöhen sich für Zeiten ab 1. September 2028 um 1,0%.
+(3) Die Erhöhung gemäß Abs. 1 und 2 gilt auch für in vor dem 1. August 2027 und die Erhöhung gemäß Abs. 2 für in im Zeitraum vom 1. August 2027 bis 31. August 2028 abgeschlossenen Sonderverträgen vereinbarte monatliche Sonderentgelte, für die keine andere Art der Valorisierung vorgesehen ist. Bei teilbeschäftigten Vertragsbediensteten ist dabei jeweils zunächst jenes Sonderentgelt zu ermitteln, das ihnen im Falle der Vollbeschäftigung gebühren würde. Auf dieses Sonderentgelt sind hierauf die in Abs. 1 bzw. 2 vorgesehenen Berechnungsvorschriften anzuwenden. Von dem auf diese Weise errechneten Betrag ist schließlich jener Teil zu ermitteln, der sich unter Berücksichtigung des Beschäftigungsausmaßes ergibt. Dieser Teil gilt ab 1. August 2027 bzw. 1. September 2028 als neues Sonderentgelt der oder des teilbeschäftigten Vertragsbediensteten.
+(4) Die Gehälter und Monatsentgelte sowie die Zulagen und Vergütungen werden nach der Erhöhung gemäß Abs. 1 und 2 jeweils kaufmännisch auf ganze 10 Cent gerundet. Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage gemäß § 169c Abs. 7 oder 9 werden nach der Erhöhung gemäß Abs. 1 und 2 jeweils kaufmännisch auf ganze Cent gerundet.
 
 ## § 171a
 <!-- {"label":"§ 171a","id":"NOR40274346","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
