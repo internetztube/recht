@@ -24,7 +24,7 @@ language_status: "official"
 (4) Förderungen sind nach Maßgabe der im Landesvoranschlag vorgesehenen Mittel unter Beachtung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu gewähren.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40018397","since":"2017-01-01","amended_by":"LGBl. Nr. 81/2016"} -->
+<!-- {"label":"§ 2","id":"LBG40028955","since":"2026-01-01","amended_by":"LGBl. Nr. 109/2025"} -->
 
 **§ 2**
 **Bereiche der Förderung**
@@ -51,7 +51,7 @@ Im Sinne des § 1 sind insbesondere zu fördern:
 - 20. Wissenschaftliches Archiv- und Bibliothekswesen
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40018398","since":"2017-01-01","amended_by":"LGBl. Nr. 81/2016"} -->
+<!-- {"label":"§ 3","id":"LBG40028956","since":"2026-01-01","amended_by":"LGBl. Nr. 109/2025"} -->
 
 **§ 3**
 **Arten der Förderung**
@@ -72,7 +72,7 @@ erfolgen.
 (3) Bei der Errichtung von baulichen Anlagen des Landes, die öffentlichen Zwecken dienen, ist ein angemessener Teil der Bausumme für die künstlerische Ausgestaltung zu verwenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40018399","since":"2017-01-01","amended_by":"LGBl. Nr. 81/2016"} -->
+<!-- {"label":"§ 4","id":"LBG40028957","since":"2026-01-01","amended_by":"LGBl. Nr. 109/2025"} -->
 
 **§ 4**
 **Allgemeine Grundsätze der Förderung**
@@ -99,7 +99,7 @@ zu regeln.
 (9) Auf die Gewährung einer Förderung sowie auf eine bestimmte Art und Höhe der Förderung besteht kein Rechtsanspruch.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40018400","since":"2017-01-01","amended_by":"LGBl. Nr. 81/2016"} -->
+<!-- {"label":"§ 5","id":"LBG40028958","since":"2026-01-01","amended_by":"LGBl. Nr. 109/2025"} -->
 
 **§ 5**
 **Kulturbeiräte**
@@ -113,7 +113,7 @@ zu regeln.
 (2) Den Kulturbeiräten gehören mindestens fünf und maximal acht in den im Abs. 1 Z 1 bis 6 genannten Bereichen tätige oder sonst fachlich befähigte Mitglieder an. Diese Mitglieder sind von der Landesregierung über Vorschlag des für die kulturellen Angelegenheiten zuständigen Mitgliedes der Landesregierung zu bestellen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40024539","since":"2023-01-01","amended_by":"LGBl. Nr. 13/2022"} -->
+<!-- {"label":"§ 6","id":"LBG40028959","since":"2026-01-01","amended_by":"LGBl. Nr. 109/2025"} -->
 
 **§ 6**
 **Amtsdauer, Geschäftsführung**
@@ -142,7 +142,7 @@ Der Verzicht ist dem Vorsitzenden schriftlich zu erklären. Er wird mit dem Einl
 Die Landesregierung hat jährlich einen Kulturbericht mit einer Darlegung der auf Grund dieses Gesetzes durchgeführten Förderungsmaßnahmen des vorangegangenen Kalenderjahres herauszugeben. Die Landesregierung hat diesen Bericht dem Landtag umgehend zur Kenntnis zu bringen. Dieser Bericht ist zudem den Kulturbeiräten zu übermitteln.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40024534","since":"2022-03-02","amended_by":"LGBl. Nr. 13/2022"} -->
+<!-- {"label":"§ 8","id":"LBG40028960","since":"2026-01-01","amended_by":"LGBl. Nr. 109/2025"} -->
 
 **§ 8**
 **Inkrafttreten**
@@ -150,3 +150,11 @@ Die Landesregierung hat jährlich einen Kulturbericht mit einer Darlegung der au
 (2) § 6 Abs. 10a in der Fassung des Gesetzes LGBl. Nr. 25/2020 tritt mit 16. März 2020 in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 (3) § 6 Abs. 10a in der Fassung des Gesetzes LGBl. Nr. 83/2020 tritt mit 1. Jänner 2021 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
 (4) § 6 Abs. 10a in der Fassung des Gesetzes LGBl. Nr. 13/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft.
+
+## § 9
+<!-- {"label":"§ 9","id":"LBG40028962","since":"2026-01-01","amended_by":"LGBl. Nr. 106/2025"} -->
+
+**§ 9**
+**Übergangsbestimmungen**
+(1) Die bis zum Inkrafttreten des Gesetzes LGBl. Nr. 109/2025 eingelangten, nicht erledigten Förderungsansuchen sind nach den Bestimmungen des Bgld. Kulturförderungsgesetzes LGBl. Nr. 9/1981, in der Fassung des Gesetzes LGBl. Nr. 13/2022 zu erledigen. Die ab Inkrafttreten des Gesetzes LGBl. Nr. 109/2025 eingelangten Förderungsanträge sind von der Kulturförderung Burgenland GmbH nach den Bestimmungen dieses Gesetzes zu erledigen.
+(2) Die im Zeitpunkt des Inkrafttretens des Gesetzes LGBl. Nr. 109/2025 bestehenden Kulturbeiräte bleiben bis zum Ablauf der laufenden Funktionsperiode weiterhin im Amt bestehen. Die erstmalige Bestellung der Mitglieder des in § 5 Abs. 1 Z 7 vorgesehenen Beirats ist nach dem Inkrafttreten dieses Gesetzes für die restliche Funktionsdauer des Landtages vorzunehmen.
