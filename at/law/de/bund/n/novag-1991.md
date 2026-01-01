@@ -13,7 +13,7 @@ language_status: "official"
 # Normverbrauchsabgabegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40273760","since":"2025-12-24","amended_by":"BGBl. I Nr. 98/2025"} -->
+<!-- {"label":"§ 1","id":"NOR40273761","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 **Steuerbare Vorgänge**
 § 1. Der Normverbrauchsabgabe unterliegen die folgenden Vorgänge:
@@ -68,21 +68,21 @@ Die Befreiung steht auch dann zu, wenn das Kraftfahrzeug nicht an den Menschen m
 - 3. Unterliegt die Lieferung eines Kraftfahrzeuges nach § 6 Abs. 1 Z 6 lit. d Umsatzsteuergesetz 1994 oder nach anderen vergleichbaren gesetzlichen Vorschriften nicht der Umsatzsteuer, so unterliegt die Lieferung (§ 1 Z 1) auch nicht der Normverbrauchsabgabe. § 6 Abs. 1 Z 6 lit. d Umsatzsteuergesetz 1994 ist sinngemäß anzuwenden. Voraussetzung für die Befreiung ist die Bekanntgabe der Fahrgestellnummer (der Fahrzeugidentifizierungsnummer) und die Sperre des Fahrzeuges in der Genehmigungsdatenbank nach § 30a Kraftfahrgesetz 1967. Eine Nacherhebung der Normverbrauchsabgabe hat in sinngemäßer Anwendung des § 5 Internationales Steuervergütungsgesetz zu erfolgen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40119029","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
+<!-- {"label":"§ 4","id":"NOR40273767","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 **Abgabenschuldner**
 § 4. Abgabenschuldner ist
-- 1. in den Fällen der Lieferung (§ 1 Z 1 und 4), des Eigenverbrauchs und der Nutzungsänderung (§ 1 Z 4) der Unternehmer, der die Lieferung ausführt oder einen der sonstigen Tatbestände des § 1 Z 4 setzt,
+- 1. in den Fällen der Lieferung (§ 1 Z 1 und 4 lit. a), des Eigenverbrauchs und der Nutzungsänderung (§ 1 Z 4 lit. b und c) der Unternehmer, der die Lieferung ausführt oder einen der sonstigen Tatbestände des § 1 Z 4 lit. b und c setzt,
 - 1a. im Falle des innergemeinschaftlichen Erwerbes der Erwerber,
 - 2. im Falle der erstmaligen Zulassung (§ 1 Z 3) derjenige, für den das Kraftfahrzeug zugelassen wird. Wird das Kraftfahrzeug für mehrere Personen zugelassen, so sind diese Gesamtschuldner (§ 6 Abs. 1 BAO),
 - 3. im Falle der Verwendung eines Fahrzeuges im Inland, wenn es nach dem Kraftfahrgesetz zuzulassen wäre (§ 1 Z 3), der Zulassungsbesitzer und derjenige, der das Fahrzeug verwendet, als Gesamtschuldner (§ 6 Abs. 1 BAO).
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40218523","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
+<!-- {"label":"§ 5","id":"NOR40273768","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 **Bemessungsgrundlage**
-§ 5. (1) Die Abgabe ist in den Fällen der Lieferung (§ 1 Z 1 und 4) und in den Fällen des innergemeinschaftlichen Erwerbes (§ 1 Z 2) nach dem Entgelt im Sinne des § 4 UStG 1994 zu bemessen.
-(2) Die Abgabe ist in allen anderen Fällen (§ 1 Z 3 und Z 4) nach dem ohne Umsatzsteuerkomponente ermittelten gemeinen Wert des Kraftfahrzeuges zu bemessen. Wird das Fahrzeug im übrigen Unionsgebiet bei einem befugten Fahrzeughändler erworben, dann gilt der Anschaffungspreis als gemeiner Wert.
+§ 5. (1) Die Abgabe ist in den Fällen der Lieferung (§ 1 Z 1 und 4 lit. a) und in den Fällen des innergemeinschaftlichen Erwerbes (§ 1 Z 2) nach dem Entgelt im Sinne des § 4 UStG 1994 zu bemessen.
+(2) Die Abgabe ist in allen anderen Fällen (§ 1 Z 3 und 4 lit. b und c) nach dem ohne Umsatzsteuerkomponente ermittelten gemeinen Wert des Kraftfahrzeuges zu bemessen. Wird das Fahrzeug im übrigen Unionsgebiet bei einem befugten Fahrzeughändler erworben, dann gilt der Anschaffungspreis als gemeiner Wert.
 (3) Die Normverbrauchsabgabe gehört nicht zur Bemessungsgrundlage.
 
 ## § 6
@@ -110,7 +110,7 @@ Auf Fahrzeuge, für die ein unwiderruflicher schriftlicher Kaufvertrag vor dem 1
 (9) Wird für ein Fahrzeug nach der Lieferung durch den Fahrzeughändler oder der erstmaligen Zulassung beim unmittelbar folgenden umsatzsteuerpflichtigen Rechtsgeschäft über das Kraftfahrzeug die Normverbrauchsabgabe für die Berechnung des Entgelts einbezogen, dann ist dem Erwerber des Fahrzeuges ein Betrag von 16,67% der Normverbrauchsabgabe zu vergüten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40273769","since":"2025-12-24","amended_by":"BGBl. I Nr. 98/2025"} -->
+<!-- {"label":"§ 7","id":"NOR40273770","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 **Entstehen der Steuerschuld**
 § 7. (1) Die Steuerschuld entsteht
@@ -131,22 +131,22 @@ Auf Fahrzeuge, für die ein unwiderruflicher schriftlicher Kaufvertrag vor dem 1
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 13/2014)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12051117","since":"1991-12-31"} -->
+<!-- {"label":"§ 9","id":"NOR40273771","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 **Aufzeichnungspflicht**
-§ 9. (1) Der Unternehmer ist verpflichtet, zur Feststellung der Abgabe und der Grundlage ihrer Berechnung im Inland Aufzeichnungen zu führen.
+§ 9. (1) Der Unternehmer oder Parteienvertreter (§ 11 Abs. 5) ist verpflichtet, zur Feststellung der Abgabe und der Grundlage ihrer Berechnung im Inland Aufzeichnungen zu führen.
 (2) Die Aufzeichnungspflicht ist erfüllt, wenn
-- 1. sämtliche vom Unternehmer ausgeführten steuerbaren Vorgänge fortlaufend unter Angabe des Tages derart aufgezeichnet werden, daß zu ersehen ist, welche Bemessungsgrundlage und welcher Steuersatz auf den jeweiligen Vorgang entfällt,
+- 1. sämtliche vom Unternehmer oder Parteienvertreter (§ 11 Abs. 5) ausgeführten steuerbaren Vorgänge oder Selbstberechnungen fortlaufend unter Angabe des Tages derart aufgezeichnet werden, daß zu ersehen ist, welche Bemessungsgrundlage und welcher Steuersatz auf den jeweiligen Vorgang entfällt,
 - 2. der Unternehmer den Nachweis über den begünstigten Verwendungszweck fortlaufend geordnet aufbewahrt.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40105899","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 10","id":"NOR40273772","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 **Bescheinigungspflicht**
-§ 10. Der Unternehmer hat bei der Lieferung eines Kraftfahrzeuges eine Bescheinigung über die ordnungsgemäße Berechnung und Abfuhr der Normverbrauchsabgabe auszustellen.
+§ 10. Eine Bescheinigung über die ordnungsgemäße Berechnung und Abfuhr der Normverbrauchsabgabe ist vom Unternehmer bei der Lieferung eines Kraftfahrzeuges sowie vom Parteienvertreter (§ 11 Abs. 5) bei Selbstberechnung für den Abgabenschuldner auszustellen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40224250","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
+<!-- {"label":"§ 11","id":"NOR40273773","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 **Abgabenerhebung**
 § 11. (1) Die Erhebung der Normverbrauchsabgabe obliegt
@@ -156,6 +156,9 @@ Abweichend von Z 1 und 2 ist in jenen Fällen, in denen ein Fahrzeug im Inland o
 (2) In den Fällen des § 7 Abs. 1 Z 1, in den Fällen des innergemeinschaftlichen Erwerbs (§ 7 Abs. 1 Z 1a) durch Unternehmer und der Änderung der Bemessungsgrundlage nach § 8 hat der Abgabenschuldner spätestens am 15. Tag (Fälligkeitstag) des auf den Kalendermonat, in dem die Steuerschuld entstanden ist (Anmeldungszeitraum), zweitfolgenden Monats eine Anmeldung einzureichen, in der er den für den Anmeldungszeitraum zu entrichtenden Betrag selbst zu berechnen hat.
 (3) In den Fällen des § 7 Abs. 1 Z 1a (soweit nicht in Abs. 2 erfasst) und Z 2 hat der Abgabenschuldner spätestens einen Monat nach der Zulassung (Fälligkeitstag) eine Anmeldung einzureichen, in der er den zu entrichtenden Betrag selbst zu berechnen hat.
 (4) Die Anmeldung gilt als Abgabenerklärung. Der Abgabenschuldner hat die Abgabe spätestens am Fälligkeitstag zu entrichten. Ein gemäß § 201 BAO festgesetzter Abgabenbetrag hat den in den Abs. 2 oder 3 genannten Fälligkeitstag.
+(5) Abweichend von Abs. 3 können gemäß § 30a des Kraftfahrgesetzes 1967 ermächtigte Erzeuger oder deren Bevollmächtigte (Parteienvertreter) auf Antrag befugt werden, im Auftrag des Abgabenschuldners in Fällen des § 7 Abs. 1 Z 1a (soweit nicht in Abs. 2 erfasst) und Z 2 die Abgabe selbst zu berechnen und abzuführen. Der Parteienvertreter hat darzustellen, dass er über geeignetes Personal mit ausreichenden Kenntnissen des österreichischen Abgabenrechtes und ein geeignetes Qualitätssicherungssystem für die Selbstberechnung und Abfuhr der Abgabe verfügt. Die Befugnis kann mit Bescheid aberkannt werden, wenn der Parteienvertreter vorsätzlich oder wiederholt grob fahrlässig die Bestimmungen dieses Absatzes und des Abs. 6 verletzt. Die Inanspruchnahme von Befreiungen gemäß § 3 oder Geltendmachung einer Verminderung gemäß § 12b sind von der Selbstberechnung und Abfuhr durch den Parteienvertreter ausgenommen.
+(6) Parteienvertreter sind berechtigt, nach der Selbstberechnung die Sperre in der Genehmigungsdatenbank gemäß § 30a KFG 1967, unter Beifügung von Informationen über die erfolgte Selbstberechnung, aufzuheben. Der Parteienvertreter hat für den selbst berechneten Vorgang, spätestens am 15. Tag (Fälligkeitstag) des auf den Kalendermonat, in dem die Sperre in der Genehmigungsdatenbank gemäß § 30a KFG 1967 aufgehoben wurde, folgenden Kalendermonats eine Anmeldung einzureichen und die Abgabe zu entrichten. Der Abgabenschuldner hat dem selbstberechnenden Parteienvertreter die Grundlagen für die Selbstberechnung bekanntzugeben und deren Richtigkeit und Vollständigkeit schriftlich zu bestätigen. Die Aufzeichnung über die Selbstberechnung und Abfuhr der Abgabe (§ 9) sind auf Verlangen dem zuständigen Finanzamt zu übermitteln. Das zuständige Finanzamt ist befugt Prüfungen hinsichtlich sämtlicher in den Aufzeichnungen enthaltenen Angaben, der vorgenommenen Selbstberechnungen und der Abfuhr der Abgabe durchzuführen. Die Parteienvertreter haften für die Entrichtung der selbstberechneten Abgabe.
+(7) Der Bundesminister für Finanzen wird ermächtigt die technische Ausgestaltung, die organisatorische Durchführung des Verfahrens der Selbstberechnung, Anmeldung und Abfuhr, die Zuständigkeit der Abgabenbehörden sowie die Daten, die für Zwecke der Abgabenerhebung erforderlich sind, mit Verordnung näher festzulegen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40273774","since":"2025-12-24","amended_by":"BGBl. I Nr. 98/2025"} -->
