@@ -28,11 +28,11 @@ language_status: "official"
 - 3. „gebührenpflichtiger Handelsumsatz“ den Gesamtenergieumsatz abzüglich dem gebührenpflichtigen Verbrauchsumsatz einer Bilanzgruppe.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40255709","since":"2023-10-01"} -->
+<!-- {"label":"§ 3","id":"NOR40273645","since":"2026-01-01","amended_by":"BGBl. II Nr. 307/2025"} -->
 
 **Gebührensätze**
-§ 3. (1) Die Gebühr beträgt für jeden gebührenpflichtigen Verbrauchsumsatz 0,0887 € pro MWh.
-(2) Die Gebühr beträgt für jeden gebührenpflichtigen Handelsumsatz 0,0079 € pro MWh.
+§ 3. (1) Die Gebühr beträgt für jeden gebührenpflichtigen Verbrauchsumsatz 0,0873 € pro MWh.
+(2) Die Gebühr beträgt für jeden gebührenpflichtigen Handelsumsatz 0,0077 € pro MWh.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40255710","since":"2023-10-01"} -->
@@ -60,7 +60,8 @@ language_status: "official"
 (3) § 3 und § 7 in der Fassung der Verordnung BGBl. II Nr. 307/2025 treten mit 1. Jänner 2026 in Kraft.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40255713","since":"2023-10-01"} -->
+<!-- {"label":"§ 7","id":"NOR40273647","since":"2026-01-01","amended_by":"BGBl. II Nr. 307/2025"} -->
 
 **Übergangsbestimmungen**
-§ 7. Für Aufrollungen der Abrechnungen betreffend Zeiträume vor dem Inkrafttreten dieser Verordnung sind weiterhin die Beträge gemäß der Clearinggebühr-Verordnung 2021, BGBl. II Nr. 589/2020, heranzuziehen.
+§ 7. (1) Für Aufrollungen der Abrechnungen betreffend Zeiträume vor dem Inkrafttreten dieser Verordnung sind weiterhin die Beträge gemäß der Clearinggebühr-Verordnung 2021, BGBl. II Nr. 589/2020, heranzuziehen.
+(2) Für Aufrollungen der Abrechnungen betreffend Zeiträume vor dem Inkrafttreten des § 3 in der Fassung der Novelle BGBl. II Nr. 307/2025 sind die bis dahin geltenden Bestimmungen dieser Verordnung heranzuziehen.
