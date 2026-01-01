@@ -153,11 +153,11 @@ Die Abgabenbehörden des Bundes sind berechtigt, die Daten der Steuererklärung 
 (4) Die Ahndung der Verwaltungsübertretungen richtet sich nach dem Verwaltungsstrafgesetz 1991.
 
 ## § 15a
-<!-- {"label":"§ 15a","id":"NOR40189604","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
+<!-- {"label":"§ 15a","id":"NOR40273416","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Beschwerde und Revision**
-§ 15a. (1) Fällt ein Verwaltungsgericht des Landes ein Erkenntnis im Zusammenhang mit einer Bestimmung dieses Bundesgesetzes, hat es dem Bundesminister für Finanzen unverzüglich eine schriftliche Ausfertigung des Erkenntnisses zuzustellen. Das gilt auch für Beschlüsse, ausgenommen für verfahrensleitende Beschlüsse.
-(2) Der Bundesminister für Finanzen kann in den Angelegenheiten dieses Bundesgesetzes gegen Erkenntnisse und Beschlüsse der Verwaltungsgerichte der Länder wegen Rechtswidrigkeit Revision an den Verwaltungsgerichtshof erheben.
+§ 15a. (1) Fällt ein Verwaltungsgericht ein Erkenntnis im Zusammenhang mit einer Bestimmung dieses Bundesgesetzes, hat es dem Bundesminister für Finanzen unverzüglich eine schriftliche Ausfertigung des Erkenntnisses zuzustellen. Das gilt auch für Beschlüsse, ausgenommen für verfahrensleitende Beschlüsse.
+(2) Der Bundesminister für Finanzen kann in den Angelegenheiten dieses Bundesgesetzes gegen Erkenntnisse und Beschlüsse der Verwaltungsgerichte wegen Rechtswidrigkeit Revision an den Verwaltungsgerichtshof erheben.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40273417","since":"2025-12-24","amended_by":"BGBl. I Nr. 97/2025"} -->
