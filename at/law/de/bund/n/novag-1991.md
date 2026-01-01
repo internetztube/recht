@@ -21,7 +21,9 @@ language_status: "official"
 - 2. Der innergemeinschaftliche Erwerb (Art. 1 UStG 1994) von Kraftfahrzeugen, ausgenommen der Erwerb durch Unternehmer zur gewerblichen Weiterveräußerung.
   - 3. a) Die erstmalige Zulassung von Kraftfahrzeugen zum Verkehr im Inland, sofern die Steuerpflicht nicht bereits nach Z 1 oder Z 2 eingetreten ist oder nach Eintreten der Steuerpflicht eine Vergütung nach § 12 oder § 12a erfolgt ist.
   - b) Als erstmalige Zulassung gilt auch die Zulassung eines Fahrzeuges, das bereits im Inland zugelassen war, aber nicht der Normverbrauchsabgabe unterlag oder befreit war, sowie die Verwendung eines Fahrzeuges im Inland, wenn es nach dem Kraftfahrgesetz zuzulassen wäre, ausgenommen es wird ein Nachweis der Entrichtung der Normverbrauchsabgabe in jener Höhe erbracht, die im Zeitpunkt der erstmaligen Verwendung im Inland zu entrichten gewesen wäre.
-- 4. Die Lieferung, der Eigenverbrauch durch Entnahme (§ 3 Abs. 2 UStG 1994) und die Änderung der begünstigten Nutzung von nach § 3 Abs. 1 Z 2 und Abs. 3 befreiten Kraftfahrzeugen, weiters der Wegfall der Voraussetzungen für die Steuerbefreiung nach § 3 Abs. 4.
+  - 4. a) Die Lieferung von nach § 3 Abs. 1 Z 2 und Abs. 3 befreiten Kraftfahrzeugen, ausgenommen die Lieferung an einen anderen Unternehmer zur gewerblichen Weiterveräußerung, sofern die Rechnung (§ 11 UStG 1994) einen Hinweis auf die bisher geltende Steuerbefreiung enthält.
+  - b) Der Eigenverbrauch durch Entnahme (§ 3 Abs. 2 UStG 1994) und die Änderung der begünstigten Nutzung von nach § 3 Abs. 1 Z 2 und Abs. 3 befreiten Kraftfahrzeugen.
+  - c) Der Wegfall der Voraussetzungen für die Steuerbefreiung nach § 3 Abs. 4.
 Inland ist das Bundesgebiet, ausgenommen das Gebiet der Gemeinden Mittelberg und Jungholz.
 
 ## § 2
@@ -114,7 +116,7 @@ Auf Fahrzeuge, für die ein unwiderruflicher schriftlicher Kaufvertrag vor dem 1
 
 **Entstehen der Steuerschuld**
 § 7. (1) Die Steuerschuld entsteht
-- 1. im Falle der Lieferung (§ 1 Z 1 und 4), des Eigenverbrauches und der Nutzungsänderung (§ 1 Z 4) mit Ablauf des Kalendermonats, in dem die Lieferung ausgeführt worden ist oder der Eigenverbrauch oder die Nutzungsänderung stattgefunden hat,
+- 1. im Falle der Lieferung (§ 1 Z 1 und 4 lit. a), des Eigenverbrauches und der Nutzungsänderung (§ 1 Z 4 lit. b und c) mit Ablauf des Kalendermonats, in dem die Lieferung ausgeführt worden ist oder der Eigenverbrauch oder die Nutzungsänderung stattgefunden hat,
 - 1a. im Falle des innergemeinschaftlichen Erwerbes mit dem Tag des Erwerbes,
 - 2. im Falle der Zulassung nach § 1 Z 3 mit dem Tag der Zulassung oder bei der Verwendung eines Fahrzeuges im Inland, wenn es nach dem Kraftfahrgesetz zuzulassen wäre, mit dem Zeitpunkt der Einbringung in das Inland.
 (Anm.: Z 3 aufgehoben durch BGBl. I Nr. 52/2009)
