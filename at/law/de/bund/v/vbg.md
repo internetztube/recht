@@ -184,10 +184,10 @@ eingegangen wurde, gilt eine befristete Fortsetzung des Dienstverhältnisses nic
 (4) Abs. 1 bis 3 sind auf Vertragsbedienstete jener Dienststellen im Bereich des Bundesministeriums für Inneres und des Bundesministeriums für Landesverteidigung nicht anzuwenden, die mit Aufgaben des Staatsschutzes oder Nachrichtendienstes befasst sind.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40265656","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
+<!-- {"label":"§ 5","id":"NOR40274515","since":"2026-01-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Allgemeine Dienstpflichten und Pflichtenangelobung**
-§ 5. (1) § 43, § 43a, § 45a, § 45b, § 46 Abs. 1 bis 4 und Abs. 6, § 47, § 53, § 53a, § 54 Abs. 1, 2 und 4 und die §§ 55 bis 59 BDG 1979, BGBl. Nr. 333, sind anzuwenden. Bei der Anwendung des § 56 Abs. 4 BDG 1979 tritt in Z 1 an die Stelle einer Herabsetzung nach § 50f BDG 1979 eine Wiedereingliederungsteilzeit nach § 20c und in Z 3 an die Stelle eines Karenzurlaubes nach § 75c BDG 1979 ein Karenzurlaub nach § 29e.
+§ 5. (1) § 43, § 43a, § 45a, § 45b, § 46 Abs. 1 bis 4 und Abs. 6, § 47, § 53, § 53a, § 54 Abs. 1, 2 und 4 und die §§ 55 bis 59 BDG 1979, BGBl. Nr. 333, sind anzuwenden. Bei der Anwendung des § 56 Abs. 4 BDG 1979 tritt in Z 1 an die Stelle einer Herabsetzung nach § 50f BDG 1979 eine Wiedereingliederungsteilzeit nach § 20c und an die Stelle der Herabsetzung nach § 50g BDG 1979 die Herabsetzung der regelmäßigen Wochendienstzeit zur Erlangung einer Teilpension nach § 20d und in Z 3 an die Stelle eines Karenzurlaubes nach § 75c BDG 1979 ein Karenzurlaub nach § 29e.
 (2) Die für bestimmte Verwaltungszweige erlassenen Sondervorschriften binden auch die dort verwendeten Vertragsbediensteten.
 (3) Der Vertragsbedienstete hat beim Dienstantritt zu geloben, die Gesetze der Republik Österreich zu befolgen und alle mit seinem Dienst verbundenen Pflichten treu und gewissenhaft zu erfüllen.
 
@@ -239,12 +239,12 @@ eingegangen wurde, gilt eine befristete Fortsetzung des Dienstverhältnisses nic
 (7) Telearbeit kann auch anlassbezogen, für bestimmte dienstliche Aufgaben und tageweise vereinbart werden, wobei von der in Abs. 1 genannten Voraussetzung der Regelmäßigkeit abgewichen werden kann.
 
 ## § 5d
-<!-- {"label":"§ 5d","id":"NOR40265657","since":"2025-03-01","amended_by":"BGBl. I Nr. 143/2024"} -->
+<!-- {"label":"§ 5d","id":"NOR40274516","since":"2026-01-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Nebentätigkeit**
 § 5d. (1) Mit einer oder einem Vertragsbediensteten kann vereinbart werden, dass ihr oder ihm ohne unmittelbaren Zusammenhang mit den dienstlichen Aufgaben, die ihr oder ihm nach diesem Bundesgesetz obliegen, weitere Tätigkeiten für den Bund in einem anderen Wirkungskreis übertragen werden.
 (2) Eine Nebentätigkeit liegt auch vor, wenn die oder der Vertragsbedienstete auf Veranlassung ihrer oder seiner Personalstelle eine Funktion in Organen einer juristischen Person des privaten Rechts ausübt, deren Anteile ganz oder teilweise im Eigentum des Bundes stehen.
-(3) Die oder der Vertragsbedienstete, die oder der eine Teilzeitbeschäftigung gemäß § 20 Abs. 1 bis 3 oder § 20c oder nach MSchG oder VKG in Anspruch nimmt, darf eine Nebentätigkeit nur ausüben, wenn und insoweit die oberste Personalstelle dies genehmigt. Die Genehmigung ist zu versagen, wenn die Ausübung der Nebentätigkeit dem Grund der Teilzeitbeschäftigung widerstreitet.
+(3) Die oder der Vertragsbedienstete, die oder der eine Teilzeitbeschäftigung gemäß § 20 Abs. 1 bis 3, § 20c oder § 20d oder nach MSchG oder VKG in Anspruch nimmt, darf eine Nebentätigkeit nur ausüben, wenn und insoweit die oberste Personalstelle dies genehmigt. Die Genehmigung ist zu versagen, wenn die Ausübung der Nebentätigkeit dem Grund der Teilzeitbeschäftigung widerstreitet.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12116807","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
@@ -578,6 +578,17 @@ Der Wiedereingliederungsplan muss bei der Gestaltung der Wiedereingliederungstei
 (6) § 21 Abs. 1 ist anzuwenden. Wird eine Vereinbarung im Sinne des Abs. 2 zweiter Satz getroffen, ist das Monatsentgelt entsprechend dem, bezogen auf die Gesamtdauer der Wiedereingliederungsteilzeit, durchschnittlich vereinbarten Beschäftigungsausmaß zu leisten. Allfällige Übergenüsse, die sich aus einer vorzeitigen Beendigung der Wiedereingliederungsteilzeit ergeben, sind nicht zurückzufordern.
 (7) Wird das Dienstverhältnis während der Wiedereingliederungsteilzeit beendet, so ist bei der Berechnung des Ersatzanspruchs im Sinne des § 17 Abs. 3 und § 30 Abs. 4 das volle Monatsentgelt zugrunde zu legen, das zum Beendigungszeitpunkt ohne eine Vereinbarung im Sinne des Abs. 1 zugestanden wäre.
 (8) Für die Dauer eines in eine Wiedereingliederungsteilzeit fallenden Beschäftigungsverbotes nach den §§ 3 oder 5 MSchG, einer Karenz nach dem MSchG oder dem Väter-Karenzgesetz – VKG, BGBl. Nr. 651/1989, eines Präsenzdienstes nach § 19 des Wehrgesetzes 2001 – WG 2001, BGBl. I Nr. 146/2001, eines Ausbildungsdienstes nach § 37 Abs. 1 WG 2001 oder eines Zivildienstes nach § 6a des Zivildienstgesetzes 1986 – ZDG, BGBl. Nr. 679/1986, ist die Vereinbarung über die Wiedereingliederungsteilzeit unwirksam.
+
+## § 20d
+<!-- {"label":"§ 20d","id":"NOR40274576","since":"2026-01-01","amended_by":"BGBl. I Nr. 100/2025"} -->
+
+**Herabsetzung der regelmäßigen Wochendienstzeit zur Erlangung einer Teilpension**
+§ 20d. (1) Eine Vertragsbedienstete oder ein Vertragsbediensteter kann mit dem Dienstgeber schriftlich eine Herabsetzung ihrer oder seiner regelmäßigen Wochendienstzeit auf 25%, 50% oder 75% des für eine Vollbeschäftigung vorgesehenen Ausmaßes zur Erlangung einer Teilpension nach § 4a des Allgemeinen Pensionsgesetzes (APG), BGBl. I Nr. 142/2004, vereinbaren, wenn
+- 1. sie oder er die Anspruchsvoraussetzungen nach § 4a Abs. 1 Z 1 APG erfüllt und
+- 2. an dieser Herabsetzung ein dienstliches Interesse besteht.
+§ 50c BDG 1979 ist anzuwenden.
+(2) Die Herabsetzung der regelmäßigen Wochendienstzeit endet mit dem Antritt der (vorzeitigen) Alterspension oder Langzeitversichertenpension für den fortgeführten Teil des Pensionskontos durch die oder den Vertragsbediensteten oder einem vorzeitigen Wegfall der Teilpension.
+(3) Mit dem Beginn der Herabsetzung der regelmäßigen Wochendienstzeit zur Erlangung einer Teilpension enden allenfalls bestehende andere Herabsetzungen der Wochendienstzeit oder Teilzeitbeschäftigungen. Eine Änderung des Ausmaßes der Herabsetzung der regelmäßigen Wochendienstzeit ist nicht zulässig.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40133907","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
@@ -1303,7 +1314,7 @@ Die Ersatzleistung gebührt in dem Ausmaß der Bemessungsbasis, das dem Verhält
 § 36e. Die Begründung eines unentgeltlichen Ausbildungs- oder Beschäftigungsverhältnisses zum Bund ist unzulässig.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40265669","since":"2025-09-01","amended_by":"BGBl. I Nr. 143/2024"} -->
+<!-- {"label":"§ 37","id":"NOR40274523","since":"2026-01-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **ABSCHNITT II**
 **Sonderbestimmungen für Vertragsbedienstete im Pädagogischen Dienst**
@@ -1327,6 +1338,12 @@ Wenn die Vertragslehrperson bis zum Tag der Wirksamkeit der Überstellung die Ü
 (10) §§ 39a und 39c Abs. 5 sind auch auf Bundeslehrer gemäß dem 7. Abschnitt des Besonderen Teiles des BDG 1979 und auf Vertragsbedienstete im Lehramt im Sinne des Abschnittes VIII 3. Unterabschnitt anzuwenden, wenn sie der Bestellung zur Mentorin oder zum Mentor zustimmen.
 (11) §§ 48a bis 48d sind auch auf Lehrpersonen im Sinne des Abschnittes VIII 3. Unterabschnitt anzuwenden.
 (12) § 20c ist auf Vertragslehrpersonen mit der Maßgabe anzuwenden, dass während der Wiedereingliederungsteilzeit die regelmäßige Wochendienstzeit 30vH der Lehrverpflichtung nicht unterschreiten darf, wobei eine Werteinheit 1,2 Wochenstunden entspricht. Im Anwendungsbereich des § 40a Abs. 8 steht hinsichtlich der Heranziehung einer Lehrperson zur anteiligen Supplierverpflichtung (gemäß § 47 Abs. 4) § 20c Abs. 3 nicht entgegen.
+(13) Wenn die Herabsetzung der regelmäßigen Wochendienstzeit zur Erlangung einer Teilpension auf 25%, 50% oder 75% des für die Vollbeschäftigung vorgesehenen Ausmaßes im Hinblick auf das Erfordernis der Abhaltung von ganzen Unterrichtsstunden nicht möglich ist, ist § 20d mit den Maßgaben anzuwenden, dass
+- 1. an die Stelle der Herabsetzung auf 25% der regelmäßigen Wochendienstzeit die Herabsetzung auf mindestens 25% und höchstens 35% der Lehrverpflichtung tritt,
+- 2. an die Stelle der Herabsetzung auf 50% der regelmäßigen Wochendienstzeit die Herabsetzung auf mindestens 45% und höchstens 55% der Lehrverpflichtung tritt und
+- 3. an die Stelle der Herabsetzung auf 75% der regelmäßigen Wochendienstzeit die Herabsetzung auf mindestens 65% und höchstens 75% tritt,
+wobei eine Werteinheit 1,2 Wochenstunden entspricht. Die verbleibende Unterrichtstätigkeit muss ganze Unterrichtsstunden umfassen, wobei stets auf die nächsthöhere bzw. nächstniedrigere Unterrichtsstundenanzahl abzustellen ist.
+(14) Eine Vertragslehrperson, deren Lehrverpflichtung zur Erlangung einer Teilpension nach § 20d herabgesetzt worden ist, kann zu Dienstleistungen über die für sie maßgebliche Lehrverpflichtung hinaus nur dann herangezogen werden, wenn dies zur Vermeidung eines Schadens unverzüglich notwendig ist und eine Vertragslehrperson, deren Lehrverpflichtung nicht herabgesetzt ist, nicht zur Verfügung steht.
 
 ## § 37a
 <!-- {"label":"§ 37a","id":"NOR40230346","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
@@ -1882,7 +1899,7 @@ Auf die Achtjahresfrist ist § 32 Abs. 3 sinngemäß anzuwenden.
 (4) Die Kündigungsfrist beträgt für beide Teile einen Monat und hat mit dem Ablauf eines Kalendermonates zu enden.
 
 ## § 48a
-<!-- {"label":"§ 48a","id":"NOR40274624","since":"2025-04-01","amended_by":"BGBl. I Nr. 100/2025"} -->
+<!-- {"label":"§ 48a","id":"NOR40274537","since":"2026-01-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Lehrpersonen an Pädagogischen Hochschulen eingegliederten Praxisschulen**
 § 48a. (1) Der Besetzung einer freien Stelle einer Lehrperson an einer der Pädagogischen Hochschule eingegliederten Praxisschule hat ein Ausschreibungs- und Bewerbungsverfahren voranzugehen. Auf dieses Verfahren sind die § 37a Abs. 2 sowie §§ 203 bis 203h und § 207m BDG 1979 mit der Maßgabe anzuwenden, dass
@@ -3483,7 +3500,7 @@ gilt § 4a Abs. 4 mit der Maßgabe, daß Zeiten, die vor dem Beginn des Jahres 1
 § 83b. § 29c Abs. 4 Z 2 lit. e gilt nur für am 1. Jänner 2005 noch nicht beendete und nach dem 31. Dezember 2004 neu angetretene Karenzurlaube.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40249748","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 84","id":"NOR40274561","since":"2026-01-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Abfertigung**
 § 84. (1) Auf die nachstehend angeführten Vertragsbediensteten sind die folgenden Abs. 1a bis 8 anzuwenden:
@@ -3529,6 +3546,7 @@ Der Anspruch auf Abfertigung gemäß Z 2 entsteht mit dem Zeitpunkt der Herabset
 - 1. die Anzahl der der Abfertigung zugrundegelegten Monatsentgelte anläßlich der Inanspruchnahme der Gleitpension und
 - 2. die Anzahl der der Abfertigung zugrundegelegten Monatsentgelte anläßlich der Beendigung der Inanspruchnahme der Gleitpension
 zusammen das nach Abs. 4 mögliche Höchstausmaß nicht übersteigen.
+(3f) Abweichend von Abs. 2 gebührt eine Abfertigung, wenn das Dienstverhältnis durch die Vertragsbedienstete oder den Vertragsbediensteten gelöst wird (ausgenommen durch vorzeitigen Austritt ohne wichtigen Grund), um im Rahmen eines Dienstverhältnisses zu einem anderen Dienstgeber eine Teilpension nach § 4a APG in Anspruch zu nehmen.
 (4) Die Abfertigung beträgt nach einer Dauer des Dienstverhältnisses von
 3 Jahren das Zweifache,
 5 Jahren das Dreifache,
@@ -3539,6 +3557,7 @@ zusammen das nach Abs. 4 mögliche Höchstausmaß nicht übersteigen.
 des dem Vertragsbediensteten für den letzten Monat des Dienstverhältnisses gebührenden Monatsentgeltes.
 (4a) Wird das Dienstverhältnis während einer Teilzeitbeschäftigung nach dem MSchG oder VKG, gemäß § 20 in Verbindung mit § 50e BDG 1979 oder gemäß § 20c infolge Kündigung durch den Dienstgeber, unverschuldete Entlassung, begründeten Austritt oder einvernehmlich beendet, so ist bei der Ermittlung des für die Höhe der Abfertigung maßgebenden Monatsentgelts das vorangegangene Beschäftigungsausmaß des Vertragsbediensteten zugrunde zu legen.
 (4b) In den Fällen des Abs. 3 Z 4 ist bei der Ermittlung des für die Höhe der Abfertigung maßgebenden Monatsentgelts vom Durchschnitt der in den letzten fünf Jahren geleisteten Arbeitszeit unter Außerachtlassung der Zeiten einer Karenz nach dem MSchG oder dem VKG auszugehen.
+(4c) Bei Inanspruchnahme einer Teilpension nach § 4a APG ist zum Zeitpunkt des Endens des Dienstverhältnisses für die Berechnung der Höhe der Abfertigung das Beschäftigungsausmaß vor Inanspruchnahme der Teilpension zugrunde zu legen. Erfolgt die Inanspruchnahme einer Teilpension nach § 4a APG unmittelbar nach einer in Abs. 4a genannten Teilzeitbeschäftigung, ist für die Höhe der Berechnung der Abfertigung das Beschäftigungsausmaß vor Beginn dieser Maßnahmen zugrunde zu legen.
 (5) Dienstzeiten in Dienstverhältnissen zu einer inländischen Gebietskörperschaft sind der Dauer des Dienstverhältnisses nach Abs. 4 zuzurechnen. Die Zurechnung ist ausgeschlossen,
 - 1. soweit die Dienstzeit in einem anderen Dienstverhältnis für die Bemessung des Ruhegenusses angerechnet wurde, wenn aus diesem Dienstverhältnis eine Anwartschaft oder ein Anspruch auf einen Ruhegenuß besteht;
 - 2. wenn das Dienstverhältnis
@@ -3686,7 +3705,7 @@ gebühren für die Dauer einer im Abs. 3 umschriebenen Verwendung eine Ergänzun
 (2) Vertragsbedienstete, die bei den österreichischen Vertretungsbehörden im Ausland oder im höheren auswärtigen Dienst im Inland Dienst versehen, haben für die Dauer dieser Verwendung die ihrer Verwendung entsprechende, gemäß § 140 Abs. 4 BDG 1979 von der Bundesministerin oder vom Bundesminister für europäische und internationale Angelegenheiten durch Verordnung bestimmte Verwendungsbezeichnung zu führen.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40206407","since":"2018-08-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 90","id":"NOR40274564","since":"2026-01-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **3. Unterabschnitt**
 **Vertragsbedienstete im Lehramt**
@@ -3697,6 +3716,12 @@ gebühren für die Dauer einer im Abs. 3 umschriebenen Verwendung eine Ergänzun
 (4) Die §§ 47a bis 50 (Dienstzeit) des BDG 1979 sind auf Vertragslehrer nicht anzuwenden.
 (5) § 40 Abs. 5 und 6 ist auf Vertragslehrpersonen nach diesem Unterabschnitt anzuwenden.
 (6) § 20c ist auf Vertragslehrpersonen mit der Maßgabe anzuwenden, dass während der Wiedereingliederungsteilzeit die regelmäßige Wochendienstzeit 30vH der Lehrverpflichtung nicht unterschreiten darf. Weiters steht im Rahmen des Anwendungsbereiches des § 213 Abs. 7 BDG 1979 hinsichtlich der Heranziehung der Lehrperson zu einer wöchentlichen Supplierstunde und der anteiligen Supplierverpflichtung (gemäß § 61 Abs. 8 GehG) § 20c Abs. 3 nicht entgegen.
+(7) Wenn die Herabsetzung der regelmäßigen Wochendienstzeit zur Erlangung einer Teilpension um 25%, 50% oder 75% des für die Vollbeschäftigung vorgesehenen Ausmaßes im Hinblick auf das Erfordernis der Abhaltung von ganzen Unterrichtsstunden nicht möglich ist, ist § 20d mit den Maßgaben anzuwenden, dass
+- 1. an die Stelle der Herabsetzung auf 25% der regelmäßigen Wochendienstzeit die Herabsetzung auf mindestens 25% und höchstens 35% der Lehrverpflichtung tritt,
+- 2. an die Stelle der Herabsetzung auf 50% der regelmäßigen Wochendienstzeit die Herabsetzung auf mindestens 45% und höchstens 55% der Lehrverpflichtung tritt und
+- 3. an die Stelle der Herabsetzung auf 75% der regelmäßigen Wochendienstzeit die Herabsetzung auf mindestens 65% und höchstens 75% tritt.
+Die verbleibende Unterrichtstätigkeit muss ganze Unterrichtsstunden umfassen, wobei stets auf die nächsthöhere bzw. nächstniedrigere Unterrichtsstundenanzahl abzustellen ist.
+(8) Eine Vertragslehrperson, deren Lehrverpflichtung zur Erlangung einer Teilpension nach § 20d herabgesetzt worden ist, kann zu Dienstleistungen über die für sie maßgebliche Lehrverpflichtung hinaus nur dann herangezogen werden, wenn dies zur Vermeidung eines Schadens unverzüglich notwendig ist und eine Vertragslehrperson, deren Lehrverpflichtung nicht herabgesetzt ist, nicht zur Verfügung steht.
 
 ## § 90a
 <!-- {"label":"§ 90a","id":"NOR40249751","since":"2023-09-01","amended_by":"BGBl. I Nr. 205/2022"} -->
