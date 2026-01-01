@@ -84,10 +84,10 @@ Ein solches Ansuchen kann rechtswirksam frühestens zwölf Monate vor dem beabsi
 (5) Die Abs. 1 bis 4 sind auf Beamte, die vor dem 1. Jänner 1955 geboren sind, nicht anzuwenden.
 
 ## § 2b
-<!-- {"label":"§ 2b","id":"NOR40211787","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 2b","id":"NOR40269804","since":"2026-01-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Vorzeitige Versetzung in den Ruhestand auf Antrag**
-§ 2b. (1) Der Beamte ist auf seinen schriftlichen Antrag frühestens mit Ablauf des Monats, in dem er sein 62. Lebensjahr vollendet, in den Ruhestand zu versetzen, sofern er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine ruhegenussfähige Gesamtdienstzeit (pensionswirksame Zeit) von 480 Monaten (einschließlich bedingt angerechneter Ruhegenussvordienstzeiten) aufweist.
+§ 2b. (1) Der Beamte ist auf seinen schriftlichen Antrag frühestens mit Ablauf des Monats, in dem er sein 63. Lebensjahr vollendet, in den Ruhestand zu versetzen, sofern er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine ruhegenussfähige Gesamtdienstzeit (pensionswirksame Zeit) von 504 Monaten (einschließlich bedingt angerechneter Ruhegenussvordienstzeiten) aufweist.
 (2) § 2a Abs. 4 ist sinngemäß anzuwenden.
 (3) Die nach Abs. 1 erforderliche ruhegenussfähige Gesamtdienstzeit verringert sich um die Zeiten der Kindererziehung gemäß § 25a Abs. 3 und 7 Pensionsgesetz 1965 – PG 1965, BGBl. Nr. 340/1965, die nicht ruhegenussfähig sind, jedoch um höchstens sechs Monate pro Kind. Sich überlagernde Zeiten der Kindererziehung zählen für jedes Kind gesondert.
 
@@ -1148,6 +1148,33 @@ Nachzahlungen, die auf Grund der rückwirkenden Änderung des § 776 Abs. 2 ASVG
 | 2022 | 1,172 |
 | 2023 | 1,108 |
 | 2024 | 1,000 |
+
+## § 60c
+<!-- {"label":"§ 60c","id":"NOR40269808","since":"2026-01-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+
+**Übergangsbestimmung zu BGBl. I Nr. 25/2025**
+§ 60c. § 2b Abs. 1 in der Fassung des Buudgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, ist auf vorzeitige Versetzungen in den Ruhestand auf Antrag, die nach dem Ablauf des 31. Dezember 2025 wirksam werden, so anzuwenden, dass
+- 1. an die Stelle des vollendeten 63. Lebensjahres das in der rechten Spalte genannte Alter (in vollendeten Jahren und Monaten) tritt, wenn die Beamtin oder der Beamte in dem in der linken Spalte genannten Zeitraum geboren ist:
+| Vor dem 1. Jänner 1964 | 62 Jahre |
+| 1. Jänner 1964 bis 31. März 1964 | 62 Jahre und 2 Monate |
+| 1. April 1964 bis 30. Juni 1964 | 62 Jahre und 4 Monate |
+| 1. Juli 1964 bis 30. September 1964 | 62 Jahre und 6 Monate |
+| 1. Oktober 1964 bis 31. Dezember 1964 | 62 Jahre und 8 Monate |
+| 1. Jänner 1965 bis 31. März 1965 | 62 Jahre und 10 Monate |
+und
+- 2. an die Stelle der ruhegenussfähigen Gesamtdienstzeit (pensionswirksamen Zeit) von 504 Monaten die in der rechten Spalte genannte Anzahl an Monaten tritt, wenn die Beamtin oder der Beamte in dem in der linken Spalte genannten Zeitraum geboren ist:
+| Vor dem 1. Jänner 1964 | 480 Monate |
+| 1. Jänner 1964 bis 31. März 1964 | 482 Monate |
+| 1. April 1964 bis 30. Juni 1964 | 484 Monate |
+| 1. Juli 1964 bis 30. September 1964 | 486 Monate |
+| 1. Oktober 1964 bis 31. Dezember 1964 | 488 Monate |
+| 1. Jänner 1965 bis 31. März 1965 | 490 Monate |
+| 1. April 1965 bis 30. Juni 1965 | 492 Monate |
+| 1. Juli 1965 bis 30. September 1965 | 494 Monate |
+| 1. Oktober 1965 bis 31. Dezember 1965 | 496 Monate |
+| 1. Jänner 1966 bis 31. März 1966 | 498 Monate |
+| 1. April 1966 bis 30. Juni 1966 | 500 Monate |
+| 1. Juli 1966 bis 30. September 1966 | 502 Monate |
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40020664","since":"2000-10-01"} -->
