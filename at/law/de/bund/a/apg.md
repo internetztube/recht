@@ -49,14 +49,14 @@ versicherten Personen.
 (2) Als Zeiten einer Pflichtversicherung nach Abs. 1 Z 1 gelten auch Zeiten einer Pflichtversicherung nach § 225 Abs. 1 Z 4 bis 7 ASVG, für die ein Überweisungs- oder Anrechnungsbetrag geleistet wurde, sowie Zeiten einer Anhaltung nach § 506a ASVG.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40264435","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
+<!-- {"label":"§ 4","id":"NOR40269794","since":"2026-01-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **ABSCHNITT 2**
 **Leistungen**
 **Alterspension, Anspruch**
 § 4. (1) Anspruch auf Alterspension hat die versicherte Person nach Vollendung des 65. Lebensjahres (Regelpensionsalter), wenn bis zum Stichtag (§ 223 Abs. 2 ASVG) mindestens 180 Versicherungsmonate nach diesem oder einem anderen Bundesgesetz vorliegen, von denen mindestens 84 auf Grund einer Erwerbstätigkeit erworben wurden (Mindestversicherungszeit).
-(2) Abweichend von Abs. 1 kann die Alterspension bereits nach Vollendung des 62. Lebensjahres beansprucht werden (Korridorpension), wenn die versicherte Person
-- 1. mindestens 480 für die Leistung zu berücksichtigende Versicherungsmonate nach diesem oder einem anderen Bundesgesetz erworben hat und
+(2) Abweichend von Abs. 1 kann die Alterspension bereits nach Vollendung des 63. Lebensjahres beansprucht werden (Korridorpension), wenn die versicherte Person
+- 1. mindestens 504 für die Leistung zu berücksichtigende Versicherungsmonate nach diesem oder einem anderen Bundesgesetz erworben hat und
 - 2. am Stichtag (§ 223 Abs. 2 ASVG) weder einer Pflichtversicherung in der Pensionsversicherung auf Grund einer Erwerbstätigkeit unterliegt noch ein Erwerbseinkommen bezieht, welches das nach § 5 Abs. 2 ASVG jeweils in Betracht kommende Monatseinkommen übersteigt.
 (3) Abweichend von Abs. 1 kann bei Vorliegen von Schwerarbeitszeiten die Alterspension bereits nach Vollendung des 60. Lebensjahres beansprucht werden (Schwerarbeitspension), wenn die versicherte Person
 - 1. mindestens 540 Versicherungsmonate nach diesem oder einem anderen Bundesgesetz erworben hat, von denen mindestens 120 Schwerarbeitsmonate (Abs. 4) sind, die innerhalb der letzten 240 Kalendermonate vor dem Stichtag (§ 223 Abs. 2 ASVG) liegen, und
@@ -77,7 +77,7 @@ nicht übersteigt;
 (7) Personen, die die Anspruchsvoraussetzungen für die Schwerarbeitspension – mit Ausnahme der in Abs. 3 Z 2 in Verbindung mit Abs. 6 genannten Voraussetzung – unter Annahme einer früheren Antragstellung bereits erfüllt haben, bleibt dieser Pensionsanspruch gewahrt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40259165","since":"2024-01-01","amended_by":"BGBl. I Nr. 189/2023"} -->
+<!-- {"label":"§ 5","id":"NOR40270638","since":"2026-01-01","amended_by":"BGBl. I Nr. 47/2025"} -->
 
 **Alterspension, Ausmaß**
 § 5. (1) Das Ausmaß der monatlichen Bruttoleistung ergibt sich – unbeschadet eines besonderen Steigerungsbetrages nach den §§ 248 Abs. 1 ASVG, 141 Abs. 1 GSVG und 132 Abs. 1 BSVG – aus der bis zum Stichtag (§ 223 Abs. 2 ASVG) ermittelten Gesamtgutschrift (§ 11 Z 5) geteilt durch 14.
@@ -97,7 +97,7 @@ Das Ausmaß der Leistung ergibt sich aus der Leistung nach Z 1, wenn die Zahl de
 (3) Liegen ausschließlich Versicherungsmonate nach diesem Bundesgesetz vor, so sind bei der Anwendung des Abs. 2 jene Teilgutschriften, die bis zum Ablauf des Kalenderjahres der Vollendung des 18. Lebensjahres erworben wurden, sowie die darauf entfallenden Versicherungszeiten nur dann zu berücksichtigen, wenn dies für die versicherte Person günstiger ist.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40264436","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
+<!-- {"label":"§ 7","id":"NOR40270639","since":"2026-01-01","amended_by":"BGBl. I Nr. 47/2025"} -->
 
 **Hinterbliebenenpensionen (Abfindung), Ausmaß**
 § 7. Die §§ 264, 266 und 269 ASVG, die §§ 145, 147 und 148a GSVG sowie die §§ 136, 138 und 139a BSVG sind so anzuwenden, dass
@@ -123,7 +123,7 @@ Als Zeiten einer Erwerbstätigkeit im Sinne des ersten Satzes gelten auch Zeiten
 (2) Zum Monatsersten nach der Erreichung des Regelpensionsalters ist die Leistung mit Ausnahme eines besonderen Steigerungsbetrages nach den §§ 248 Abs. 1 ASVG, 141 Abs. 1 GSVG und 132 Abs. 1 BSVG – von Amts wegen neu festzustellen und dabei für jeden Monat, in dem die Korridorpension (§ 4 Abs. 2) weggefallen ist, um 0,55% und für jeden Monat, in dem die Schwerarbeitspension (§ 4 Abs. 3) weggefallen ist, um 0,312% zu erhöhen. Fällt der Zeitpunkt der Erreichung des Regelpensionsalters selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40215222","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 10","id":"NOR40270640","since":"2026-01-01","amended_by":"BGBl. I Nr. 47/2025"} -->
 
 **ABSCHNITT 3**
 **Pensionskonto**
@@ -168,7 +168,7 @@ Als Zeiten einer Erwerbstätigkeit im Sinne des ersten Satzes gelten auch Zeiten
 (4) Die Abs. 1 bis 3 sind nicht auf die Kontoerstgutschrift nach § 15 anzuwenden.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR40259167","since":"2024-01-01","amended_by":"BGBl. I Nr. 189/2023"} -->
+<!-- {"label":"§ 13a","id":"NOR40270641","since":"2026-01-01","amended_by":"BGBl. I Nr. 47/2025"} -->
 
 **Pensionsvorausberechnung**
 § 13a. (1) Der versicherten Person, die aufgrund einer Erwerbstätigkeit in der Pensionsversicherung pflichtversichert ist, ist vom zuständigen Versicherungsträger ab dem Kalenderjahr, in dem das 55. Lebensjahr vollendet wird, jährlich eine Mitteilung, die rechtsunverbindliche Berechnungen der künftigen Pensionsleistung, insbesondere im Hinblick auf die Verminderung der Leistung bei Pensionsantritt vor dem Regelpensionsalter und die Erhöhung der Leistung bei Aufschiebung der Geltendmachung des Pensionsanspruches unter Zugrundelegung einer gleichbleibenden Beitragsgrundlage zu enthalten hat, zu übermitteln.
@@ -243,7 +243,7 @@ die §§ 25 Abs. 7 GSVG und 23 Abs. 12 BSVG sind in diesen Fällen nicht anzuwen
 (13) Die Kontoerstgutschrift hat zu entfallen, wenn ausschließlich Versicherungsmonate nach diesem Bundesgesetz vorliegen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40251097","since":"2023-07-01","amended_by":"BGBl. I Nr. 11/2023"} -->
+<!-- {"label":"§ 16","id":"NOR40274909","since":"2026-01-01","amended_by":"BGBl. I Nr. 105/2025"} -->
 
 **ABSCHNITT 5**
 **In-Kraft-Treten und Übergangsbestimmungen**
