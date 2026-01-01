@@ -57,7 +57,7 @@ language_status: "official"
 (2) Im Übrigen gelten die Begriffsbestimmungen gemäß § 7 GWG 2011, § 2 GMMO-VO 2012 und Artikel 2 der Verordnung (EG) Nr. 715/2009 über die Bedingungen für den Zugang zu den Erdgasfernleitungsnetzen und zur Aufhebung der Verordnung (EG) Nr. 1775/2005, ABl. Nr. L 211 vom 14.08.2009.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40273653","since":"2025-12-19","amended_by":"BGBl. II Nr. 306/2025"} -->
+<!-- {"label":"§ 3","id":"NOR40273652","since":"2026-01-01","amended_by":"BGBl. II Nr. 306/2025"} -->
 
 **2. Teil**
 **Systemnutzungsentgelte im Fernleitungsnetz**
@@ -113,24 +113,24 @@ language_status: "official"
 (10) Im Falle von Einschränkungen der Transportdienstleistung aufgrund von ungeplanten Wartungsarbeiten, die vom Fernleitungsnetzbetreiber nicht gemäß Punkt 3.3 Z 1 lit. g des Anhangs 1 zur Verordnung (EG) Nr. 715/2009 42 Tage im Voraus veröffentlicht wurden, sowie von Einschränkungen der Transportdienstleistung an einem Ein- oder Ausspeisepunkt, die eine Gesamtdauer von 360 Stunden pro Gasjahr überschreiten, ist dem Netzbenutzer für die Dauer und in dem Umfang der Transporteinschränkung eine Entgeltreduktion zu gewähren. Die Entgeltkürzung innerhalb eines Leistungsmonats wird vom Entgelt für den betreffenden Leistungsmonat abgezogen. Die vom Fernleitungsnetzbetreiber zu gewährende Entgeltkürzung (Ekm) errechnet sich anhand der Formel gemäß Anlage 2.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40262305","since":"2025-01-01","amended_by":"BGBl. II Nr. 138/2024"} -->
+<!-- {"label":"§ 4","id":"NOR40269513","since":"2026-01-01","amended_by":"BGBl. II Nr. 102/2025"} -->
 
 **Netznutzungsentgelt für Speicherunternehmen**
 § 4. (1) Für das Netznutzungsentgelt für die Ausspeisung aus dem Fernleitungsnetz in Speicheranlagen werden auf Grundlage der Referenzpreismethode gemäß Anlage 3 Entgelte bestimmt, die, sofern nicht besonders ausgewiesen, in EUR/kWh/h pro Jahr und pro Ausspeisepunkt angegeben werden und in denen die Kosten für Verdichterenergie inkludiert sind. Das Entgelt ist vom jeweiligen Speicherunternehmen auch dann zu entrichten, wenn für gemäß § 16 Gas-Marktmodell-Verordnung 2012 gebuchte Kapazität nicht oder nur teilweise nominiert wird.
 (2) Das Netznutzungsentgelt für die Ausspeisung aus dem Fernleitungsnetz in Speicheranlagen wird für Verträge mit einer Laufzeit von einem Jahr für die folgenden Ausspeisepunkte, bezogen auf die vertraglich vereinbarte Leistung für feste, frei zuordenbare Ausspeisekapazitäten wie folgt bestimmt:
-- 1. Speicher Penta-West: 2,15;
-- 2. Speicher MAB: 1,07.
-(2a) Das mengenbasierte Netznutzungsentgelt für die Ausspeisung aus dem Fernleitungsnetz in Speicheranlagen beträgt für alle Arten der Kapazität 0,13184 EUR/MWh.
+- 1. Speicher Penta-West: 3,78;
+- 2. Speicher MAB: 1,87.
+(2a) Das mengenbasierte Netznutzungsentgelt für die Ausspeisung aus dem Fernleitungsnetz in Speicheranlagen beträgt für alle Arten der Kapazität 0,11963 EUR/MWh.
 (3) Die Entgelte gemäß Abs. 6 und 7 sind vom Speicherunternehmen monatlich und zusätzlich zum Entgelt gemäß Abs. 2 sowie § 12 Abs. 2 an den Netzbetreiber, an dessen Netz die Speicheranlage angeschlossen ist, zu entrichten. Ist eine Speicheranlage sowohl an das Fernleitungsnetz als auch das Verteilernetz angeschlossen, sind die Mengen für die Berechnung des Netznutzungsentgelts für die grenzüberschreitende Speichernutzung vom Fernleitungsnetzbetreiber zu ermitteln. Auf Basis der vom Fernleitungsnetzbetreiber ermittelten Mengen legen der Verteilernetzbetreiber und der Fernleitungsnetzbetreiber binnen sechs Wochen nach dem jeweiligen Monatsletzten separate Rechnungen an das jeweilige Speicherunternehmen. Die Aufteilung der Erlöse gemäß Abs. 6 zwischen den Netzbetreibern erfolgt je Bilanzgruppe im Verhältnis der im jeweiligen Monat aus der Speicheranlage in das jeweilige Netz eingespeisten Mengen in kWh. Die Aufteilung der Erlöse gemäß Abs. 7 zwischen den Netzbetreibern erfolgt je Bilanzgruppe im Verhältnis der im jeweiligen Monat in die Speicheranlage aus dem jeweiligen Netz ausgespeisten Mengen in kWh.
 (4) Das Entgelt für unterbrechbare Kapazitäten entspricht grundsätzlich dem Entgelt für die gleiche Leistung auf fester Basis. Im Falle von Unterbrechungen ist dem Netzbenutzer eine Refundierung zu gewähren. Eine allfällige Refundierung innerhalb eines Leistungsmonats wird vom Entgelt für den betreffenden Leistungsmonat abgezogen. Das vom Fernleitungsnetzbetreiber zu refundierende Entgelt (ERm) errechnet sich anhand der Formel gemäß Anlage 1. Unterbrechbare Transportdienstleistungen auf Basis von dynamisch zuordenbaren Kapazitäten sind von der Refundierung ausgenommen.
 (5) Im Falle von Einschränkungen der Transportdienstleistung aufgrund von ungeplanten Wartungsarbeiten entsprechend der gemäß § 32 GWG 2011 genehmigten Allgemeinen Bedingungen für den Netzzugang zu Fernleitungsnetzen sowie von Einschränkungen der Transportdienstleistung an einem Ein- oder Ausspeisepunkt, die eine Gesamtdauer von 360 Stunden pro Gasjahr überschreiten, ist dem Netzbenutzer für die Dauer und in dem Umfang der Transporteinschränkung eine Entgeltreduktion zu gewähren. Die Entgeltkürzung innerhalb eines Leistungsmonats wird vom Entgelt für den betreffenden Leistungsmonat abgezogen. Die vom Fernleitungsnetzbetreiber zu gewährende Entgeltkürzung (Ekm) errechnet sich anhand der Formel gemäß Anlage 2.
 (6) Das Netznutzungsentgelt für die grenzüberschreitende Nutzung einer Speicheranlage im Fernleitungsnetz gemäß Abs. 8 Z 1 wird in Cent/kWh/h pro Tag wie folgt bestimmt:
-- 1. Speicher Penta West: 0,59;
-- 2. Speicher MAB:0,30.
+- 1. Speicher Penta West: 1,04;
+- 2. Speicher MAB:0,51.
 Die Verrechnung des Netznutzungsentgelts erfolgt auf Basis der Summe der Minima der gemäß Abs. 8 Z 1 ermittelten Kontosaldi der Speicherkunden eines Gastages in kWh/h.
 (7) Das Netznutzungsentgelt für die grenzüberschreitende Nutzung einer Speicheranlage im Fernleitungsnetz gemäß Abs. 8 Z 2 wird in Cent/kWh/h pro Tag wie folgt bestimmt:
-- 1. Speicher Penta West: 0,38;
-- 2. Speicher MAB: 0,38.
+- 1. Speicher Penta West: 0,76;
+- 2. Speicher MAB: 0,76.
 Die Verrechnung des Netznutzungsentgelts erfolgt auf Basis der Summe der Maxima der gemäß Abs. 8 Z 2 ermittelten Kontosaldi der Speicherkunden eines Gastages in kWh/h.
 (8) Eine grenzüberschreitende Nutzung der Speicheranlage liegt vor, wenn der Kontosaldo auf Stundenbasis gemäß Abs. 10 Z 2 ungleich Null ist.
 - 1. Ist der Kontosaldo auf Stundenbasis negativ liegt eine grenzüberschreitende Nutzung einer Speicheranlage vom Marktgebiet Ost in ein angrenzendes Marktgebiet vor;
@@ -159,7 +159,7 @@ Die Fernleitungs- und Verteilernetzbetreiber sind verpflichtet sich wechselseiti
 - 2. für unterbrechbare Kapazitäten: 0,-- EUR/kWh/h
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40262306","since":"2025-01-01","amended_by":"BGBl. II Nr. 138/2024"} -->
+<!-- {"label":"§ 7","id":"NOR40273654","since":"2026-01-01","amended_by":"BGBl. II Nr. 306/2025"} -->
 
 **Ausgleichszahlungen**
 § 7. (1) Die Ausgleichszahlungen zwischen Fernleitungsnetzbetreibern werden als Nettozahlungen, die Jahresbeträge darstellen, festgelegt und sind in zwölf gleichen Teilbeträgen monatlich zu leisten.
@@ -191,7 +191,7 @@ Die Fernleitungs- und Verteilernetzbetreiber sind verpflichtet sich wechselseiti
 Bereiche Burgenland, Kärnten, Niederösterreich, Oberösterreich, Salzburg, Steiermark, Tirol, Vorarlberg und Wien: 0,-- €
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40273660","since":"2025-12-19","amended_by":"BGBl. II Nr. 306/2025"} -->
+<!-- {"label":"§ 10","id":"NOR40273661","since":"2026-01-01","amended_by":"BGBl. II Nr. 306/2025"} -->
 
 **Netznutzungsentgelt für Endverbraucher und Netzbetreiber**
 § 10. (1) Für das von Endverbrauchern sowie von Netzbetreibern innerhalb von Netzbereichen zu entrichtende Netznutzungsentgelt im Verteilernetz gemäß § 73 Abs. 2 GWG 2011 werden Entgelte, bestimmt, die, sofern nicht besonders ausgewiesen, in Cent/kWh pro Zählpunkt für den Arbeitspreis bzw. Cent/kWh/h pro Jahr und pro Zählpunkt für den Leistungspreis oder als Pauschale in Cent/Monat pro Zählpunkt angegeben werden. Für Anlagen, die an die Netzebene 1 angeschlossen sind, gelten die Entgelte der Netzebene 2. Ein Wechsel von Netzebene 3 auf Netzebene 2 für bereits an das Netz angeschlossene Anlagen ist nur zulässig, wenn aufgrund einer für den Betrieb der Anlage notwendigen technischen Änderung nachweislich ein Übergabedruck größer 6 bar erforderlich wird.
@@ -244,7 +244,7 @@ Der fünffache Leistungspreis kommt bei einer kurzfristigen Leistungsüberschrei
 - 3. bis spätestens zum 15. des Monats für den darauf folgenden Monat bekannt gegeben wird, um 100 % des der Einschränkung entsprechenden, monatlichen Leistungspreises.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40267227","since":"2025-01-01","amended_by":"BGBl. II Nr. 369/2024"} -->
+<!-- {"label":"§ 11","id":"NOR40273665","since":"2026-01-01","amended_by":"BGBl. II Nr. 306/2025"} -->
 
 **Netznutzungsentgelt im Verteilernetz an der Marktgebietsgrenze**
 § 11. (1) Für das Netznutzungsentgelt für die Einspeisung in das bzw. für die Ausspeisung aus dem Verteilernetz an der Marktgebietsgrenze werden gemäß § 73 Abs. 4 GWG 2011 Entgelte bestimmt, die, sofern nicht besonders ausgewiesen, in EUR/kWh/h pro Jahr und pro Ein- bzw. Ausspeisepunkt angegeben werden. Das Entgelt ist vom Netzbenutzer auch dann zu entrichten, wenn für gebuchte Kapazität nicht oder nur teilweise nominiert wird. § 10 Abs. 6 gilt sinngemäß.
@@ -271,7 +271,7 @@ Im Falle von impliziten Allokationen gemäß Art. 2 Abs. 4 der Verordnung (EU) N
 (6) Das Netznutzungsentgelt für Ein- und Ausspeisung im Rahmen der impliziten Allokation im Verteilernetz an der Marktgebietsgrenze wird für alle Produkte mit einer Laufzeit von weniger als einem Monat mit dem Faktor 1,0 festgesetzt.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40267228","since":"2025-01-01","amended_by":"BGBl. II Nr. 369/2024"} -->
+<!-- {"label":"§ 12","id":"NOR40273666","since":"2026-01-01","amended_by":"BGBl. II Nr. 306/2025"} -->
 
 **Netznutzungsentgelt im Verteilernetz für Speicherunternehmen**
 § 12. (1) Für das Netznutzungsentgelt für die Ausspeisung aus dem Verteilernetz in Speicheranlagen werden gemäß § 73 Abs. 5 GWG 2011 Entgelte bestimmt, die, sofern nicht besonders ausgewiesen, in EUR/kWh/h pro Jahr und pro Ausspeisepunkt angegeben werden. Das Entgelt ist auch dann zu entrichten, wenn für gebuchte Kapazität nicht oder nur teilweise nominiert wird. § 10 Abs. 6 gilt sinngemäß.
@@ -285,7 +285,7 @@ Die Verrechnung des Netznutzungsentgelts erfolgt auf Basis der Summe der Maxima 
 (7) Wird die vertraglich vereinbarte Höchstleistung innerhalb eines Tages pro Zählpunkt überschritten, sind für die Leistungsüberschreitung beim Exit aus dem Verteilernetzgebiet 12,47 Cent/kWh/h zu verrechnen. Dieser Verrechnung ist die höchste gemessene stündliche Leistung des Tages zu Grunde zu legen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40267229","since":"2025-01-01","amended_by":"BGBl. II Nr. 369/2024"} -->
+<!-- {"label":"§ 13","id":"NOR40273667","since":"2026-01-01","amended_by":"BGBl. II Nr. 306/2025"} -->
 
 **Netznutzungsentgelt im Verteilernetz für Produktion und die Erzeugung von erneuerbaren Gasen**
 § 13. (1) Für das Netznutzungsentgelt für die Einspeisung in das Verteilernetz aus Produktion gemäß Abs. 2 Z 1 bis 3 werden gemäß § 73 Abs. 6 GWG 2011 Entgelte bestimmt, die, sofern nicht besonders ausgewiesen, in EUR/kWh/h pro Jahr und pro Einspeisepunkt angegeben werden. Das Entgelt ist auch dann zu entrichten, wenn für gebuchte Kapazität nicht oder nur teilweise nominiert wird. § 10 Abs. 6 gilt sinngemäß. Für die Einspeisung in das Verteilernetz aus Erzeugung von erneuerbaren Gasen gemäß Abs. 2 Z 4 ist das zu entrichtende Netznutzungsentgelt im Verteilernetz als Arbeitspreis in Cent/kWh zu entrichten.
@@ -297,7 +297,7 @@ Die Verrechnung des Netznutzungsentgelts erfolgt auf Basis der Summe der Maxima 
 (3) Wird die vertraglich vereinbarte Höchstleistung innerhalb eines Tages pro Zählpunkt überschritten, ist für die Leistungsüberschreitung im Fall des Abs. 2 Z 1 bis 3 die höchste gemessene stündliche Leistung des Tages zu Grunde zu legen; für diese Stunde sind pro kWh/h Leistungsüberschreitung 21,28 Cent zu verrechnen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40267230","since":"2025-01-01","amended_by":"BGBl. II Nr. 369/2024"} -->
+<!-- {"label":"§ 14","id":"NOR40273668","since":"2026-01-01","amended_by":"BGBl. II Nr. 306/2025"} -->
 
 **Kostenwälzung**
 § 14. (1) Die Kosten der Netzebene 1 des jeweiligen Netzbetreibers sind unter Berücksichtigung der Erlöse der Netzebene 1 auf die Netzebene 2 zu überwälzen und werden somit Bestandteil der Kosten der Netzebene 2 für jeden Netzbereich. Die Wälzung der Kosten der Netzebene 1 zur Ermittlung der Kosten der Netzebene 1 je Netzbereich erfolgt nach der Maßgabe von zwei Verfahren gemäß Abs. 2 und 3, wobei die Verfahren im Verhältnis 50:50 gewichtet werden. Die Ausgangsbasis bilden die jeweiligen Kosten der Netzebene 1 eines Netzbereiches, die im Verfahren gemäß § 69 GWG 2011 festgestellt wurden.
@@ -391,7 +391,7 @@ Für Drehkolbengaszähler welche als intelligentes Messgerät Verwendung finden,
 (5) Der Netzbetreiber hat von Betreibern einer Anlage gemäß § 75 Abs. 3 und Abs. 4 GWG 2011 die von ihm übernommenen Kosten in den ersten 15 Jahren ab Inbetriebnahme der Anlage anteilig zurückzufordern, wenn die Netznutzungsentgelte nach den im ursprünglichen Netzzugangsvertrag vereinbarten Kapazitäten nicht voll entrichtet werden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40267231","since":"2025-01-01","amended_by":"BGBl. II Nr. 369/2024"} -->
+<!-- {"label":"§ 17","id":"NOR40273669","since":"2026-01-01","amended_by":"BGBl. II Nr. 306/2025"} -->
 
 **Ausgleichszahlungen**
 § 17. (1) Die Ausgleichszahlungen werden als Nettozahlungen in TEUR, die Jahresbeträge darstellen, festgelegt und sind in zwölf gleichen Teilbeträgen monatlich zu leisten. Alle Rechnungen sind am 15. des dem Leistungserbringungsmonat folgenden Monats fällig.
@@ -404,7 +404,7 @@ Für Drehkolbengaszähler welche als intelligentes Messgerät Verwendung finden,
 (6) Für den Netzbereich Vorarlberg werden folgende Ausgleichszahlungen festgelegt: Stadtwerke Bregenz GmbH zahlt an Vorarlberger Energienetze GmbH: 1.185,2.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40269515","since":"2025-05-31","amended_by":"BGBl. II Nr. 102/2025"} -->
+<!-- {"label":"§ 18","id":"NOR40269516","since":"2026-01-01","amended_by":"BGBl. II Nr. 102/2025"} -->
 
 **Bestimmung von Entgelten für sonstige Leistungen**
 § 18. (1) Netzbetreiber sind berechtigt, für die Erbringung sonstiger Leistungen, die nicht durch die Entgelte gemäß § 72 Abs. 2 Z 1 bis 4 GWG 2011 abgegolten und vom Netzbenutzer unmittelbar verursacht sind, folgende Entgelte zu verrechnen:
@@ -429,7 +429,7 @@ Für Drehkolbengaszähler welche als intelligentes Messgerät Verwendung finden,
 (2) Die Entgelte gemäß Abs. 1 Z 4 lit. b sind monatlich verrechenbar, Abs. 1 Z 1 bis 3 und Abs. 1 Z 4 lit. c sind jeweils im Anlassfall verrechenbar.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40267232","since":"2025-01-01","amended_by":"BGBl. II Nr. 369/2024"} -->
+<!-- {"label":"§ 19","id":"NOR40273670","since":"2026-01-01","amended_by":"BGBl. II Nr. 306/2025"} -->
 
 **4. Teil**
 **Entgelt für Verteilergebietsmanager**
