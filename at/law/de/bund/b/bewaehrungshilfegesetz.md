@@ -13,12 +13,13 @@ language_status: "official"
 # Bewährungshilfegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12028126","since":"1975-01-01","amended_by":"BGBl. Nr. 426/1974"} -->
+<!-- {"label":"§ 1","id":"NOR40269729","since":"2026-01-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **ERSTER ABSCHNITT**
 **Personen und Einrichtungen der Bewährungshilfe**
 **Bewährungshelfer**
-§ 1. Zur Bewährungshilfe (§ 52 des Strafgesetzbuches) sind nach Maßgabe der Bestimmungen dieses Bundesgesetzes hauptamtlich oder ehrenamtlich tätige Bewährungshelfer heranzuziehen.
+§ 1. (1) Zur Bewährungshilfe (§ 52 des Strafgesetzbuches) sind nach Maßgabe der Bestimmungen dieses Bundesgesetzes hauptamtlich oder ehrenamtlich tätige Bewährungshelfer heranzuziehen.
+(2) Hauptamtliche Bewährungshelfer können auch zur Ausübung des Ehrenamtes eines fachkundigen Laienrichters gemäß § 18d Abs. 2 Z 2 des Strafvollzugsgesetzes (StVG), BGBl. Nr. 144/1969, bestellt werden. Die Ausübung dieser Tätigkeit erfolgt in der Dienstzeit.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12028127","since":"1981-01-01","amended_by":"BGBl. Nr. 578/1980"} -->
