@@ -13,14 +13,14 @@ language_status: "official"
 # Arbeitsverfassungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12112271","since":"1996-10-01","amended_by":"BGBl. Nr. 601/1996"} -->
+<!-- {"label":"§ 1","id":"NOR40272249","since":"2026-01-01","amended_by":"BGBl. I Nr. 75/2025"} -->
 
 **I. TEIL**
 **Kollektive Rechtsgestaltung**
 **Geltungsbereich**
-§ 1. (1) Die Bestimmungen des I. Teiles gelten – soweit im folgenden nicht anderes bestimmt ist – für Arbeitsverhältnisse aller Art, die auf einem privatrechtlichen Vertrag beruhen.
+§ 1. (1) Die Bestimmungen des I. Teiles gelten – soweit im folgenden nicht anderes bestimmt ist – für Arbeitsverhältnisse aller Art, die auf einem privatrechtlichen Vertrag beruhen. Die Bestimmungen des 1. bis 3. Hauptstückes des I. Teiles gelten auch für freie Dienstverhältnisse nach § 4 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes – ASVG, BGBl. Nr. 189/1955, wobei unter dem Begriff „Arbeitnehmer“ auch „freie Dienstnehmer“, unter den Begriffen „Arbeitsverhältnis und Arbeitsvertrag“ auch „freies Dienstverhältnis und freier Dienstvertrag“ und unter dem Begriff „Arbeitgeber“ auch „Dienstgeber der freien Dienstnehmer“ zu verstehen ist.
 (2) Ausgenommen von den Bestimmungen des 1. bis 4. Hauptstückes sind
-- 1. Arbeitsverhältnisse der land- und forstwirtschaftlichen Arbeiter, auf die Abschnitt 3 des Art. I des Landarbeitsgesetzes 1984, BGBl. Nr. 287, Anwendung findet;
+- 1. Arbeitsverhältnisse der land- und forstwirtschaftlichen Arbeiter sowie freie Dienstverhältnisse in Betrieben der Land- und Forstwirtschaft, auf die Abschnitt 13 des Landarbeitsgesetzes 2021, BGBl. I Nr. 78/2021, Anwendung findet;
 - 2. Arbeitsverhältnisse, die dem Heimarbeitsgesetz 1960, BGBl. Nr. 105/1961, unterliegen;
 - 3. Arbeitsverhältnisse zum Bund, zu den Ländern, Gemeindeverbänden und Gemeinden sowie zu den von diesen Gebietskörperschaften verwalteten Betrieben, Unternehmungen, Anstalten, Stiftungen und Fonds, für die auf Grund eines Gesetzes Vorschriften Anwendung finden, die den wesentlichen Inhalt des Arbeitsvertrages zwingend festlegen.
 (3) Die Bestimmungen des 5. Hauptstückes gelten nur für Betriebe, die den Bestimmungen des II. Teiles unterliegen.
@@ -159,7 +159,7 @@ language_status: "official"
 (6) In den in Abs. 2 angeführten Fällen hat der Hinterleger den Inhalt und das Datum der Kundmachung im „Amtsblatt zur Wiener Zeitung“ den in § 14 Abs. 5 bezeichneten Stellen innerhalb von zwei Wochen nach der Kundmachung mitzuteilen; in den in Abs. 3 angeführten Fällen obliegt diese Mitteilung dem Bundesministerium für soziale Verwaltung.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12096986","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+<!-- {"label":"§ 18","id":"NOR40272250","since":"2026-01-01","amended_by":"BGBl. I Nr. 75/2025"} -->
 
 **2. HAUPTSTÜCK**
 **DIE ERKLÄRUNG VON KOLLEKTIVVERTRÄGEN ZUR SATZUNG**
@@ -171,6 +171,7 @@ language_status: "official"
 - 2. der zu satzende Kollektivvertrag oder der Teil eines solchen überwiegende Bedeutung erlangt hat;
 - 3. die von der Satzung zu erfassenden Arbeitsverhältnisse im Verhältnis zu jenen, die dem Kollektivvertrag unterliegen, im wesentlichen gleichartig sind;
 - 4. die von der Satzung zu erfassenden Arbeitsverhältnisse unbeschadet des Abs. 4 nicht schon durch einen Kollektivvertrag erfaßt sind.
+(3a) Ein Kollektivvertrag oder ein Teil eines solchen, der lediglich für Arbeitsverhältnisse gemäß § 1 Abs. 1 erster Satz gilt, darf für Vertragsverhältnisse nach § 1 Abs. 1 zweiter Satz nur hinsichtlich der Mindestentgelte und Mindestbeträge für den Ersatz von Auslagen gesatzt werden. In einem solchen Fall gelten die kollektivvertraglichen Mindestentgelte für jene Arbeitsstunden, die zur Erfüllung des freien Dienstverhältnisses tatsächlich aufgewendet werden müssen.
 (4) Kollektivverträge, die sich auf die Regelung einzelner Arbeitsbedingungen beschränken und deren Wirkungsbereich sich fachlich auf die überwiegende Anzahl der Wirtschaftszweige und räumlich auf das ganze Bundesgebiet erstreckt, stehen der Erklärung eines Kollektivvertrages zur Satzung nicht entgegen.
 (5) Kollektivverträge im Sinne des Abs. 4 können auch dann zur Satzung erklärt werden, wenn die Voraussetzungen des Abs. 3 Z 3 nicht vorliegen.
 (6) Kollektivverträge, die von einem kollektivvertragsfähigen Verein (§ 4 Abs. 3) abgeschlossen wurden, können nicht zur Satzung erklärt werden.

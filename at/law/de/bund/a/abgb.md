@@ -6336,7 +6336,7 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 (Anm.: Abs. 4 aufgehoben durch Art. 6 Z 2, BGBl. I Nr. 153/2017)
 
 ## § 1159
-<!-- {"label":"§ 1159","id":"NOR40273790","since":"2025-07-01","amended_by":"BGBl. I Nr. 111/2025"} -->
+<!-- {"label":"§ 1159","id":"NOR40273789","since":"2026-01-01","amended_by":"BGBl. I Nr. 111/2025"} -->
 
 **Kündigung**
 § 1159. (1) Ist das Dienstverhältnis ohne Zeitbestimmung eingegangen oder fortgesetzt worden, so kann es durch Kündigung nach folgenden Bestimmungen gelöst werden.
@@ -6402,10 +6402,10 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 (4) Im Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 44/2000 für die Dienstnehmer günstigere Regelungen in Dienstverträgen oder in Normen der kollektiven Rechtsgestaltung werden durch die Neuregelung des Bundesgesetzes BGBl. I Nr. 44/2000 nicht berührt.
 
 ## § 1164a
-<!-- {"label":"§ 1164a","id":"NOR40260824","since":"2024-03-28","amended_by":"BGBl. I Nr. 11/2024"} -->
+<!-- {"label":"§ 1164a","id":"NOR40272239","since":"2026-01-01","amended_by":"BGBl. I Nr. 75/2025"} -->
 
 **Dienstzettel für das freie Dienstverhältnis**
-§ 1164a. (1) Liegt ein freies Dienstverhältnis (§ 4 Abs. 4 Allgemeines Sozialversicherungsgesetz, BGBl. Nr. 189/1955, in der jeweils geltenden Fassung) vor, so hat der Dienstgeber dem freien Dienstnehmer unverzüglich nach dessen Beginn eine schriftliche Aufzeichnung über die wesentlichen Rechte und Pflichten aus dem freien Dienstvertrag (Dienstzettel) auszuhändigen oder nach Wahl des freien Dienstnehmers in elektronischer Form zu übermitteln. Solche Aufzeichnungen sind von Stempel- und unmittelbaren Gebühren befreit. Der Dienstzettel hat folgende Angaben zu enthalten:
+§ 1164a. (1) Liegt ein freies Dienstverhältnis (§ 4 Abs. 4 ASVG) vor, so hat der Dienstgeber dem freien Dienstnehmer unverzüglich nach dessen Beginn eine schriftliche Aufzeichnung über die wesentlichen Rechte und Pflichten aus dem freien Dienstvertrag (Dienstzettel) auszuhändigen oder nach Wahl des freien Dienstnehmers in elektronischer Form zu übermitteln. Solche Aufzeichnungen sind von Stempel- und unmittelbaren Gebühren befreit. Der Dienstzettel hat folgende Angaben zu enthalten:
 - 1. Name und Anschrift des Dienstgebers, Sitz des Unternehmens,
 - 2. Name und Anschrift des freien Dienstnehmers,
 - 3. Beginn des freien Dienstverhältnisses,
@@ -6413,7 +6413,8 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 - 5. Dauer der Kündigungsfrist, Kündigungstermin,
 - 6. vorgesehene Tätigkeit und eine kurze Beschreibung dieser Tätigkeit,
 - 7. Entgelt, Fälligkeit und Art der Auszahlung des Entgelts,
-- 8. Name und Anschrift des Trägers der Sozialversicherung und der Betrieblichen Vorsorgekasse (BVKasse) des freien Dienstnehmers.
+- 8. Name und Anschrift des Trägers der Sozialversicherung und der Betrieblichen Vorsorgekasse (BVKasse) des freien Dienstnehmers,
+- 9. Bezeichnung der auf den freien Dienstvertrag allenfalls anzuwendenden Normen der kollektiven Rechtsgestaltung (Kollektivvertrag, Satzung, Mindestlohntarif) und Hinweis auf den Raum im Betrieb, in dem diese zur Einsichtnahme aufliegen.
 (2) Hat der freie Dienstnehmer seine Tätigkeit länger als einen Monat im Ausland zu verrichten, so hat der vor seiner Abreise auszuhändigende Dienstzettel oder schriftliche freie Dienstvertrag zusätzlich folgende Angaben zu enthalten:
 - 1. der Staat, in dem die Tätigkeit erbracht werden soll und deren voraussichtliche Dauer,
 - 2. die Währung, in der das Entgelt auszuzahlen ist,
