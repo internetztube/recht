@@ -468,7 +468,7 @@ gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 30 Euro)
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 350 000 Euro sind bei der Neufestsetzung der Gebühren – zusätzlich zu den Änderungen nach Abs. 1 – jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40260993","since":"2024-04-19","amended_by":"BGBl. I Nr. 37/2024"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40273743","since":"2026-01-01","amended_by":"BGBl. I Nr. 112/2025"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes.
@@ -499,7 +499,8 @@ gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 30 Euro)
 - a. die Klage nach Zustellung, aber noch vor oder in der ersten Tagsatzung zurückgezogen wird, oder
 - b. die Rechtssache in der ersten Tagsatzung oder infolge einer spätestens in dieser Tagsatzung angeregten Mediation zu Beginn der zweiten Tagsatzung verglichen wird und dieser Vergleich rechtswirksam wird.
 Bereits entrichtete Mehrbeträge sind zurückzuzahlen. Die Durchführung der Mediation ist schriftlich nachzuweisen.
-(Anm.: Z 5 und 6 aufgehoben durch BGBl. I Nr. 156/2015)
+5. Für Verfahren erster Instanz über Klagen mit einem auf die Abwehr oder Unterlassung einer störenden Handlung mittels eines Kraftfahrzeugs gerichteten Rechtsschutzziel betragen die Pauschalgebühren 70 Euro. Die Anmerkung 3 ist mit der Maßgabe anzuwenden, dass sich die Pauschalgebühren auf die Hälfte ermäßigen. Die Anmerkung 4 ist nicht anzuwenden. Endet ein solches Verfahren nicht spätestens in der ersten Tagsatzung zur mündlichen Streitverhandlung durch ein Versäumungs- oder Anerkenntnisurteil oder einen Versäumungs- oder Anerkenntnisendbeschluss, den Abschluss eines Vergleichs oder eine Klagsrückziehung, so erhöhen sich die Pauschalgebühren auf die nach dem Tarif zu leistende Gebühr. Der Erhöhungsbetrag wird mit Beendigung der ersten Tagsatzung zur mündlichen Streitverhandlung fällig.
+(Anm.: Z 6 aufgehoben durch BGBl. I Nr. 156/2015)
 7. In einem Verfahren über eine Nichtigkeits- oder Wiederaufnahmsklage ist die Pauschalgebühr nach Tarifpost 1 nur einmal zu entrichten; für das infolge der Nichtigerklärung oder der Bewilligung der Wiederaufnahme durchgeführte weitere Verfahren ist keine zusätzliche Gebühr zu entrichten.
 8. Gebührenfrei sind arbeitsrechtliche Streitigkeiten (einschließlich Mahnklagen und gerichtliche Aufkündigungen) bei einem Wert des Streitgegenstandes bis 2 500 Euro.
 9. Für Verfahren erster Instanz, die sich auf die in § 49 Abs. 2 Z 2a und 2b JN angeführten Streitigkeiten beziehen, betragen die Pauschalgebühren 333 Euro (Anm. 15). Die Anmerkungen 1 bis 7 gelten auch für diese Verfahren.
