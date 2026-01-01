@@ -1032,7 +1032,7 @@ Ein festes Gehalt gebührt:
 § 72. (1) In jedem Kalenderjahr gebührt ein Erholungsurlaub im Ausmaß von 200 Stunden. Das Urlaubsausmaß erhöht sich ab dem Kalenderjahr, in dem der 43. Geburtstag vor dem 1. Juli liegt, auf 240 Stunden. Liegt der 43. Geburtstag in diesem Kalenderjahr nach dem 30. Juni, erhöht sich das Urlaubsausmaß ab dem darauf folgenden Kalenderjahr.
 (2) In dem Kalenderjahr, in dem das öffentlich-rechtliche Dienstverhältnis begründet wird, beträgt das Urlaubsausmaß für jeden begonnenen Monat des Dienstverhältnisses ein Zwölftel des jährlichen Ausmaßes. Hat das Dienstverhältnis in diesem Kalenderjahr ununterbrochen sechs Monate gedauert, so gebührt der volle Erholungsurlaub. Ergeben sich bei der Ermittlung des Urlaubsanspruchs Teile von Stunden, so sind sie auf ganze Stunden aufzurunden.
 (2a) Ist dem Dienstverhältnis ein Dienst- oder Ausbildungsverhältnis zum Bund unmittelbar vorangegangen, ist bei der Anwendung des Abs. 2 so vorzugehen, als ob das Dienstverhältnis mit dem ersten Tag des früheren Dienst- oder Ausbildungsverhältnisses begonnen hätte. Der im vorangegangenen Dienst- oder Ausbildungsverhältnis zum Bund verbrauchte Erholungsurlaub oder vergleichbare Freistellungsanspruch ist vom gesamten Urlaubsanspruch abzuziehen.
-(3) Das in Abs. 1 und § 72a ausgedrückte Urlaubsausmaß ändert sich entsprechend, wenn die Auslastung einer Richterin oder eines Richters gemäß §§ 75d Abs. 3, 75e, 75g, 76a, 76b, 76e, 76f oder aufgrund einer Teilauslastung nach dem MSchG oder nach dem VKG ermäßigt ist.
+(3) Das in Abs. 1 und § 72a ausgedrückte Urlaubsausmaß ändert sich entsprechend, wenn die Auslastung einer Richterin oder eines Richters gemäß §§ 75d Abs. 3, 75e, 75g, 76a, 76b, 76e, 76f, 76k oder aufgrund einer Teilauslastung nach dem MSchG oder nach dem VKG ermäßigt ist.
 (4) Anlässlich jeder Verfügung einer Änderung im Sinne des Abs. 3 ist das gemäß Abs. 1 und § 72a ausgedrückte Urlaubsausmaß für das jeweilige Kalenderjahr entsprechend der über das gesamte Kalenderjahr gemessenen durchschnittlichen Auslastung neu zu berechnen. Nicht verfallene Ansprüche auf Erholungsurlaub aus vorangegangenen Kalenderjahren bleiben davon unberührt.
 (5) Fallen in ein Kalenderjahr Zeiten
 - 1. eines Karenzurlaubs, einer Außerdienststellung oder einer Dienstfreistellung gemäß § 75d Abs. 1 oder 2, § 75e Abs. 1 Z 2 oder § 75h,
@@ -1262,14 +1262,14 @@ bis auf die Hälfte zu ermäßigen (Herabsetzung der Auslastung).
 <!-- {"label":"§ 76d","id":"NOR40274287","since":"2026-01-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 § 76d. (1) Der Monatsbezug und die Aufwandsentschädigung des Richters nach den §§ 68c oder 170a gebühren im aliquoten Ausmaß, wenn
-- 1. seine Auslastung nach den §§ 75e, 75g Abs. 2, 76a, 76b, 76e oder 76f herabgesetzt worden ist oder
+- 1. seine Auslastung nach den §§ 75e, 75g Abs. 2, 76a, 76b, 76e, 76f oder 76k herabgesetzt worden ist oder
 - 2. er eine Teilauslastung nach dem MSchG oder nach dem VKG in Anspruch nimmt.
 Diese Verminderung wird abweichend vom § 6 des Gehaltsgesetzes 1956 für den Zeitraum wirksam, für den die Maßnahme nach der Z 1 oder 2 gilt.
 (2) Für den Zeitraum der Herabsetzung der Auslastung oder der Teilauslastung umfaßt die Bemessungsgrundlage des Pensionsbeitrages nach § 22 des Gehaltsgesetzes 1956 die nach Abs. 1 aliquotierten Bezüge, für den Zeitraum der gänzlichen Dienstfreistellung nach § 75e Abs. 1 Z 2 oder einer Dienstfreistellung nach § 75h ist kein Pensionsbeitrag zu leisten.
 (3) § 15a des Gehaltsgesetzes 1956 und § 59 Abs. 2 des Pensionsgesetzes 1965 sind mit der Maßgabe anzuwenden, daß
 - 1. an die Stelle des Begriffes der Herabsetzung der regelmäßigen Wochendienstzeit der Begriff der Herabsetzung der Auslastung und
 - 2. an die Stelle des Begriffes der Teilzeitbeschäftigung der Begriff der Teilauslastung treten.
-(4) Eine Richterin oder ein Richter, deren oder dessen regelmäßige Auslastung nach den §§ 75e, 75g, 76a, 76b, 76e oder 76f herabgesetzt worden ist, kann über die für sie oder ihn maßgebende Auslastung hinaus zur Dienstleistung nur herangezogen werden, wenn die Dienstleistung zur Vermeidung eines Schadens unverzüglich notwendig ist und eine Richterin oder ein Richter, dessen regelmäßige Auslastung nicht herabgesetzt ist, nicht zur Verfügung steht.
+(4) Eine Richterin oder ein Richter, deren oder dessen regelmäßige Auslastung nach den §§ 75e, 75g, 76a, 76b, 76e, 76f oder 76k herabgesetzt worden ist, kann über die für sie oder ihn maßgebende Auslastung hinaus zur Dienstleistung nur herangezogen werden, wenn die Dienstleistung zur Vermeidung eines Schadens unverzüglich notwendig ist und eine Richterin oder ein Richter, dessen regelmäßige Auslastung nicht herabgesetzt ist, nicht zur Verfügung steht.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 140/2011)
 
 ## § 76e
@@ -1319,6 +1319,22 @@ der oder des nahen Angehörigen.
 **Sonstige Rechte**
 § 76j. (1) Die oder der Bedienstete, die oder der eine zulässige Nebenbeschäftigung gemäß § 63 ausübt, eine Herabsetzung der Auslastung zur Betreuung eines Kindes nach § 76a, eine Pflegeteilzeit nach § 76e, einen Frühkarenzurlaub nach § 75f oder eine Pflegefreistellung nach § 75c beantragt oder in Anspruch nimmt, darf deswegen durch die Vertreterin oder den Vertreter des Dienstgebers nicht benachteiligt werden.
 (2) Die oder der Bedienstete, darf als Reaktion auf eine angestrebte Durchsetzung eines der in Abs. 1 aufgezählten Rechte nicht benachteiligt werden. Dasselbe gilt für das Recht auf Zurverfügungstellung von Informationen zum Dienstverhältnis gemäß Art. VIII und die gebührenden Bezüge.
+
+## § 76k
+<!-- {"label":"§ 76k","id":"NOR40274357","since":"2026-01-01","amended_by":"BGBl. I Nr. 100/2025"} -->
+
+**Herabsetzung der Auslastung zur Erlangung einer Teilpension**
+§ 76k. (1) Einer Richterin oder einem Richter kann auf Antrag ihr oder sein regelmäßiger Dienst zur Erlangung einer Teilpension nach § 99a bzw. § 105 Abs. 8 des Pensionsgesetzes 1965 – PG 1965, BGBl. Nr. 340/1965, auf 25%, 50% oder 75% ermäßigt werden, wenn
+- 1. sie oder er die Anspruchsvoraussetzungen für eine Versetzung in den Ruhestand nach den §§ 87a, 88a oder 166h erfüllt und
+- 2. an dieser Herabsetzung ein dienstliches Interesse besteht.
+(2) Die Herabsetzung der Auslastung kann frühestens sechs Monate nach Ablauf des Monats der Antragstellung beginnen und endet mit der Versetzung oder dem Übertritt der Richterin oder des Richters in den Ruhestand. Eine Versetzung in den Ruhestand während der Herabsetzung der Auslastung kann von der Richterin oder dem Richter nur nach der Art der Ruhestandsversetzung bewirkt werden, die bei Beginn der Herabsetzung der Auslastung möglich gewesen wäre. Dabei sind die im Zeitpunkt des Beginns der Herabsetzung geltenden Anspruchsvoraussetzungen maßgeblich. Bei dauernder Dienstunfähigkeit ist auch während der Herabsetzung der Auslastung von Amts wegen oder auf Antrag der Richterin oder des Richters eine Versetzung in den Ruhestand nach § 83 möglich.
+(3) Eine Nichtgewährung der Herabsetzung der Auslastung ist der Richterin oder dem Richter spätestens zwei Monate nach dem der Antragstellung folgenden Monatsersten schriftlich mitzuteilen. Durch schriftliche Erklärung der Richterin oder des Richters, die binnen eines Monats ab Zugang der Mitteilung zu erfolgen hat, ist ihr oder sein Antrag auf Herabsetzung der regelmäßigen Wochendienstzeit als schriftliche Erklärung nach den §§ 87a, 88a oder 166h auf Versetzung in den Ruhestand zu werten. Die Versetzung in den Ruhestand wird in diesem Fall mit Ablauf des sechsten Monats wirksam, der der Abgabe des Antrags auf Herabsetzung der Auslastung folgt.
+(4) Mit dem Beginn der Herabsetzung der Auslastung zur Erlangung einer Teilpension enden allenfalls bestehende andere Herabsetzungen der Auslastung oder Teilzeitbeschäftigungen. Eine Änderung des Ausmaßes der Herabsetzung der Auslastung ist nicht zulässig.
+
+## § 76l
+<!-- {"label":"§ 76l","id":"NOR40274358","since":"2026-01-01","amended_by":"BGBl. I Nr. 100/2025"} -->
+
+§ 76l. Ist eine Richterin oder ein Richter im Sinne dieses Bundesgesetzes auch Mitglied des Verfassungsgerichtshofes, so kann der regelmäßige Dienst auf Antrag der Richterin oder des Richters um ein Viertel oder um die Hälfte herabgesetzt werden (Herabsetzung der Auslastung), soweit keine wichtigen dienstlichen Interessen entgegenstehen. § 76d sowie § 76f Abs. 3 und 4 gelten sinngemäß.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR40212323","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
@@ -3046,7 +3062,7 @@ Richterinnen und Richter im Sinne dieses Bundesgesetzes sind die gemäß Artikel
 **ARTIKEL III**
 **Richteramtsanwärterinnen und Richteramtsanwärter**
 (1) Richteramtsanwärterinnen und Richteramtsanwärter sind die Bundesbeamtinnen und Bundesbeamten im richterlichen Vorbereitungsdienst.
-(2) Soweit dieses Bundesgesetz nicht besondere Vorschriften für die Richteramtsanwärterinnen und Richteramtsanwärter enthält, sind die für die Richterinnen und Richter geltenden Vorschriften auf die Richteramtsanwärterinnen und Richteramtswärter anzuwenden; ausgenommen von einer sinngemäßen Anwendung sind jedoch insbesondere die §§ 25 Abs. 3 und 4, 29, 31 Abs. 2 und 3, 32, 33, 36 bis 49, 51 bis 56, 60, 70, 76b, 76e, 76f, 77 und 82 bis 99.
+(2) Soweit dieses Bundesgesetz nicht besondere Vorschriften für die Richteramtsanwärterinnen und Richteramtsanwärter enthält, sind die für die Richterinnen und Richter geltenden Vorschriften auf die Richteramtsanwärterinnen und Richteramtswärter anzuwenden; ausgenommen von einer sinngemäßen Anwendung sind jedoch insbesondere die §§ 25 Abs. 3 und 4, 29, 31 Abs. 2 und 3, 32, 33, 36 bis 49, 51 bis 56, 60, 70, 76b, 76e, 76f, 76k, 77 und 82 bis 99.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR40159735","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
