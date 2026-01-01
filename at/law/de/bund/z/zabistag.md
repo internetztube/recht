@@ -40,11 +40,9 @@ erfolgen.
 (2) In Vereinbarungen gemäß Abs. 1 sind von § 82 des Bundeshaushaltsgesetzes 2013 abweichende Regelungen zulässig.
 
 ## § 2b
-<!-- {"label":"§ 2b","id":"NOR40151305","since":"2013-06-18","amended_by":"BGBl. I Nr. 89/2013"} -->
+<!-- {"label":"§ 2b","id":"NOR40151311","since":"2026-01-01","amended_by":"BGBl. I Nr. 89/2013"} -->
 
-§ 2b. (1) Der Bundesminister für Finanzen wird ermächtigt, in Abstimmung mit anderen Mitgliedstaaten der Europäischen Union namens des Bundes Zuschüsse an die Hellenische Republik zu gewähren. Die Gewährung von Zuschüssen darf nur erfolgen
-- 1. soferne die Hellenische Republik sämtliche Zahlungsverpflichtungen gegenüber den nationalen Zentralbanken des Eurosystems, insbesondere ihre Zahlungsverpflichtungen aus im Rahmen des Programms für die Wertpapiermärkte („SMP“) von nationalen Zentralbanken erworbenen Wertpapieren, ordnungsgemäß bedient sowie
-- 2. bis zu einem Gesamtbetrag von 281 Millionen 200 Tausend Euro, wobei jährlich ein Betrag von 61 Millionen Euro nicht überstiegen werden darf.
+§ 2b. (Anm.: Abs. 1 tritt mit 31.12.2025 außer Kraft)
 (2) Abs. 1 tritt mit Ablauf des 31. Dezember 2025 außer Kraft.
 
 ## § 2c
