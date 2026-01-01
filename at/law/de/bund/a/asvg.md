@@ -1594,14 +1594,6 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 7,35 €)
 wenn eine entsprechende Vereinbarung mit dem den Beitrag einhebenden Versicherungsträger unter gleichzeitiger Verständigung des Dienstgebers getroffen wird. Ab dem Zeitpunkt dieser Verständigung hat der Dienstgeber lediglich den auf ihn selbst entfallenden Beitragsteil zu entrichten.
 (2) Die Gebietskörperschaft oder die berufliche Interessenvertretung oder der Verein, die (der) die Entrichtung der auf den Versicherten entfallenden Beitragsteile nach Abs. 1 vereinbart hat, schuldet diese Beitragsteile selbst und hat sie auf eigene Gefahr und Kosten selbst einzuzahlen.
 
-## § 54b
-<!-- {"label":"§ 54b","id":"NOR40259099","since":"2024-01-01","amended_by":"BGBl. I Nr. 200/2023"} -->
-
-**Beitragsübernahme des Bundes für erwerbstätige Pensionsbezieher/innen**
-§ 54b. (1) Wird neben dem Bezug einer Pensionsleistung aus eigener Pensionsversicherung ab dem Monatsersten nach Erreichung des Regelpensionsalters eine die Pflichtversicherung nach diesem Bundesgesetz begründende Erwerbstätigkeit ausgeübt, so trägt der Bund abweichend von § 51 Abs. 3 Z 2 den auf die versicherte Person entfallenden Teil des Beitrages zur Pensionsversicherung bis zum Ausmaß von 10,25% des zweifachen Betrages nach § 5 Abs. 2. Der sich aus der Beitragsübernahme ergebende Betrag ist abweichend von § 60 nicht vom Entgelt abzuziehen und auch nicht an den zuständigen Träger der Krankenversicherung einzuzahlen bzw. von diesem an den Träger der Pensionsversicherung abzuführen. Die Beitragsübernahme gilt nicht für Sonderbeiträge nach § 54.
-(2) Bei gleichzeitiger Ausübung mehrerer die Pflichtversicherung nach diesem oder einem anderen Bundesgesetz begründenden Erwerbstätigkeiten ist die Beitragsübernahme durch den Bund für den jeweiligen Kalendermonat grundsätzlich mit dem Ausmaß nach Abs. 1 begrenzt. Die versicherte Person hat Beitragsteile, die infolge dieser Begrenzung nicht durch die Beitragsübernahme gedeckt sind und auch sonst nicht entrichtet wurden, auf Grund der Vorschreibung durch den zuständigen Versicherungsträger nachzuentrichten. Das Nähere über den für die Vorschreibung der Nachentrichtung zuständigen Versicherungsträger sowie die Nachentrichtung in Teilbeträgen bei Vorliegen berücksichtigungswürdiger Umstände im Sinne des § 107 Abs. 3 ist in den Richtlinien nach § 30a Abs. 1 Z 33 festzulegen. Aus verwaltungsökonomischen Gründen kann darin lediglich eine stichprobenartige Kontrolle bei gleichzeitiger Ausübung mehrerer Erwerbstätigkeiten vorgesehen werden.
-(3) Der Bund hat die nach Abs. 1 von ihm zu tragenden Beitragsteile dem Pensionsversicherungsträger monatlich im erforderlichen Ausmaß unter Bedachtnahme auf die Kassenlage des Bundes zu bevorschussen.
-
 ## § 55
 <!-- {"label":"§ 55","id":"NOR40034212","since":"2002-09-01","amended_by":"BGBl. I Nr. 140/2002"} -->
 
