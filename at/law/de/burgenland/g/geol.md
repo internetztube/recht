@@ -23,7 +23,7 @@ language_status: "official"
 (2) Die Landesregierung besorgt die ihr zustehenden Verwaltungsgeschäfte in den Angelegenheiten des § 2 durch das Kollegium, in allen anderen Angelegenheiten durch ihre nach der Referatseinteilung (§ 3) zuständigen verantwortlichen Mitglieder.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40027025","since":"2024-10-09"} -->
+<!-- {"label":"§ 2","id":"LBG40028771","since":"2026-01-01","amended_by":"LGBl. Nr. 88/2025"} -->
 
 **§ 2**
 **Kollegiale Beschlussfassung**
@@ -62,6 +62,7 @@ language_status: "official"
 (2) Der kollegialen Beratung und Beschlussfassung durch die Landesregierung sind ferner vorbehalten:
 - 1. Angelegenheiten, die zur Behandlung in einer Sitzung der Landesregierung vom Vorsitzenden mit Zustimmung des zuständigen Mitgliedes der Landesregierung oder über besonderen Beschluss der Landesregierung bestimmt werden;
 - 2. Angelegenheiten, die wegen ihrer besonderen Wichtigkeit von dem nach der Referatseinteilung hiefür zuständigen Mitglied der Landesregierung zur Behandlung in einer Sitzung der Landesregierung beantragt werden.
+(3) Die Bestimmungen des Abs. 1 und 2 gelten nicht für Eigenbetriebe des Landes mit Ausnahme des Abs. 1 Z 14 und 18.
 
 ## § 3
 <!-- {"label":"§ 3","id":"LBG40027026","since":"2024-10-09"} -->
