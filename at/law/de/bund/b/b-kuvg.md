@@ -263,7 +263,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (2) Der allgemeine Gerichtsstand der Versicherungsanstalt ist das sachlich und örtlich zuständige Gericht ihres Sitzes.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40211570","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 11","id":"NOR40269766","since":"2026-01-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **ABSCHNITT III**
 **Meldungen und Auskunftspflicht**
@@ -424,7 +424,7 @@ gemäß BGBl. II Nr. 417/2024 für 2025: 22,04 €
 gemäß BGBl. II Nr. 263/2025 für 2026: 23,65 €)
 
 ## § 20b
-<!-- {"label":"§ 20b","id":"NOR40211576","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 20b","id":"NOR40275116","since":"2026-01-01","amended_by":"BGBl. I Nr. 105/2025"} -->
 
 **Zusatzbeitrag für Angehörige**
 § 20b. (1) Für Angehörige (§ 56) ist ein Zusatzbeitrag im Ausmaß von 3,4% der für den Versicherten (die Versicherte) heranzuziehenden Beitragsgrundlage (des Ruhegenusses bzw. der Pension) zu leisten. Der Zusatzbeitrag entfällt zur Gänze auf den (die) Versicherte(n).
@@ -938,7 +938,7 @@ Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit un
 (4) Tritt im Falle des – gemäß § 84 anzuwendenden – § 134 Abs. 2 und 3 ASVG während der Gewährung von Leistungen aus dem Versicherungsfall der Krankheit eine Änderung in der Versicherungszuständigkeit ein, so geht die Leistungszuständigkeit auf den versicherungszuständig gewordenen Träger der Krankenversicherung über. Dies gilt auch, wenn die Versicherungszuständigkeit auf den Träger einer nach einem anderen Bundesgesetz geregelten Krankenversicherung übergeht, mit der Maßgabe, daß die Leistungen vom versicherungszuständig gewordenen Träger der Krankenversicherung nach den für ihn geltenden Vorschriften weiter zu gewähren sind.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40211590","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 56","id":"NOR40275120","since":"2026-01-01","amended_by":"BGBl. I Nr. 105/2025"} -->
 
 **Anspruchsberechtigung der Angehörigen**
 § 56. (1) Angehörige haben Anspruch auf die Leistungen, wenn sie ihren gewöhnlichen Aufenthalt im Inland haben und weder nach den Vorschriften dieses Bundesgesetzes noch nach anderer gesetzlicher Vorschrift krankenversichert sind und für sie auch seitens einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers Krankenfürsorge nicht vorgesehen ist. Der gewöhnliche Aufenthalt im Inland ist auch dann anzunehmen, wenn sich der (die) Angehörige
@@ -1073,14 +1073,16 @@ durch einen Klinischen Psychologen oder eine Klinische Psychologin nach § 25 Ab
 (4) In den durch die Satzung unter Bedachtnahme auf eine ökonomische Beistellung der ärztlichen Hilfe und auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt festzusetzenden Fällen der Inanspruchnahme der ärztlichen Hilfe hat der Versicherte einen Behandlungsbeitrag zu entrichten. Die Höhe des Behandlungsbeitrags ist durch die Satzung unter Bedachtnahme auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt festzusetzen, wobei der Kostenanteil 20 % der dem Versicherungsträger erwachsenden Kosten nicht überschreiten darf. § 22 Abs. 6 gilt entsprechend. Für jene Leistungen, die durch Zahlungen der Landesgesundheitsfonds abgegolten werden oder die die Versicherungsanstalt mit einem Pauschale abgilt, kann die Höhe des Behandlungsbeitrages in der Satzung bestimmt werden. Diese Behandlungsbeiträge haben sich an jenen Beträgen zu orientieren, die bei Inanspruchnahme eines Vertragspartners mit Einzelleistungshonorierung vorgeschrieben werden. Der Behandlungsbeitrag ist in der Regel nachträglich vorzuschreiben. Er ist längstens innerhalb eines Monates nach erfolgter Vorschreibung einzuzahlen. Erfolgt die Einzahlung nicht innerhalb dieser Zeit, erhöht sich der Behandlungsbeitrag um 10 v. H. Zur Eintreibung des Behandlungsbeitrages wird der Versicherungsanstalt die Einbringung im Verwaltungsweg gewährt (§ 3 Abs. 3 des Verwaltungsvollstreckungsgesetzes 1991 – VVG, BGBl. Nr. 53/1991). Die Versicherungsanstalt kann bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten von der Einhebung des Behandlungsbeitrages absehen oder einen bereits entrichteten Behandlungsbeitrag rückerstatten.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40264449","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
+<!-- {"label":"§ 64","id":"NOR40269487","since":"2026-01-01","amended_by":"BGBl. I Nr. 20/2025"} -->
 
 **Heilmittel**
 § 64. (1) Die Heilmittel umfassen
 - 1. die notwendigen Arzneien und
 - 2. die sonstigen Mittel, die zur Beseitigung oder Linderung der Krankheit oder zur Sicherung des Heilerfolges dienen.
-(2) Die Kosten der Heilmittel werden von der Versicherungsanstalt durch Abrechnung mit den Apotheken übernommen. Die Apotheken übermitteln zum Zweck der Versorgungsforschung auch die der Abrechnung entsprechenden Daten, wenn keine Abrechnung des Heilmittels mit dem Träger der Krankenversicherung erfolgt, da die Rezeptgebühr nach Abs. 3 höher ist als der sonst der Krankenversicherung (inklusive Umsatzsteuer) verrechnete Preis.
-(3) Für jedes auf einem Rezept verordnete und auf Rechnung der Versicherungsanstalt bezogene Heilmittel ist, soweit im Folgenden nicht anderes bestimmt wird, eine Rezeptgebühr in der Höhe von 4,35 € (Anm. 1) zu zahlen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 9 ASVG mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1 ASVG) vervielfachte Betrag. Der vervielfachte Betrag ist auf fünf Cent zu runden. Die Rezeptgebühr ist bei Abgabe des Heilmittels an die abgebende Stelle auf Rechnung der Versicherungsanstalt zu zahlen. Die Zahlung ist von dieser Stelle auf dem Rezept zu vermerken.
+(2) Die Kosten der Heilmittel werden von der Versicherungsanstalt durch Abrechnung mit den Apotheken und Hausapotheken führenden Ärztinnen und Ärzten übernommen. Erfolgt keine Abgabe auf Rechnung eines Trägers der Krankenversicherung, weil der Kassenverkaufspreis inklusive Umsatzsteuer niedriger ist als die Rezeptgebühr, übermitteln die Apotheken und Hausapotheken führenden Ärztinnen und Ärzte an den Dachverband mittels elektronischer Datenfernübertragung
+- 1. für die Ermittlung der in den Richtlinien nach § 30a Abs. 1 Z 15 ASVG vorgesehenen Obergrenze täglich die fortlaufende Nummer zur Identifikation des Rezepts, den Kassenverkaufspreis inklusive Umsatzsteuer des abgegeben Produkts, das Datum der Abgabe, den zuständigen Träger der Krankenversicherung, die Sozialversicherungsnummer und im Falle einer/eines anspruchsberechtigten Angehörigen die Sozialversicherungsnummer der versicherten Person,
+- 2. zum Zweck der Versorgungsforschung monatlich die fortlaufende Nummer zur Identifikation des Rezepts, die Vertragspartnernummer der verordnenden und der abgebenden Stelle, die Pharmazentralnummer und den Kassenverkaufspreis inklusive Umsatzsteuer des abgegebenen Produkts, die Anzahl der abgegebenen Packungen mit derselben Pharmazentralnummer, das Datum der Abgabe, den zuständigen Träger der Krankenversicherung, die Sozialversicherungsnummer und im Falle einer/eines anspruchsberechtigten Angehörigen die Sozialversicherungsnummer der versicherten Person.
+(3) Für jedes auf einem Rezept verordnete und auf Rechnung der Versicherungsanstalt bezogene Heilmittel ist, soweit im Folgenden nicht anderes bestimmt wird, eine Rezeptgebühr in der Höhe von 4,35 € (Anm. 1) zu zahlen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 ASVG mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1 ASVG) vervielfachte Betrag. Der vervielfachte Betrag ist auf fünf Cent zu runden. Die Rezeptgebühr ist bei Abgabe des Heilmittels an die abgebende Stelle auf Rechnung der Versicherungsanstalt zu zahlen. Die Zahlung ist von dieser Stelle auf dem Rezept zu vermerken.
 (4) Bei anzeigepflichtigen übertragbaren Krankheiten darf eine Rezeptgebühr nicht eingehoben werden.
 (5) Die Versicherungsanstalt hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit der Anspruchsberechtigten nach Maßgabe der Richtlinien des Dachverbandes von der Einhebung der Rezeptgebühr abzusehen oder eine bereits entrichtete Rezeptgebühr rückzuerstatten.
 (6) Der Versicherungsträger hat von der Einhebung der Rezeptgebühr auch bei Erreichen der in den Richtlinien des Dachverbandes nach § 30a Abs. 1 Z 15 ASVG vorgesehenen Obergrenze abzusehen.
@@ -2089,7 +2091,7 @@ nur dann fassen, wenn ein Bedarf für das jeweilige Bauvorhaben besteht. Die Bed
 (4) Die Landesstellenausschüsse sind bei ihrer Geschäftsführung an die Weisungen des Verwaltungsrates gebunden; der Verwaltungsrat kann auch Beschlüsse der Landesstellenausschüsse aufheben oder abändern.
 
 ## § 144
-<!-- {"label":"§ 144","id":"NOR40269488","since":"2024-11-01","amended_by":"BGBl. I Nr. 20/2025"} -->
+<!-- {"label":"§ 144","id":"NOR40275118","since":"2026-01-01","amended_by":"BGBl. I Nr. 105/2025"} -->
 
 **Sitzungen**
 § 144. (1) Die Sitzungen der Verwaltungskörper sind nichtöffentlich und grundsätzlich in physischer Anwesenheit der Sitzungsteilnehmer/innen abzuhalten. Der/Die leitende Angestellte und sein/ihr Stellvertreter bzw. seine/ihre Stellvertreterin sind berechtigt, an den Sitzungen der Verwaltungskörper mit beratender Stimme teilzunehmen. Der Obmann/Die Obfrau kann die Teilnahme von Bediensteten der Versicherungsanstalt verfügen.
