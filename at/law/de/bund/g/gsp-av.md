@@ -1969,7 +1969,7 @@ förderfähig.
 (3) Die Einheitskostensätze gemäß Abs. 2 werden von der AMA kundgemacht und sind regelmäßig zu valorisieren.
 
 ## § 167
-<!-- {"label":"§ 167","id":"NOR40248024","since":"2023-01-01"} -->
+<!-- {"label":"§ 167","id":"NOR40275137","since":"2026-01-01","amended_by":"BGBl. II Nr. 1/2026"} -->
 
 **16. Abschnitt**
 **Verbesserung der Nutzung von und der Bewirtschaftung mit Wasser (47-15)**
@@ -1980,6 +1980,7 @@ förderfähig.
   - b) Maschinen zur Frostabwehr, Frostschutzberegnungsanlagen,
   - c) Verlustarme Sprühtechnik und
   - d) Erstellung von Produktionsflächen als Ebbe-Flutsystem mit Auffangbecken für Wasser und Nährstoffe;
+  - e) Anschaffung von elektrischen Tauchwasserpumpen für die Rückgewinnung bzw. die Rückführung von Wasser von Produktionsflächen in Bewässerungsteiche.
 - 2. Modernisierung bestehender Bewässerungsanlagen: Förderfähig ist der Ersatz bestehender Bewässerungsanlagen durch wassersparende Verfahren auf dem Feld und im Gewächshaus sowie der Austausch maroder Wasserleitungen zur Beregnung;
 - 3. Einsatz wassersparender Technik zur Aufbereitung von Produkten einschließlich Brauch- und Abwasserreinigung. Förderfähig sind:
   - a) Bogensiebe zur Abwasserklärung,
@@ -2256,24 +2257,35 @@ förderfähig.
 § 196. Förderfähig sind Sachkosten und Personalkosten.
 
 ## § 197
-<!-- {"label":"§ 197","id":"NOR40248054","since":"2023-01-01"} -->
+<!-- {"label":"§ 197","id":"NOR40275139","since":"2026-01-01","amended_by":"BGBl. II Nr. 1/2026"} -->
 
 **26. Abschnitt**
 **Krisenkommunikationsmaßnahmen (47-25)**
 **Fördergegenstände**
-§ 197. Gefördert werden Kommunikationsmaßnahmen in Krisensituationen zur Sensibilisierung und Information der Verbraucher (zB Werbeaktionen oder Informationsveranstaltungen).
+§ 197. Gefördert werden
+- 1. Kommunikationsmaßnahmen in Krisensituationen zur Sensibilisierung und Information der Verbraucher (zB Werbeaktionen oder Informationsveranstaltungen) sowie
+- 2. Maßnahmen zur Vorbereitung auf Krisensituationen in Form von „Handbüchern“ (Konzeptionen) für den Krisenfall.
 
 ## § 198
-<!-- {"label":"§ 198","id":"NOR40248055","since":"2023-01-01"} -->
+<!-- {"label":"§ 198","id":"NOR40275140","since":"2026-01-01","amended_by":"BGBl. II Nr. 1/2026"} -->
 
 **Auflagen und Verpflichtungen**
-§ 198. Werden bei den Fördermaßnahmen gemäß § 132 Werbemaßnahmen genutzt, welche so noch nicht veröffentlicht und gefördert wurden, sind diese vorab der AMA vorzulegen, um die Förderfähigkeit zu gewährleisten.
+§ 198. (1) Für Maßnahmen gemäß § 197 Z 1 ist die Krisensituation nachzuweisen und deren Notwendigkeit zu dokumentieren.
+(2) Für Maßnahmen gemäß § 197 Z 2 gilt:
+- 1. Das Handbuch muss folgende Mindestinhalte aufweisen:
+  - a) vordefinierte Organisationsabläufe,
+  - b) Definitionen der personellen Zuständigkeiten,
+  - c) Ablaufpläne für regelmäßige Übungen und für den Krisenfall sowie Textbausteine (zB für Medienkommunikation),
+  - d) Ansprechpartner für Kunden, Lieferanten, Behörden, Medien etc. und
+  - e) Ausführungen betreffend Ressourcenmanagement, Kommunikationsstrategie, Verantwortlichkeiten, Zeithorizont und Dokumentation des Krisenverlaufes;
+- 2. es ist laufend zu aktualisieren und
+- 3. der Ablauf der im Handbuch beschriebenen regelmäßigen Übungen ist zu dokumentieren.
 
 ## § 199
-<!-- {"label":"§ 199","id":"NOR40248056","since":"2023-01-01"} -->
+<!-- {"label":"§ 199","id":"NOR40275141","since":"2026-01-01","amended_by":"BGBl. II Nr. 1/2026"} -->
 
 **Förderfähige Kosten**
-§ 199. Förderfähig sind Sachkosten und Personalkosten.
+§ 199. Förderfähig sind Sachkosten und Personalkosten. Für Aktivitäten gemäß § 197 Z 2 gilt eine Kostenobergrenze von 15 000 €.
 
 ## § 200
 <!-- {"label":"§ 200","id":"NOR40248057","since":"2023-01-01"} -->
