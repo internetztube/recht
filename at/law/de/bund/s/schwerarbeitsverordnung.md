@@ -13,7 +13,7 @@ language_status: "official"
 # Schwerarbeitsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40153278","since":"2013-09-01","amended_by":"BGBl. II Nr. 201/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40272278","since":"2026-01-01","amended_by":"BGBl. II Nr. 224/2025"} -->
 
 **Besonders belastende Berufstätigkeiten**
 § 1. (1) Als Tätigkeiten, die unter körperlich oder psychisch besonders belastenden Bedingungen erbracht werden, gelten alle Tätigkeiten, die geleistet werden
@@ -21,7 +21,7 @@ language_status: "official"
 - 2. regelmäßig unter Hitze oder Kälte im Sinne des Art. VII Abs. 2 Z 2 und 3 des Nachtschwerarbeitsgesetzes (NSchG), BGBl. Nr. 354/1981, oder
 - 3. unter chemischen oder physikalischen Einflüssen im Sinne des Art. VII Abs. 2 Z 5, 6 und 8 NSchG oder
 - 4. als schwere körperliche Arbeit, die dann vorliegt, wenn bei einer achtstündigen Arbeitszeit von Männern mindestens 8 374 Arbeitskilojoule (2 000 Arbeitskilokalorien) und von Frauen mindestens 5 862 Arbeitskilojoule (1 400 Arbeitskilokalorien) verbraucht werden, oder
-- 5. zur berufsbedingten Pflege von erkrankten oder behinderten Menschen mit besonderem Behandlungs- oder Pflegebedarf, wie beispielsweise in der Hospiz- oder Palliativmedizin, oder
+- 5. zur berufsbedingten Pflege (Pflegeassistenz, Pflegefachassistenz und gehobener Dienst für Gesundheits- und Krankenpflege) von erkrankten oder behinderten Menschen, sofern dabei die Ausübung von bloßen Verwaltungstätigkeiten nicht überwiegend erfolgt, oder
 - 6. trotz Vorliegens einer Minderung der Erwerbsfähigkeit (§ 14 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970) von mindestens 80%, sofern für die Zeit nach dem 30. Juni 1993 Anspruch auf Pflegegeld zumindest in Höhe der Stufe 3 nach § 5 des Bundespflegegeldgesetzes, BGBl. Nr. 110/1993, oder nach den Bestimmungen der Landespflegegeldgesetze bestanden hat.
 (2) Als besonders belastende Berufstätigkeiten gelten jedenfalls auch alle Tätigkeiten, für die ein Nachtschwerarbeits-Beitrag nach Art. XI Abs. 3 NSchG geleistet wurde, ohne dass daraus ein Anspruch auf Sonderruhegeld nach Art. X NSchG entstanden ist, sowie alle Tätigkeiten, für die Zuschläge zum Sachbereich Urlaub der BauarbeiterUrlaubs- und Abfertigungskasse nach den §§ 21 und 21a des BauarbeiterUrlaubs- und Abfertigungsgesetzes, BGBl. Nr. 414/1972, zu entrichten sind.
 
@@ -38,10 +38,11 @@ language_status: "official"
 § 3. Ob eine bestimmte Tätigkeit als schwere körperliche Arbeit im Sinne des § 1 Abs. 1 Z 4 gilt, ist nach den in der Anlage zu dieser Verordnung festgeschriebenen Grundsätzen festzustellen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40076338","since":"2007-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40272279","since":"2026-01-01","amended_by":"BGBl. II Nr. 224/2025"} -->
 
 **Schwerarbeitsmonat**
-§ 4. Ein Schwerarbeitsmonat ist jeder Kalendermonat, in dem eine oder mehrere Tätigkeiten nach § 1 Abs. 1 zumindest in jenem Ausmaß ausgeübt wurden, das einen Versicherungsmonat im Sinne des § 231 Z 1 lit. a ASVG begründet. Arbeitsunterbrechungen bleiben dabei außer Betracht, solange die Pflichtversicherung in der Pensionsversicherung weiter besteht.
+§ 4. (1) Ein Schwerarbeitsmonat ist jeder Kalendermonat, in dem eine oder mehrere Tätigkeiten nach § 1 Abs. 1 zumindest in jenem Ausmaß ausgeübt wurden, das einen Versicherungsmonat im Sinne des § 231 Z 1 lit. a ASVG begründet. Arbeitsunterbrechungen bleiben dabei außer Betracht, solange die Pflichtversicherung in der Pensionsversicherung weiter besteht.
+(2) Abweichend von Abs. 1 erster Satz ist ein Schwerarbeitsmonat jeder Kalendermonat, in dem eine Tätigkeit nach § 1 Abs. 1 Z 5 für zumindest 12 Tage im Schichtdienst ausgeübt wurde.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40219918","since":"2020-01-01","amended_by":"BGBl. II Nr. 413/2019"} -->
