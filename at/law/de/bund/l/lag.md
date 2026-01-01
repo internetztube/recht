@@ -45,8 +45,13 @@ der Arbeitgeberin bzw. des Arbeitgebers, wenn sie mit ihr bzw. ihm in Hausgemein
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40272252","since":"2026-01-01","amended_by":"BGBl. I Nr. 75/2025"} -->
 
-**Freie Dienstnehmerinnen**
-§ 3. Auf freie Dienstnehmerinnen im Sinne des § 4 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, sind § 170 sowie § 172 Abs. 1 und 3 anzuwenden.
+**Freie Dienstnehmerinnen und Dienstnehmer**
+§ 3. (1) Auf freie Dienstnehmerinnen im Sinne des § 4 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, sind § 170 sowie § 172 Abs. 1 und 3 anzuwenden.
+(2) Die Bestimmungen des Abschnittes 13 gelten in Betrieben der Land- und Forstwirtschaft auch für freie Dienstnehmerinnen und freie Dienstnehmer im Sinne des § 4 Abs. 4 ASVG insoweit, als keine Tätigkeiten verrichtet werden, die der Leistung höherer oder kaufmännischer Dienste oder Kanzleiarbeiten ähnlich sind, wobei unter den Begriffen
+- 1. „Arbeitnehmerinnen und Arbeitnehmer“ auch „freie Dienstnehmerinnen und freie Dienstnehmer“;
+- 2. „Arbeitsverhältnis“ und „Arbeitsvertrag“ auch „freies Dienstverhältnis“ und „freier Dienstvertrag“;
+- 3. „Arbeitgeberinnen und Arbeitgeber“ auch „Dienstgeberinnen und Dienstgeber der freien Dienstnehmerin bzw. des freien Dienstnehmers“
+in der jeweils grammatikalisch richtigen Form zu verstehen ist.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40232623","since":"2021-07-01"} -->
