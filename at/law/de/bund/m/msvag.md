@@ -38,6 +38,39 @@ language_status: "official"
 (3) Das Bundesamt für Sicherheit im Gesundheitswesen hat dem Dachverband der Sozialversicherungsträger die Anzahl der Handelspackungen von den jeweiligen Arzneispezialitäten, für die ein Infrastruktursicherungsbeitrag gemäß § 1 gezahlt wurde, bekanntzugeben.
 (4) Werden Handelspackungen, für die ein Infrastruktursicherungsbeitrag gemäß § 1 ausbezahlt wurde, retourniert, hat der Arzneimittel-Großhändler diesen dem Bund zurück zu zahlen.
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR40270693","since":"2026-01-01","amended_by":"BGBl. I Nr. 38/2025"} -->
+
+**Monitoringsystem der beim Großhandel gelagerten Arzneispezialitäten und Wirkstoffe**
+§ 4. (1) Arzneimittel-Vollgroßhändler haben dem/der für das Gesundheitswesen zuständigen Bundesminister/in, dem Bundesamt für Sicherheit im Gesundheitswesen und dem Dachverband der Sozialversicherungsträger täglich über eine elektronische Schnittstelle Daten zu gelagerten Arzneispezialitäten und Wirkstoffen zur Verfügung zu stellen.
+(2) Daten zu Arzneispezialitäten gemäß Abs. 1 sind
+- 1. Pharmazentralnummern (PZN) der gelagerten Arzneispezialitäten,
+- 2. Datum des Lagerbestandes,
+- 3. Anzahl der gelagerten Packungen,
+- 4. Anzahl der eingegangenen Packungen seit der letzten Zurverfügungstellung der Lagerstanddaten,
+- 5. Anzahl der ausgegangenen Packungen seit der letzten Zurverfügungstellung der Lagerstanddaten,
+- 6. bestellte Packungen für die Zugänge in den nächsten vier Wochen,
+- 7. bestellte Packungen für die Abgänge in den nächsten vier Wochen,
+- 8. durchschnittlicher Monatsbedarf anhand des Bedarfs der letzten zwölf Monate, und
+- 9. gegebenenfalls Angaben des Herstellers zur Lieferfähigkeit der Arzneispezialitäten.
+(3) Daten zu Wirkstoffen gemäß Abs. 1 sind
+- 1. Internationale Freinamen (INN) der gelagerten Wirkstoffe,
+- 2. Datum des Lagerbestandes,
+- 3. gelagerte Menge der Wirkstoffe,
+- 4. eingegangene Menge seit der letzten Zurverfügungstellung der Lagerstanddaten,
+- 5. ausgegangene Menge seit der letzten Zurverfügungstellung der Lagerstanddaten,
+- 6. bestellte Menge für die Zugänge in den nächsten vier Wochen,
+- 7. bestellte Menge für die Abgänge in den nächsten vier Wochen,
+- 8. durchschnittlicher Monatsbedarf anhand des Bedarfs der letzten zwölf Monate, und
+- 9. gegebenenfalls Angaben des Herstellers zur Lieferfähigkeit der Wirkstoffe.
+(4) Arzneimittel-Vollgroßhändler sind verpflichtet, die jeweils gültige Version der Schnittstellenbeschreibung, die von dem/der für das Gesundheitswesen zuständigen Bundesminister/in zur Verfügung gestellt wird, zur Übermittlung der Daten zu nutzen. Die Kosten der Schnittstelle für die Zurverfügungstellung gemäß Abs. 1 sind von dem jeweiligen Arzneimittel-Vollgroßhändler zu tragen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40270694","since":"2026-01-01","amended_by":"BGBl. I Nr. 38/2025"} -->
+
+**Strafbestimmung**
+§ 5. Kommt ein Arzneimittel-Vollgroßhändler seinen Verpflichtungen gemäß § 4 nicht oder nicht rechtzeitig nach, macht er sich einer Verwaltungsübertretung schuldig und ist mit Geldstrafe bis zu 25.000 Euro, im Wiederholungsfalle bis zu 50.000 Euro zu bestrafen.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40270691","since":"2025-07-24","amended_by":"BGBl. I Nr. 38/2025"} -->
 
