@@ -33,7 +33,7 @@ language_status: "official"
 - 6. Personen zur Sozialversicherung mit dem Vorsatz angemeldet werden, Versicherungs-, Sozial- oder sonstige Transferleistungen zu beziehen, obwohl diese keine unselbstständige Erwerbstätigkeit aufnehmen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40263073","since":"2024-09-01","amended_by":"BGBl. I Nr. 108/2024"} -->
+<!-- {"label":"§ 3","id":"NOR40273379","since":"2026-01-01","amended_by":"BGBl. I Nr. 107/2025"} -->
 
 **2. Abschnitt**
 **Behördenkooperation**
@@ -44,8 +44,9 @@ language_status: "official"
 - 2. der Träger der Krankenversicherung im Sinne des § 23 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955 (im Folgenden Träger der Krankenversicherung),
 - 3. die Bauarbeiter-Urlaubs- und Abfertigungskasse,
 - 4. die Insolvenz-Entgelt-Fonds-Service GmbH,
-- 5. die Sicherheitsbehörden und
-- 6. das Arbeitsmarktservice.
+- 5. die Sicherheitsbehörden,
+- 6. das Arbeitsmarktservice und
+- 7. die Sozialversicherungsanstalt der Selbständigen.
 (3) Als Informationsstellen im Sinne dieses Bundesgesetzes gelten
 - 1. die Bezirksverwaltungsbehörden,
 - 2. die Gewerbebehörden und
@@ -105,14 +106,14 @@ language_status: "official"
 § 7. Den Trägern der Krankenversicherung, dem Amt für Betrugsbekämpfung und der Bauarbeiter-Urlaubs- und Abfertigungskasse kommen im Ermittlungsverfahren sowie im Haupt- und Rechtsmittelverfahren nach den §§ 153c bis 153e StGB kraft Gesetzes im Rahmen ihres jeweiligen Zuständigkeitsbereichs die Stellung eines Privatbeteiligten zu.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40263078","since":"2024-09-01","amended_by":"BGBl. I Nr. 108/2024"} -->
+<!-- {"label":"§ 8","id":"NOR40273380","since":"2026-01-01","amended_by":"BGBl. I Nr. 107/2025"} -->
 
 **3. Abschnitt**
 **Maßnahmen gegen Scheinunternehmen**
 **Verfahren zur Feststellung des Scheinunternehmens**
 § 8. (1) Scheinunternehmen ist ein Unternehmen, das vorrangig darauf ausgerichtet ist,
 - 1. Lohnabgaben, Beiträge zur Sozialversicherung, Zuschläge nach dem BUAG oder Entgeltansprüche von Arbeitnehmer/inne/n zu verkürzen, oder
-- 2. Personen zur Sozialversicherung anzumelden, um Versicherungs-, Sozial- oder sonstige Transferleistungen zu beziehen, obwohl diese keine unselbstständige Erwerbstätigkeit aufnehmen, oder
+- 2. Personen zur Sozialversicherung anzumelden, um Versicherungs-, Sozial- oder sonstige Transferleistungen zu beziehen, obwohl diese keine Erwerbstätigkeit aufnehmen, oder
 - 3. Belege zu verfälschen, zu verwenden, herzustellen, oder einem anderen Unternehmen zur Verfügung zu stellen, die dazu dienen, einen Geschäftsvorgang vorzutäuschen oder dessen wahren Gehalt zu verschleiern.
 (2) Ein Verdacht auf Vorliegen eines Scheinunternehmens ist gegeben, wenn die Anhaltspunkte bei einer Gesamtbetrachtung ihrem Gewicht, ihrer Bedeutung und ihrem wahren wirtschaftlichen Gehalt nach berechtigte Zweifel begründen, ob
 - 1. die Anmeldung zur Sozialversicherung oder die Meldung bei der Bauarbeiter-Urlaubs- und Abfertigungskasse vom Vorsatz getragen ist, die in Folge der Anmeldung oder Meldung auflaufenden Lohn- und Sozialabgaben oder Zuschläge nach dem BUAG zur Gänze zu entrichten, oder
@@ -125,7 +126,7 @@ Das Amt für Betrugsbekämpfung hat die Ermittlungen hinsichtlich des Verdachtes
 - 3. Unmöglichkeit des Herstellens eines persönlichen Kontakts zu dem/der Rechtsträger/in oder dessen/deren organschaftlichen Vertreters/Vertreterin über die im Firmenbuch eingetragenen Geschäftsanschrift oder die der Bundesfinanzverwaltung oder dem Träger der Krankenversicherung nach dem ASVG zuletzt bekannt gegebene Adresse,
 - 4. Verwendung falscher oder verfälschter Urkunden oder Beweismittel durch die dem Unternehmen zuzurechnenden Personen,
 - 5. Nichtvorhandensein von dem angegebenen Geschäftszweig angemessenen Betriebsmitteln oder Betriebsvermögen oder Dienstnehmern,
-- 6. Vorliegen nicht bloß geringer Rückstände an Sozialversicherungsbeiträgen im Zeitpunkt einer Anmeldung des/der Dienstnehmers/Dienstnehmerin zur Sozialversicherung.
+- 6. Vorliegen nicht bloß geringer Rückstände an Sozialversicherungsbeiträgen, Zuschlägen nach dem BUAG oder Lohnabgaben.
 (4) Für die Feststellung der Scheinunternehmerschaft ist das Amt für Betrugsbekämpfung zuständig, welches bei Verdacht auf Vorliegen eines Scheinunternehmens diesen dessen Rechtsträger/in schriftlich mitzuteilen hat. Zum Zwecke der Klärung des Sachverhalts nach § 7 Abs. 1a Insolvenz-Entgeltsicherungsgesetz (IESG), BGBl. Nr. 324/1977, sowie nach § 34, § 37b bis 38 Arbeitsmarktservicegesetz (AMSG), BGBl. Nr. 313/1994, hat das Amt für Betrugsbekämpfung die IEFService GmbH und die Bundesgeschäftsstelle des AMS über das Bestehen eines Verdachts im Sinne des ersten Satzes schriftlich zu informieren.
 (5) Die Zustellung dieser Mitteilung hat nach dem 3. Abschnitt des Zustellgesetzes (ZustG), BGBl. Nr. 200/1982, elektronisch ohne Zustellnachweis zu erfolgen. Dabei gelten § 35 Abs. 6 zweiter Satz ZustG, § 35 Abs. 7 und, soweit er sich auf eine elektronische Zustelladresse bezieht, § 37 ZustG nicht. Die Eröffnung eines Insolvenzverfahrens über das Vermögen des Rechtsträgersbewirkt – auch nach Abs. 6 – keine Änderung hinsichtlich der unmittelbaren Zustellung an den Rechtsträger . Eine Abschrift der Mitteilung ergeht nachrichtlich an den Insolvenzverwalter.
 (6) Ist die elektronische Zustellung nicht möglich, hat die physische Zustellung an die der Abgabenbehörde zuletzt bekannt gegebene Adresse und an eine allfällig im Firmenbuch eingetragene Geschäftsanschrift, die als Abgabestellen im Sinne des § 2 Z 4 ZustG gelten, ohne Zustellnachweis zu erfolgen. Die physische Zustellung wird auch dann bewirkt, wenn die Voraussetzungen des ZustG in Bezug auf die Anwesenheit des/der Empfängers/Empfängerin oder eines/einer Vertreters/Vertreterin nicht vorliegen oder das Dokument – insbesondere wegen Unauffindbarkeit des/der Empfängers/Empfängerin – nicht in eine für die Abgabestelle bestimmte Abgabeeinrichtung eingelegt oder an der Abgabestelle zurückgelassen werden konnte. Bei Zustellung durch einen Zustelldienst oder ein Organ einer Gemeinde gilt die Zustellung am dritten Werktag nach Übergabe an den Zustelldienst oder die Gemeinde als bewirkt. § 26 Abs. 2 zweiter Satz ZustG ist nicht anzuwenden.
@@ -139,18 +140,19 @@ Das Amt für Betrugsbekämpfung hat die Ermittlungen hinsichtlich des Verdachtes
 - 2. Die Frist für die Einbringung einer Beschwerde nach § 243 BAO beträgt eine Woche. § 245 Abs. 3 BAO gilt nicht.
 - 3. Die Frist für den Antrag auf Wiedereinsetzung nach § 308 Abs. 3 BAO beträgt zwei Wochen. Soweit die Frist zur Erhebung des Widerspruchs gegen den mitgeteilten Verdacht nach Abs. 7 versäumt wurde, hat die persönliche Vorsprache innerhalb der Frist für den Antrag auf Wiedereinsetzung zu erfolgen. Die Frist nach § 309 BAO beträgt sechs Wochen.
 - 4. Gegen Bescheide nach den Abs. 8 und 9 sind Beschwerden an das Bundesfinanzgericht zulässig. Die Beschwerde ist beim Amt für Betrugsbekämpfung einzubringen.
+- 5. Die Erlassung einer Beschwerdevorentscheidung hat abweichend von § 262 Abs. 2 BAO zu unterbleiben, wenn das Amt für Betrugsbekämpfung die Beschwerde innerhalb von drei Monaten ab ihrem Einlangen dem Verwaltungsgericht vorlegt.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40263082","since":"2024-09-01","amended_by":"BGBl. I Nr. 108/2024"} -->
+<!-- {"label":"§ 8a","id":"NOR40273381","since":"2026-01-01","amended_by":"BGBl. I Nr. 107/2025"} -->
 
 **Nicht-Abwicklung von Geldtransaktionen**
 § 8a. (1) Das Amt für Betrugsbekämpfung kann mit Bescheid einem Kredit- oder Finanzinstitut die vorübergehende Nicht-Abwicklung von Geldtransaktionen anordnen, wenn
 - 1. die Transaktion ein Unternehmen betrifft, das als Scheinunternehmen rechtskräftig festgestellt wurde, oder
 - 2. die Transaktion im Zusammenhang mit Vermögensbestandteilen steht, welche von einem Unternehmen herrühren, das als Scheinunternehmen rechtskräftig festgestellt oder für das eine Mitteilung gemäß § 8 Abs. 4 erstellt wurde.
-Das Amt für Betrugsbekämpfung kann – auch nachträglich – vorsehen, dass ein bestimmter Betrag davon ausgenommen ist, wenn Anhaltspunkte für durch Arbeitnehmer erbrachte Arbeitsleistungen vorliegen. Bei diesem Betrag ist auf das gesetzliche, durch Verordnung festgelegte oder kollektivvertragliche Entgelt abzustellen.
+Das Amt für Betrugsbekämpfung kann – auch nachträglich – vorsehen, dass ein bestimmter Betrag davon ausgenommen ist, wenn Anhaltspunkte für durch Arbeitnehmer erbrachte Arbeitsleistungen vorliegen. Bei diesem Betrag ist auf das gesetzliche, durch Verordnung festgelegte oder kollektivvertragliche Entgelt abzustellen. Von der Anordnung zur NichtAbwicklung ausgenommen ist die Abbuchung der laufenden Kontoführungskosten.
 (2) Die Dauer der vorübergehenden Nicht-Abwicklung der Geldtransaktionen darf 30 Tage nicht überschreiten. Im Falle des Abs. 1 Z 1 kann dieser Zeitraum vom Amt für Betrugsbekämpfung nach Beurteilung der Notwendigkeit und Verhältnismäßigkeit auf höchstens 90 Tage verlängert werden.
 (3) Das zuständige Finanzamt und die Geldwäschemeldestelle gemäß § 4 Abs. 2 Z 1 des Bundeskriminalamt-Gesetzes (BKAG), BGBl. I Nr. 22/2002, sind über Maßnahmen nach Abs. 1 zu verständigen.
-(4) Der Bescheid nach Abs. 1 ist dem Kredit- oder Finanzinstitut sowie den Kontoinhabern zuzustellen. Die Ausfertigung an das Kredit- oder Finanzinstitut hat keine Begründung zu enthalten.
+(4) Der Bescheid nach Abs. 1 ist dem Kredit- oder Finanzinstitut sowie den Kontoinhabern zuzustellen. Die Ausfertigung an das Kredit- oder Finanzinstitut hat keine Begründung zu enthalten. Für die Zustellung an den Kontoinhaber gilt § 8 Abs. 5 und 6. Der Vorgang der NichtAbwicklung der Transaktionen hat kostenfrei zu erfolgen.
 (5) Auf das Verfahren sind die Vorschriften der BAO sinngemäß mit den vorgenannten und folgenden Besonderheiten anzuwenden: Gegen den Bescheid nach Abs. 1 steht den aus der Geschäftsverbindung verfügungsberechtigten Personen Beschwerde an das Bundesfinanzgericht zu. Die Beschwerde ist beim Amt für Betrugsbekämpfung einzubringen. Der Beschwerde kommt keine aufschiebende Wirkung zu.
 
 ## § 9
