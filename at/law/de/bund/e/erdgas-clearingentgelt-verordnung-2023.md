@@ -28,11 +28,15 @@ language_status: "official"
 - 3. „entgeltpflichtiger Handelsumsatz“ den Gesamtenergieumsatz abzüglich dem entgeltpflichtigen Verbrauchsumsatz einer Bilanzgruppe.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40267458","since":"2025-01-01","amended_by":"BGBl. II Nr. 399/2024"} -->
+<!-- {"label":"§ 3","id":"NOR40273648","since":"2026-01-01","amended_by":"BGBl. II Nr. 308/2025"} -->
 
 **Entgelt**
-§ 3. (1) Das Entgelt beträgt für jeden entgeltpflichtigen Verbrauchsumsatz im Marktgebiet Ost 0,0429 € pro MWh und in den Marktgebieten Tirol und Vorarlberg 0,0454 € pro MWh.
-(2) Das Entgelt beträgt für jeden entgeltpflichtigen Handelsumsatz 0,0079 € pro MWh im Marktgebiet Ost und in den Marktgebieten Tirol und Vorarlberg 0,0454 € pro MWh.
+§ 3. (1) Das Entgelt für jeden entgeltpflichtigen Verbrauchsumsatz beträgt:
+- 1. im Marktgebiet Ost 0,0382 € pro MWh
+- 2. in den Marktgebieten Tirol und Vorarlberg 0,0464 € pro MWh
+(2) Das Entgelt für jeden entgeltpflichtigen Handelsumsatz beträgt:
+- 1. im Marktgebiet Ost 0,0089 € pro MWh
+- 2. in den Marktgebieten Tirol und Vorarlberg 0,0464 € pro MWh
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40255698","since":"2023-10-01"} -->
@@ -57,8 +61,8 @@ language_status: "official"
 (4) § 3 und § 7 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 308/2025 treten mit 1. Jänner 2026 6:00 Uhr in Kraft.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40267460","since":"2025-01-01","amended_by":"BGBl. II Nr. 399/2024"} -->
+<!-- {"label":"§ 7","id":"NOR40273650","since":"2026-01-01","amended_by":"BGBl. II Nr. 308/2025"} -->
 
 **Übergangsbestimmungen**
 § 7. (1) Für Aufrollungen der Abrechnungen betreffend Zeiträume vor dem Inkrafttreten dieser Verordnung sind weiterhin die Beträge gemäß der Erdgas-Clearingentgelt-Verordnung 2021, BGBl. II Nr. 590/2020, in der Fassung der Novelle 2022, BGBl. II Nr. 348/2022, heranzuziehen.
-(2) Für Aufrollungen der Abrechnungen betreffend Zeiträume vor dem Inkrafttreten des § 3 in der Fassung der Novelle BGBl. II Nr. 399/2024 sind die bis dahin geltenden Bestimmungen dieser Verordnung heranzuziehen.
+(2) Für Aufrollungen der Abrechnungen betreffend Zeiträume vor dem Inkrafttreten des § 3 in der jeweiligen Fassung sind die bis dahin geltenden Bestimmungen dieser Verordnung heranzuziehen.
