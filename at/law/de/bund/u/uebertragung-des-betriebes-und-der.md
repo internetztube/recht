@@ -12,6 +12,15 @@ language_status: "official"
 
 # Übertragung des Betriebes und der Weiterentwicklung von IKT-Lösungen und IT-Verfahren in bestimmten Fällen an die Bundesrechenzentrum GmbH
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR40273394","since":"2026-01-01"} -->
+
+§ 1. Die Bundesrechenzentrum GmbH wird mit dem Betrieb, der Wartung und der Weiterentwicklung von IKT-Lösungen und IT-Verfahren einschließlich entsprechender Supportservices für das Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz in folgenden Fällen jeweils inklusive der zugehörigen Komponenten betraut:
+- 1. Netzwerk-Services
+- 2. Mail-Services
+- 3. File-Services
+- 4. ELAK im Bund
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40273395","since":"2025-12-16"} -->
 
