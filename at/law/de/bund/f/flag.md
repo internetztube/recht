@@ -94,9 +94,9 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (7) Der Anspruch auf die Ausgleichszahlung geht auf die Kinder, für die sie zu gewähren ist, über, wenn der Anspruchsberechtigte vor rechtzeitiger Geltendmachung des Anspruches gestorben ist. Sind mehrere anspruchsberechtigte Kinder vorhanden, ist die Ausgleichszahlung durch die Anzahl der anspruchsberechtigten Kinder zu teilen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40263996","since":"2024-01-01","amended_by":"BGBl. I Nr. 97/2024"} -->
+<!-- {"label":"§ 5","id":"NOR40269644","since":"2026-01-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
-§ 5. (1) Ein zu versteuerndes Einkommen (§ 33 Abs. 1 EStG 1988) eines Kindes führt bis zu einem Betrag von 16 455 € (Anm. 1) in einem Kalenderjahr nicht zum Wegfall der Familienbeihilfe. Übersteigt das zu versteuernde Einkommen (§ 33 Abs. 1 EStG 1988) eines Kindes in einem Kalenderjahr, das nach dem Kalenderjahr liegt, in dem das Kind das 19. Lebensjahr vollendet hat, den Betrag von 16 455 € (Anm. 1), so verringert sich die Familienbeihilfe, die für dieses Kind nach § 8 Abs. 2 einschließlich § 8 Abs. 4 gewährt wird, für dieses Kalenderjahr um den 16 455 € (Anm. 1) übersteigenden Betrag. § 10 Abs. 2 ist nicht anzuwenden. Bei der Ermittlung des zu versteuernden Einkommens (§ 33 Abs. 1 EStG 1988) des Kindes bleiben außer Betracht:
+§ 5. (1) Ein zu versteuerndes Einkommen (§ 33 Abs. 1 EStG 1988) eines Kindes führt bis zu einem Betrag von 17 212 € in einem Kalenderjahr nicht zum Wegfall der Familienbeihilfe. Übersteigt das zu versteuernde Einkommen (§ 33 Abs. 1 EStG 1988) eines Kindes in einem Kalenderjahr, das nach dem Kalenderjahr liegt, in dem das Kind das 19. Lebensjahr vollendet hat, den Betrag von 17 212 €, so verringert sich die Familienbeihilfe, die für dieses Kind nach § 8 Abs. 2 einschließlich § 8 Abs. 4 gewährt wird, für dieses Kalenderjahr um den 17 212 € übersteigenden Betrag. § 10 Abs. 2 ist nicht anzuwenden. Bei der Ermittlung des zu versteuernden Einkommens (§ 33 Abs. 1 EStG 1988) des Kindes bleiben außer Betracht:
 - a) das zu versteuernde Einkommen, das vor oder nach Zeiträumen erzielt wird, für die Anspruch auf Familienbeihilfe besteht,
 - b) Entschädigungen aus einem anerkannten Lehrverhältnis,
 - c) Waisenpensionen und Waisenversorgungsgenüsse,
@@ -105,11 +105,9 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (2) Kein Anspruch auf Familienbeihilfe besteht für Kinder, denen Unterhalt von ihrem Ehegatten oder ihrem früheren Ehegatten zu leisten ist.
 (3) Kein Anspruch auf Familienbeihilfe besteht für Kinder, die sich ständig im Ausland aufhalten.
 (4) Kein Anspruch auf Familienbeihilfe besteht für Kinder, für die Anspruch auf eine gleichartige ausländische Beihilfe besteht. Die Gewährung einer Ausgleichszahlung (§ 4 Abs. 2) wird dadurch nicht ausgeschlossen.
-(__________________
-Anm. 1: gemäß BGBl. II Nr. 314/2024 für 2025: 17 212 €)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40263997","since":"2024-01-01","amended_by":"BGBl. I Nr. 97/2024"} -->
+<!-- {"label":"§ 6","id":"NOR40269645","since":"2026-01-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 § 6. (1) Anspruch auf Familienbeihilfe haben auch minderjährige Vollwaisen, wenn
 - a) sie im Inland einen Wohnsitz oder ihren gewöhnlichen Aufenthalt haben,
@@ -134,7 +132,7 @@ Anm. 1: gemäß BGBl. II Nr. 314/2024 für 2025: 17 212 €)
   - bb) Freiwilligen Umweltschutzjahr nach Abschnitt 3 des Freiwilligengesetzes, BGBl. I Nr. 17/2012,
   - cc) Gedenkdienst, Friedens- und Sozialdienst im Ausland nach Abschnitt 4 des Freiwilligengesetzes, BGBl. I Nr. 17/2012,
   - dd) Europäischen Solidaritätskorps nach der Verordnung (EU) 2021/888 des Europäischen Parlaments und des Rates vom 20. Mai 2021 zur Aufstellung des Programms für das Europäische Solidaritätskorps und zur Aufhebung der Verordnungen (EU) 2018/1475 und (EU) Nr. 375/2014.
-(3) Ein zu versteuerndes Einkommen (§ 33 Abs. 1 EStG 1988) einer Vollwaise führt bis zu einem Betrag von 16 455 € (Anm. 1) in einem Kalenderjahr nicht zum Wegfall der Familienbeihilfe. Übersteigt das zu versteuernde Einkommen (§ 33 Abs. 1 EStG 1988) der Vollwaise in einem Kalenderjahr, das nach dem Kalenderjahr liegt, in dem die Vollwaise das 19. Lebensjahr vollendet hat, den Betrag von 16 455 € (Anm. 1), so verringert sich die Familienbeihilfe, die der Vollwaise nach § 8 Abs. 2 einschließlich § 8 Abs. 4 gewährt wird, für dieses Kalenderjahr um den 16 455 € (Anm. 1) übersteigenden Betrag. § 10 Abs. 2 ist nicht anzuwenden. Bei der Ermittlung des zu versteuernden Einkommens (§ 33 Abs. 1 EStG 1988) der Vollwaise bleiben außer Betracht:
+(3) Ein zu versteuerndes Einkommen (§ 33 Abs. 1 EStG 1988) einer Vollwaise führt bis zu einem Betrag von 17 212 € in einem Kalenderjahr nicht zum Wegfall der Familienbeihilfe. Übersteigt das zu versteuernde Einkommen (§ 33 Abs. 1 EStG 1988) der Vollwaise in einem Kalenderjahr, das nach dem Kalenderjahr liegt, in dem die Vollwaise das 19. Lebensjahr vollendet hat, den Betrag von 17 212 €, so verringert sich die Familienbeihilfe, die der Vollwaise nach § 8 Abs. 2 einschließlich § 8 Abs. 4 gewährt wird, für dieses Kalenderjahr um den 17 212 € übersteigenden Betrag. § 10 Abs. 2 ist nicht anzuwenden. Bei der Ermittlung des zu versteuernden Einkommens (§ 33 Abs. 1 EStG 1988) der Vollwaise bleiben außer Betracht:
 - a) das zu versteuernde Einkommen, das vor oder nach Zeiträumen erzielt wird, für die Anspruch auf Familienbeihilfe besteht,
 - b) Entschädigungen aus einem anerkannten Lehrverhältnis,
 - c) Waisenpensionen und Waisenversorgungsgenüsse,
@@ -148,8 +146,6 @@ Anm. 1: gemäß BGBl. II Nr. 314/2024 für 2025: 17 212 €)
 - b) für volljährige Vollwaisen, die eine in § 3 des Studienförderungsgesetzes genannte Einrichtung besuchen, abweichend von lit. a über die Altersgrenze und die Studiendauer, für die nach Abs. 1 Anspruch auf Familienbeihilfe besteht, hinaus um ein weiteres Semester oder um ein weiteres Ausbildungsjahr, bei einem vor Erreichung der Altersgrenze begonnenem Studium infolge der COVID-19-Krise,
 - c) für volljährige Vollwaisen, die eine Berufsausbildung beginnen oder fortsetzen möchten (Abs. 1 lit. c bis f), über die Altersgrenze hinaus um längstens sechs Monate, wenn zum Zeitpunkt der Erreichung der Altersgrenze der Beginn oder die Fortsetzung der Berufsausbildung infolge der COVID-19-Krise nicht möglich ist,
 - d) für volljährige Vollwaisen, die eine in § 3 des Studienförderungsgesetzes genannte Einrichtung besuchen möchten (Abs. 1 lit. c bis f), abweichend von lit. a über die Altersgrenze und die Studiendauer, für die nach Abs. 1 Anspruch auf Familienbeihilfe besteht, hinaus um ein Semester oder um ein Ausbildungsjahr, wenn zum Zeitpunkt der Erreichung der Altersgrenze der Beginn oder die Fortsetzung des Studiums infolge der COVID-19-Krise nicht möglich ist.
-(__________________
-Anm. 1: gemäß BGBl. II Nr. 314/2024 für 2025: 17 212 €)
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12095367","since":"1968-01-01"} -->
@@ -157,78 +153,32 @@ Anm. 1: gemäß BGBl. II Nr. 314/2024 für 2025: 17 212 €)
 § 7. Für ein Kind wird Familienbeihilfe nur einer Person gewährt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40249600","since":"2023-03-01","amended_by":"BGBl. I Nr. 226/2022"} -->
+<!-- {"label":"§ 8","id":"NOR40269646","since":"2026-01-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 § 8. (1) Der einer Person zustehende Betrag an Familienbeihilfe bestimmt sich nach der Anzahl und dem Alter der Kinder, für die ihr Familienbeihilfe gewährt wird.
-(2) Die Familienbeihilfe beträgt monatlich
-(Anm.: Z 1 mit Ablauf des 31.12.2015 außer Kraft getreten)
-(Anm.: Z 2 mit Ablauf des 31.12.2017 außer Kraft getreten)
-- 3. ab 1. Jänner 2018
-  - a) 114 € (Anm. 1) für jedes Kind ab Beginn des Kalendermonats der Geburt,
-  - b) 121,9 € (Anm. 2) für jedes Kind ab Beginn des Kalendermonats, in dem es das 3. Lebensjahr vollendet,
-  - c) 141,5 € (Anm. 3) für jedes Kind ab Beginn des Kalendermonats, in dem es das 10. Lebensjahr vollendet,
-  - d) 165,1 € (Anm. 4) für jedes Kind ab Beginn des Kalendermonats, in dem es das 19. Lebensjahr vollendet.
-(3) Die Familienbeihilfe erhöht sich monatlich für jedes Kind
-(Anm.: Z 1 mit Ablauf des 31.12.2015 außer Kraft getreten)
-(Anm.: Z 2 mit Ablauf des 31.12.2017 außer Kraft getreten)
-- 3. ab 1. Jänner 2018, wenn sie
-  - a) für zwei Kinder gewährt wird, um 7,1 € (Anm. 5),
-  - b) für drei Kinder gewährt wird, um 17,4 € (Anm. 6),
-  - c) für vier Kinder gewährt wird, um 26,5 € (Anm. 7),
-  - d) für fünf Kinder gewährt wird, um 32 € (Anm. 8),
-  - e) für sechs Kinder gewährt wird, um 35,7 € (Anm. 9),
-  - f) für sieben und mehr Kinder gewährt wird, um 52 € (Anm. 10).
-(4) Die Familienbeihilfe erhöht sich monatlich für jedes Kind, das erheblich behindert ist,
-(Anm.: Z 1 mit Ablauf des 31.12.2015 außer Kraft getreten)
-(Anm.: Z 2 mit Ablauf des 31.12.2017 außer Kraft getreten)
-- 3. ab 1. Jänner 2018 um 155,9 € (Anm. 11).
+(2) Die Familienbeihilfe beträgt monatlich ab 1. Jänner 2026
+- a) 138,4 € für jedes Kind ab Beginn des Kalendermonats der Geburt,
+- b) 148 € für jedes Kind ab Beginn des Kalendermonats, in dem es das 3. Lebensjahr vollendet,
+- c) 171,8 € für jedes Kind ab Beginn des Kalendermonats, in dem es das 10. Lebensjahr vollendet,
+- d) 200,4 € für jedes Kind ab Beginn des Kalendermonats, in dem es das 19. Lebensjahr vollendet.
+(3) Die Familienbeihilfe erhöht sich monatlich für jedes Kind ab 1. Jänner 2026, wenn sie
+- a) für zwei Kinder gewährt wird, um 8,6 €,
+- b) für drei Kinder gewährt wird, um 21,1 €,
+- c) für vier Kinder gewährt wird, um 32,1 €,
+- d) für fünf Kinder gewährt wird, um 38,9 €,
+- e) für sechs Kinder gewährt wird, um 43,4 €,
+- f) für sieben und mehr Kinder gewährt wird, um 63,1 €.
+(4) Die Familienbeihilfe erhöht sich monatlich für jedes Kind, das erheblich behindert ist, ab 1. Jänner 2026 um 189,2 €.
 (5) Als erheblich behindert gilt ein Kind, bei dem eine nicht nur vorübergehende Funktionsbeeinträchtigung im körperlichen, geistigen oder psychischen Bereich oder in der Sinneswahrnehmung besteht. Als nicht nur vorübergehend gilt ein Zeitraum von voraussichtlich mehr als sechs Monaten. Der Grad der Behinderung muß mindestens 50 vH betragen, soweit es sich nicht um ein Kind handelt, das voraussichtlich dauernd außerstande ist, sich selbst den Unterhalt zu verschaffen. Für die Einschätzung des Grades der Behinderung sind § 14 Abs. 3 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, in der jeweils geltenden Fassung, und die Verordnung des Bundesministers für Arbeit, Soziales und Konsumentenschutz betreffend nähere Bestimmungen über die Feststellung des Grades der Behinderung (Einschätzungsverordnung) vom 18. August 2010, BGBl. II Nr. 261/2010, in der jeweils geltenden Fassung anzuwenden. Die erhebliche Behinderung ist spätestens alle fünf Jahre neu festzustellen, wenn nach Art und Umfang eine mögliche Änderung zu erwarten ist.
 (6) Der Grad der Behinderung oder die voraussichtlich dauernde Unfähigkeit, sich selbst den Unterhalt zu verschaffen, ist vom Bundesamt für Soziales und Behindertenwesen (Sozialministeriumservice) dem Finanzamt Österreich durch eine Bescheinigung auf Grund eines ärztlichen Sachverständigengutachtens nachzuweisen. Die Kosten für dieses ärztliche Sachverständigengutachten sind aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu ersetzen. Das ärztliche Sachverständigengutachten ist vom Bundesamt für Soziales und Behindertenwesen (Sozialministeriumservice) gegen Ersatz der Kosten aus Mitteln des Ausgleichsfonds für Familienbeihilfen an die antragstellende Person zu übermitteln, eine Übermittlung des gesamten ärztlichen Sachverständigengutachtens an das Finanzamt Österreich hat nicht zu erfolgen. Der Nachweis des Grades der Behinderung in Form der Bescheinigung entfällt, sofern der Grad der Behinderung durch Übermittlung der anspruchsrelevanten Daten durch das Bundesamt für Soziales und Behindertenwesen (Sozialministeriumservice) aufgrund des Verfahrens nach § 40 des Bundesbehindertengesetzes (BBG), BGBl. Nr. 283/1990, zur Ausstellung eines Behindertenpasses, nachgewiesen wird.
 (6a) Für eine Person, bei der eine dauernde Erwerbsunfähigkeit nach § 2 Abs. 1 lit. c festgestellt wurde, besteht kein Anspruch auf die erhöhte Familienbeihilfe, wenn sie in einem Kalenderjahr ein Einkommen bezieht, das die in § 5 Abs. 1 festgelegte Grenze übersteigt. Wenn das Einkommen in einem nachfolgenden Kalenderjahr unter der in § 5 Abs. 1 festgelegten Grenze liegt, lebt der Anspruch auf die erhöhte Familienbeihilfe wieder auf. Wenn die Erwerbsunfähigkeit nach § 2 Abs. 1 lit. c als Dauerzustand festgestellt wurde, ist kein weiteres Sachverständigengutachten erforderlich.
 (7) Die Abs. 4 bis 6 gelten sinngemäß für Vollwaisen, die gemäß § 6 Anspruch auf Familienbeihilfe haben.
-(8) Für jedes Kind, das in einem Kalenderjahr das 6. Lebensjahr bereits vollendet hat oder vollendet und das 16. Lebensjahr noch nicht vollendet hat, erhöht sich die Familienbeihilfe für den August dieses Kalenderjahres um 100 € (Anm. 12).
+(8) Für jedes Kind, das in einem Kalenderjahr das 6. Lebensjahr bereits vollendet hat oder vollendet und das 16. Lebensjahr noch nicht vollendet hat, erhöht sich die Familienbeihilfe für den August dieses Kalenderjahres um 121,4 €.
 (9) Die Familienbeihilfe erhöht sich für den September 2020 um eine Einmalzahlung von 360 € für jedes Kind. Der Aufwand für die Auszahlung dieser Einmalzahlung im September 2020 ist aus Mitteln des COVID-19-Krisenbewältigungsfonds zu tragen.
 (10) Die Familienbeihilfe erhöht sich für den August 2022 um eine Einmalzahlung von 180 Euro für jedes Kind.
-(__________________
-Anm. 1: gemäß BGBl. II Nr. 413/2022 für 2023: 120,6 €
-gemäß BGBl. II Nr. 328/2023 für 2024: 132,3 €
-gemäß BGBl. II Nr. 314/2024 für 2025: 138,4 €
-Anm. 2: für 2023: 129 €
-für 2024: 141,5 €
-für 2025: 148 €
-Anm. 3: für 2023: 149,7 €
-für 2024: 164,2 €
-für 2025: 171,8 €
-Anm. 4: für 2023: 174,7 €
-für 2024: 191,6 €
-für 2025: 200,4 €
-Anm. 5: für 2023: 7,5 €
-für 2024: 8,2 €
-für 2025: 8,6 €
-Anm. 6: für 2023: 18,4 €
-für 2024: 20,2 €
-für 2025: 21,1 €
-Anm. 7: für 2023: 28 €
-für 2024: 30,7 €
-für 2025: 32,1 €
-Anm. 8: für 2023: 33,9 €
-für 2024: 37,2 €
-für 2025: 38,9 €
-Anm. 9: für 2023: 37,8 €
-für 2024: 41,5 €
-für 2025: 43,4 €
-Anm. 10: für 2023: 55 €
-für 2024: 60,3 €
-für 2025: 63,1 €
-Anm. 11: für 2023: 164,9 €
-für 2024: 180,9 €
-für 2025: 189,2 €
-Anm. 12: für 2023: 105,8 €
-für 2024: 116,1 €
-für 2025: 121,4 €)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40272262","since":"2025-11-01","amended_by":"BGBl. I Nr. 64/2025"} -->
+<!-- {"label":"§ 9","id":"NOR40272263","since":"2026-01-01","amended_by":"BGBl. I Nr. 64/2025"} -->
 
 § 9. Zusätzlich zur Familienbeihilfe haben Personen unter folgenden Voraussetzungen (§§ 9a bis 9c) Anspruch auf einen Mehrkindzuschlag. Der Mehrkindzuschlag steht für jedes ständig im Bundesgebiet lebende dritte und weitere Kind zu, für das Familienbeihilfe gewährt wird. Ab 1. Jänner 2011 beträgt der Mehrkindzuschlag 20 € (Anm. 1) monatlich für das dritte und jedes weitere Kind.
 (__________________
@@ -475,11 +425,11 @@ Der vom Bund zu ersetzende Fahrpreis ist nach den weitestgehenden Ermäßigungen
 (6) Kein Anspruch auf Fahrtenbeihilfe besteht für den fallweisen Besuch von betrieblichen Ausbildungsstätten.
 
 ## § 30n
-<!-- {"label":"§ 30n","id":"NOR40036151","since":"2002-09-01","amended_by":"BGBl. I Nr. 158/2002"} -->
+<!-- {"label":"§ 30n","id":"NOR40269652","since":"2026-01-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 § 30n. (1) Die Fahrtenbeihilfe für Lehrlinge beträgt, wenn der Weg zwischen der Wohnung und der betrieblichen Ausbildungsstätte in jeder Richtung wenigstens dreimal pro Woche zurückgelegt wird, bei einer Wegstrecke in einer Richtung
-- a) bis 10 km oder wenn der Weg innerhalb eines Ortsgebietes zurückgelegt wird monatlich 5,1 €,
-- b) über 10 km monatlich 7,3 €.
+- a) bis 10 km monatlich 24 €,
+- b) über 10 km monatlich 36 €.
 (2) Die Fahrtenbeihilfe für Lehrlinge beträgt, wenn der Lehrling für Zwecke seiner Lehre notwendigerweise eine Zweitunterkunft außerhalb seines inländischen Hauptwohnortes am Ort der betrieblichen Ausbildungsstätte oder in der Nähe des Ortes der betrieblichen Ausbildungsstätte bewohnt, bei einer Entfernung zwischen der Wohnung im Hauptwohnort und der Zweitunterkunft
 - a) bis einschließlich 50 km monatlich 19 €,
 - b) über 50 km bis einschließlich 100 km monatlich 32 €,
