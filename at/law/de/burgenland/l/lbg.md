@@ -23,14 +23,14 @@ language_status: "official"
 (3) Die die Mitglieder des Burgenländischen Landtages betreffenden Bestimmungen dieses Gesetzes gelten auch für einen Vertreter eines in Karenzurlaub befindlichen Mitgliedes des Burgenländischen Landtages (Artikel 22 Abs. 5 L-VG, § 17 Abs. 4 bis 6 Geschäftsordnung des Burgenländischen Landtages).
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40028140","since":"2025-01-01","amended_by":"LGBl. Nr. 35/2025"} -->
+<!-- {"label":"§ 2","id":"LBG40029099","since":"2026-01-01","amended_by":"LGBl. Nr. 16/2026"} -->
 
 **2. Abschnitt**
 **Bezüge und Sonderzahlungen**
 **§ 2**
 **Ausgangsbeträge**
 (1) Der Ausgangsbetrag für die Bezüge der Organe ist der monatliche Bezug eines Mitgliedes des Nationalrates und beträgt 9 872,57 Euro.
-(2) Der Ausgangsbetrag für den Benützungsbeitrag gemäß § 8 Abs. 2 sowie die Vergütung für Aufwendungen gemäß § 9 Abs. 1 und 2 beträgt 11 328,40 Euro.
+(2) Der Ausgangsbetrag für den Benützungsbeitrag gemäß § 8 Abs. 2 sowie die Vergütung für Aufwendungen gemäß § 9 Abs. 1 und 2 beträgt 11 634,27 Euro.
 (3) Die Anpassung des Ausgangsbetrages richtet sich nach § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre.
 
 ## § 3
@@ -241,7 +241,7 @@ Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird, sind diese in der nach
 - 5. Unvereinbarkeits- und Transparenz-Gesetz (Unv-Transparenz-G), BGBl. Nr. 330/1983, in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2021.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40028239","since":"2025-07-17","amended_by":"LGBl. Nr. 55/2025"} -->
+<!-- {"label":"§ 18","id":"LBG40029100","since":"2026-01-01","amended_by":"LGBl. Nr. 16/2026"} -->
 
 **§ 18**
 **Inkrafttreten**
@@ -265,6 +265,8 @@ Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird, sind diese in der nach
 (16) Die in § 2 Abs. 3 vorgesehene Anpassung des Ausgangsbetrages gemäß § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre entfällt bis 31. Dezember 2025.
 (17) § 2 Abs. 2 und § 17 in der Fassung des Gesetzes LGBl. Nr. 35/2025 treten mit 1. Jänner 2025 in Kraft.
 (18) § 3 Abs. 1, 3 und 5 in der Fassung des Gesetzes LGBl. Nr. 55/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(19) Die in § 2 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 16/2026 vorgesehene Anpassung des Ausgangsbetrages gemäß § 3 Abs. 1 und 2 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre (BezBegrBVG) entfällt bis 31. Dezember 2026.
+(20) § 2 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 16/2026 tritt mit 1. Jänner 2026 in Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"LBG40015016","since":"2013-11-30","amended_by":"LGBl. Nr. 66/2013"} -->
