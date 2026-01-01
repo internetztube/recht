@@ -71,14 +71,14 @@ die erfolgreiche Ablegung einer anderen als der in § 1 Abs. 1 Z 4 lit. b genann
 (2) Ausländische Zeugnisse sind als Nachweis gemäß Abs. 1 nur zuzulassen, wenn sie schulbehördlich österreichischen Zeugnissen der verlangten Art als gleichwertig anerkannt (nostrifiziert) worden sind. Von der Nostrifikationspflicht ausgenommen sind Zeugnisse im Anwendungsbereich der §§ 3a bis 3e.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"LBG40026996","since":"2024-10-01","amended_by":"LGBl. Nr. 60/2024"} -->
+<!-- {"label":"§ 3a","id":"LBG40028862","since":"2026-01-01","amended_by":"LGBl. Nr. 99/2025"} -->
 
 **§ 3a**
 **Anerkennung von Ausbildungsnachweisen nach dem Recht der Europäischen Union**
-(1) Die Landesregierung hat auf Antrag einer im Abs. 3 genannten Person eine im Ausland erfolgreich absolvierte Ausbildung nach diesem Gesetz anzuerkennen und die Ausübung des Berufes der Elementarpädagogin oder des Elementarpädagogen zu gestatten, wenn diese Ausbildung in einem EU-Mitgliedstaat, in einem anderen Vertragsstaat des EWR-Abkommens oder in der Schweiz, erworben wurde und
+(1) Die Bildungsdirektion für Burgenland hat auf Antrag einer im Abs. 3 genannten Person eine im Ausland erfolgreich absolvierte Ausbildung nach diesem Gesetz anzuerkennen und die Ausübung des Berufes der Elementarpädagogin oder des Elementarpädagogen zu gestatten, wenn diese Ausbildung in einem EU-Mitgliedstaat, in einem anderen Vertragsstaat des EWR-Abkommens oder in der Schweiz, erworben wurde und
 - 1. diese Ausbildung in einem der oben genannten Staaten reglementiert im Sinne des Art. 3 Abs. 1 lit. e der Richtlinie 2005/36/EG ist oder
 - 2. es sich bei der Ausbildung um eine gleichgestellte Ausbildung im Sinne des Art. 12 der Richtlinie 2005/36/EG handelt.
-(2) Die Landesregierung hat auf Antrag einer Person, welche die Voraussetzungen nach Abs. 1 nicht erfüllt, die Ausübung des betreffenden Berufes im Sinne des Abs. 1 anzuerkennen, wenn sie
+(2) Die Bildungsdirektion für Burgenland hat auf Antrag einer Person, welche die Voraussetzungen nach Abs. 1 nicht erfüllt, die Ausübung des betreffenden Berufes im Sinne des Abs. 1 anzuerkennen, wenn sie
 - 1. diese Tätigkeit ein Jahr lang in Vollzeit oder während einer entsprechenden Gesamtdauer in Teilzeit in den vorangegangenen zehn Jahren in einem anderen Staat gemäß Abs. 1, in dem dieser Beruf nicht reglementiert ist, ausgeübt hat und
 - 2. für die Ausübung der Tätigkeit eine Ausbildung erfolgreich absolviert hat, die zumindest dem Niveau nach Art. 11 lit. a der Richtlinie 2005/36/EG entspricht.
 (3) Folgende Personen fallen unter den Anwendungsbereich des Abs. 1 und 2, sofern sie unbeschränkten Zugang zum österreichischen Arbeitsmarkt haben:
@@ -88,23 +88,23 @@ die erfolgreiche Ablegung einer anderen als der in § 1 Abs. 1 Z 4 lit. b genann
 (5) Das in diesem Gesetz festgelegte Berufsausbildungsniveau entspricht dem Art. 11 lit. c der Richtlinie 2005/36/EG.
 
 ## § 3b
-<!-- {"label":"§ 3b","id":"LBG40023614","since":"2021-05-15","amended_by":"LGBl. Nr. 31/2021"} -->
+<!-- {"label":"§ 3b","id":"LBG40028863","since":"2026-01-01","amended_by":"LGBl. Nr. 99/2025"} -->
 
 **§ 3b**
 **Verfahren zur Anerkennung von Ausbildungen**
-(1) Die Landesregierung hat über Anträge auf Anerkennung mit schriftlichem Bescheid zu entscheiden.
+(1) Die Bildungsdirektion für Burgenland hat über Anträge auf Anerkennung mit schriftlichem Bescheid zu entscheiden.
 (2) Die Anerkennung ist unter der aufschiebenden Bedingung auszusprechen, dass die Antragstellerin oder der Antragsteller entweder einen höchstens dreijährigen Anpassungslehrgang oder eine Eignungsprüfung ablegt, wenn
 - 1. sich die bisherige Ausbildung der Antragstellerin oder des Antragstellers hinsichtlich der beruflichen Tätigkeit auf theoretische und praktische Ausbildungsinhalte bezieht, die sich wesentlich von denen unterscheiden, die durch den Ausbildungsnachweis in Österreich abgedeckt werden, oder
 - 2. der jeweilige in § 1 Abs. 1 angeführte Beruf im Burgenland eine oder mehrere reglementierte berufliche Tätigkeiten umfasst, die im Herkunftsstaat der Antragstellerin oder des Antragstellers nicht Bestandteil des entsprechenden reglementierten Berufes sind, und wenn sich die in Österreich geforderte Ausbildung auf theoretische und praktische Ausbildungsinhalte bezieht, die sich wesentlich von denen unterscheiden, die von dem Ausbildungsnachweis der Antragstellerin oder des Antragstellers abgedeckt werden.
 (3) Wesentliche Unterschiede liegen dann vor, wenn Kenntnisse, Fähigkeiten und Kompetenzen eine wesentliche Voraussetzung für die Ausübung des entsprechenden Berufes sind und bei denen die bisherige Ausbildung der Antragstellerin oder des Antragstellers wesentliche Abweichungen hinsichtlich der Dauer und des Inhalts gegenüber der im Burgenland geforderten Ausbildung aufweist.
 (4) Die Wahl zwischen dem Anpassungslehrgang und der Eignungsprüfung steht der Antragstellerin oder dem Antragsteller zu, ausgenommen sie oder er verfügt über eine Berufsqualifikation gemäß Art. 11 lit. b der Richtlinie 2005/36/EG. Sofern die Antragstellerin oder der Antragsteller über eine Berufsqualifikation gemäß Art. 11 lit. a der Richtlinie 2005/36/EG verfügt, kann die Anerkennung sowohl an die Bedingung der erfolgreichen Absolvierung eines Anpassungslehrganges als auch der erfolgreichen Ablegung einer Eignungsprüfung geknüpft werden.
-(5) Anträge auf Anerkennung sind schriftlich einzubringen. Der II. Abschnitt des Burgenländischen EU-Berufsangelegenheiten-Gesetzes - Bgld. EU-BA-G, LGBl. Nr. 4/2016, in der jeweils geltenden Fassung, ist anzuwenden. Der Antrag hat die Ausbildung einschließlich allfälliger Zeiten der Berufsausübung, auf Grund deren die Anerkennung vorgenommen werden soll, zu bezeichnen. Dem Antrag sind weiters die entsprechenden Urkunden, insbesondere zum Nachweis der Staatsangehörigkeit, und Befähigungs- und Ausbildungsnachweise und gegebenenfalls die Bescheinigungen über die Berufsausübung gemäß § 3a Abs. 4 anzuschließen. Sämtliche Unterlagen sind in deutscher Sprache oder in beglaubigter Übersetzung vorzulegen. Insbesondere muss die Antragstellerin oder der Antragsteller bei den Unterlagen einen Nachweis beibringen, dass sie oder er der deutschen Sprache für die Ausübung ihres oder seines Berufes ausreichend mächtig ist. Die Landesregierung hat der Antragstellerin oder dem Antragsteller das Einlangen des Antrags unverzüglich, spätestens binnen einem Monat zu bestätigen. Liegen die erforderlichen Nachweise nicht oder nicht vollständig vor, so ist mittels Mängelbehebungsauftrag nach § 13 Abs. 3 AVG binnen derselben Frist vorzugehen.
+(5) Anträge auf Anerkennung sind schriftlich einzubringen. Der II. Abschnitt des Burgenländischen EU-Berufsangelegenheiten-Gesetzes - Bgld. EU-BA-G, LGBl. Nr. 4/2016, in der jeweils geltenden Fassung, ist anzuwenden. Der Antrag hat die Ausbildung einschließlich allfälliger Zeiten der Berufsausübung, auf Grund deren die Anerkennung vorgenommen werden soll, zu bezeichnen. Dem Antrag sind weiters die entsprechenden Urkunden, insbesondere zum Nachweis der Staatsangehörigkeit, und Befähigungs- und Ausbildungsnachweise und gegebenenfalls die Bescheinigungen über die Berufsausübung gemäß § 3a Abs. 4 anzuschließen. Sämtliche Unterlagen sind in deutscher Sprache oder in beglaubigter Übersetzung vorzulegen. Insbesondere muss die Antragstellerin oder der Antragsteller bei den Unterlagen einen Nachweis beibringen, dass sie oder er der deutschen Sprache für die Ausübung ihres oder seines Berufes ausreichend mächtig ist. Die Bildungsdirektion für Burgenland hat der Antragstellerin oder dem Antragsteller das Einlangen des Antrags unverzüglich, spätestens binnen einem Monat zu bestätigen. Liegen die erforderlichen Nachweise nicht oder nicht vollständig vor, so ist mittels Mängelbehebungsauftrag nach § 13 Abs. 3 AVG binnen derselben Frist vorzugehen.
 (6) Im Ausland absolvierte Berufspraktika sind im Sinne des Art. 55a der Richtlinie 2005/36/EG anzuerkennen.
 (7) Bestehen berechtigte Zweifel, dass die Ausübung des Berufes durch die Betroffene oder den Betroffenen nicht auf Grund eines schwerwiegenden standeswidrigen Verhaltens oder einer Verurteilung wegen strafbarer Handlungen ausgesetzt oder untersagt wurde, kann von der zuständigen Behörde eines Mitgliedstaats eine diesbezügliche Bestätigung dieser Tatsache verlangt werden. Der Informationsaustausch hat dabei über das EU-Binnenmarkt-Informationssystem (IMI) zu erfolgen. Die Bestimmungen des III. Abschnitts des Bgld. EU-BA-G sind anzuwenden.
-(8) Die Landesregierung hat über Anträge ohne unnötigen Aufschub, spätestens jedoch innerhalb von vier Monaten nach Vorliegen der vollständigen Unterlagen, zu entscheiden.
+(8) Die Bildungsdirektion für Burgenland hat über Anträge ohne unnötigen Aufschub, spätestens jedoch innerhalb von vier Monaten nach Vorliegen der vollständigen Unterlagen, zu entscheiden.
 
 ## § 3c
-<!-- {"label":"§ 3c","id":"LBG40018105","since":"2016-07-22","amended_by":"LGBl. Nr. 53/2016"} -->
+<!-- {"label":"§ 3c","id":"LBG40028864","since":"2026-01-01","amended_by":"LGBl. Nr. 99/2025"} -->
 
 **§ 3c**
 **Anpassungslehrgang und Eignungsprüfung**
@@ -117,14 +117,14 @@ die erfolgreiche Ablegung einer anderen als der in § 1 Abs. 1 Z 4 lit. b genann
 - 3. hinsichtlich des Anpassungslehrganges den Ort, den Inhalt und die Bewertung;
 - 4. hinsichtlich der Eignungsprüfung die zuständige Prüfungsstelle sowie - unter Berücksichtigung des Abs. 2 - die Sachgebiete, die Gegenstand der Prüfung sein dürfen.
 (5) Die Absolvierung eines Anpassungslehrganges oder die Absolvierung einer Eignungsprüfung hat innerhalb von vier Jahren nach der Anerkennung der Ausbildung zu erfolgen. Wird diese Frist nicht eingehalten, so gilt die Anerkennung als erloschen. Anlässlich der Anerkennung ist auf diese Rechtsfolge hinzuweisen.
-(6) Die Landesregierung kann durch Verordnung entsprechend der Richtlinie 2005/36/EG die näheren Vorschriften über die Anerkennung von Ausbildungsnachweisen, insbesondere über die wesentlichen Unterschiede sowie den Inhalt und die Durchführung von Anpassungslehrgängen und Eignungsprüfungen, erlassen.
+(6) Die Bildungsdirektion für Burgenland kann durch Verordnung entsprechend der Richtlinie 2005/36/EG die näheren Vorschriften über die Anerkennung von Ausbildungsnachweisen, insbesondere über die wesentlichen Unterschiede sowie den Inhalt und die Durchführung von Anpassungslehrgängen und Eignungsprüfungen, erlassen.
 
 ## § 3d
-<!-- {"label":"§ 3d","id":"LBG40018106","since":"2016-07-22","amended_by":"LGBl. Nr. 53/2016"} -->
+<!-- {"label":"§ 3d","id":"LBG40028865","since":"2026-01-01","amended_by":"LGBl. Nr. 99/2025"} -->
 
 **§ 3d**
 **Anerkennung auf Grund gemeinsamer Ausbildungsrahmen oder Ausbildungsprüfungen**
-Den in § 3a genannten Ausbildungsnachweisen sind Nachweise über Ausbildungen oder Prüfungen gleichzuhalten, die einem oder einer von der Europäischen Kommission nach Art. 49a Abs. 4 oder nach Art. 49b Abs. 4 der Richtlinie 2005/36/EG festgelegten und von der Landesregierung eingeführten gemeinsamen Ausbildungsrahmen oder gemeinsamen Ausbildungsprüfung entsprechen. Die Landesregierung hat einen gemeinsamen Ausbildungsrahmen oder eine gemeinsame Ausbildungsprüfung mit Verordnung einzuführen, wenn die in Art. 49a oder Art. 49b der Richtlinie 2005/36/EG genannten Voraussetzungen erfüllt sind.
+Den in § 3a genannten Ausbildungsnachweisen sind Nachweise über Ausbildungen oder Prüfungen gleichzuhalten, die einem oder einer von der Europäischen Kommission nach Art. 49a Abs. 4 oder nach Art. 49b Abs. 4 der Richtlinie 2005/36/EG festgelegten und von der Bildungsdirektion für Burgenland eingeführten gemeinsamen Ausbildungsrahmen oder gemeinsamen Ausbildungsprüfung entsprechen. Die Bildungsdirektion für Burgenland hat einen gemeinsamen Ausbildungsrahmen oder eine gemeinsame Ausbildungsprüfung mit Verordnung einzuführen, wenn die in Art. 49a oder Art. 49b der Richtlinie 2005/36/EG genannten Voraussetzungen erfüllt sind.
 
 ## § 3e
 <!-- {"label":"§ 3e","id":"LBG40018107","since":"2016-07-22","amended_by":"LGBl. Nr. 53/2016"} -->
@@ -134,7 +134,7 @@ Den in § 3a genannten Ausbildungsnachweisen sind Nachweise über Ausbildungen o
 Eine in einem anderen Bundesland ausgesprochene Anerkennung von Ausbildungsnachweisen im Sinne des § 3a entspricht der Anerkennung nach diesem Gesetz.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40026997","since":"2024-10-01","amended_by":"LGBl. Nr. 60/2024"} -->
+<!-- {"label":"§ 4","id":"LBG40028866","since":"2026-01-01","amended_by":"LGBl. Nr. 99/2025"} -->
 
 **§ 4**
 **Außerkrafttreten und Inkrafttreten**
@@ -145,7 +145,7 @@ Eine in einem anderen Bundesland ausgesprochene Anerkennung von Ausbildungsnachw
 (5) Der Titel, § 1 Abs. 1 und 2 sowie § 3 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 85/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (6) § 1 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 55/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (7) § 5 in der Fassung des Gesetzes LGBl. Nr. 16/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
-(7) § 1 Abs. 1 und § 3a Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 60/2024 treten mit 1. Oktober 2024 in Kraft.
+(8) § 1 Abs. 1 und § 3a Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 60/2024 treten mit 1. Oktober 2024 in Kraft.
 
 ## § 5
 <!-- {"label":"§ 5","id":"LBG40026307","since":"2024-03-28","amended_by":"LGBl. Nr. 16/2024"} -->

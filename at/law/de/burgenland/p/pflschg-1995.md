@@ -616,7 +616,7 @@ Im Sinne dieses Gesetzes ist unter Erhaltung einer Schule die Bereitstellung und
 (3) Zu den Schulliegenschaften im Sinne dieses Gesetzes zählen insbesondere der Schulgrund, die Schulgebäude und die zur Schule gehörenden Nebengebäude, einzelne Schulräume, Lehrwerkstätten, Schulbauplätze, Turn- und Spielplätze, Pausenhöfe, Schulgärten, die im Schulgebäude oder in einem zur Schule gehörenden Nebengebäude untergebrachten Wohnungen für die Schulleitung, für die Lehrerinnen und Lehrer, für den Schulwart sowie die öffentlichen Schülerheime.
 
 ## § 42
-<!-- {"label":"§ 42","id":"LBG40027454","since":"2025-01-01","amended_by":"LGBl. Nr. 98/2024"} -->
+<!-- {"label":"§ 42","id":"LBG40028854","since":"2026-01-01","amended_by":"LGBl. Nr. 99/2025"} -->
 
 **§ 42**
 **Schulerhaltungsbeiträge**
@@ -642,7 +642,7 @@ dies gilt auch für Schüler, deren Hauptwohnsitz in einem anderen Bundesland li
 (8) Bei ganztägigen Schulformen sind - ausgehend von der Zahl der Schülerinnen und Schüler, die am 1. Jänner für die Tagesbetreuung angemeldet waren - die Beiträge für den Schulsachaufwand, der sich im Freizeitbereich der Tagesbetreuung durch die Bereitstellung der erforderlichen Lehrerinnen oder Lehrer, Erzieherinnen oder Erzieher, Freizeitpädagoginnen oder Freizeitpädagogen und anderen auf Grund besonderer Qualifikation zur Erfüllung der Aufgaben im Freizeitteil geeigneten Personen (§ 8 lit. j sublit. cc Schulorganisationsgesetz, BGBl. Nr. 242/1962) sowie die Vorsorge für die Verpflegung abzüglich der hiefür eingehobenen Beiträge ergibt, gesondert zu ermitteln.
 (9) Die Beiträge zum Schulsachaufwand für Sonderschulen sind im Falle des Abs. 4 lit. a jeweils zur Hälfte in sinngemäßer Anwendung des Abs. 6 zu ermitteln.
 (10) Gehört das Land ganz oder teilweise zum Sprengel einer öffentlichen Pflichtschule außerhalb des Landes, an deren gesetzliche Schulerhalterin oder gesetzlichen Schulerhalter es auf Grund von Vereinbarungen vorschussweise für die verpflichteten Gemeinden Schulerhaltungsbeiträge zum Schulsachaufwand leistet, kann es sich die vorschussweise geleisteten Beiträge von diesen Gemeinden ersetzen lassen. Die verpflichteten Gemeinden haben diesfalls innerhalb eines Monats nach Zustellung der Vorschreibung die anteiligen Beiträge zu entrichten. Im Übrigen finden die Bestimmungen dieses Gesetzes auf eine allfällige Beitragsleistung zum Schulsachaufwand für öffentliche Pflichtschulen außerhalb des Landes keine Anwendung.
-(11) Wenn für Gebietskörperschaften, die Schulerhaltungsbeiträge zum Schulsachaufwand geleistet haben, durch eine nachträgliche Änderung in der Errichtung oder Erhaltung öffentlicher Pflichtschulen eine Unbilligkeit entsteht, kann die Landesregierung zum Ausgleich solcher Härten im Einzelfall durch Bescheid in angemessener Weise eine Rückerstattung geleisteter Schulerhaltungsbeiträge verfügen.
+(11) Wenn für Gebietskörperschaften, die Schulerhaltungsbeiträge zum Schulsachaufwand geleistet haben, durch eine nachträgliche Änderung in der Errichtung oder Erhaltung öffentlicher Pflichtschulen eine Unbilligkeit entsteht, kann die Bildungsdirektion für Burgenland zum Ausgleich solcher Härten im Einzelfall durch Bescheid in angemessener Weise eine Rückerstattung geleisteter Schulerhaltungsbeiträge verfügen.
 
 ## § 43
 <!-- {"label":"§ 43","id":"LBG40014525","since":"2014-01-01","amended_by":"LGBl. Nr. 35/2013"} -->

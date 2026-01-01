@@ -184,7 +184,7 @@ Werden zwei Fachrichtungen innerhalb einer Klasse alternativ geführt, so ist di
 (5) Die Hauptferien beginnen an dem Samstag, der frühestens auf den 28. Juni und spätestens auf den 4. Juli fällt; sie enden mit dem Beginn des nächsten Schuljahres.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40009608","since":"1988-09-01","amended_by":"LGBl. Nr. 14/1989"} -->
+<!-- {"label":"§ 15","id":"LBG40028855","since":"2026-01-01","amended_by":"LGBl. Nr. 99/2025"} -->
 
 **§ 15**
 **Schulfreie Tage im Unterrichtsjahr**
@@ -199,7 +199,7 @@ Werden zwei Fachrichtungen innerhalb einer Klasse alternativ geführt, so ist di
 - a) aus Anlässen des schulischen und öffentlichen Lebens, aus wirtschaftlichen oder organisatorischen Gründen, für Elternsprechtage und religiöse Übungen insgesamt bis zu sechs Unterrichtstage;
 - b) bei Unbenützbarkeit des Schulgebäudes, in Katastrophenfällen oder aus sonstigen zwingenden oder aus im öffentlichen Interesse gelegenen Gründen, die unumgänglich notwendigen Zeiten.
 (3) Werden gemäß Abs. 2 lit. b insgesamt mehr als sechs Unterrichtstage schulfrei erklärt, kann die Schulbehörde anordnen, daß die darüber hinaus entfallenen Unterrichtstage durch Verlängerung des Unterrichtsjahres bei Verkürzung der unterrichtsfreien Zeit oder der Hauptferien eingebracht werden; die Hauptferien dürfen jedoch um nicht mehr als zwei Wochen verkürzt werden.
-(4) Im Lehrplan kann vorgesehen werden, daß die Praxis auch in der schulfreien Zeit und in den Hauptferien zu leisten ist. Weiters kann vorgesehen werden, daß die Praxis auch außerhalb des elterlichen Betriebes als Fremdpraxis zu leisten ist, wenn hiefür geeignete Betriebe in ausreichender Zahl vorhanden sind. Die Landesregierung hat mit Verordnung festzulegen, unter welchen persönlichen und ausstattungsmäßigen Voraussetzungen ein Betrieb als geeignet anzusehen ist.
+(4) Im Lehrplan kann vorgesehen werden, daß die Praxis auch in der schulfreien Zeit und in den Hauptferien zu leisten ist. Weiters kann vorgesehen werden, daß die Praxis auch außerhalb des elterlichen Betriebes als Fremdpraxis zu leisten ist, wenn hiefür geeignete Betriebe in ausreichender Zahl vorhanden sind. Die Bildungsdirektion für Burgenland hat mit Verordnung festzulegen, unter welchen persönlichen und ausstattungsmäßigen Voraussetzungen ein Betrieb als geeignet anzusehen ist.
 
 ## § 16
 <!-- {"label":"§ 16","id":"LBG40024540","since":"2023-01-01","amended_by":"LGBl. Nr. 13/2022"} -->
@@ -274,7 +274,7 @@ Waldwirtschaft, Landwirtschaft;
 (2) Das Unterrichtsausmaß in den Pflichtgegenständen ist mit mindestens 600 und höchstens 1000 Unterrichtsstunden festzusetzen. Die Gesamtunterrichtsstunden sind auf die Schulstufen unter Bedachtnahme auf die Möglichkeit des Übertrittes nach der ersten Schulstufe in eine berufsschulersetzende Fachschule zu verteilen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG40019944","since":"2018-07-17","amended_by":"LGBl. Nr. 37/2018"} -->
+<!-- {"label":"§ 19","id":"LBG40028856","since":"2026-01-01","amended_by":"LGBl. Nr. 99/2025"} -->
 
 **3. Abschnitt**
 **Fachschulen**
@@ -297,7 +297,7 @@ Waldwirtschaft, Landwirtschaft;
   - ll) Landwirtschaft mit Schwerpunkt Green Care,
   - mm) Landwirtschaft mit Schwerpunkt Wein-, Obst-, Pflanzen- und Gemüsebau;
 - c) Forstwirtschaft.
-(2) Die Fachschule kann auch als fachbereichsübergreifende Fachschule geführt werden. Darüber hinaus können mit Verordnung der Landesregierung Fachschulen eingerichtet werden, die den regionalen Entwicklungsmöglichkeiten in der Land- und Forstwirtschaft Rechnung tragen.
+(2) Die Fachschule kann auch als fachbereichsübergreifende Fachschule geführt werden. Darüber hinaus können mit Verordnung der Bildungsdirektion für Burgenland Fachschulen eingerichtet werden, die den regionalen Entwicklungsmöglichkeiten in der Land- und Forstwirtschaft Rechnung tragen.
 (3) Mit Zustimmung der Schulbehörde können die in Abs. 1 angeführten Fachrichtungen in den einzelnen Klassen nebeneinander (alternativ) geführt werden, wenn dies aufgrund der Struktur der landwirtschaftlichen Betriebe im Einzugsbereich einer Schule erforderlich ist und wenn die Schülerzahl für eine gesonderte Führung von Klassen je Fachrichtung nicht ausreicht.
 (4) Die Fachschule ist in den einzelnen Schulstufen vollschulartig in der Organisationsform einer
 - a) ganzjährigen Schule oder
@@ -1097,13 +1097,13 @@ In der Verordnung ist auch auszusprechen, ob ein angegliedertes Schülerheim sti
 (2) Bei Stillegung einer Schule sind die Gebäude, Anlagen und Liegenschaften einschließlich der Ausstattung soweit instandzuhalten, daß der Schulbetrieb mit Ende des Stillegungszeitraumes wieder aufgenommen werden kann.
 
 ## § 78
-<!-- {"label":"§ 78","id":"LBG12002886","since":"1985-07-30"} -->
+<!-- {"label":"§ 78","id":"LBG40028857","since":"2026-01-01","amended_by":"LGBl. Nr. 99/2025"} -->
 
 **2. Abschnitt**
 **Schulbehörde**
 **§ 78**
 **Behördenzuständigkeit**
-(1) Schulbehörde im Sinne dieses Gesetzes ist die Landesregierung.
+(1) Schulbehörde im Sinne dieses Gesetzes ist die Bildungsdirektion für Burgenland.
 (2) Der Schulbehörde obliegt, soweit nicht ausdrücklich anderes bestimmt ist, die Vollziehung der Bestimmungen dieses Gesetzes. Sie übt auch die in den verfahrensgesetzlichen Bestimmungen vorgesehenen oberbehördlichen Befugnisse aus.
 (3) Der Schulbehörde kommt ferner die Schulaufsicht auf dem Gebiete des land- und forstwirtschaftlichen Berufs- und Fachschulwesens und des land- und forstwirtschaftlichen Erziehungswesens in den Angelegenheiten der Schülerheime im Sinne des § 1 zu.
 
@@ -1121,13 +1121,13 @@ Außerdem obliegt dem Schulaufsichtsorgan die fachliche Beratung der Lehrerinnen
 (3) Die dem Schulaufsichtsorgan im Einzelnen obliegenden Pflichten sind durch Dienstanweisung der Schulbehörde festzulegen.
 
 ## § 80
-<!-- {"label":"§ 80","id":"LBG12002888","since":"1985-07-30"} -->
+<!-- {"label":"§ 80","id":"LBG40028858","since":"2026-01-01","amended_by":"LGBl. Nr. 99/2025"} -->
 
 **3. Abschnitt**
 **Landwirtschaftlicher Schulbeirat**
 **§ 80**
 **Einrichtung und Aufgabe**
-(1) Beim Amte der Landesregierung ist zur Beratung der Schulbehörde ein Landwirtschaftlicher Schulbeirat einzurichten.
+(1) Bei der Bildungsdirektion für Burgenland ist zur Beratung der Schulbehörde ein Landwirtschaftlicher Schulbeirat einzurichten.
 (2) Der Landwirtschaftliche Schulbeirat ist von der Schulbehörde
 - a) in den Angelegenheiten der Errichtung, Erhaltung und Auflassung von öffentlichen Berufs- und Fachschulen und Schülerheimen,
 - b) in Fragen der Schulorganisation im Hinblick auf die Einführung neuer Schulformen und die Einrichtung von Schulversuchen,
@@ -1379,11 +1379,11 @@ Im Zeitpunkt des Inkrafttretens dieses Gesetzes bestehende Privatschulen und Sch
 (3) Je Organisationsform und Schulstufe der Berufs- und Fachschulen dürfen im Landesgebiet gleichzeitig nur an zwei Klassen Schulversuche durchgeführt werden.
 
 ## § 102
-<!-- {"label":"§ 102","id":"LBG12002907","since":"1985-07-30"} -->
+<!-- {"label":"§ 102","id":"LBG40028859","since":"2026-01-01","amended_by":"LGBl. Nr. 99/2025"} -->
 
 **§ 102**
 **Kundmachung von Verordnungen**
-Verordnungen gemäß §§ 15 Abs. 2, 16 Abs. 2 und 3, 22 Abs. 1, 35 Abs. 2 sowie 101 Abs. 1, die sich nur auf einzelne Schulen beziehen, sind neben der nach Art. 35 L-VG vorgesehenen Verlautbarung durch Anschlag in der betreffenden Schule kundzumachen. Die Schüler und Erziehungsberechtigten sind in geeigneter Weise auf diese Kundmachung hinzuweisen.
+Wenn auf Grund dieses Gesetzes zu erlassende Verordnungen sich nur auf einzelne Schulen beziehen, so sind sie abweichend von den sonst geltenden Bestimmungen über die Kundmachung solcher Verordnungen durch Anschlag in der betreffenden Schule kundzumachen. Sie treten, soweit darin nicht ein späterer Zeitpunkt bestimmt ist, mit Ablauf des Tages des Anschlages in der Schule in Kraft.
 
 ## § 103
 <!-- {"label":"§ 103","id":"LBG12002908","since":"1985-07-30"} -->

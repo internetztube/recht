@@ -132,22 +132,10 @@ Eine Förderung auf Grund dieses Gesetzes kann erfolgen durch
 (Anm.: entfallen mit LGBl. Nr. 92/2023)
 
 ## § 8d
-<!-- {"label":"§ 8d","id":"LBG40019858","since":"2018-04-13","amended_by":"LGBl. Nr. 21/2018"} -->
+<!-- {"label":"§ 8d","id":"LBG40028860","since":"2026-01-01","amended_by":"LGBl. Nr. 99/2025"} -->
 
 **§ 8d**
-**Kinderbetreuungsförderung**
-(1) Für Kinder, die
-- 1. eine österreichische Kinderbildungs- und -betreuungseinrichtung im Sinne des Burgenländischen Kinderbildungs- und -betreuungsgesetzes 2009, LGBl. Nr. 4, in der jeweils geltenden Fassung, besuchen und
-- 2. das Pflichtschulalter noch nicht erreicht haben, wird der oder dem Erziehungsberechtigten unabhängig vom Familieneinkommen auf Antrag eine Kinderbetreuungsförderung gewährt.
-(2) Die Kinderbetreuungsförderung beläuft sich auf die Höhe jenes Tarifs, der jeweils zu Beginn des Arbeitsjahres im Sinne des § 16 Abs. 1 des Burgenländischen Kinderbildungs- und -betreuungsgesetzes 2009, LGBl. Nr. 4, vom Rechtsträger der Kinderbetreuungseinrichtung für den Besuch der Kinderbetreuungseinrichtung festgesetzt ist (Elternbeitrag), höchstens jedoch auf den sich aus der folgenden Staffelung ergebenden Betrag:
-| Besuchsdauer in Wochenstunden | Förderungsbetrag pro Monat |
-| bis 30 | 30 Euro |
-| 30 bis 40 | 40 Euro |
-| über 40 | 45 Euro |
-(3) Im Fall des Besuchs einer Kinderkrippengruppe im Sinne des § 2 Abs. 1 Z 2 des Burgenländischen Kinderbildungs- und - betreuungsgesetzes 2009, LGBl. Nr. 4, erhöhen sich die sich aus Abs. 2 ergebenden Höchstbeträge pro Monat für Kinder bis zum vollendeten 36. Lebensmonat auf den jeweils doppelten Betrag.
-(4) Die Förderungsbeträge gemäß Abs. 2 können für jeden Monat, für den das Kind in einer Kinderbetreuungseinrichtung im Sinne des Abs. 1 angemeldet ist und für den ein Elternbeitrag geleistet wird, jedoch maximal für 11 Monate pro Arbeitsjahr im Sinne des Abs. 2 gewährt werden.
-(5) Die Kinderbetreuungsförderung kann im jeweils laufenden Arbeitsjahr sowie bis spätestens 31. Oktober des nachfolgenden Arbeitsjahres beantragt werden. Abweichend von § 5 Abs. 3 ist in begründeten Fällen eine Anweisung der Förderung an eine Stelle der öffentlichen Kinder- und Jugendhilfe oder Sozialhilfe möglich.
-(6) Die Kinderbetreuungsförderung wird in zwei Teilbeträgen pro Arbeitsjahr im Sinne des Abs. 2 - jeweils für die Zeiträume September bis Jänner sowie Februar bis August - ausbezahlt.
+(Anm.: entfallen mit LGBl. Nr. 99/2025)
 
 ## § 9
 <!-- {"label":"§ 9","id":"LBG40026069","since":"2023-12-20","amended_by":"LGBl. Nr. 92/2023"} -->
@@ -280,7 +268,7 @@ zu beraten.
 (4) Der Antragsteller hat mit seiner Unterschrift auf der Einwilligungserklärung, welche dem Antragsformular als Beilage angeschlossen ist, zu bestätigen, dass er von den Personen, deren personenbezogene Daten er im Zuge der Antragstellung bekannt geben hat, die datenschutzrechtlichen Einwilligungserklärungen eingeholt hat. Der Antragsteller muss die Einwilligungserklärung dem Antrag nicht beifügen, er muss sie der Behörde aber auf Verlangen vorweisen können.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG40026072","since":"2023-12-20","amended_by":"LGBl. Nr. 92/2023"} -->
+<!-- {"label":"§ 20","id":"LBG40028861","since":"2026-01-01","amended_by":"LGBl. Nr. 99/2025"} -->
 
 **§ 20**
 **Inkrafttreten, Außerkraftreten**
@@ -295,6 +283,7 @@ zu beraten.
 (9) § 19a in der Fassung des Gesetzes LGBl. Nr. 25/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 (10) § 19a in der Fassung des Gesetzes LGBl. Nr. 83/2020 tritt mit 1. Jänner 2021 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
 (11) §§ 1, 2, 5, 5a, 5b, 14 Abs. 1, §§ 17a, 19a und 21 in der Fassung des Gesetzes LGBl. Nr. 92/2023 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfallen die §§ 3 und 6 bis 12 sowie die Anlage zu § 8. Der Entfall der §§ 3 und 6 bis 12 in der Fassung des Gesetzes LGBl. Nr. 83/2020 berührt nicht die Wirkung der Bewilligungen von Förderungen die vor dem Entfall bewilligt wurden.
+(12) § 8d in der Fassung des Gesetzes LGBl. Nr. 99/2025 tritt mit 1. Jänner 2026 außer Kraft.
 
 ## § 21
 <!-- {"label":"§ 21","id":"LBG40026073","since":"2023-12-20","amended_by":"LGBl. Nr. 92/2023"} -->
