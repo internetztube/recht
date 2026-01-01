@@ -34,9 +34,9 @@ im Zeitpunkt der Zuwendung einen Wohnsitz, den gewöhnlichen Aufenthalt, den Sit
 - 5. Zuwendungen von Grundstücken im Sinne des § 2 des Grunderwerbsteuergesetzes 1987.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40217982","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 2","id":"NOR40269910","since":"2026-01-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
-§ 2. (1) Die Steuer beträgt 2,5 vH der Zuwendungen. Davon abweichend beträgt die Steuer 25 vH bei Zuwendungen, wenn
+§ 2. (1) Die Steuer beträgt 3,5 vH der Zuwendungen. Davon abweichend beträgt die Steuer 25 vH bei Zuwendungen, wenn
 - a) die Stiftung oder vergleichbare Vermögensmasse nicht mit einer Privatstiftung nach dem Privatstiftungsgesetz oder mit einer unter § 5 Z 6 des Körperschaftsteuergesetzes 1988 fallenden Stiftung vergleichbar ist oder
 - b) sämtliche Dokumente in der jeweils geltenden Fassung, die die innere Organisation der Stiftung oder vergleichbaren Vermögensmasse, die Vermögensverwaltung oder die Vermögensverwendung betreffen (wie insbesondere Stiftungsurkunde, Stiftungszusatzurkunden und damit vergleichbare Unterlagen), nicht spätestens im Zeitpunkt der Fälligkeit der Stiftungseingangssteuer dem Finanzamt für Großbetriebe offen gelegt worden sind oder
 - c) die Stiftung oder vergleichbare Vermögensmasse nicht einer dem § 5 des Privatstiftungsgesetzes entsprechenden gesetzlichen Verpflichtung unterliegt, die Begünstigten mitzuteilen oder
