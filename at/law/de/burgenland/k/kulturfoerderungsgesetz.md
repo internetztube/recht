@@ -37,9 +37,9 @@ Im Sinne des § 1 sind insbesondere zu fördern:
 - 6. Denkmal- und Ortsbildpflege
 - 7. Erwachsenenbildung
 - 8. Festspiele
-- 9. Film- und Fotowesen
-- 10. Gedenkfeiern und Feste
-- 11. Volkskultur und kulturelles Erbe (Heimat- und Brauchtumspflege)
+- 9. Film und Fotografie
+- 10. Gedenk- und Erinnerungskultur
+- 11. Volksgruppen, Volkskultur und kulturelles Erbe (Heimat- und Brauchtumspflege)
 - 12. Kulturaustausch
 - 13. Literatur
 - 14. Medien
@@ -64,7 +64,7 @@ Im Sinne des § 1 sind insbesondere zu fördern:
 - 6. Durchführung von kulturellen Veranstaltungen
 - 7. Beratung und Hilfeleistung bei kulturellen Vorhaben
 - 8. Herausgabe von kulturellen und wissenschaftlichen Schriften
-- 9. Herstellung von Filmen, Diapositiven, Fotoreproduktionen und Tonträgern
+- 9. Herstellung von Film-, Ton- und Bildmedien
 - 10. Grundlagenforschung auf dem Gebiet der Kultur und Wissenschaft sowie deren Vermittlung
 - 11. Errichtung und Bereitstellung öffentlicher Gebäude und Einrichtungen (zB Kultur- und Bildungszentren)
 erfolgen.
@@ -93,24 +93,37 @@ erfolgen.
   - c) Regelungen über Evaluierung, aliquote Kürzung oder Verpflichtung zur Rückzahlung der Förderung
 zu regeln.
 (5) Vor der Gewährung einer Förderung ist zu überprüfen, ob der Förderungswerber über die zur Durchführung des zu fördernden Vorhabens notwendigen fachlichen und künstlerischen Voraussetzungen verfügt und ob der Nachweis der widmungsgemäßen Verwendung für eine eventuell erfolgte Förderung bereits erbracht worden ist.
-(6) Die Landesregierung kann sich bei der Beurteilung eines Förderungsansuchens des Sachverständigenwissens einer diesbezüglich qualifizierten Einzelperson innerhalb oder außerhalb des Amtes der Landesregierung, des Kulturbeirates, eines Gutachtergremiums oder eines Dachverbandes eines Teilbereiches der Kultur bedienen. Das Gutachten ist in einer angemessenen Frist zu erbringen.
-(7) Die Landesregierung und ihre Kontrollinstanzen sowie von ihr hierzu beauftragte Organe, haben das Recht, in sämtliche das geförderte Vorhaben betreffende Unterlagen Einsicht zu nehmen. Zudem obliegt dem Landes-Rechnungshof die Prüfung der widmungsgemäßen Verwendung und Wirksamkeit der vom Land gewährten finanziellen Förderungen.
+(6) Die Landesregierung kann sich bei der Beurteilung eines Förderungsansuchens des Sachverständigenwissens einer diesbezüglich qualifizierten Einzelperson innerhalb oder außerhalb des Amtes der Landesregierung, des Kulturbeirates, eines Gutachtergremiums oder eines Dachverbandes eines Teilbereiches der Kultur bedienen. Das Gutachten ist in einer angemessenen Frist zu erbringen. Im Rahmen der ihr gemäß § 4a Abs. 2 dieses Gesetzes betrauten Aufgaben ist auch die Kulturförderung Burgenland GmbH befugt, zur fachlichen Beurteilung von Förderansuchen qualifizierte Expertisen einzuholen.
+(7) Die Landesregierung und ihre Kontrollinstanzen sowie von ihr hierzu beauftragte Organe, haben das Recht, in sämtliche das geförderte Vorhaben betreffende Unterlagen Einsicht zu nehmen. Zudem obliegt dem Landes-Rechnungshof die Prüfung der widmungsgemäßen Verwendung und Wirksamkeit der vom Land gewährten finanziellen Förderungen. Im Rahmen der ihr gemäß § 4a Abs. 2 dieses Gesetzes betrauten Aufgaben ist auch die Kulturförderung Burgenland GmbH befugt, Einsicht in sämtliche das jeweilige Fördervorhaben betreffende Unterlagen zu nehmen.
 (8) Durch die Förderung der kulturellen Betätigung nach diesem Gesetz wird die Förderung der Kultur durch andere öffentliche Förderungsträger sowie die private Förderungstätigkeit nicht berührt. Eine Abstimmung der Förderungsmaßnahmen mit solchen anderer Förderungsträger ist aber anzustreben.
 (9) Auf die Gewährung einer Förderung sowie auf eine bestimmte Art und Höhe der Förderung besteht kein Rechtsanspruch.
+
+## § 4a
+<!-- {"label":"§ 4a","id":"LBG40028961","since":"2026-01-01","amended_by":"LGBl. Nr. 109/2025"} -->
+
+**§ 4a**
+**Förderungsstelle**
+(1) Die Landesregierung hat sich zur Durchführung von Förderungen in den Bereichen Betrieb kultureller Einrichtungen, Kulturelles Ausstellungswesen, Bildende Kunst, Darstellende Kunst, Denkmal- und Ortsbildpflege, Festspiele, Film und Fotografie, Gedenk- und Erinnerungskultur, Volksgruppen, Volkskultur und kulturelles Erbe (Heimat- und Brauchtumspflege), Kulturaustausch, Literatur, Medien, Museumswesen, Musik, schöpferische Freizeitgestaltung und Kulturanimation, Volkskunst und Wissenschaft der Kulturförderung Burgenland GmbH, welche sich mittelbar zu 100% im Eigentum des Landes befindet, zu bedienen. Der Gesellschaftsvertrag der Kulturförderung Burgenland GmbH hat im Unternehmensgegenstand die Durchführung der Förderung iSd § 3 in den oben genannten Bereichen zu enthalten.
+(2) Die Kulturförderung Burgenland GmbH ist in Erfüllung ihrer gesellschaftsvertraglichen Aufgaben mit der organisatorischen und administrativen Abwicklung der Förderungen in den in Abs. 1 genannten Bereichen zu betrauen. Dies umfasst insbesondere die Entgegennahme, formale und inhaltliche Prüfung sowie Abwicklung und Kontrolle von Förderansuchen. Die Förderansuchen und alle zur Entscheidungsfindung notwendigen Unterlagen sind bei der Kulturförderung Burgenland GmbH einzubringen.
+(3) Die Kulturförderung Burgenland GmbH kann zur fachlichen Beurteilung von Förderansuchen in den von ihr betrauten Bereichen Empfehlungen der Kulturbeiräte einholen. Die näheren Bestimmungen über die Voraussetzungen für die Gewährung von Förderungen und die vom Förderungswerber vorzulegenden Unterlagen sind von der Kulturförderung Burgenland GmbH in Richtlinien festzulegen. Diese Richtlinien bedürfen der Genehmigung der Landesregierung und sind im Landesamtsblatt für das Burgenland zu verlautbaren. Die erstmalige Erlassung dieser Richtlinien kann durch die Landesregierung erfolgen.
+(4) Die Entscheidung über die Gewährung von Förderungen in den von der Kulturförderung Burgenland GmbH betreuten Förderbereichen obliegt der Landesregierung. Die Kulturförderung Burgenland GmbH ist mit der Durchführung der bewilligten Förderungen beauftragt und Leistende Stelle im Sinne des § 6 Burgenländisches Förderungstransparenzgesetz - Bgld. FTG, LGBl. Nr. 57/2025. Das Land hat für die Kulturförderung Burgenland GmbH die Verpflichtung zur Einhaltung der Bestimmungen des Bgld. FTG durch geeignete Maßnahmen sicherzustellen.
+(5) Förderbereiche, die in Abs. 1 nicht ausdrücklich genannt sind, unterliegen nicht der Zuständigkeit der Kulturförderung Burgenland GmbH.
+(6) Über die gemäß den Bestimmungen dieses Gesetzes durchgeführten Maßnahmen hat die Kulturförderung Burgenland GmbH der Landesregierung jährlich zu berichten.
 
 ## § 5
 <!-- {"label":"§ 5","id":"LBG40028958","since":"2026-01-01","amended_by":"LGBl. Nr. 109/2025"} -->
 
 **§ 5**
 **Kulturbeiräte**
-(1) Zur fachlichen Beratung der Landesregierung in kulturellen Angelegenheiten sowie den Angelegenheiten der Förderung der kulturellen Tätigkeit wird beim Amt der Landesregierung je ein Kulturbeirat für folgende Bereiche eingerichtet:
-- 1. bildende Kunst
+(1) Zur fachlichen Beratung der Landesregierung sowie der Kulturförderung Burgenland GmbH in kulturellen Angelegenheiten sowie den Angelegenheiten der Förderung der kulturellen Tätigkeit wird beim Amt der Landesregierung je ein Kulturbeirat für folgende Bereiche eingerichtet:
+- 1. Bildende Kunst
 - 2. Musik
 - 3. Literatur und darstellende Kunst
-- 4. Erwachsenenbildung
-- 5. Volkskultur und kulturelles Erbe (Heimat- und Brauchtumspflege)
+- 4. Museumswesen, Archivwesen und Wissenschaft
+- 5. Volksgruppen, Volkskultur und kulturelles Erbe (Heimat- und Brauchtumspflege)
 - 6. Baukultur und Ortsbildpflege
-(2) Den Kulturbeiräten gehören mindestens fünf und maximal acht in den im Abs. 1 Z 1 bis 6 genannten Bereichen tätige oder sonst fachlich befähigte Mitglieder an. Diese Mitglieder sind von der Landesregierung über Vorschlag des für die kulturellen Angelegenheiten zuständigen Mitgliedes der Landesregierung zu bestellen.
+- 7. Kulturinitiativen und spartenübergreifende Kultur
+(2) Den Kulturbeiräten gehören mindestens fünf und maximal acht in den im Abs. 1 Z 1 bis 7 genannten Bereichen tätige oder sonst fachlich befähigte Mitglieder an. Diese Mitglieder sind von der Landesregierung über Vorschlag des für die kulturellen Angelegenheiten zuständigen Mitgliedes der Landesregierung zu bestellen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"LBG40028959","since":"2026-01-01","amended_by":"LGBl. Nr. 109/2025"} -->
@@ -123,16 +136,16 @@ zu regeln.
 - 2. Verzicht
 - 3. Widerruf der Bestellung
 Der Verzicht ist dem Vorsitzenden schriftlich zu erklären. Er wird mit dem Einlangen der Erklärung beim Vorsitzenden wirksam. Scheidet ein Mitglied aus, ist für den Rest der Amtsdauer ein neues Mitglied zu bestellen.
-(3) Die Mitgliedschaft zu den Kulturbeiräten ist ein Ehrenamt. Die Mitglieder haben gegenüber dem Land Anspruch auf Reisekostenvergütung und Reisezulage nach den für Landesbeamte der Dienstklasse VI geltenden Vorschriften.
+(3) Die Mitgliedschaft zu den Kulturbeiräten ist ein Ehrenamt. Die Mitglieder haben gegenüber dem Land Anspruch auf eine Aufwandsentschädigung sowie auf Ersatz der Reisekosten nach dem amtlichen Kilometergeld.
 (4) Die erstmalige Einberufung der Kulturbeiräte erfolgt durch das für kulturelle Angelegenheiten zuständige Mitglied der Landesregierung. Bei dieser Sitzung haben die Mitglieder aus ihrer Mitte einen Vorsitzenden und seinen Stellvertreter zu wählen. Anlässlich der ersten Sitzung haben sich die Kulturbeiräte eine Geschäftsordnung zu geben, die insbesondere nähere Bestimmungen über die Einberufung zu den Sitzungen und deren Durchführung sowie über die Aufnahme von Niederschriften über den Gang und das Ergebnis der Beratungen zu enthalten hat.
-(5) Die Einberufung der Kulturbeiräte obliegt dem Vorsitzenden. Sie sind nach Bedarf, mindestens jedoch einmal jährlich, einzuberufen.
+(5) Die Einberufung der Kulturbeiräte obliegt der Geschäftsstelle. Sie sind nach Bedarf, mindestens jedoch einmal jährlich, einzuberufen.
 (6) Ein Kulturbeirat ist binnen zwei Wochen einzuberufen, wenn es mindestens die Hälfte seiner Mitglieder unter Angabe der Gründe verlangt.
 (7) Die Kulturbeiräte sind beschlussfähig, wenn alle Mitglieder ordnungsgemäß eingeladen wurden und der Vorsitzende oder sein Stellvertreter sowie mindestens die Hälfte der weiteren Mitglieder anwesend sind.
-(8) Das nach der Geschäftsordnung der Landesregierung für kulturelle Angelegenheiten zuständige Mitglied der Landesregierung sowie der nach der Geschäftseinteilung des Amtes der Landesregierung für den jeweiligen Bereich (§ 5 Abs. 1) zuständige Abteilungsvorstand oder ein von diesem bevollmächtigter Bediensteter sind berechtigt, an den Sitzungen der Kulturbeiräte teilzunehmen.
-(9) Das nach der Geschäftsordnung der Landesregierung zuständige Mitglied der Landesregierung sowie die nach der Geschäftseinteilung des Amtes der Landesregierung zuständigen Abteilungsvorstände sind in den Kulturbeiräten nicht stimmberechtigt.
-(10) Die Kulturbeiräte fassen ihre Beschlüsse mit einfacher Mehrheit der Stimmen der anwesenden Mitglieder. Stimmenthaltung gilt als Ablehnung.
+(8) Das nach der Geschäftsordnung der Landesregierung zuständige Mitglied der Landesregierung ist berechtigt, an den Sitzungen der Kulturbeiräte teilzunehmen. In den Förderbereichen, die gemäß § 4a Abs. 1 der Kulturförderung Burgenland GmbH zur Abwicklung übertragen wurden, sind die von der Geschäftsführung der Kulturförderung Burgenland GmbH zur Ausübung der in § 4a genannten Aufgaben bestimmten Mitarbeiter berechtigt, an den Sitzungen teilzunehmen. Bei allen anderen Bereichen ist der nach der Geschäftseinteilung des Amtes der Landesregierung für den jeweiligen Bereich (§ 5 Abs. 1) zuständige Abteilungsvorstand oder ein von diesem bevollmächtigter Bediensteter berechtigt, an den Sitzungen der Kulturbeiräte teilzunehmen.
+(9) Die in § 6 Abs. 8 angeführten Sitzungsteilnehmer sind in den Kulturbeiräten nicht stimmberechtigt.
+(10) Die Kulturbeiräte fassen ihre Beschlüsse mit einfacher Mehrheit der Stimmen der anwesenden Mitglieder.
 (11) Die Kulturbeiräte geben sich ihre Geschäftsordnung mit Beschluss bei Anwesenheit von mindestens drei Viertel der Mitglieder.
-(12) Die Geschäftsstelle der Kulturbeiräte ist die nach der Geschäftseinteilung des Amtes der Landesregierung für die Förderung der Kultur zuständige Abteilung.
+(12) Die Geschäftsstelle der Kulturbeiräte ist die Kulturförderung Burgenland GmbH für die in den § 4a Abs. 1 angeführten Bereiche. Für alle anderen in § 2 angeführten Bereiche, die nicht durch § 4a ausgenommen sind, übt die nach der Geschäftseinteilung des Amtes der Landesregierung zuständige Abteilung die Geschäftsstellentätigkeit aus.
 
 ## § 7
 <!-- {"label":"§ 7","id":"LBG40018402","since":"2017-01-01","amended_by":"LGBl. Nr. 81/2016"} -->
@@ -150,6 +163,7 @@ Die Landesregierung hat jährlich einen Kulturbericht mit einer Darlegung der au
 (2) § 6 Abs. 10a in der Fassung des Gesetzes LGBl. Nr. 25/2020 tritt mit 16. März 2020 in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 (3) § 6 Abs. 10a in der Fassung des Gesetzes LGBl. Nr. 83/2020 tritt mit 1. Jänner 2021 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
 (4) § 6 Abs. 10a in der Fassung des Gesetzes LGBl. Nr. 13/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft.
+(5) §§ 2, 3 Abs. 1, § 4 Abs. 6 und 7, §§ 4a, 5 Abs. 1 und 2, § 6 Abs. 3, 5, 8, 9, 10 und 12 sowie § 9 in der Fassung des Gesetzes LGBl. Nr. 109/2025 treten mit 1. Jänner 2026 in Kraft.
 
 ## § 9
 <!-- {"label":"§ 9","id":"LBG40028962","since":"2026-01-01","amended_by":"LGBl. Nr. 106/2025"} -->
