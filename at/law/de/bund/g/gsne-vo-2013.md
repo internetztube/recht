@@ -64,27 +64,27 @@ language_status: "official"
 **Netznutzungsentgelt für Einspeiser und Entnehmer**
 § 3. (1) Für das Netznutzungsentgelt für die Einspeisung in das bzw. für die Ausspeisung aus dem Fernleitungsnetz werden auf Grundlage der Referenzpreismethode sowie des Abschnittes zu mengenbasierten Fernleitungsentgelte gemäß Anlage 3 Entgelte bestimmt. Kapazitätsbasierte Netznutzungsentgelte sind, sofern nicht besonders ausgewiesen, in EUR/kWh/h pro Jahr und pro Ein- bzw. Ausspeisepunkt angegeben und sind vom Netzbenutzer auch dann zu entrichten, wenn die gebuchte Kapazität nicht oder nur teilweise oder für den Transport von erneuerbarem oder kohlenstoffarmem Gas nominiert wird. Mengenbasierte Netznutzungsentgelte sind, sofern nicht besonders ausgewiesen, in EUR/MWh und pro Ein- bzw. Ausspeisepunkt angegeben. Mengenbasierte Netznutzungsentgelte gelten für alle Arten der Kapazität (feste, frei zuordenbare Kapazität, unterbrechbare Kapazität, dynamisch zuordenbare Kapazitäten) in gleichem Ausmaß und werden auf Basis der tatsächlichen Nutzung von vertraglich vereinbarter Kapazität an den Netzbenutzer verrechnet.
 (2) Das Netznutzungsentgelt für die Einspeisung in das Fernleitungsnetz für Verträge mit einer Laufzeit von einem Jahr oder länger wird für die folgenden Einspeisepunkte, bezogen auf die vertraglich vereinbarte Einspeiseleistung für feste, frei zuordenbare Einspeisekapazitäten, wie folgt bestimmt:
-- 1. Baumgarten: 1,37;
-- 2. Oberkappel: 1,37;
-- 3. Überackern: 1,37;
-- 4. Arnoldstein: 1,37;
-- 5. Mosonmagyaróvár: 1,37;
-- 6. Murfeld: 1,37;
-- 7. Petrzalka: 1,37;
-- 8. Reintal: 1,37.
-(2a) Das mengenbasierte Netznutzungsentgelt beträgt für alle Einspeisepunkte in das Fernleitungsnetz 0,04313 EUR/MWh.
+- 1. Baumgarten: 2,77;
+- 2. Oberkappel: 2,77;
+- 3. Überackern: 2,77;
+- 4. Arnoldstein: 2,77;
+- 5. Mosonmagyaróvár: 2,77;
+- 6. Murfeld: 2,77;
+- 7. Petrzalka: 2,77;
+- 8. Reintal: 2,77.
+(2a) Das mengenbasierte Netznutzungsentgelt beträgt für alle Einspeisepunkte in das Fernleitungsnetz 0,03322 EUR/MWh.
 (3) Das Netznutzungsentgelt für die Ausspeisung aus dem Fernleitungsnetz für Verträge mit einer Laufzeit von einem Jahr oder länger wird für die folgenden Ausspeisepunkte, bezogen auf die vertraglich vereinbarte Ausspeiseleistung für feste, frei zuordenbare Ausspeisekapazitäten, wie folgt bestimmt:
-- 1. Baumgarten: 2,15
-- 2. Oberkappel: 4,31
-- 3. Überackern: 4,31
-- 4. Arnoldstein: 5,98
-- 5. Mosonmagyaróvár: 2,14
-- 6. Murfeld: 3,74
-- 7. Petrzalka: 2,14
-- 8. Reintal: 2,15
-- 9 Verteilergebiet: 1,26
-- 10. Verteilergebiet Kärnten: 4,63.
-(3a) Das mengenbasierte Netznutzungsentgelt beträgt für alle Ausspeisepunkte aus dem Fernleitungsnetz 0,13184 EUR/MWh.
+- 1. Baumgarten: 3,74;
+- 2. Oberkappel: 7,56;
+- 3. Überackern: 7,56;
+- 4. Arnoldstein: 10,52;
+- 5. Mosonmagyaróvár: 3,97;
+- 6. Murfeld: 6,55;
+- 7. Petrzalka: 3,97;
+- 8. Reintal: 3,74;
+- 9. Verteilergebiet: 2,09;
+- 10. Verteilergebiet Kärnten: 7,68.
+(3a) Das mengenbasierte Netznutzungsentgelt beträgt für alle Ausspeisepunkte aus dem Fernleitungsnetz 0,11963 EUR/MWh.
 (4) Die Vergabe von neuen oder zusätzlichen Ein- bzw. Ausspeisekapazitäten für die Ein- bzw. Ausspeisepunkte im Fernleitungsnetz erfolgt bis zu dem Zeitpunkt, an dem diese Kapazität erstmals zur Verfügung steht, inklusive eines obligatorischen Mindestaufschlags zum Netznutzungsentgelt gemäß § 3 Abs. 2 bzw. Abs. 3. Der obligatorische Mindestaufschlag bezieht sich auf ein Mindestmengengerüst und reduziert sich im Falle von Buchungen über diesem Mindestmengengerüst proportional. Allfällige Auktionsaufschläge sowie der obligatorische Mindestaufschlag sind zusätzlich zum Netznutzungsentgelt gemäß § 3 Abs. 2 bzw. Abs. 3 für die jeweilige Dauer des Vertrages vom Netzbenutzer zu bezahlen. Ändern sich die Netznutzungsentgelte gemäß § 3 Abs. 2 bzw. Abs. 3 während der Vertragslaufzeit, ist der Gesamtpreis bestehend aus dem Startpreis, dem obligatorischen Mindestaufschlag und einem allfälligen Auktionsaufschlag um die Differenz zwischen ursprünglichem und neuem Startpreis anzupassen. Der obligatorische Mindestaufschlag wird für Verträge mit einer Laufzeit von einem Jahr oder länger für die folgenden Ein- bzw. Ausspeisepunkte, bezogen auf die vertraglich vereinbarte Leistung für feste, frei zuordenbare Kapazitäten, wie folgt bestimmt:
 - 1. Einspeisepunkt Mosonmagyaróvár (Projekt GCA 2021/01, Mindestmengengerüst: 763.726 kWh/h) 1,35;
 - 2. Einspeisepunkt Mosonmagyaróvár (Projekt GCA 2021/01, Mindestmengengerüst: 916.487 kWh/h) 0,98;
@@ -216,28 +216,28 @@ Der fünffache Leistungspreis kommt bei einer kurzfristigen Leistungsüberschrei
 (7) Weicht die tatsächliche Abrechnungsperiode von einem Zeitraum von 365 bzw. 366 Tagen ab, sind die gemäß Abs. 4 zu durchlaufenden Zonen spezifisch auf die entsprechende Abrechnungsperiode gemäß dem anhand der Lastprofilverordnung ermittelten Lastprofil zu aliquotieren. Bei jeder Änderung der Netznutzungsentgelte ist eine Zonenaliquotierung und, wenn der Zählerstand nicht bekannt ist, eine rechnerische Verbrauchsabgrenzung vorzunehmen. Die Aliquotierung der Zonen sowie die rechnerische Verbrauchsabgrenzung sind bei der Verrechnung transparent und nachvollziehbar darzustellen. Der Netzbetreiber stellt im Internet ein Modell zur Darlegung der Berechnungsmethodik zur Verfügung, anhand dessen die Zonenaliquotierung und die rechnerische Verbrauchsabgrenzung nachvollzogen werden kann. Auf Kundenwunsch sind Kunden, deren Verbrauchsmessung auf Basis des § 3 Abs. 2 Lastprofilverordnung 2018 erfolgt, Monatsverbräuche der letzten Abrechnungsperiode auf Basis der rechnerischen Verbrauchsabgrenzung elektronisch oder in Papierform zur Verfügung zu stellen. Kunden, deren Verbrauchsmessung mit einem Lastprofilzähler, einem Verbrauchsaufzeichnungsmessgerät oder einem intelligenten Messgerät erfolgt, sind auf Kundenwunsch auch Tagesverbräuche zur Verfügung zu stellen.
 (8) Für das von Endverbrauchern sowie von Netzbetreibern innerhalb von Netzbereichen zu entrichtende Netznutzungsentgelt im Verteilernetz gemäß § 73 Abs. 2 GWG 2011 werden folgende Entgelte bestimmt:
 - 1. Netznutzungsentgelt für die Netzebene 2:
-/Dokumente/Bundesnormen/NOR40273660/hauptdokument.img1is.jpg
-/Dokumente/Bundesnormen/NOR40273660/hauptdokument.img2is.jpg
-/Dokumente/Bundesnormen/NOR40273660/hauptdokument.img3is.jpg
-/Dokumente/Bundesnormen/NOR40273660/hauptdokument.img4is.jpg
-/Dokumente/Bundesnormen/NOR40273660/hauptdokument.img5is.jpg
-/Dokumente/Bundesnormen/NOR40273660/hauptdokument.img6is.jpg
-/Dokumente/Bundesnormen/NOR40273660/hauptdokument.img7is.jpg
-/Dokumente/Bundesnormen/NOR40273660/hauptdokument.img8is.jpg
-/Dokumente/Bundesnormen/NOR40273660/hauptdokument.img9is.jpg
+/Dokumente/Bundesnormen/NOR40273661/hauptdokument.img1is.jpg
+/Dokumente/Bundesnormen/NOR40273661/hauptdokument.img2is.jpg
+/Dokumente/Bundesnormen/NOR40273661/hauptdokument.img3is.jpg
+/Dokumente/Bundesnormen/NOR40273661/hauptdokument.img4is.jpg
+/Dokumente/Bundesnormen/NOR40273661/hauptdokument.img5is.jpg
+/Dokumente/Bundesnormen/NOR40273661/hauptdokument.img6is.jpg
+/Dokumente/Bundesnormen/NOR40273661/hauptdokument.img7is.jpg
+/Dokumente/Bundesnormen/NOR40273661/hauptdokument.img8is.jpg
+/Dokumente/Bundesnormen/NOR40273661/hauptdokument.img9is.jpg
 - 2. Netznutzungsentgelt für die Netzebene 3:
-/Dokumente/Bundesnormen/NOR40273660/hauptdokument.img10is.jpg
-/Dokumente/Bundesnormen/NOR40273660/hauptdokument.img11is.jpg
-/Dokumente/Bundesnormen/NOR40273660/hauptdokument.img12is.jpg
-/Dokumente/Bundesnormen/NOR40273660/hauptdokument.img13is.jpg
-/Dokumente/Bundesnormen/NOR40273660/hauptdokument.img14is.jpg
-/Dokumente/Bundesnormen/NOR40273660/hauptdokument.img15is.jpg
-/Dokumente/Bundesnormen/NOR40273660/hauptdokument.img16is.jpg
-/Dokumente/Bundesnormen/NOR40273660/hauptdokument.img17is.jpg
-/Dokumente/Bundesnormen/NOR40273660/hauptdokument.img18is.jpg
+/Dokumente/Bundesnormen/NOR40273661/hauptdokument.img10is.jpg
+/Dokumente/Bundesnormen/NOR40273661/hauptdokument.img11is.jpg
+/Dokumente/Bundesnormen/NOR40273661/hauptdokument.img12is.jpg
+/Dokumente/Bundesnormen/NOR40273661/hauptdokument.img13is.jpg
+/Dokumente/Bundesnormen/NOR40273661/hauptdokument.img14is.jpg
+/Dokumente/Bundesnormen/NOR40273661/hauptdokument.img15is.jpg
+/Dokumente/Bundesnormen/NOR40273661/hauptdokument.img16is.jpg
+/Dokumente/Bundesnormen/NOR40273661/hauptdokument.img17is.jpg
+/Dokumente/Bundesnormen/NOR40273661/hauptdokument.img18is.jpg
 - 3. Netznutzungsentgelt für die Netzebenen 2 und 3 für öffentliche Anlagen, die zum Betanken von erdgasbetriebenen Fahrzeugen dienen, in den Netzbereichen Burgenland, Kärnten, Niederösterreich, Oberösterreich, Salzburg, Steiermark, Tirol, Vorarlberg und Wien:
-  - a) Pauschale/Jahr 3 000 Euro/Jahr;
-  - b) Arbeitspreis: 0,45 Cent/kWh.
+  - a) Pauschale/Jahr 3 480 Euro/Jahr;
+  - b) Arbeitspreis: 0,5220 Cent/kWh.
 (9) Vereinbart ein Verteilernetzbetreiber auf Basis der Allgemeinen Netzbedingungen mit einem Endverbraucher mit einer vereinbarten Höchstleistung pro Zählpunkt von mehr als 50.000 kWh/h und dessen Messwerte dem Verteilernetzbetreiber online zur Verfügung stehen, dass die vereinbarte Netznutzung des Endverbrauchers auf Veranlassung des Verteilergebietsmanagers (§ 18 Abs. 1 Z 23 GWG 2011) um bis zu 100 % eingeschränkt werden kann, so ist für jede tatsächliche und der Anordnung des Verteilergebietsmanagers entsprechend vorgenommene Einschränkung der Netznutzung der Leistungspreis für den Monat, in dem die Einschränkung erfolgt, wie folgt zu reduzieren: für jede Einschränkung, die dem Endverbraucher
 - 1. bis spätestens 12 Uhr für den darauf folgenden Gastag (6 Uhr bis 6 Uhr) bekannt gegeben wird, um 25 % des der Einschränkung entsprechenden, monatlichen Leistungspreises;
 - 2. bis spätestens Freitag, 12 Uhr für die übernächste Woche (Montag 6 Uhr bis Montag 6 Uhr) bekannt gegeben wird, um 100 % des der Einschränkung entsprechenden, monatlichen Leistungspreises;
@@ -422,9 +422,9 @@ Für Drehkolbengaszähler welche als intelligentes Messgerät Verwendung finden,
 **Bestimmung von Entgelten für sonstige Leistungen**
 § 18. (1) Netzbetreiber sind berechtigt, für die Erbringung sonstiger Leistungen, die nicht durch die Entgelte gemäß § 72 Abs. 2 Z 1 bis 4 GWG 2011 abgegolten und vom Netzbenutzer unmittelbar verursacht sind, folgende Entgelte zu verrechnen:
 - 1. Entgelte für Mahnungen:
-| a) erste Mahnung | 0,00 € |
-| b) jede weitere Mahnung | 1,50 € |
-| c) letzte Mahnung gemäß § 127 Abs. 3 GWG 2011 | 5,00 € |
+  - a) erste Mahnung 0 Euro;
+  - b) jede weitere Mahnung 2 Euro;
+  - c) letzte Mahnung gemäß § 127 Abs. 3 GWG 2011 6 Euro.
 - 2. Abschaltungen, Sperrungen und Trennung von Hausanschlüssen:
   - a) Abschaltung und Wiederherstellung des Netzzugangs gemäß § 127 Abs. 3 GWG 2011 vor Ort 30 Euro;
   - b) Sperrung oder Wiedereinschaltung aus sicherheitstechnischen Gründen 36 Euro;
@@ -432,13 +432,13 @@ Für Drehkolbengaszähler welche als intelligentes Messgerät Verwendung finden,
   - d) Trennung der Anschlussleitung vom Verteilernetz auf befestigtem Untergrund samt Freispülung der getrennten Hausanschlussleitung 1 500 Euro;
   - e) Trennung der Anschlussleitung im Zählerkasten bis Zählergröße G 65 samt Freispülung der getrennten Hausanschlussleitung, wenn der Zählerkasten die Eigentumsgrenze zum Verteilernetz darstellt und öffentlich zugänglich ist 90 Euro;
 - 3. Ablesung von Messeinrichtungen und Zwischenabrechnung auf Veranlassung des Netzbenutzers:
-| a) Ablesung vor Ort ohne Zwischenabrechnung | 10,00 € |
-| b) Ablesung vor Ort mit Zwischenabrechnung | 15,00 € |
-| c) Zwischenabrechnung ohne Ablesung vor Ort | 5,00 € |
+  - a) Ablesung vor Ort ohne Zwischenabrechnung 12 Euro;
+  - b) Ablesung vor Ort mit Zwischenabrechnung 18 Euro;
+  - c) Zwischenabrechnung ohne Ablesung vor Ort 6 Euro;
 - 4. Zur Verfügung stellen von Lastprofilzählerdaten – tagesaktuell:
-| a) im Standardformat laut sonstigen Marktregeln | 0,00 € |
-| b) Sonderformate | 10,00 € |
-| c) erstmalige Einrichtung der Datenschnittstelle | 50,00 € |
+  - a) im Standardformat laut sonstigen Marktregeln 0 Euro;
+  - b) Sonderformate 12 Euro;
+  - c) erstmalige Einrichtung der Datenschnittstelle 60 Euro.
 (2) Die Entgelte gemäß Abs. 1 Z 4 lit. b sind monatlich verrechenbar, Abs. 1 Z 1 bis 3 und Abs. 1 Z 4 lit. c sind jeweils im Anlassfall verrechenbar.
 
 ## § 19
