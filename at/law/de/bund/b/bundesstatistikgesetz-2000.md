@@ -547,7 +547,7 @@ erfolgen.
 (6) Die für die Register gemäß Abs. 1 zuständigen Bundesministerinnen und Bundesminister dürfen die Daten der betreffenden Register jedenfalls im Rahmen ihrer gesetzlichen Befugnisse mittels Online-Zugangs verarbeiten.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40263241","since":"2024-01-01","amended_by":"BGBl. I Nr. 125/2024"} -->
+<!-- {"label":"§ 32","id":"NOR40269642","since":"2026-01-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Entgeltlichkeit der Leistungen**
 § 32. (1) Die Bundesanstalt erbringt ihre Leistungen gegen Entgelt oder Kostenersatz, sofern in diesem Gesetz nichts anderes bestimmt ist.
@@ -560,7 +560,7 @@ ersetzt.
 - 1. für Statistiken und statistische Erhebungen der nach dem Gegenstand der Statistik oder Erhebung gemäß § 2 Abs. 1 Z 2 des Bundesministeriengesetzes 1986 zuständige Bundesminister, soweit diese über Abs. 3 Z 1 hinausgehen;
 - 2. für Aufgaben gemäß § 23 Abs. 1 Z 9 bis 11 der für diese Aufgabe zuständige Bundesminister;
 - 3. für die Aufgaben gemäß Abs. 3 Z 1 der Bundeskanzler.
-(5) Der Pauschalbetrag beträgt ab dem 1. Jänner 2023 jährlich 56,391 Millionen Euro. Im Jahr 2024 beträgt der Pauschalbetrag anstatt 56,391 Millionen Euro 63,481 Millionen Euro.
+(5) Der Pauschalbetrag beträgt ab dem 1. Jänner 2026 jährlich 69,391 Millionen Euro. Die Höhe des Pauschalbetrages ist im Jahr 2029 einer Evaluierung zu unterziehen.
 (6) Der Bundeskanzler hat der Bundesanstalt zur Abgeltung des zusätzlichen Aufwandes jährlich einen Pauschalbetrag
 - 1. für die Führung des Unternehmensregisters (§ 25) im Jahr 2014 in der Höhe von 350 000 Euro und
 - 2. für die technische Führung der Informationsverpflichtungsdatenbank (§ 6 des Unternehmensserviceportalgesetzes – USPG, BGBl. I Nr. 52/2009) im Jahr 2014 in der Höhe von 90 000 Euro
