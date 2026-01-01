@@ -172,18 +172,17 @@ Bei der Anordnung von Erprobungsflügen sind das zu erprobende Militärluftfahrz
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40273192","since":"2026-01-01","amended_by":"BGBl. II Nr. 281/2025"} -->
 
-**8. Abschnitt**
-**Schlussbestimmungen**
-**Übergangsbestimmungen**
-§ 13. Die vor Inkrafttreten dieser Verordnung ausgestellten Lufttüchtigkeits- und Betriebstüchtigkeitsbescheinigungen sowie Fallschirmprüfscheine gelten unabhängig von einem darauf vermerkten Gültigkeitsdatum als nach dieser Verordnung ausgestellt.
+**7. Abschnitt**
+**Luftfahrzeuge im Dienste des Bundesheeres**
+§ 13. Militärluftfahrzeuge nach § 1 Z 3, die eine inländische zivile oder eine ausländische zivile oder militärische Kennzeichnung führen, können hinsichtlich der Bestimmungen in den Abschnitten 2. bis 6. nach Maßgabe der Sicherheit der Luftfahrt, insbesondere unter Bedachtnahme auf die Lufttüchtigkeitserfordernisse, ganz oder zum Teil ausgenommen werden.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40273190","since":"2026-01-01","amended_by":"BGBl. II Nr. 281/2025"} -->
 
-**In- und Außerkrafttreten**
-§ 14. (1) Diese Verordnung tritt mit 1. November 2008 in Kraft.
-(2) Mit Ablauf des 31. Oktober 2008 tritt die Militärluftfahrzeug-Kennzeichen-Verordnung, BGBl. Nr. 93/1984, außer Kraft.
-(3) § 1, § 2 Abs. 2, der 7. Abschnitt sowie die neuen Paragrafenbezeichnungen des § 14 und § 15, jeweils in der Fassung der Verordnung BGBl. II Nr. 281/2025, treten mit 1. Jänner 2026 in Kraft.
+**8. Abschnitt**
+**Schlussbestimmungen**
+**Übergangsbestimmungen**
+§ 14. Die vor Inkrafttreten dieser Verordnung ausgestellten Lufttüchtigkeits- und Betriebstüchtigkeitsbescheinigungen sowie Fallschirmprüfscheine gelten unabhängig von einem darauf vermerkten Gültigkeitsdatum als nach dieser Verordnung ausgestellt.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40273191","since":"2026-01-01","amended_by":"BGBl. II Nr. 281/2025"} -->
