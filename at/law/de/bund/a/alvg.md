@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitslosenversicherungsgesetz 1977
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR40262561","since":"2024-07-01","amended_by":"BGBl. I Nr. 66/2024"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40269857","since":"2026-01-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Artikel I**
 **Umfang der Versicherung**
@@ -23,7 +23,7 @@ language_status: "official"
 - c) Heimarbeiter,
 - d) Personen, die zum Zwecke der vorgeschriebenen Ausbildung für den künftigen, abgeschlossene Hochschulbildung erfordernden Beruf nach Abschluß dieser Hochschulbildung beschäftigt sind, wenn die Ausbildung nicht im Rahmen eines Dienst- oder Lehrverhältnisses erfolgt, jedoch mit Ausnahme der Volontäre, die kein Entgelt beziehen,
 - e) Personen, die österreichische Staatsbürger oder diesen gleichzustellen sind (wie Staatsangehörige eines Mitgliedstaates des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz) und gemäß dem Entwicklungshelfergesetz, BGBl. Nr. 574/1983, von einer Entwicklungshilfeorganisation im Rahmen der Entwicklungshilfe als Entwicklungshelfer oder Experten beschäftigt oder ausgebildet werden,
-- f) selbständige Pecher, das sind Personen, die, ohne auf Grund eines Dienst- oder Lehrverhältnisses beschäftigt zu sein, durch Gewinnung von Harzprodukten in fremden Wäldern eine saisonmäßig wiederkehrende Erwerbstätigkeit ausüben, sofern sie dieser Erwerbstätigkeit in der Regel ohne Zuhilfenahme familienfremder Arbeitskräfte nachgehen,
+(Anm.: lit. f aufgehoben durch Art. 45 Z 1, BGBl. I Nr. 25/2025)
 - g) Personen, die an einem Verwaltungspraktikum im Sinne des Abschnittes Ia des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, teilnehmen,
 - h) Personen, die in einem Ausbildungsverhältnis zur Evangelischen Kirche A. B. oder zur Evangelischen Kirche H. B. stehen (Lehrvikare und Pfarramtskandidaten), sowie nicht definitiv bestellt geistliche Amtsträger dieser Kirchen,
 soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflichtversichert sind oder Anspruch auf Leistungen einer Krankenfürsorgeanstalt haben und nicht nach Maßgabe der folgenden Bestimmungen versicherungsfrei sind.
@@ -31,16 +31,22 @@ soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflich
 - a) Personen, die die allgemeine Schulpflicht noch nicht beendet haben, sowie Personen, die der allgemeinen Schulpflicht nicht unterliegen oder von ihr befreit sind, bis zum 1. Juli des Kalenderjahres, in dem sie das 15. Lebensjahr vollenden;
 - b) Dienstnehmer, die in einem öffentlich-rechtlichen Dienstverhältnis zum Bund, zu einem Land, einem Gemeindeverband oder einer Gemeinde sowie zu einem von diesen Körperschaften verwalteten Betrieb, einer solchen Unternehmung, Anstalt, Stiftung oder einem solchen Fonds stehen, sofern sie gemäß § 5 Abs. 1 Z 3, 3a lit. b, 3b lit. b, 4 und 12 des Allgemeinen Sozialversicherungsgesetzes von der Vollversicherung nach § 4 des Allgemeinen Sozialversicherungsgesetzes ausgenommen sind;
 - c) Personen, die nach § 2 Abs. 1 Z 2 des Bauern-Sozialversicherungsgesetzes, BGBl. Nr. 559/1978, pflichtversichert sind;
-- d) Dienstnehmer, Heimarbeiter und selbständige Pecher, die nach der Höhe des Entgelts geringfügig beschäftigt sind;
+- d) (Freie) Dienstnehmer und Heimarbeiter, die nach der Höhe des Entgelts geringfügig beschäftigt sind und nicht der Pflichtversicherung nach § 1a unterliegen;
 - e) Personen, denen eine im § 22 Abs. 1 genannte Leistung zuerkannt wurde oder welche die Anspruchsvoraussetzungen für eine im § 22 Abs. 1 genannte Leistung, ausgenommen die Korridorpension, erfüllen, oder die jenes Lebensalter, das ein Jahr nach dem gesetzlichen Mindestalter für eine Korridorpension liegt, vollendet haben, ab dem Beginn des folgenden Kalendermonats;
 - f) Teilnehmerinnen und Teilnehmer am Freiwilligen Sozialjahr, am Freiwilligen Umweltschutzjahr, am Gedenkdienst oder am Friedens- und Sozialdienst im Ausland nach dem Freiwilligengesetz, BGBl. I Nr. 17/2012, hinsichtlich dieser gemäß § 4 Abs. 1 Z 11 ASVG versicherten Tätigkeit;
 - g) Teilnehmerinnen und Teilnehmer am Integrationsjahr nach dem Freiwilligengesetz, BGBl. I Nr. 17/2012, hinsichtlich dieser gemäß § 8 Abs. 1 Z 4a ASVG versicherten Tätigkeit.
 (3) Die Versicherungsfreiheit nach Abs. 2 ist bei Dienstnehmern, die bei demselben Dienstgeber zu versicherungspflichtiger und versicherungsfreier Beschäftigung herangezogen werden, nur dann gegeben, wenn sie überwiegend in versicherungsfreier Beschäftigung tätig sind.
-(4) Bei der Beurteilung der Frage, ob eine Beschäftigung als geringfügig gilt, ist § 5 ASVG sinngemäß anzuwenden. Eine Beschäftigung als Hausbesorger im Sinne des Hausbesorgergesetzes, BGBl. Nr. 16/1970, gilt jedoch dann als geringfügig, wenn das Entgelt die im § 5 Abs. 2 ASVG angeführten Beträge nicht überschreitet.
-(5) Abs. 4 erster Satz gilt sinngemäß für Heimarbeiter und selbständige Pecher.
+(4) Bei der Beurteilung der Frage, ob eine Beschäftigung als geringfügig gilt, ist § 5 Abs. 2 ASVG sinngemäß anzuwenden. Eine Beschäftigung als Hausbesorger im Sinne des Hausbesorgergesetzes, BGBl. Nr. 16/1970, gilt jedoch dann als geringfügig, wenn das Entgelt die im § 5 Abs. 2 ASVG angeführten Beträge nicht überschreitet.
+(5) Abs. 4 erster Satz gilt sinngemäß für Heimarbeiter.
 (6) Für Beginn und Ende der Arbeitslosenversicherungspflicht gelten die §§ 10 und 11 des Allgemeinen Sozialversicherungsgesetzes.
 (7) Abs. 1 (Arbeitslosenversicherungspflicht) ist auf Eisenbahnbedienstete, für deren arbeitsrechtliche Ansprüche der Bund haftet und die unkündbar sind, ab 1. Jänner 2000 anzuwenden.
 (8) Freie Dienstnehmer im Sinne des § 4 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, sind Dienstnehmern gleich gestellt.
+
+## Art. 1 § 1a
+<!-- {"label":"Art. 1 § 1a","id":"NOR40269866","since":"2026-01-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+
+**Arbeitslosenversicherung bei mehrfach geringfügiger Beschäftigung von (freien) Dienstnehmern**
+§ 1a. (Freie) Dienstnehmer, die den Sonderbestimmungen über die Pflichtversicherung bei doppelter oder mehrfacher geringfügiger Beschäftigung nach dem ASVG oder dem DLSG (§§ 471f bis 471m ASVG) unterliegen, sind für die Dauer dieser Pflichtversicherung auch in der Arbeitslosenversicherung pflichtversichert.
 
 ## Art. 1 § 2
 <!-- {"label":"Art. 1 § 2","id":"NOR12098164","since":"1977-12-22"} -->
@@ -61,22 +67,19 @@ soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflich
 (8) Personen, die gemäß dem Bundesverfassungsgesetz über Kooperation und Solidarität bei der Entsendung von Einheiten und Einzelpersonen in das Ausland (KSE-BVG), BGBl. I Nr. 38/1997, in andere Staaten entsandt werden, sind zur Arbeitslosenversicherung zugelassen. Die Bundesministerin oder der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz kann durch Verordnung weitere Personengruppen, die im Interesse Österreichs Hilfe im Ausland leisten, zur Arbeitslosenversicherung zulassen. Die Arbeitslosenversicherung dieser Personen beginnt mit Antragstellung, frühestens ab Beginn der Tätigkeit, und endet mit Ende der Tätigkeit. Für die Durchführung der Arbeitslosenversicherung dieser Personen ist die Österreichische Gesundheitskasse zuständig.
 
 ## Art. 1 § 4
-<!-- {"label":"Art. 1 § 4","id":"NOR40095429","since":"2009-01-01","amended_by":"BGBl. I Nr. 104/2007"} -->
+<!-- {"label":"Art. 1 § 4","id":"NOR40269858","since":"2026-01-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Meldungen zur Arbeitslosenversicherung**
-§ 4. (1) Dienstgeber und selbständige Pecher sowie gemäß § 3 in die Arbeitslosenversicherung einbezogene Personen sind verpflichtet, dem zuständigen Sozialversicherungsträger alle für die Durchführung der Arbeitslosenversicherung maßgebenden Daten mitzuteilen.
+§ 4. (1) Dienstgeber sowie gemäß § 3 in die Arbeitslosenversicherung einbezogene Personen sind verpflichtet, dem zuständigen Sozialversicherungsträger alle für die Durchführung der Arbeitslosenversicherung maßgebenden Daten mitzuteilen.
 (2) Die arbeitslosenversicherungspflichtig beschäftigte Person hat die gemäß Abs. 1 vorgeschriebenen Meldungen zu erstatten, wenn
 - 1. der Dienstgeber die Vorrechte der Exterritorialität genießt oder wenn dem Dienstgeber im Zusammenhang mit einem zwischenstaatlichen Vertrag oder der Mitgliedschaft Österreichs bei einer internationalen Organisation besondere Privilegien oder Immunitäten eingeräumt sind oder
 - 2. der Dienstgeber im Inland keine Betriebsstätte (Niederlassung, Geschäftsstelle, Niederlage) hat und für diesen keine Meldepflicht besteht.
 (3) Die An- und Abmeldungen arbeitslosenversicherungspflichtiger Personen zur gesetzlichen Krankenversicherung gelten auch als Meldungen zur Arbeitslosenversicherung.
 
 ## Art. 1 § 5
-<!-- {"label":"Art. 1 § 5","id":"NOR12098167","since":"1977-12-22"} -->
+<!-- {"label":"Art. 1 § 5","id":"NOR40269859","since":"2026-01-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
-§ 5. (1) Unter Dienstgebern im Sinne dieses Bundesgesetzes sind auch Auftraggeber im Sinne des Heimarbeitsgesetzes 1960, BGBl. Nr. 105/1961, Träger von Ausbildungseinrichtungen und Besitzer von Wäldern, in denen von selbständigen Pechern Harzprodukte gewonnen werden, zu verstehen.
-(2) Unter Dienstverhältnis im Sinne dieses Bundesgesetzes ist auch die Erwerbstätigkeit als selbständiger Pecher zu verstehen.
-(3) Unter Entgelt im Sinne dieses Bundesgesetzes ist auch das Erwerbseinkommen als selbständiger Pecher zu verstehen.
-(BGBl. Nr. 17/1962, Art. I Z. 9)
+§ 5. Unter Dienstgebern im Sinne dieses Bundesgesetzes sind auch Auftraggeber im Sinne des Heimarbeitsgesetzes 1960, BGBl. Nr. 105/1961, und Träger von Ausbildungseinrichtungen zu verstehen.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161260","since":"1988-01-01"} -->
@@ -179,7 +182,7 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 (2) Der Ausschluss vom Bezug des Arbeitslosengeldes ist in berücksichtigungswürdigen Fällen, wie zB wegen Aufnahme einer anderen Beschäftigung, freiwilliger Beendigung eines Dienstverhältnisses oder einer Erwerbstätigkeit aus zwingenden gesundheitlichen Gründen oder Einstellung der Erwerbstätigkeit wegen drohender Überschuldung oder Zahlungsunfähigkeit oder bei Saisonabhängigkeit wegen Saisonende, nach Anhörung des Regionalbeirates ganz oder teilweise nachzusehen.
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR40262562","since":"2024-07-01","amended_by":"BGBl. I Nr. 66/2024"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR40273685","since":"2026-01-01","amended_by":"BGBl. I Nr. 118/2025"} -->
 
 **Arbeitslosigkeit**
 § 12. (1) Arbeitslos ist, wer
@@ -353,7 +356,7 @@ Die Frist nach lit. a verlängert sich darüber hinaus um Zeiträume gemäß § 
 (3) Durch den Bezug von Karenzgeld ist ein allfälliger Anspruch auf Fortbezug von Arbeitslosengeld nicht mehr gegeben, es sei denn, daß das Kind, dessen Geburt Anlaß für die Gewährung des Karenzgeldes war, während des Bezuges des Karenzgeldes gestorben ist.
 
 ## Art. 2 § 20
-<!-- {"label":"Art. 2 § 20","id":"NOR40255757","since":"2024-01-01","amended_by":"BGBl. I Nr. 118/2023"} -->
+<!-- {"label":"Art. 2 § 20","id":"NOR40272227","since":"2026-01-01","amended_by":"BGBl. I Nr. 78/2025"} -->
 
 **Ausmaß des Arbeitslosengeldes**
 § 20. (1) Das Arbeitslosengeld besteht aus dem Grundbetrag und den Familienzuschlägen sowie einem allfälligen Ergänzungsbetrag.
@@ -365,7 +368,7 @@ Die Frist nach lit. a verlängert sich darüber hinaus um Zeiträume gemäß § 
 (Anm.: Abs. 7 mit Ablauf des 31.12.2023 außer Kraft getreten)
 
 ## Art. 2 § 21
-<!-- {"label":"Art. 2 § 21","id":"NOR40210699","since":"2020-07-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"Art. 2 § 21","id":"NOR40270644","since":"2026-01-01","amended_by":"BGBl. I Nr. 47/2025"} -->
 
 **Bemessung des Arbeitslosengeldes**
 § 21. (1) Für die Festsetzung des Grundbetrages des Arbeitslosengeldes ist das Entgelt der letzten zwölf zum Zeitpunkt der Geltendmachung nach Ablauf der Berichtigungsfrist gemäß § 34 Abs. 4 ASVG liegenden Kalendermonate aus den beim Dachverband der Sozialversicherungsträger (Dachverband) gespeicherten Beitragsgrundlagen aus arbeitslosenversicherungspflichtigem laufenden Entgelt, mangels solcher aus anderen gespeicherten Beitragsgrundlagen heranzuziehen. Monatliche Beitragsgrundlagen, die bezogen auf den Zeitpunkt der Geltendmachung aus dem vorvorigen oder einem noch früheren Kalenderjahr stammen, sind mit den Aufwertungsfaktoren gemäß § 108 Abs. 4 ASVG der betreffenden Jahre aufzuwerten. Sonderzahlungen im Sinne der gesetzlichen Sozialversicherung (§ 49 ASVG) sind pauschal durch Hinzurechnung eines Sechstels zu den jeweiligen Beitragsgrundlagen aus laufendem Entgelt zu berücksichtigen. Durch Teilung des Entgelts der gesamten Beitragsgrundlagen (einschließlich Sonderzahlungen) durch zwölf ergibt sich das monatliche Bruttoeinkommen. Beitragsgrundlagen, die Zeiten einer gemäß § 1 Abs. 2 lit. e von der Arbeitslosenversicherungspflicht ausgenommenen krankenversicherungspflichtigen Erwerbstätigkeit enthalten, gelten als Beitragsgrundlagen aus arbeitslosenversicherungspflichtigem Entgelt. Für Personen, die gemäß § 3 versichert waren, sind die entsprechenden Beitragsgrundlagen in der Arbeitslosenversicherung heranzuziehen. Bei Zusammentreffen von Beitragsgrundlagen aus arbeitslosenversicherungspflichtigem Entgelt mit Beitragsgrundlagen auf Grund der Versicherung gemäß § 3 ist die Summe beider Beitragsgrundlagen heranzuziehen. Kalendermonate, die folgende Zeiträume enthalten, bleiben außer Betracht:
@@ -453,7 +456,7 @@ beantragt haben, kann bis zur Entscheidung über ihren Antrag auf diese Leistung
 (Anm.: Abs. 8 aufgehoben durch BGBl. I Nr. 77/2004)
 
 ## Art. 2 § 27
-<!-- {"label":"Art. 2 § 27","id":"NOR40259136","since":"2024-07-01","amended_by":"BGBl. I Nr. 189/2023"} -->
+<!-- {"label":"Art. 2 § 27","id":"NOR40270645","since":"2026-01-01","amended_by":"BGBl. I Nr. 47/2025"} -->
 
 **Altersteilzeitgeld**
 § 27. (1) Ein Arbeitgeber, der ältere ArbeitnehmerInnen beschäftigt, die ihre Arbeitszeit verringern, und diesen einen Lohnausgleich gewährt, hat Anspruch auf Altersteilzeitgeld.
@@ -477,7 +480,7 @@ Die Abgeltung hat in monatlichen Teilbeträgen gleicher Höhe unter anteiliger B
 (8) Wenn eine der Voraussetzungen für den Anspruch auf Altersteilzeitgeld wegfällt, ist es einzustellen; wenn sich eine für das Ausmaß des Altersteilzeitgeldes maßgebende Voraussetzung ändert, ist es neu zu bemessen. Wenn sich die Zuerkennung oder die Bemessung des Altersteilzeitgeldes als gesetzlich nicht begründet herausstellt, ist die Zuerkennung zu widerrufen oder die Bemessung rückwirkend zu berichtigen. Bei Einstellung, Herabsetzung, Widerruf oder Berichtigung einer Leistung ist der Empfänger des Altersteilzeitgeldes zum Ersatz des unberechtigt Empfangenen zu verpflichten. Die Verpflichtung zum Rückersatz besteht auch hinsichtlich jener Leistungen, die wegen der aufschiebenden Wirkung eines Rechtsmittels oder auf Grund einer nicht rechtskräftigen Entscheidung des Bundesverwaltungsgerichtes gewährt wurden, wenn das Verfahren mit der Entscheidung geendet hat, dass die Leistungen nicht oder nicht in diesem Umfang gebührten.
 
 ## Art. 2 § 28
-<!-- {"label":"Art. 2 § 28","id":"NOR12117822","since":"2000-01-01","amended_by":"BGBl. I Nr. 179/1999"} -->
+<!-- {"label":"Art. 2 § 28","id":"NOR40270646","since":"2026-01-01","amended_by":"BGBl. I Nr. 47/2025"} -->
 
 **Ruhen des Anspruches auf Altersteilzeitgeld**
 § 28. Leistet der Arbeitnehmer über die Altersteilzeitarbeit hinaus Mehrarbeit, die üblicherweise zu einem Einkommen führt, welches die Geringfügigkeitsgrenze für den Kalendermonat gemäß § 5 Abs. 2 ASVG überschreitet, so gebührt für diesen Zeitraum kein Altersteilzeitgeld.
@@ -560,10 +563,10 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (6) § 20 Abs. 6 und § 21a sind mit der Maßgabe anzuwenden, dass an die Stelle des Arbeitslosengeldes die Notstandshilfe tritt.
 
 ## Art. 2 § 36a
-<!-- {"label":"Art. 2 § 36a","id":"NOR40149265","since":"2013-07-01","amended_by":"BGBl. I Nr. 67/2013"} -->
+<!-- {"label":"Art. 2 § 36a","id":"NOR40269861","since":"2026-01-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Einkommen**
-§ 36a. (1) Bei der Feststellung des Einkommens für die Beurteilung des Vorliegens von Arbeitslosigkeit (§ 12 Abs. 6 lit. a bis e), des Anspruchs auf Familienzuschlag (§ 20 Abs. 2 und 5), und für die Anrechnung auf die Notstandshilfe ist nach den folgenden Absätzen vorzugehen.
+§ 36a. (1) Bei der Feststellung des Einkommens für die Beurteilung des Vorliegens von Arbeitslosigkeit (§ 12 Abs. 6), des Anspruchs auf Familienzuschlag (§ 20 Abs. 2 und 5), und für die Anrechnung auf die Notstandshilfe ist nach den folgenden Absätzen vorzugehen.
 (2) Einkommen im Sinne dieses Bundesgesetzes ist das Einkommen gemäß § 2 Abs. 2 des Einkommensteuergesetzes 1988 (EStG 1988), BGBl. Nr. 400, in der jeweils geltenden Fassung, zuzüglich den Hinzurechnungen gemäß Abs. 3 und dem Pauschalierungsausgleich gemäß Abs. 4. Einkommensteile, die mit dem festen Satz des § 67 des Einkommensteuergesetzes 1988 zu versteuern sind, bleiben außer Betracht. Die Winterfeiertagsvergütung gemäß § 13j Bauarbeiter-Urlaubs- und Abfertigungsgesetz, BGBl. Nr. 414/1972, in der jeweils geltenden Fassung, bleibt außer Betracht. Bezüge aus einer gesetzlichen Unfallversorgung sowie aus einer Unfallversorgung der Versorgungs- und Unterstützungseinrichtungen der Kammern der selbständig Erwerbstätigen sind nur zur Hälfte zu berücksichtigen.
 (3) Dem Einkommen nach § 2 Abs. 2 EStG 1988 sind die folgenden Beträge hinzuzurechnen:
 - 1. Steuerfreie Bezüge gemäß § 3 Abs. 1 Z 4 lit. a und lit. e, Z 5 lit. a bis d, Z 8 bis 12, Z 22 bis 24 und Z 32 sowie § 29 Z 1 zweiter Satz EStG 1988;
@@ -621,7 +624,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (5) Soweit in anderen Rechtsvorschriften keine gesonderten Regelungen für das Übergangsgeld nach Altersteilzeit getroffen wurden, sind die für das Arbeitslosengeld getroffenen Regelungen oder auf das Arbeitslosengeld bezogenen Regelungen auch auf das Übergangsgeld nach Altersteilzeit anzuwenden.
 
 ## Art. 2 § 39b
-<!-- {"label":"Art. 2 § 39b","id":"NOR40247568","since":"2022-10-01","amended_by":"BGBl. I Nr. 174/2022"} -->
+<!-- {"label":"Art. 2 § 39b","id":"NOR40269862","since":"2026-01-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Abschnitt 3b**
 **Besondere Leistung für gesundheitlich beeinträchtigte Personen**
@@ -631,7 +634,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (3) Personen, die Umschulungsgeld beziehen, sind verpflichtet, bei der Auswahl, Planung und Durchführung der beruflichen Maßnahmen der Rehabilitation aktiv mitzuwirken. Personen, die dieser Verpflichtung ohne wichtigen Grund nicht nachkommen, erfüllen den Tatbestand des § 10 Abs. 1 Z 2. § 10 Abs. 1 ist mit der Maßgabe anzuwenden, dass an die Stelle des Anspruches auf Arbeitslosengeld der Anspruch auf Umschulungsgeld tritt. § 10 Abs. 3 ist mit der Maßgabe anzuwenden, dass ein berücksichtigungswürdigender Fall auch dann vorliegt, wenn eine Ausbildung nach kurzer Unterbrechung fortgesetzt wird und der Ausbildungserfolg durch die Unterbrechung nicht gefährdet ist. § 10 Abs. 4 ist mit der Maßgabe anzuwenden, dass an die Stelle des Anspruches auf Arbeitslosengeld der Anspruch auf Umschulungsgeld tritt.
 (4) Das Umschulungsgeld gebührt in der Phase der Auswahl und Planung der beruflichen Maßnahmen der Rehabilitation in der Höhe des Arbeitslosengeldes und ab der Teilnahme an der ersten Maßnahme der beruflichen Rehabilitation in der Höhe des um 22 vH erhöhten Grundbetrages des Arbeitslosengeldes zuzüglich allfälliger Familienzuschläge, mindestens jedoch in der Höhe eines Dreißigstels des monatlichen Existenzminimums gemäß § 291a Abs. 2 Z 1 EO, kaufmännisch gerundet auf einen Cent. Kann eine begonnene Maßnahme, obwohl keine Pflichtverletzung vorliegt, nicht mehr fortgesetzt werden oder liegt zwischen mehreren Maßnahmen aus organisatorischen Gründen ein schulungsfreier Zeitraum, so gebührt das Umschulungsgeld weiterhin in der bisherigen Höhe. Kann nach einer Pflichtverletzung gemäß Abs. 3 eine begonnene Maßnahme nicht mehr fortgesetzt werden, so gebührt das Umschulungsgeld nach Ende des Anspruchsverlustes bis zur Teilnahme an der nächsten beruflichen Maßnahme der Rehabilitation nur in Höhe des Arbeitslosengeldes.
 (5) Im Übrigen sind auf das Umschulungsgeld die für das Arbeitslosengeld geltenden Bestimmungen mit der Maßgabe anzuwenden, dass an die Stelle des Arbeitslosengeldes das Umschulungsgeld tritt. § 7 Abs. 1 Z 2 und Z 3, Abs. 3 Z 1, Abs. 4 und Abs. 8, § 8 Abs. 1 erster Satz und Abs. 4, § 9, § 10 Abs. 1 Z 1, Z 3 und Z 4 sowie Abs. 2, § 11, § 12 Abs. 3 lit. f, § 13, § 14, § 15, § 16 Abs. 1 lit. p, § 18, § 19 und § 23 Abs. 1 bis 5 sind jedoch nicht anzuwenden. § 7 Abs. 7 gilt mit der Maßgabe, dass das wöchentliche Mindeststundenausmaß für die Bereithaltung zur Teilnahme an der Auswahl, Planung und Durchführung der beruflichen Maßnahmen der Rehabilitation gilt. § 12 Abs. 1 Z 1 ist bei Personen, die aus einem aufrechten Dienstverhältnis keinen Entgeltanspruch mehr haben und deren Anspruch auf eine Geldleistung der Krankenversicherung erschöpft ist, nicht anzuwenden.
-(6) Der um 22 vH erhöhte Grundbetrag des Arbeitslosengeldes gemäß Abs. 4 ist für die Dauer der Teilnahme an Maßnahmen der beruflichen Rehabilitation jährlich mit Wirksamkeit ab 1. Jänner mit dem Anpassungsfaktor des betreffenden Kalenderjahres (§ 108f ASVG) zu vervielfachen.
+(6) Der um 22 vH erhöhte Grundbetrag des Arbeitslosengeldes gemäß Abs. 4 ist für die Dauer der Teilnahme an Maßnahmen der beruflichen Rehabilitation jährlich mit Wirksamkeit ab 1. Jänner mit dem Anpassungsfaktor des betreffenden Kalenderjahres (§ 108f ASVG) zu vervielfachen. In den Jahren 2026 und 2027 erfolgt keine Valorisierung mit dem Anpassungsfaktor (§ 108f ASVG).
 
 ## Art. 2 § 40
 <!-- {"label":"Art. 2 § 40","id":"NOR40210705","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -668,11 +671,11 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (6) Personen, die in den Monaten November bis Dezember 2021 im Anschluss an Arbeitslosengeld oder Notstandshilfe Krankengeld gemäß § 41 für mindestens 32 Tage bezogen haben, erhalten zur Abdeckung des Sonderbedarfs aufgrund der COVID-19-Krise eine Einmalzahlung in Höhe von 150 Euro. § 66 Abs. 1 zweiter bis vierter Satz gelten sinngemäß auch für diese Einmalzahlung. Der Bund hat abweichend von § 42 Abs. 2 dem Krankenversicherungsträger die ausgewiesenen tatsächlichen Kosten für die Einmalzahlung aus dem COVID-19 Krisenbewältigungsfonds, eingerichtet mit Bundesgesetz BGBl. I Nr. 12/2020, zu ersetzen.
 
 ## Art. 2 § 42
-<!-- {"label":"Art. 2 § 42","id":"NOR40210698","since":"2018-07-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"Art. 2 § 42","id":"NOR40269863","since":"2026-01-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Beiträge und Meldungen zur Krankenversicherung**
 § 42. (1) Die Aufwendungen der Träger der Krankenversicherung für an Leistungsbezieher nach diesem Bundesgesetz zu erbringende Leistungen sind durch einen Krankenversicherungsbeitrag in der Höhe von 7,55 vH der bezogenen Leistung, ohne Berücksichtigung eines allfälligen Zusatzbetrages gemäß § 20 Abs. 6, abzugelten.
-(2) Überdies sind die Aufwendungen der Träger der Krankenversicherung für an Leistungsbezieher nach diesem Bundesgesetz zu erbringende Leistungen für Krankengeld vom 4. bis 56. Krankenstandstag pro Krankenstandsfall abzugelten. Die Abgeltung hat monatlich gemeinsam mit dem Krankenversicherungsbeitrag auf der Grundlage der Anzahl der entsprechenden Krankenstandstage und der durchschnittlichen Höhe der Leistungen des zweitvorangegangenen Jahres in der Höhe eines Zwölftels der entsprechenden Jahresaufwendungen zu erfolgen. Nach Vorliegen der Anzahl der entsprechenden Krankenstandstage und der durchschnittlichen Höhe der Leistungen des jeweiligen Vorjahres ist der Differenzbetrag zwischen geleisteter und auf Grund der Jahresdaten ermittelter Höhe der Abgeltung im zweiten Quartal des laufenden Jahres auszugleichen.
+(2) Überdies sind die Aufwendungen der Träger der Krankenversicherung für an Leistungsbezieher nach diesem Bundesgesetz zu erbringende Leistungen für Krankengeld ab dem vierten Tag der Erkrankung pro Krankenstandsfall abzugelten. Die Abgeltung hat monatlich gemeinsam mit dem Krankenversicherungsbeitrag auf der Grundlage der Anzahl der entsprechenden Tage der Erkrankung und der durchschnittlichen Höhe der Leistungen des zweitvorangegangenen Jahres in der Höhe eines Zwölftels der entsprechenden Jahresaufwendungen zu erfolgen. Nach Vorliegen der Anzahl der entsprechenden Tage der Erkrankung und der durchschnittlichen Höhe der Leistungen des jeweiligen Vorjahres ist der Differenzbetrag zwischen geleisteter und auf Grund der Jahresdaten ermittelter Höhe der Abgeltung im zweiten Quartal des laufenden Jahres auszugleichen.
 (3) Die Beiträge zur Krankenversicherung werden aus den Mitteln der Arbeitslosenversicherung bestritten.
 (4) Meldungen, die nach den Vorschriften der gesetzlichen Krankenversicherung dem Dienstgeber obliegen, hat die regionale Geschäftsstelle zu erstatten. Die Bundesministerin oder der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz kann durch Verordnung Bestimmungen über die Vereinfachung des Meldewesens und über die Art der Entrichtung der Beiträge erlassen.
 (5) Abweichend von Abs. 1 beträgt der Beitrag zur Krankenversicherung in den Jahren 2005 bis 2007 7,5 vH und ab dem Jahr 2008 7,65 vH der bezogenen Leistung.
@@ -1177,7 +1180,7 @@ Abs. 1 zweiter bis vierter Satz gelten auch für diese Einmalzahlung.
 (19) Die §§ 26 und 26a jeweils samt Überschrift treten mit Ablauf des 31. März 2025 außer Kraft.
 
 ## Art. 7 § 81
-<!-- {"label":"Art. 7 § 81","id":"NOR40268882","since":"2025-04-01","amended_by":"BGBl. I Nr. 7/2025"} -->
+<!-- {"label":"Art. 7 § 81","id":"NOR40269865","since":"2026-01-01","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Übergangsrecht**
 § 81. (1) Dienstnehmer, die ihren Anspruch auf Arbeitslosengeld nach Ablauf des 31. Juli 1993 geltend machen, haben Anspruch auf Arbeitslosengeld gemäß § 18 Abs. 2 lit. c in der Fassung des Bundesgesetzes BGBl. Nr. 682/1991 und der auf Grund des § 18 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 232/1988 erlassenen Verordnung des Bundesministers für Arbeit und Soziales, mit der Regionen festgelegt werden, in denen ältere Arbeitnehmer einen längeren Arbeitslosengeldbezug haben, BGBl. Nr. 635/1991, wenn
@@ -1205,9 +1208,10 @@ nach dem 31. Dezember 2001, ist der gemäß § 21 Abs. 3 in der Fassung des Bund
 (17) Gutachten des Kompetenzzentrums Begutachtung der Pensionsversicherungsanstalt zur Beurteilung der Erwerbsfähigkeit gemäß § 252 Abs. 2 Z 3 ASVG sind, sofern sie nicht vom AMS angeordnet wurden, für Personen bis zur Vollendung des 25. Lebensjahres außer Acht zu lassen. Gutachten, die nach dem 1. Jänner 2023 vom Arbeitsmarktservice angeordnet wurden, sind bis zur Vollendung des 25. Lebensjahres unbeachtlich.
 (18) § 20 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2020 sowie § 20 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2023 sind für Maßnahmen, die bis Ende Dezember 2023 begonnen haben, weiterhin anzuwenden.
 (19) § 26 und § 26a gelten für Personen, deren Bezug von Weiterbildungsgeld oder von Bildungsteilzeitgeld spätestens am 31. März 2025 begonnen hat, für die verbleibende, zuerkannte Bezugsdauer weiter. Diese gelten auch für Personen, die die Bildungskarenz oder Bildungsteilzeit nachweislich spätestens am 28. Februar 2025 vereinbart haben und die Bildungsmaßnahme spätestens am 31. Mai 2025 beginnt.
+(20) Personen, die am 1. Jänner 2026 geringfügig beschäftigt sind und die Voraussetzung gemäß § 12 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, erfüllen, können die geringfügige Beschäftigung nach diesen Voraussetzungen fortführen. Personen, die am 1. Jänner 2026 geringfügig beschäftigt sind und die Voraussetzung gemäß § 12 Abs. 2 in der Fassung des genannten Bundesgesetzes nicht erfüllen, haben die geringfügige Beschäftigung bis Ablauf des 31. Jänner 2026 zu beenden, damit Arbeitslosigkeit ab 1. Jänner 2026 gegeben ist.
 
 ## Art. 7 § 82
-<!-- {"label":"Art. 7 § 82","id":"NOR40255761","since":"2024-01-01","amended_by":"BGBl. I Nr. 118/2023"} -->
+<!-- {"label":"Art. 7 § 82","id":"NOR40270649","since":"2026-01-01","amended_by":"BGBl. I Nr. 47/2025"} -->
 
 **Übergangsregelungen für Altersteilzeitvereinbarungen**
 § 82. (1) Einem Arbeitgeber, der auf Grund einer Altersteilzeitvereinbarung, die nach dem 31. März 2003 und vor dem 1. Jänner 2004 wirksam geworden ist, Anspruch auf Altersteilzeitgeld gemäß § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 hat, gebührt Altersteilzeitgeld für Personen, die auf Grund der Erhöhung des für einen Anspruch auf Alterspension erforderlichen Mindestalters nicht mit dem Ende der ursprünglichen Altersteilzeitvereinbarung in Pension gehen können, bei Verlängerung der Altersteilzeitvereinbarung und Erfüllung der übrigen Voraussetzungen nach der bisherigen Rechtslage längstens bis zum Ablauf des Kalendermonates nach Erreichung des frühestmöglichen Pensionsanfallsalters.
