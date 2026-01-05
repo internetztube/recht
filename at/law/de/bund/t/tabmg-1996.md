@@ -137,13 +137,13 @@ Der Empfänger hat den Beleg zu seinen Aufzeichnungen zu nehmen. Der Großhändl
 (3) Die festgelegten Geschäfts- und Lieferbedingungen sowie jede Änderung sind unverzüglich dem Bundesministerium für Finanzen, der Monopolverwaltung GmbH und dem Bundesgremium der Tabaktrafikanten vorzulegen. Sofern das Bundesministerium für Finanzen nach allfälliger Einbindung des Bundesgremiums der Tabaktrafikanten binnen vierzehn Tagen gegenüber dem Großhändler keinen Einspruch erhebt, erlangen die Änderungen ihre Gültigkeit.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40211329","since":"2019-04-01","amended_by":"BGBl. I Nr. 5/2019"} -->
+<!-- {"label":"§ 11","id":"NOR40273436","since":"2026-01-05","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Meldepflichten**
 § 11. (1) Jeder Großhändler hat dem Bundesministerium für Finanzen die monatlichen Umsätze an Tabakerzeugnissen mit Tabaktrafikanten (Menge und Wert zu Kleinverkaufspreisen), gegliedert nach Gattungen, bei Zigaretten auch nach Preisklassen in Stück, bei Feinschnitttabaken und Tabak zum Erhitzen auch nach Preisklassen in Gramm Tabak, und nach der Art der belieferten Tabaktrafiken zu melden.
-(2) Die Meldungen nach Abs. 1 sind jeweils bis längstens zum Ende des darauffolgenden Kalendermonats zu erstatten.
-(3) Jeder Großhändler hat der Monopolverwaltung GmbH über die verkauften Tabakerzeugnisse eines Kalendermonats die wertmäßigen Monatsumsätze (Wert zu Kleinverkaufspreisen) und die mengenmäßigen Monatsabsätze in Stück und in Gramm, gegliedert nach Sorten, je belieferten Tabaktrafikanten bis zum 15. des darauffolgenden Monats zu melden und auf Anfrage alle Umsätze an Tabakerzeugnissen, die mit bestimmten Tabaktrafikanten innerhalb bestimmter Perioden getätigt worden sind.
-(4) Jeder Großhändler hat der Monopolverwaltung GmbH die Beträge der Nettohandelsspannen für Tabakerzeugnisse eines Kalenderjahres, gegliedert nach den belieferten Tabaktrafikanten, bis zum 15. Jänner des darauffolgenden Jahres zu melden und auf Anfrage die Beträge aller Nettohandelsspannen für Tabakerzeugnisse aus Umsätzen, die mit bestimmten Tabaktrafikanten innerhalb bestimmter Perioden getätigt worden sind.
+(2) Die Meldungen nach Abs. 1 sind jeweils bis längstens zum Ende des darauffolgenden Kalendermonats zu erstatten. Abweichend davon ist die Meldung für Dezember bis zum nachfolgenden 10. Jänner zu erstatten.
+(3) Jeder Großhändler hat der Monopolverwaltung GmbH über die verkauften Tabakerzeugnisse eines Kalendermonats die wertmäßigen Monatsumsätze (Wert zu Kleinverkaufspreisen) und die mengenmäßigen Monatsabsätze in Stück und in Gramm, gegliedert nach Sorten, je belieferten Tabaktrafikanten bis zum 10. des darauffolgenden Monats zu melden und auf Anfrage alle Umsätze an Tabakerzeugnissen, die mit bestimmten Tabaktrafikanten innerhalb bestimmter Perioden getätigt worden sind.
+(4) Jeder Großhändler hat der Monopolverwaltung GmbH die Beträge der Nettohandelsspannen für Tabakerzeugnisse eines Kalenderjahres, gegliedert nach den belieferten Tabaktrafikanten, bis zum 10. Jänner des darauffolgenden Jahres zu melden und auf Anfrage die Beträge aller Nettohandelsspannen für Tabakerzeugnisse aus Umsätzen, die mit bestimmten Tabaktrafikanten innerhalb bestimmter Perioden getätigt worden sind.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12054693","since":"1996-01-01"} -->
