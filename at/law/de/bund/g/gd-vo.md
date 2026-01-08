@@ -13,7 +13,7 @@ language_status: "official"
 # Gesundheitsdokumentationsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40267054","since":"2024-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40275142","since":"2026-01-08","amended_by":"BGBl. II Nr. 4/2026"} -->
 
 **Geltungsbereich**
 § 1. (1) Diese Verordnung gilt für die Dokumentation und Übermittlung von Daten aus dem ambulanten und stationären Bereich gemäß den Hauptstücken A bis C des Bundesgesetzes über die Dokumentation im Gesundheitswesen, BGBl. Nr. 745/1996, in der Fassung BGBl. I Nr. 191/2023. Sie ist auf folgende Datenübermittlungen anzuwenden:
@@ -25,14 +25,14 @@ language_status: "official"
   - a) zwischen den Trägern landesgesundheitsfondsfinanzierter Krankenanstalten, den Landesgesundheitsfonds, den Landeshauptleuten und dem für das Gesundheitswesen zuständigen Bundesministerium sowie
   - b) zwischen den Trägern nicht-landesgesundheitsfondsfinanzierter Krankenanstalten und dem für das Gesundheitswesen zuständigen Bundesministerium sowie
 - 4. zwischen der beim Dachverband eingerichteten Pseudonymisierungsstelle und dem für das Gesundheitswesen zuständigen Bundesministerium.
-(2) Diese Verordnung gilt für die Datenübermittlungen zwischen Leistungserbringern/ Leistungserbringerinnen im extramuralen und intramuralen ambulanten Bereich, den Sozialversicherungsträgern und dem Dachverband nur im Ausmaß von § 5 Abs. 7 sowie § 6 Abs. 1 und Abs. 2.
+(2) Diese Verordnung gilt für die Datenübermittlungen zwischen Leistungserbringern/ Leistungserbringerinnen im extramuralen und intramuralen ambulanten Bereich, den Sozialversicherungsträgern, den Krankenfürsorgeanstalten und dem Dachverband nur im Ausmaß von § 5 Abs. 7 sowie § 6 Abs. 1 und Abs. 2.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40267055","since":"2024-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40275143","since":"2026-01-08","amended_by":"BGBl. II Nr. 4/2026"} -->
 
 **Dokumentationspflichten**
 § 2. (1) Die Träger von landesgesundheitsfondsfinanzierten Krankenanstalten haben für die Patientinnen/Patienten ihrer Krankenanstalten Diagnosen- und Leistungsdaten im ambulanten und stationären Bereich sowie für ihre Krankenanstalten die Krankenanstalten- und Kostenstellen-Statistik, den Kostenstellenplan, Daten über die medizinisch-technischen Großgeräte sowie Daten zum Berichtswesen über den Krankenanstalten-Rechnungsabschluss zu erfassen.
-(2) Die Träger von nicht-landesgesundheitsfondsfinanzierten Krankenanstalten – mit Ausnahme der selbstständigen Ambulatorien – haben für die Patientinnen/Patienten ihrer Krankenanstalten Diagnosen- und Leistungsdaten im stationären Bereich sowie für ihre Krankenanstalten eine Krankenanstalten-Statistik zu erfassen, die das beschäftigte Personal (gegliedert nach Gruppen), die medizinisch-technische Ausstattung und weitere Leistungsdaten beinhaltet. Die Unfallversicherungsträger haben für die Patientinnen/Patienten ihrer Akutkrankenanstalten zusätzlich Diagnosen- und Leistungsdaten im ambulanten Bereich zu erfassen.
+(2) Die Träger von nicht-landesgesundheitsfondsfinanzierten Krankenanstalten – mit Ausnahme der selbstständigen Ambulatorien – haben für die Patientinnen/Patienten ihrer Krankenanstalten Diagnosen- und Leistungsdaten im stationären Bereich sowie für ihre Krankenanstalten eine Krankenanstalten-Statistik zu erfassen, die das beschäftigte Personal (gegliedert nach Gruppen), die medizinisch-technische Ausstattung und weitere Leistungsdaten beinhaltet. Die Unfallversicherungsträger sowie die Krankenfürsorgeanstalten haben für die Patientinnen/Patienten ihrer Akutkrankenanstalten zusätzlich Diagnosen- und Leistungsdaten im ambulanten Bereich zu erfassen.
 (3) Die Träger von bettenführenden Krankenanstalten, die Intensivüberwachungs- oder Intensivbehandlungseinheiten vorhalten, haben für Patientinnen/Patienten, die auf diesen Einheiten behandelt werden, im Rahmen der Diagnosen- und Leistungsdokumentation nach Maßgabe des § 3 zusätzlich Intensivdaten zu erfassen.
 
 ## § 3
@@ -50,7 +50,7 @@ language_status: "official"
 § 4. Die Jahresmeldung hat die gemäß § 2 zu erfassenden Daten sowie jene Daten zu enthalten, die auf Grund der Kostenrechnungsverordnung für landesfondsfinanzierte Krankenanstalten, BGBl. II Nr. 638/2003, in der jeweils geltenden Fassung, und der Krankenanstalten-Rechnungsabschluss-Berichtsverordnung, BGBl. II Nr. 405/2009, in der jeweils geltenden Fassung, zu melden sind.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40267071","since":"2026-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40275144","since":"2026-01-08","amended_by":"BGBl. II Nr. 4/2026"} -->
 
 **Datenübermittlungen**
 § 5. (1) Sämtliche Datenübermittlungen haben verschlüsselt zu erfolgen. Darüber hinaus hat
@@ -62,7 +62,7 @@ zu erfolgen.
 (4) Die Jahresmeldung gemäß § 4 besteht für die Träger von nicht-landesgesundheitsfondsfinanzierten Krankenanstalten aus den in der Anlage 2 definierten Satzarten X01 bis X07, L01 bis L04, K01 bis K08, G01 und G02 sowie S11. Im Falle, dass Intensivdaten gemäß § 3 gemeldet werden, sind auch diese Daten (Satzarten I11 und I12) Teil der Jahresmeldung.
 (5) Die Datenübermittlung zwischen dem Dachverband und dem für das Gesundheitswesen zuständigen Bundesministerium besteht aus den in der Anlage 2 definierten Satzarten X01 bis X04 und E01.
 (6) Die Datenübermittlung zwischen der beim Dachverband eingerichteten Pseudonymisierungsstelle und dem für das Gesundheitswesen zuständigen Bundesministerium besteht aus der in der Anlage 2 definierten Satzart P01.
-(7) Die Leistungserbringerinnen/Leistungserbringer aus dem extramuralen ambulanten Bereich sowie die Träger der Sozialversicherung und der Krankenfürsorgeanstalten – letztere, wenn sie die Daten ihrer Versicherten EDV-unterstützt verwalten – haben die Daten so zu übermitteln, dass zu jedem Kontakt eines Patienten/einer Patientin eine Befüllung der Satzarten X01 bis X03 und E01 durch den Dachverband sowie eine Befüllung der Satzart P01 durch die beim Dachverband eingerichtete Pseudonymisierungsstelle möglich ist, selbst wenn zum Kontakt keine Leistungsabrechnung, und somit Befüllung der Satzart X04, erfolgt.
+(7) Die Leistungserbringerinnen/Leistungserbringer aus dem extramuralen ambulanten Bereich sowie die Träger der Sozialversicherung und die Krankenfürsorgeanstalten haben die Daten so zu übermitteln, dass zu jedem Kontakt eines Patienten/einer Patientin eine Befüllung der Satzarten X01 bis X03 und E01 durch den Dachverband sowie eine Befüllung der Satzart P01 durch die beim Dachverband eingerichtete Pseudonymisierungsstelle möglich ist, selbst wenn zum Kontakt keine Leistungsabrechnung, und somit Befüllung der Satzart X04, erfolgt.
 (8) Die Meldung der Daten zum Berichtswesen über den Krankenanstalten-Rechnungsabschluss besteht aus den in Anlage 2 definierten Satzarten B01 bis B06.
 (9) Im Fall von fehlenden Daten sind diese umgehend zu übermitteln.
 (10) Im Fall von nachträglich zu korrigierenden Daten ist die entsprechende Meldung zu korrigieren und umgehend in vollständigem Umfang nochmals zu übermitteln.
@@ -115,7 +115,7 @@ vorsehen.
 (3) Jede am Berichtswesen beteiligte Institution hat nachweislich sicherzustellen, dass jede/jeder zugriffsberechtigte Mitarbeiterin/Mitarbeiter vor dem Zugriff auf die Daten bzw. vor der Nutzung des Dokumentations- und Informationssystems für Analysen im Gesundheitswesen (DIAG) eine Verschwiegenheitserklärung abgegeben hat.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40267065","since":"2024-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40275145","since":"2026-01-08","amended_by":"BGBl. II Nr. 4/2026"} -->
 
 **Inkrafttretens- und Schlussbestimmungen**
 § 12. (1) Diese Verordnung, ausgenommen § 5 Abs. 7 und § 6 Abs. 2, tritt rückwirkend mit 1. Jänner 2024 in Kraft und ist erstmals auf die Datenmeldungen für das Berichtsjahr 2024 anzuwenden.
@@ -123,9 +123,10 @@ vorsehen.
 (3) Abweichend von Abs. 1 tritt diese Verordnung für die Diagnosedokumentation von Leistungserbringerinnen/Leistungserbringern des extramuralen ambulanten Bereichs mit 1. Jänner 2026 in Kraft und ist erstmals auf die Datenmeldungen für das Berichtsjahr 2026 anzuwenden.
 (4) Mit Inkrafttreten dieser Verordnung gemäß Abs. 1 tritt die Verordnung der Bundesministerin für Gesundheit und Frauen über die Dokumentation und Meldung von Daten aus dem ambulanten und stationären Bereich (Gesundheitsdokumentationsverordnung – GD-VO), BGBl. II Nr. 25/2017, außer Kraft.
 (5) Für das Berichtsjahr 2023 ist die Verordnung gemäß Abs. 4 weiterhin anzuwenden.
+(6) Die in dieser Verordnung verwendeten Begriffe „spitalsambulant“ und „intramural ambulant“ sind als Synonym zu verstehen.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40267066","since":"2024-01-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40275160","since":"2026-01-08","amended_by":"BGBl. II Nr. 4/2026"} -->
 
 **Anlage 1**
 **1. IT-spezifische Erläuterungen**
@@ -146,7 +147,8 @@ Innerhalb einer Datei sind die einzelnen Satzarten folgendermaßen sortiert zu �
 | 3. Satzarten L01–L04 |
 | 4. Satzarten K02–K16, G01–G02 (nur bei Jahresmeldung zu melden) |
 | 5. Satzarten B01–B06 |
-| 6. Satzart S11 |
+| 6. Satzart A01 |
+| 7. Satzart S11 |
 **1.3. Spezielle Regelungen für den extramuralen Bereich sowie für die Pseudonyme des stationären und spitalsambulanten Bereichs**
 Die Daten werden unter Verwendung gängiger Verschlüsselungsmethoden und in mehrfach gepacktem Format übermittelt. Die Paketierung der Daten erfolgt dabei in mehreren Schichten, wobei in der obersten Schicht eines Pakets eine Steuerdatei im XML-Format („ddxx.paketinfo.xml“ – xx = Trägercode der anliefernden Stelle) enthalten ist, die den Dateninhalt beschreibt.
 Innerhalb des Pakets befindet sich dann je Satzart und – für den extramuralen Bereich – Träger der Sozialversicherung ein eigenes ZIP-Archiv, das die eigentliche(n) Satzarten-Datei(en) enthält. Für eine Satzarten-Datei gilt dabei die Namenskonvention „{Trägercode}{Jahr}{Quartal}{Bezeichnung der Satzart}_{LFNDNR}.txt“.
@@ -172,7 +174,7 @@ Bei allen mit einem Funktionscode zu befüllenden Datenfeldern ist, sofern nicht
 Im Rahmen der Intensivdokumentation gilt generell für alle Datenfelder, dass ein nicht befülltes Datenfeld „nicht erhoben“ bzw. „nicht pathologisch“ bedeutet. Bei Dezimalzahlen ist das Dezimaltrennzeichen in Abhängigkeit vom jeweiligen Datenformat explizit anzugeben, wobei ausschließlich das Komma gültig ist (z. B. 6,78).
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40267067","since":"2024-01-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40275161","since":"2026-01-08","amended_by":"BGBl. II Nr. 4/2026"} -->
 
 **Anlage 2**
 **Aufbau der Jahresmeldung**
@@ -216,6 +218,7 @@ Im Rahmen der Intensivdokumentation gilt generell für alle Datenfelder, dass ei
 | Satzart B04 | Quellen- und Verwendungsanalyse (QVA) |
 | Satzart B05 | Erlösstruktur (ES) |
 | Satzart B06 | Zuschussstruktur (ZS) |
+| Satzart A01 | Antiinfektiva-Abrufe |
 | Satzart S11 | Prüf- und Summensatz |
 Die einzelnen Satzarten enthalten die folgenden Datenfelder. Schlüsselfelder, also Datenfelder, die in ihrer Kombination einen Datensatz eindeutig identifizieren, sind dabei grau hinterlegt dargestellt. Alle Satzarten bzw. Datenfelder sind verpflichtend zu befüllen, sofern über Fußnoten keine anderen Festlegungen getroffen werden.
 **2. Satzarten im Detail**
@@ -530,6 +533,7 @@ Die einzelnen Satzarten enthalten die folgenden Datenfelder. Schlüsselfelder, a
 | Berufssitz/Dienstort – Postleitzahl | 4 | numerisch |
 | Berufssitz/Dienstort – Gemeindecode | 5 | numerisch |
 | Organisationsform | 1 | alphanumerisch |
+| Pseudonym Leistungserbringer/Leistungserbringerin | 88 | Alphanumerisch |
 | Leistungserbringer-ID | 64 | alphanumerisch |
 | Krankenanstaltennummer/Nummer des selbständigen Ambulatoriums | 6 | alphanumerisch | 2) |
 | 1) | Für den spitalsambulanten und stationären Bereich ist diese Satzart nicht zu melden. |
@@ -914,6 +918,22 @@ Die einzelnen Satzarten enthalten die folgenden Datenfelder. Schlüsselfelder, a
 | ZuschussartIndex | 3 | alphanumerisch |
 | Zuschuss | 10 | numerisch |
 | 1) | Für den extramuralen ambulanten Bereich sowie für nicht-landesgesundheitsfondsfinanzierte Krankenanstalten ist diese Satzart nicht zu melden. |
+**Satzart A01 – Antiinfektiva-Abrufe 1)**
+| Feld | Maximale Länge | Datenformat |
+| Satzartenkennzeichen | 3 | alphanumerisch |
+| Jahr | 4 | numerisch |
+| Monat | 2 | numerisch |
+| Krankenanstaltennummer | 6 | alphanumerisch |
+| Bettenführende bzw. nicht-bettenführende Hauptkostenstelle – Funktionscode | 8 | numerisch | 2) |
+| Bezugsland | 2 | alphanumerisch |
+| Pharmazentralnummer | 15 | alphanumerisch |
+| Handelsname | 100 | alphanumerisch |
+| Abgerufene Packungen | 10 | numerisch |
+| Menge je Packungseinheit | 10 | numerisch |
+| Packungseinheit | 10 | alphanumerisch |
+| ATC-Code | 10 | alphanumerisch |
+- 1) Diese Satzart ist ab dem Berichtsjahr 2025 zu melden. Für nicht-landesgesundheitsfondsfinanzierte Krankenanstalten sowie für den extramuralen ambulanten Bereich ist diese Satzart nicht zu melden.
+- 2) Informationen zu nicht-bettenführenden Hauptkostenstellen sind nur zu melden, sofern diese Informationen systematisch erfasst werden.
 **Satzart S11 – Prüf- und Summensatz 1)**
 | Feld | Maximale Länge | Datenformat |
 | Satzartenkennzeichen | 3 | alphanumerisch |
@@ -956,6 +976,7 @@ Die einzelnen Satzarten enthalten die folgenden Datenfelder. Schlüsselfelder, a
 | Anzahl übermittelte Sätze Satzart B04 | 10 | numerisch |
 | Anzahl übermittelte Sätze Satzart B05 | 10 | numerisch |
 | Anzahl übermittelte Sätze Satzart B06 | 10 | numerisch |
+| Anzahl übermittelte Sätze Satzart A01 | 10 | Numerisch |
 | Leerfeld | 10 | numerisch |
 | Anzahl der Fehlersätze | 10 | numerisch |
 | Anzahl der Warningssätze | 10 | numerisch |
