@@ -31,7 +31,7 @@ language_status: "official"
 - 4. „Regelmonate“ Monate nach dem vorgesehenen Bauzeitplan ohne Zuordnung zu einem bestimmten Kalendermonat und ohne Berücksichtigung von konkreten Feiertagen. Ein Regelmonat hat 20 Werktage.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40164628","since":"2014-09-03"} -->
+<!-- {"label":"§ 3","id":"NOR40275201","since":"2026-01-16","amended_by":"BGBl. II Nr. 11/2026"} -->
 
 **Lärmindizes**
 § 3. (1) Für den betriebsbedingten Schall gelten der TagAbendNachtLärmindex Lden und der Nachtlärmindex Lnight gemäß Definition in Anhang 1 der Richtlinie 2002/49/EG über die Bewertung und Bekämpfung von Umgebungslärm, ABl. Nr. L 189 vom 18.07.2002 S. 12.
@@ -43,12 +43,12 @@ language_status: "official"
 - 5. Lr,Bau,Tag,So: der an einem Sonntag im Zeitraum Tag auftretende Beurteilungspegel des Baulärms;
 - 6. Lr,Bau,Abend,So: der an einem Sonntag im Zeitraum Abend auftretende Beurteilungspegel des Baulärms;
 - 7. Lr,Bau,Nacht: der im Zeitraum Nacht auftretende Beurteilungspegel des Baulärms.
-Basis für den baubedingten Schall ist der Abewertete energieäquivalente Dauerschallpegel LAeq gemäß Punkt 3.1 der ÖNORM ISO 96132:20080701.
+Basis für den baubedingten Schall ist der Abewertete energieäquivalente Dauerschallpegel LAeq gemäß Punkt 3.3 der ÖAL-Richtlinie Nr. 28 Berechnung der Schallausbreitung im Freien und Zuweisung von Lärmpegeln und Bewohnern zu Gebäuden, Ausgabe: 2021-10-01 (Anlage 1).
 (3) Für die Berechnung der Lärmindizes gemäß Abs. 1 und 2 gelten folgende Zeiträume:
 - 1. Tag: 06:00 – 19:00 Uhr,
 - 2. Abend: 19:00 – 22:00 Uhr und
 - 3. Nacht: 22:00 – 06:00 Uhr.
-(4) In die in Abs. 2 und § 11 Abs. 1 erwähnte ÖNORM ISO 96132:20080701 kann über das Portal http://ibr.austrian-standards.at unentgeltlich Einsicht genommen werden.
+(Anm.: Abs. 4 aufgehoben durch BGBl. II Nr. 11/2026)
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40164629","since":"2014-09-03"} -->
@@ -83,10 +83,10 @@ Bei Überschreitung dieser Immissionsgrenzwerte sind vorhabensbedingte Immission
 (5) Vorhabensbedingte Immissionserhöhungen, die vom Betrieb anderer Schallemittenten als der Straße ausgehen, sind zu berechnen und im Einzelfall zu beurteilen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40164632","since":"2014-09-03"} -->
+<!-- {"label":"§ 7","id":"NOR40275202","since":"2026-01-16","amended_by":"BGBl. II Nr. 11/2026"} -->
 
 **Ermittlung und Beurteilung**
-§ 7. (1) Die Lärmemissionen und -immissionen sind nach dem für Straßenverkehrslärm einschlägigen Stand der Technik zu berechnen, wobei bei der Ermittlung der Emissionen Punkt 4.1 (Maßgebende Verkehrsstärken) der RVS 04.02.11 Lärmschutz, Stand 1. März 2006, und Punkt 5.1 (Emissionsschallpegel) der RVS 04.02.11, Stand 31. März 2009, anzuwenden sind (Anlage).
+§ 7. (1) Die Lärmemissionen aus dem Straßenverkehr sind gemäß Punkt 4 (Ermittlung des Schallleistungspegels) der RVS 04.02.11 Berechnung von Schallemissionen und Lärmschutz, Stand 1. November 2021, zu berechnen (Anlage 2). Zur Berechnung der Lärmimmissionen aus dem Straßenverkehr ist Punkt 5.2 (Berechnung der Schallausbreitung von Straßen-, Eisenbahn- und Industrie-/Gewerbequellen) der ÖAL-Richtlinie Nr. 28, Ausgabe: 2021-10-01, heranzuziehen (Anlage 1).
 (2) Für die Beurteilung der durch den Betrieb des Bundesstraßenvorhabens bedingten Lärmimmissionen sind der Zustand zum Prognosezeitpunkt ohne das Vorhaben (Nullplanfall) und der durch das Vorhaben geänderte Zustand zum Prognosezeitpunkt (Vorhabensplanfall) heranzuziehen.
 
 ## § 8
@@ -141,10 +141,10 @@ Bei Überschreitung dieser Grenzwerte ist der Baulärm im Einzelfall zu beurteil
 (7) Feiertage sind wie Sonntage zu beurteilen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40164636","since":"2014-09-03"} -->
+<!-- {"label":"§ 11","id":"NOR40275203","since":"2026-01-16","amended_by":"BGBl. II Nr. 11/2026"} -->
 
 **Ermittlung und Beurteilung**
-§ 11. (1) Die Beurteilungspegel gemäß § 3 Abs. 2 sind nach ÖNORM ISO 9613-2:2008-07-01 zu berechnen und der Ermittlung des Beurteilungspegels sind Einwirkzeiten einzelner Bauvorgänge und die Verkehrszahlen für den Baustellenverkehr zugrunde zu legen.
+§ 11. (1) Die Beurteilungspegel gemäß § 3 Abs. 2 sind nach Punkt 5.2 (Berechnung der Schallausbreitung von Straßen-, Eisenbahn- und Industrie-/Gewerbequellen) der ÖAL-Richtlinie Nr. 28, Ausgabe: 2021-10-01 (Anlage 1), zu berechnen und der Ermittlung des Beurteilungspegels sind Einwirkzeiten einzelner Bauvorgänge und die Verkehrszahlen für den Baustellenverkehr zugrunde zu legen.
 (2) Bei der Ermittlung des Beurteilungspegels gemäß § 3 Abs. 2 sind die Schallimmissionen des Baulärms grundsätzlich mit einem Anpassungswert von + 5,0 dB zu versehen. Dies gilt jedoch nicht für den Baustellenverkehr, soweit er mit dem Verkehrslärm von öffentlichen Straßen vergleichbar ist.
 (3) Überschreiten die baubedingten Immissionen an Werktagen am Tag die Schwellenwerte gemäß § 10 Abs. 1 nicht länger als einen Monat pro Baujahr, so darf der Beurteilungspegel Lr,Bau,Tag,W um 3,0 dB vermindert werden. Werden Schwellenwerte gemäß § 10 Abs. 2 oder 3 der Beurteilung zugrunde gelegt, gilt Satz 1 ab Überschreitung dieser Schwellenwerte.
 
@@ -178,14 +178,21 @@ Bei Überschreitung dieser Grenzwerte ist der Baulärm im Einzelfall zu beurteil
 § 15. Soweit sich die in dieser Verordnung verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für beide Geschlechter. Bei der Anwendung dieser Bezeichnungen auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40164641","since":"2014-09-03"} -->
+<!-- {"label":"§ 16","id":"NOR40275204","since":"2026-01-16","amended_by":"BGBl. II Nr. 11/2026"} -->
 
-**Übergangsbestimmungen**
+**Inkrafttretens- und Übergangsbestimmung**
 § 16. (1) Bei Bundesstraßenvorhaben, die vor Inkrafttreten dieser Verordnung bei der Behörde zur Genehmigung eingereicht wurden, ist es zulässig, anstelle des Anpassungswertes gemäß § 11 Abs. 2 auch andere dem Stand der Technik entsprechende Anpassungswerte zu verwenden.
 (2) Auf Bundesstraßenvorhaben, die vor Inkrafttreten dieser Verordnung bei der Behörde zur Genehmigung eingereicht wurden und keiner UVP-Pflicht unterliegen, ist der 3. Abschnitt nicht anzuwenden.
+(3) § 3 Abs. 2, § 7 Abs. 1, § 11 Abs. 1 sowie die Anlagen 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 11/2026 treten mit Ablauf des Tages der Kundmachung in Kraft und sind auf Bundesstraßenvorhaben anzuwenden, die zu diesem Zeitpunkt anhängig sind oder ab diesem Zeitpunkt anhängig werden. Auf Änderungen nach § 24g und § 24h UVP-G 2000 sowie § 4a BStG 1971 von Bundesstraßenvorhaben, für welche ein Genehmigungsverfahren gemäß § 24 Abs. 1 UVP-G 2000 oder § 4 Abs. 1 BStG 1971 vor dem Inkrafttreten der Verordnung BGBl. II Nr. 11/2026 rechtskräftig abgeschlossen wurde, ist die Bundesstraßen-Lärmimmissionsschutzverordnung in der Fassung BGBl. II Nr. 215/2014 anzuwenden. Gleichzeitig tritt § 3 Abs. 4 außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40164642","since":"2014-09-03"} -->
+<!-- {"label":"Anl. 1","id":"NOR40275205","since":"2026-01-16","amended_by":"BGBl. II Nr. 11/2026"} -->
 
-**LÄRMSCHUTZ Auszug aus RVS 04.02.11**
+**ÖAL-Richtlinie Nr. 28**
+(Anm.: Anlage als PDF dokumentiert)
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR40275207","since":"2026-01-16","amended_by":"BGBl. II Nr. 11/2026"} -->
+
+**BERECHNUNG VON SCHALLEMISSIONEN UND LÄRMSCHUTZ Auszug aus RVS 04.02.11**
 (Anm.: Anlage als PDF dokumentiert)
