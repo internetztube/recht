@@ -13,12 +13,12 @@ language_status: "official"
 # EAG-Marktprämienverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40260905","since":"2024-03-15","amended_by":"BGBl. II Nr. 77/2024"} -->
+<!-- {"label":"§ 1","id":"NOR40275225","since":"2026-01-17","amended_by":"BGBl. II Nr. 13/2026"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
 **Anwendungsbereich**
-§ 1. Diese Verordnung legt nähere Bestimmungen zur Gewährung von Marktprämien nach dem 1. Hauptstück des 2. Teils des Erneuerbaren-Ausbau-Gesetzes (EAG), BGBl. I Nr. 150/2021, in der Fassung des Bundesgesetzes BGBl. I Nr. 198/2023, fest. Die Verordnung regelt insbesondere:
+§ 1. Diese Verordnung legt nähere Bestimmungen zur Gewährung von Marktprämien nach dem 1. Hauptstück des 2. Teils des Erneuerbaren-Ausbau-Gesetzes (EAG), BGBl. I Nr. 150/2021, in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2025, fest. Die Verordnung regelt insbesondere:
 - 1. die Höchstpreise für Gebote in Ausschreibungsverfahren für Photovoltaikanlagen, Anlagen auf Basis von Biomasse und Windkraftanlagen gemäß den §§ 18 und 38 EAG sowie die Höchstpreise für Gebote für Wind- und Wasserkraftanlagen in gemeinsamen Ausschreibungen gemäß § 44d EAG,
 - 2. die Gebotstermine und das jeweils zur Verfügung stehende Ausschreibungsvolumen gemäß den §§ 31 Abs. 2, 36 Abs. 2, 41 Abs. 2 und 44b Abs. 2 EAG,
 - 3. die Höhe der anzulegenden Werte für die Berechnung der auf Antrag gewährten Marktprämie für Wasserkraftanlagen, Anlagen auf Basis von Biomasse und Anlagen auf Basis von Biogas gemäß § 47 EAG,
@@ -28,18 +28,18 @@ language_status: "official"
 (Anm.: Z 7 aufgehoben durch BGBl. II Nr. 77/2024)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40260906","since":"2024-03-15","amended_by":"BGBl. II Nr. 77/2024"} -->
+<!-- {"label":"§ 2","id":"NOR40275226","since":"2026-01-17","amended_by":"BGBl. II Nr. 13/2026"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Im Sinne dieser Verordnung bezeichnet der Ausdruck
-- 1. „Altlast“ eine Altlast im Sinne des § 2 Abs. 1 des Altlastensanierungsgesetzes, BGBl. Nr. 299/1989, in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2023;
+- 1. „Altlast“ eine Altlast im Sinne des § 2 Z 3 des Altlastensanierungsgesetzes, BGBl. Nr. 299/1989, in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2024;
 - 2. „bauliche Anlage“ ein Objekt, das mit dem Boden kraftschlüssig verbunden ist und dessen Herstellung ein wesentliches Maß an bautechnischen Kenntnissen erfordert;
-- 3. „Bergbaustandort“ eine Fläche eines Bergbaubetriebes im Sinne des § 1 Z 24 des Mineralrohstoffgesetzes, BGBl. I Nr. 38/1999, in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2022;
-- 4. „Deponiefläche“ eine Fläche, auf der sich eine Deponie im Sinne des § 2 Abs. 7 Z 4 des Abfallwirtschaftsgesetzes 2002 (AWG 2002), BGBl. I Nr. 102/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2023, befindet;
+- 3. „Bergbaustandort“ eine Fläche eines Bergbaubetriebes im Sinne des § 1 Z 24 des Mineralrohstoffgesetzes, BGBl. I Nr. 38/1999, in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2025;
+- 4. „Deponiefläche“ eine Fläche, auf der sich eine Deponie im Sinne des § 2 Abs. 7 Z 4 des Abfallwirtschaftsgesetzes 2002 (AWG 2002), BGBl. I Nr. 102/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2024, befindet;
 - 5. „Fußpunkthöhe“ die Seehöhe der Oberkante des Fundaments einer Windkraftanlage bezogen auf das Adria-Mittel-Null;
 - 6. „Gebäude“ eine bauliche Anlage, bei welcher ein überdeckter, allseits oder überwiegend umschlossener Raum vorhanden ist;
 - 7. „Gesamtfläche“ die von den mechanischen Aufbauten einer Photovoltaikanlage umgrenzte Fläche einschließlich Umrandung;
-- 8. „Infrastrukturstandort“ eine Fläche eines bestehenden oder früheren Kraftwerkes oder einer Kläranlage, geeignete Bestandteile einer Bundesstraße im Sinne des § 3 des Bundesstraßengesetzes 1971, BGBl. Nr. 286/1971, in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2023, oder einer Landesstraße, Eisenbahninfrastruktur im Sinne des § 10a des Eisenbahngesetzes 1957 (EisbG), BGBl. Nr. 60/1957, in der Fassung des Bundesgesetzes BGBl. I Nr. 231/2021, sowie Eisenbahnanlagen im Sinne des § 10 EisbG. Zu einem Kraftwerksstandort zählen alle Flächen, die eine funktionelle Einheit mit dem Kraftwerk bilden;
+- 8. „Infrastrukturstandort“ eine Fläche eines bestehenden oder früheren Kraftwerkes oder einer Kläranlage, geeignete Bestandteile einer Bundesstraße im Sinne des § 3 des Bundesstraßengesetzes 1971, BGBl. Nr. 286/1971, in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2023, oder einer Landesstraße, Eisenbahninfrastruktur im Sinne des § 10a des Eisenbahngesetzes 1957 (EisbG), BGBl. Nr. 60/1957, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2025, sowie Eisenbahnanlagen im Sinne des § 10 EisbG. Zu einem Kraftwerksstandort zählen alle Flächen, die eine funktionelle Einheit mit dem Kraftwerk bilden;
 - 9. „Jahresstromproduktion“ die von der Windkraftanlage in einem Betriebsjahr erzeugte Strommenge bzw. die von der Wasserkraftanlage in einem Kalenderjahr erzeugte Strommenge;
 - 10. „Korrekturfaktor“ den von der Standorthöhe und der rotorkreisflächenspezifischen Jahresstromproduktion abhängigen Auf- oder Abschlag in Form eines Prozentsatzes mit zwei Nachkommastellen, um den sich der anzulegende Wert für den Normstandort erhöht oder verringert;
 - 11. „landwirtschaftlich genutzte Fläche“ eine Fläche zur Gewinnung jeglicher Art von pflanzlichen und tierischen Erzeugnissen, eine gemähte, beweidete Fläche und eine ungenutzte Fläche im Bereich der Landwirtschaft;
@@ -55,7 +55,7 @@ language_status: "official"
 - 21. „rotorkreisflächenspezifische Jahresstromproduktion (RJ)“ die Jahresstromproduktion einer Windkraftanlage dividiert durch die Rotorkreisfläche; umfasst das Gebot bzw. der Förderantrag mehrere Anlagen, bezeichnet der Ausdruck die Summe der Jahresstromproduktionen der Anlagen dividiert durch die Summe der Rotorkreisflächen;
 - 22. „Standorthöhe“ die Seehöhe einer Windkraftanlage definiert durch die Fußpunkthöhe; umfasst das Gebot bzw. der Förderantrag mehrere Anlagen, bezeichnet der Ausdruck den arithmetischen Mittelwert der Fußpunkthöhen aller Windkraftanlagen des Windparks;
 - 23. „Standorthöhenanteil“ das Ergebnis der Differenz von Standorthöhe der Anlage und Standorthöhe des Normstandortes dividiert durch 1000.
-(2) Im Übrigen gelten die Begriffsbestimmungen des EAG und des Elektrizitätswirtschafts- und organisationsgesetzes 2010 (ElWOG 2010), BGBl. I Nr. 110/2010, in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2023.
+(2) Im Übrigen gelten die Begriffsbestimmungen des EAG und des Elektrizitätswirtschafts- und organisationsgesetzes 2010 (ElWOG 2010), BGBl. I Nr. 110/2010, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2025.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40260907","since":"2024-03-15","amended_by":"BGBl. II Nr. 77/2024"} -->
@@ -99,47 +99,47 @@ Diese Maßnahmen gelten nicht für Anlagen, die gemäß § 6 Abs. 2 und 3 vom Ab
 (5) Abweichend von Abs. 1 Z 1 sind revitalisierte Wasserkraftanlagen mit einer Engpassleistung bis 1 MW (nach Revitalisierung) und einem Revitalisierungsgrad von bis zu 60% von der Teilnahme an gemeinsamen Ausschreibungen gemäß § 44a EAG ausgeschlossen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40260908","since":"2024-03-15","amended_by":"BGBl. II Nr. 77/2024"} -->
+<!-- {"label":"§ 4","id":"NOR40275227","since":"2026-01-17","amended_by":"BGBl. II Nr. 13/2026"} -->
 
 **2. Abschnitt**
 **Bestimmungen zum Ausschreibungsverfahren**
 **Höchstpreise**
-§ 4. (1) Die Höchstpreise in Cent pro kWh, bis zu denen Gebote in Ausschreibungen beachtet werden, werden für die Kalenderjahre 2024 und 2025 gemäß den §§ 18 Abs. 1 und 2, 38 und 44d EAG wie folgt festgelegt:
-- 1. für neu errichtete und erweiterte Photovoltaikanlagen 8,98 Cent/kWh;
-- 2. für neu errichtete Anlagen auf Basis von Biomasse 19,32 Cent/kWh;
-- 3. für repowerte Anlagen auf Basis von Biomasse 18,14 Cent/kWh;
-- 4. für neu errichtete und erweiterte Windkraftanlagen (Normstandort) 9,60 Cent/kWh;
-- 5. für Wind- und Wasserkraftanlagen in gemeinsamen Ausschreibungen 10,08 Cent/kWh.
+§ 4. (1) Die Höchstpreise in Cent pro kWh, bis zu denen Gebote in Ausschreibungen beachtet werden, werden für die Kalenderjahre 2026 und 2027 gemäß den §§ 18 Abs. 1 und 2, 38 und 44d EAG wie folgt festgelegt:
+- 1. für neu errichtete und erweiterte Photovoltaikanlagen 7,77 Cent/kWh;
+- 2. für neu errichtete Anlagen auf Basis von Biomasse 18,41 Cent/kWh;
+- 3. für repowerte Anlagen auf Basis von Biomasse 16,63 Cent/kWh;
+- 4. für neu errichtete und erweiterte Windkraftanlagen (Normstandort) 9,92 Cent/kWh;
+- 5. für Wind- und Wasserkraftanlagen in gemeinsamen Ausschreibungen 10,17 Cent/kWh.
 (2) Das Gebot für Windkraftanlagen gemäß Abs. 1 Z 4 muss sich auf den Normstandort beziehen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40260909","since":"2024-03-15","amended_by":"BGBl. II Nr. 77/2024"} -->
+<!-- {"label":"§ 5","id":"NOR40275228","since":"2026-01-17","amended_by":"BGBl. II Nr. 13/2026"} -->
 
 **Gebotstermine und Ausschreibungsvolumen**
-§ 5. (1) Für das Kalenderjahr 2024 werden die Kalendertage, an denen die Frist für die Abgabe von Geboten für eine Ausschreibung abläuft (Gebotstermine) sowie das bei einem Gebotstermin zur Verfügung stehende Ausschreibungsvolumen wie folgt festgelegt:
+§ 5. (1) Für das Kalenderjahr 2026 werden die Kalendertage, an denen die Frist für die Abgabe von Geboten für eine Ausschreibung abläuft (Gebotstermine) sowie das bei einem Gebotstermin zur Verfügung stehende Ausschreibungsvolumen wie folgt festgelegt:
 | Technologie | Gebotstermine | Ausschreibungsvolumen |
-| Photovoltaikanlagen | 14.05.2024 | 287 500 kWpeak |
-| 09.07.2024 | 287 500 kWpeak |
-| 24.09.2024 | 287 500 kWpeak |
-| 10.12.2024 | 287 500 kWpeak |
-| Anlagen auf Basis von Biomasse | 18.06.2024 | 15 000 kWel |
-| Windkraftanlagen | 14.05.2024 | 282 000 kW |
-| 02.08.2024 | 100 000 kW |
-| 18.10.2024 | 100 000 kW |
-| 12.12.2024 | 100 000 kW |
-| Gemeinsame Ausschreibung (Wind- und Wasserkraftanlagen) | 27.05.2024 | 40 000 kW |
-(2) Für das Kalenderjahr 2025 werden die Kalendertage, an denen die Frist für die Abgabe von Geboten für eine Ausschreibung abläuft (Gebotstermine) sowie das bei einem Gebotstermin zur Verfügung stehende Ausschreibungsvolumen wie folgt festgelegt:
+| Photovoltaikanlagen | 17.03.2026 | 175 000 kWpeak |
+| 11.06.2026 | 175 000 kWpeak |
+| 24.09.2026 | 175 000 kWpeak |
+| 10.12.2026 | 175 000 kWpeak |
+| Anlagen auf Basis von Biomasse | 11.06.2026 | 7.500 kWel |
+| Windkraftanlagen | 24.03.2026 | 100 000 kW |
+| 23.06.2026 | 100 000 kW |
+| 21.10.2026 | 100 000 kW |
+| 16.12.2026 | 90 000 kW |
+| Gemeinsame Ausschreibung (Wind- und Wasserkraftanlagen) | 27.05.2026 | 20 000 kW |
+(2) Für das Kalenderjahr 2027 werden die Kalendertage, an denen die Frist für die Abgabe von Geboten für eine Ausschreibung abläuft (Gebotstermine) sowie das bei einem Gebotstermin zur Verfügung stehende Ausschreibungsvolumen wie folgt festgelegt:
 | Technologie | Gebotstermine | Ausschreibungsvolumen |
-| Photovoltaikanlagen | 10.02.2025 | 175 000 kWpeak |
-| 22.04.2025 | 175 000 kWpeak |
-| 22.07.2025 | 175 000 kWpeak |
-| 07.10.2025 | 175 000 kWpeak |
-| Anlagen auf Basis von Biomasse | 17.06.2025 | 7 500 kWel |
-| Windkraftanlagen | 07.03.2025 | 200 000 kW |
-| 20.06.2025 | 100 000 kW |
-| 23.09.2025 | 100 000 kW |
-| 12.11.2025 | 100 000 kW |
-| Gemeinsame Ausschreibung (Wind- und Wasserkraftanlagen) | 13.02.2025 | 40 000 kW |
+| Photovoltaikanlagen | 10.02.2027 | 175 000 kWpeak |
+| 22.04.2027 | 175 000 kWpeak |
+| 08.07.2027 | 175 000 kWpeak |
+| 07.10.2027 | 175 000 kWpeak |
+| Anlagen auf Basis von Biomasse | 17.06.2027 | 7 500 kWel |
+| Windkraftanlagen | 09.03.2027 | 100 000 kW |
+| 22.06.2027 | 100 000 kW |
+| 23.09.2027 | 100 000 kW |
+| 16.11.2027 | 90 000 kW |
+| Gemeinsame Ausschreibung (Wind- und Wasserkraftanlagen) | 25.05.2027 | 20 000 kW |
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40247352","since":"2022-10-05"} -->
@@ -164,111 +164,111 @@ Diese Maßnahmen gelten nicht für Anlagen, die gemäß § 6 Abs. 2 und 3 vom Ab
 (4) Die Erfüllung der Anforderungen gemäß Abs. 3 ist in einem landwirtschaftlichen Nutzungskonzept festzuhalten, das nach den in den Allgemeinen Förderbedingungen gemäß § 17 EAG festgelegten Vorgaben auszugestalten ist.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40260910","since":"2024-03-15","amended_by":"BGBl. II Nr. 77/2024"} -->
+<!-- {"label":"§ 7","id":"NOR40275229","since":"2026-01-17","amended_by":"BGBl. II Nr. 13/2026"} -->
 
 **Korrekturfaktor für Windkraftanlagen**
 § 7. (1) Für Windkraftanlagen, die im Rahmen einer Ausschreibung gemäß § 40 EAG einen Zuschlag erhalten haben, ist ein Korrekturfaktor auf den Zuschlagswert gemäß § 43 EAG anzuwenden, der die standortbedingten unterschiedlichen Stromerträge der Windkraftanlage widerspiegelt und jährlich im Nachhinein auf Basis der tatsächlichen Jahresstromproduktion ermittelt wird.
 (2) Der Korrekturfaktor (in Prozent) ermittelt sich aus der rotorkreisflächenspezifischen Jahresstromproduktion eines vollen Betriebsjahres.
 (3) Für Windkraftanlagen mit einer Standorthöhe bis 400 Meter sind folgende Stützwerte anzuwenden, wobei zwischen den jeweils benachbarten Stützwerten eine lineare Interpolation stattfindet:
-| RJ (in kWh/m²) | ≤ 558,8 | 596,50 | 694,0 | 787,1 | ≥ 874,5 |
-| Korrekturfaktor (in %) | +20,00 | +14,09 | 0,00 | -8,79 | -15,18 |
+| RJ (in kWh/m²) | ≤ 550,0 | 560,6 | 651,2 | 737,3 | 830,2 | ≥ 875,0 |
+| Korrekturfaktor (in %) | +15,09 | +13,25 | 0,00 | -8,79 | -16,49 | -19,61“ |
 (4) Für Windkraftanlagen mit einer Standorthöhe ab 1 400 Meter erhöht sich der gemäß Abs. 3 ermittelte Korrekturfaktor additiv um nachfolgende Prozentsätze, wobei zwischen den jeweils benachbarten Stützwerten eine lineare Interpolation stattfindet:
-| RJ (in kWh/m²) | ≤ 558,8 | 600,8 | 606,8 | 709,0 | 807,2 | 874,5 | 944,4 |
-| Erhöhung des Korrekturfaktors (in %) | +8,13 | +7,38 | +7,32 | +6,28 | +5,67 | +5,41 | 0,00 |
+| RJ (in kWh/m²) | ≤ 530,1 | 541,2 | 630,0 | 714,9 | 794,4 | ≥ 832,6 |
+| Erhöhung des Korrekturfaktors (in %) | +7,79 | +7,46 | +6,15 | +5,17 | +5,45 | +5,53 |
 (5) Für Windkraftanlagen mit einer Standorthöhe von über 400 Meter und unter 1 400 Meter erhöht sich der gemäß Abs. 3 ermittelte Korrekturfaktor additiv um das Produkt aus dem Standorthöhenanteil und dem gemäß Abs. 4 ermittelten Erhöhungswert.
-(6) Der insgesamt ermittelte Korrekturfaktor darf +28,12% als Zuschlag und -15,18% als Abschlag nicht über- bzw. unterschreiten.
+(6) Der insgesamt ermittelte Korrekturfaktor darf +15,09% als Zuschlag und -19,61% als Abschlag für Windkraftanlagen mit einer Standorthöhe bis 400 Meter und +22,88% als Zuschlag und -14,08% als Abschlag für Windkraftanlagen mit einer Standorthöhe ab 1 400 Meter nicht über- bzw. unterschreiten.
 (7) Im Fall einer Überschusseinspeisung ist die Jahresstromproduktion als Grundlage für die Berechnung des Korrekturfaktors heranzuziehen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40260911","since":"2024-03-15","amended_by":"BGBl. II Nr. 77/2024"} -->
+<!-- {"label":"§ 9","id":"NOR40275230","since":"2026-01-17","amended_by":"BGBl. II Nr. 13/2026"} -->
 
 **Anzulegende Werte für Wasserkraftanlagen**
-§ 9. (1) Die Höhe der anzulegenden Werte in Cent pro kWh für die Berechnung der auf Antrag gewährten Marktprämie für neu errichtete, erweiterte und revitalisierte Wasserkraftanlagen wird für die Antragstellung in den Kalenderjahren 2024 und 2025 gemäß § 47 Abs. 1 und 2 EAG wie folgt festgelegt:
+§ 9. (1) Die Höhe der anzulegenden Werte in Cent pro kWh für die Berechnung der auf Antrag gewährten Marktprämie für neu errichtete, erweiterte und revitalisierte Wasserkraftanlagen wird für die Antragstellung in den Kalenderjahren 2026 und 2027 gemäß § 47 Abs. 1 und 2 EAG wie folgt festgelegt:
 - 1. für neu errichtete und erweiterte Anlagen
-  - a) für die ersten 500 000 kWh 20,40 Cent/kWh;
-  - b) für die nächsten 500 000 kWh 14,10 Cent/kWh;
-  - c) für die nächsten 1 500 000 kWh 13,79 Cent/kWh;
-  - d) für die nächsten 2 500 000 kWh 11,88 Cent/kWh;
-  - e) über 5 000 000 kWh hinaus 13,00 Cent/kWh;
+  - a) für die ersten 500 000 kWh 16,88 Cent/kWh;
+  - b) für die nächsten 500 000 kWh 12,30 Cent/kWh;
+  - c) für die nächsten 1 500 000 kWh 12,19 Cent/kWh;
+  - d) für die nächsten 2 500 000 kWh 9,71 Cent/kWh;
+  - e) über 5 000 000 kWh hinaus 10,85 Cent/kWh;
 - 2. für neu errichtete Anlagen unter Verwendung eines Querbauwerkes
-  - a) für die ersten 500 000 kWh 18,95 Cent/kWh;
-  - b) für die nächsten 500 000 kWh 13,13 Cent/kWh;
-  - c) für die nächsten 1 500 000 kWh 12,84 Cent/kWh;
-  - d) für die nächsten 2 500 000 kWh 11,08 Cent/kWh;
-  - e) über 5 000 000 kWh hinaus 12,08 Cent/kWh;
+  - a) für die ersten 500 000 kWh 15,66 Cent/kWh;
+  - b) für die nächsten 500 000 kWh 11,52 Cent/kWh;
+  - c) für die nächsten 1 500 000 kWh 11,42 Cent/kWh;
+  - d) für die nächsten 2 500 000 kWh 9,07 Cent/kWh;
+  - e) über 5 000 000 kWh hinaus 10,13 Cent/kWh;
 - 3. für revitalisierte Anlagen mit einer Engpassleistung bis 1 MW (nach Revitalisierung) und
   - a) einem Revitalisierungsgrad bis 60%
-    - aa) für die ersten 500 000 kWh 8,69 Cent/kWh;
-    - bb) für die nächsten 500 000 kWh 7,64 Cent/kWh;
-    - cc) für die nächsten 1 500 000 kWh 6,59 Cent/kWh;
+    - aa) für die ersten 500 000 kWh 8,39 Cent/kWh;
+    - bb) für die nächsten 500 000 kWh 8,28 Cent/kWh;
+    - cc) für die nächsten 1 500 000 kWh 7,23 Cent/kWh;
     - dd) über 2 500 000 kWh hinaus 5,00 Cent/kWh;
   - b) einem Revitalisierungsgrad von über 60% bis 200%
-    - aa) für die ersten 500 000 kWh 10,87 Cent/kWh;
-    - bb) für die nächsten 500 000 kWh 10,43 Cent/kWh;
-    - cc) für die nächsten 1 500 000 kWh 10,16 Cent/kWh;
-    - dd) über 2 500 000 kWh hinaus 9,26 Cent/kWh;
+    - aa) für die ersten 500 000 kWh 10,69 Cent/kWh;
+    - bb) für die nächsten 500 000 kWh 11,17 Cent/kWh;
+    - cc) für die nächsten 1 500 000 kWh 10,82 Cent/kWh;
+    - dd) über 2 500 000 kWh hinaus 8,65 Cent/kWh;
   - c) einem Revitalisierungsgrad von über 200%
-    - aa) für die ersten 500 000 kWh 14,71 Cent/kWh;
-    - bb) für die nächsten 500 000 kWh 13,07 Cent/kWh;
-    - cc) für die nächsten 1 500 000 kWh 11,25 Cent/kWh;
-    - dd) über 2 500 000 kWh hinaus 5,25 Cent/kWh;
+    - aa) für die ersten 500 000 kWh 14,73 Cent/kWh;
+    - bb) für die nächsten 500 000 kWh 13,87 Cent/kWh;
+    - cc) für die nächsten 1 500 000 kWh 11,87 Cent/kWh;
+    - dd) über 2 500 000 kWh hinaus 5,00 Cent/kWh;
 - 4. für revitalisierte Anlagen mit einer Engpassleistung über 1 MW (nach Revitalisierung)
-  - a) für die ersten 5 000 000 kWh 15,33 Cent/kWh;
-  - b) für die nächsten 20 000 000 kWh 14,24 Cent/kWh;
-  - c) für die nächsten 20 000 000 kWh 11,01 Cent/kWh;
-  - d) über 45 000 000 kWh hinaus 12,75 Cent/kWh.
+  - a) für die ersten 5 000 000 kWh 13,66 Cent/kWh;
+  - b) für die nächsten 20 000 000 kWh 12,72 Cent/kWh;
+  - c) für die nächsten 20 000 000 kWh 10,23 Cent/kWh;
+  - d) über 45 000 000 kWh hinaus 11,93 Cent/kWh.
 (2) Die anzulegenden Werte nach den Produktionsstufen gemäß Abs. 1 dienen der rückwirkenden Berechnung eines durchschnittlichen anzulegenden Wertes je Anlage und Kalenderjahr anhand der tatsächlichen Jahresstromproduktion. Für Anlagen nach Abs. 1 Z 1 bis 3 ist zur Berechnung des durchschnittlichen anzulegenden Wertes die Jahresstromproduktion heranzuziehen, bei Anlagen nach Abs. 1 Z 4 nur die aus der Revitalisierung resultierende Erzeugungsmenge. Bei angebrochenen Kalenderjahren ist die Jahresstromproduktion bzw. die aus der Revitalisierung resultierende Erzeugungsmenge zeitaliquot zu berechnen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40260912","since":"2024-03-15","amended_by":"BGBl. II Nr. 77/2024"} -->
+<!-- {"label":"§ 10","id":"NOR40275231","since":"2026-01-17","amended_by":"BGBl. II Nr. 13/2026"} -->
 
 **Anzulegende Werte für Anlagen auf Basis von Biomasse**
-§ 10. (1) Die Höhe der anzulegenden Werte in Cent pro kWh für die Berechnung der auf Antrag gewährten Marktprämie für neu errichtete und repowerte Anlagen auf Basis von Biomasse sowie für die Berechnung der auf Antrag gewährten Nachfolgeprämie für bereits bestehende Anlagen auf Basis von Biomasse gemäß § 52 EAG wird für die Antragstellung in den Kalenderjahren 2024 und 2025 gemäß den §§ 47 Abs. 1 und 2 sowie 52 Abs. 3 EAG wie folgt festgelegt:
+§ 10. (1) Die Höhe der anzulegenden Werte in Cent pro kWh für die Berechnung der auf Antrag gewährten Marktprämie für neu errichtete und repowerte Anlagen auf Basis von Biomasse sowie für die Berechnung der auf Antrag gewährten Nachfolgeprämie für bereits bestehende Anlagen auf Basis von Biomasse gemäß § 52 EAG wird für die Antragstellung in den Kalenderjahren 2026 und 2027 gemäß den §§ 47 Abs. 1 und 2 sowie 52 Abs. 3 EAG wie folgt festgelegt:
 - 1. für neu errichtete Anlagen
   - a) bei ausschließlicher Verwendung von Biomasse, mit Ausnahme von Einsatzstoffen gemäß lit. b,
-    - aa) für Anlagen mit einer Engpassleistung bis 50 kWel 25,75 Cent/kWh;
-    - bb) für Anlagen mit einer Engpassleistung über 50 kWel 24,71 Cent/kWh;
-  - b) bei ausschließlicher Verwendung von Biomasse aus Abfällen gemäß § 2 AWG 2002, Ersatzbrennstoffprodukten gemäß § 3 Z 19 der Abfallverbrennungsverordnung (AVV), BGBl. II Nr. 389/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 127/2013, sowie Rinde, Schwarten, Spreißel, Sägemehl und Sägespänen 21,92 Cent/kWh;
+    - aa) für Anlagen mit einer Engpassleistung bis 50 kWel 25,76 Cent/kWh;
+    - bb) für Anlagen mit einer Engpassleistung über 50 kWel 24,27 Cent/kWh;
+  - b) bei ausschließlicher Verwendung von Biomasse aus Abfällen gemäß § 2 AWG 2002, Ersatzbrennstoffprodukten gemäß § 3 Z 19 der Abfallverbrennungsverordnung 2024 (AVV 2024), BGBl. II Nr. 118/2024, sowie Rinde, Schwarten, Spreißel, Sägemehl und Sägespänen 21,06 Cent/kWh;
 - 2. für repowerte Anlagen
-  - a) bei ausschließlicher Verwendung von Biomasse, mit Ausnahme von Einsatzstoffen gemäß lit. b, 22,91 Cent/kWh;
-  - b) bei ausschließlicher Verwendung von Biomasse aus Abfällen gemäß § 2 AWG 2002, Ersatzbrennstoffprodukten gemäß § 3 Z 19 AVV sowie Rinde, Schwarten, Spreißel, Sägemehl und Sägespänen 20,25 Cent/kWh;
+  - a) bei ausschließlicher Verwendung von Biomasse, mit Ausnahme von Einsatzstoffen gemäß lit. b, 21,94 Cent/kWh;
+  - b) bei ausschließlicher Verwendung von Biomasse aus Abfällen gemäß § 2 AWG 2002, Ersatzbrennstoffprodukten gemäß § 3 Z 19 AVV 2024 sowie Rinde, Schwarten, Spreißel, Sägemehl und Sägespänen 18,95 Cent/kWh;
 - 3. für bestehende Anlagen (Nachfolgeprämie)
   - a) bei ausschließlicher Verwendung von Biomasse, mit Ausnahme von Einsatzstoffen gemäß lit. b,
-    - aa) für Anlagen mit einer Engpassleistung bis 500 kWel 15,72 Cent/kWh;
-    - bb) für Anlagen mit einer Engpassleistung über 500 kWel 11,44 Cent/kWh;
-    - cc) für Anlagen mit einer Engpassleistung über 500 kWel mit Entnahmekondensationsturbinen gemäß § 10 Abs. 1 Z 6 lit. a EAG 14,99 Cent/kWh;
-  - b) bei ausschließlicher Verwendung von Biomasse aus Abfällen gemäß § 2 AWG 2002, Ersatzbrennstoffprodukten gemäß § 3 Z 19 AVV sowie Rinde, Schwarten, Spreißel, Sägemehl und Sägespänen
-    - aa) für Anlagen mit einer Engpassleistung bis 500 kWel 13,56 Cent/kWh;
-    - bb) für Anlagen mit einer Engpassleistung über 500 kWel 8,46 Cent/kWh;
-    - cc) für Anlagen mit einer Engpassleistung über 500 kWel mit Entnahmekondensationsturbinen gemäß § 10 Abs. 1 Z 6 lit. a EAG 11,82 Cent/kWh.
+    - aa) für Anlagen mit einer Engpassleistung bis 500 kWel 12,63 Cent/kWh;
+    - bb) für Anlagen mit einer Engpassleistung über 500 kWel 11,32 Cent/kWh;
+    - cc) für Anlagen mit einer Engpassleistung über 500 kWel mit Entnahmekondensationsturbinen gemäß § 10 Abs. 1 Z 6 lit. a EAG 14,57 Cent/kWh;
+  - b) bei ausschließlicher Verwendung von Biomasse aus Abfällen gemäß § 2 AWG 2002, Ersatzbrennstoffprodukten gemäß § 3 Z 19 AVV 2024 sowie Rinde, Schwarten, Spreißel, Sägemehl und Sägespänen
+    - aa) für Anlagen mit einer Engpassleistung bis 500 kWel 10,52 Cent/kWh;
+    - bb) für Anlagen mit einer Engpassleistung über 500 kWel 8,61 Cent/kWh;
+    - cc) für Anlagen mit einer Engpassleistung über 500 kWel mit Entnahmekondensationsturbinen gemäß § 10 Abs. 1 Z 6 lit. a EAG 11,42 Cent/kWh.
 (2) Bei einer Kombination der in Abs. 1 genannten Einsatzstoffe kommt ein anteiliger Wert nach den eingesetzten Brennstoffmengen, bezogen auf die Brennstoffwärmeleistung, zur Anwendung.
 (3) Die anzulegenden Werte gemäß Abs. 1 gelten unabhängig davon, ob die verwendeten Rohstoffe in ihrer ursprünglichen Form eingesetzt werden oder durch vorheriges Hacken, Pressen oder andere Behandlungsschritte in ihrer Form und Dichte verändert werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40260913","since":"2024-03-15","amended_by":"BGBl. II Nr. 77/2024"} -->
+<!-- {"label":"§ 11","id":"NOR40275232","since":"2026-01-17","amended_by":"BGBl. II Nr. 13/2026"} -->
 
 **Anzulegende Werte für Anlagen auf Basis von Biogas**
-§ 11. Die Höhe der anzulegenden Werte in Cent pro kWh für die Berechnung der auf Antrag gewährten Marktprämie für neu errichtete Anlagen auf Basis von Biogas sowie für die Berechnung der auf Antrag gewährten Nachfolgeprämie für bereits bestehende Anlagen auf Basis von Biogas gemäß § 53 EAG wird für die Antragstellung in den Kalenderjahren 2024 und 2025 gemäß den §§ 47 Abs. 1 und 2 sowie 53 Abs. 3 EAG wie folgt festgelegt:
-- 1. für neu errichtete Anlagen 32,83 Cent/kWh;
-- 2. für bestehende Anlagen (Nachfolgeprämie) 23,83 Cent/kWh.
+§ 11. Die Höhe der anzulegenden Werte in Cent pro kWh für die Berechnung der auf Antrag gewährten Marktprämie für neu errichtete Anlagen auf Basis von Biogas sowie für die Berechnung der auf Antrag gewährten Nachfolgeprämie für bereits bestehende Anlagen auf Basis von Biogas gemäß § 53 EAG wird für die Antragstellung in den Kalenderjahren 2026 und 2027 gemäß den §§ 47 Abs. 1 und 2 sowie 53 Abs. 3 EAG wie folgt festgelegt:
+- 1. für neu errichtete Anlagen 29,02 Cent/kWh;
+- 2. für bestehende Anlagen (Nachfolgeprämie) 22,60 Cent/kWh.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40260914","since":"2024-03-15","amended_by":"BGBl. II Nr. 77/2024"} -->
+<!-- {"label":"§ 12","id":"NOR40275233","since":"2026-01-17","amended_by":"BGBl. II Nr. 13/2026"} -->
 
 **Vergabevolumen**
-§ 12. (1) Für das Kalenderjahr 2024 wird das zur Verfügung stehende Vergabevolumen für die auf Antrag gewährte Marktprämie wie folgt festgelegt:
+§ 12. (1) Für das Kalenderjahr 2026 wird das zur Verfügung stehende Vergabevolumen für die auf Antrag gewährte Marktprämie wie folgt festgelegt:
 | Technologie | Vergabevolumen |
 | Wasserkraftanlagen | 90 000 kW |
 | Anlagen auf Basis von Biomasse | 7 500 kWel |
 | Anlagen auf Basis von Biogas | 1 500 kWel |
-(2) Für das Kalenderjahr 2025 wird das zur Verfügung stehende Vergabevolumen für die auf Antrag gewährte Marktprämie wie folgt festgelegt:
+(2) Für das Kalenderjahr 2027 wird das zur Verfügung stehende Vergabevolumen für die auf Antrag gewährte Marktprämie wie folgt festgelegt:
 | Technologie | Vergabevolumen |
-| Wasserkraftanlagen | 190 000 kW |
+| Wasserkraftanlagen | 90 000 kW |
 | Anlagen auf Basis von Biomasse | 7 500 kWel |
 | Anlagen auf Basis von Biogas | 1 500 kWel |
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40260915","since":"2024-03-15","amended_by":"BGBl. II Nr. 77/2024"} -->
+<!-- {"label":"§ 14","id":"NOR40275234","since":"2026-01-17","amended_by":"BGBl. II Nr. 13/2026"} -->
 
 **4. Abschnitt**
 **Schlussbestimmungen**
@@ -276,3 +276,4 @@ Diese Maßnahmen gelten nicht für Anlagen, die gemäß § 6 Abs. 2 und 3 vom Ab
 § 14. (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) § 4 Abs. 1 Z 4, § 5 Abs. 2 § 9 Abs. 1, § 10 Abs. 1 Z 1 und 2 und § 11 Z 1 in der Fassung der Verordnung BGBl. II Nr. 310/2023 treten mit dem der Kundmachung folgenden Tag in Kraft. Der in § 4 Abs. 1 Z 4 in der Fassung der Verordnung BGBl. II Nr. 310/2023 verordnete Höchstpreis gilt nur für jene Ausschreibungen, die nach dem Inkrafttreten dieser Bestimmung bekannt gemacht werden. Der in § 9 Abs. 1, § 10 Abs. 1 Z 1 und 2 sowie § 11 Z 1 jeweils in der Fassung der Verordnung BGBl. II Nr. 310/2023 verordnete anzulegende Wert gilt nur für jene Anträge, die nach dem Inkrafttreten dieser Bestimmungen eingebracht werden.
 (3) Der Titel, die Einleitung des § 1, § 1 Z 3, 5 und 6, § 2 Abs. 1 Z 1, 4, 8 und 13, § 2 Abs. 2, § 3 Abs. 2a sowie Abs. 4 Z 3 lit. d, i und j, § 4 Abs. 1, § 5 Abs. 1 und 2, § 7 Abs. 3, 4 und 6, § 9 Abs. 1, § 10 Abs. 1, § 11 sowie § 12 Abs. 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 77/2024 treten mit dem der Kundmachung folgenden Tag in Kraft; zugleich treten § 1 Z 7, § 8 samt Überschrift, § 13 samt Überschrift sowie die Anlage 1 außer Kraft. Für Anträge bzw. Gebote, die vor dem Inkrafttreten der Verordnung BGBl. II Nr. 77/2024 gestellt bzw. eingereicht wurden, ist die Verordnung BGBl. II Nr. 369/2022 in der Fassung vor der Novelle BGBl. II Nr. 77/2024 anzuwenden.
+(4) Der Titel der Verordnung, die Einleitung des § 1, § 2 Abs. 1 Z 1, 3, 4 und 8, § 2 Abs. 2, § 4 Abs. 1, § 5, § 7 Abs. 3, 4 und 6, § 9 Abs. 1, § 10 Abs. 1, § 11 sowie § 12 in der Fassung der Verordnung BGBl. II Nr. 13/2026 treten mit dem der Kundmachung folgenden Tag in Kraft. Für Anträge bzw. Gebote, die vor dem Inkrafttreten der Verordnung BGBl. II Nr. 13/2026 gestellt bzw. eingereicht wurden, ist die Verordnung BGBl. II Nr. 369/2022 in der Fassung vor der Novelle BGBl. II Nr. 13/2026 anzuwenden.
