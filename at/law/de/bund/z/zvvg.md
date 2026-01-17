@@ -175,7 +175,7 @@ Wird entschieden, eine Sanktion oder eine andere Maßnahme in anonymisierter For
 (2) Kostenpflichtige Zentralverwahrer haben als Ersatz für die Aufwendungen aus der Aufsicht jeweils einen Pauschalbetrag von 100 000 Euro zu leisten, der von der FMA mit Bescheid vorzuschreiben ist und von den Kostenpflichtigen in vier gleichen Teilen jeweils bis spätestens 15. Jänner, April, Juli und Oktober des betreffenden Geschäftsjahres zu leisten ist. Die Vorschreibung einer Vorauszahlung gemäß § 19 Abs. 5 FMABG hat zu entfallen. Verbleibt im gemeinsamen Subrechnungskreis Marktinfrastruktur ein Fehlbetrag, so ist dieser gemäß § 19 Abs. 2 FMABG auf die einzelnen Rechnungskreise aufzuteilen; ein Überschuss ist einer Rückstellung zuzuführen, die im nächsten Geschäftsjahr aufzulösen und nur von den Kosten des Subrechnungskreises Marktinfrastruktur abzuziehen ist.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40270499","since":"2025-07-25","amended_by":"BGBl. I Nr. 49/2025"} -->
+<!-- {"label":"§ 12","id":"NOR40270506","since":"2026-01-17","amended_by":"BGBl. I Nr. 49/2025"} -->
 
 **2. Teil**
 **Erbringung von bankartigen Nebendienstleistungen**
@@ -188,9 +188,11 @@ Wird entschieden, eine Sanktion oder eine andere Maßnahme in anonymisierter For
 (4) Beabsichtigt ein Zentralverwahrer, ein Kreditinstitut zu benennen, um bankartige Nebendienstleistungen durch eine getrennte juristische Person zu erbringen, sind die Voraussetzungen gemäß Art. 54 Abs. 4 der Verordnung (EU) Nr. 909/2014 zu erfüllen.
 (4a) Beabsichtigt ein Zentralverwahrer, einen anderen Zentralverwahrer zu benennen, um bankartige Nebendienstleistungen zu erbringen, hat der benannte Zentralverwahrer die Voraussetzungen gemäß Art. 54 Abs. 3 der Verordnung (EU) Nr. 909/2014 zu erfüllen.
 (5) Abs. 4 gilt nicht für jene benannten Kreditinstitute, die anbieten, die Zahlungen für einen Teil des Wertpapierliefer- und -abrechnungssystems des Zentralverwahrers abzurechnen, wenn der Gesamtwert dieser Zahlungen über bei den betreffenden Kreditinstituten eröffnete Konten über einen Zeitraum von einem Jahr weniger als ein Prozent des Gesamtwerts aller in den Büchern des Zentralverwahrers abgewickelten Wertpapiergeschäfte gegen Zahlung, höchstens aber 2,5 Milliarden Euro pro Jahr, beträgt.
-(6) Die FMA hat zumindest einmal jährlich zu prüfen, ob die Obergrenze gemäß Abs. 5 eingehalten wird. Das Ergebnis dieser Prüfung hat die FMA der ESMA zu melden. Stellt die FMA fest, dass die Obergrenze überschritten wurde, so hat sie den Zentralverwahrer aufzufordern, eine Genehmigung gemäß Abs. 4 zu beantragen. Der Zentralverwahrer hat dann innerhalb von sechs Monaten einen Antrag auf Genehmigung zu stellen.
+(6) Die FMA hat zumindest einmal jährlich zu prüfen, ob die Obergrenze gemäß Abs. 5 eingehalten wird. Das Ergebnis dieser Prüfung hat die FMA der ESMA und der EBA (Anm. 1) zu melden. Stellt die FMA fest, dass die Obergrenze überschritten wurde, so hat sie den Zentralverwahrer aufzufordern, eine Genehmigung gemäß Abs. 4 zu beantragen. Der Zentralverwahrer hat dann innerhalb von sechs Monaten einen Antrag auf Genehmigung zu stellen.
 (7) Auf die in Abs. 1 angeführten konzessionierten Kreditinstitute ist § 1 Abs. 3 BWG nicht anzuwenden.
 (8) Eine Konzession gemäß Abs. 1 kann auf Antrag des Zentralverwahrers oder des benannten Kreditinstituts erweitert werden.
+(___________________
+Anm. 1: Art. 6 Z 14 der Novelle BGBl. I Nr. 49/2025 lautet: „In § 12 Abs. 6 erster Satz wird nach der Wortfolge „hat die FMA der ESMA“ die Wortfolge „und der EBA“ eingefügt.“. Offensichtlich gemeint: „In § 12 Abs. 6 zweiter Satz …“, vgl. Parlamentarische Materialien – Textgegenüberstellung S. 23)
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40171391","since":"2015-06-19"} -->
