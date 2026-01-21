@@ -82,7 +82,7 @@ Die Studienberechtigungsprüfung (§ 1 Abs. 5a) ist an der Schule abzulegen, die
 (2) Die Kurse gemäß Abs. 1 dürfen für ein Prüfungsgebiet das Ausmaß von insgesamt 20 Unterrichtsstunden nicht überschreiten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40186475","since":"2017-04-01","amended_by":"BGBl. II Nr. 230/2016"} -->
+<!-- {"label":"§ 3","id":"NOR40275328","since":"2026-01-21","amended_by":"BGBl. II Nr. 14/2026"} -->
 
 **Voraussetzung für die Zulassung zur Externistenprüfung**
 § 3. (1) Grundvoraussetzung für die Zulassung zur Ablegung einer Externistenprüfung ist, daß der Prüfungskandidat zum (ersten) Prüfungstermin nicht jünger ist als ein Schüler bei Absolvierung des betreffenden Bildungsganges ohne Wiederholen oder Überspringen von Schulstufen, auch an den Nahtstellen, wäre.
@@ -94,10 +94,7 @@ Die Studienberechtigungsprüfung (§ 1 Abs. 5a) ist an der Schule abzulegen, die
 (7) Die Zulassung zur Externistenprüfung über den Lehrstoff der im folgenden genannten Schulen ist von der Teilnahme in einem praktischen Unterricht bzw. an praktischen Übungen oder einem anderen Nachweis der Erlernung entsprechender Fertigkeiten in jenem Ausmaß abhängig zu machen, das für die Erfassung des Prüfungsstoffes wesentlich ist: Berufsschule, Wirtschaftskundliches Realgymnasium, Werkschulheim, technische, gewerbliche oder kunstgewerbliche Fachschule, Fachschule für wirtschaftliche Berufe, Fachschule für Sozialberufe, Höhere technische oder gewerbliche Lehranstalt, Höhere Lehranstalt für wirtschaftliche Berufe, Bildungsanstalt für Elementarpädagogik, Bildungsanstalt für Sozialpädagogik und höhere land- und forstwirtschaftliche Lehranstalten.
 (8) Die Zulassung zur Hauptprüfung einer Externistenprüfung gemäß § 1 Abs. 1 Z 4 ist von der erfolgreichen Ablegung aller in Betracht kommenden Zulassungsprüfungen (§ 9 Abs. 3) und Vorprüfungen (§ 9 Abs. 4) abhängig zu machen.
 (9) Die Zulassung zu einer Hauptprüfung, einer Externistenreife- und Diplomprüfung an einer Bildungsanstalt für Elementarpädagogik und einer Bildungsanstalt für Sozialpädagogik ist von einer entsprechenden Einführung in die Praxis der Erziehertätigkeit (in Kindergärten, Horten oder Heimen) abhängig zu machen. Die Zulassung zu einer Externistenabschlussprüfung an einer Fachschule für Sozialberufe ist von einer entsprechenden Einführung in die Praxis der Sozialarbeit abhängig zu machen.
-(9a) Voraussetzung für die Zulassung zu einer Studienberechtigungsprüfung (§ 1 Abs. 5a) ist, daß der Prüfungskandidat entweder
-- 1. das 22. Lebensjahr vollendet hat und
-eine eindeutig über die Erfüllung der allgemeinen Schulpflicht hinausgehende erfolgreiche berufliche oder außerberufliche Vorbildung für die angestrebte Schulart (Form, Fachrichtung) nachweist, oder
-- 2. das 20. Lebensjahr vollendet hat, eine Lehrabschlußprüfung gemäß dem Berufsausbildungsgesetz, BGBl. Nr. 142/1969, oder gemäß dem Land- und forstwirtschaftlichen Berufsausbildungsgesetz, BGBl. Nr. 298/1990, eine mittlere Schule oder eine nach Umfang und Anforderungen gleichwertige inländische Berufsausbildung erfolgreich abgeschlossen hat und eine insgesamt vierjährige Ausbildungsdauer (allenfalls durch Absolvierung eines weiteren Bildungsganges) erreicht hat.
+(9a) Voraussetzung für die Zulassung zu einer Studienberechtigungsprüfung (§ 1 Abs. 5a) ist, dass der Prüfungskandidat das 20. Lebensjahr vollendet hat und eine eindeutig über die Erfüllung der allgemeinen Schulpflicht hinausgehende erfolgreiche berufliche oder außerberufliche Vorbildung für die angestrebte Schulart (Form, Fachrichtung) nachweist.
 (10) Sofern ein Prüfungskandidat die letztmögliche Wiederholung einer Externistenprüfung nicht bestanden hat, darf er zu einer gleichen Externistenprüfung nicht mehr zugelassen werden; Externistenprüfungen über eine andere Schulart, Form oder Fachrichtung sind jedoch zulässig.
 
 ## § 4
@@ -117,7 +114,7 @@ eine eindeutig über die Erfüllung der allgemeinen Schulpflicht hinausgehende e
 Eine Befreiung ist nur in dem Maß zulässig, als zumindest eine Teilprüfung der Hauptprüfung vor der zuständigen Prüfungskommission (§ 5) abzulegen ist. Bei lit. c und d ist jeweils der Lehrplan der betreffenden Schulart (Form, Fachrichtung) ab der 9. Schulstufe zu berücksichtigen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40253237","since":"2024-01-01","amended_by":"BGBl. II Nr. 166/2023"} -->
+<!-- {"label":"§ 5","id":"NOR40275329","since":"2026-01-21","amended_by":"BGBl. II Nr. 14/2026"} -->
 
 **Prüfungskommissionen**
 § 5. (1) Die Externistenprüfungen sind vor Prüfungskommissionen abzulegen.
@@ -136,7 +133,7 @@ Eine Befreiung ist nur in dem Maß zulässig, als zumindest eine Teilprüfung de
   - b) aus dem oder der Abteilungsvorstand oder Abteilungsvorständin, dem Fachvorstand oder der Fachvorständin, dem Werkstätten- oder Bauhofleiter oder der Werkstätten- oder Bauhofleiterin oder einem oder einer vom Schulleiter oder von der Schulleiterin zu bestellenden fachkundigen Lehrer oder Lehrerin und
   - c) aus einem oder einer vom Schulleiter oder von der Schulleiterin aus dem Kreis jener Lehrer und Lehrerinnen, die den das Prüfungsgebiet umfassenden Unterrichtsgegenstand unterrichten, zu bestellenden Prüfer oder Prüferin.
 (4) Sofern die zuständige Schulbehörde Prüfungskommissionen an bestimmten Schulen für einen größeren örtlichen Bereich einrichtet, kann sie auch Lehrer anderer Schulen als Mitglieder der Prüfungskommission bestellen.
-(5) Sofern der Bundesminister oder die Bundesministerin für Bildung, Wissenschaft und Forschung für das ganze Bundesgebiet zuständige Prüfungskommissionen an bestimmten Schulen einrichtet, kann er auch Lehrer anderer Schulen als Mitglieder dieser Prüfungskommission bestellen.
+(5) Sofern der Bundesminister oder die Bundesministerin für Bildung für das ganze Bundesgebiet zuständige Prüfungskommissionen an bestimmten Schulen einrichtet, kann er auch Lehrer anderer Schulen als Mitglieder dieser Prüfungskommission bestellen.
 (6) Für einen Beschluss der Prüfungskommissionen gemäß Abs. 3 Z 1 und 3 ist die Anwesenheit aller in Abs. 3 Z 1 und 3 genannten Kommissionsmitglieder sowie die unbedingte Mehrheit der abgegebenen Stimmen erforderlich. Stimmenthaltungen sind unzulässig. Im Falle der unvorhergesehenen Verhinderung des oder der Vorsitzenden gemäß Abs. 3 Z 1 und erforderlichenfalls bei standardisierten mündlichen Kompensationsprüfungen erfolgt die Vorsitzführung durch den Schulleiter oder die Schulleiterin oder durch einen oder eine von diesem oder dieser zu bestellenden Lehrer oder Lehrerin. Wenn ein anderes Mitglied der jeweiligen Prüfungskommission verhindert ist oder wenn die Funktion des Prüfers oder der Prüferin mit der Funktion eines anderen Kommissionsmitgliedes zusammenfällt, hat der Schulleiter oder die Schulleiterin für das betreffende Mitglied einen Stellvertreter oder eine Stellvertreterin zu bestellen.
 (7) Der Prüfungskandidat darf die Prüfungskommission – ausgenommen in den in den Abs. 8 und 9 angeführten Fällen – wechseln. Im Falle eines Wechsels der Prüfungskommission hat sich der Prüfungskandidat bei der bisherigen Prüfungskommission schriftlich abzumelden. Diese hat dem Prüfungskandidaten ein Zeugnis über die bis zum Zeitpunkt der Abmeldung abgelegten Prüfungen auszustellen.
 (8) Die Wiederholung einer Externistenprüfung gemäß § 16 ist bei der Prüfungskommission abzulegen, bei der die Externistenprüfung nicht bestanden wurde.
@@ -197,12 +194,12 @@ Sofern auf Zulassungsprüfungen ein bisheriger Schulbesuch oder frühere Prüfun
 (6) Auf die Form und Dauer der Zulassungsprüfung gemäß Abs. 3 Z 1 bis 3 sind § 6 Abs. 3 bis 5 anzuwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40202921","since":"2018-06-05","amended_by":"BGBl. II Nr. 112/2018"} -->
+<!-- {"label":"§ 10","id":"NOR40275330","since":"2026-01-21","amended_by":"BGBl. II Nr. 14/2026"} -->
 
 **Prüfungstermine**
 § 10. (1) Die Prüfungstermine für die Externistenprüfungen gemäß § 1 Abs. 1 Z 1 bis 3 sowie die Zulassungs- und Vorprüfungen im Rahmen der Externistenprüfungen gemäß § 1 Abs. 1 Z 4 sind vom Vorsitzenden der Prüfungskommission festzusetzen. Die Festsetzung hat dem Antrag des Prüfungskandidaten zu entsprechen, sofern Bestimmungen dieser Verordnung nicht entgegenstehen, es sich nicht um schulfreie Tage handelt sowie der Vorsitzende und die Prüfer voraussichtlich zur Verfügung stehen.
 (2) Die Prüfungstermine der Hauptprüfung im Rahmen der Externistenprüfung gemäß § 1 Abs. 1 Z 4 hat
-- 1. hinsichtlich der gemäß den Prüfungsordnungen standardisierten Klausurarbeiten und mündlichen Kompensationsprüfungen von standardisierten Klausurarbeiten der Bundesminister oder die Bundesministerin für Bildung, Wissenschaft und Forschung und
+- 1. hinsichtlich der gemäß den Prüfungsordnungen standardisierten Klausurarbeiten und mündlichen Kompensationsprüfungen von standardisierten Klausurarbeiten der Bundesminister oder die Bundesministerin für Bildung und
 - 2. hinsichtlich der übrigen Prüfungsgebiete der oder die Vorsitzende der Prüfungskommission gemäß den diesbezüglichen Bestimmungen des Schulunterrichtsgesetzes und der Verordnungen über jene Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung bzw. Abschlussprüfung, der die Externistenprüfung entspricht,
 festzusetzen. Der oder die Vorsitzende der Prüfungskommission hat weiters die konkreten Termine für die Vorlage der im Rahmen der abschließenden Arbeit zu erstellenden schriftlichen Arbeit (bei entsprechender Aufgabenstellung auch unter Einbeziehung praktischer und/oder grafischer Arbeitsformen) festzulegen.
 
@@ -300,7 +297,7 @@ festzusetzen. Der oder die Vorsitzende der Prüfungskommission hat weiters die k
 (4) Wenn mit den Maßnahmen nach Abs. 1 bis 3a nicht das Auslangen gefunden werden kann, hat der oder die Vorsitzende der Prüfungskommission auf Ansuchen des Prüfungskandidaten oder der Prüfungskandidatin diesen oder diese von der Ablegung der Externistenprüfung in einzelnen Prüfungsgebieten der Prüfungen gemäß § 1 Abs. 1 Z 1 bis 3 zu befreien, sofern er oder sie die entsprechende Prüfung wegen eines nicht nur vorübergehenden körperlichen Gebrechens oder einer gesundheitlichen Gefährdung nicht ablegen kann und sofern sichergestellt ist, dass die Bildungs- und Lehraufgabe der entsprechenden Schulform grundsätzlich erfüllt wird. Der oder die Vorsitzende kann im Zweifelsfall hiefür die Vorlage eines ärztlichen Zeugnisses verlangen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40202924","since":"2018-06-05","amended_by":"BGBl. II Nr. 112/2018"} -->
+<!-- {"label":"§ 20","id":"NOR40275331","since":"2026-01-21","amended_by":"BGBl. II Nr. 14/2026"} -->
 
 **Externistenprüfungszeugnis**
 § 20. (1) Auf das Externistenprüfungszeugnis von Externistenprüfungen gemäß § 1 Abs. 1 Z 4 sind die Bestimmungen des § 39 des Schulunterrichtsgesetzes mit der Maßgabe anzuwenden, dass die Bestimmungen hinsichtlich der vorgezogenen Teilprüfung nicht gelten und dass Bezugnahmen auf den Unterricht in Abs. 2 Z 3 und auf den Schulbesuch in Abs. 2 Z 8 auf die Externistenprüfung zu übertragen sind. Das Externistenprüfungszeugnis der übrigen Externistenprüfungen hat zu enthalten:
@@ -311,7 +308,7 @@ festzusetzen. Der oder die Vorsitzende der Prüfungskommission hat weiters die k
 - 5. allfällige Befreiungen von Prüfungsgebieten unter Angabe des Grundes;
 - 6. allenfalls die Zulässigkeit einer Wiederholung;
 - 7. allfällige mit dem Externistenprüfungszeugnis verbundene Berechtigungen sowie allfällige Einschränkungen gegenüber mit dem Schulbesuch verbundenen Berechtigungen;
-- 8. Ort und Datum der Ausstellung, Unterschrift des Vorsitzenden, Rundsiegel der Schule.
+- 8. Ort und Datum der Ausstellung, Unterschrift des Vorsitzenden, Rundsiegel der Schule bzw. Amtssignatur (gemäß § 19 Abs. 1 EGovernmentgesetz – E-GovG, BGBl. I Nr. 10/2004) anstelle von Unterschrift und Rundsiegel.
 (2) Als Standort der Externistenprüfungskommission ist die Bezeichnung der Schule anzugeben, bei Privatschulen mit Öffentlichkeitsrecht ist überdies ein Hinweis auf die Verleihung dieses Rechtes aufzunehmen.
 (3) Bei den Prüfungsgebieten sind die betreffenden Unterrichtsgegenstände entsprechend der Bezeichnung im Lehrplan, bei der Hauptprüfung gemäß § 9 Abs. 2 und der Vorprüfung gemäß § 9 Abs. 4 die Prüfungsgebiete entsprechend den anzuwendenden Prüfungsvorschriften anzuführen. Bei den lebenden Fremdsprachen ist die Bezeichnung der Fremdsprache sowie erforderlichenfalls der Vermerk „Erste lebende Fremdsprache” bzw. „Zweite lebende Fremdsprache” bzw. „Dritte lebende Fremdsprache” anzuführen. Bei Externistenprüfungen über den Unterrichtsgegenstand Religion ist die betreffende Religion anzugeben.
 (4) Die Beurteilung der Leistungen ist in Worten zu schreiben.
@@ -340,16 +337,17 @@ Zusatzprüfung(en): ................. Beurteilung: ...........”
 (13) Durch diese Verordnung werden auf Grund besonderer Vorschriften in das Externistenprüfungszeugnis aufzunehmende Vermerke (z. B. Überbeglaubigungen) nicht berührt.
 (14) Wird mit der Ablegung einer Externistenprüfung der erfolgreiche Abschluß der letzten Stufe einer Schulart (Form, Fachrichtung) verbunden, so kann der Prüfungskandidat ein Abschlußzeugnis gemäß der Anlage 5 über die betreffende Schulart verlangen, sofern die mit diesem Externistenabschlußzeugnis verbundenen Berechtigungen keine Einschränkung gegenüber den mit dem Schulbesuch verbundenen Berechtigungen erfahren würden. In diesem Fall sind die Berechtigungen nur in das Externistenabschlußzeugnis aufzunehmen. Ein Externistenabschlußzeugnis ist nicht auszustellen, wenn ein Externistenreifeprüfungszeugnis, ein Externistenreife- und Diplomprüfungszeugnis, ein Externistendiplomprüfungszeugnis oder ein Externistenabschlußprüfungszeugnis ausgestellt wird.
 (15) Bei Externistenprüfungen, die auf Grund eines bereits außer Kraft getretenen Lehrplanes abgehalten wurden, ist dieser Lehrplan im Externistenprüfungszeugnis zu bezeichnen.
-(16) Zeugnisvermerke sind unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür kein Platz zur Verfügung, können sie auch nach der Unterschrift gesetzt werden, sind jedoch ebenfalls mit Datum, Unterschrift und Rundsiegel zu fertigen.
+(16) Bei Zeugnissen in Papierform sind Zeugnisvermerke unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür kein Platz zur Verfügung, können sie auch nach der Unterschrift gesetzt werden, sind jedoch ebenfalls mit Datum, Unterschrift und Rundsiegel zu fertigen.
+(16a) Abweichend von Abs. 16 erster und zweiter Satz sind bei Zeugnissen mit Amtssignatur die Zeugnisvermerke unmittelbar vor der Amtssignatur anzubringen.
 (17) Auf den Externistenprüfungszeugnissen nicht zutreffende Textstellen sowie freie Stellen der Zeugnisformulare in dem für die Leistungsbeurteilung und sonstige Vermerke vorgesehenen Raum sind durchzustreichen.
-(18) Für die Zeugnisformulare der Externistenprüfungen über einzelne Schulstufen einer Schulart (Form, Fachrichtung), über eine Schulart (Form, Fachrichtung), über eine Externistenreifeprüfung, Externistenreife- und Diplomprüfung, Externistendiplomprüfung oder Externistenabschlußprüfung sowie die Studienberechtigungsprüfung ist ein hellgrüner Unterdruck gemäß Anlage 1 zu verwenden. Sofern wegen zusätzlich in das Zeugnis aufzunehmender Vermerke mit dem Zeugnisformular das Auslangen nicht gefunden werden kann, ist mit diesem ein aus dem gleichen Unterdruckpapier hergestellter Anhang so zu verbinden, daß nachträgliches unbefugtes Austauschen des Anhanges nicht möglich ist.
-(19) Die Zeugnisformulare für die Externistenprüfungen über den Lehrstoff einzelner Unterrichtsgegenstände einer oder mehrerer Stufen einer Schulart (Form, Fachrichtung), über einzelne Schulstufen einer Schulart (Form, Fachrichtung) und über eine Schulart (Form, Fachrichtung), für das Externistenabschlusszeugnis, für Zulassungsprüfungen, für Vorprüfungen und für Externistenreifeprüfungen, Externistenreife- und Diplomprüfungen, Externistendiplomprüfungen und Externistenabschlussprüfungen sowie die Studienberechtigungsprüfung sind entsprechend den einen Bestandteil dieser Verordnung bildenden Anlagen 2 bis 8 zu gestalten.
+(18) Für die Zeugnisformulare der Externistenprüfungen über einzelne Schulstufen einer Schulart (Form, Fachrichtung), über eine Schulart (Form, Fachrichtung), über eine Externistenreifeprüfung, Externistenreife- und Diplomprüfung, Externistendiplomprüfung oder Externistenabschlußprüfung sowie die Studienberechtigungsprüfung, die in Papierform ausgestellt werden, ist ein hellgrüner Unterdruck gemäß Anlage 1 zu verwenden. Sofern wegen zusätzlich in das Zeugnis aufzunehmender Vermerke mit dem Zeugnisformular das Auslangen nicht gefunden werden kann, ist mit diesem ein aus dem gleichen Unterdruckpapier hergestellter Anhang so zu verbinden, daß nachträgliches unbefugtes Austauschen des Anhanges nicht möglich ist.
+(19) Die Zeugnisformulare für die Externistenprüfungen über den Lehrstoff einzelner Unterrichtsgegenstände einer oder mehrerer Stufen einer Schulart (Form, Fachrichtung), über einzelne Schulstufen einer Schulart (Form, Fachrichtung) und über eine Schulart (Form, Fachrichtung), für das Externistenabschlusszeugnis, für Zulassungsprüfungen, für Vorprüfungen und für Externistenreifeprüfungen, Externistenreife- und Diplomprüfungen, Externistendiplomprüfungen und Externistenabschlussprüfungen sowie die Studienberechtigungsprüfung sind entsprechend den einen Bestandteil dieser Verordnung bildenden Anlagen 2 bis 8 zu gestalten. Die in den Zeugnisformularen vorgesehenen Unterschriften und Rundsiegel können nach Maßgabe der Bestimmungen dieser Verordnung durch eine Amtssignatur ersetzt werden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40202925","since":"2018-06-05","amended_by":"BGBl. II Nr. 112/2018"} -->
+<!-- {"label":"§ 21","id":"NOR40275332","since":"2026-01-21","amended_by":"BGBl. II Nr. 14/2026"} -->
 
 **Nostrifikationsprüfungen**
-§ 21. Auf die Nostrifikationsprüfungen gemäß § 75 Abs. 4 des Schulunterrichtsgesetzes sind § 2 Abs. 1 erster Satz, Abs. 2 Z 1 und 3, § 5, § 6 Abs. 1 und 3 bis 5, § 7 Abs. 1 und 4, § 9, § 10 Abs. 1, §§ 11 bis 15, § 16 Abs. 1 bis 4, §§ 17 bis 20 sinngemäß mit der Maßgabe anzuwenden, daß das Prüfungsgebiet durch den Bundesminister oder die Bundesministerin für Bildung, Wissenschaft und Forschung festzusetzen ist.
+§ 21. Auf die Nostrifikationsprüfungen gemäß § 75 Abs. 4 des Schulunterrichtsgesetzes sind § 2 Abs. 1 erster Satz, Abs. 2 Z 1 und 3, § 5, § 6 Abs. 1 und 3 bis 5, § 7 Abs. 1 und 4, § 9, § 10 Abs. 1, §§ 11 bis 15, § 16 Abs. 1 bis 4, §§ 17 bis 20 sinngemäß mit der Maßgabe anzuwenden, daß das Prüfungsgebiet durch den Bundesminister oder die Bundesministerin für Bildung festzusetzen ist.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40186494","since":"2016-08-20","amended_by":"BGBl. II Nr. 230/2016"} -->
@@ -368,7 +366,7 @@ Zusatzprüfung(en): ................. Beurteilung: ...........”
 § 25. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40263935","since":"2024-07-18","amended_by":"BGBl. II Nr. 204/2024"} -->
+<!-- {"label":"§ 26","id":"NOR40275333","since":"2026-01-21","amended_by":"BGBl. II Nr. 14/2026"} -->
 
 § 26. (1) § 1 Abs. 2 Z 8, § 2 Abs. 1 Z 5, § 3 Abs. 1 bis 10, § 6 Abs. 3 lit. b und c, § 9 Abs. 2, 3 und 4, § 20 Abs. 1 Z 3 und Abs. 14 sowie § 24 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 643/1992 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (2) § 1 Abs. 2 und 5a, § 2 Abs. 1a und 2, § 2a, § 3 Abs. 6, 7, 9 und 9a, § 4 Abs. 1a, § 6 Abs. 1, 3, 4 und 6, § 7 Abs. 1, § 8 Abs. 1, § 9 Abs. 3, § 12 Abs. 1, § 16 Abs. 2, 5 und 6, § 20 Abs. 1, 3, 5, 9, 12, 18 und 19, § 23a sowie die Anlagen 1, 3, 4, 8, 11 und 12 dieser Verordnung jeweils in der Fassung der Verordnung BGBl. Nr. 671/1993 treten mit 1. September 1993 in Kraft.
@@ -393,6 +391,9 @@ Zusatzprüfung(en): ................. Beurteilung: ...........”
 - 2. § 2 Abs. 1 Z 4 lit. a, Abs. 3 und 4, § 7 Abs. 2 sowie § 9 Abs. 3 Z 1 mit 1. September 2023;
 - 3. § 5 Abs. 2a mit 1. Jänner 2024.
 (10) § 1 Abs. 2 Z 8 in der Fassung der Verordnung BGBl. II Nr. 204/2024 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(11) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 14/2026 treten wie folgt in bzw. außer Kraft:
+- 1. § 3 Abs. 9a, § 5 Abs. 5, § 10 Abs. 2 Z 1, § 20 Abs. 16 und 18, § 21 sowie Anlage 8 treten mit Ablauf des Tages der Kundmachung der genannten Verordnung in Kraft;
+- 2. § 20 Abs. 1 Z 8, Abs. 16a und Abs. 19 tritt mit Ablauf des Tages der Kundmachung der genannten Verordnung in Kraft und ist nach Maßgabe der technischen Möglichkeiten anzuwenden.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12120578","since":"1993-09-01","amended_by":"BGBl. Nr. 671/1993"} -->
@@ -447,12 +448,11 @@ Z 14 der Novelle BGBl. II Nr. 112/2018 konnte nicht eingearbeitet werden und lau
 Z 14 der Novelle BGBl. II Nr. 112/2018 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 2, 3, 4, 5, 6, 7 und 8 wird die Wendung „Familien- oder Nachname und Vorname(n)“ jeweils durch die Wendung „Familienname und Vorname(n)“ ersetzt.“.)
 
 ## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR40202933","since":"2018-06-05","amended_by":"BGBl. II Nr. 112/2018"} -->
+<!-- {"label":"Anl. 8","id":"NOR40275334","since":"2026-01-21","amended_by":"BGBl. II Nr. 14/2026"} -->
 
 **Anlage 8**
 **Externistenreifeprüfungszeugnis/Externistenreife- und Diplomprüfungszeugnis/Externistendiplomprüfungszeugnis/ Externistenabschlussprüfungszeugnis**
-(Anm.: Anlage 8 ist als PDF dokumentiert
-Z 14 der Novelle BGBl. II Nr. 112/2018 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 2, 3, 4, 5, 6, 7 und 8 wird die Wendung „Familien- oder Nachname und Vorname(n)“ jeweils durch die Wendung „Familienname und Vorname(n)“ ersetzt.“.)
+(Anm.: Anlage 8 ist als PDF dokumentiert)
 
 ## Anl. 9
 <!-- {"label":"Anl. 9","id":"NOR40186508","since":"2016-08-20","amended_by":"BGBl. II Nr. 230/2016"} -->
