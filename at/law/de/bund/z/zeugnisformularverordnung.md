@@ -22,26 +22,30 @@ language_status: "official"
 (2) Durch die Verordnung werden auf Grund besonderer Vorschriften in das Zeugnis aufzunehmende Vermerke (zB Überbeglaubigungen) nicht berührt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40260377","since":"2024-02-16","amended_by":"BGBl. II Nr. 56/2024"} -->
+<!-- {"label":"§ 2","id":"NOR40275320","since":"2026-01-21","amended_by":"BGBl. II Nr. 14/2026"} -->
 
-§ 2. (1) Die Formulare für Jahreszeugnisse, Lehrgangszeugnisse, Abschlusszeugnisse, Semesterzeugnisse, Beiblätter zum Semesterzeugnis, Zeugnisse über Semesterprüfungen sowie über den Besuch von Unterrichtsgegenständen, Reifeprüfungszeugnisse, Reife- und Diplomprüfungszeugnisse, Diplomprüfungszeugnisse, Zeugnisse über Vorprüfungen, Zeugnisse über Zusatzprüfungen zur Reifeprüfung und Abschlussprüfungszeugnisse sowie für Schulbesuchsbestätigungen und Semester- und Jahresinformationen sind entsprechend den folgenden Bestimmungen und den einen Bestandteil dieser Verordnung bildenden Anlagen 2 bis 17 zu gestalten.
-(2) Insoweit Zeugnisse für bestimmte Schularten, Schulformen oder Fachrichtungen hergestellt werden, können jene Textstellen der Anlagen 2 bis 14 entfallen, die für die betreffende Schulart, Schulform bzw. Fachrichtung nicht in Betracht kommen.
+§ 2. (1) Die Formulare für Jahreszeugnisse, Lehrgangszeugnisse, Abschlusszeugnisse, Semesterzeugnisse, Beiblätter zum Semesterzeugnis, Zeugnisse über Vorprüfungen, Zeugnisse über vorgezogene Teilprüfungen, Zeugnisse über abschließende Arbeiten, Reifeprüfungszeugnisse, Reife- und Diplomprüfungszeugnisse, Diplomprüfungszeugnisse, Abschlussprüfungszeugnisse, Zeugnisse über Zusatzprüfungen zur Reifeprüfung, Zeugnisse über Semesterprüfungen, Zeugnisse über den Besuch von Unterrichtsgegenständen, Schulbesuchsbestätigungen, Semester- und Jahresinformationen sowie Anhänge zu Wintersemesterzeugnissen, Sommersemesterzeugnissen oder Jahreszeugnissen sind entsprechend den folgenden Bestimmungen und den einen Bestandteil dieser Verordnung bildenden Anlagen 2 bis 18 und 1n bis 3n zu gestalten.
+(1a) Die in den Formularen gemäß Abs. 1 vorgesehenen Unterschriften und Rundsiegel können nach Maßgabe der Bestimmungen dieser Verordnung durch eine Amtssignatur im Wege des Bildungsportals -bildung.gv.at ersetzt werden. Diese hat insbesondere einen QR-Code gemäß § 14a Abs. 4 der Bildungsdokumentationsverordnung 2021, BGBl. II Nr. 268/2021, zu enthalten.
+(2) Insoweit Zeugnisse für bestimmte Schularten, Schulformen oder Fachrichtungen hergestellt werden, können jene Textstellen der Anlagen 2 bis 18 und 1n bis 3n entfallen, die für die betreffende Schulart, Schulform bzw. Fachrichtung nicht in Betracht kommen.
+(2a) Für bilingual geführte Klassen an zumindest teilweise englischsprachig geführten Volksschulen gemäß § 10 Abs. 2 Z 3 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, oder an einer Mittelschule, die als Sonderform gemäß § 21f des Schulorganisationsgesetzes unter besonderer Berücksichtigung der englischsprachigen Ausbildung geführt wird, oder einer allgemeinbildenden höheren Schule, die als Sonderform gemäß § 37 Abs. 5 des Schulorganisationsgesetzes, unter besonderer Berücksichtigung der englischsprachigen Ausbildung geführt wird, sind die in Abs. 1 genannten Formulare mit Ausnahme der Angaben zur Schulbezeichnung und Schulart (Schulform, Fachrichtung, Schwerpunkt) und des Beiblatts zum Semesterzeugnis gemäß Anlage 6a entsprechend den folgenden Bestimmungen in deutscher und englischer Sprache zu gestalten. Für die englischen Textstellen sind die von der zuständigen Bundesministerin oder von dem zuständigen Bundesminister elektronisch zur Verfügung gestellten Übersetzungen zu verwenden.
 (3) In dem für die Bezeichnung der Schule und des Standortes vorgesehenen Raum ist bei Privatschulen mit Öffentlichkeitsrecht ein Hinweis auf die Verleihung dieses Rechtes aufzunehmen.
 (3a) In dem für die Bezeichnung der Schule vorgesehenen Raum kann bei an Schulen angeschlossenen Klassen, die jeweilige Schulart der angeschlossenen Klasse vorangestellt werden.
-(3b) In dem für die Bezeichnung der Schule vorgesehenen Raum ist bei Schulen oder Klassen, die als „Bildungsanstalt für Leistungssport“ oder „Bildungsanstalt für darstellende Kunst“ gemäß § 128e des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, geführt werden, ein Hinweis auf die Führung der Schule oder Klasse als Bildungsanstalt für Leistungssport oder Bildungsanstalt für darstellende Kunst aufzunehmen.
+(3b) In dem für die Bezeichnung der Schule vorgesehenen Raum ist bei Schulen oder Klassen, die als „Bildungsanstalt für Leistungssport“ oder „Bildungsanstalt für darstellende Kunst“ gemäß § 128e des Schulorganisationsgesetzes geführt werden, ein Hinweis auf die Führung der Schule oder Klasse als Bildungsanstalt für Leistungssport oder Bildungsanstalt für darstellende Kunst aufzunehmen.
 (3c) Wurde für die Schule eine Festlegung gemäß § 36a Abs. 1a des Schulunterrichtsgesetzes getroffen, ist im Semesterzeugnis über das Wintersemester und das Sommersemester (Anlage 5) in der für die Bezeichnung der Schulart vorgesehenen Zeile der Hinweis „mit Kurssystem gemäß § 36a Abs. 1a SchUG“ aufzunehmen.
 (4) In dem für die Bezeichnung der Pflichtgegenstände, der Freigegenstände, der verbindlichen Übungen und der unverbindlichen Übungen vorgesehenen Raum sind die betreffenden Unterrichtsgegenstände bzw. Übungen in der Reihenfolge ihrer Nennung in dem in Betracht kommenden Lehrplan anzuführen. Werden Unterrichtsgegenstände zusammengefasst oder Lehrinhalte in andere (schulautonome) Unterrichtsgegenstände verlagert, ist der Bezeichnung des Unterrichtsgegenstandes ein Klammerausdruck mit der Bezeichnung jener Unterrichtsgegenstände, die zusammengefasst oder deren Teile verlagert wurden, beizufügen. Ferner ist in diesem Zusammenhang die Teilnahme an etwaigen lehrplanmäßig vorgesehenen therapeutischen und funktionellen Übungen zu vermerken.
 (5) Bei den lebenden Fremdsprachen ist die Bezeichnung der Fremdsprache sowie erforderlichenfalls der Vermerk „(Erste lebende Fremdsprache)“, „(Zweite lebende Fremdsprache)“ bzw. „(Dritte lebende Fremdsprache)“ anzuführen.
 (5a) Bei Instrumentalmusik und Gesang ist nach der Bezeichnung des Unterrichtsgegenstandes gegebenenfalls ein Vermerk über das gewählte Instrument anzuführen.
 (6) Die Beurteilung der Leistungen ist in den Abschlusszeugnissen, Reifeprüfungszeugnissen, Reife- und Diplomprüfungszeugnissen, Diplomprüfungszeugnissen und Abschlussprüfungszeugnissen in Worten, in den übrigen Fällen in Ziffern zu schreiben. Bei Vorliegen der Voraussetzungen des § 18 Abs. 2 des Schulunterrichtsgesetzes ist eine schriftliche Erläuterung hinzuzufügen. In leistungsdifferenzierten Pflichtgegenständen ist bei der Beurteilung, jenes Leistungsniveau anzugeben, welchem die Schülerin oder der Schüler zugeordnet war; an Berufsschulen ist ein diesbezüglicher Vermerk nur beim Besuch von Pflichtgegenständen mit erweitertem oder vertieftem Bildungsangebot aufzunehmen, sofern dieser Vermerk nicht wegen der besonderen Bezeichnung dieser Pflichtgegenstände entbehrlich ist. Die Beurteilung des Verhaltens in der Schule ist jedenfalls in Worten zu schreiben.
 (7) Sofern ein Pflichtgegenstand oder ein Freigegenstand besucht wurde, jedoch nicht beurteilt werden konnte, ist statt der Beurteilung der Vermerk „nicht beurteilt“ aufzunehmen; trifft die Voraussetzung bei mehreren im Zeugnisformular nacheinander stehenden Pflichtgegenständen oder Freigegenständen zu, kann ein Vermerk für diese gemeinsam gesetzt werden.
-(8) Die in den §§ 3 bis 8 und 11c vorgesehenen Zeugnisvermerke sind unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür kein Platz zur Verfügung, können sie auch nach den Unterschriften gesetzt werden, sind jedoch ebenfalls mit Datum, Unterschriften und Rundsiegel zu fertigen. Vermerke können auf den Zeugnisformularen vorgedruckt werden, sind jedoch in diesem Falle bei Nichtzutreffen zu streichen.
-(9) Freie Stellen der Zeugnisformulare in dem für die Leistungsbeurteilung, für Teilnahmevermerke und sonstige Vermerke vorgesehenen Raum sind durchzustreichen.
-(10) Für Jahres- und Semesterzeugnisse (Anlagen 2 bis 5), für das Beiblatt zum Semesterzeugnis gemäß Anlage 7 sowie für Zeugnisse über abschließende Prüfungen (Anlage 11) und über Zusatzprüfungen zur Reifeprüfung (Anlage 12) ist Papier mit hellgrünem Unterdruck gemäß Anlage 1 zu verwenden. Sofern wegen zusätzlich in das Zeugnis aufzunehmender Vermerke mit dem Zeugnisformular das Auslangen nicht gefunden werden kann, ist ein Anhang aus dem gleichen Unterdruckpapier herzustellen. Wird dem Zeugnis eine schriftliche Erläuterung (Abs. 6 zweiter Satz) hinzugefügt, sind jedenfalls die Bezeichnung und der Standort der Schule anzuführen sowie die Unterschriften der Schulclusterleitung und der Klassenvorständin oder des Klassenvorstandes bzw. der Klassenlehrerin oder des Klassenlehrers sowie ein Rundsiegel beizufügen. Jeder Anhang sowie jede schriftliche Erläuterung sind so mit dem Zeugnis zu verbinden, dass nachträgliches Austauschen des Anhanges bzw. der Erläuterung nicht möglich ist.
-(11) Anstelle von Zeugnisformularen können dieser Verordnung entsprechende automationsunterstützte Ausfertigungen, unter Verwendung von Papier mit hellgrünem Unterdruck gemäß Anlage 1, hergestellt werden.
+(8) Bei der Ausstellung von Zeugnissen in Papierform sind die in den §§ 3 bis 8, 10 und 11c vorgesehenen Zeugnisvermerke unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür kein Platz zur Verfügung, können sie auch nach den Unterschriften gesetzt werden, sind jedoch ebenfalls mit Datum, Unterschriften und Rundsiegel zu fertigen.
+(9) Bei der Ausstellung von Zeugnissen mit Amtssignatur sind abweichend von Abs. 8 erster und zweiter Satz die Zeugnisvermerke unmittelbar vor der Amtssignatur anzubringen.
+(10) Vermerke können auf den Zeugnisformularen vorgedruckt werden, sind jedoch in diesem Falle bei Nichtzutreffen zu streichen. Freie Stellen der Zeugnisformulare, in dem für die Leistungsbeurteilung, für Teilnahmevermerke und sonstige Vermerke vorgesehenen Raum, sind durchzustreichen.
+(11) Für Jahres- und Semesterzeugnisse (Anlagen 2 bis 5), für das Beiblatt zum Semesterzeugnis gemäß Anlage 7 sowie für Zeugnisse über abschließende Prüfungen (Anlage 11) und über Zusatzprüfungen zur Reifeprüfung (Anlage 12), die in Papierform ausgestellt werden, ist Papier mit hellgrünem Unterdruck gemäß Anlage 1 zu verwenden. Sofern wegen zusätzlich in das Zeugnis aufzunehmender Vermerke mit dem Zeugnisformular das Auslangen nicht gefunden werden kann, ist ein Anhang aus dem gleichen Unterdruckpapier herzustellen. Wird dem Zeugnis eine schriftliche Erläuterung (Abs. 6 zweiter Satz) hinzugefügt, sind jedenfalls die Bezeichnung und der Standort der Schule anzuführen sowie die Unterschriften der Schul(cluster)leitung und der Klassenvorständin oder des Klassenvorstandes bzw. der Klassenlehrerin oder des Klassenlehrers sowie ein Rundsiegel beizufügen. Jeder Anhang sowie jede schriftliche Erläuterung sind so mit dem Zeugnis zu verbinden, dass nachträgliches Austauschen des Anhanges bzw. der Erläuterung nicht möglich ist.
+(12) Abweichend von Abs. 11 dritter Satz ist bei der Ausstellung von Zeugnissen mit Amtssignatur auf einer schriftlichen Erläuterung, die einem Zeugnis mit Amtssignatur hinzugefügt wird, ebenfalls eine Amtssignatur anstelle von Unterschriften und Rundsiegel anzubringen.
+(13) Anstelle von Zeugnisformularen können dieser Verordnung entsprechende automationsunterstützte Ausfertigungen, für Zeugnisse in Papierform unter Verwendung von Papier mit hellgrünem Unterdruck gemäß Anlage 1, hergestellt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40267447","since":"2024-12-20","amended_by":"BGBl. II Nr. 393/2024"} -->
+<!-- {"label":"§ 3","id":"NOR40275321","since":"2026-01-21","amended_by":"BGBl. II Nr. 14/2026"} -->
 
 **2. Abschnitt**
 **Zeugnisse, Schulbesuchsbestätigungen**
@@ -92,7 +96,7 @@ language_status: "official"
 (Anm.: Z 6b aufgehoben durch BGBl. II Nr. 28/2022)
 - 7. wenn der Schüler die gemäß § 32 des Schulunterrichtsgesetzes zulässige Höchstdauer des Schulbesuches überschreitet (§ 33 Abs. 2 lit. d des Schulunterrichtsgesetzes):
 „Er/Sie hat mit Ende dieses Schuljahres infolge Überschreitens der gemäß § 32 des Schulunterrichtsgesetzes zulässigen Höchstdauer gemäß § 33 Abs. 2 lit. d des Schulunterrichtsgesetzes aufgehört, Schüler/Schülerin dieser Schule zu sein.“;
-- 8. wenn die Schulkonferenz der Volksschule gemäß § 40 Abs. 1 des Schulorganisationsgesetzes feststellt, daß der Schüler trotz einer Beurteilung in Deutsch, Lesen und (oder) Mathematik mit Befriedigend den Anforderungen der allgemeinbildenden höheren Schulen genügen wird:
+- 8. wenn die Schulkonferenz der Volksschule gemäß § 40 Abs. 1 des Schulorganisationsgesetzes feststellt, daß der Schüler trotz einer Beurteilung in Deutsch und (oder) Mathematik mit Befriedigend den Anforderungen der allgemeinbildenden höheren Schulen genügen wird:
 „Er/Sie erfüllt die Voraussetzung für die Aufnahme in die 1. Klasse der allgemeinbildenden höheren Schule.“;
 (Anm.: Z 8a und 8b aufgehoben durch Art. 4 Z 7, BGBl. II Nr. 264/2020)
 (Anm.: Z 8c aufgehoben durch BGBl. II Nr. 424/2016)
@@ -113,6 +117,12 @@ language_status: "official"
 „Er/Sie wurde auf Grund seines/ihres Ansuchens gemäß § 18 Abs. 12 des Schulunterrichtsgesetzes in der Unterrichtssprache beurteilt, als wäre diese die lebende Fremdsprache; er/sie wurde in seiner/ihrer Muttersprache beurteilt, als wäre diese die Unterrichtssprache.“;
 - 11a. wenn eine lebende Fremdsprache als Unterrichtssprache gemäß § 16 Abs. 3 des Schulunterrichtsgesetzes angeordnet wird:
 „Der Pflichtgegenstand/Die Pflichtgegenstände ................................................ wurde/n gemäß § 16 Abs. 3 des Schulunterrichtsgesetzes in der lebenden Fremdsprache ........................................ unterrichtet.“;
+- 11b. bei Besuch einer bilingual geführten Klasse an einer zumindest teilweise englischsprachig geführten Volksschule gemäß § 10 Abs. 2 Z 3 des Schulorganisationsgesetzes:
+„Neben der Unterrichtssprache Deutsch wurde die Unterrichtssprache Englisch verwendet.“;
+- 11c. wenn an einer Mittelschule unter besonderer Berücksichtigung der englischsprachigen Ausbildung gemäß § 21f des Schulorganisationsgesetzes neben der Unterrichtssprache Deutsch die Unterrichtssprache Englisch verwendet wurde:
+„Neben der Unterrichtssprache Deutsch wurde die Unterrichtssprache Englisch verwendet.“;
+- 11d. wenn an allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der englischsprachigen Ausbildung gemäß § 37 Abs. 1 Z 3 des Schulorganisationsgesetzes neben der Unterrichtssprache Deutsch die Unterrichtsprache Englisch verwendet wurde:
+„Neben der Unterrichtssprache Deutsch wurde die Unterrichtssprache Englisch verwendet.“;
 - 12. wenn sich der Schüler gemäß § 33 Abs. 2 lit. a des Schulunterrichtsgesetzes vom Schulbesuch abgemeldet hat:
 „Er/Sie hat sich gemäß § 33 Abs. 2 lit. a des Schulunterrichtsgesetzes mit .................................... vom Schulbesuch abgemeldet.“;
 - 13. wenn es sich um das Jahreszeugnis einer Berufsschule handelt, der Schüler das Lehr- oder Ausbildungsverhältnis beendet hat und er die Berufsschule nicht gemäß § 21 Abs. 3 des Schulpflichtgesetzes 1985 weiterbesucht:
@@ -148,7 +158,7 @@ Die Beurteilung in den Pflichtgegenständen ....................................
 „Er/Sie ist gemäß § 31b des Schulunterrichtsgesetzes im nächsten Unterrichtsjahr im Pflichtgegenstand Deutsch nach dem Leistungsniveau ……………, im Pflichtgegenstand Mathematik nach dem Leistungsniveau …………… und im Pflichtgegenstand Lebende Fremdsprache nach dem Leistungsniveau …………… zu unterrichten.“;
 - 24. an berufsbildenden mittleren und höheren Schulen die Angabe des Lehrplans, nach dem im abgelaufenen Schuljahr unterrichtet worden ist, unter Zitierung der Bundesgesetzblattnummer(n):
 „Er/Sie ist im Schuljahr ........ nach dem Lehrplan .................................... BGBl. II Nr. .../.............. unterrichtet worden.“.
-(2) Beim Religionsbekenntnis ist von Amts wegen die Zugehörigkeit zu einer gesetzlich anerkannten Kirche oder Religionsgesellschaft bzw. die Zugehörigkeit zu einer staatlich eingetragenen religiösen Bekenntnisgemeinschaft zu vermerken. Beim Unterrichtsgegenstand Religion (außer an Berufsschulen) ist nach der Bezeichnung „Religion“ die Bezeichnung der gesetzlich anerkannten Kirche oder Religionsgesellschaft zu vermerken, an dessen Religionsunterricht eine Schülerin oder ein Schüler ohne Bekenntnis oder eine Schülerin oder ein Schüler, die oder der einer staatlich eingetragenen religiösen Bekenntnisgemeinschaft angehört, teilgenommen hat.
+(2) Beim Religionsbekenntnis ist von Amts wegen die Zugehörigkeit zu einer gesetzlich anerkannten Kirche oder Religionsgesellschaft bzw. die Zugehörigkeit zu einer staatlich eingetragenen religiösen Bekenntnisgemeinschaft zu vermerken. Beim Unterrichtsgegenstand Religion (außer an Berufsschulen) ist nach der Bezeichnung „Religion“ die Bezeichnung der gesetzlich anerkannten Kirche oder Religionsgesellschaft zu vermerken, an dessen Religionsunterricht eine Schülerin oder ein Schüler ohne Bekenntnis oder eine Schülerin oder ein Schüler, die oder der einer staatlich eingetragenen religiösen Bekenntnisgemeinschaft angehört, teilgenommen hat. Wird der Unterrichtsgegenstand „Religion“ für Schülerinnen und Schüler bis einschließlich der 8. Schulstufe sowie für Schülerinnen und Schüler an Polytechnischen Schulen sowie an Berufsschulen in Tirol und Vorarlberg, die sich nicht vom Religionsunterricht abgemeldet haben, nicht durchgeführt, ist in der Beurteilung der Vermerk „nicht durchgeführt“ aufzunehmen.
 (3) Für das vorläufige Jahreszeugnis gemäß § 22 Abs. 5 des Schulunterrichtsgesetzes gelten die Bestimmungen für das Jahreszeugnis, doch ist im Zeugnisformular vor dem Wort „Jahreszeugnis“ das Wort „Vorläufiges“ zu setzen. Ferner ist folgender Vermerk aufzunehmen, wobei alle Pflichtgegenstände, in denen die Nachtragsprüfung abzulegen ist, anzuführen sind:
 „Er/Sie wurde zur Ablegung einer Nachtragsprüfung aus ........................................... bis spätestens .............. zugelassen.“
 (3a) Für das vorläufige Semesterzeugnis der semestrierten Oberstufe gemäß § 22a Abs. 4 des Schulunterrichtsgesetzes gelten die Bestimmungen für das Semesterzeugnis, doch ist im Zeugnisformular vor dem Wort „Semesterzeugnis“ das Wort „Vorläufiges“ zu setzen. Ferner ist folgender Vermerk aufzunehmen, wobei alle Pflichtgegenstände, in denen die Nachtragsprüfung abzulegen ist, anzuführen sind:
@@ -158,12 +168,13 @@ Die Beurteilung in den Pflichtgegenständen ....................................
 „Er/Sie hat im Hinblick auf den Wechsel der Schulart die Wiederholungsprüfung aus dem Pflichtgegenstand ...................................... gemäß § 23 Abs. 2 des Schulunterrichtsgesetzes mit der Beurteilung .................................. abgelegt.“;
 - 2. für den Vermerk gemäß § 23 Abs. 3 des Schulunterrichtsgesetzes:
 „Er/Sie hat im Hinblick auf den Schulwechsel die Wiederholungsprüfung aus dem Pflichtgegenstand/den Pflichtgegenständen .................................................... gemäß § 23 Abs. 3 des Schulunterrichtsgesetzes mit der Beurteilung ..................... abgelegt.“.
+(4a) Abweichend von Abs. 4 kann bei Zeugnissen mit Amtssignatur der Vermerk über die erfolgreiche Ablegung der Wiederholungsprüfung gemäß § 23 Ab. 3 letzter Satz SchUG in amtssignierter Form erfolgen.
 (5) In das Jahreszeugnis der Vorschulstufe (Anlage 3) ist bei Vorliegen der in Abs. 1 Z 16 genannten Voraussetzungen der dort angeführte Vermerk mit der erforderlichen Ergänzung aufzunehmen.
 (6) In das Jahreszeugnis der Sonderschule für mehrfach behinderte Kinder und der Sonderschule für Kinder mit erhöhtem Förderbedarf (Anlage 4) sind bei Vorliegen der in Abs. 1 Z 7, 9, 10, 12 oder 16 genannten Voraussetzungen die entsprechenden dort angeführten Vermerke mit der erforderlichen Ergänzung aufzunehmen.
 (Anm.: Abs. 6a aufgehoben durch Art. 6 Z 4, BGBl. II Nr. 465/2020)
-(7) Auf einem gemäß der Anlage 6 zu gestaltenden Beiblatt zum Semesterzeugnis der semestrierten Oberstufe sind dann, wenn ein Unterrichtsgegenstand oder mehrere Unterrichtsgegenstände nicht oder mit „Nicht genügend“ beurteilt wurden, derjenige Teilbereich oder diejenigen Teilbereiche der Bildungs- und Lehraufgabe sowie des Lehrstoffs des betreffenden Unterrichtsgegenstandes und Semesters gemäß dem Lehrplan vollständig zu benennen, der oder die für die Nichtbeurteilung oder die Beurteilung mit „Nicht genügend“ maßgeblich waren. Zudem können ergänzende pädagogische Ausführungen im Beiblatt vermerkt werden. § 2 Abs. 9 ist anzuwenden.
+(7) Auf einem gemäß der Anlage 6 zu gestaltenden Beiblatt zum Semesterzeugnis der semestrierten Oberstufe sind dann, wenn ein Unterrichtsgegenstand oder mehrere Unterrichtsgegenstände nicht oder mit „Nicht genügend“ beurteilt wurden, derjenige Teilbereich oder diejenigen Teilbereiche der Bildungs- und Lehraufgabe sowie des Lehrstoffs des betreffenden Unterrichtsgegenstandes und Semesters gemäß dem Lehrplan vollständig zu benennen, der oder die für die Nichtbeurteilung oder die Beurteilung mit „Nicht genügend“ maßgeblich waren. Zudem können ergänzende pädagogische Ausführungen im Beiblatt vermerkt werden. § 2 Abs. 10 ist anzuwenden.
 (7a) Auf einem gemäß der Anlage 7 zu gestaltenden Beiblatt zum Semesterzeugnis sind hinsichtlich des letzten Semesters von berufsbildenden Schulen die mit dem Abschluss der Schule verbundenen gewerblichen Berechtigungen anzuführen.
-(8) Im Falle schulautonomer Lehrplanbestimmungen ist im Zeugnisformular oder im Anhang zu diesem die jeweilige Stundentafel anzuführen oder in geeigneter Weise ein Hinweis auf die schulautonome Lehrplanbestimmung zu vermerken. An Schulen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung kann die jeweilige Stundentafel im Zeugnisformular oder im Anhang zu diesem angeführt oder ein entsprechender Hinweis im Zeugnisformular aufgenommen werden.
+(8) Im Falle schulautonomer Lehrplanbestimmungen ist im Zeugnisformular oder im Anhang zu diesem die jeweilige Stundentafel anzuführen oder in geeigneter Weise ein Hinweis auf die schulautonome Lehrplanbestimmung zu vermerken. An Schulen unter besonderer Berücksichtigung der musischen, der sportlichen oder der englischsprachigen Ausbildung kann die jeweilige Stundentafel im Zeugnisformular oder im Anhang zu diesem angeführt oder ein entsprechender Hinweis im Zeugnisformular aufgenommen werden.
 (9) Im Falle schulautonomer Schwerpunktsetzung an allgemein bildenden höheren Schulen ist im Zeugnisformular in der die Schulart (Schulform) betreffenden Zeile die Bezeichnung des Schwerpunktes als Klammerausdruck anzuführen. Abweichend davon ist im Falle der Führung eines Oberstufenrealgymnasiums mit autonomer Schwerpunktsetzung in der die Schulart (Schulform) betreffenden Zeile die Bezeichnung „Oberstufenrealgymnasium mit autonomer Schwerpunktsetzung im Bereich“ anzuführen und um die Kurzbezeichnung des Schwerpunktes zu ergänzen.
 (10) In das Jahreszeugnis der letzten Schulstufe bzw. das Jahres- und Abschlusszeugnis der Berufsschule oder in einen Anhang zu diesen Zeugnissen ist die jeweilige von der zuständigen Schulbehörde verordnete Stundentafel oder, im Falle von Lehrplänen gemäß § 3a der Verordnung über die Lehrpläne für Berufsschulen, BGBl. Nr. 430/1976 in der jeweils geltenden Fassung, sowie im Falle von Lehrplänen gemäß § 4 der Verordnung über die Lehrpläne für Berufsschulen (Lehrplan 2016), BGBl. II Nr. 211/2016 in der jeweils geltenden Fassung, ein geeigneter Hinweis auf den individuellen oder generellen Lehrplan aufzunehmen.
 
@@ -189,7 +200,7 @@ Die Beurteilung in den Pflichtgegenständen ....................................
 „Er/Sie hat das Bildungsziel der Berufsschule für die Lehrberufe …………………..…. erreicht und damit die Berufsschulpflicht in diesen Lehrberufen erfüllt.“ .
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40233476","since":"2021-05-08","amended_by":"BGBl. II Nr. 210/2021"} -->
+<!-- {"label":"§ 6","id":"NOR40275322","since":"2026-01-21","amended_by":"BGBl. II Nr. 14/2026"} -->
 
 **Zeugnisse über abschließende Prüfungen**
 § 6. (1) Die Leistungen des Prüfungskandidaten bei einer allfälligen Vorprüfung sind in einem Vorprüfungszeugnis (Anlage 8) zu beurkunden. In das Vorprüfungszeugnis ist gegebenenfalls folgender Vermerk mit der erforderlichen Ergänzung aufzunehmen:
@@ -197,18 +208,21 @@ Die Beurteilung in den Pflichtgegenständen ....................................
 (2) Auf Antrag des Prüfungskandidaten sind die Leistungen bei einer vorgezogenen Teilprüfung der Hauptprüfung in einem Zeugnis über die vorgezogene Teilprüfung der Hauptprüfung (Anlage 9) zu beurkunden. In das Zeugnis über die vorgezogene Teilprüfung der Hauptprüfung ist gegebenenfalls folgender Vermerk mit der erforderlichen Ergänzung aufzunehmen:
 „Er/Sie ist gemäß § 40 des Schulunterrichtsgesetzes zur Wiederholung folgender Prüfungsgebiete der Hauptprüfung berechtigt: ...............................................“.
 (3) Auf Antrag des Prüfungskandidaten sind die Leistungen bei der abschließenden Arbeit der Hauptprüfung in einem Zeugnis über die abschließende Arbeit (Anlage 10) zu beurkunden. In das Zeugnis über die abschließende Arbeit ist gegebenenfalls folgender Vermerk mit der erforderlichen Ergänzung aufzunehmen:
-„Er/Sie ist gemäß § 40 des Schulunterrichtsgesetzes zur Wiederholung der vorwissenschaftlichen Arbeit/Diplomarbeit/Abschlussarbeit berechtigt.“.
+„Er/Sie ist gemäß § 40 des Schulunterrichtsgesetzes zur Wiederholung der abschließenden Arbeit berechtigt.“.
 (4) In das Zeugnis über abschließende Prüfungen (Anlage 11) sind folgende Vermerke mit der erforderlichen Ergänzung aufzunehmen:
 - 1. für den Fall, dass Vorprüfungen abgelegt wurden, der Vermerk über die Ablegung und die Beurteilung der Vorprüfung;
 - 2. der Vermerk über einen etwaigen Entfall von Prüfungsgebieten;
 - 3. das Thema der abschließenden Arbeit;
 - 4. bei lebenden Fremdsprachen der Vermerk über das im Lehrplan vorgesehene Niveau gemäß GER (Empfehlung des Ministerkomitees des Europarates an die Mitgliedstaaten Nr. R (98) 6 vom 17. März 1989 zum Gemeinsamen Europäischen Referenzrahmen für Sprachen);
+- 4a. an allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der englischsprachigen Ausbildung gemäß § 37 Abs. 1 Z 3 des Schulorganisationsgesetzes für den Pflichtgegenstand „Englisch“:
+„Der Pflichtgegenstand „Englisch“ wurde auf dem Niveau einer Unterrichtssprache geführt, das auf der letzten Schulstufe jedenfalls über dem Niveau B2 gemäß GER (Empfehlung des Ministerkomitees des Europarates an die Mitgliedstaaten Nr. R (98) 6 vom 17. März 1989 zum Gemeinsamen Europäischen Referenzrahmen für Sprachen) liegt.“;
 - 5. im Falle des Besuchs von Freigegenständen, die für die Berechtigung zum Besuch von Universitäten von Bedeutung sind:
 „Er/Sie hat in der/im ..... Klasse/Jahrgang den Freigegenstand ......... im Gesamtausmaß von ... Wochenstunden erfolgreich besucht.“;
 - 6. Vermerke über allfällige Berechtigungen neben der Berechtigung zum Besuch von Universitäten (zB über die Berechtigung zur Erlangung der Qualifikationsbezeichnung „Ingenieur“);
 - 7. wenn die Beurteilung in einem oder mehreren Prüfungsgebieten mit „Nicht genügend“ festgesetzt wurde:
 „Er/Sie ist gemäß § 40 des Schulunterrichtsgesetzes zur Wiederholung folgender Prüfungsgebiete der Hauptprüfung berechtigt: ...............................................“;
 - 8. der Vermerk über die allfällige Ablegung von mündlichen Teilprüfungen in einer lebenden Fremdsprache;
+- 8a. an allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der englischsprachigen Ausbildung gemäß § 37 Abs. 1 Z 3 des Schulorganisationsgesetzes der Vermerk über die Ablegung von Klausurarbeiten oder von mündlichen Teilprüfungen sowie über die Erstellung einer abschließenden Arbeit in der Unterrichtssprache Englisch;
 - 9. im Falle des Besuchs von alternativen Pflichtgegenständen:
 „Er/Sie hat in der/in den/im/in den ..... Klasse/Klassen/Jahrgang/Jahrgängen den alternativen Pflichtgegenstand ......... im Gesamtausmaß von ... Wochenstunden erfolgreich besucht.“.
 - 10. im Falle der Ablegung von Klausurprüfungen über die in der Verordnung über die Vorbereitung und Durchführung abschließender Prüfungen für das Schuljahr 2020/21, BGBl. II Nr. 11/2021, vorgesehene Mindestanzahl hinaus:
@@ -290,18 +304,20 @@ Weiters sind im Anschluss an die Stundentafel die vom Schüler an der betreffend
 § 11. In den Zeugnissen über abschließende Prüfungen sind in den Schuljahren 2014/15 bis längstens 2019/20 die vom Schüler in den vorangegangenen Schuljahren besuchten Wahlpflichtgegenstände, Freigegenstände und Unverbindlichen Übungen gemäß § 6 Abs. 5 letzter Satz in der Fassung der Verordnung BGBl. II Nr. 77/2015 nur nach Maßgabe programmtechnischer Möglichkeiten anzuführen; wo dies nicht möglich ist, ist in einer Fußnote zum betreffenden Schuljahr der Hinweis „Elektronisch nicht erfasst.“ aufzunehmen. In diesen Schuljahren ist bei erfolgreicher Ablegung der Reife- und Diplomprüfung sowie der Diplomprüfung an den Bildungsanstalten für Elementarpädagogik und den Bildungsanstalten für Sozialpädagogik das Reife- und Diplomprüfungszeugnis bzw. das Diplomprüfungszeugnis mit dem Jahreszeugnis über die letzte Schulstufe physisch zu verbinden.
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR40217227","since":"2019-09-01","amended_by":"BGBl. II Nr. 260/2019"} -->
+<!-- {"label":"§ 11a","id":"NOR40275323","since":"2026-01-21","amended_by":"BGBl. II Nr. 14/2026"} -->
 
 **3. Abschnitt**
 **Leistungsinformation**
 **Semester- und Jahresinformation**
 § 11a. (1) Wird an Volks- oder Sonderschulen festgelegt, dass bis einschließlich des ersten Semesters der 2. Schulstufe an Stelle einer Schulnachricht bzw. eines Zeugnisses mit Beurteilung eine schriftliche Information über die Lern- und Entwicklungssituation der Schülerin oder des Schülers erfolgt, ist dies am Ende des Wintersemesters in Form einer schriftlichen Semesterinformation und am Ende des Unterrichtsjahres in Form einer schriftlichen Jahresinformation vorzunehmen. Die Formulare für Semester- und Jahresinformationen sind entsprechend den folgenden Bestimmungen und der einen Bestandteil dieser Verordnung bildenden Anlage 17 zu gestalten.
-(2) In den schriftlichen Semester- und Jahresinformationen sind die Leistungen der Schülerin oder des Schülers zu beschreiben. Dies hat aufgegliedert nach Pflichtgegenständen im dafür vorgesehenen Abschnitt der Semester- und Jahresinformationen zu erfolgen. Hinsichtlich der Ausformulierung der Leistungsinformation ist der Erfüllungsgrad der Kompetenzanforderungen gemäß § 23a der Leistungsbeurteilungsverordnung, BGBl. Nr. 371/1974, zu berücksichtigen. Geführte Bewertungsgespräche (ausgenommen die Erörterung der Persönlichkeitsentwicklung, der sozialen Kompetenz sowie des Verhaltens in der Gemeinschaft) sind der Leistungsinformation zugrunde zu legen.
-(3) In die Jahresinformation der 1. Schulstufe ist folgender Vermerk aufzunehmen:
+(2) In den schriftlichen Semester- und Jahresinformationen sind die Leistungen der Schülerin oder des Schülers zu beschreiben. Dies hat aufgegliedert nach Pflichtgegenständen im dafür vorgesehenen Abschnitt der Semester- und Jahresinformationen zu erfolgen. Hinsichtlich der Ausformulierung der Leistungsinformation ist der Erfüllungsgrad der Kompetenzanforderungen gemäß § 23a der Leistungsbeurteilungsverordnung, BGBl. Nr. 371/1974, zu berücksichtigen. Geführte Bewertungsgespräche (ausgenommen die Erörterung der Persönlichkeitsentwicklung, der sozialen Kompetenz sowie des Verhaltens in der Gemeinschaft) sind der Leistungsinformation zugrunde zu legen. In bilingual geführten Klassen zumindest teilweise englischsprachig geführter Volksschulen gemäß § 10 Abs. 2 Z 3 des Schulorganisationsgesetzes ist die Semester- und Jahresinformation in deutscher und englischer Sprache auszugestalten.
+(3) In die Jahres- bzw. Semesterinformation sind folgende Vermerke aufzunehmen:
+- 1. In die Jahresinformation der 1. Schulstufe:
 „Sie/Er ist gemäß § 25 Abs. 3 Schulunterrichtsgesetz jedenfalls berechtigt, in die nächsthöhere Schulstufe aufzusteigen.“
-Der Vermerk ist unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür kein Platz zur Verfügung, kann er auch nach der Unterschrift gesetzt werden, ist jedoch ebenfalls mit Datum, Unterschriften und Rundsiegel zu fertigen.
-(4) Für die erste Seite der Jahresinformationen ist Papier mit hellgrünem Unterdruck gemäß Anlage 1 zu verwenden. Sofern für Semester- und Jahresinformationen mehrere Seiten benötigt werden, sind diese zu verbinden.
-(5) § 1 Abs. 1 und 2, § 2 Abs. 2 bis 5, 9 und 11 sowie § 3 Abs. 2 sind sinngemäß anzuwenden.
+- 2. In die Semester- und Jahresinformation an bilingual geführten Klassen zumindest teilweise englischsprachig geführter Volksschulen gemäß § 10 Abs. 2 Z 3 des Schulorganisationsgesetzes:
+„Neben der Unterrichtssprache Deutsch wurde die Unterrichtssprache Englisch verwendet.“
+(4) Wird eine Jahresinformation in Papierform ausgestellt, so ist für die erste Seite Papier mit hellgrünem Unterdruck gemäß Anlage 1 zu verwenden. Die Vermerke sind unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür kein Platz zur Verfügung, können sie auch nach der Unterschrift gesetzt werden, sind jedoch ebenfalls mit Datum, Unterschriften und Rundsiegel zu fertigen. Davon abweichend sind sämtliche Vermerke bei Semester- und Jahresinformationen mit Amtssignatur unmittelbar vor der Amtssignatur anzubringen. Sofern für Semester- und Jahresinformationen mehrere Seiten benötigt werden, sind diese zu verbinden.
+(5) § 1, § 2 Abs. 1a bis 5, 10 und 13 sowie § 3 Abs. 2 sind sinngemäß anzuwenden.
 
 ## § 11b
 <!-- {"label":"§ 11b","id":"NOR40189021","since":"2016-12-23","amended_by":"BGBl. II Nr. 424/2016"} -->
@@ -343,7 +359,7 @@ Der Vermerk ist unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür
 (6) Über den Besuch eines Unterrichtsgegenstandes oder mehrerer Unterrichtsgegenstände in einem höheren Semester gemäß § 26b des Schulunterrichtsgesetzes in der Fassung vor dem Bundesgesetz BGBl. I Nr. 19/2021, ist ein gemäß der Anlage 3n zu gestaltendes Zeugnis auszustellen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40267448","since":"2024-12-20","amended_by":"BGBl. II Nr. 393/2024"} -->
+<!-- {"label":"§ 12","id":"NOR40275324","since":"2026-01-21","amended_by":"BGBl. II Nr. 14/2026"} -->
 
 **In- und Außerkrafttreten**
 § 12. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
@@ -393,6 +409,9 @@ Der Vermerk ist unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür
 - 1. § 2 Abs. 3c, § 2 Abs. 4, § 3 Abs. 1 Z 1, 1a, 2b, 6a, 10, 10a, 17 und 18, § 6c und § 6d jeweils samt Überschrift, § 11c Abs. 2 Z 4 sowie die Anlagen 14 und 18 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 2. § 3 Abs. 8 und 9 tritt mit 1. Juni 2024 in Kraft.
 (28) § 3 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 393/2024 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(29) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 14/2026 treten wie folgt in bzw. außer Kraft:
+- 1. § 2 Abs. 1, 2, 2a und 3b, § 3 Abs. 1 Z 8, 11b, 11c und 11d, § 3 Abs. 2 und 8, § 6 Abs. 3 und 4 Z 4a und 8a, § 11a Abs. 2 und 3 Z 2 sowie Anlagen 3, 10 und 11 treten mit Ablauf des Tages der Kundmachung der genannten Verordnung in Kraft;
+- 2. § 2 Abs. 1a, 8 bis 13, § 3 Abs. 4a und 7, § 11a Abs. 3 Z 1, 4 und 5 treten mit Ablauf des Tages der Kundmachung der genannten Verordnung in Kraft und sind nach Maßgabe der technischen Möglichkeiten anzuwenden.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12122678","since":"1989-08-19"} -->
@@ -407,7 +426,7 @@ Der Vermerk ist unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür
 (Anm.: Jahreszeugnis als PDF dokumentiert)
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40244762","since":"2023-09-01","amended_by":"BGBl. II Nr. 214/2022"} -->
+<!-- {"label":"Anl. 3","id":"NOR40275325","since":"2026-01-21","amended_by":"BGBl. II Nr. 14/2026"} -->
 
 **Anlage 3**
 (Anm.: Jahreszeugnis als PDF dokumentiert)
@@ -459,13 +478,13 @@ Z 9 und 10 der Novelle BGBl. II Nr. 78/2018 konnten nicht eingearbeitet werden u
 (Anm.: Zeugnis über die Ablegung einer vorgezogenen Teilprüfung der Hauptprüfung der Reifeprüfung/Reife- und Diplomprüfung/Diplomprüfung/Abschlussprüfung als PDF dokumentiert)
 
 ## Anl. 10
-<!-- {"label":"Anl. 10","id":"NOR40233480","since":"2021-05-08","amended_by":"BGBl. II Nr. 210/2021"} -->
+<!-- {"label":"Anl. 10","id":"NOR40275326","since":"2026-01-21","amended_by":"BGBl. II Nr. 14/2026"} -->
 
 **Anlage 10**
 (Anm.: Zeugnis über die Ablegung der abschließenden Arbeit als PDF dokumentiert)
 
 ## Anl. 11
-<!-- {"label":"Anl. 11","id":"NOR40233481","since":"2021-05-08","amended_by":"BGBl. II Nr. 210/2021"} -->
+<!-- {"label":"Anl. 11","id":"NOR40275327","since":"2026-01-21","amended_by":"BGBl. II Nr. 14/2026"} -->
 
 **Anlage 11**
 (Anm.: Reifeprüfungszeugnis/Reife- und Diplomprüfungszeugnis/Diplomprüfungszeugnis/Abschlussprüfungszeugnis als PDF dokumentiert)
