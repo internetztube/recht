@@ -39,19 +39,20 @@ Diese Verordnung trifft nähere Regelungen hinsichtlich der in die jeweiligen To
 (5) Jede Partei erhält so viele Delegierte, wie die Wahlzahl in ihrer Parteisumme enthalten ist. Wenn nach dieser Berechnung zwei oder mehrere Parteien auf einen Delegierten den gleichen Anspruch haben, wird dieser jener im Landtag vertretenen Partei zugewiesen, die von diesen die höchste Anzahl der Delegierten erhalten hat.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40028287","since":"2025-07-19"} -->
+<!-- {"label":"§ 4","id":"LBG40029068","since":"2026-01-27","amended_by":"LGBl. Nr. 4/2026"} -->
 
 **§ 4**
 **Funktionsperiode, konstituierende Sitzung**
 (1) Die Funktionsperiode der Delegierten der Tourismusverbände entspricht der des Burgenländischen Landtages (Wahlperiode). Die Funktionsperiode beginnt mit der Berufung als Delegierter zum Tourismusverband und endet mit der Berufung der neu gewählten Delegierten.
-(2) Die konstituierende Sitzung der Vollversammlung hat innerhalb von zwölf Monaten ab Rechtskraft der Wahl zum Landtag stattzufinden, wobei die Meldung der Delegierten durch die anspruchsberechtigen, im Landtag vertretenen Parteien innerhalb von zwölf Wochen ab Rechtskraft der Wahl zum Landtag an das Amt der Landesregierung zu erfolgen hat. Verspätete Meldungen von Delegierten können erst für die nächstfolgende Vollversammlung berücksichtigt werden. Die Berufung der Delegierten erfolgt durch die Landesregierung.
+(2) Die konstituierende Sitzung der Vollversammlung hat spätestens am nachfolgenden Monatsersten nach Ablauf von zwölf Monaten ab Rechtskraft der Wahl zum Landtag stattzufinden, wobei die Meldung der Delegierten durch die anspruchsberechtigen, im Landtag vertretenen Parteien innerhalb von zwölf Wochen ab Rechtskraft der Wahl zum Landtag an das Amt der Landesregierung zu erfolgen hat. Verspätete Meldungen von Delegierten können erst für die nächstfolgende Vollversammlung berücksichtigt werden. Die Berufung der Delegierten erfolgt durch die Landesregierung.
 (3) Für den Fall, dass eine Partei keine oder nicht ausreichend die ihr zustehenden Delegierten nominiert, bleiben diese Delegiertenstellen bis zur nächstfolgenden Vollversammlung frei.
 (4) Die erstmalige Meldung der Delegierten hat seitens der anspruchsberechtigten, im Landtag vertretenen Parteien binnen einer Woche nach Inkrafttreten dieser Verordnung an die Landesregierung zu erfolgen. Verspätete Nominierungen können erst für die nächstfolgende Vollversammlung berücksichtigt werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40028288","since":"2025-07-19"} -->
+<!-- {"label":"§ 5","id":"LBG40029069","since":"2026-01-27","amended_by":"LGBl. Nr. 4/2026"} -->
 
 **§ 5**
 **Inkrafttreten, Außerkrafttreten**
 (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Gleichzeitig tritt die Verordnung über die in die jeweiligen Tourismusverbände zu entsendenden Delegierten, LGBl. Nr. 16/2021, außer Kraft.
+(3) Die Verordnung, LGBl. Nr. 4/2026 tritt mit dem der Kundmachung folgenden Tag in Kraft.
