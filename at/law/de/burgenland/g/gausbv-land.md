@@ -39,12 +39,12 @@ sofern für diese Bediensteten der erfolgreiche Abschluss einer Grundausbildung 
 Mit der Grundausbildung soll den Bediensteten nicht nur im Bereich des Fachwissens, sondern auch im Bereich des Methoden-, Handlungs- und Organisationswissens jene Kenntnisse und Fähigkeiten vermittelt werden, die für die vorgesehene Tätigkeit erforderlich sind, um die Qualität der Aufgabenerfüllung sicherzustellen. Die Entwicklung der Bediensteten soll durch die Grundausbildung unterstützt und die persönliche Arbeitszufriedenheit gefördert werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40027051","since":"2024-10-15"} -->
+<!-- {"label":"§ 3","id":"LBG40029070","since":"2026-01-27","amended_by":"LGBl. Nr. 5/2026"} -->
 
 **§ 3**
 **Aufbau der Grundausbildung**
 (1) Die Grundausbildung erfolgt durch einen Ausbildungslehrgang, praktische Verwendung (Schulung am Arbeitsplatz), Selbststudium, Blended Learning oder eine Verbindung dieser Ausbildungsarten.
-(2) Die praktische Verwendung hat beim Amt der Burgenländischen Landesregierung bei einer nachgeordneten Dienststelle, bei einer Bezirkshauptmannschaft oder bei einer anderen österreichischen Gebietskörperschaft zu erfolgen.
+(2) Die praktische Verwendung hat beim Amt der Burgenländischen Landesregierung, bei einer nachgeordneten Dienststelle, bei einer Bezirkshauptmannschaft, bei einer Dienststelle einer österreichischen Gebietskörperschaft oder bei einem Gericht zu erfolgen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"LBG40027052","since":"2024-10-15"} -->
@@ -96,15 +96,15 @@ Die Bediensteten sind ab dem Dienstantrittstag zum Ausbildungslehrgang zugelasse
 (6) Die Dienstprüfung gilt als erfolgreich abgelegt, wenn alle für die jeweilige Berufsfamilie/Modellfunktion vorgeschriebenen Modulblockprüfungen gemäß Abs. 3 bestanden wurden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40027055","since":"2024-10-15"} -->
+<!-- {"label":"§ 7","id":"LBG40029071","since":"2026-01-27","amended_by":"LGBl. Nr. 5/2026"} -->
 
 **§ 7**
 **Modulblockprüfungen**
-(1) Die unter § 6 Abs. 1 angeführten Modulblockprüfungen sind computerunterstützt (digital) abzuhalten. Die Durchführung der Prüfungen hat unter der Aufsicht von Mitgliedern der Prüfungskommission, vertretungsweise auch von geeigneten Mitgliedern der Akademie Burgenland GmbH zu erfolgen (Prüfungsaufsicht). Die Anmeldung zu den Modulblockprüfungen hat durch die Bediensteten eigenverantwortlich über die Onlineplattform der Akademie Burgenland GmbH innerhalb der vorgesehenen Fristen zur Ablegung der Dienstprüfung (fünf Jahre) zu erfolgen.
+(1) Die unter § 6 Abs. 1 angeführten Modulblockprüfungen sind computerunterstützt (digital) abzuhalten. Die Durchführung der Modulblockprüfungen hat unter der Aufsicht von Mitgliedern der Prüfungskommission, vertretungsweise auch von geeigneten Mitgliedern der Akademie Burgenland GmbH zu erfolgen. Die Anmeldung zu den Modulblockprüfungen hat durch die Bediensteten eigenverantwortlich über die Onlineplattform der Akademie Burgenland GmbH innerhalb der vorgesehenen Fristen zur Ablegung der Dienstprüfung (fünf Jahre) zu erfolgen.
 (2) Die Module (inklusive Modulblockpräsenzphasen und Modulblockprüfungen) sind chronologisch nach dem vorgegebenen Curriculum (§ 4 Abs. 1) zu absolvieren.
 (3) Der oder dem Bediensteten sind für die Vorbereitung auf die Modulblockprüfungen auf ihr oder sein Ansuchen drei Sonderurlaubstage zu gewähren. Dieser Anspruch besteht längstens bis zum Tag vor dem Antritt zur letzten Modulblockprüfung (Modulblock 3).
-(4) Die Bediensteten sind vor dem Prüfungsantritt über den Prüfungsablauf durch die Prüfungsaufsicht aufzuklären. Die Prüfungsaufsicht kann dabei durch Bedienstete des Landes Burgenlandes nach Bestimmungen gemäß § 8 Abs. 2 oder durch Bedienstete der Akademie Burgenland GmbH, sollte erst genannte Personengruppe nicht verfügbar sein, durchgeführt werden.
-(5) Bei Nichtbestehen hat die oder der Bedienstete die Möglichkeit, die computerunterstützte Modulblockprüfung zweimal zu wiederholen. Sofern es die oder der Bedienstete binnen einer Kalenderwoche nach Nichtbestehen der ersten Wiederholungsprüfung und dem damit zweiten Prüfungsantritt schriftlich bei der oder dem Vorsitzenden der Prüfungskommission beantragt, hat die zweite Wiederholungsprüfung in Form einer mündlichen kommissionellen Prüfung vor einem Prüfungssenat (§ 9) stattzufinden. In diesem Fall hat der Dienstgeber einen Prüfungstermin für die mündliche kommissionelle Prüfung innerhalb der Wiederholungsfrist festzulegen. Die Wiederholungsfrist beträgt jeweils mindestens zwei, höchstens acht Wochen.
+(4) Die Bediensteten sind vor dem Prüfungsantritt über den Prüfungsablauf durch die Prüfungsaufsicht aufzuklären. Die Prüfungsaufsicht kann dabei durch geeignete Bedienstete des Landes Burgenland oder durch geeignete Bedienstete der Akademie Burgenland GmbH, sollte erst genannte Personengruppe nicht verfügbar sein, durchgeführt werden.
+(5) Bei Nichtbestehen der Modulblockprüfungen hat die oder der Bedienstete die Möglichkeit, die computerunterstützte Modulblockprüfung zweimal zu wiederholen. Sofern es die oder der Bedienstete binnen einer Kalenderwoche nach Nichtbestehen der ersten Wiederholungsprüfung schriftlich bei der oder dem Vorsitzenden der Prüfungskommission beantragt, hat die zweite Wiederholungsprüfung in Form einer mündlichen kommissionellen Modulblockprüfung vor einem Prüfungssenat (§ 9) stattzufinden. In diesem Fall hat der Dienstgeber einen Prüfungstermin für die mündliche kommissionelle Modulblockprüfung innerhalb der Wiederholungsfrist festzulegen. Die Wiederholungsfrist beträgt jeweils mindestens zwei, höchstens acht Wochen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"LBG40027056","since":"2024-10-15"} -->
@@ -153,13 +153,14 @@ Für die Abhaltung der mündlichen kommissionellen Modulblockprüfungen hat die 
 (2) Bei Übernahme einer Leitungsfunktion im amtsärztlichen Dienst ist die Grundausbildung gemäß § 6 Abs. 3 in der Dienstprüfungsgruppe DPG 6 in vollem Umfang abzulegen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40027821","since":"2025-03-21","amended_by":"LGBl. Nr. 12/2025"} -->
+<!-- {"label":"§ 13","id":"LBG40029072","since":"2026-01-27","amended_by":"LGBl. Nr. 5/2026"} -->
 
 **§ 13**
 **Rechtskundiger Verwaltungsdienst**
 (1) Bedienstete des rechtskundigen Dienstes haben zusätzlich zur Absolvierung aller Module, im Rahmen ihrer praktischen Verwendung (§ 3 Abs. 2) nachstehende fachliche Verwendungen nachzuweisen:
-- 1. bei einer Bezirkshauptmannschaft für einen Zeitraum von mindestens sechs Monaten und
-- 2. in zumindest einer Fachabteilung des Amtes der Landesregierung für einen Zeitraum von mindestens sechs Monaten, wobei die Bediensteten im Falle einer Zuteilung für mehrere Fachabteilungen mindestens für einen Zeitraum von zwei Monaten in einer Fachabteilung zu verwenden sind.
+- 1. bei einer Bezirkshauptmannschaft für einen Zeitraum von mindestens sechs Monaten,
+- 2. in zumindest einer Fachabteilung des Amtes der Landesregierung für einen Zeitraum von mindestens sechs Monaten, wobei die Bediensteten im Falle einer Zuteilung für mehrere Fachabteilungen mindestens für einen Zeitraum von zwei Monaten in einer Fachabteilung zu verwenden sind und
+- 3. beim Landesverwaltungsgericht Burgenland für einen Zeitraum von mindestens sechs Monaten.
 (2) Bedienstete, die nachweislich über eine mehrjährige Berufserfahrung im juristischen Bereich verfügen, können von der Pflicht zur Absolvierung einer praktischen Verwendung gemäß Abs. 1 ausgenommen werden. Im Falle des Vorliegens eines wichtigen dienstlichen Interesses kann in Einzelfällen von dieser Voraussetzung abgesehen werden.
 
 ## § 14
@@ -177,33 +178,35 @@ Module 5, 6, 7, 8 (Modulblockprüfungen und Modulblockpräsenzphasen)
 Module 5, 6, 7, 8 (Modulblockprüfungen und Modulblockpräsenzphasen).
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40027063","since":"2024-10-15"} -->
+<!-- {"label":"§ 15","id":"LBG40029073","since":"2026-01-27","amended_by":"LGBl. Nr. 5/2026"} -->
 
 **6. Abschnitt**
 **Schlussbestimmungen**
 **§ 15**
 **Verweise**
 Soweit in dieser Verordnung auf landesrechtliche Regelungen verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese in der nachstehend angeführten Fassung zu verstehen:
-- 1. Burgenländisches Landesbeamten-Dienstrechtsgesetz 1997 - LBDG 1997, LGBl. Nr. 17/1998, in der Fassung des Gesetzes LGBl. Nr. 58/2024,
-- 2. Burgenländisches Landesbedienstetengesetz 2020 - Bgld. LBedG 2020, LGBl. Nr. 95/2019, in der Fassung des Gesetzes LGBl. Nr. 58/2024,
-- 3. Burgenländisches Landesvertragsbedienstetengesetz 2013 - Bgld. LVBG 2013, LGBl. Nr. 57/2013, in der Fassung des Gesetzes LGBl. Nr. 58/2024,
+- 1. Burgenländisches Landesbeamten-Dienstrechtsgesetz 1997 - LBDG 1997, LGBl. Nr. 17/1998, in der Fassung des Gesetzes LGBl. Nr. 58/2025,
+- 2. Burgenländisches Landesbedienstetengesetz 2020 - Bgld. LBedG 2020, LGBl. Nr. 95/2019, in der Fassung des Gesetzes LGBl. Nr. 58/2025,
+- 3. Burgenländisches Landesvertragsbedienstetengesetz 2013 - Bgld. LVBG 2013, LGBl. Nr. 57/2013, in der Fassung des Gesetzes LGBl. Nr. 58/2025,
 - 4. Burgenländisches Personalzuweisungsgesetz-Krankenanstalten - Bgld. PG-K, LGBl. Nr. 1/1993, in der Fassung des Gesetzes LGBl. Nr. 54/2015,
-- 5. Objektivierungsgesetz, LGBl. Nr. 56/1988, in der Fassung des Gesetzes LGBl. Nr. 34/2024.
+- 5. Objektivierungsgesetz, LGBl. Nr. 56/1988, in der Fassung des Gesetzes LGBl. Nr. 56/2025.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40027064","since":"2024-10-15"} -->
+<!-- {"label":"§ 16","id":"LBG40029074","since":"2026-01-27","amended_by":"LGBl. Nr. 5/2026"} -->
 
 **§ 16**
 **Übergangsbestimmungen**
 (1) Grundausbildungen, die vor dem Außerkrafttreten der Verordnung über die Grundausbildung für die Verwendungsgruppen A bis D, LGBl. Nr. 41/2005, in der Fassung der Verordnung LGBl. Nr. 80/2020, erfolgreich abgeschlossen wurden, gelten als Grundausbildungen im Sinne dieser Verordnung.
 (2) Die Grundausbildung der Vertragsbediensteten, die dem Ausnahmetatbestand der Übergangsbestimmung des § 9a Bgld. LVBG 2013 und die Grundausbildung der Beamten, die dem Ausnahmetatbestand der Übergangsbestimmung des § 36a LBDG 1997 unterliegen, richtet sich bis zum Ablauf des 30. Juni 2026 nach den Bestimmungen über die Verordnung über die Grundausbildung für die Verwendungsgruppen A bis D, LGBl. Nr. 41/2005, in der Fassung der Verordnung LGBl. Nr. 80/2020.
 (3) Module, die vor dem Außerkrafttreten der Verordnung über die Grundausbildung für die Verwendungsgruppen A bis D, LGBl. Nr. 41/2005, in der Fassung der Verordnung LGBl. Nr. 80/2020, absolviert wurden sowie erfolgreich abgelegte mündliche Teilprüfungen sind auf die Grundausbildung anzurechnen.
+(4) § 13 Abs. 1 Z 3 ist ausschließlich auf Bedienstete im rechtskundigen Verwaltungsdienst anzuwenden, deren Dienstantritt nach Kundmachung der Verordnung über die Grundausbildung der Landesbediensteten, LGBl. Nr. 65/2024, in der Fassung der Verordnung LGBl. Nr. 5/2026 erfolgt.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40027822","since":"2025-03-21","amended_by":"LGBl. Nr. 12/2025"} -->
+<!-- {"label":"§ 17","id":"LBG40029075","since":"2026-01-27","amended_by":"LGBl. Nr. 5/2026"} -->
 
 **§ 17**
 **Inkrafttreten und Außerkrafttreten**
 (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Die Verordnung über die Grundausbildung für die Verwendungsgruppen A bis D, LGBl. Nr. 41/2005, in der Fassung der Verordnung LGBl. Nr. 80/2020, ist für Bedienstete, die den Ausnahmetatbeständen des § 9a Bgld. LVBG 2013 und des § 36a LBDG 1997 unterliegen, bis 30. Juni 2026 weiterhin in Geltung und tritt mit Ablauf des 30. Juni 2026 außer Kraft.
 (3) § 13 in der Fassung der Verordnung LGBl. Nr. 12/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(4) § 3 Abs. 2, § 7 Abs. 1, 4 und 5, § 13 Abs. 1 Z 3, § 15 sowie § 16 Abs. 4 in der Fassung der Verordnung LGBl. Nr. 5/2026 treten mit dem der Kundmachung folgenden Tag in Kraft.
