@@ -38,21 +38,21 @@ Bei Ausgestaltung der Anstellungsverträge sind ferner die jeweils branchenübli
 (4) Bei der Beurteilung, ob diese Verpflichtungen eingehalten sind, ist nicht das äußere Erscheinungsbild, sondern der wahre wirtschaftliche Gehalt der Vereinbarungen maßgeblich.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40022906","since":"2020-10-21","amended_by":"LGBl. Nr. 59/2020"} -->
+<!-- {"label":"§ 3","id":"LBG40029095","since":"2026-01-28","amended_by":"LGBl. Nr. 11/2026"} -->
 
 **§ 3**
 **Vertragsschablonen**
-(1) In Anstellungsverträgen gemäß § 1 sind ausschließlich Vertragselemente nach Maßgabe folgender Bestimmungen zu vereinbaren:
+In Anstellungsverträgen gemäß § 1 sind ausschließlich Vertragselemente nach Maßgabe folgender Bestimmungen zu vereinbaren:
 - 1. Dauer des Anstellungsverhältnisses:
 Das Anstellungsverhältnis ist zu befristen. Die Frist darf die für die betreffende Leitungsfunktion allenfalls gesetzlich festgelegte Funktionsperiode nicht überschreiten, und längstens fünf Jahre betragen. Weiters ist zu vereinbaren, dass im Falle der Abberufung von der Leitungsfunktion
-  - a) aus einem verschuldeten wichtigen Grund im Sinne des § 27 des Angestelltengesetzes, BGBl. Nr. 292/1921, in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2019, eine sofortige Auflösung des Vertrages möglich ist, ohne dass aus der vorzeitigen Auflösung Verpflichtungen für die Unternehmung erwachsen,
+  - a) aus einem verschuldeten wichtigen Grund im Sinne des § 27 des Angestelltengesetzes, BGBl. Nr. 292/1921, in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2024, eine sofortige Auflösung des Vertrages möglich ist, ohne dass aus der vorzeitigen Auflösung Verpflichtungen für die Unternehmung erwachsen,
   - b) aus einem anderen wichtigen Grund eine Kündigung unter Einhaltung einer halbjährigen Frist zum Ende eines Kalendervierteljahres durch die Unternehmung möglich ist.
 - 2. Aufgaben; Grundlagen der Tätigkeit:
 Der Inhalt der Tätigkeit (zB Vorstandsmitglied/Geschäftsführer), wenn möglich, unter Angabe der Zuständigkeit für bestimmte Verantwortungsbereiche, sowie eine Bindung des Leitungsorgans an die einschlägigen rechtlichen Grundlagen (zB Gesetz, Satzung, Geschäftsordnung, Anstellungsvertrag) sind detailliert zu bezeichnen.
 - 3. Arbeitszeit:
 Das Leitungsorgan ist zu verpflichten, Mehrarbeit und Überstunden im erforderlichen Ausmaß zu leisten und in Ausübung seiner Tätigkeit erforderliche Reisen zu verrichten.
 - 4. Entgelt:
-Das Gesamtjahresentgelt setzt sich aus dem Grundgehalt und allfälligen leistungs- und erfolgsorientierten Komponenten (variable Bezugsbestandteile) zusammen, wobei das Grundgehalt monatlich insgesamt den § 1 Abs. 1 Z 1 Bundesverfassungsgesetz über die Begrenzung von Bezügen öffentlicher Funktionäre - BezBegrBVG, BGBl. I Nr. 64/1997, in der Fassung des Bundesgesetzes BGBl. I. Nr. 166/2017, geregelten Monatshöchstbezug nicht übersteigen darf. Eine Indexierung ist unzulässig. Mit dem unbedingt zu vereinbarenden Grundgehalt sind sämtliche Tätigkeiten einschließlich Mehrarbeit und Überstunden abgegolten. Die Auszahlung des Gesamtjahresbezuges erfolgt in 14 gleichen Teilbeträgen, wobei jeweils ein Teilbetrag am Monatsersten im Voraus und zusätzlich je ein Teilbetrag für das erste Kalenderhalbjahr des Anstellungsverhältnisses am 1. Juni und ein Teilbetrag am 1. Dezember für das zweite Kalenderhalbjahr ausbezahlt wird. Bestand das Anstellungsverhältnis nicht über das gesamte Kalenderhalbjahr, ist der betreffende 13. oder 14. Teilbetrag entsprechend zu aliquotieren. Bei der Festlegung des Gesamtjahresentgelts ist auf
+Das Gesamtjahresentgelt setzt sich aus dem Grundgehalt und allfälligen leistungs- und erfolgsorientierten Komponenten (variable Bezugsbestandteile) zusammen, wobei das Grundgehalt monatlich insgesamt den § 1 Abs. 1 Z 1 Bundesverfassungsgesetz über die Begrenzung von Bezügen öffentlicher Funktionäre - BezBegrBVG, BGBl. I Nr. 64/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 166/2017, geregelten Monatshöchstbezug nicht übersteigen darf. Eine Indexierung ist unzulässig. Mit dem unbedingt zu vereinbarenden Grundgehalt sind sämtliche Tätigkeiten einschließlich Mehrarbeit und Überstunden abgegolten. Die Auszahlung des Gesamtjahresbezuges erfolgt in 14 gleichen Teilbeträgen, wobei jeweils ein Teilbetrag am Monatsersten im Voraus und zusätzlich je ein Teilbetrag für das erste Kalenderhalbjahr des Anstellungsverhältnisses am 1. Juni und ein Teilbetrag am 1. Dezember für das zweite Kalenderhalbjahr ausbezahlt wird. Bestand das Anstellungsverhältnis nicht über das gesamte Kalenderhalbjahr, ist der betreffende 13. oder 14. Teilbetrag entsprechend zu aliquotieren. Bei der Festlegung des Gesamtjahresentgelts ist auf
   - a) die Größe der Unternehmung,
   - b) die Ertragslage der Unternehmung,
   - c) die Marktstellung der Unternehmung,
@@ -73,7 +73,7 @@ Es ist die Zulässigkeit der Änderung des Dienstortes auf Grund unternehmerisch
 - 9. Organfunktionen in Konzern- oder Beteiligungsgesellschaften:
 Es ist zu vereinbaren, dass das Leitungsorgan verpflichtet ist Organfunktionen in Konzern- und Beteiligungsgesellschaften auszuüben; mit derartigen Tätigkeiten verbundene geldwerte Vorteile (Jahresvergütungen, Sitzungsgelder ua.) sind an die Unternehmung abzuführen.
 - 10. Nebenbeschäftigung, Beteiligungen:
-Es ist zu vereinbaren, dass Beteiligungen an anderen Unternehmungen und Nebenbeschäftigungen der Zustimmung der Unternehmung bedürfen.
+Es ist zu vereinbaren, dass Beteiligungen an anderen Unternehmungen der Zustimmung der Unternehmung bedürfen. Es ist zu vereinbaren, dass Nebenbeschäftigungen im Einzelfall untersagt werden können, wenn diese mit arbeitszeitrechtlichen Bestimmungen nicht vereinbar ist oder der Verwendung im Unternehmen abträglich ist.
 - 11. Diensterfindungen:
 Es ist vorzusehen, dass Diensterfindungen des Leitungsorgans ohne Anspruch auf ein gesondertes Entgelt der Unternehmung gehören.
 - 12. Urlaub:
@@ -83,7 +83,7 @@ Für den Fall der Arbeitsverhinderung durch Krankheit, Arbeitsunfall oder Berufs
 - 14. Abfertigung:
   - a) Ein Abfertigungsanspruch darf maximal wie im Angestelltengesetz vereinbart werden. Eine Vereinbarung über die Einrechnung von Vordienstzeiten für die Abfertigung ist zulässig, es darf aber dadurch das Höchstausmaß des Abfertigungsanspruchs nach dem Angestelltengesetz nicht überschritten werden.
   - b) Im Falle einer Weiterbestellung kann vereinbart werden, dass Abfertigungsregelungen in vor dem Inkrafttreten dieser Verordnung abgeschlossenen Anstellungsverträgen, die über das in lit. a genannte Ausmaß hinausgehen, im neuen Anstellungsvertrag übernommen werden.
-  - c) Findet auf den Anstellungsvertrag das Betriebliche Mitarbeiter- und Selbständigenvorsorgegesetz - BMSVG, BGBl. I Nr. 100/2002, in der Fassung BGBl. I Nr. 62/2019, Anwendung, ist die Vereinbarung einer Abfertigungsregelung unzulässig.
+  - c) Findet auf den Anstellungsvertrag das Betriebliche Mitarbeiter- und Selbständigenvorsorgegesetz - BMSVG, BGBl. I Nr. 100/2002, in der Fassung BGBl. I Nr. 47/2025, Anwendung, ist die Vereinbarung einer Abfertigungsregelung unzulässig.
 - 15. Meldepflichten betreffend die persönlichen Verhältnisse:
 Es ist zu vereinbaren, dass das Leitungsorgan verpflichtet ist der Unternehmung alle Umstände bekanntzugeben, die für das Entstehen, die Änderung oder das Erlöschen von Ansprüchen gegenüber der Unternehmung von Bedeutung sind.
 - 16. Verschwiegenheitsverpflichtung:
@@ -116,10 +116,11 @@ Auf Leistungen aus anderen Pensionszusagen gemäß § 2 des Betriebspensionsgese
 - 2. die Summe der Leistungen auf Grund der bis zur Wiederbestellung erworbenen Anwartschaften und der Leistungen gemäß der Pensionsneuregelung nach Z 1 mit dem vor der Wiederbestellung vereinbarten Höchstausmaß an Pensionsleistungen begrenzt ist und die übersteigenden Beträge der Unternehmung gutzubringen sind.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40022907","since":"2020-10-21","amended_by":"LGBl. Nr. 59/2020"} -->
+<!-- {"label":"§ 5","id":"LBG40029096","since":"2026-01-28","amended_by":"LGBl. Nr. 11/2026"} -->
 
 **§ 5**
 **Inkrafttreten, Außerkrafttreten**
 (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung betreffend die Vertragsschablonen gemäß dem Burgenländischen Stellenbesetzungsgesetz, LGBl. Nr. 24/1999, außer Kraft.
 (3) § 3 Abs. 1 Z 4 und 6 in der Fassung der Verordnung LGBl. Nr. 59/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(4) § 3 in der Fassung der Verordnung LGBl. Nr. 11/2026 tritt mit dem der Kundmachung folgenden Tag in Kraft.
