@@ -2000,6 +2000,15 @@ Anwendung.
 **Sonderbestimmung zur Reifeprüfung im Jahr 2025**
 § 82i. Prüfungskandidatinnen und -kandidaten der Reifeprüfung des Haupttermins oder Herbsttermins 2025, die im Schuljahr 2024/25 die letzte Schulstufe besucht haben oder zum Haupttermin angetreten sind oder gerechtfertigt verhindert waren, des Bundes-Oberstufenrealgymnasiums „Dreierschützengasse“ in 8020 Graz, Schulkennzahl 601086, haben das Recht, dass auf ihren Antrag hin die Beurteilung der Leistung von Prüfungen gemäß § 34 Abs. 3 Z 2 und Z 3 jeweils mit jener Beurteilung festgelegt wird, mit der die im entsprechenden Unterrichtsgegenstand erbrachte Leistung jener Schulstufe, auf welcher dieser zuletzt lehrplanmäßig unterrichtet wurde, beurteilt wurde. Ein solcher Antrag ist bis zum 31. Oktober 2025 zu stellen. In diesem Fall entfällt allenfalls die Durchführung der mündlichen Prüfung.
 
+## § 82j
+<!-- {"label":"§ 82j","id":"NOR40273737","since":"2026-02-01","amended_by":"BGBl. I Nr. 117/2025"} -->
+
+**Übergangsbestimmung betreffend Perspektivengespräch**
+§ 82j. Wenn der Schulbesuch einer Schülerin oder eines Schülers der zumindest neunten Schulstufe einer mittleren oder höheren Schule gemäß § 33 Abs. 2 lit. a oder lit. e endet, können Schulleitungen Gespräche über die Gründe der Beendigung des Schulbesuchs mit der Schülerin oder dem Schüler und den Erziehungsberechtigten
+- 1. zum Zweck einer Beratung über den weiteren Bildungsweg und allenfalls einer Information über die Ausbildungspflicht sowie
+- 2. zur Rückmeldung über förderliche und hinderliche Bildungsfaktoren an der Schule
+führen. Seitens der Schule haben das Gespräch zwei Personen, davon zumindest eine mit der Schülerin oder dem Schüler vertraute Lehrperson, zu führen und es kann eine weitere, von der Schule ausgewählte Person, die nicht dem Personalstand der Schule angehören muss, hinzugezogen werden.
+
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40203780","since":"2018-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
 
