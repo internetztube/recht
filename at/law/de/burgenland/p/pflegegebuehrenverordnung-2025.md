@@ -12,19 +12,6 @@ language_status: "official"
 
 # Burgenländische Pflegegebührenverordnung 2025
 
-## § 2
-<!-- {"label":"§ 2","id":"LBG40028192","since":"2025-02-01"} -->
-
-**§ 2**
-**Sonderklassezuschlag**
-In der Sonderklasse wird zum Ersatz des erhöhten Betriebsaufwandes ein Zuschlag zur LKF-Gebühr verrechnet. Dieser beträgt unter Berücksichtigung der Bestimmungen des GSBG pro Pflegetag:
-| Einbettzimmer | Mehrbettzimmer |
-| Klinik Güssing | 217,70 Euro | 139,80 Euro |
-| Klinik Kittsee | 217,70 Euro | 139,80 Euro |
-| Klinik Oberpullendorf | 217,70 Euro | 139,80 Euro |
-| Klinik Oberwart | 227,50 Euro | 148,30 Euro |
-| Krankenhaus der Barmherzigen Brüder Eisenstadt GmbH | 227,50 Euro | 148,30 Euro |
-
 ## § 7
 <!-- {"label":"§ 7","id":"LBG40028197","since":"2025-01-01"} -->
 
