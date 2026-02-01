@@ -228,7 +228,7 @@ Staubgehalt und Verunreinigung der Luft müssen wenigstens durch eine gelegentli
 (Anm.: entfallen mit LGBl. Nr. 54/2018)
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40024932","since":"2023-01-01","amended_by":"LGBl. Nr. 61/2022"} -->
+<!-- {"label":"§ 17","id":"LBG40029045","since":"2026-02-01","amended_by":"LGBl. Nr. 2/2026"} -->
 
 **§ 17**
 **Kurfonds**
@@ -245,7 +245,7 @@ Staubgehalt und Verunreinigung der Luft müssen wenigstens durch eine gelegentli
 - b) Gutachten und Vorschläge an die Behörden in allen Angelegenheiten des Kurbetriebes zu erstatten;
 - c) auf eine entsprechende Unterbringung und Verpflegung der Gäste durch außerbehördliche Maßnahmen Einfluss zu nehmen;
 - d) die Kurliste sowie allgemeine im Interesse des Kurbetriebes gelegene Informationen auszugeben;
-- e) unbeschadet gewerberechtlicher Befugnisse und nur in Abstimmung mit dem gebietsmäßig zuständigen Tourismusverband für den Kurort zu werben;
+- e) unbeschadet gewerberechtlicher Befugnisse und nur in Abstimmung mit der Burgenland Tourismus GmbH für den Kurort zu werben;
 - f) Jahresberichte über den Betrieb des Kurortes an die Gemeinden, die dem Kurort angehören, und an die Landesregierung zu erstatten;
 - g) die Geschäfte zu besorgen, die dem Kurfonds nach anderen Rechtsvorschriften zugewiesen sind;
 - h) die Entwicklungen und Veränderungen im Bereich der Infrastruktur (Verkehr, Betriebsanlagen) des Kurortes zu verfolgen, etwaige auftretende Missstände durch Rauch-, Staub-, Lärm- und Geruchsbelästigungen aufzuzeigen und, sofern deren Abhilfe nicht umgehend möglich ist, entsprechende Verbesserungsvorschläge an die zuständigen Stellen zu erstatten.
@@ -257,7 +257,7 @@ Staubgehalt und Verunreinigung der Luft müssen wenigstens durch eine gelegentli
 (Anm.: § 17a entfällt mit LGBl. Nr. 61/2022)
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40024934","since":"2023-01-01","amended_by":"LGBl. Nr. 61/2022"} -->
+<!-- {"label":"§ 18","id":"LBG40029046","since":"2026-02-01","amended_by":"LGBl. Nr. 2/2026"} -->
 
 **§ 18**
 **Kurkommission**
@@ -270,7 +270,7 @@ Staubgehalt und Verunreinigung der Luft müssen wenigstens durch eine gelegentli
 - e) ein Dienstnehmervertreter der örtlichen Kuranstalten und Kureinrichtungen;
 - f) ein Vertreter der im Kurort niedergelassenen Ärzte;
 - g) je ein Vertreter der in Betracht kommenden Sozialversicherungsträger, sofern diese im Kurort Vertragsplätze in Kuranstalten (Kurheimen) mit ihren Versicherten und Anstaltsangehörigen zu mehr als 50% belegen und nicht schon einen Vertreter als Eigentümer eines Kurmittels, einer Kureinrichtung oder einer Kuranstalt entsenden;
-- h) ein Vertreter des gebietsmäßig zuständigen Tourismusverbandes;
+- h) (Anm.: entfallen mit LGBl. Nr. 2/2026)
 - i) ein Vertreter der Burgenland Tourismus GmbH.
 (3) Es werden entsendet:
 - a) die im Abs. 2 lit. b angeführten Vertreter von dem jeweils in Betracht kommenden Gemeinderat, wobei die Vertreter der Sitzgemeinde nach dem Grundsatz der Verhältniswahl zu wählen sind;
@@ -309,12 +309,17 @@ Staubgehalt und Verunreinigung der Luft müssen wenigstens durch eine gelegentli
 Wem die Bezeichnung „Kurfonds“, „Kurkommission“ oder „Kurverwaltung“ im Sinne dieses Gesetzes nicht zukommt, ist es verboten, diese Bezeichnung oder eine solche zu führen, die den Anschein erwecken könnte, dass es sich um einen Kurfonds, eine Kurkommission oder die Kurverwaltung im Sinne dieses Gesetzes handelt.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40025489","since":"2023-03-10","amended_by":"LGBl. Nr. 21/2023"} -->
+<!-- {"label":"§ 21","id":"LBG40029047","since":"2026-02-01","amended_by":"LGBl. Nr. 2/2026"} -->
 
 **§ 21**
 **Kurtaxe**
 (1) Zur Deckung der für das Kurwesen erforderlichen Ausgaben werden von den Kurgästen gemäß § 22 Abs. 1 und 2 Kurtaxen eingehoben. Touristische Gäste gemäß § 22 Abs. 3 unterliegen dem Burgenländischen Tourismusgesetz 2021 - Bgld. TG 2021, LGBl. Nr. 6/2021, in der geltenden Fassung, insbesondere den Regelungen zu den Ortstaxen gemäß §§ 20 und 21 Bgld. TG 2021.
-(2) Die Kurtaxe gemäß Abs. 1 fließt zu 20% den Gemeinden, zu 60% dem Kurfonds sowie zu 20% der Burgenland Tourismus GmbH zu. Die Ortstaxe fließt gemäß Bgld. TG 2021 den Begünstigten gemäß Bgld. TG 2021 zu.
+(2) Die Kurtaxe gemäß Abs. 1 wird wie folgt aufgeteilt:
+- 1. 20% Gemeinde,
+- 2. 38% Kurfonds,
+- 3. 22% für den zur Besorgung des Rettungsdienstes zu leistenden Beitrag gemäß § 12 Bgld. Rettungsgesetz 2024,
+- 4. 20% Burgenland Tourismus GmbH.
+Die Ortstaxe fließt gemäß Bgld. TG 2021 den Begünstigten gemäß Bgld. TG 2021 zu.
 (3) Die Kurtaxe darf nur für kurörtliche Belange, die Ausgestaltung, die Verbesserung der hygienischen und sanitären sowie der für die Wohlfahrt und das Vergnügen der Gäste bestimmten Einrichtungen sowie die Aufgaben gemäß § 17 Abs. 4 und die Aufgaben gemäß Bgld. TG 2021 verwendet werden.
 (4) Die Ortstaxe unterliegt den Bestimmungen des Bgld. TG 2021.
 
@@ -328,7 +333,7 @@ Wem die Bezeichnung „Kurfonds“, „Kurkommission“ oder „Kurverwaltung“
 (3) Touristische Gäste sind Besucher des Kurortes, die keine Kurmittel oder Kuranwendungen in Anspruch nehmen und weiters nicht in einer Kuranstalt, einer Kureinrichtung oder einer Sonderkrankenanstalt gemäß Bgld. KAG 2000 beherbergt werden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG40024939","since":"2023-01-01","amended_by":"LGBl. Nr. 61/2022"} -->
+<!-- {"label":"§ 23","id":"LBG40029048","since":"2026-02-01","amended_by":"LGBl. Nr. 2/2026"} -->
 
 **§ 23**
 **Befreiung von der Entrichtung der Kurtaxe**
@@ -337,7 +342,7 @@ Wem die Bezeichnung „Kurfonds“, „Kurkommission“ oder „Kurverwaltung“
 - b) Familienangehörige der im Kurort dauernd wohnhaften Personen, wenn sie im gleichen Haushalt leben, keine Kurmittel oder Kuranwendungen in Anspruch nehmen und entweder einen Nebenwohnsitz im Kurort haben oder nur zu Besuch verweilen;
 - c) Personen, die aus Anlass der Berufsausbildung, des Schulbesuches oder der Teilnahme an Veranstaltungen von Schulen im Kurort verweilen;
 - d) Personen, die bei einem Arbeitgeber im Kurort beschäftigt sind;
-- e) Menschen mit Behinderung, deren Grad der Behinderung oder die Minderung deren Erwerbsfähigkeit mindestens 90% beträgt, sowie blinde Menschen, sofern diese ihre Behinderung durch Vorlage eines von einer Behörde ausgestellten Behindertenpasses nachweisen können;
+- e) Menschen mit Behinderung, deren Grad der Behinderung oder die Minderung deren Erwerbsfähigkeit mindestens 50% beträgt, sowie blinde Menschen, sofern diese ihre Behinderung durch Vorlage eines von einer Behörde ausgestellten Behindertenpasses nachweisen können;
 - f) Begleitpersonen von Menschen mit Behinderung und blinden Menschen gemäß lit. e, sofern die Menschen mit Behinderung und blinden Menschen laut ärztlicher Bestätigung auf eine ständige Begleitung angewiesen sind und die Begleitpersonen selbst keine Kurmittel oder Kuranwendungen in Anspruch nehmen;
 - g) Angehörige der freiwilligen Feuerwehren, ehrenamtliche Angehörige von Berg- und Wasserrettung, Rotem Kreuz, Arbeitersamariterbund, Johanniter-Unfallhilfe und Angehörige des Milizstandes des Österreichischen Bundesheeres, welche für die unmittelbare Dauer von behördlich oder gesetzmäßig angeordneten Übungen oder Einsätzen in Beherbergungsbetrieben untergebracht werden müssen, und
 - h) Personen, die im Zuge von Kriseneinsätzen zwecks Ausübung einer beruflichen oder freiwilligen Tätigkeit zur Aufrechterhaltung von kritischer Infrastruktur oder der Versorgungssicherheit in Beherbergungsbetrieben untergebracht werden und eine entsprechende behördliche Bestätigung vorweisen können.
@@ -350,16 +355,16 @@ Wem die Bezeichnung „Kurfonds“, „Kurkommission“ oder „Kurverwaltung“
 (Anm.: § 24 entfällt mit LGBl. Nr. 61/2022)
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40024941","since":"2023-01-01","amended_by":"LGBl. Nr. 61/2022"} -->
+<!-- {"label":"§ 25","id":"LBG40029049","since":"2026-02-01","amended_by":"LGBl. Nr. 2/2026"} -->
 
 **§ 25**
 **Ausmaß und Berechnung der Kurtaxen**
-(1) Die Kurtaxe gemäß § 21 Abs. 1 beträgt pro Person und Aufenthaltstag mindestens 2,50 Euro und höchstens 3,50 Euro. Innerhalb dieses Rahmens hat die Landesregierung, auf Antrag der Kurkommission, die tatsächliche Höhe der Kurtaxe in den einzelnen Kurordnungen unter Berücksichtigung von Art und Umfang der vorhandenen Kuranlagen und Einrichtungen (§ 17 Abs. 4 lit. a) festzusetzen. Dabei kann eine Staffelung der Kurtaxe nach Haupt- und Nebensaison vorgenommen werden.
+(1) Die Kurtaxe gemäß § 21 Abs. 1 beträgt pro Person und Aufenthaltstag 4,50 Euro.
 (2) Die Kurtaxe darf nur für eine Aufenthaltsdauer bis zu zwei Monaten berechnet werden.
-(3) Die Landesregierung hat den Betrag gemäß Abs. 1 entsprechend den Änderungen des von der Statistik Austria verlautbarten Verbraucherpreisindex 2020 oder eines an dessen Stelle tretenden Index neu festzusetzen, wenn die Änderung des Index seit der letzten Festsetzung mindestens 5% beträgt. Dabei sind Beträge ab einschließlich 0,5 Cent auf den nächsten vollen Centbetrag aufzurunden und Beträge unter 0,5 Cent abzurunden.
+(3) Der Betrag gemäß Abs. 1 unterliegt der Wertbeständigkeit. Er vermindert oder erhöht sich in dem Maß, das sich aus dem Verhältnis des von der Statistik Austria verlautbarten Verbraucherpreisindex 2020 oder des an seine Stelle tretenden Index ergibt, wenn die Änderung des Index seit der letzten Festsetzung mindestens 10% beträgt. Dabei sind Beträge ab einschließlich 0,5 Cent auf den nächsten vollen Centbetrag aufzurunden und Beträge unter 0,5 Cent abzurunden. Als Bezugsgröße dient jeweils die für September des der Neufestsetzung vorangegangenen Jahres verlautbarte Indexzahl. Die so veränderten Beträge gelten ab 1. Jänner des folgenden Jahres. Die Landesregierung hat die veränderten Beträge mittels Tarifblatt bis spätestens 15. Februar des laufenden Jahres auf der Internetseite des Landes zu veröffentlichen.
 (4) Durch Verordnung gemäß § 29 kann für folgende Personen eine Ermäßigung der Kurtaxe im nachstehenden Ausmaß gewährt werden:
 - 1. Für ambulante Kurbehandlungen oder die ambulante Inanspruchnahme von Kurmittel durch Kurgäste, die sich außer zur ambulanten Kurbehandlung oder der ambulanten Inanspruchnahme von Kurmittel nicht am Kurort aufhalten, kann die Kurtaxe um bis zu 80% reduziert werden.
-- 2. Für Menschen mit Behinderung, bei welchen der Grad der Behinderung oder die Minderung der Erwerbsfähigkeit mindestens 50% beträgt und nicht 90% erreicht, sofern sie ihre Behinderung durch Vorlage eines von einer Behörde ausgestellten Behindertenpasses nachweisen können, kann die Kurtaxe um bis zu 50% reduziert werden.
+- 2. (Anm.: entfallen mit LGBl. Nr. 2/2026)
 - 3. Für sozial Bedürftige, sofern sie ihre soziale Bedürftigkeit durch Vorlage eines von einer Behörde ausgestellten Nachweises belegen können, kann die Kurtaxe entsprechend ihrer Bedürftigkeit reduziert werden.
 (5) Personen, die eine Ausnahme von der Abgabenpflicht nach Abs. 4 beanspruchen, haben die hierfür maßgebenden Umstände nachzuweisen und der Unterkunftsgeber hat dies zu dokumentieren.
 
@@ -390,12 +395,12 @@ Wem die Bezeichnung „Kurfonds“, „Kurkommission“ oder „Kurverwaltung“
 - 4. die eingehobenen Beträge und die entsprechenden Meldungen gemäß der Kurordnung an die Gemeinde abzuführen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG40024943","since":"2023-01-01","amended_by":"LGBl. Nr. 61/2022"} -->
+<!-- {"label":"§ 27","id":"LBG40029050","since":"2026-02-01","amended_by":"LGBl. Nr. 2/2026"} -->
 
 **§ 27**
 **Aufteilung der Kurtaxen durch die Gemeinden**
 (1) Die Gemeinden haben die ordnungsgemäße und vollständige Einhebung der Kurtaxe gemäß § 26 zu überwachen.
-(2) Die Gemeinden haben die eingehobenen Kurtaxen jeweils bis zum 10. Tag des Folgemonats gemäß § 21 Abs. 2 und die Ortstaxen gemäß § 21 Abs. 4 Bgld. TG 2021 aufzuteilen.
+(2) Die Gemeinden haben die eingehobenen Kurtaxen jeweils bis zum 10. Tag des Folgemonats gemäß § 21 Abs. 2 und die Ortstaxen gemäß § 21 Abs. 4 Bgld. TG 2021 aufzuteilen und die Beträge gemäß § 21 Abs. 2 Z 3 und 4 und die Beträge gemäß § 21 Abs. 4 Z 2 und 3 Bgld. TG 2021 an die Burgenland Tourismus GmbH zu überweisen, die die Beträge gemäß § 21 Abs. 2 Z 3 und die Beträge gemäß § 21 Abs. 4 Z 2 Bgld. TG 2021 an die Begünstigten zu überweisen hat.
 
 ## § 28
 <!-- {"label":"§ 28","id":"LBG40024944","since":"2023-01-01","amended_by":"LGBl. Nr. 61/2022"} -->
@@ -518,7 +523,7 @@ Auf die Zurücknahme der Betriebsbewilligung für eine Kuranstalt oder Kureinric
 - e) die Entschädigung für enteignete Grundstücke hat in erster Linie durch ein entsprechendes Ersatzgrundstück zu erfolgen. Auf Verlangen des Eigentümers ist das ganze Grundstück abzulösen, wenn der nach einer Enteignung verbleibende Rest nicht mehr zweckentsprechend zu nutzen ist.
 
 ## § 37
-<!-- {"label":"§ 37","id":"LBG40024945","since":"2023-01-01","amended_by":"LGBl. Nr. 61/2022"} -->
+<!-- {"label":"§ 37","id":"LBG40029051","since":"2026-02-01","amended_by":"LGBl. Nr. 2/2026"} -->
 
 **§ 37**
 **Strafbestimmungen**
@@ -529,7 +534,7 @@ Auf die Zurücknahme der Betriebsbewilligung für eine Kuranstalt oder Kureinric
 - d) die Bestimmungen der Verschwiegenheitspflicht gemäß § 34 verletzt.
 (2) Übertretungen nach Abs. 1 sind, je Fall, mit einer Geldstrafe bis zu 3 500 Euro, im Falle der Uneinbringlichkeit der Geldstrafe mit einer Freiheitsstrafe bis zu vier Wochen zu bestrafen.
 (3) Produkte, die entgegen den Bestimmungen dieses Gesetzes vertrieben oder versendet werden, und Werbematerial, das den Bestimmungen dieses Gesetzes nicht entspricht, sind für verfallen zu erklären.
-(4) Geldstrafen und der Erlös verfallener Gegenstände aus in einem Kurort begangenen Verwaltungsübertretungen (Abs. 1) haben, mit Ausnahme von Verwaltungsübertretungen gemäß §§ 26, 27 und 28, dem in Betracht kommenden Kurfonds zuzufließen. Geldstrafen aus Verwaltungsübertretungen gegen §§ 26, 27 und 28 haben dem örtlich zuständigen Tourismusverband zuzufließen.
+(4) Geldstrafen und der Erlös verfallener Gegenstände aus in einem Kurort begangenen Verwaltungsübertretungen (Abs. 1) haben, mit Ausnahme von Verwaltungsübertretungen gemäß §§ 26, 27 und 28, dem in Betracht kommenden Kurfonds zuzufließen. Geldstrafen aus Verwaltungsübertretungen gegen §§ 26, 27 und 28 haben der Burgenland Tourismus GmbH zuzufließen.
 
 ## § 38
 <!-- {"label":"§ 38","id":"LBG12000541","since":"1963-12-01"} -->
@@ -575,7 +580,7 @@ Folgende in diesem Gesetz geregelten Aufgaben der Gemeinde sind solche des eigen
 - d) Stellung eines Antrages auf Enteignung zugunsten einer Gemeinde (§ 36 Abs. 1).
 
 ## § 41
-<!-- {"label":"§ 41","id":"LBG40024946","since":"2023-01-01","amended_by":"LGBl. Nr. 61/2022"} -->
+<!-- {"label":"§ 41","id":"LBG40029052","since":"2026-02-01","amended_by":"LGBl. Nr. 2/2026"} -->
 
 **5. Abschnitt**
 **Schlußbestimmungen**
@@ -593,6 +598,7 @@ Folgende in diesem Gesetz geregelten Aufgaben der Gemeinde sind solche des eigen
 (7) § 2 Abs. 4, § 14 Abs. 2, § 17 Abs. 3 lit. d, § 17 Abs. 5 und 6, § 17a Abs. 1 und 2, § 18 Abs. 2 lit. h, § 21 Abs. 2, 3 und 6, § 27 und § 31 Abs. 4 lit. f und g in der Fassung des Gesetzes LGBl. Nr. 55/2016 treten mit 1. Juli 2016 in Kraft.
 (8) § 16 in der Fassung des Gesetzes LGBl. Nr. 55/2016 tritt mit dem der Kundmachung folgenden Tag außer Kraft.
 (9) § 1 Abs. 11, 12 und 13 sowie §§ 17, 18, 20, 21, 22, 23, 25, 26, 27, 28 und 37 in der Fassung des Gesetzes LGBl. Nr. 61/2022 treten mit 1. Jänner 2023 in Kraft; gleichzeitig entfallen §§ 17a, 18a und 24.
+(10) § 17 Abs. 4, § 21 Abs. 2, § 23 Abs. 1, § 25 Abs. 1 und 3, § 27 Abs. 2 sowie § 37 Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 2/2026 treten mit 1. Februar 2026 in Kraft; gleichzeitig entfallen § 18 Abs. 2 lit. h und § 25 Abs. 4 Z 2.
 
 ## § 42
 <!-- {"label":"§ 42","id":"LBG12004923","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
