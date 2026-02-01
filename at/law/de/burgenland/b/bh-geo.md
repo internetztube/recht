@@ -13,7 +13,7 @@ language_status: "official"
 # Geschäftsordnung für die Bezirkshauptmannschaften im Burgenland
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40026759","since":"2024-07-15"} -->
+<!-- {"label":"§ 1","id":"LBG40028988","since":"2026-02-01","amended_by":"LGBl. Nr. 1/2026"} -->
 
 **§ 1**
 **Innere Organisation der Bezirkshauptmannschaft**
@@ -36,8 +36,16 @@ language_status: "official"
 - 14. Zentrale Dienste
 (4) Eine weitere organisatorische Untergliederung der Referate kann nur mit Zustimmung des Landeshauptmannes oder der Landeshauptfrau erfolgen.
 
+## § 1a
+<!-- {"label":"§ 1a","id":"LBG40029053","since":"2026-02-01"} -->
+
+**§ 1a**
+**Bezirkshauptmannschaften mit Schwerpunkt**
+(1) Als Bezirkshauptmannschaften mit Schwerpunkt werden jene Bezirkshauptmannschaften bezeichnet, welchen gemäß § 1 Abs. 5 Burgenländisches Bezirkshauptmannschaften-Gesetz, LGBl. Nr. 42/2019, in der Fassung des Gesetzes LGBl. Nr. 33/2024, sprengelübergreifend die Zuständigkeit für bestimmte Angelegenheiten, die in die Zuständigkeit einer anderen Bezirksverwaltungsbehörde fallen, übertragen wurde.
+(2) Sofern es im Hinblick auf den Arbeits- sowie Personalaufwand für die übertragenen Angelegenheiten zweckmäßig erscheint, kann in Bezirkshauptmannschaften mit Schwerpunkt eine von § 1 Abs. 1 abweichende Anzahl an Referaten eingerichtet werden.
+
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40026760","since":"2024-07-15"} -->
+<!-- {"label":"§ 2","id":"LBG40028989","since":"2026-02-01","amended_by":"LGBl. Nr. 1/2026"} -->
 
 **§ 2**
 **Grundsätze der Geschäftseinteilung**
@@ -114,7 +122,7 @@ Das Ausmaß der Tätigkeit der Mitglieder für Aufgaben der Arbeitsgruppe oder d
 (2) Betrifft eine Angelegenheit auch Zuständigkeitsbereiche anderer Behörden, sind diese mitzubefassen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40026765","since":"2024-07-15"} -->
+<!-- {"label":"§ 7","id":"LBG40028990","since":"2026-02-01","amended_by":"LGBl. Nr. 1/2026"} -->
 
 **§ 7**
 **Inkrafttreten, Außerkrafttreten**
