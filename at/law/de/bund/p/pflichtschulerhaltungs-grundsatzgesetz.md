@@ -92,7 +92,7 @@ Für die Gesetzgebung der Länder auf dem Gebiete der Errichtung, Erhaltung, Auf
 (4) Wohnungen für den Schulleiter und die Lehrer sowie für den Schulwart können inner- oder außerhalb des Schulgebäudes vorgesehen werden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40196858","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 8","id":"NOR40273738","since":"2026-02-01","amended_by":"BGBl. I Nr. 117/2025"} -->
 
 § 8. (1) Die gesetzlichen Schulerhalter haben, vorbehaltlich anderer Formen der (gemeinsamen) Kostentragung bei in Schulclustern geführten Schulen, für die Kosten der Errichtung, Erhaltung und Auflassung der öffentlichen Pflichtschulen aufzukommen.
 (2) Sofern mehrere Gebietskörperschaften zu einem Schulsprengel (§ 13) gehören oder in sonstiger Weise an einer öffentlichen Pflichtschule beteiligt sind, kann die Landesgesetzgebung bestimmen, daß die beteiligten Gebietskörperschaften Umlagen oder Schulerhaltungsbeiträge an den gesetzlichen Schulerhalter zu leisten haben. Handelt es sich dabei um Gebietskörperschaften verschiedener Bundesländer, so richtet sich die Beitragsleistung nach den Vorschriften, die im Land des gesetzlichen Schulerhalters gelten. In jenen Fällen, in denen sich die Sprengelangehörigkeit nach dem Wohnort richtet (§ 13 Abs. 7), kann die Landesgesetzgebung auch bestimmen, daß nicht an einer öffentlichen Pflichtschule beteiligte Gebietskörperschaften Umlagen oder Schulerhaltungsbeiträge an den gesetzlichen Schulerhalter zu leisten haben, wenn Schulpflichtige, deren Hauptwohnsitz außerhalb des Schulsprengels gelegen ist, lediglich zum Schulbesuch oder auf Grund einer Maßnahme der Jugendwohlfahrt innerhalb des Schulsprengels wohnen. Die Landesgesetzgebung kann darüber hinaus den Besuch einer sprengelfremden Schule und die damit verbundene Leistung von Umlagen oder Schulerhaltungsbeiträgen von der Zustimmung des Schulerhalters der sprengelmäßig zuständigen Schule abhängig machen; der sprengelfremde Schulbesuch darf dann nicht von der Zustimmung abhängig gemacht werden, wenn
@@ -100,6 +100,7 @@ Für die Gesetzgebung der Länder auf dem Gebiete der Errichtung, Erhaltung, Auf
 - 2. ein der allgemeinen Schulpflicht unterliegender Schüler gemäß § 49 Abs. 1 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, in seiner jeweils geltenden Fassung, vom Besuch einer Schule ausgeschlossen wurde und eine außerhalb des eigenen Schulsprengels liegende allgemeinbildende Pflichtschule besucht.
 (3) Im übrigen kann die Landesgesetzgebung Einrichtungen zur Unterstützung der gesetzlichen Schulerhalter hinsichtlich ihrer Schulbaulasten vorsehen und zur Dotierung dieser Einrichtungen auch Beiträge des Landes, der Gemeinden und von Gemeindeverbänden festsetzen.
 (4) Die Landesgesetzgebung hat Vorschriften darüber zu enthalten, welche behördlichen Maßnahmen zu treffen sind, wenn ein gesetzlicher Schulerhalter oder eine zur Leistung von Umlagen oder Schulerhaltungsbeiträgen verpflichtete Gebietskörperschaft den gesetzlichen Verpflichtungen nicht nachkommt.
+(5) Die Landesgesetzgebung kann vorsehen, dass Schulerhaltern von Schulen, an welchen Reintegrationsmaßnahmen gemäß § 44 des Schulunterrichtsgesetzes durchgeführt werden, die ihnen allenfalls entstehenden Kosten zustehen. Für Schülerinnen und Schüler von Bundesschulen hat der Bund diese Kosten zu tragen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12118180","since":"1955-08-06"} -->
@@ -183,7 +184,7 @@ Für die Gesetzgebung des Landes Salzburg wird abweichend von den Bestimmungen d
 § 18. Das Wirksamwerden der Aufhebung der auf dem Gesetz vom 24. November 1863, Landes-Gesetz- und Verordnungsblatt für das Herzogtum Salzburg Nr. 18/1864, beruhenden Patronatspflicht des Bundes gegenüber Gemeinden des Landes Salzburg bleibt einem gesonderten Bundesgesetz und einem Ausführungsgesetz des Landes Salzburg vorbehalten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40252112","since":"2023-04-21","amended_by":"BGBl. I Nr. 37/2023"} -->
+<!-- {"label":"§ 19","id":"NOR40273739","since":"2026-02-01","amended_by":"BGBl. I Nr. 117/2025"} -->
 
 **Abschnitt IV.**
 **Gemeinsame Bestimmungen.**
@@ -209,7 +210,8 @@ mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt. Die Ausführungsgeset
 (15) § 1 Abs. 1 und 2, § 3, § 4, § 4a, § 7 Abs. 3, § 13 Abs. 2, 3 und 3b sowie § 16a letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018 treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind innerhalb eines Jahres zu erlassen und mit 1. September 2020 in Kraft zu setzen; abweichend davon sind die Regelungen zum Entfall der Hauptschule spätestens mit 1. September 2019 in Kraft zu setzen.
 (16) § 14 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 232/2021 tritt mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (17) § 13 Abs. 3b in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2022 tritt gegenüber den Ländern mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft. Die Ausführungsgesetze sind binnen sechs Monaten zu erlassen und mit 1. September 2023 in Kraft zu setzen.
-(17) § 5 Abs. 4 und § 21 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2023 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(18) § 5 Abs. 4 und § 21 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2023 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(19) § 8 Abs. 5 und § 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2025 treten mit 1. Februar 2026 in Kraft.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12118191","since":"1955-08-06"} -->
