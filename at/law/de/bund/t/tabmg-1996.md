@@ -378,6 +378,27 @@ ausgeschrieben und nachbesetzt werden soll, hat die Monopolverwaltung GmbH das L
 (4) Kommt es zu wiederholten Verstößen, wird eine verhängte Geldbuße nicht bezahlt oder die angeordnete Nachschulung nicht innerhalb der festgesetzten Zeit erfolgreich absolviert, so hat die Monopolverwaltung GmbH das Recht, den Konzessionsvertrag aufzulösen.
 (5) Vor der Setzung einer Maßnahme gemäß Abs. 1 Z 2 oder 4 oder einer Auflösung gemäß Abs. 4 hat die Monopolverwaltung GmbH eine Stellungnahme des Landesgremiums der Trafikanten einzuholen.
 
+## § 32
+<!-- {"label":"§ 32","id":"NOR40273451","since":"2026-02-01","amended_by":"BGBl. I Nr. 97/2025"} -->
+
+**Übergangsregelungen für den Kleinhandel mit Hanfblüten**
+§ 32. (1) Abweichend von § 5 Abs. 1 und 4 ist bis zum Ablauf des 31. Dezembers 2028 für Fachgeschäfte für Hanfprodukte, die zum 10. Jänner 2025 überwiegend mit suchtmittelrechtlich zulässigen Hanfblüten mit einem THCGehalt von höchstens 0,3 % gehandelt haben, eine Wiederaufnahme des Kleinhandels mit solchen Hanfblüten zulässig. Abweichend von § 2 Z 2 und Z 5 liegt in solchen Fällen weder ein Großhandel noch eine Tabaktrafik vor.
+(2) Betriebe gemäß Abs. 1 dürfen nur auf Grund einer aufrechten Hanf-Lizenz der Monopolverwaltung GmbH betrieben werden.
+(3) Die Monopolverwaltung GmbH hat auf Antrag eine Hanf-Lizenz gemäß Abs. 2 auszustellen, es sei denn, dass
+- 1. der Bewerber nicht voll geschäftsfähig ist oder begründete Zweifel an seiner Fähigkeit bestehen, den Betrieb ordnungsgemäß zu führen;
+- 2. der Bewerber über keine Gewerbeberechtigung für das Handelsgewerbe am betreffenden Standort verfügt;
+- 3. der Bewerber wegen Abgabenhinterziehung, Schmuggels, Hinterziehung von Eingangs- oder Ausgangsabgaben, vorsätzlicher Abgabenhehlerei nach § 37 Abs. 1 des Finanzstrafgesetzes vorsätzlichen Eingriffs in ein staatliches Monopolrecht oder vorsätzlicher Monopolhehlerei nach § 46 Abs. 1 des Finanzstrafgesetzes bestraft wurde, über ihn wegen eines solchen Finanzvergehens eine Geldstrafe von mehr als 5 000 Euro oder neben einer Geldstrafe eine Freiheitsstrafe verhängt wurde, die Bestrafung nicht getilgt ist und nach der Eigenart der strafbaren Handlung und nach der Persönlichkeit des Bestraften die Begehung der gleichen oder einer ähnlichen Straftat bei der Ausübung des Handels mit Hanfblüten zu befürchten ist; dies gilt auch, wenn mit den angeführten Ausschließungsgründen vergleichbare Tatbestände im Ausland verwirklicht wurden;
+- 4. wenn der Bewerber von einem Gericht zu einer drei Monate übersteigenden Freiheitsstrafe oder zu einer Geldstrafe von mehr als 180 Tagessätzen verurteilt worden ist, wenn die Verurteilung weder getilgt ist noch der Beschränkung der Auskunft aus dem Strafregister (§ 6 des Tilgungsgesetzes 1972) unterliegt oder unterliegen würde und nach der Eigenart der strafbaren Handlung und nach der Persönlichkeit des Verurteilten die Begehung der gleichen Handlung oder einer ähnlichen Straftat bei Ausübung des Handels mit Hanfblüten zu befürchten ist; dies gilt auch, wenn mit dem angeführten Ausschließungsgrund vergleichbare Tatbestände im Ausland verwirklicht wurden.
+(4) Die Bewerbung ist elektronisch bei der Monopolverwaltung GmbH einzubringen. Ihr sind anzuschließen:
+- 1. Urkunden, die dem Nachweis über Namen, Firma, Geschäftslokal, Gewerbeberechtigung und das Vorliegen der sonstigen gesetzlichen Voraussetzungen dienen;
+- 2. eine Strafregisterbescheinigung, die nicht älter als sechs Monate sein darf;
+- 3. falls eine juristische Person oder Personenvereinigung einen Antrag stellt, ein Auszug aus dem Firmenbuch, der nicht älter als sechs Monate sein darf.
+(5) Urkunden, die nicht in einer Amtssprache abgefasst sind, sind in beglaubigter Übersetzung vorzulegen.
+(6) § 14 Abs. 7 letzter Satz, § 15 Abs. 3, § 18 Abs. 2 letzter Satz, § 24 Abs. 4, § 29, § 30 Abs. 7, § 31, § 36 Abs. 4 und 7 bis 13, § 37 Abs. 3, § 38 Abs. 1 bis 3 sowie § 39 finden auf Fachgeschäfte gemäß Abs. 1 entsprechend Anwendung. Sie dürfen Hanfblüten nur aus den folgenden Herkunftsquellen beziehen:
+- 1. von Großhändlern;
+- 2. von einem anderen Fachgeschäft gemäß Abs. 1 oder Tabaktrafikanten, anlässlich und in unmittelbarem zeitlichem Zusammenhang mit der Aufgabe von dessen Betrieb.
+(7) Dieses Bundesgesetz findet keine Anwendung auf Hanfprodukte, die zu Ölen, Kosmetika oder Lebensmitteln verarbeitet werden sollen, wenn ihre Beschaffenheit eine Verwendung zum Rauchen oder zu einer ähnlichen Einnahme oder zur Herstellung von Tabakerzeugnissen ausschließt.
+
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40254538","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
 
@@ -413,7 +434,7 @@ Der Handel mit anderen Tabakerzeugnissen ist verboten. Der wissentliche Verkauf 
 (4) Die Monopolverwaltung GmbH kann im Einvernehmen mit dem Landesgremium der Tabaktrafikanten Abweichungen von den Absätzen 1 bis 3 zulassen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40254540","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 38","id":"NOR40273459","since":"2026-02-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Handelsspanne**
 § 38. (1) Den Tabaktrafikanten steht eine Handelsspanne zu, deren Höhe sich nach Abs. 2 bis 5 bestimmt.
@@ -435,24 +456,24 @@ des Nettopreises.
 - 5. andere Tabakerzeugnisse 22%
 des Nettopreises.
 (5) Die Handelsspanne bei Zigaretten darf nicht niedriger sein als 95% jener Spanne, die sich bei dem gewichteten Durchschnittspreis nach § 4 Abs. 4 des Tabaksteuergesetzes 2022 ergibt. Die Handelsspanne bei Feinschnitt darf nicht niedriger sein als 95% jener Spanne, die sich bei dem gewichteten Durchschnittspreis nach § 4 Abs. 5 des Tabaksteuergesetzes 2022 ergibt. Die Handelsspanne bei Tabak zum Erhitzen darf nicht niedriger sein als 95 % jener Spanne, die sich bei dem gewichteten Durchschnittspreis nach § 4 Abs. 6 des Tabaksteuergesetzes 2022 ergibt.
-(6) Folgt aus der erstmaligen Ermittlung oder einer Änderung des gewichteten Durchschnittspreises nach § 4 Abs. 7 des Tabaksteuergesetzes 2022 eine Änderung der Mindesthandelsspanne, so gilt die neue Mindesthandelsspanne jeweils ab dem 1. April des laufenden Kalenderjahres.
+(6) Folgt aus der erstmaligen Ermittlung oder einer Änderung des gewichteten Durchschnittspreises nach § 4 Abs. 7 des Tabaksteuergesetzes 2022 eine Änderung der Mindesthandelsspanne, so gilt die neue Mindesthandelsspanne jeweils ab dem 1. Februar des laufenden Kalenderjahres.
 (7) Abweichend von Abs. 5 darf
 - 1. für Zigaretten die Handelsspanne je Stück
   - a) ab dem 1. April 2022 nicht niedriger sein als 0,0315 € für Inhaber von Tabakfachgeschäften und 0,0171 € für Inhaber von Tabakverkaufsstellen;
   - b) ab dem 1. April 2023 nicht niedriger sein als 0,0328 € für Inhaber von Tabakfachgeschäften und 0,0178 € für Inhaber von Tabakverkaufsstellen;
-  - c) ab dem 1. April 2024 nicht niedriger sein als 0,0341 € für Inhaber von Tabakfachgeschäften und 0,0185 € für Inhaber von Tabakverkaufsstellen;
+  - c) ab dem 1. Februar 2026 nicht niedriger sein als 0,0369 € für Inhaber von Tabakfachgeschäften und 0,020 € für Inhaber von Tabakverkaufsstellen;
   - d) ab dem 1. April 2025 nicht niedriger sein als 0,0355 € für Inhaber von Tabakfachgeschäften und 0,0192 € für Inhaber von Tabakverkaufsstellen;
   - e) ab dem 1. April 2026 nicht niedriger sein als 0,0369 € für Inhaber von Tabakfachgeschäften und 0,020 € für Inhaber von Tabakverkaufsstellen;
 - 2. für Feinschnitt die Handelsspanne je Gramm
   - a) ab dem 1. April 2022 nicht niedriger sein als 0,02316 € für Inhaber von Tabakfachgeschäften und 0,01391 € für Inhaber von Tabakverkaufsstellen;
   - b) ab dem 1. April 2023 nicht niedriger sein als 0,02409 € für Inhaber von Tabakfachgeschäften und 0,01447 € für Inhaber von Tabakverkaufsstellen;
-  - c) ab dem 1. April 2024 nicht niedriger sein als 0,02505 € für Inhaber von Tabakfachgeschäften und 0,01505 € für Inhaber von Tabakverkaufsstellen;
+  - c) ab dem 1. Februar 2026 nicht niedriger sein als 0,02709 € für Inhaber von Tabakfachgeschäften und 0,01628 € für Inhaber von Tabakverkaufsstellen;
   - d) ab dem 1. April 2025 nicht niedriger sein als 0,02605 € für Inhaber von Tabakfachgeschäften und 0,01565 € für Inhaber von Tabakverkaufsstellen;
   - e) ab dem 1. April 2026 nicht niedriger sein als 0,02709 € für Inhaber von Tabakfachgeschäften und 0,01628 € für Inhaber von Tabakverkaufsstellen;
 - 3. für Tabak zum Erhitzen die Handelsspanne je Gramm
   - a) ab dem 1. April 2023 nicht niedriger sein als 0,1550 € für Inhaber von Tabakfachgeschäften und 0,083 € für Inhaber von Tabakverkaufsstellen;
   - b) ab dem 1. April 2024 nicht niedriger sein als 0,1612 € für Inhaber von Tabakfachgeschäften und 0,0863 € für Inhaber von Tabakverkaufsstellen;
-  - c) ab dem 1. April 2025 nicht niedriger sein als 0,1676 € für Inhaber von Tabakfachgeschäften und 0,0898 € für Inhaber von Tabakverkaufsstellen;
+  - c) ab dem 1. Februar 2026 nicht niedriger sein als 0,1743 € für Inhaber von Tabakfachgeschäften und 0,0934 € für Inhaber von Tabakverkaufsstellen;
   - d) ab dem 1. April 2026 nicht niedriger sein als 0,1743 € für Inhaber von Tabakfachgeschäften und 0,0934 € für Inhaber von Tabakverkaufsstellen.
 
 ## § 39
