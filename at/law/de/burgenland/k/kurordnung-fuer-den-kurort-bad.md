@@ -222,13 +222,10 @@ Für die Führung des Haushaltes des Kurfonds gilt, soweit in dieser Verordnung 
 (3) Die Nachsaison beginnt am 16. Oktober und endet am 31. Dezember.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40026250","since":"2024-03-01","amended_by":"LGBl. Nr. 12/2024"} -->
+<!-- {"label":"§ 24","id":"LBG40029091","since":"2026-02-01","amended_by":"LGBl. Nr. 12/2026"} -->
 
 **§ 24**
-**Kurtaxe**
-(1) Die Kurtaxe wird bei Inanspruchnahme von Kurmitteln oder Kuranwendungen pro Person und Aufenthaltstag mit 2,50 Euro festgesetzt.
-(2) Bei Vorliegen der Voraussetzungen gemäß § 23 Bgld. HeiKuG ist eine Befreiung von der Entrichtung der Kurtaxe vorzunehmen.
-(3) Die Kurtaxe darf nur für eine Aufenthaltsdauer bis zu zwei Monaten berechnet werden.
+(Anm: entfallen mit LGBl. Nr. 12/2026)
 
 ## § 25
 <!-- {"label":"§ 25","id":"LBG40026251","since":"2024-03-01","amended_by":"LGBl. Nr. 12/2024"} -->
@@ -284,7 +281,7 @@ Als ortsgebundene Kurmittel gelten Heilquellen und Heilpeloide (Heilmoorschlamm 
 (4) Für die Ausübung des Aufsichtsrechts sind die Bestimmungen der jeweiligen Burgenländischen Gemeindeordnung mit der Maßgabe sinngemäß anzuwenden, daß an Stelle der Gemeinde der Kurfonds, an Stelle des Gemeinderates und des Gemeindevorstandes die Kurkommission und an Stelle des Bürgermeisters der Vorsitzende der Kurkommission zu treten haben.
 
 ## § 30
-<!-- {"label":"§ 30","id":"LBG40028507","since":"2025-09-01","amended_by":"LGBl. Nr. 64/2025"} -->
+<!-- {"label":"§ 30","id":"LBG40029092","since":"2026-02-01","amended_by":"LGBl. Nr. 12/2026"} -->
 
 **§ 30**
 **Inkraftreten; Außerkrafttreten**
@@ -296,3 +293,4 @@ Als ortsgebundene Kurmittel gelten Heilquellen und Heilpeloide (Heilmoorschlamm 
 (6) Die Promulgationsklausel, § 1 Abs. 1, § 3 Abs. 2, §§ 4 und 5 Abs. 2, §§ 7, 8, 11 Abs. 1, §§ 22, 24 Abs. 1 und 2, § 25 Abs. 1 und 2, §§ 26, 27 Abs. 1 und § 29 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 9/2019 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (7) § 1 Abs. 1 und 3, § 5 Abs. 1, §§ 6, 11 Abs. 1 und 3, §§ 12, 14 Abs. 1, § 17 Abs. 2, § 19 Abs. 2, § 20 Abs. 1, §§ 24 und 25 Abs. 1 in der Fassung der Verordnung LGBl. Nr. 12/2024 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfallen §§ 2 und 7.
 (8) § 7, § 10 Abs. 3 und § 13 in der Fassung der Verordnung LGBl. Nr. 64/2025 treten mit 1. September 2025 in Kraft.
+(9) Die Verordnung LGBl. Nr. 12/2026 tritt mit 1. Februar 2026 in Kraft.
