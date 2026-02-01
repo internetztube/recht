@@ -17,7 +17,7 @@ language_status: "official"
 
 **§ 1**
 **Innere Organisation der Bezirkshauptmannschaft**
-(1) Die Bezirkshauptmannschaft ist grundsätzlich in sieben Referate zu gliedern, wobei der Bezirkshauptmann oder die Bezirkshauptfrau die Leitung eines Referates selbst übernehmen kann. In begründeten Fällen kann mit Zustimmung des Landeshauptmannes oder der Landeshauptfrau von der Begrenzung abgesehen werden.
+(1) Die Bezirkshauptmannschaft ist grundsätzlich in sechs Referate zu gliedern, wobei der Bezirkshauptmann oder die Bezirkshauptfrau die Leitung eines Referates selbst übernehmen kann. In begründeten Fällen kann mit Zustimmung des Landeshauptmannes oder der Landeshauptfrau von der Begrenzung abgesehen werden. Für Bezirkshauptmannschaften mit Schwerpunkt gilt § 1a.
 (2) Die Referate sind aus sachlich zusammengehörigen Fachgebieten zu bilden.
 (3) Jedes Referat besteht aus einem oder mehreren Fachgebieten. Folgende Fachgebiete werden festgelegt:
 - 1. Gemeindewesen
@@ -57,20 +57,19 @@ Referat 3 – Wirtschaft
 Referat 4 - Naturwirtschaft und Veterinär
 Referat 5 - Gesundheit und Soziales
 Referat 6 - Kinder- und Jugendhilfe
-Referat 7 - Strafen
 (3) Die Fachgebiete gemäß § 1 Abs. 3 werden den Referaten wie folgt zugeordnet:
 Referat 1 - Zentrale Dienste: Zentrale Dienste, Vorstandsangelegenheiten
-Referat 2 - Sicherheit und Verkehr: Sicherheit, Verkehr
+Referat 2 - Sicherheit und Verkehr: Sicherheit, Verkehr, Strafen
 Referat 3 - Wirtschaft: Gewerbewesen
 Referat 4 - Naturwirtschaft und Veterinär: Naturwirtschaft, Umweltangelegenheiten, Veterinärwesen, Jagd
 Referat 5 - Gesundheit und Soziales: Gesundheit, Soziales
 Referat 6 - Kinder- und Jugendhilfe: Kinder- und Jugendhilfe
-Referat 7 - Strafen: Strafen
 Für das Fachgebiet „Gemeindewesen“ erfolgt keine fixe Zuordnung; diese kann selbständig von den Bezirkshauptmannschaften vorgenommen werden.
 (4) Die Geschäftseinteilung hat jedenfalls zu enthalten:
 - 1. Referatsgliederungen und -bezeichnungen
 - 2. Fachgebiete und Aufgabenbereiche, die den Referaten nach § 2 Abs. 3 zugeordnet sind,
 - 3. eine allfällige weitere organisatorische Untergliederung der Referate gemäß § 1 Abs. 4.
+(5) In Bezirkshauptmannschaften mit Schwerpunkt gemäß § 1a Abs. 1 kann von den Vorgaben der Abs. 2 und 3 abgewichen werden, sofern die Voraussetzungen des § 1a Abs. 2 vorliegen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"LBG40026761","since":"2024-07-15"} -->
@@ -128,3 +127,4 @@ Das Ausmaß der Tätigkeit der Mitglieder für Aufgaben der Arbeitsgruppe oder d
 **Inkrafttreten, Außerkrafttreten**
 (1) Diese Verordnung tritt mit 15. Juli 2024 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Landeshauptmannes von Burgenland, mit der eine Geschäftsordnung für die Bezirkshauptmannschaften im Burgenland erlassen wird, LGBl. Nr. 28/2023, außer Kraft.
+(3) § 1 Abs. 1, §§ 1a, 2 Abs. 2, 3 und 5 in der Fassung der Verordnung LGBl. Nr. 1/2026 treten mit 1. Februar 2026 in Kraft.
