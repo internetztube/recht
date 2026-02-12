@@ -13,7 +13,7 @@ language_status: "official"
 # Burgenländische Pflege- und Betreuungsstützpunktverordnung 2024
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40027414","since":"2024-12-14"} -->
+<!-- {"label":"§ 1","id":"LBG40029126","since":"2026-02-12","amended_by":"LGBl. Nr. 18/2026"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -30,23 +30,23 @@ language_status: "official"
 - 7. Indirekte Leistungszeit: Dem Klienten nicht verrechenbare Leistungszeit, die das Pflege- und Betreuungspersonal der mobilen Pflege- und Betreuung nicht beim pflegebedürftigen Menschen und nicht für in unmittelbarem Zusammenhang stehende Besorgungstätigkeiten für diesen aufwendet. Die indirekte Leistungszeit umfasst insbesondere die Wegzeit, die Bürotätigkeiten, die Teambesprechungen, die Mitarbeitergespräche oder die Dokumentations- und Organisationszeit.
 - 8. Vollzeitäquivalent (VZÄ): Maßeinheit für die (fiktive) Anzahl von Vollzeitbeschäftigten an regionalen Pflege- und Betreuungsstützpunkten bei Umrechnung aller Teilzeitarbeitsverhältnisse in Vollzeitarbeitsverhältnisse auf einer Wochendienstzeitbasis von 37 Wochenstunden.
 - 9. Wahlleistungen: Sämtliche über die in § 2 Abs. 2 Z 3 lit a bis e hinausgehenden externen Leistungen, welche auf freiwilliger und individueller Basis von Mietern des Wohnen im Alter in Anspruch genommen werden können. Wahlleistungen können auf Ersuchen der Mieter des Wohnen im Alter auch von der Betriebsführerin organisiert werden.
-- 10. Zusatzpakete: Sämtliche über die in § 2 Abs. 2 Z 3 lit a bis e hinausgehenden Leistungen des Betriebsführers, welche auf freiwilliger und individueller Basis von Mietern des Wohnen im Alter in Anspruch genommen werden können. Die vom Betriebsführer anzubietenden Zusatzpakete umfassen folgende Leistungen:
+- 10. Zusatzpakete: Sämtliche über die in § 2 Abs. 2 Z 3 lit a bis e hinausgehenden Leistungen der Betriebsführerin, welche auf freiwilliger und individueller Basis von Mietern des Wohnen im Alter in Anspruch genommen werden können. Die von der Betriebsführerin im Namen und auf Rechnung des Landes Burgenland anzubietenden Zusatzpakete umfassen folgende Leistungen:
   - a) Vollverpflegung: Bereitstellung von drei Hauptmahlzeiten und zwei Jausen, soweit dies nicht vom Angebot der Verpflegung im Rahmen der Seniorentagesbetreuung im Sinne des § 2 Abs. 2 Z 1 lit. c umfasst ist, exklusive Getränkeversorgung;
   - b) Wäscheservice: Unterstützung bei der Wäschereinigung von persönlicher Kleidung, Flachwäsche und Handtüchern;
   - c) Wohnungsreinigung: Unterstützungstätigkeiten bei der Wohnungsreinigung;
   - d) Bedarfsgerechte individuelle Betreuung durch qualifiziertes Pflegepersonal: Leistungen für den Pflege- und Betreuungsbedarf über die im Grundleistungspaket hinausgehenden zu leistenden Tätigkeiten bei einem erhöhten Pflege- und Betreuungsbedarf.
-- 11. Leistungserbringerin: Personen oder Organisationen, die Leistungen für die Bewohnerinnen und Bewohner des Wohnen im Alter erbringen.
+- 11. Leistungserbringerin: Externe Personen oder Organisationen sind jene Personen oder Organisationen, die nicht Betreiberinnen gemäß Z 1 oder Betriebsführerinnen gemäß Z 2 sind.
 - 12. Ehrenamtlich Tätige: Personen, die im Rahmen der regionalen Pflege- und Betreuungsstützpunktstruktur im Interesse des Gemeinwohls unentgeltlich auf freiwilliger Basis tätig sind.
 - 13. Grundleistungspaket: Leistungen im Rahmen des Wohnen im Alter gemäß § 2 Abs. 2 Z 3 lit a bis e.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40027415","since":"2024-12-14"} -->
+<!-- {"label":"§ 2","id":"LBG40029127","since":"2026-02-12","amended_by":"LGBl. Nr. 18/2026"} -->
 
 **§ 2**
 **Grundsätze**
 (1) Die jeweiligen Regionen sind abhängig von der jeweiligen Wohndichte, den Verkehrswegen und der Altersstruktur. Innerhalb der Region können weitere Subregionen eingerichtet werden. Im Einzelfall können (Sub-)Regionen bezirksübergreifend festgelegt werden.
 (2) Die Betriebsführerin verpflichtet sich den Gesamtbetrieb des jeweiligen regionalen Pflege- und Betreuungsstützpunkts im Sinne des § 3 Z 13 und § 22 Abs. 3, 4 und 5 Bgld. SEG 2023 im Namen und auf Rechnung des Landes entsprechend den Grundsätzen der Zweckmäßigkeit, Sparsamkeit, Rechtmäßigkeit und Wirtschaftlichkeit zu führen. Das Leistungsangebot im Rahmen des Gesamtbetriebes hat zu umfassen:
-- 1. Leistungen der Seniorentagesbetreuung werden grundsätzlich dem Setting der regionalen Pflege- und Betreuungsstützpunktstruktur gerecht werdenden Personen ab dem vollendeten 60. Lebensjahr bis zur Pflegegeldstufe 3 erbracht. In begründeten Einzelfällen kann die Betriebsführerin im Einvernehmen mit der Betreiberin die Altersgrenze unterschreiten und auch Leistungen der Seniorentagesbetreuung an Personen mit Pflegestufe 4 erbringen, für die noch keine stationäre Unterbringung in einem Altenwohn- und Pflegeheim erforderlich ist. Leistungen der Seniorentagesbetreuung:
+- 1. Leistungen der Seniorentagesbetreuung werden grundsätzlich dem Setting der regionalen Pflege- und Betreuungsstützpunktstruktur gerecht werdenden Personen bis zur Pflegegeldstufe 4 erbracht. In begründeten Einzelfällen kann die Betriebsführerin im Einvernehmen mit der Betreiberin auch Leistungen der Seniorentagesbetreuung an Personen mit mit höherer Pflegegeldstufe erbringen, für die noch keine stationäre Unterbringung in einem Altenwohn- und Pflegeheim erforderlich ist. Leistungen der Seniorentagesbetreuung:
   - a) die Öffnungszeiten der Seniorentagesbetreuung sind grundsätzlich werktags von Montag bis Freitag von 08:00 bis 18:00 Uhr anzubieten. Eine bedarfsgerechte Anpassung der Öffnungszeiten kann nach Rücksprache mit der Betreiberin erfolgen;
   - b) Organisation von Fahrtendiensten im Zusammenhang mit dem Aktivitätenprogramm der Seniorentagesbetreuung;
   - c) Gemeinsame Alltagsgestaltung und Einnahme von Mahlzeiten, kostenlose Verpflegung im Ausmaß einer warmen Mahlzeit sowie zwei Jausen pro Tag inklusive Getränkeversorgung;
@@ -54,7 +54,7 @@ language_status: "official"
   - e) Angebot eines Beschäftigungs- und Aktivitätenprogrammes.
 - 2. Leistungen der mobilen Pflege- und Betreuungsdienste für Personen, die insbesondere professionelle Versorgungsleistungen durch fremde Betreuung und Hilfe jeglicher Art durch ausgebildetes Pflege- und Betreuungspersonal im Rahmen der Hauskrankenpflege benötigen:
   - a) Ein unverbindliches und kostenloses Erstgespräch durch das Diplompflegepersonal zur Feststellung der aktuellen Pflege- und Betreuungssituation, Erhebung des tatsächlich erforderlichen Pflege- und Betreuungsbedarfs und Beratung des pflegebedürftigen Menschen und der Angehörigen;
-  - b) Pflegerische Versorgung gemäß § 14 GuKG sowie die Kompetenzen bei medizinischer Diagnostik und Therapie gemäß § 15 GuKG;
+  - b) Pflegerische Versorgung gemäß §§ 14 und 83 GuKG sowie die Kompetenzen bei medizinischer Diagnostik und Therapie gemäß § 15 GuKG;
   - c) Beratung der Klienten und der Angehörigen in Form von Pflegevisiten und Unterstützungsbesuchen und
   - d) Unterstützung bei der Haushaltsführung und bei der Basisversorgung gemäß § 3a GuKG.
 - 3. Leistungen im Rahmen des Wohnen im Alter an den regionalen Pflege- und Betreuungsstützpunkten werden grundsätzlich dem Setting der regionalen Pflege- und Betreuungsstützpunktstruktur gerecht werdenden Personen vorwiegend ab dem vollendeten 60. Lebensjahr mit Pflegegeldstufe 1 bis 3, die bereits Unterstützung und Betreuung benötigen, für die aber noch keine stationäre Unterbringung in einem Altenwohn- und Pflegeheim erforderlich und erfolgt ist und die ihren Alltag hinreichend alleine bewältigen können, erbracht. Vorrangig soll diese Wohnform jedoch für Personen mit Pflegegeldstufen 2 bis 3 und der Pflegegeldstufe 4, solange diese ihren Alltag hinreichend alleine bewältigen können, zur Verfügung stehen. In begründeten Einzelfällen kann die Betriebsführerin im Einvernehmen mit Betreiberin auch Leistungen im Rahmen des Wohnen im Alter an Personen, die die Altersgrenze unterschreiten, erbringen. In Wohneinheiten, die Platz für zwei Personen bieten, muss nur eine Person die Voraussetzungen erfüllen. Leistungen im Rahmen des Wohnen im Alter an den regionalen Pflege- und Betreuungsstützpunkten:
@@ -63,7 +63,7 @@ language_status: "official"
   - c) Sicherstellung der durchgehenden Erreichbarkeit in Form eines Bereitschaftsdienstes im Sinne des § 1 Abs. 2 Z 3 oder 4;
   - d) kostenloser Besuch der Seniorentagesbetreuung samt Teilnahme am Aktivitätenprogramm innerhalb der Öffnungszeiten inklusive kostenloser Verpflegung im Ausmaß einer warmen Mahlzeit sowie zwei Jausen pro Tag und Getränkeversorgung;
   - e) Gewährleistung einer barrierefreien und nach Wunsch standardisiert möblierten Wohnungseinheit mit Zugang zu Telekommunikationsmitteln (TV-Anschluss, Internetanschluss) im Sinne des § 5 Abs. 6 sowie
-  - f) Inanspruchnahme von Wahlleistungen oder Zusatzpaketen im Sinne des § 1 Abs. 2 Z 9 und 10. Wahlleistungen und Zusatzpakete sind direkt an die Leistungserbringerin zu bezahlen.
+  - f) Inanspruchnahme von Wahlleistungen oder Zusatzpaketen im Sinne des § 1 Abs. 2 Z 9 und 10. Wahlleistungen, erbracht von Leistungserbringern, sind direkt an die Leistungserbringer und Zusatzpakete gemeinsam mit dem Grundleistungspaket an die Betriebsführerinnen auf Namen und Rechnung des Landes zu bezahlen.
 (3) Die Betriebsführerin hat im Sinne des Abs. 2 Z 3 lit c einen Rufbereitschaftsdienst einzurichten und hat im Bedarfsfall nach Auftrag der Betreiberin stattdessen eine Arbeitsbereitschaft einzurichten.
 
 ## § 3
@@ -133,11 +133,11 @@ language_status: "official"
 (6) Der gesamte regionale Pflege- und Betreuungsstützpunkt samt dazugehörigen Wohneinheiten hat dem jeweiligen Stand der Technik entsprechende Anlagen, insbesondere Anschlüsse für TV und Internet, aufzuweisen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40027419","since":"2024-12-14"} -->
+<!-- {"label":"§ 6","id":"LBG40029128","since":"2026-02-12","amended_by":"LGBl. Nr. 18/2026"} -->
 
 **§ 6**
 **Dorfplatz**
-(1) Der Dorfplatz soll - um ein möglichst alltagsnahes Zusammensein zu ermöglichen - als Ort der Begegnung mit Besucherinnen und Besuchern dienen.
+(1) Der Dorfplatz soll - um ein möglichst alltagsnahes Zusammensein zu ermöglichen - als Ort der Begegnung mit Besucherinnen und Besuchern dienen. Von der Errichtung eines Dorfplatzes kann aus Gründen des § 23 Abs. 1 Z 1a Bgld. SEG 2023 abgesehen werden.
 (2) Der Dorfplatz hat für zumindest 30 Personen Platz zu bieten, über Sitzmöglichkeiten in ausreichender Anzahl sowie über eine Küchenzeile mit sanitätshygienisch ausgestattetem Handwaschplatz zu verfügen. Im Einzelfall kann unter Berücksichtigung der örtlichen oder baulichen Gegebenheiten von der Mindestpersonenanzahl abgewichen werden.
 (3) Im Dorfplatz können nach vorheriger Genehmigung durch die Pflege- und Sozialberatung auch externe seniorenbezogene Veranstaltungen abgehalten werden.
 
@@ -209,12 +209,12 @@ Regionale Pflege- und Betreuungsstützpunkte haben über Lagerräume zu verfüge
 (5) Das Dienstzimmer ist möglichst mit einem Sichtfenster mit Blick in den Aktivitätenraum und den Ruheraum auszustatten.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40027427","since":"2024-12-14"} -->
+<!-- {"label":"§ 14","id":"LBG40029129","since":"2026-02-12","amended_by":"LGBl. Nr. 18/2026"} -->
 
 **§ 14**
 **Dienstzimmer für Pflege- und Sozialberatung**
 (1) In regionalen Hauptpflege- und Betreuungsstützpunkten ist ein Dienstzimmer als Arbeitsplatz für die Pflege- und Sozialberatung einzurichten. Das Dienstzimmer ist mit Schreibtischen und versperrbaren Schränken in ausreichender Anzahl auszustatten, sodass auch Beratungen durchgeführt werden können.
-(2) Zudem steht dieses Dienstzimmer dem Betriebsführer zur Verfügung, sofern es nicht von der Pflege- und Sozialberatung für Beratungsgespräche benötigt wird.
+(2) Zudem steht dieses Dienstzimmer der Betriebsführerin zur Verfügung, sofern es nicht von der Pflege- und Sozialberatung für Beratungsgespräche benötigt wird.
 
 ## § 15
 <!-- {"label":"§ 15","id":"LBG40027428","since":"2024-12-14"} -->
@@ -284,10 +284,21 @@ Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur 
 **Ermessensregelung**
 Unter Bedachtnahme auf die Grundsätze und Ziele dieser Verordnung können im Einzelfall im Einvernehmen mit der Betreiberin bei Bedarf nach Einholung entsprechender Unterlagen und fachlicher sowie sachlicher Begründungen - allenfalls unter Vorschreibung zusätzlicher Auflagen oder Bedingungen - vertretbare Abweichungen von den angeführten Bestimmungen bewilligt werden.
 
+## § 20a
+<!-- {"label":"§ 20a","id":"LBG40029125","since":"2026-02-12","amended_by":"LGBl. Nr. 18/2026"} -->
+
+**§ 20a**
+**Verweise**
+(1) Soweit in dieser Verordnung auf das GuKG verwiesen wird, bezieht sich eine solche Verweisung auf das Gesundheits- und Krankenpflegegesetz - GuKG, BGBl. I Nr. 108/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2024.
+(2) Soweit in dieser Verordnung auf landesrechtliche Bestimmungen verwiesen wird, sind diese in der nachstehend angeführten Fassung anzuwenden:
+- 1. Gesetz über die Bewilligung, den Betrieb und die Organisation von Sozialeinrichtungen (Burgenländisches Sozialeinrichtungsgesetz 2023 - Bgld. SEG 2023), LGBl. Nr. 26/2023, in der Fassung des Gesetzes LGBl. Nr. 108/2025;
+- 2. Gesetz über Sozialbetreuungsberufe (Burgenländisches Sozialbetreuungsberufegesetz - Bgld. SBBG), LGBl. Nr. 74/2007, in der Fassung des Gesetzes LGBl. Nr. 52/2025.
+
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40027434","since":"2024-12-14"} -->
+<!-- {"label":"§ 21","id":"LBG40029130","since":"2026-02-12","amended_by":"LGBl. Nr. 18/2026"} -->
 
 **§ 21**
 **Inkrafttreten**
 (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Mit Inkrafttreten dieser Verordnung tritt die Burgenländische Pflege- und Betreuungsstützpunktverordnung, LGBl. Nr. 76/2023, außer Kraft.
+(3) § 1 Abs. 2 Z 10 und 11, § 2 Abs. 2 Z 1, Z 2 lit. b und Z 3 lit. f, § 6 Abs. 1, § 14 Abs. 2 sowie § 20a in der Fassung der Verordnung LGBl. Nr. 18/2026 treten mit dem der Kundmachung folgenden Tag in Kraft.
