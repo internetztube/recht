@@ -49,6 +49,12 @@ language_status: "official"
 § 5. (1) Der gemäß § 3 benannte Zuständige hat nach Maßgabe des jeweiligen Standes der Technik und der organisatorischen Möglichkeiten den Zugriffsschutz zu personenbezogenen Daten und die erforderlichen Datensicherheitsmaßnahmen zu organisieren und umzusetzen. Er hat insbesondere die Zuständigkeiten und Regeln für die Programmverwaltung für das ZMR oder für die Abfrage aus dem ZMR in seinem Bereich festzulegen sowie die Voraussetzungen für den physischen Zugriff auf die Daten des ZMR in seinem Zuständigkeitsbereich zu schaffen.
 (2) Über die getroffenen Datensicherheitsmaßnahmen sind Aufzeichnungen zu führen, die mindestens drei und höchstens sechs Jahre nach Ablauf von deren Gültigkeit aufzubewahren sind.
 
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR40276174","since":"2026-02-13","amended_by":"BGBl. II Nr. 22/2026"} -->
+
+**Zeitpunkt für die Übermittlung aus Häftlingsevidenzen**
+§ 5a. Der gemäß § 16 Abs. 3 MeldeG festzulegende Zeitpunkt hinsichtlich Justizanstalten, ab dem diese die in Häftlingsevidenzen verarbeiteten Daten dem Bundesminister für Inneres im Wege eines Änderungszugriffes zu übermitteln haben, ist der 1. März 2026.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40202350","since":"2018-05-25","amended_by":"BGBl. II Nr. 104/2018"} -->
 
@@ -209,7 +215,7 @@ Anm. 1: gemäß BGBl. II Nr. 340/2023: 5.12.2023)
 § 19b. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, ist die zum Zeitpunkt des Inkrafttretens der Verordnung geltende Fassung maßgeblich.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40258492","since":"2023-12-23","amended_by":"BGBl. II Nr. 417/2023"} -->
+<!-- {"label":"§ 20","id":"NOR40276173","since":"2026-02-13","amended_by":"BGBl. II Nr. 22/2026"} -->
 
 **In- und Außer-Kraft-Treten sowie Übergangsbestimmungen**
 § 20. (1) Diese Verordnung tritt mit 1. März 2002 in Kraft, gleichzeitig tritt die Meldedatensicherheitsmaßnahmen-Verordnung, BGBl. II Nr. 174/2001, außer Kraft.
@@ -222,6 +228,7 @@ Anm. 1: gemäß BGBl. II Nr. 340/2023: 5.12.2023)
 (8) Die §§ 6a, 18a, 19a und 19b in der Fassung der Verordnung BGBl. II Nr. 59/2019 treten mit 1. März 2019 in Kraft.
 (9) § 16 samt Überschrift, § 19 Abs. 6 sowie die Anlage A in der Fassung der Verordnung BGBl. II Nr. 26/2023 treten gleichzeitig mit dem Bundesgesetz, mit dem das Meldegesetz 1991 geändert wird, BGBl. I Nr. 173/2022, in Kraft. Die Überschrift zu § 18 und § 18a, § 18 Abs. 1, 2 und 4 sowie § 18a Abs. 1, 2 und 4 in der Fassung der Verordnung BGBl. II Nr. 26/2023 treten mit dem vom Bundesminister für Inneres gemäß § 24 Abs. 6 letzter Satz E-GovG kundzumachenden Zeitpunkt in Kraft. (Anm. 1)
 (10) § 15 Abs. 3a, § 17 Abs. 2a, § 18 Abs. 2 und 3, die Überschrift zu § 18a sowie § 18a Abs. 1 bis 3 in der Fassung der Verordnung BGBl. II Nr. 417/2023 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(11) § 5a samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 22/2026 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (_______________________
 Anm. 1: gemäß BGBl. II Nr. 340/2023 ist der Zeitpunkt der 5.12.2023)
 
