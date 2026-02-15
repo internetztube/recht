@@ -13,7 +13,7 @@ language_status: "official"
 # Gesundheitstelematikgesetz 2012
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40264241","since":"2024-09-30","amended_by":"BGBl. I Nr. 105/2024"} -->
+<!-- {"label":"§ 1","id":"NOR40272271","since":"2026-02-15","amended_by":"BGBl. I Nr. 71/2025"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -28,12 +28,13 @@ language_status: "official"
   - c) Überprüfung der Identität von ELGA-Gesundheitsdiensteanbietern (§ 19),
   - d) individuellen und generellen Zugriffsberechtigungen (§ 21) sowie
   - e) Dokumentation und Nachvollziehbarkeit der Verarbeitung von ELGA-Gesundheitsdaten (§ 22)
-zu schaffen (4. Abschnitt) sowie
-- 4. einheitliche Regelungen für die gerichtete oder ungerichtete Kommunikation elektronischer Gesundheitsdaten und genetischer Daten im Rahmen von spezifischen eHealth-Anwendungen zu schaffen (5. Abschnitt).
+zu schaffen (4. Abschnitt),
+- 4. einheitliche Regelungen für die gerichtete oder ungerichtete Kommunikation elektronischer Gesundheitsdaten und genetischer Daten im Rahmen von spezifischen eHealth-Anwendungen zu schaffen (5. Abschnitt). sowie
+- 5. einheitliche Regelungen für die ungerichtete Kommunikation elektronischer Gesundheitsdaten und genetischer Daten im Rahmen von spezifischen Anwendungen der grenzüberschreitenden Gesundheitsversorgung zu schaffen (6. Abschnitt).
 (3) Sofern dieses Bundesgesetz keine besonderen Bestimmungen enthält, bleiben andere Rechtsvorschriften unberührt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40272272","since":"2025-11-04","amended_by":"BGBl. I Nr. 71/2025"} -->
+<!-- {"label":"§ 2","id":"NOR40272273","since":"2026-02-15","amended_by":"BGBl. I Nr. 71/2025"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes bedeuten
@@ -270,41 +271,37 @@ ermöglicht.
 (3) Der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin hat den Bericht gemäß Abs. 1 dem Nationalrat vorzulegen und ist berechtigt, die Ergebnisse dieses Berichts auch für die Berichterstattung an Einrichtungen der Europäischen Union oder an andere internationale Organisationen zu verwenden.
 (4) Die Gesundheitsdiensteanbieter sowie alle sonstigen Stellen, die über Informationen über den Einsatz von Informations- und Kommunikationstechnologien im Gesundheitswesen verfügen, sind verpflichtet, zur Erstellung eines Berichts gemäß Abs. 1 die erforderlichen Auskünfte zu erteilen oder die verlangten Unterlagen zur Verfügung zu stellen.
 
-## § 12
-<!-- {"label":"§ 12","id":"NOR40264252","since":"2024-09-30"} -->
-
-**Grundlagen der grenzüberschreitenden Gesundheitsversorgung**
-§ 12. Der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin hat die Kontinuität der Behandlung und der Patient/inn/ensicherheit grenzüberschreitend zu unterstützen und die dafür erforderlichen, insbesondere technischen Grundlagen, zu schaffen.
-
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40264291","since":"2025-07-01","amended_by":"BGBl. I Nr. 105/2024"} -->
+<!-- {"label":"§ 12a","id":"NOR40272274","since":"2026-02-15","amended_by":"BGBl. I Nr. 71/2025"} -->
 
 **Öffentliches Gesundheitsportal Österreichs**
 § 12a. (1) Der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin hat zur Bereitstellung qualitätsgesicherter gesundheitsbezogener Informationen für die Bevölkerung ein öffentlich zugängliches Gesundheitsportal zu betreiben.
 (2) Dieses Gesundheitsportal hat den Zugang zu
 - 1. ELGA,
 - 2. dem Elektronischen Impfpass (eImpfpass),
-- 3. dem eHVDWebservice gemäß § 10 Abs. 7 sowie
+- 3. dem eHVDWebservice gemäß § 10 Abs. 7,
 (Anm.: Z 4 aufgehoben durch Art. 1 Z 33, BGBl. I Nr. 105/2024)
+- 4a. Anwendungen der grenzüberschreitenden Gesundheitsversorgung (6. Abschnitt) sowie
 - 5. dem eEltern-Kind-Pass-Portal gemäß § 8 Abs. 1 Z 1 des eEltern-Kind-Pass-Gesetzes (EKPG), BGBl. I Nr. 82/2023,
 anzubieten und die Überprüfung der Identität der betroffenen Personen gemäß § 4 Abs. 3 in Verbindung mit § 18 Abs. 4 Z 2 zu gewährleisten.
 (3) Der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin kann das Gesundheitsportal auch für die eindeutige Identifizierung von Gesundheitsdiensteanbietern gemäß § 12b Abs. 2 und die eindeutige Identifizierung von betroffenen Personen gemäß § 18 Abs. 4 Z 2 zur Erbringung von telemedizinischen Diensten zur Verfügung stellen.
 
 ## § 12b
-<!-- {"label":"§ 12b","id":"NOR40264255","since":"2024-09-30","amended_by":"BGBl. I Nr. 105/2024"} -->
+<!-- {"label":"§ 12b","id":"NOR40272275","since":"2026-02-15","amended_by":"BGBl. I Nr. 71/2025"} -->
 
 **Plattform für Gesundheitsdiensteanbieter**
 § 12b. (1) Der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin hat eine Plattform zur Verfügung zu stellen, die es Gesundheitsdiensteanbietern ermöglicht, im Rahmen ihrer gesetzlichen Verpflichtungen personenbezogene Daten
 - 1. im zentralen Impfregister (§ 24c),
 - 2. im Sterbeverfügungsregister (§ 9 des Sterbeverfügungsgesetzes [StVfG], BGBl. I Nr. 242/2021),
-- 3. bei der Gesundheitsvorsorge für die schulbesuchende Jugend (§ 66a des Schulunterrichtsgesetzes [SchUG], BGBl. Nr. 472/1986) sowie
-- 4. im Elektronischen Eltern-Kind-Pass (§ 4 Abs. 2 und 3 EKPG)
-zu erfassen.
+- 3. bei der Gesundheitsvorsorge für die schulbesuchende Jugend (§ 66a des Schulunterrichtsgesetzes [SchUG], BGBl. Nr. 472/1986),
+- 4. im Elektronischen Eltern-Kind-Pass (§ 4 Abs. 2 und 3 EKPG) sowie
+- 5. im Rahmen der grenzüberschreitenden Gesundheitsversorgung (6. Abschnitt)
+zu verarbeiten.
 (2) Der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin hat sicherzustellen, dass Nachweis und Prüfung
 - 1. der eindeutigen Identität der Gesundheitsdiensteanbieter gemäß § 4 Abs. 4 Z 1 und
 - 2. der Rolle gemäß § 5 Abs. 1 in Verbindung mit § 4 Abs. 4 Z 2
 erfolgt.
-(3) Der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin kann mittels Verordnung gemäß § 28 Abs. 1 Z 4 weitere Anwendungen vorsehen, die die Datenerfassung gemäß Abs. 1 ermöglichen.
+(3) Der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin kann mittels Verordnung gemäß § 28 Abs. 1 Z 4 weitere Anwendungen vorsehen, die die Datenverarbeitung gemäß Abs. 1 ermöglichen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40272276","since":"2025-11-04","amended_by":"BGBl. I Nr. 71/2025"} -->
@@ -410,11 +407,11 @@ dürfen dadurch weder im Zugang zur medizinischen Versorgung noch hinsichtlich d
 (4) Die Mitarbeiter/innen der ELGA und eHealth-Supporteinrichtung sind vor Aufnahme ihrer Tätigkeit schriftlich über das Datengeheimnis gemäß § 6 DSG zu informieren. Dieses Datengeheimnis gilt auch über die Beendigung der Tätigkeit der Mitarbeiter/innen hinaus.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40264261","since":"2024-09-30","amended_by":"BGBl. I Nr. 105/2024"} -->
+<!-- {"label":"§ 18","id":"NOR40272281","since":"2026-02-15","amended_by":"BGBl. I Nr. 71/2025"} -->
 
 **Überprüfung der Identität von ELGA-Teilnehmer/inne/n**
 § 18. (1) Der Dachverband hat im übertragenen Wirkungsbereich einen Patient/inn/enindex einzurichten und zu betreiben. Dieser dient:
-- 1. der Überprüfung der eindeutigen Identität (§ 2 Z 2 E-GovG) natürlicher Personen im Rahmen von ELGA oder anderen eHealth-Anwendungen sowie
+- 1. der Überprüfung der eindeutigen Identität (§ 2 Z 2 E-GovG) natürlicher Personen im Rahmen von ELGA oder anderen eHealth-Anwendungen und Anwendungen der grenzüberschreitenden Gesundheitsversorgung gemäß dem 6. Abschnitt sowie
 - 2. der Lokalisierung von Verweisregistern, in denen sich Verweise auf ELGA-Gesundheitsdaten dieser natürlichen Personen befinden können.
 (2) Im Patient/inn/enindex sind folgende Daten natürlicher Personen zu verarbeiten:
 - 1. Namensangaben:
@@ -443,17 +440,17 @@ dürfen dadurch weder im Zugang zur medizinischen Versorgung noch hinsichtlich d
 - 4. Verarbeiten von Daten einer elektronischen oder sonst eindeutig identifizierbaren Verordnung oder Zuweisung (§ 14 Abs. 2 Z 1 lit. b), sofern die Erhebung der Identitätsdaten nicht gemäß Z 1 bis 3 erfolgt,
 (Anm.: Z 5 aufgehoben durch Art. 1 Z 57, BGBl. I Nr. 105/2024)
 erfolgen.
-(4a) Im Rahmen von eHealth-Anwendungen gemäß dem 5. Abschnitt darf die Erhebung der Identitätsdaten der betroffenen Personen, wenn eine Identifikation gemäß Abs. 4 Z 1 bis 4 nicht möglich ist, auch durch Aus- oder Ablesen
+(4a) Im Rahmen von eHealth-Anwendungen und Anwendungen der grenzüberschreitenden Gesundheitsversorgung gemäß dem 6. Abschnitt darf die Erhebung der Identitätsdaten der betroffenen Personen, wenn eine Identifikation gemäß Abs. 4 Z 1 bis 4 nicht möglich ist, auch durch Aus- oder Ablesen
 - 1. von Name und Sozialversicherungsnummer von der ecard der betroffenen Person, soweit es sich um die eHealth-Anwendung eImpfpass handelt, oder
-- 2. unter den Voraussetzungen des Abs. 4b, von Name, Geburtsdatum und Pass- oder Personalausweisnummer („demographische Daten“) von einem gültigen österreichischen Reisedokument gemäß § 2 des Passgesetzes 1992, BGBl. Nr. 839/1992, oder eines gültigen Personalausweises, oder
+- 2. unter den Voraussetzungen des Abs. 4b, von Name, Geburtsdatum und Pass- oder Personalausweisnummer („demographische Daten“) von einem gültigen Reisepass im Sinne des Passgesetzes 1992, BGBl. Nr. 839/1992, ausgenommen eines Reisepasses gemäß § 4a des Passgesetzes 1992 oder einem gültigen Personalausweis, oder
 - 3. bei Personen, die Staatsangehörige einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sind, von Name und Geburtsdatum von einem amtlichen Lichtbildausweis, wobei als amtlicher Lichtbildausweis in diesem Sinne von einer staatlichen Behörde ausgestellte Dokumente, die mit einem nicht austauschbaren erkennbaren Kopfbild der betreffenden Person versehen sind, und den Namen, das Geburtsdatum und die Unterschrift der Person sowie die ausstellende Behörde enthalten, gelten, oder
 - 4. bei betroffenen Personen, die nicht Staatsangehörige einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sind, von Name und Geburtsdatum von einem gültigen Reisedokument
 erfolgen, sofern ein Behandlungs- oder Betreuungszusammenhang zwischen betroffener Person und dem Gesundheitsdiensteanbieter besteht.
 (4b) Die Erhebung der Identitätsdaten gemäß Abs. 4a Z 2 ist unter folgenden Voraussetzungen zulässig:
-- 1. Reisepässe gemäß § 4a und Passersätze gemäß § 18 Passgesetz 1992 dürfen nicht für die Erhebung der Identitätsdaten der betroffenen Personen herangezogen werden.
+- 1. Reisepässe gemäß § 4a und Übernahmserklärungen für Staatsbürger gemäß § 18 Passgesetz 1992 dürfen nicht für die Erhebung der Identitätsdaten der betroffenen Personen herangezogen werden.
 - 2. Die demographischen Daten sind mit der Zentralen Evidenz gemäß § 22b Abs. 4 Passgesetz 1992 abzugleichen. Zu diesem Zweck haben die Gesundheitsdiensteanbieter die demographischen Daten mittels einer von dem für das Gesundheitswesen zuständigen Bundesminister oder der zuständigen Bundesministerin zur Verfügung gestellten Anwendung an diesen oder diese zu übermitteln, der oder die diese Daten abgleicht.
 - 3. Zum Zwecke der Überprüfung der Identität von Bürger/inne/n sowie der eindeutigen Zuordnung von Dokumenten hat der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin das bereichsspezifische Personenkennzeichen Gesundheit (bPKGH) für diese Zwecke zu verwenden.
-- 4. Der Gesundheitsdiensteanbieter hat nach dem erfolgten Abgleich den Name und das Geburtsdatum der betroffenen Person anhand des von der betroffenen Person vorgelegten gültigen Reisedokuments gemäß § 2 Passgesetz oder dem vorgelegten gültigen Personalausweis zu überprüfen.
+- 4. Der Gesundheitsdiensteanbieter hat nach dem erfolgten Abgleich den Name und das Geburtsdatum der betroffenen Person anhand des von der betroffenen Person vorgelegten gültigen Reisepasses im Sinne des Passgesetzes 1992, ausgenommen eines Reisepasses gemäß § 4a des Passgesetzes 1992 oder dem vorgelegten gültigen Personalausweis zu überprüfen.
 (5) Im Zuge der Erhebung der Identitätsdaten mittels e-card System (§§ 31a ff ASVG) ist im selben Arbeitsschritt, aber technisch von den Datenflüssen des ELSY (§§ 31a ff ASVG) getrennt, auch ein allfälliger Widerspruch gemäß § 16 Abs. 2 Z 2 zu dokumentieren.
 (6) Die Überprüfung der Identität der ELGA-Teilnehmer/innen (Abs. 4) darf für den Zugriff und die Verarbeitung der ELGA-Gesundheitsdaten zu den in § 14 Abs. 2 genannten Zwecken durch
 - 1. ELGA-Gesundheitsdiensteanbieter gemäß § 2 Z 10 lit. a, b, d und e und die ELGA-Ombudsstelle gemäß § 2 Z 14 nicht länger als 90 Tage und
@@ -515,10 +512,10 @@ verarbeitet werden.
 (3) Erfolgt die Identifikation des ELGA-Teilnehmers/der ELGA-Teilnehmerin gemäß § 18 Abs. 4 Z 4, ist die Verarbeitung auf die Speicherung der Medikationsdaten eingeschränkt.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40264265","since":"2024-09-30","amended_by":"BGBl. I Nr. 105/2024"} -->
+<!-- {"label":"§ 21","id":"NOR40272282","since":"2026-02-15","amended_by":"BGBl. I Nr. 71/2025"} -->
 
 **Berechtigungssystem**
-§ 21. (1) Das Berechtigungssystem ist von den ELGA-Systempartnern einzurichten und zu betreiben. Es dient der Verwaltung der generellen und individuellen Zugriffsberechtigungen auf ELGA und der Steuerung der Zugriffe auf ELGA-Gesundheitsdaten. Darüber hinaus dient es der Verwaltung der spezifischen Zugriffberechtigungen und Steuerung der Zugriffe auf eHealth-Anwendungen. Ohne Zugriffsberechtigung auf ELGA dürfen weder ELGA-Gesundheitsdaten noch Verweise darauf angezeigt werden.
+§ 21. (1) Das Berechtigungssystem ist von den ELGA-Systempartnern einzurichten und zu betreiben. Es dient der Verwaltung der generellen und individuellen Zugriffsberechtigungen auf ELGA und der Steuerung der Zugriffe auf ELGA-Gesundheitsdaten. Darüber hinaus dient es der Verwaltung der spezifischen Zugriffberechtigungen und Steuerung der Zugriffe auf eHealth-Anwendungen und Anwendungen der grenzüberschreitenden Gesundheitsversorgung gemäß dem 6. Abschnitt. Ohne Zugriffsberechtigung auf ELGA dürfen weder ELGA-Gesundheitsdaten noch Verweise darauf angezeigt werden.
 (2) Aufgrund der generellen Zugriffsberechtigungen auf ELGA, die festlegen, welche standardmäßigen Zugriffe auf ELGA zulässig sind, dürfen:
 - 1. Angehörige des ärztlichen Berufes (§ 2 Z 10 lit. a) auf alle ELGA-Gesundheitsdaten (§ 2 Z 9),
 - 2. Angehörige des zahnärztlichen Berufes (§ 2 Z 10 lit. b) auf ELGA-Gesundheitsdaten gemäß § 2 Z 9 lit. a und b,
@@ -535,13 +532,13 @@ zugreifen. Über die in Z 1 bis Z 9 vorgesehen Zugriffsberechtigungen für den Z
 - 1. im Rahmen der generellen Zugriffsberechtigungen elektronische Verweise und ELGA-Gesundheitsdaten einschließlich Medikationsdaten für ELGA-Gesundheitsdiensteanbieter ein- oder ausblenden sowie löschen, falls das Löschen aufgrund anderer gesetzlicher Dokumentationsverpflichtungen oder gemäß § 22 Abs. 5 Z 1 ausgeschlossen ist, sind die Verweise für ELGA unzugänglich zu machen, oder
 - 2. Zeiträume für bestehende Zugriffsberechtigungen gemäß § 18 Abs. 6 verkürzen oder
 - 3. einen ELGA-Gesundheitsdiensteanbieter des besonderen Vertrauens mit dessen Zustimmung gemäß § 18 Abs. 7 festlegen.
-(4) Aufgrund von spezifischen Zugriffsberechtigungen dürfen Gesundheitsdiensteanbieter gemäß § 2 Z 2 auf eHealth-Anwendungen gemäß dem 5. Abschnitt zugreifen.
+(4) Aufgrund von spezifischen Zugriffsberechtigungen dürfen Gesundheitsdiensteanbieter gemäß § 2 Z 2 auf eHealth-Anwendungen und Anwendungen der grenzüberschreitenden Gesundheitsversorgung gemäß dem 6. Abschnitt zugreifen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40264266","since":"2024-09-30","amended_by":"BGBl. I Nr. 105/2024"} -->
+<!-- {"label":"§ 22","id":"NOR40272283","since":"2026-02-15","amended_by":"BGBl. I Nr. 71/2025"} -->
 
 **Protokollierungssystem**
-§ 22. (1) Das Protokollierungssystem ist von den ELGA-Systempartnern einzurichten und zu betreiben. Das Protokollierungssystem dient der Dokumentation und Nachvollziehbarkeit der Verarbeitung von ELGA-Gesundheitsdaten gemäß den folgenden Absätzen sowie von Gesundheitsdaten und genetischen Daten in eHealth-Anwendungen gemäß den Bestimmungen des 5. Abschnitts.
+§ 22. (1) Das Protokollierungssystem ist von den ELGA-Systempartnern einzurichten und zu betreiben. Das Protokollierungssystem dient der Dokumentation und Nachvollziehbarkeit der Verarbeitung von ELGA-Gesundheitsdaten gemäß den folgenden Absätzen sowie von Gesundheitsdaten und genetischen Daten in eHealth-Anwendungen und in Anwendungen der grenzüberschreitenden Gesundheitsversorgung gemäß dem 6. Abschnitt.
 (2) Jede Verarbeitung von ELGA-Gesundheitsdaten im Rahmen von ELGA ist gemäß Art. 32 DSGVO zu protokollieren mit:
 - 1. Datum und Zeit der Verarbeitung,
 - 2. der eindeutigen Protokoll-Transaktionsnummer,
@@ -563,12 +560,13 @@ zugreifen. Über die in Z 1 bis Z 9 vorgesehen Zugriffsberechtigungen für den Z
 (7) Die ELGA-Systempartner haben ELGA so zu gestalten, dass Änderungen von ELGA-Gesundheitsdaten, die eine maßgebliche Änderung des Behandlungs- oder Betreuungsverlaufs bedingen können (§ 20 Abs. 1 dritter Satz), jenen ELGA-Gesundheitsdiensteanbietern, die auf die ELGA-Gesundheitsdaten in der nicht aktualisierten Fassung zugegriffen haben, in Übereinstimmung mit § 21 Abs. 3 in ELGA zur Verfügung stehen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40264267","since":"2024-09-30","amended_by":"BGBl. I Nr. 105/2024"} -->
+<!-- {"label":"§ 23","id":"NOR40272284","since":"2026-02-15","amended_by":"BGBl. I Nr. 71/2025"} -->
 
 **Zugangsportal**
 § 23. (1) Der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin hat ein Zugangsportal zu
-- 1. ELGA und
-- 2. eHealth-Anwendungen nach Maßgabe des 5. Abschnitts
+- 1. ELGA,
+- 2. eHealth-Anwendungen und
+- 3. Anwendungen der grenzüberschreitenden Gesundheitsversorgung gemäß dem 6. Abschnitt
 zur Verfügung zu stellen, das die eindeutige Identifizierung von Gesundheitsdiensteanbietern gemäß § 12b Abs. 2 und die eindeutige Identifizierung von betroffenen Personen gemäß § 18 Abs. 4 Z 2 ermöglicht.. Dieses Zugangsportal bietet Funktionen zur Wahrung der ELGATeilnehmer/innenrechte gemäß §§ 15 und 16 an.
 (2) Der Zugriff auf das Zugangsportal darf ausschließlich über Anwendungen erfolgen, die die Überprüfung der eindeutigen Identität gemäß § 18 Abs. 4 Z 2 gewährleisten.
 
@@ -754,10 +752,169 @@ auf den eImpfpass zugreifen, nicht länger als 28 Tage zurückliegen.
 (4) Berichte gemäß Abs. 2 Z 3 und Informationen gemäß Abs. 2 Z 4 dürfen ausschließlich anonymisiert bereitgestellt werden. Hat der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin Grund zur Annahme, dass Berichte gemäß Abs. 2 Z 3 Daten enthalten, durch die Rückschlüsse auf eine natürliche Person gezogen werden können, so hat er oder sie diese Daten von einer allfälligen Veröffentlichung auszunehmen.
 (5) Die zur Behebung von Fehlern im zentralen Impfregister gemäß Abs. 3 erforderlichen Daten sind von der eHealthServicestelle in personenbezogener Form bereitzustellen. Die Verarbeitung dieser Daten hat entsprechend dem Stand der Technik zu erfolgen. Im Falle einer Berichtigung aufgrund einer Analyse gemäß Abs. 2 Z 1 in Verbindung mit Abs. 3 ist der Bürger/die Bürgerin über Art, Umfang und Grund der Berichtigung zu informieren. Dieser Verpflichtung kann durch einen Protokolleintrag entsprochen werden.
 
-## § 25
-<!-- {"label":"§ 25","id":"NOR40264276","since":"2026-01-01","amended_by":"BGBl. I Nr. 105/2024"} -->
+## § 24i
+<!-- {"label":"§ 24i","id":"NOR40272290","since":"2026-02-15","amended_by":"BGBl. I Nr. 71/2025"} -->
 
-**6. Abschnitt**
+**6. Abschnitt:**
+**Grenzüberschreitende Gesundheitsversorgung**
+**1. Unterabschnitt**
+**Allgemeine Bestimmungen zu MyHealth@EU**
+**Allgemeine Bestimmungen zur grenzüberschreitenden Gesundheitsversorgung**
+§ 24i. (1) Die grenzüberschreitende Gesundheitsversorgung über MyHealth@EU ist für Zwecke der Gesundheitsvorsorge sowie aus Gründen des öffentlichen Interesses im Bereich öffentliche Gesundheit erforderlich gemäß Art. 9 Abs. 2 lit. h und i DSGVO.
+(2) Die Teilnahme an MyHealth@EU ist für in Österreich wohnhafte oder sozialversicherte natürliche Personen freiwillig und unentgeltlich. Sie setzt das erklärte Einverständnis der Teilnehmenden (Opt-In) voraus, welches jederzeit zurückgezogen werden kann. Das Einverständnis (Opt-in) stellt keine Einwilligung iSd Art. 9 Abs. 2 lit. a DSGVO dar und erfüllt daher keine dementsprechende Rechtswirkung.
+(3) Sozialversicherungsrechtliche Vorschriften bleiben von diesem Abschnitt unberührt.
+
+## § 24j
+<!-- {"label":"§ 24j","id":"NOR40272291","since":"2026-02-15","amended_by":"BGBl. I Nr. 71/2025"} -->
+
+**Nationale Kontaktstelle für digitale Gesundheit**
+§ 24j. (1) Zur Sicherstellung der in § 24i genannten Ziele ist von dem für das Gesundheitswesen zuständigen Bundesminister oder der zuständigen Bundesministerin als datenschutzrechtlich Verantwortlichem oder Verantwortlicher (Art. 4 Z 7 DSGVO) die Nationale Kontaktstelle für digitale Gesundheit einzurichten und zu betreiben. Sie ist Teil der öffentlichen Gesundheitstelematik-Infrastruktur gemäß § 3 Z 15 Gesundheits-Zielsteuerungsgesetz (G-ZG), BGBl. I Nr. 26/2017.
+(2) Aufgaben der Nationalen Kontaktstelle sind die Kommunikation mit den ELGA-Komponenten gemäß § 24k Abs. 3 sowie anwendungsbezogenen Komponenten gemäß den folgenden Unterabschnitten und die Kommunikation mit den Kontaktstellen anderer MyHealth@EU-Mitgliedstaaten.
+(3) Die von der Nationalen Kontaktstelle gespeicherten Protokolldaten haben neben nicht-personenbezogenen Meta-Daten auch Angaben zum Patienten oder zur Patientin (MyHealth@EU-ID gemäß § 24l Abs. 2) sowie zur Identität des Gesundheitsdiensteanbieters (§ 24m) zu enthalten und sind zur Nachvollziehbarkeit der Rechtmäßigkeit von Zugriffen spätestens 10 Jahre nach Abschluss der jeweiligen, ursprünglichen Verarbeitung für die Zwecke der Anwendungen der folgenden Unterabschnitte zu löschen.
+
+## § 24k
+<!-- {"label":"§ 24k","id":"NOR40272292","since":"2026-02-15","amended_by":"BGBl. I Nr. 71/2025"} -->
+
+**Grundsätze der Datenverarbeitung**
+§ 24k. (1) Die Verarbeitung (Art. 4 Z 2 DSGVO) von personenbezogenen Daten gemäß folgenden Unterabschnitten ist nur zulässig, wenn
+- 1. im Falle Österreichs als Herkunftsmitgliedstaat die in Österreich wohnhafte oder sozialversicherte natürliche Person ihr Einverständnis (Opt-In) zur Datenverarbeitung gemäß § 24i Abs. 2 erklärt hat,
+- 2. die natürliche Person gemäß § 24l eindeutig identifiziert wurde,
+- 3. dem für das Gesundheitswesen zuständigen Bundesminister oder der zuständigen Bundesministerin als Nationale Kontaktstelle oder als ELGA- und eHealth-Supporteinrichtung gemäß § 24m eindeutig identifiziert wurde und gemäß Abs. 2 zur Verarbeitung der Daten berechtigt ist sowie
+- 4. die gemäß den folgenden Unterabschnitten beteiligten Gesundheitsdiensteanbieter gemäß § 24m eindeutig identifiziert wurden und gemäß dem jeweiligen Unterabschnitt zur Verarbeitung der Daten berechtigt sind.
+(2) Die durch MyHealth@EU verfügbar gemachten Daten dürfen ausschließlich
+- 1. für Zwecke der grenzüberschreitenden Gesundheitsversorgung von
+  - a) dem für das Gesundheitswesen zuständigen Bundesminister oder der zuständigen Bundesministerin als Nationalen Kontaktstelle,
+  - b) Gesundheitsdiensteanbietern, die eine natürliche Person anderer MyHealth@EU-Mitgliedstaaten in Österreich gemäß den folgenden Unterabschnitten behandeln oder betreuen sowie
+- 2. zum Zwecke der Wahrnehmung der Rechte der natürlichen Person gemäß § 24n Abs. 1 von
+  - a) der natürlichen Person selbst,
+  - b) gesetzlichen oder bevollmächtigten Vertreter/inne/n der natürlichen Person,
+  - c) der ELGA- und eHealth-Supporteinrichtung sowie
+  - d) der Nationalen Kontaktstelle
+verarbeitet werden.
+(3) Für die Zwecke des Abs. 2 dürfen die folgenden ELGA-Komponenten verwendet werden:
+- 1. der Patient/inn/enindex gemäß § 18,
+- 2. der Gesundheitsdiensteanbieterindex gemäß § 19,
+- 3. das Berechtigungssystem gemäß § 21,
+- 4. das Protokollierungssystem gemäß § 22 sowie
+- 5. das Zugangsportal gemäß § 23.
+
+## § 24l
+<!-- {"label":"§ 24l","id":"NOR40272293","since":"2026-02-15","amended_by":"BGBl. I Nr. 71/2025"} -->
+
+**Überprüfung der Identität von natürlichen Personen im grenzüberschreitenden Kontext**
+§ 24l. (1) Im Falle Österreichs als Herkunftsmitgliedstaat hat der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin eine E-ID taugliche Anwendung gemäß den §§ 4 ff E-GovG bereitzustellen, die es natürlichen Personen ermöglicht, sich auf Basis der Verwendung der Funktion E-ID im jeweiligen Behandlungsmitgliedstaat zu identifizieren. Nach erfolgter eindeutiger Identifikation der natürlichen Person unter Verwendung der Funktion E-ID hat der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin ein eindeutiges Identifizierungsmerkmal zu erstellen und so anzuzeigen, dass der behandelnde Gesundheitsdiensteanbieter eine Überprüfung dieser Daten vornehmen kann. § 18 Abs. 4a Z 2 bleibt hiervon unberührt.
+(2) Zum Zwecke der Überprüfung der Identität von natürlichen Personen sowie der eindeutigen Zuordnung von Dokumenten ist der für das Gesundheitswesen zuständige Bundesminister oder die für das Gesundheitswesen zuständige Bundesministerin ermächtigt, das bereichsspezifische Personenkennzeichen Gesundheit (bPK-GH) für die Zwecke dieses Abschnitts zu verwenden, und auf den Patient/inn/enindex gemäß § 18 zuzugreifen. Zur Übermittlung personenbezogener Daten an die Nationale Kontaktstelle eines MyHealth@EU-Mitgliedstaats hat der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin das bPK-GH durch eine als „MyHealth@EU-ID“ zu bezeichnende, kryptographische Ableitung zu ersetzen. Eine Zuordnung der MyHealth@EU-ID zu einem bPK-GH darf ausschließlich für die Zwecke dieses Abschnitts erfolgen. Die bPK-GH darf nicht an die Nationale Kontaktstelle eines anderen MyHealth@EU-Mitgliedstaats übermittelt werden, sondern lediglich die MyHealth@EU-ID.
+(3) Natürliche Personen anderer MyHealth@EU-Mitgliedstaaten sind von österreichischen Gesundheitsdiensteanbietern mittels der vom jeweiligen Herkunftsmitgliedstaat vorgegebenen Identifikationsmittel eindeutig zu identifizieren. Zu diesem Zweck dürfen Gesundheitsdiensteanbieter insbesondere die folgenden Daten der natürlichen Personen verarbeiten:
+- 1. Angaben zur Person (akademische Titel, Vor- und Nachname(n), Geburtsdatum, Geschlecht)
+- 2. Angaben zum Wohnort (Wohnsitzstaat, Adresse)
+- 3. Angaben zum Identitätsnachweis (Reisepass- und Personalausweis-Nummern, Sozialversicherungsnummer, sonstige numerische oder alphanumerische Identifikatoren)
+
+## § 24m
+<!-- {"label":"§ 24m","id":"NOR40272294","since":"2026-02-15","amended_by":"BGBl. I Nr. 71/2025"} -->
+
+**Überprüfung der Identität von Gesundheitsdiensteanbietern im grenzüberschreitenden Kontext**
+§ 24m. Nachweis und Prüfung der eindeutigen Identität von Gesundheitsdiensteanbietern in Österreich haben
+- 1. gemäß § 4 Abs. 4 und
+- 2. für die Zwecke des § 2 Z 2 lit. a bis d mittels Zwei-Faktor-Authentifizierung der jeweils zugreifenden, natürlichen Person
+zu erfolgen.
+
+## § 24n
+<!-- {"label":"§ 24n","id":"NOR40272295","since":"2026-02-15","amended_by":"BGBl. I Nr. 71/2025"} -->
+
+**Rechte der natürlichen Personen**
+§ 24n. (1) In Österreich wohnhafte oder sozialversicherte natürliche Personen sowie deren gesetzliche oder bevollmächtigte Vertreter/innen haben das Recht, elektronisch durch einen Zugang über das Zugangsportal (§ 23) oder direkt gegenüber dem für das Gesundheitswesen zuständigen Bundesminister oder der zuständigen Bundesministerin als ELGA- und eHealth-Supporteinrichtung (§ 17) die folgenden Rechte geltend zu machen:
+- 1. Wahrnehmung der Betroffenenrechte gemäß dem Kapitel III der DSGVO,
+- 2. Abgabe oder Zurückziehung des Einverständnisses zur Teilnahme (Opt-in) gemäß § 24i Abs. 2.
+(2) Die für die Wahrnehmung der Rechte erforderliche Entscheidungsfähigkeit (§ 24 Abs. 2 ABGB) wird im Zweifel ab Vollendung des 14. Lebensjahres (mündige Minderjährige) vermutet.
+(3) Natürliche Personen anderer MyHealth@EU-Mitgliedstaaten haben das Recht, ihre Betroffenenrechte gemäß Abs. 1 Z 1 auch gegenüber den in Abs. 1 angeführten Stellen auszuüben. Falls kein Verantwortlicher iSd Art. 4 Z 7 DSGVO seinen Sitz in Österreich hat, ist die Anfrage an die zuständige Nationale Kontaktstelle für digitale Gesundheit weiterzuleiten.
+
+## § 24o
+<!-- {"label":"§ 24o","id":"NOR40272296","since":"2026-02-15","amended_by":"BGBl. I Nr. 71/2025"} -->
+
+**2. Unterabschnitt**
+**Elektronische Verschreibungen und elektronische Abgaben (EU-Rezept)**
+**Allgemeine Bestimmungen zum EURezept**
+§ 24o. (1) Der Dachverband der Sozialversicherungsträger hat im übertragenen Wirkungsbereich (Artikel 120b Abs. 2 Bundes-Verfassungsgesetz, BGBl. I Nr. 1/1930 in der jeweils geltenden Fassung) des für das Gesundheitswesen zuständigen Bundesministers oder der zuständigen Bundesministerin das EURezept gemäß § 2 Abs. 2 Z 27 einzurichten und zu betreiben. Der Dachverband der Sozialversicherungsträger ist dabei an die Weisungen des für das Gesundheitswesen zuständigen Bundesministers oder der zuständigen Bundesministerin gebunden. Das EU-Rezept ist Teil der öffentlichen Gesundheitstelematik-Infrastruktur gemäß § 3 Z 15 G-ZG.
+(2) Zum Zwecke der Erstellung des EU-Rezepts darf der Dachverband der Sozialversicherungsträger neben den ELGA-Komponenten gemäß § 24k Abs. 3 die Anwendung „e-Rezept“ des elektronischen Verwaltungssystems des Dachverbands der Sozialversicherungsträger gemäß § 31a ASVG und die Verordnungsdaten des jeweiligen e-Rezeptes heranziehen. Sozialversicherungsrechtliche Vorschriften bleiben von diesem Abschnitt unberührt.
+(3) Die Nationale Kontaktstelle hat ihre Aufgaben gemäß § 24j Abs. 3 für das EU-Rezept zu erfüllen.
+
+## § 24p
+<!-- {"label":"§ 24p","id":"NOR40272297","since":"2026-02-15","amended_by":"BGBl. I Nr. 71/2025"} -->
+
+**Österreich als Herkunftsmitgliedstaat**
+§ 24p. Zum Zwecke der Abgabe von in Österreich elektronisch verschriebenen Arzneimitteln durch Gesundheitsdiensteanbieter in einem anderen MyHealth@EU-Mitgliedstaat hat der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin die Daten des EURezepts gemäß § 24o Abs. 2 als Nationale Kontaktstelle gemäß § 24j auf Anfrage an die Nationale Kontaktstelle im jeweiligen Behandlungsmitgliedstaat zu übermitteln. Zu diesem Zwecke ist den Gesundheitsdiensteanbietern der anderen MyHealth@EU-Mitgliedstaaten die Überprüfung der Identität der natürlichen Person gemäß § 24l zu ermöglichen.
+
+## § 24q
+<!-- {"label":"§ 24q","id":"NOR40272298","since":"2026-02-15","amended_by":"BGBl. I Nr. 71/2025"} -->
+
+**Österreich als Behandlungsmitgliedstaat**
+§ 24q. (1) Apotheken dürfen auf elektronische Verschreibungen, die ihnen aus anderen MyHealth@EU-Mitgliedstaaten über MyHealth@EU von der Nationalen Kontaktstelle gemäß § 24j übermittelt werden, zugreifen und derart verschriebene Arzneimittel, unter Wahrung der berufsrechtlichen Bestimmungen des Apothekengesetzes, abgeben. Geben Apotheken Arzneimittel auf der Grundlage einer solchen Verschreibung ab, so haben sie die Abgabe dem MyHealth@EU-Mitgliedstaat, der die Verschreibung ausgestellt hat, über MyHealth@EU an die Nationale Kontaktstelle zu melden (elektronische Abgabe).
+(2) Die Erfüllung der in § 24m genannten Voraussetzungen in Apotheken hat mittels geeigneter elektronischer Identifikation (z. B. mittels Identifikationskarten) der dort beschäftigten natürlichen Personen zu erfolgen.
+
+## § 24r
+<!-- {"label":"§ 24r","id":"NOR40272299","since":"2026-02-15","amended_by":"BGBl. I Nr. 71/2025"} -->
+
+**Grundsätze der Datenverarbeitung**
+§ 24r. (1) Die Verarbeitung (Art. 4 Z 2 DSGVO) von über das EURezept verfügbar gemachten Daten gemäß § 24p sowie über MyHealth@EU verfügbar gemachten Daten gemäß § 24q ist nur zulässig, wenn die Grundsätze gemäß § 24k eingehalten werden.
+(2) Gemeinsame Verantwortliche des EU-Rezepts im Sinne des Art. 4 Z 7 in Verbindung mit Art. 26 DSGVO sind:
+- 1. im Falle Österreichs als Herkunftsmitgliedstaat:
+  - a) der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin als Nationale Kontaktstelle und
+  - b) der jeweils behandelnde Arzt oder die jeweils behandelnde Ärztin,
+- 2. im Falle Österreichs als Behandlungsmitgliedstaat
+  - a) der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin als Nationale Kontaktstelle sowie
+  - b) die jeweils abgebende Apotheke,
+wobei die Festlegung der datenschutzrechtlichen Pflichten im Sinne des Art. 26 DSGVO durch Verordnung des für das Gesundheitswesen zuständigen Bundesministers oder der zuständigen Bundesministerin zu erfolgen hat.
+
+## § 24s
+<!-- {"label":"§ 24s","id":"NOR40272300","since":"2026-02-15","amended_by":"BGBl. I Nr. 71/2025"} -->
+
+**3. Unterabschnitt**
+**EU-Patientenkurzakte**
+**Allgemeine Bestimmungen zur EU-Patientenkurzakte**
+§ 24s. (1) Der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin hat eine grenzüberschreitende Anwendung zum Abruf der EU-Patientenkurzakte gemäß § 2 Abs. 2 Z 28 einzurichten und zu betreiben. Die grenzüberschreitende Anwendung zum Abruf der EU-Patientenkurzakte ist Teil der öffentlichen Gesundheitstelematik-Infrastruktur gemäß § 3 Z 15 G-ZG.
+(2) Der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin als Nationale Kontaktstelle hat seine/ihre Aufgaben gemäß § 24j Abs. 3 für den Abruf der EU-Patientenkurzakte zu erfüllen.
+(3) Im Rahmen der EU-Patientenkurzakte dürfen (sofern vorhanden und zutreffend) die folgenden Datenarten verarbeitet werden:
+- 1. Angaben zur natürlichen Person (inklusive Identitätsdaten, Kontaktdaten, Angaben zur Versicherung),
+- 2. Allergien,
+- 3. Medizinische Warnungen,
+- 4. Informationen über Impfungen/Prophylaxen, gegebenenfalls in Form eines Impfausweises,
+- 5. Medizinische Probleme (aktuelle, gelöste, abgeschlossene oder inaktive Probleme, auch in einer internationalen Kodierung zur Klassifizierung),
+- 6. Informationen in Textform zur medizinischen Vorgeschichte,
+- 7. Medizinprodukte und Implantate,
+- 8. Medizinische Verfahren oder Pflegeverfahren,
+- 9. Funktionszustand,
+- 10 Derzeitige und frühere Medikation,
+- 11. Gesundheitsrelevante Beobachtungen zum sozialen Hintergrund (Konsum von Alkohol, Tabak, etc.),
+- 12. Schwangerschaftshistorie,
+- 13. von der natürlichen Person selbst zur Verfügung gestellte Daten,
+- 14. Beobachteter Gesundheitszustand,
+- 15. der aktuelle Versorgungsplan,
+- 16. Angaben zu seltenen Krankheiten (zum Beispiel Einzelheiten über die Auswirkungen oder Merkmale der Krankheit, etc.) und
+- 17. Ergebnisse von Untersuchungen.
+
+## § 24t
+<!-- {"label":"§ 24t","id":"NOR40272301","since":"2026-02-15","amended_by":"BGBl. I Nr. 71/2025"} -->
+
+**Österreich als Behandlungsmitgliedstaat**
+§ 24t. (1) Gesundheitsdiensteanbieter im Sinne des 3. Unterabschnitts (im Folgenden „Gesundheitsdiensteanbieter“) sind ELGA-Gesundheitsdiensteanbieter im Sinne des § 2 Z 10 lit. a.
+(2) Gesundheitsdiensteanbieter dürfen auf die EU-Patientenkurzakte, die ihnen aus anderen MyHealth@EU-Mitgliedstaaten mittels der grenzüberschreitenden Anwendung gemäß § 24s Abs. 1 über MyHealth@EU von dem für das Gesundheitswesen zuständigen Bundesminister oder der zuständigen Bundesministerin als Nationalen Kontaktstelle gemäß § 24j übermittelt wird, zugreifen.
+(3) Die Identifikation des Gesundheitsdiensteanbieters als natürliche Person oder der von ihm beschäftigten natürlichen Personen hat gemäß § 24m zu erfolgen.
+
+## § 24u
+<!-- {"label":"§ 24u","id":"NOR40272302","since":"2026-02-15","amended_by":"BGBl. I Nr. 71/2025"} -->
+
+**Grundsätze der Datenverarbeitung**
+§ 24u. (1) Die Verarbeitung (Art. 4 Z 2 DSGVO) von über MyHealth@EU verfügbar gemachten Daten gemäß § 24t ist nur zulässig, wenn die Grundsätze gemäß § 24k eingehalten werden.
+(2) Gemeinsame Verantwortliche der EU-Patientenkurzakte im Sinne des Art. 4 Z 7 in Verbindung mit Art. 26 DSGVO sind:
+- 1. im Falle Österreichs als Behandlungsmitgliedstaat
+  - a) der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin als Nationale Kontaktstelle sowie
+  - b) der Gesundheitsdiensteanbieter,
+wobei die Festlegung der datenschutzrechtlichen Pflichten im Sinne des Art. 26 DSGVO durch Verordnung des für das Gesundheitswesen zuständigen Bundesministers oder der zuständigen Bundesministerin zu erfolgen hat.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR40272285","since":"2026-02-15","amended_by":"BGBl. I Nr. 71/2025"} -->
+
+**7. Abschnitt**
 **Schlussbestimmungen**
 **Verwaltungsstrafbestimmungen**
 § 25. (1) Sofern die Tat nicht nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung, wer
@@ -892,7 +1049,7 @@ zu dokumentieren. Die Angaben zur Erreichbarkeit sind laufend aktuell zu halten.
   - b) gelten nur sofern Art. 3 Abs. 1 DSGVO eingehalten wird.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40264282","since":"2024-09-30","amended_by":"BGBl. I Nr. 105/2024"} -->
+<!-- {"label":"§ 28","id":"NOR40272287","since":"2026-02-15","amended_by":"BGBl. I Nr. 71/2025"} -->
 
 **Verordnungsermächtigungen für den 2. und 3. Abschnitt**
 § 28. (1) Der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin hat auf Grundlage des 2. Abschnitts mit Verordnung Folgendes festzulegen:
@@ -904,7 +1061,7 @@ zu dokumentieren. Die Angaben zur Erreichbarkeit sind laufend aktuell zu halten.
 - 3. der Bezeichnung jener Rechtsgrundlage, aus der sich die Berechtigung zur Berufsausübung ergibt, sowie
 - 4. der Stelle, die darüber entscheidet,
 zu übermitteln.
-(3) Der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin kann auf Grundlage des 3. Abschnitts weitere Anwendungen vorzusehen, die die Datenerfassung gemäß § 12b Abs. 1 ermöglichen.
+(3) Der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin kann auf Grundlage des 3. Abschnitts weitere Anwendungen vorzusehen, die die Datenverarbeitung gemäß § 12b Abs. 1 ermöglichen.
 
 ## § 28a
 <!-- {"label":"§ 28a","id":"NOR40272288","since":"2025-11-04","amended_by":"BGBl. I Nr. 71/2025"} -->
@@ -983,10 +1140,17 @@ vom Zugriff ausgeschlossen sind.
 (7) Bei der Erlassung einer Verordnung gemäß Abs. 2 Z 4 hat der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin nach Maßgabe des 2. Unterabschnitts des 5. Abschnitts die in § 28a Abs. 4 genannten Kriterien einzuhalten.
 
 ## § 28c
-<!-- {"label":"§ 28c","id":"NOR40264289","since":"2024-09-30","amended_by":"BGBl. I Nr. 105/2024"} -->
+<!-- {"label":"§ 28c","id":"NOR40272303","since":"2026-02-15","amended_by":"BGBl. I Nr. 71/2025"} -->
+
+**Verordnungsermächtigungen für den 6. Abschnitt**
+§ 28c. (1) Der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin hat auf Grundlage des 6. Abschnittes mit Verordnung die datenschutzrechtlichen Pflichten im Sinne des Art. 26 DSGVO für die gemeinsamen Verantwortlichen des EU-Rezepts (§ 24r Abs. 2) festzulegen.
+(2) Der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin hat auf Grundlage des 6. Abschnittes mit Verordnung die datenschutzrechtlichen Pflichten im Sinne des Art. 26 DSGVO für die gemeinsamen Verantwortlichen der EU-Patientenkurzakte (§ 24u Abs. 2) festzulegen.
+
+## § 28d
+<!-- {"label":"§ 28d","id":"NOR40272289","since":"2026-02-15","amended_by":"BGBl. I Nr. 71/2025"} -->
 
 **Anhörung und Weisungsrechte**
-§ 28c. (1) Vor Erlassung einer Verordnung gemäß § 28a und § 28b Abs. 1 hat jedenfalls eine Anhörung der Rechtsträger von Krankenanstalten, die über Landesgesundheitsfonds abgerechnet werden, der Allgemeinen Unfallversicherungsanstalt, soweit sie gemäß § 24 Abs. 3 Z 1 ASVG Krankenanstalten betreibt, der Österreichischen Ärztekammer, der Österreichischen Apothekerkammer, der Österreichischen Zahnärztekammer, der Wirtschaftskammer Österreich, des Dachverbandes, der Arbeitsgemeinschaft der Patientenanwälte sowie der Länder zu erfolgen.
+§ 28d. (1) Vor Erlassung einer Verordnung gemäß § 28a und § 28b Abs. 1 hat jedenfalls eine Anhörung der Rechtsträger von Krankenanstalten, die über Landesgesundheitsfonds abgerechnet werden, der Allgemeinen Unfallversicherungsanstalt, soweit sie gemäß § 24 Abs. 3 Z 1 ASVG Krankenanstalten betreibt, der Österreichischen Ärztekammer, der Österreichischen Apothekerkammer, der Österreichischen Zahnärztekammer, der Wirtschaftskammer Österreich, des Dachverbandes, der Arbeitsgemeinschaft der Patientenanwälte sowie der Länder zu erfolgen.
 (2) Der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin hat nach Anhörung der jeweils zuständigen gesetzlichen Interessenvertretungen, unter Berücksichtigung des § 27 Abs. 13, mit Verordnung für bestimmte Gesundheitsdiensteanbieter jeweils den Zeitpunkt festzulegen, ab dem die Übermittlung von Gesundheitsdaten und genetischen Daten unter den erleichterten Bedingungen des § 27 Abs. 10 jedenfalls nicht mehr zulässig ist.
 (3) Mit der Koordinierung und Konzeption der eHealth-Anwendung „Elektronische Patientenverfügung („ePatientenverfügung“)“ ist die ELGA GmbH betraut.
 (4) Bei der Vollziehung der §§ 18 und 20a ist der Dachverband an die Weisungen des für das Gesundheitswesen zuständigen Bundesministers oder der zuständigen Bundesministerin gebunden.
