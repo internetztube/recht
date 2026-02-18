@@ -23,7 +23,7 @@ Ziel und Geltungsbereich
 (2) Diese Verordnung gilt für landwirtschaftliche Ausgangsstoffe, die zur Herstellung von nachhaltigen Biokraftstoffen, nachhaltigen flüssigen Biobrennstoffen und nachhaltigen Biomasse-Brennstoffen gemäß der Richtlinie (EU) 2018/2001 verwendet oder in Verkehr gebracht werden. Landwirtschaftliche Ausgangsstoffe im Sinne dieser Verordnung umfassen insbesondere pflanzliche Erzeugnisse aus der landwirtschaftlichen Urproduktion, einschließlich deren Ernterückstände und Reststoffe; darunter fallen auch Pflanzenöle, die für die Weiterverarbeitung zu Biokraftstoffen und flüssigen Biobrennstoffen bestimmt sind, ausgenommen solche, die der Kraftstoffverordnung 2012 unterliegen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40251978","since":"2023-04-04","amended_by":"BGBl. II Nr. 88/2023"} -->
+<!-- {"label":"§ 2","id":"NOR40276178","since":"2026-02-18","amended_by":"BGBl. II Nr. 24/2026"} -->
 
 Begriffsbestimmungen
 § 2. Für diese Verordnung gelten folgende Begriffsbestimmungen:
@@ -42,17 +42,17 @@ Begriffsbestimmungen
 - 13. „typischer Wert“ ist der Schätzwert der Treibhausgasemissionen und der entsprechenden Treibhausgaseinsparungen durch die Gewinnung oder den Anbau landwirtschaftlicher Ausgangsstoffe für Biokraftstoffe, flüssige Biobrennstoffe oder Biomasse-Brennstoffe, der für den Verbrauch in der Union repräsentativ ist;
 - 14. „Standardwert“ ist der von einem typischen Wert durch Anwendung vorab festgelegter Faktoren abgeleitete Wert, der unter den in der Richtlinie (EU) 2018/2001 festgelegten Bedingungen anstelle eines tatsächlichen Werts verwendet werden kann;
 - 15. „anerkannte Zertifizierungssysteme“ sind von der Europäischen Kommission gemäß Artikel 30 Abs. 4 oder 6 der Richtlinie (EU) 2018/2001 anerkannte freiwillige oder nationale Systeme, die die Erfüllung der Anforderungen nach dieser Verordnung von nachhaltigen landwirtschaftlichen Ausgangsstoffen für die Herstellung von nachhaltigen Biokraftstoffen, nachhaltigen flüssigen Biobrennstoffen und nachhaltigen Biomasse-Brennstoffen organisatorisch sicherstellen und insbesondere Standards zur näheren Bestimmung der Anforderungen nach dieser Verordnung, zum Nachweis ihrer Erfüllung sowie zur Kontrolle dieses Nachweises enthalten;
-- 16. „Zertifizierungsstellen“ sind unabhängige natürliche oder juristische Personen, die im Rahmen einer Vereinbarung mit einem anerkannten freiwilligen Zertifizierungssystem Zertifikate für Unternehmen ausstellen, wenn diese die Anforderungen nach dieser Verordnung erfüllen und die die Erfüllung der Anforderungen nach dieser Verordnung durch Betriebe und Unternehmen kontrollieren;
+- 16. „Zertifizierungsstellen“ gemäß Art. 2 Z 14 der Durchführungsverordnung (EU) 2022/996 über Vorschriften für die Überprüfung in Bezug auf die Nachhaltigkeitskriterien und die Kriterien für Treibhausgaseinsparungen sowie die Kriterien für ein geringes Risiko indirekter Landnutzungsänderungen, ABl. Nr. L 168 vom 27.6.2022 S. 1, in der Fassung der Berichtigung ABl. L Nr. 90285 vom 27.03.2025 S. 1, sind unabhängige akkreditierte oder anerkannte Konformitätsbewertungsstellen, die mit einem freiwilligen oder nationalen System, das gemäß Artikel 30 Absätze 4 bis 6 der Richtlinie (EU) 2018/2001 von der Europäischen Kommission anerkannt wurden, eine Vereinbarung über die Erbringung von Zertifizierungsdiensten für Rohstoffe oder Brennstoffe schließen, indem sie Audits bei Wirtschaftsteilnehmern durchführen und Zertifikate im Namen der freiwilligen oder nationalen Systeme unter Verwendung des Zertifizierungssystems des freiwilligen oder nationalen Systems ausstellen;
 - 17. „Systembetreiber“ ist die Agrarmarkt Austria (AMA) oder eine andere Stelle, die ein von der Kommission gemäß Art. 30 der Richtlinie (EU) 2018/2001 anerkanntes Zertifizierungssystem betreibt;
 - 18. „Unternehmen“ im Sinne dieser Verordnung sind Unternehmen, die nachhaltige landwirtschaftliche Ausgangsstoffe zum Zwecke der Herstellung von Biokraftstoffen, flüssigen Biobrennstoffen und Biomasse-Brennstoffen in Verkehr bringen oder verarbeiten;
 - 19. „Betriebsinhaber“ ist der Landwirt gemäß Art. 3 Z 1 der Verordnung (EU) 2021/2115 mit Vorschriften für die Unterstützung der von den Mitgliedstaaten im Rahmen der Gemeinsamen Agrarpolitik zu erstellenden und durch den Europäischen Garantiefonds für die Landwirtschaft (EGFL) und den Europäischen Landwirtschaftsfonds für die Entwicklung des ländlichen Raums (ELER) zu finanzierenden Strategiepläne (GAP-Strategiepläne) und zur Aufhebung der Verordnung (EU) Nr. 1305/2013 sowie der Verordnung (EU) Nr. 1307/2013, ABl. Nr. L 435 vom 6.12.2021 S. 1.
 - 20. „Zertifikate“ sind Konformitätsbescheinigungen darüber, dass Unternehmen einschließlich aller von ihnen mit der Lagerung, dem Transport oder dem Vertrieb landwirtschaftlicher Ausgangsstoffe unmittelbar oder mittelbar befassten Unternehmen die Anforderungen nach dieser Verordnung erfüllen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40251979","since":"2023-04-04","amended_by":"BGBl. II Nr. 88/2023"} -->
+<!-- {"label":"§ 3","id":"NOR40276179","since":"2026-02-18","amended_by":"BGBl. II Nr. 24/2026"} -->
 
 **Anerkanntes nationales Zertifizierungssystem**
-§ 3. Die AMA ist Systembetreiberin des anerkannten nationalen Zertifizierungssystems Austrian Agricultural Certification Scheme (AACS) gemäß Art. 30 Abs. 6 der Richtlinie (EU) 2018/2001 sowie Art. 7 Abs. 6 der Richtlinie 98/70/EG über die Qualität von Otto- und Dieselkraftstoffen und zur Änderung der Richtlinie 93/12/EWG, ABl. Nr. L 350 vom 28.12.1998 S. 58 in Verbindung mit Durchführungsbeschluss (EU) 2022/1656 der Kommission, ABl. Nr. L 249 vom 27.09.2022 S.50. Dieses Zertifizierungssystem hat jedenfalls folgende Bereiche zu umfassen:
+§ 3. Die AMA ist Systembetreiberin des anerkannten nationalen Zertifizierungssystems Austrian Agricultural Certification Scheme (AACS) gemäß Art. 30 Abs. 6 der Richtlinie (EU) 2018/2001 in Verbindung mit Durchführungsbeschluss (EU) 2022/1656 der Kommission, ABl. Nr. L 249 vom 27.09.2022 S.50 und kann Zertifizierungsstelle gemäß Durchführungsverordnung (EU) 2022/996 sein. Dieses Zertifizierungssystem hat jedenfalls folgende Bereiche zu umfassen:
 - 1. die Registrierung der landwirtschaftlichen Betriebe und Unternehmen einschließlich der Führung eines Verzeichnisses und Veröffentlichung der registrierten Unternehmen sowie gegebenenfalls die Aberkennung der Registrierung,
 - 2. die Festlegung von Toleranzen gemäß § 5 Abs. 5 und die gemäß § 5 Abs. 4 zu führenden Aufzeichnungen,
 - 3. die Prüfung der Nachweise gemäß § 5 Abs. 2,
@@ -60,13 +60,13 @@ Begriffsbestimmungen
 - 5. Aufzeichnung von Informationen im Sinne von Art. 30 Abs. 3 der Richtlinie (EU) 2018/2001, die die Einhaltung der in § 4 festgelegten Nachhaltigkeitsanforderungen für landwirtschaftliche Ausgangsstoffe nachweisen. Diese Daten sind in aggregierter Form für die in Art. 30 Abs. 3 der Richtlinie (EU) 2018/2001 festgelegten Zwecke zur Verfügung zu stellen.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40251990","since":"2023-04-04","amended_by":"BGBl. II Nr. 88/2023"} -->
+<!-- {"label":"§ 3a","id":"NOR40276180","since":"2026-02-18","amended_by":"BGBl. II Nr. 24/2026"} -->
 
 **Registrierung von Zertifizierungsstellen**
-§ 3a. (1) Zertifizierungsstellen, die Zertifikate für Unternehmen mit Sitz im Inland ausstellen und Unternehmen und Betriebe mit Sitz im Inland kontrollieren, haben sich unabhängig davon, ob sie ihren Sitz im Inland, einem anderen Mitgliedstaat der Europäischen Union oder einem Drittstaat haben, bei der zuständigen Behörde zu registrieren. Sie werden auf Antrag registriert, wenn sie
+§ 3a. (1) Zertifizierungsstellen, die Zertifikate für Unternehmen mit Sitz im Inland in einem anerkannten freiwilligen Zertifizierungssystem ausstellen und Unternehmen und Betriebe mit Sitz im Inland kontrollieren, haben sich unabhängig davon, ob sie ihren Sitz im Inland, einem anderen Mitgliedstaat der Europäischen Union oder einem Drittstaat haben, bei der zuständigen Behörde zu registrieren. Sie werden auf Antrag registriert, wenn sie
 - 1. eine aufrechte Vereinbarung mit einem anerkannten Zertifizierungssystem über die Zertifizierung von landwirtschaftlichen Ausgangsstoffen im Sinne dieser Verordnung nachweisen,
-- 2. die Anforderungen der Normen ÖVE/ÖNORM EN ISO/IEC 17021-1:2015, 17021-2:2019 und 17021-3:2019 oder der ÖVE/ÖNORM EN ISO/IEC 17065: 2013 erfüllen und ihre Kontrollen den Anforderungen der ÖVE/ÖNORM EN ISO 19011: 2018 genügen und
-- 3. sich verpflichten, im Sinne des § 11a Kontrollen und Maßnahmen der zuständigen Behörde zu dulden und dieser die dort festgelegten Betretungsrechte zu gewähren.
+- 2. die Anforderungen der Normen ÖVE/ÖNORM EN ISO/IEC 17021-1:2015, 17021-2:2019 und 17021-3:2019 oder der ÖVE/ÖNORM EN ISO/IEC 17065: 2013 erfüllen sowie den Vorgaben der Durchführungsverordnung (EU) 2022/996 entsprechen und ihre Kontrollen den Anforderungen der ÖVE/ÖNORM EN ISO 19011: 2018 genügen und
+- 3. sich verpflichten, im Sinne des § 11a Kontrollen und Maßnahmen der zuständigen Behörde zu dulden und dieser die dort festgelegten Betretungsrechte zu gewähren sowie Meldungen und Informationen im Sinne des § 3b fristgerecht an die zuständige Behörde zu übermitteln.
 (2) Der Antrag auf Registrierung hat folgende Angaben zu enthalten:
 - 1. Name und zustellfähige Anschrift der Zertifizierungsstelle,
 - 2. Namen und Anschriften der verantwortlichen Personen und
@@ -75,12 +75,12 @@ Begriffsbestimmungen
 (4) Die zuständige Behörde hat die Registrierung zu widerrufen, wenn eine oder mehrere Voraussetzungen gemäß Abs. 1 nicht mehr gegeben sind.
 
 ## § 3b
-<!-- {"label":"§ 3b","id":"NOR40251992","since":"2023-12-30","amended_by":"BGBl. II Nr. 88/2023"} -->
+<!-- {"label":"§ 3b","id":"NOR40276181","since":"2026-02-18","amended_by":"BGBl. II Nr. 24/2026"} -->
 
 **Aufgaben von Zertifizierungsstellen**
 § 3b. (1) Zertifizierungsstellen stellen Unternehmen in einem anerkannten freiwilligen Zertifizierungssystem bei Erfüllung der Nachhaltigkeitskriterien und Kriterien für die Treibhausgaseinsparungen Zertifikate aus.
-(2) Sie kontrollieren im Rahmen eines Erstaudits, ob die Unternehmen die Voraussetzungen für die Ausstellung des Zertifikates erfüllen und ihm Rahmen von laufenden Audits, ob die Unternehmen und Betriebe die Voraussetzungen weiterhin erfüllen.
-(3) Die näheren Details zu den Erstaudits, den laufenden Audits und ihrer Häufigkeit, zu den Anforderungen an die Auditoren, zur Vorgangsweise und den Folgen von festgestellten Nichtkonformitäten sowie zu den Gruppenaudits sind in der Durchführungsverordnung (EU) 2022/996 über Vorschriften für die Überprüfung in Bezug auf die Nachhaltigkeitskriterien und die Kriterien für Treibhausgaseinsparungen sowie die Kriterien für ein geringes Risiko indirekter Landnutzungsänderungen, ABl. Nr. L 168 vom 27.6.2022 S. 1, geregelt.
+(2) Sie kontrollieren im Rahmen eines Erstaudits, ob die Unternehmen die Voraussetzungen für die Ausstellung des Zertifikates erfüllen und im Rahmen von laufenden Audits, ob die Unternehmen und Betriebe die Voraussetzungen weiterhin erfüllen.
+(3) Die näheren Details zu den Erstaudits, den laufenden Audits und ihrer Häufigkeit, zu den Anforderungen an die Auditoren, zur Vorgangsweise und den Folgen von festgestellten Nichtkonformitäten sowie zu den Gruppenaudits sind in der Durchführungsverordnung (EU) 2022/996 geregelt.
 (4) Zertifizierungsstellen haben der zuständigen Behörde jede Vor-Ort-Kontrolle so rechtzeitig anzukündigen, dass eine Begleitung durch die Behörde möglich ist.
 (5) Zertifizierungsstellen haben ein nach Zertifizierungssystemen aufgeschlüsseltes Verzeichnis aller Unternehmen, denen sie Zertifikate ausgestellt, verweigert oder entzogen haben, zu führen und dieses laufend zu aktualisieren.
 (6) Zertifizierungsstellen haben der zuständigen Behörde folgende Informationen zeitnah elektronisch zu übermitteln:
@@ -94,11 +94,11 @@ Begriffsbestimmungen
 (8) Zertifizierungsstellen haben Kopien aller ausgestellten Zertifikate sowie die Kontrollberichte mindestens sieben Jahre aufzubewahren.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40251980","since":"2023-04-04","amended_by":"BGBl. II Nr. 88/2023"} -->
+<!-- {"label":"§ 4","id":"NOR40276182","since":"2026-02-18","amended_by":"BGBl. II Nr. 24/2026"} -->
 
 **Nachhaltigkeitsanforderungen für landwirtschaftliche Ausgangsstoffe**
 § 4. (1) Landwirtschaftliche Ausgangsstoffe, die zur Herstellung von Biokraftstoffen, flüssigen Biobrennstoffen und Biomasse-Brennstoffen verwendet oder in Verkehr gebracht werden und im Inland, in der Europäischen Union oder in Drittstaaten produziert und als nachhaltig ausgewiesen werden, dürfen nicht von Flächen mit hohem Wert hinsichtlich der biologischen Vielfalt stammen, das heißt von Flächen, die im oder nach Jänner 2008 folgenden Status hatten, unabhängig davon, ob die Flächen noch diesen Status haben:
-- 1. Primärwald und andere bewaldete Flächen, das heißt Wald und andere bewaldete Flächen mit einheimischen Arten, in denen es kein deutlich sichtbares Anzeichen für menschliche Aktivität gibt und die ökologischen Prozesse nicht wesentlich gestört sind;
+- 1. Primärwald und andere bewaldete Flächen, das heißt Wald und andere bewaldete Flächen mit einheimischen Arten, in denen es kein deutlich sichtbares Anzeichen für menschliche Aktivität gibt und die ökologischen Prozesse nicht wesentlich gestört sind sowie Altwald, das heißt Wald, der aus einheimischen Baumarten besteht, die sich durch natürliche Prozesse, Strukturen und Dynamiken entwickelt haben, die späteren Entwicklungsphasen von Primärwäldern derselben Art entsprechen. Auswirkungen früherer menschlicher Tätigkeit sind zu gering, um natürliche Prozesse zu stören;
 - 2. Wald mit großer biologischer Vielfalt oder andere bewaldete Flächen, die artenreich und nicht degradiert sind oder für die die zuständige Behörde eine große biologische Vielfalt festgestellt hat, es sei denn, es wird nachgewiesen, dass die Gewinnung des Rohstoffs den genannten Naturschutzzwecken nicht zuwiderlief;
 - 3. Flächen, die
   - a) durch rechtliche Bestimmungen oder von der zuständigen Behörde für Naturschutzzwecke unter Schutz gestellt sind, oder
@@ -108,6 +108,7 @@ es sei denn, es wird nachgewiesen, dass die Bewirtschaftung zur Gewinnung von la
   - a) Grünland bleiben würde und dessen natürliche Artenzusammensetzung sowie ökologische Merkmale und Prozesse intakt sind (natürliches Grünland) oder
   - b) kein Grünland bleiben würde und das artenreich und nicht degradiert ist (künstlich geschaffenes Grünland) und für das die zuständige Behörde eine große biologische Vielfalt festgestellt hat, es sei denn, es wird nachgewiesen, dass die standortangepasste Ernte der Biomasse zur Erhaltung des Grünlandstatus erforderlich ist.
 Hierbei gilt die Verordnung (EU) Nr. 1307/2014 zur Festlegung der Kriterien und geografischen Verbreitungsgebiete zur Bestimmung von Grünland mit großer biologischer Vielfalt für die Zwecke des Art. 7b Abs. 3 Buchstabe c der Richtlinie 98/70/EG über die Qualität von Otto- und Dieselkraftstoffen und des Art. 17 Abs. 3 Buchstabe c der Richtlinie 2009/28/EG zur Förderung der Nutzung von Energie aus erneuerbaren Quellen, ABl. Nr. L 351 vom 09.12.2014 S. 3. Als Grünland mit großer biologischer Vielfalt gilt zusätzlich zu Art. 2 Z 1 bis 3 der Verordnung (EU) 1307/2014 auch Grünland mit großer biologischer Vielfalt, das durch die Naturschutzbestimmungen der Länder unter Schutz gestellt ist. Ein allfälliger Nachweis gemäß Art. 3 der Verordnung (EU) 1307/2014 gilt als erbracht, wenn die Ernte entsprechend den behördlichen Bestimmungen durchgeführt wird.
+- 5. Heideland, das heißt Flächen, die einen Bewuchs von verschiedenen Zwergstrauchheiden aufweisen. Darunter werden im engeren Sinne Gesellschaften von kleinwüchsigen Gehölzformationen verstanden, welche Wuchshöhen von 5 cm bis zu 150 cm erreichen können. Zwergstrauchheiden sind in den Tal- und Beckenlagen sowie im Gebirge in unterschiedlichen Flächenausmaßen vorzufinden, welche als Standort nährstoffarme carbonathaltige sowie carbonatfreie Böden besiedeln.
 (2) Die landwirtschaftlichen Ausgangsstoffe dürfen nicht von folgenden Flächen mit hohem Kohlenstoffbestand stammen, es sei denn, diese Flächen haben zum Zeitpunkt der Gewinnung des Rohstoffs denselben Status wie im Jänner 2008:
 - 1. Feuchtgebiete, das heißt Flächen, die ständig oder für einen beträchtlichen Teil des Jahres von Wasser bedeckt oder durchtränkt sind;
 - 2. kontinuierlich bewaldete Gebiete, das heißt Flächen von mehr als 1 ha mit über 5 m hohen Bäumen und einem Überschirmungsgrad von mehr als 30 % oder mit Bäumen, die auf dem jeweiligen Standort diese Werte erreichen können, oder
@@ -119,21 +120,23 @@ Hierbei gilt die Verordnung (EU) Nr. 1307/2014 zur Festlegung der Kriterien und 
 - 3. die gemäß Art. 30 Abs. 4, 5 und 7 der Richtlinie (EU) 2018/2001 gefassten Beschlüsse der Kommission und
 - 4. für in der Europäischen Union angebaute landwirtschaftliche Ausgangsstoffe zusätzlich die gemäß Art. 30 Abs. 6 der Richtlinie (EU) 2018/2001 gefassten Beschlüsse der Kommission.
 (5) Für landwirtschaftliche Ausgangsstoffe nach Abs. 1 bis 4, die im Inland unter Hinweis auf ihr Einsparungspotenzial bei Treibhausgasemissionen in Verkehr gesetzt werden, ist die angegebene Einsparung bei den Treibhausgasemissionen gemäß Art. 31 der Richtlinie (EU) 2018/2001 zu ermitteln. Werden dabei Standardwerte angegeben, sind die im Anhang V und VI der Richtlinie (EU) 2018/2001 festgelegten oder im Verlautbarungsblatt der AMA veröffentlichten Werte heranzuziehen. Werden die tatsächlichen Werte angegeben, ist nach Art. 31 sowie der Methodologie von Anhang V und VI der Richtlinie (EU) 2018/2001 vorzugehen und Art. 11 und 14 der Durchführungsverordnung (EU) 2022/996 zu berücksichtigen.
-(6) Biokraftstoffe, flüssige Biobrennstoffe und Biomasse-Brennstoffe, die aus Reststoffen hergestellt werden, die von landwirtschaftlichen Flächen stammen, sowie Biomasse-Brennstoffe, die aus landwirtschaftlichen Ausgangsstoffen hergestellt werden, werden für die Zwecke von Art. 29 Abs. 1 lit. a, b und c der Richtlinie (EU) 2018/2001 nur berücksichtigt, wenn die Bewirtschafter dieser landwirtschaftlichen Flächen die flächenrelevanten Anforderungen und Standards im Rahmen der Konditionalität in Bezug auf den guten landwirtschaftlichen und ökologischen Zustand der Flächen gemäß Art. 12 und 13 in Verbindung mit Anhang III der Verordnung (EU) 2021/2115 und Anlage 2 der GAP-Strategieplan-Anwendungsverordnung – GSP-AV, BGBl. II Nr. 403/2022, oder gleichwertiger Anforderungen einhalten.
+(6) Biokraftstoffe, flüssige Biobrennstoffe und Biomasse-Brennstoffe, die aus Reststoffen hergestellt werden, die von landwirtschaftlichen Flächen stammen, sowie Biomasse-Brennstoffe, die aus landwirtschaftlichen Ausgangsstoffen hergestellt werden, werden
+- 1. für die Zwecke von Art. 29 Abs. 1 lit. a, b und c der Richtlinie (EU) 2018/2001 nur berücksichtigt, wenn die Bewirtschafter dieser landwirtschaftlichen Flächen die flächenrelevanten Anforderungen und Standards im Rahmen der Konditionalität in Bezug auf den guten landwirtschaftlichen und ökologischen Zustand der Flächen gemäß Art. 12 und 13 in Verbindung mit Anhang III der Verordnung (EU) 2021/2115 und Anlage 2 der GAP-Strategieplan-Anwendungsverordnung – GSP-AV, BGBl. II Nr. 403/2022, oder gleichwertiger Anforderungen einhalten und
+- 2. für die Zwecke von Art. 29 Abs. 2 der Richtlinie (EU) 2018/2001 nur berücksichtigt, wenn die Systembetreiber entweder selbst Überwachungs- oder Bewirtschaftungspläne festgelegt haben oder die Festlegung derartiger Pläne an die bei ihnen registrierten Unternehmen delegiert haben, um einer Beeinträchtigung der Bodenqualität und des Kohlenstoffbestands des Bodens zu begegnen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40251981","since":"2023-04-04","amended_by":"BGBl. II Nr. 88/2023"} -->
+<!-- {"label":"§ 5","id":"NOR40276183","since":"2026-02-18","amended_by":"BGBl. II Nr. 24/2026"} -->
 
 **Anforderungen an Unternehmen**
 § 5. (1) Die Unternehmen haben Aufzeichnungen zu führen, die die Einhaltung der Nachhaltigkeitsanforderungen der landwirtschaftlichen Ausgangsstoffe gemäß § 4 nachweisen. Diese Aufzeichnungen sind für die Dauer von sieben Jahren aufzubewahren und auf Verlangen jederzeit dem Systembetreiber vorzulegen.
 (2) Der Nachweis ist erbracht, wenn die landwirtschaftlichen Ausgangsstoffe
 - 1. aus landwirtschaftlichen Betrieben im Inland stammen, die unter Einhaltung der Nachhaltigkeitsanforderungen der landwirtschaftlichen Ausgangsstoffe gemäß § 4 gemäß § 6 Abs. 3 registriert sind,
 - 2. aus anderen Mitgliedstaaten von gemäß Art. 30 Abs. 4 und 6 der Richtlinie (EU) 2018/2001 anerkannten Systemen stammen, oder
-- 3. aus Drittländern stammen, von denen die Einhaltung der Nachhaltigkeitskriterien gemäß der Richtlinie (EU) 2018/2001entweder durch freiwillige nationale oder internationale Systeme oder durch von der Kommission anerkannte Flächen zum Schutz von seltenen, bedrohten oder gefährdeten Ökosystemen oder Arten, die in internationalen Übereinkünften anerkannt werden oder in Verzeichnissen zwischenstaatlicher Organisationen oder der Internationalen Union für die Erhaltung der Natur aufgeführt sind, die gemäß Art. 30 Abs. 4 der Richtlinie (EU) 2018/2001 anerkannt sind und mittels Beschluss der Kommission für die Zwecke von Art. 29 der Richtlinie (EU) 2018/2001 gemäß Art. 30 Abs. 5 und 7 der Richtlinie (EU) 2018/2001gefasst werden.
+- 3. aus Drittländern stammen, von denen die Einhaltung der Nachhaltigkeitskriterien gemäß der Richtlinie (EU) 2018/2001 entweder durch freiwillige nationale oder internationale Systeme oder durch von der Kommission anerkannte Flächen zum Schutz von seltenen, bedrohten oder gefährdeten Ökosystemen oder Arten, die in internationalen Übereinkünften anerkannt werden oder in Verzeichnissen zwischenstaatlicher Organisationen oder der Internationalen Union für die Erhaltung der Natur aufgeführt sind, die gemäß Art. 30 Abs. 4 der Richtlinie (EU) 2018/2001 anerkannt sind und mittels Beschluss der Kommission für die Zwecke von Art. 29 der Richtlinie (EU) 2018/2001 gemäß Art. 30 Abs. 5 und 7 der Richtlinie (EU) 2018/2001 gefasst werden.
 (3) Bestehen Zweifel in Bezug auf die Herkunft der landwirtschaftlichen Ausgangsstoffe, ist gegebenenfalls das Verfahren gemäß Art. 30 Abs. 10 der Richtlinie (EU) 2018/2001 anzuwenden.
 (4) Die Unternehmen müssen entsprechend ihrer Tätigkeit so ausgestattet und organisiert sein, dass eine einwandfreie Rückverfolgbarkeit der Warenein- und -ausgänge, insbesondere die Verwendung des Massenbilanzsystems, möglich ist. Die Bestandsbuchhaltung hat für nachhaltig produzierte landwirtschaftliche Ausgangsstoffe getrennte Warenkonten zu enthalten.
 (5) Für Gewichtsdifferenzen zwischen Buchbestand und tatsächlich vorgefundenem Bestand an nachhaltigen Ausgangsstoffen, die insbesondere durch Feuchtigkeits- und Temperaturschwankungen und Verunreinigungen verursacht werden, können vom Systembetreiber Toleranzen zur Bereinigung plausibler Unterschiede zwischen Iststand und Buchbestand festgelegt werden.
-(6) Die Unternehmen haben Aufzeichnungen zu führen, die erforderlich sind, um die Einsparung der anteiligen Treibhausgasemissionen gemäß Art. 31 der Richtlinie (EU) 2018/2001 und zu ermitteln.
+(6) Die Unternehmen haben Aufzeichnungen zu führen, die erforderlich sind, um die Einsparung der anteiligen Treibhausgasemissionen gemäß Art. 31 der Richtlinie (EU) 2018/2001 zu ermitteln.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40251982","since":"2023-04-04","amended_by":"BGBl. II Nr. 88/2023"} -->
@@ -157,39 +160,42 @@ Hierbei gilt die Verordnung (EU) Nr. 1307/2014 zur Festlegung der Kriterien und 
 (3) Das Massenbilanzsystem hat weiters Informationen über jene Mengen landwirtschaftlicher Ausgangsstoffe zu enthalten, für die keine Nachhaltigkeitseigenschaften oder Eigenschaften in Bezug auf Treibhausgaseinsparungen ermittelt wurden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40251984","since":"2023-04-04","amended_by":"BGBl. II Nr. 88/2023"} -->
+<!-- {"label":"§ 8","id":"NOR40276184","since":"2026-02-18","amended_by":"BGBl. II Nr. 24/2026"} -->
 
-**Einbeziehung von Kontrollstellen**
-§ 8. (1) Der Systembetreiber kann für die Überprüfung der Einhaltung der Nachhaltigkeitskriterien gemäß Art. 29 der Richtlinie (EU) 2018/2001 andere Stellen (Kontrollstellen) einbinden.
-(2) Für die Einbeziehung von Kontrollstellen gemäß Abs. 1 hat der Systembetreiber zu prüfen, ob die Anforderungen gemäß den Art. 29 und 32 der Verordnung (EU) 2017/625 über amtliche Kontrollen und andere amtliche Tätigkeiten zur Gewährleistung der Anwendung des Lebens- und Futtermittelrechts und der Vorschriften über Tiergesundheit und Tierschutz, Pflanzengesundheit und Pflanzenschutzmittel, zur Änderung der Verordnungen (EG) Nr. 999/2001, (EG) Nr. 396/2005, (EG) Nr. 1069/2009, (EG) Nr. 1107/2009, (EU) Nr. 1151/2012, (EU) Nr. 652/2014, (EU) 2016/429 und (EU) 2016/2031, der Verordnungen (EG) Nr. 1/2005 und (EG) Nr. 1099/2009 sowie der Richtlinien 98/58/EG, 1999/74/EG, 2007/43/EG, 2008/119/EG und 2008/120/EG und zur Aufhebung der Verordnungen (EG) Nr. 854/2004 und (EG) Nr. 882/2004, der Richtlinien 89/608/EWG, 89/662/EWG, 90/425/EWG, 91/496/EEG, 96/23/EG, 96/93/EG und 97/78/EG und des Beschlusses 92/438/EWG, ABl. Nr. L 95 vom 07.04.2017 S. 1, im Hinblick auf die Einhaltung der Nachhaltigkeitskriterien vorliegen.
+**Einbeziehung von Zertifizierungsstellen**
+§ 8. (1) Der Systembetreiber hat für die Überprüfung der Einhaltung der Nachhaltigkeitskriterien gemäß Art. 29 der Richtlinie (EU) 2018/2001 Zertifizierungsstellen einzubinden.
+(2) Für die Einbeziehung von Zertifizierungsstellen gemäß Abs. 1 hat der Systembetreiber zu prüfen, ob die Anforderungen gemäß den Art. 11 Abs. 1 der Durchführungsverordnung (EU) 2022/996 erfüllt sind.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40251985","since":"2023-04-04","amended_by":"BGBl. II Nr. 88/2023"} -->
+<!-- {"label":"§ 9","id":"NOR40276185","since":"2026-02-18","amended_by":"BGBl. II Nr. 24/2026"} -->
 
 **Melde- und Auskunftspflichten**
 § 9. (1) Die Unternehmen haben zu den vom jeweiligen Systembetreiber festgelegten Fristen und Kriterien zu melden. Die im Rahmen des AACS gemeldeten Unternehmen haben der AMA als Systembetreiberin ihre Massenbilanzen mit nachhaltiger Ware quartalsweise bis zum Ende des dem jeweiligen Quartal folgenden Monats zu melden. Systembetreiber können für Unternehmen, die jährlich nur geringfügige Mengen als nachhaltig ausweisen, erleichterte Meldeverpflichtungen vorsehen (Kleinmengenregelung).
 (2) Die Unternehmen und die Betriebsinhaber haben den Organen und Beauftragten des Systembetreibers sowie der für die Kontrolle zuständigen Behörde die notwendigen Auskünfte, insbesondere zu Herkunft und Abnehmer der Waren, zu erteilen, Einsichtnahme in die Aufzeichnungen zu gewähren, auf Verlangen unentgeltlich Ausdrucke, Kopien oder Datensätze zur Verfügung zu stellen sowie Zutritt zu den Betriebsstätten zu gestatten.
-(3) Unternehmen, die nachhaltige landwirtschaftliche Ausgangsstoffe für flüssige und gasförmige Treibstoffe für den Verkehrssektor in Verkehr bringen, haben Angaben über die getätigten Transaktionen und die Nachhaltigkeitseigenschaften in der von der Kommission eingerichteten Unionsdatenbank beziehungsweise in der damit verbundenen nationalen Datenbank zu machen.
+(3) Unternehmen, die nachhaltige landwirtschaftliche Ausgangsstoffe für Biokraftstoffe, flüssige Biobrennstoffe und Biomasse-Brennstoffe in Verkehr bringen, haben fristgerecht alle Angaben über die getätigten Transaktionen und die Nachhaltigkeitseigenschaften in der von der Kommission eingerichteten Unionsdatenbank beziehungsweise in der damit verbundenen nationalen Datenbank zu machen.
+(4) Die Massenbilanzen von im Rahmen des AACS gemeldeten Unternehmen sind über die Website „www.eama.at“ bei der AMA durch automationsunterstützte und strukturierte Datenübertragung und unter Verwendung der vorgesehenen Online-Applikation einzureichen. Abweichend können Massenbilanzen auf elektronischem Weg unter Verwendung der verfügbar gemachten Formulare durch Hochladen eines eigenhändig unterschriebenen Formulars in Papierform, mittels E-Mail oder Telefax eingereicht werden, wenn dies auf der Homepage der AMA sowie auf den verfügbar gemachten Formularen ausdrücklich ermöglicht wird.
+(5) Zur Vermeidung von Missbräuchen ist durch geeignete technische und organisatorische Maßnahmen zu gewährleisten, dass die Massenbilanzen von im Rahmen des AACS gemeldeten Unternehmen nur durch von den Unternehmen befugte Personen eingebracht werden können. Die AMA als Systembetreiberin hat zu protokollieren, wann die Daten der Massenbilanzen bei ihr eingelangt sind und hat dies auf Anfrage der einreichenden Person bekannt zu geben.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40251986","since":"2023-04-04","amended_by":"BGBl. II Nr. 88/2023"} -->
+<!-- {"label":"§ 10","id":"NOR40276186","since":"2026-02-18","amended_by":"BGBl. II Nr. 24/2026"} -->
 
 **Kontrolltätigkeit**
 § 10. (1) Die AMA hat im Rahmen der Kontrolltätigkeit als Systembetreiberin zu prüfen, ob die Anforderungen nach den §§ 4 und 5 erfüllt werden. Die zu kontrollierenden Unternehmen werden anhand einer Risikoauswahl bestimmt. Dabei sind alle Unternehmen, die nicht der Kleinmengenregelung nach § 9 Abs. 1 unterliegen, mindestens einmal jährlich vor Ort zu überprüfen.
 (2) Die Kontrolltätigkeit ist in angemessener Weise während der Betriebszeiten durchzuführen.
-(3) Die AMA als Systembetreiberin hat jährlich mindestens 3 % der Betriebsinhaber auf die Einhaltung der in § 4 Abs. 1 genannten Nachhaltigkeitsanforderungen zu überprüfen. Bei der Auswahl der landwirtschaftlichen Betriebe kann auf die gemäß § 39 der GSP-AV vorzunehmende Kontrollauswahl zurückgegriffen werden. Wird bei Kontrollen ein erheblicher Verstoß festgestellt, ist die Kontrollquote entsprechend auszuweiten.
+(3) Die AMA als Systembetreiberin hat jährlich mindestens 3 % der Betriebsinhaber auf die Einhaltung der in § 4 Abs. 1 genannten Nachhaltigkeitsanforderungen zu überprüfen. Bei der Auswahl der landwirtschaftlichen Betriebe kann auf die gemäß § 39 der GSP-AV vorzunehmende Kontrollauswahl zurückgegriffen werden.
 (4) Wird im Zuge der Verwaltungs- oder Vor-Ort-Kontrolle ein erheblicher Verstoß festgestellt, ist die Kontrollquote entsprechend auszuweiten.
+(5) Die AMA als Systembetreiberin hat im Zuge der Verwaltungs- oder Vor-Ort-Kontrollen zu prüfen, ob getätigte Transaktionen vollständig, korrekt und fristgerecht in die Unionsdatenbank eingegeben wurden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40251987","since":"2023-04-04","amended_by":"BGBl. II Nr. 88/2023"} -->
+<!-- {"label":"§ 11","id":"NOR40276187","since":"2026-02-18","amended_by":"BGBl. II Nr. 24/2026"} -->
 
 **Maßnahmen**
 § 11. (1) Werden im Rahmen der Vollziehung dieser Verordnung bei der Kontrolle Mängel festgestellt, so hat die AMA als Systembetreiberin unter einer gleichzeitig zu setzenden angemessenen Frist die Durchführung geeigneter betrieblicher Maßnahmen anzuordnen.
 (2) Die nach Abs. 1 angeordneten Maßnahmen müssen verhältnismäßig und angemessen sein und dürfen die Wirtschaftsbeteiligten nicht stärker beeinträchtigen, als dies zur Erreichung der in der Richtlinie (EU) 2018/2001 vorgesehenen Ziele unter Berücksichtigung der technischen und wirtschaftlichen Durchführbarkeit sowie anderer berücksichtigenswerter Faktoren, insbesondere der Vertriebsstufe, sowie der in Artikel 30 Abs. 3 der Richtlinie (EU) 2018/2001 genannten Wirtschaftsteilnehmer notwendig ist.
-(3) Wird gegen gemäß Abs. 1 angeordnete Maßnahmen verstoßen oder sind die festgestellten Mängel so gravierend, dass die Kontrolle nicht mehr sichergestellt werden kann, hat die AMA als Systembetreiberin die Registrierung abzuerkennen.
+(3) Wird gegen gemäß Abs. 1 angeordnete Maßnahmen verstoßen oder sind die festgestellten Mängel so gravierend, dass die Kontrolle nicht mehr sichergestellt werden kann, hat die AMA als Systembetreiberin die Registrierung abzuerkennen. Dies gilt auch bei Nichteinhaltung der Bestimmungen zur Eingabe von Transaktionen in die Unionsdatenbank gemäß § 9 Abs. 3 durch die Unternehmen.
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR40251993","since":"2023-12-30","amended_by":"BGBl. II Nr. 88/2023"} -->
+<!-- {"label":"§ 11a","id":"NOR40276188","since":"2026-02-18","amended_by":"BGBl. II Nr. 24/2026"} -->
 
 **Überprüfung der Arbeitsweise der Zertifizierungsstellen durch die Behörde**
 § 11a. (1) Zuständige Behörde für die Registrierung und Überwachung der Zertifizierungsstellen gemäß § 3a und § 3b ist die AMA.
@@ -199,7 +205,7 @@ Hierbei gilt die Verordnung (EU) Nr. 1307/2014 zur Festlegung der Kriterien und 
 (5) Zu diesem Zweck ist die AMA berechtigt, während der Geschäfts- oder Betriebszeit
 - 1. Grundstücke, Geschäfts-, Betriebs- und Lagerräume sowie Transportmittel zu betreten,
 - 2. Einsicht in Unterlagen zu nehmen,
-- 3. Kopien von Unterlagen in Papierform oder elektronischer Form unentgeltlich anzufordern und
+- 3. Kopien von Unterlagen in Papierform oder elektronischer Form (inklusive Fotos) unentgeltlich anzufordern und
 - 4. Auskünfte zu verlangen,
 soweit dies zur Überwachung der Arbeitsweise nach Abs. 2 erforderlich ist.
 (6) Hat die AMA begründete Zweifel an der Eignung einer Zertifizierungsstelle, etwa aufgrund fehlender Unabhängigkeit oder mangelnder Fachkunde von Mitarbeitern der Zertifizierungsstelle, mangelhafter Kontrollen oder Aufzeichnungen, so hat sie das jeweilige anerkannte freiwillige Zertifizierungssystem, die Europäische Kommission und die anderen Mitgliedstaaten darüber zu informieren. Das Zertifizierungssystem unterrichtet die Europäische Kommission und die Mitgliedstaaten nach entsprechender Prüfung über deren Ergebnis und die getroffenen Maßnahmen.
@@ -207,18 +213,18 @@ soweit dies zur Überwachung der Arbeitsweise nach Abs. 2 erforderlich ist.
 (8) Die AMA hat für jedes Kalenderjahr bis zum 31. März des folgenden Kalenderjahres einen Bericht über alle Angaben gemäß Abs. 7 an den Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft zu übermitteln. Der Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft hat diese Angaben in aggregierter Form bis zum 30. April des genannten Kalenderjahres an die Europäische Kommission zu übermitteln.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40251994","since":"2023-12-30","amended_by":"BGBl. II Nr. 88/2023"} -->
+<!-- {"label":"§ 12","id":"NOR40276189","since":"2026-02-18","amended_by":"BGBl. II Nr. 24/2026"} -->
 
 **Kostenersatz**
-§ 12. (1) Im Rahmen der Vollziehung gemäß § 3 kann die AMA als Systembetreiberin für folgende Tätigkeiten einen angemessenen Kostenersatz von den Unternehmen und Kontrollstellen einheben:
+§ 12. (1) Im Rahmen der Vollziehung gemäß § 3 kann die AMA als Systembetreiberin für folgende Tätigkeiten einen angemessenen Kostenersatz von den Unternehmen und Zertifizierungsstellen einheben:
 - 1. Registrierung (§ 6),
 - 2. Überwachung der Massenbilanz (§ 7),
-- 3. Prüfung der einzubeziehenden Kontrollstellen (§ 8),
+- 3. Prüfung der einzubeziehenden Zertifizierungsstellen (§ 8),
 - 4. Durchführung der Überwachung (§ 10), sowie
 - 5. Anordnung von Maßnahmen (§ 11).
 (2) Die Höhe des Kostenersatzes ist in geeigneter Weise von der AMA als Systembetreiberin kundzumachen.
-(3) Im Rahmen der Vollziehung gemäß § 11a kann die AMA für folgende Tätigkeiten einen angemessenen Kostenersatz von den Zertifizierungsstellen mit Sitz im Inland einheben:
-- 1. Registrierung von Zertifizierungsstellen (§ 3a) und
+(3) Im Rahmen der Vollziehung gemäß § 11a kann die AMA für folgende Tätigkeiten im Inland einen angemessenen Kostenersatz von Zertifizierungsstellen einheben:
+- 1. Registrierung von Zertifizierungsstellen (§ 3a) sowie
 - 2. Überwachung der Arbeitsweise der Zertifizierungsstellen (§ 11a Abs. 2).
 
 ## § 12a
