@@ -298,11 +298,11 @@ S 25 bis 36, oder
 § 29. Die Satzung einer Europäischen Genossenschaft (SCE) kann die Wahl von Vertretern in eine aus diesen bestehende Generalversammlung im Sinn des Artikels 63 der Verordnung durch Sektor- oder Sektionsversammlungen vorsehen, wenn die Europäische Genossenschaft (SCE) unterschiedliche Tätigkeiten betreibt, ihre Tätigkeiten in mehr als einer Gebietseinheit betreibt oder sie mehrere Niederlassungen oder mehr als 500 Mitglieder hat.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40078726","since":"2006-08-18"} -->
+<!-- {"label":"§ 30","id":"NOR40275610","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **5. Hauptstück**
 **Jahresabschluss und konsolidierter Abschluss**
-§ 30. Für die Erstellung des Jahresabschlusses und des konsolidierten Abschlusses einer Europäischen Genossenschaft (SCE) gilt § 22 Abs. 4 bis 6 des Gesetzes über Erwerbs- und Wirtschaftsgenossenschaften, RGBl. Nr. 70/1873.
+§ 30. Für die Erstellung des Jahresabschlusses und des konsolidierten Abschlusses einer Europäischen Genossenschaft (SCE) gilt § 22 Abs. 4 bis 6a des Gesetzes über Erwerbs- und Wirtschaftsgenossenschaften, RGBl. Nr. 70/1873.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40078727","since":"2006-08-18"} -->
@@ -313,12 +313,13 @@ S 25 bis 36, oder
 § 31. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40258403","since":"2023-12-31","amended_by":"BGBl. I Nr. 178/2023"} -->
+<!-- {"label":"§ 32","id":"NOR40275611","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **In-Kraft-Treten**
 § 32. (1) Dieses Bundesgesetz tritt am 18. August 2006 in Kraft.
 (2) § 24 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016 tritt mit 17. Juni 2016 in Kraft.
 (3) § 25 Abs. 1a tritt mit 1. Jänner 2024 in Kraft und ist auf Verurteilungen anzuwenden, deren Rechtskraft nach dem 31. Dezember 2023 eingetreten ist.
+(4) § 30 in der Fassung des Nachhaltigkeitsberichtsgesetzes, BGBl. I Nr. 6/2026, tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40078729","since":"2006-08-18"} -->
