@@ -56,7 +56,7 @@ Der Ertragsteuerinformationsbericht ist für das letztere der beiden in Z 1 gena
 (2) Stehen einer solchen Tochtergesellschaft die Informationen, ob das oberste Mutterunternehmen die Voraussetzungen des § 4 Abs. 1 mit Beziehung auf die konsolidierten Umsatzerlöse erfüllt, und der Ertragsteuerinformationsbericht nicht zur Verfügung, muss es das oberste Mutterunternehmen auffordern, ihm diese Informationen zu liefern. Wenn das oberste Mutterunternehmen nicht alle erforderlichen Angaben zur Verfügung stellt, müssen die Vertreter der Tochtergesellschaft einen Ertragsteuerinformationsbericht mit allen Angaben, über die sie verfügen, aufstellen und gemeinsam mit einer Erklärung, dass das oberste Mutterunternehmen die erforderlichen Angaben nicht zur Verfügung gestellt hat, gemäß § 11 einreichen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40263897","since":"2024-07-18"} -->
+<!-- {"label":"§ 6","id":"NOR40275630","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Berichtspflichten für Zweigniederlassungen**
 § 6. (1) Die Vertreter einer Zweigniederlassung (§ 2 Z 2) eines Unternehmens, das entweder
@@ -67,7 +67,7 @@ Der Ertragsteuerinformationsbericht ist für das letztere der beiden in Z 1 gena
 - 2. ein unverbundenes Unternehmen ist, das die Voraussetzungen des § 4 Abs. 1 mit Beziehung auf die Umsatzerlöse erfüllt;
 müssen den Ertragsteuerinformationsbericht ihres obersten Mutterunternehmens (Z 1) oder des unverbundenen Unternehmens (Z 2) innerhalb von 12 Monaten nach dem Abschlussstichtag gemäß § 11 einreichen.
 (2) Stehen einer solchen Zweigniederlassung die Informationen nach Abs. 1 Z 1 und 2 und der Ertragsteuerinformationsbericht nicht zur Verfügung, müssen die Vertreter das oberste Mutterunternehmen (Abs. 1 Z 1) oder das unverbundene Unternehmen (Abs. 1 Z 2) auffordern, ihnen diese Informationen zu liefern. Wenn das aufgeforderte Unternehmen nicht alle erforderlichen Angaben zur Verfügung stellt, müssen die Vertreter der Zweigniederlassung einen Ertragsteuerinformationsbericht mit allen Angaben, über die sie verfügen, aufstellen und gemeinsam mit einer Erklärung, dass das oberste Mutterunternehmen oder das unverbundene Unternehmen die erforderlichen Angaben nicht zur Verfügung gestellt hat, gemäß § 11 einreichen.
-(3) Die Verpflichtungen nach Abs. 1 und 2 betreffen nur Zweigniederlassungen, deren Umsatzerlöse 10 Millionen Euro in den letzten zwei Geschäftsjahren überschritten haben. Die Berichtspflicht endet erst, wenn in der Folge der Schwellenwert in zwei aufeinander folgenden Geschäftsjahren unterschritten wird.
+(3) Die Verpflichtungen nach Abs. 1 und 2 betreffen nur Zweigniederlassungen, deren Umsatzerlöse den in § 221 Abs. 1 Z 2 UGB (unter Berücksichtigung des § 221 Abs. 7 UGB) genannten Schwellenwert in den letzten zwei Geschäftsjahren überschritten haben. Die Berichtspflicht endet erst, wenn in der Folge der Schwellenwert in zwei aufeinander folgenden Geschäftsjahren unterschritten wird.
 (4) Unterliegen die Vertreter einer Zweigniederlassung den Verpflichtungen nach Abs. 1 und 2, haben sie das bei Einreichung der Unterlagen nach § 280a UGB, spätestens aber ein Jahr nach Ende des betreffenden Geschäftsjahres, dem Firmenbuchgericht bekannt zu geben; liegt eine Befreiung nach Abs. 3 vor, ist dies ebenso bekannt zu geben.
 
 ## § 7
@@ -185,7 +185,7 @@ Die Aufforderung ist zu begründen. Zur Abgabe einer Erklärung ist eine angemes
 § 17. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Justiz betraut, hinsichtlich des § 15 Abs. 1 im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40263909","since":"2024-07-18"} -->
+<!-- {"label":"§ 18","id":"NOR40275631","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Inkrafttreten, Verordnungsermächtigung**
 § 18. (1) Dieses Bundesgesetz tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und ist auf Geschäftsjahre anzuwenden, die nach dem 21. Juni 2024 beginnen.
@@ -193,5 +193,7 @@ Die Aufforderung ist zu begründen. Zur Abgabe einer Erklärung ist eine angemes
 - 1. Anhang I: Amerikanisch-Samoa; Anguilla; Antigua und Barbuda; Fidschi; Guam; Palau; Panama; Russland; Samoa; Trinidad und Tobago; Amerikanische Jungferninseln; Vanuatu.
 - 2. Anhang II: Armenien; Belize; Britische Junfgerninseln; Costa Rica; Curaçao; Eswatini, Malaysia; Seychellen; Türkei; Vietnam.
 Die Bundesministerin für Justiz wird ermächtigt, mit Verordnung eine Änderung dieser Länderliste kundzumachen. (Anm. 1)
+(3) § 6 Abs. 3 in der Fassung des Nachhaltigkeitsberichtsgesetzes, BGBl. I Nr. 6/2026, tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (_________________________
-Anm. 1: vgl. Steueroasen-Kundmachungs-Verordnung 2025, BGBl. II Nr. 246/2025)
+Anm. 1: vgl. Steueroasen-Kundmachungs-Verordnung 2025, BGBl. II Nr. 246/2025
+vgl. Steueroasen-Kundmachungs-Verordnung 2026, BGBl. II Nr. 231/2026)
