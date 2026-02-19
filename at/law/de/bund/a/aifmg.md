@@ -478,6 +478,7 @@ Der Dritte kann seinerseits diese Funktionen unter den gleichen Bedingungen weit
 - 5. die Gesamtsumme der im abgelaufenen Geschäftsjahr gezahlten Vergütungen, gegliedert in feste und variable vom AIFM an seine Mitarbeiter gezahlte Vergütungen, die Zahl der Begünstigten und gegebenenfalls die vom AIF gezahlten Carried Interests;
 - 6. die Gesamtsumme der gezahlten Vergütungen, aufgegliedert nach Führungskräften und Mitarbeitern des AIFM, deren Tätigkeit sich wesentlich auf das Risikoprofil des AIF auswirkt.
 (3) Die im Jahresbericht enthaltenen Zahlenangaben haben gemäß den Rechnungslegungsstandards des Herkunftsmitgliedstaats des AIF oder gemäß den Rechnungslegungsstandards des Drittlandes, in dem der AIF seinen Sitz hat, und gemäß den in den Vertragsbedingungen oder der Satzung des AIF festgelegten Rechnungslegungsvorschriften erstellt zu werden. Die im Jahresbericht enthaltenen Zahlenangaben werden von einer oder mehreren Personen geprüft, die gemäß der Richtlinie 2006/43/EG gesetzlich zur Abschlussprüfung zugelassen sind. Der Bericht des Abschlussprüfers einschließlich etwaiger Vorbehalte ist in jedem Jahresbericht vollständig wiederzugeben.
+(4) § 243b sowie § 267a UGB sind auf AIF nicht anzuwenden.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40216232","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
@@ -1374,6 +1375,8 @@ geschaffen.
 (7) Das Bundesgesetz BGBl. I Nr. 112/2022 dient dem Wirksamwerden der Richtlinie (EU) 2021/2261 zur Änderung der Richtlinie 2009/65/EG im Hinblick auf die Verwendung von Basisinformationsblättern durch Verwaltungsgesellschaften von Organismen für gemeinsame Anlagen in Wertpapieren (OGAW), ABl. Nr. L 455 vom 20.12.2021 S. 15.
 (8) Das Bundesgesetz BGBl. I Nr. 111/2024 dient dem Wirksamwerden der Verordnung (EU) 2015/760 über europäische langfristige Investmentfonds, ABl. Nr. L 123 vom 19.05.2015, S. 98, in der Fassung der Verordnung (EU) 2023/606, ABl. Nr. L 80 vom 20.03.2023 S. 1.
 (9) Das Bundesgesetz BGBl. I Nr. 112/2024 dient der Umsetzung der Richtlinie (EU) 2022/2556 zur Änderung der Richtlinien 2009/65/EG, 2009/138/EG, 2011/61/EU, 2013/36/EU, 2014/59/EU, 2014/65/EU, (EU) 2015/2366 und (EU) 2016/2341 hinsichtlich der digitalen operationalen Resilienz im Finanzsektor, ABl. Nr. L 333 vom 27.12.2022 S. 153.
+(10) Das Bundesgesetz BGBl. I Nr. 5/2026 dient der Umsetzung der Richtlinie (EU) 2023/2864 und dem wirksamen Vollzug der Verordnung (EU) 2023/2859 sowie der Verordnung (EU) 2023/2869.
+(11) Das Bundesgesetz BGBl. I Nr. 6/2026 dient der Umsetzung der Richtlinie (EU) 2022/2464 zur Änderung der Verordnung (EU) Nr. 537/2014 und der Richtlinien 2004/109/EG, 2006/43/EG und 2013/34/EU hinsichtlich der Nachhaltigkeitsberichterstattung von Unternehmen, ABl. Nr. L 322 vom 16.12.2022 S. 15.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR40153917","since":"2013-07-22"} -->
