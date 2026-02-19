@@ -13,19 +13,21 @@ language_status: "official"
 # Berufsreifeprüfungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40242652","since":"2022-07-01","amended_by":"BGBl. I Nr. 15/2022"} -->
+<!-- {"label":"§ 1","id":"NOR40275529","since":"2026-02-19","amended_by":"BGBl. I Nr. 2/2026"} -->
 
 **Allgemeine Bestimmungen**
 § 1. (1) Personen ohne Reifeprüfung können nach Maßgabe dieses Bundesgesetzes durch die Ablegung der Berufsreifeprüfung die mit der Reifeprüfung einer höheren Schule verbundenen Berechtigungen erwerben, wenn sie eine der nachstehend genannten Prüfungen bzw. Ausbildungen erfolgreich abgelegt bzw. absolviert haben:
 - 1. Lehrabschlussprüfung nach dem Berufsausbildungsgesetz, BGBl. Nr. 142/1969,
-- 2. Facharbeiterprüfung nach dem Land- und forstwirtschaftlichen Berufsausbildungsgesetz, BGBl. Nr. 298/1990,
-- 3. mindestens dreijährige mittlere Schule,
+- 2. Facharbeiterprüfung nach dem Land- und forstwirtschaftlichen Berufsausbildungsgesetz – LFBAG, BGBl. Nr. 298/1990, oder dem Land- und forstwirtschaftlichen Berufsausbildungsgesetz 2024 – LFBAG 2024, BGBl. I Nr. 42/2024,
+- 3. mindestens dreijährige
+  - a) mittlere Schule oder
+  - b) Schule nach einem vom zuständigen Bundesminister genehmigten oder erlassenen Organisationsstatut, mit deren erfolgreichem Abschluss zumindest eine Berufsberechtigung für ein aufgrund einer bundes- oder landesgesetzlichen Regelung erlassenes Berufsbild verbunden ist,
 - 4. mindestens dreijährige Ausbildung nach dem Gesundheits- und Krankenpflegegesetz, BGBl. I Nr. 108/1997,
 - 5. mindestens 30 Monate umfassende Ausbildung nach dem Bundesgesetz über die Regelung des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste (MTF-SHD-G), BGBl. Nr. 102/1961,
 - 6. Meisterprüfung nach der Gewerbeordnung 1994, BGBl. Nr. 194,
 - 7. Befähigungsprüfung nach der Gewerbeordnung 1994, BGBl. Nr. 194,
-- 8. land- und forstwirtschaftliche Meisterprüfung nach dem Land- und forstwirtschaftlichen Berufsausbildungsgesetz, BGBl. Nr. 298/1990,
-- 9. Dienstprüfung gemäß § 28 des Beamten-Dienstrechtsgesetzes 1979 (BDG 1979), BGBl. Nr. 333/1979 bzw. § 67 des Vertragsbedienstetengesetzes 1948 (VBG), BGBl. Nr. 86/1948, in Verbindung mit § 28 BDG 1979 für eine entsprechende oder höhere Einstufung in die Verwendungs- bzw. Entlohnungsgruppen A 4, D, E 2b, W 2, M BUO 2, d oder die Bewertungsgruppe v4/2, jeweils gemeinsam mit einer tatsächlich im Dienstverhältnis verbrachten Dienstzeit von mindestens drei Jahren nach Vollendung des 18. Lebensjahres,
+- 8. land- und forstwirtschaftliche Meisterprüfung nach dem Land- und forstwirtschaftlichen Berufsausbildungsgesetz – LFBAG, BGBl. Nr. 298/1990, oder dem Land- und forstwirtschaftlichen Berufsausbildungsgesetz 2024 – LFBAG 2024, BGBl. I Nr. 42/2024,
+- 9. Dienstprüfung gemäß § 28 des Beamten-Dienstrechtsgesetzes 1979 (BDG 1979), BGBl. Nr. 333/1979 bzw. § 67 des Vertragsbedienstetengesetzes 1948 (VBG), BGBl. Nr. 86/1948, in Verbindung mit § 28 BDG 1979 für eine entsprechende oder höhere Einstufung in die Verwendungs- bzw. Entlohnungsgruppen A 4, D, E 2b, W 2, M BUO 2, M BUO, d oder die Bewertungsgruppe v4/2, jeweils gemeinsam mit einer tatsächlich im Dienstverhältnis verbrachten Dienstzeit von mindestens drei Jahren nach Vollendung des 18. Lebensjahres,
 - 10. erfolgreicher Abschluss sämtlicher Pflichtgegenstände in allen Semestern der 10. und 11. Schulstufe einer berufsbildenden höheren Schule oder einer höheren Anstalt der Lehrer- und Erzieherbildung jeweils gemeinsam mit einer mindestens dreijährigen beruflichen Tätigkeit sowie erfolgreicher Abschluss aller Module über Pflichtgegenstände der ersten vier Semester einer berufsbildenden höheren Schule für Berufstätige oder einer höheren Anstalt der Lehrer- und Erzieherbildung für Berufstätige,
 - 11. erfolgreicher Abschluss eines gemäß § 5 Abs. 3 des Studienförderungsgesetzes 1992, BGBl. Nr. 305, durch Verordnung des zuständigen Bundesministers genannten Hauptstudienganges an einem Konservatorium,
 - 12. erfolgreicher Abschluss eines mindestens dreijährigen künstlerischen Studiums an einer Universität gemäß Universitätsgesetz 2002, BGBl. I Nr. 120, oder an einer Privatuniversität gemäß Universitäts-Akkreditierungsgesetz, BGBl. I Nr. 168/1999, für welches die allgemeine Universitätsreife mittels positiv beurteilter Zulassungsprüfung nachzuweisen war,
@@ -117,28 +119,29 @@ Der zuständige Bundesminister kann, wenn es im Hinblick auf die Gleichwertigkei
 (3) Die Anerkennung erfolgt durch Bescheid. Vor der Anerkennung ist die Bildungsdirektion zu hören. Die Anerkennung ist gemeinsam mit dem Lehr- oder Studienplan oder mit dem verordneten Curriculum, der bzw. das dem anerkannten Lehrgang zu Grunde liegt, durch den Rechtsträger gemäß Abs. 1 auf geeignete Weise kund zu machen.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40197024","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 8a","id":"NOR40275530","since":"2026-02-19","amended_by":"BGBl. I Nr. 2/2026"} -->
 
 **Durchführung der Prüfungen an Lehrgängen zur Vorbereitung auf die Berufsreifeprüfung**
 § 8a. (1) Die Abschlussprüfungen an anerkannten Lehrgängen gemäß § 8 finden vor einer Prüfungskommission unter der Vorsitzführung eines fachkundigen Experten mit einschlägigen Erfahrungen in der Durchführung von abschließenden Prüfungen statt. Der Rechtsträger des anerkannten Lehrganges hat spätestens drei Monate vor dem voraussichtlichen Prüfungstermin der Bildungsdirektion gegenüber die für die Vorsitzführung in Aussicht genommene Person vorzuschlagen. Die Bildungsdirektion hat binnen vier Wochen nach Einlangen des Vorschlages die namhaft gemachte Person oder einen anderen fachkundigen Experten des öffentlichen Schulwesens mit der Vorsitzführung zu betrauen. Auf Antrag eines Rechtsträgers gemäß § 8 Abs. 1 hat die Bildungsdirektion auch fachkundige Experten des öffentlichen Schulwesens als Prüfer beizustellen.
 (2) Der Prüfung sind die Lehr- oder Studienpläne des anerkannten Lehrganges zu Grunde zu legen. Sie hat unter sinngemäßer Anwendung der Prüfungsordnung der entsprechenden höheren Schulart zu erfolgen. Die Beurteilung jeder einzelnen Teilprüfung erfolgt durch den Prüfer im Einvernehmen mit dem Vorsitzenden.
 (3) Die Rechtsträger gemäß § 8 Abs. 1 haben gemeinsam mit dem Vorsitzenden (Abs. 1) unverzüglich, längstens jedoch binnen vier Wochen nach dessen Bestellung die konkreten Prüfungstermine der mündlichen Teilprüfungen gemäß § 3 Abs. 1 Z 1 und 3 sowie der Teilprüfung „Fachbereich“ gemäß § 3 Abs. 1 Z 4 und Abs. 3 Z 2 (schriftlich oder projektorientierte Arbeit einschließlich Präsentation und Diskussion unter Einbeziehung des fachlichen Umfeldes sowie mündlich) festzulegen.
 (4) Gleichzeitig mit dem Vorschlag des für die Vorsitzführung in Aussicht genommenen fachkundigen Experten (Abs. 1) sind
-- 1. dem Bundesinstitut für Bildungsforschung, Innovation und Entwicklung des österreichischen Schulwesens gemäß Art. 1 des BIFIE-Gesetzes 2008, BGBl. I Nr. 25, bezüglich der Teilprüfungen „Deutsch“, „Mathematik (bzw. Mathematik und angewandte Mathematik)“ und „Lebende Fremdsprache“ (Englisch, Französisch, Spanisch, Italienisch; in weiteren Sprachen nach Maßgabe einer Verordnung des zuständigen Bundesministers) gemäß § 3 Abs. 1 Z 1 bis 3 jeweils die Zahl der Prüfungskandidaten von schriftlichen Klausurarbeiten und
+- 1. dem Bundesminister für Bildung, bezüglich der Teilprüfungen „Deutsch“, „Mathematik (bzw. Mathematik und angewandte Mathematik)“ und „Lebende Fremdsprache“ (Englisch, Französisch, Spanisch, Italienisch; in weiteren Sprachen nach Maßgabe einer Verordnung des zuständigen Bundesministers) gemäß § 3 Abs. 1 Z 1 bis 3 jeweils die Zahl der Prüfungskandidaten von schriftlichen Klausurarbeiten und
 - 2. der Bildungsdirektion bezüglich der Teilprüfungen „Lebende Fremdsprache“ (sofern nicht von Z 1 erfasst) und „Fachbereich“ gemäß § 3 Abs. 1 Z 3 und 4 die Aufgabenstellungen der schriftlichen Klausurarbeiten und die Themenstellungen der projektorientierten Arbeiten einschließlich der Abgrenzung des fachlichen Umfeldes gemäß § 3 Abs. 3 Z 2
 zu übermitteln.
 (4a) Die Festlegung des Prüfungstermins und der Aufgabenstellungen von schriftlichen Klausurarbeiten in den Teilprüfungen gemäß Abs. 4 Z 1 sowie der mündlichen Kompensationsprüfungen gemäß § 3 Abs. 1 Z 2 erfolgt durch den zuständigen Bundesminister. Findet die Bildungsdirektion die gemäß Abs. 4 Z 2 vorgelegten Aufgabenstellungen im Hinblick auf den für den Fachbereich maßgeblichen Lehrplan und im Hinblick auf die geforderte Gleichwertigkeit ungeeignet, hat er unter Setzung einer angemessenen Frist die Vorlage neuer Aufgabenstellungen zu verlangen. Die Aufgabenstellungen der mündlichen Teilprüfungen sind dem Vorsitzenden am Prüfungstag vor Beginn der Prüfung zur Genehmigung vorzulegen.
-(4b) Die Beurteilung der Leistungen der Prüfungskandidaten und Prüfungskandidatinnen bei den schriftlichen standardisierten Klausurarbeiten von Teilprüfungen gemäß Abs. 4 Z 1 sowie bei den mündlichen Kompensationsprüfungen gemäß § 3 Abs. 1 Z 2 hat nach Maßgabe zentraler Korrektur- und Beurteilungsanleitungen des zuständigen Bundesministers oder der zuständigen Bundesministerin zu erfolgen.
+(4b) Die Beurteilung der Leistungen der Prüfungskandidaten und Prüfungskandidatinnen hat nach Maßgabe der Leistungsbeurteilungsverordnung für abschließende Prüfungen – LBVO-abschlPrüf, BGBl. II Nr. 215/2021, zu erfolgen. Im Bereich der standardisierten schriftlichen Klausurprüfungen sowie der Kompensationsprüfung im Prüfungsgebiet „(Angewandte) Mathematik“ sind die zentralen Korrektur- und Beurteilungsanleitungen des zuständigen Bundesministers zu beachten.
 (5) Nicht bestandene Abschlussprüfungen oder Abschlussprüfungen, die wegen vorgetäuschter Leistungen nicht beurteilt wurden, dürfen jeweils nach Ablauf von zwei Monaten höchstens dreimal wiederholt werden.
 
 ## § 8b
-<!-- {"label":"§ 8b","id":"NOR40136202","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
+<!-- {"label":"§ 8b","id":"NOR40275531","since":"2026-02-19","amended_by":"BGBl. I Nr. 2/2026"} -->
 
 **Anerkennung von Prüfungen**
 § 8b. (1) Gemäß § 8a erfolgreich abgelegte Abschlussprüfungen an anerkannten Lehrgängen (§ 8) sind als Teilprüfungen der Berufsreifeprüfung im entsprechenden Fach anzuerkennen.
-(2) Erfolgreich abgelegte Prüfungen (Teilprüfungen) im Rahmen einer abschließenden Prüfung an einer höheren Schule sowie im Rahmen eines Studiums an einer Akademie für Sozialarbeit, an einer Akademie im Sinne des Akademien-Studiengesetzes 1999, BGBl. I Nr. 94, an einem Fachhochschul-Studiengang, an einer Pädagogischen Hochschule oder an einer Universität sind als Teilprüfungen der Berufsreifeprüfung anzuerkennen, sofern sie im Inhalt und der Dauer zumindest den im § 3 Abs. 1 Z 1 bis 4 vorgesehenen Erfordernissen entsprechen. Weiters sind erfolgreich abgelegte Teilprüfungen von Studienberechtigungsprüfungen in den Pflichtfächern „Mathematik 3“ und „Lebende Fremdsprache 2“ gemäß dem Studienberechtigungsgesetz, BGBl. Nr. 292/1985, dem Universitätsgesetz 2002, BGBl. I Nr. 120, dem Hochschul-Studienberechtigungsgesetz, BGBl. I Nr. 71/2008, und dem Schulorganisationsgesetz, BGBl. Nr. 242/1962, als Teilprüfungen gemäß § 3 Abs. 1 Z 2 und 3 anzuerkennen.
-(3) Bei Anerkennung von Prüfungen gemäß Abs. 1 und 2 sind die diesbezüglichen Prüfungsunterlagen oder deren Kopien zusammen mit den sonstigen Unterlagen für die Berufsreifeprüfung bei der in § 4 Abs. 1 genannten Schule aufzubewahren.
-(4) Die Anerkennung von Prüfungen gemäß Abs. 1 und 2 ist nur in dem Maß zulässig, als zumindest eine Teilprüfung gemäß § 3 Abs. 1 vor der zuständigen Prüfungskommission (§ 5) abzulegen ist.
+(2) Erfolgreich abgelegte Prüfungen (Teilprüfungen) im Rahmen einer abschließenden Prüfung an einer höheren Schule sowie im Rahmen eines Studiums an einer Akademie für Sozialarbeit, an einer Akademie im Sinne des Akademien-Studiengesetzes 1999, BGBl. I Nr. 94, an einem Fachhochschul-Studiengang, an einer Pädagogischen Hochschule oder an einer Universität sind als Teilprüfungen der Berufsreifeprüfung anzuerkennen, sofern sie im Inhalt und der Dauer zumindest den im § 3 Abs. 1 Z 1 bis 4 vorgesehenen Erfordernissen entsprechen. Erfolgreich abgelegte Klausurprüfungen in den standardisierten Prüfungsgebieten „Deutsch“ und „(Angewandte) Mathematik“ im Rahmen der Reife- bzw. Reife- und Diplomprüfung an einer höheren Schule sind jedenfalls als Teilprüfung im entsprechenden Prüfungsgebiet der Berufsreifeprüfung anzuerkennen.
+(2a) Weiters sind erfolgreich abgelegte Teilprüfungen von Studienberechtigungsprüfungen in den Pflichtfächern „Mathematik 3“ und „Lebende Fremdsprache 2“ gemäß dem Studienberechtigungsgesetz, BGBl. Nr. 292/1985, und dem Hochschul-Studienberechtigungsgesetz, BGBl. I Nr. 71/2008, als Teilprüfungen gemäß § 3 Abs. 1 Z 2 und 3 anzuerkennen, wie auch erfolgreich abgelegte Teilprüfungen in den Pflichtfächern „Mathematik“ und „Lebende Fremdsprache“ gemäß dem Universitätsgesetz 2002, BGBl. I Nr. 120/2002, dem Hochschulgesetz 2005, BGBl. I Nr. 30/2006, dem Fachhochschulgesetz, BGBl. Nr. 340/1993, und dem Schulorganisationsgesetz, BGBl. Nr. 242/1962, sofern diese dem Anforderungsniveau der Reife- bzw. Reife- und Diplomprüfung entsprechen.
+(3) Bei Anerkennung von Prüfungen gemäß Abs. 1, 2 und 2a sind die diesbezüglichen Prüfungsunterlagen oder deren Kopien zusammen mit den sonstigen Unterlagen für die Berufsreifeprüfung bei der in § 4 Abs. 1 genannten Schule aufzubewahren.
+(4) Die Anerkennung von Prüfungen gemäß Abs. 1, 2 und 2a ist nur in dem Maß zulässig, als zumindest eine Teilprüfung gemäß § 3 Abs. 1 vor der zuständigen Prüfungskommission (§ 5) abzulegen ist.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40192074","since":"2017-04-02","amended_by":"BGBl. I Nr. 47/2017"} -->
@@ -184,14 +187,8 @@ zu übermitteln.
 **Übergangsbestimmung hinsichtlich § 3 Abs. 1a der Novelle BGBl. I Nr. 32/2011**
 § 11c. Prüfungskandidaten, die zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 32/2011 bereits zur Berufsreifeprüfung zugelassen wurden, sind hinsichtlich des § 3 Abs. 1a berechtigt, die Berufsreifeprüfung nach der zum Zeitpunkt der Zulassung geltenden Rechtslage zu absolvieren oder im Wege über den Vorsitzenden der zulassenden Prüfungskommission eine neuerliche Zulassung nach Maßgabe der Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2011 zu begehren. Zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 32/2011 noch nicht zugelassene Prüfungskandidaten sind berechtigt, bis zum Ablauf des 31. Dezember 2011 den Antrag zu stellen, die Berufsreifeprüfung nach der am 1. Jänner 2011 geltenden Rechtslage zu absolvieren.
 
-## § 11d
-<!-- {"label":"§ 11d","id":"NOR40221380","since":"2020-03-16"} -->
-
-**Prüfungen der Berufsreifeprüfung für das Schuljahr 2019/20**
-§ 11d. In Ausnahme zu den Bestimmungen der §§ 5, 6 und 8a nach diesem Bundesgesetz kann der Bundesminister für Bildung, Wissenschaft und Forschung für das Schuljahr 2019/2020 mit Verordnung Regelungen treffen. Diese Verordnung muss zumindest Regelungen über die Zusammensetzung der Prüfungskommissionen, die Prüfungstermine und den Prüfungsvorgang enthalten.
-
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40242653","since":"2022-03-01","amended_by":"BGBl. I Nr. 15/2022"} -->
+<!-- {"label":"§ 12","id":"NOR40275532","since":"2026-02-19","amended_by":"BGBl. I Nr. 2/2026"} -->
 
 **Inkrafttreten**
 § 12. (1) Dieses Bundesgesetz tritt mit 1. September 1997 in Kraft.
@@ -216,6 +213,7 @@ zu übermitteln.
 - 3. § 8 Abs. 3, § 8a Abs. 1, Abs. 4 Z 2 und Abs. 4a sowie § 11 Abs. 1 treten mit 1. Jänner 2019 in Kraft.
 (15) § 11d samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2020 tritt mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (16) § 1 Abs. 1 Z 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2022 tritt mit 1. Juli 2022 in Kraft.
+(17) § 1 Abs. 1 Z 2, 3, 8 und 9, § 8a Abs. 4 Z 1 und Abs. 4b sowie § 8b Abs. 2, 2a, 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2026 treten mit Ablauf des Tages der Kundmachung in Kraft. Gleichzeitig tritt § 11d samt Überschrift außer Kraft.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40192077","since":"2017-04-02","amended_by":"BGBl. I Nr. 47/2017"} -->
