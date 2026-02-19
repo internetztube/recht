@@ -20,10 +20,11 @@ language_status: "official"
 (2) Soweit in diesem Bundesgesetz auf die „EG-Verordnung“ verwiesen wird, ist darunter die Verordnung gemäß Abs. 1 zu verstehen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40166943","since":"2015-01-01","amended_by":"BGBl. I Nr. 98/2014"} -->
+<!-- {"label":"§ 2","id":"NOR40275792","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Zuständige und sektoral zuständige Behörde**
-§ 2. Die FMA ist für den EWR-Mitgliedstaat Österreich sowohl die zuständige Behörde als auch die jeweils sektoral zuständige Behörde für die Zwecke der EG-Verordnung. Sie nimmt unbeschadet der ihr in anderen Bundesgesetzen zugewiesenen Aufgaben die einer zuständigen bzw. sektoral zuständigen Behörde gemäß der EG-Verordnung zukommenden Aufgaben und Befugnisse wahr. Im Rahmen ihrer Aufsichtstätigkeit als zuständige oder sektoral zuständige Behörde hat sie insbesondere auch ihre Rolle im Hinblick auf übermäßige Rückgriffe auf Ratings durch Finanzinstitute gemäß Art. 5a und die Leitlinien nach Art. 21 der EG-Verordnung zu berücksichtigen.
+§ 2. (1) Die FMA ist für den EWR-Mitgliedstaat Österreich sowohl die zuständige Behörde als auch die jeweils sektoral zuständige Behörde für die Zwecke der EG-Verordnung. Sie nimmt unbeschadet der ihr in anderen Bundesgesetzen zugewiesenen Aufgaben die einer zuständigen bzw. sektoral zuständigen Behörde gemäß der EG-Verordnung zukommenden Aufgaben und Befugnisse wahr. Im Rahmen ihrer Aufsichtstätigkeit als zuständige oder sektoral zuständige Behörde hat sie insbesondere auch ihre Rolle im Hinblick auf übermäßige Rückgriffe auf Ratings durch Finanzinstitute gemäß Art. 5a und die Leitlinien nach Art. 21 der EG-Verordnung zu berücksichtigen.
+(2) Die FMA ist Sammelstelle im Sinne des Art. 2 Nr. 2 der Verordnung (EU) 2023/2859 gemäß Art. 3 Abs. 2 der Verordnung (EU) 2023/2859 für die Erhebung freiwillig übermittelter Informationen, die in der Verordnung (EG) Nr. 1060/2009 angeführt sind. Die FMA ist als datenschutzrechtliche Verantwortliche gemäß Art. 4 Z 7 Verordnung (EU) 2016/679 im Zusammenhang mit diesen Informationen zur Verarbeitung von personenbezogenen Daten im Sinne der Datenschutz-Grundverordnung ermächtigt.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40166944","since":"2015-01-01","amended_by":"BGBl. I Nr. 98/2014"} -->
@@ -63,11 +64,11 @@ nicht nachkommt, begeht eine Verwaltungsübertretung und ist von der FMA mit ein
 (6) Der von der Veröffentlichung Betroffene kann eine Überprüfung der Rechtmäßigkeit der Veröffentlichung gemäß Abs. 4 in einem bescheidmäßig zu erledigenden Verfahren bei der FMA beantragen. Die FMA hat diesfalls die Einleitung eines solchen Verfahrens in gleicher Weise bekannt zu machen. Wird im Rahmen der Überprüfung die Rechtswidrigkeit der Veröffentlichung festgestellt, so hat die FMA die Veröffentlichung richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen. Wird einer Beschwerde gegen einen Bescheid, der gemäß Abs. 4 bekannt gemacht worden ist, in einem Verfahren vor den Gerichtshöfen öffentlichen Rechts aufschiebende Wirkung zuerkannt, so hat die FMA dies in gleicher Weise bekannt zu machen. Die Veröffentlichung ist richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen, wenn der Bescheid aufgehoben wird.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40135168","since":"2011-12-29","amended_by":"BGBl. I Nr. 145/2011"} -->
+<!-- {"label":"§ 7","id":"NOR40275793","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Verweise und Verordnungen**
-§ 7. (1) Soweit in diesem Bundesgesetz auf die Richtlinie 95/46/EG verwiesen wird, ist diese in der Fassung der Richtlinie 95/46/EG des Europäischen Parlamentes und des Rates zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten und zum freien Datenverkehr (ABl. Nr. L 281 vom 23.11.1995, S. 31) anzuwenden.
-(2) (Anm.: aufgehoben durch BGBl. I Nr. 145/2011)
+§ 7. (1) Soweit in diesem Bundesgesetz auf die Verordnung (EU) 2016/679 verwiesen wird, so ist, sofern nichts anderes angeordnet ist, die Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 74 vom 04.03.2021 S. 35, anzuwenden.
+(2) Soweit in diesem Bundesgesetz auf die Verordnung (EU) 2023/2859 verwiesen wird, so ist, sofern nichts anderes angeordnet ist, die Verordnung (EU) 2023/2859 zur Einrichtung eines zentralen europäischen Zugangsportals für den zentralisierten Zugriff auf öffentlich verfügbare, für Finanzdienstleistungen, Kapitalmärkte und Nachhaltigkeit relevante Informationen, ABl. Nr. L 2023/2859 vom 20.12.2023, in der Fassung der Richtlinie (EU) 2024/1760, ABl. Nr. L 2024/1760 vom 05.07.2024, anzuwenden.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40120596","since":"2010-08-19"} -->
@@ -87,13 +88,14 @@ nicht nachkommt, begeht eine Verwaltungsübertretung und ist von der FMA mit ein
 § 10. Auf Verfahren zur Registrierung von Ratingagenturen, bei denen der Registrierungsantrag bis zum 7. September 2010 bei den zuständigen Behörden des Herkunftsmitgliedstaats oder dem betreffenden Kollegium eingegangen ist und die nicht nach Art. 40a Abs. 1 der EG-Verordnung an ESMA abzugeben sind, findet dieses Gesetz in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2010 Anwendung.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40195308","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 11","id":"NOR40275794","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Inkrafttreten**
 § 11. (1) § 5 Abs. 1 und 2 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Mai 2012 in Kraft.
 (2) § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2013 tritt mit 1. Jänner 2014 in Kraft.
 (3) § 1 Abs. 1, § 2 dritter Satz, § 3 Abs. 1 dritter Satz und § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2014 treten am 1. Jänner 2015 in Kraft.
 (4) § 6 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 tritt mit Ablauf des 2. Jänner 2018 außer Kraft.
+(5) § 2 Abs. 1 und 2 sowie § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 2 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 ist ab dem 10. Jänner 2030 anzuwenden. Die FMA hat der ESMA bis zum 9. Jänner 2030 mitzuteilen, dass sie Sammelstelle gemäß Art. 3 Abs. 2 der Verordnung (EU) 2023/2859 für die Erhebung freiwillig übermittelter Informationen, die in der Verordnung (EG) Nr. 1060/2009 angeführt sind, ist.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195306","since":"2017-07-27"} -->
