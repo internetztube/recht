@@ -665,7 +665,7 @@ Das Börseunternehmen hat dabei den jeweiligen Emittenten und die FMA von der Zu
 § 46. Der Prospekt ist unbeschadet Art. 24 ff der Verordnung (EU) 2017/1129 gemäß den Bestimmungen der Verordnung (EU) 2017/1129 zu erstellen und von der FMA gemäß Art. 20 der Verordnung (EU) 2017/1129 zu billigen. Ein gemäß § 12 Abs. 3 erster Satz des Kapitalmarktgesetzes 2019 – KMG 2019, BGBl. I Nr. 62/2019, erstellter und von der FMA gebilligter Prospekt berechtigt nicht zur Börsenzulassung.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40234468","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
+<!-- {"label":"§ 48","id":"NOR40275952","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Beteiligungen**
 § 48. (1) Jeder der beabsichtigt, eine qualifizierte Beteiligung an einem Börseunternehmen direkt oder indirekt zu halten, hat dies zuvor der FMA, jedoch bei allgemeinen Warenbörsen der Bundesministerin für Digitalisierung und Wirtschaftsstandort, unter Angabe des Betrages dieser Beteiligung schriftlich anzuzeigen. Dies gilt nicht für den Fall, dass die qualifizierte Beteiligung über ein Börseunternehmen gehalten werden soll, das der Bewilligungspflicht gemäß § 58 Abs. 1 Z 4 unterliegt.
@@ -685,6 +685,17 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 - 2. bis zur Feststellung der FMA, jedoch bei einer allgemeinen Warenbörse der Bundesministerin für Digitalisierung und Wirtschaftsstandort, dass der Grund für die erfolgte Untersagung nicht mehr besteht.
 (9) Verfügt ein Gerichtshof das Ruhen der Stimmrechte gemäß Abs. 7, so hat der Gerichtshof gleichzeitig einen Treuhänder zu bestellen, der den Anforderungen des § 4 Abs. 1 Z 3 zu entsprechen hat, und ihm die Ausübung der Stimmrechte zu übertragen. Im Fall des Abs. 8 hat die FMA, jedoch bei einer allgemeinen Warenbörse der Bundesminister für Wissenschaft, Forschung und Wirtschaft, beim gemäß Abs. 7 zuständigen Gerichtshof die Bestellung eines Treuhänders unverzüglich zu beantragen, wenn ihm bekannt wird, dass die Stimmrechte ruhen. Der Treuhänder hat Anspruch auf Ersatz seiner Auslagen und auf Vergütung für seine Tätigkeit, deren Höhe vom Gericht festzusetzen ist. Das Börseunternehmen und die betreffenden Aktionäre und sonstigen Anteilseigner haften dafür zur ungeteilten Hand. Gegen Beschlüsse, mit denen die Höhe der Vergütung des Treuhänders und der ihm zu ersetzenden Auslagen bestimmt werden, steht den Verpflichteten der Rekurs offen. Gegen die Entscheidung des Rekursgerichtes findet ein weiterer Rechtszug nicht statt.
 (10) Soweit Vorgänge im Sinne von Abs. 1 und 2 gemäß § 58 Abs. 1 bewilligungspflichtig sind, sind die Abs. 1 bis 4 und 5 erster Satz nicht anzuwenden.
+(11) Börseunternehmen haben die Informationen gemäß Abs. 1, 2 und 4 gleichzeitig mit der Veröffentlichung zum Zwecke der Zugänglichmachung über das zentrale europäische Zugangsportal (European Single Access Point – ESAP) an die FMA zu übermitteln. Die FMA ist für diese Informationen ESAPSammelstelle gemäß Art. 2 Nr. 2 der Verordnung (EU) 2023/2859.
+(12) Die Informationen gemäß Abs. 1, 2 und 4 haben folgende Anforderungen zu erfüllen:
+- 1. Sie sind in einem datenextrahierbaren Format gemäß Art. 2 Nr. 3 der Verordnung (EU) 2023/2859 oder, sofern nach Unionsrecht, insbesondere nach den gemäß Art. 87a Abs. 7 der Richtlinie 2014/65/EU erlassenen technischen Durchführungsstandards, vorgeschrieben, in einem maschinenlesbaren Format gemäß Art. 2 Nr. 4 der Verordnung (EU) 2023/2859 zu übermitteln und
+- 2. sie haben folgende Metadaten zu enthalten:
+  - a) alle Namen des Börseunternehmens, auf das sich die Informationen beziehen,
+  - b) die Rechtsträgerkennung des Börseunternehmens gemäß Art. 7 Abs. 4 Buchstabe b der Verordnung (EU) 2023/2859,
+  - c) die Größenklasse des Börseunternehmens gemäß Art. 7 Abs. 4 Buchstabe d der Verordnung (EU) 2023/2859,
+  - d) die Art der Informationen gemäß der Einstufung in Art. 7 Abs. 4 Buchstabe c der Verordnung (EU) 2023/2859 und
+  - e) eine Angabe, ob die Informationen personenbezogene Daten enthalten.
+(13) Die FMA kann für die Übermittlung der Daten gemäß Abs. 11 durch Verordnung ein bestimmtes Format nach Maßgabe von Abs. 12, zusätzlich beizufügende Metadaten und die Übermittlungsmodalitäten festlegen, wenn dies unter Berücksichtigung der unionsrechtlichen Vorgaben zweckmäßig erscheint. Die FMA ist als datenschutzrechtliche Verantwortliche gemäß Art. 4 Nr. 7 der Datenschutz-Grundverordnung im Zusammenhang mit den Aufgaben gemäß Abs. 11 zur Verarbeitung von personenbezogenen Daten im Sinne der Datenschutz-Grundverordnung ermächtigt.
+(14) Für die Zwecke von Abs. 12 Z 2 lit. b sind Börseunternehmen verpflichtet, sich eine Rechtsträgerkennung ausstellen zu lassen.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40195571","since":"2018-01-03"} -->
@@ -925,6 +936,13 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 (7) Die FMA hat jede Erteilung einer Konzession oder Bewilligung zum Betrieb eines MTF oder OTF an eine Wertpapierfirma oder einen Marktbetreiber ESMA mitzuteilen.
 (8) Bei der Entscheidung von Rechtsstreitigkeiten aus Geschäften, die über ein MTF abgeschlossen werden, ist der Einwand, dass dem Anspruch ein als Spiel oder Wette zu beurteilendes Differenzgeschäft zugrunde liegt, unstatthaft.
 
+## § 75a
+<!-- {"label":"§ 75a","id":"NOR40275961","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
+
+**ESAP-Sammelstelle für freiwillige Übermittlungen von Informationen**
+§ 75a. (1) Die FMA ist Sammelstelle im Sinne des Art. 2 Nr. 2 der Verordnung (EU) 2023/2859 gemäß Art. 3 Abs. 2 der Verordnung (EU) 2023/2859 für die Erhebung freiwillig übermittelter Informationen, die in der Richtlinie 2014/65/EU und der Verordnung (EU) Nr. 600/2014 angeführt sind.
+(2) Die FMA kann für die Übermittlung der Daten gemäß Abs. 1 durch Verordnung ein bestimmtes Format, zusätzlich beizufügende Metadaten und die Übermittlungsmodalitäten festlegen, wenn dies unter Berücksichtigung der unionsrechtlichen Vorgaben zweckmäßig erscheint. Die FMA ist als datenschutzrechtliche Verantwortliche gemäß Abs. 4 Nr. 7 der Datenschutz-Grundverordnung im Zusammenhang mit den Aufgaben gemäß Abs. 1 zur Verarbeitung von personenbezogenen Daten im Sinne der Datenschutz-Grundverordnung ermächtigt.
+
 ## § 77
 <!-- {"label":"§ 77","id":"NOR40270472","since":"2025-09-29","amended_by":"BGBl. I Nr. 48/2025"} -->
 
@@ -1001,7 +1019,7 @@ zu erkennen;
 (8) Die Meldepflichten gemäß Abs. 3 bis 6 gelten auch für den Fall, dass die Entscheidung über die Aussetzung des Handels mit einem Finanzinstrument oder mit Derivaten gemäß § 1 Z 7 lit. d bis j WAG 2018, die mit dem betreffenden Finanzinstrument verbunden sind oder sich darauf beziehen, oder über deren Ausschluss oder Aussetzung vom Handel von der FMA gemäß § 93 Abs. 2 Z 7 und Z 12 getroffen wird.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40216210","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 82","id":"NOR40275953","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **3. Unterabschnitt**
 **Besonderheiten MTF**
@@ -1021,6 +1039,17 @@ zu erkennen;
 - 2. die Anforderungen von Abs. 2 in Zusammenhang mit dem MTF werden nicht mehr erfüllt.
 (5) Die FMA hat ESMA schnellstmöglich über die Registrierung oder die Aufhebung einer Registrierung eines MTF als KMU-Wachstumsmarkt in Kenntnis zu setzen.
 (6) Das Finanzinstrument eines Emittenten, das zum Handel auf einem KMU-Wachstumsmarkt zugelassen ist, kann nur dann auch auf einem anderen KMU-Wachstumsmarkt gehandelt werden, wenn der Emittent darüber unterrichtet wurde und keine Einwände erhoben hat. In einem solchen Fall entstehen dem Emittenten im Hinblick auf diesen anderen KMU-Wachstumsmarkt keine Verpflichtungen in Bezug auf die Unternehmensführung und -kontrolle oder erstmalige, laufende oder punktuelle Veröffentlichungen.
+(7) Betreiber eines MTF haben die Informationen gemäß Abs. 2 Z 3, 4 und 6 gleichzeitig mit der Veröffentlichung zum Zwecke der Zugänglichmachung über das zentrale europäische Zugangsportal (European Single Access Point – ESAP) an die FMA zu übermitteln. Die FMA ist für diese Informationen ESAP-Sammelstelle gemäß Art. 2 Nr. 2 der Verordnung (EU) 2023/2859.
+(8) Die Informationen gemäß Abs. 2 Z 3, 4 und 6 haben folgende Anforderungen zu erfüllen:
+- 1. Sie sind in einem datenextrahierbaren Format gemäß Art. 2 Nr. 3 der Verordnung (EU) 2023/2859 oder, sofern nach Unionsrecht, insbesondere nach den gemäß Art. 87a Abs. 7 der Richtlinie 2014/65/EU erlassenen technischen Durchführungsstandards, vorgeschrieben, in einem maschinenlesbaren Format gemäß Art. 2 Nr. 4 der Verordnung (EU) 2023/2859 zu übermitteln und
+- 2. sie haben folgende Metadaten zu enthalten:
+  - a) alle Namen des Betreibers eines MTF, auf den sich die Informationen beziehen,
+  - b) die Rechtsträgerkennung des Betreibers eines MTF gemäß Art. 7 Abs. 4 Buchstabe b der Verordnung (EU) 2023/2859,
+  - c) die Größenklasse des Betreibers eines MTF gemäß Art. 7 Abs. 4 Buchstabe d der Verordnung (EU) 2023/2859,
+  - d) die Art der Informationen gemäß der Einstufung in Art. 7 Abs. 4 Buchstabe c der Verordnung (EU) 2023/2859 und
+  - e) eine Angabe, ob die Informationen personenbezogene Daten enthalten.
+(9) Die FMA kann für die Übermittlung gemäß Abs. 7 durch Verordnung ein bestimmtes Format nach Maßgabe von Abs. 8 und zusätzlich beizufügende Metadaten und die Übermittlungsmodalitäten festlegen, wenn dies unter Berücksichtigung der unionsrechtlichen Vorgaben zweckmäßig erscheint. Die FMA ist als datenschutzrechtliche Verantwortliche gemäß Art. 4 Nr. 7 der Datenschutz-Grundverordnung im Zusammenhang mit den Aufgaben gemäß Abs. 7 zur Verarbeitung von personenbezogenen Daten im Sinne der Datenschutz-Grundverordnung ermächtigt.
+(10) Für die Zwecke von Abs. 8 Z 2 lit. b sind Betreiber eines MTF verpflichtet, sich eine Rechtsträgerkennung ausstellen zu lassen.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40195605","since":"2018-01-03"} -->
@@ -1031,7 +1060,7 @@ zu erkennen;
 § 83. Kreditinstitute und im Rahmen der Dienstleistungsfreiheit gemäß § 17 oder über eine Zweigstelle gemäß § 19 im Inland tätige Wertpapierfirmen, die die Voraussetzungen eines systematischen Internalisierers im Sinne des § 1 Z 28 WAG 2018 erfüllen, haben diesen Umstand der FMA unverzüglich anzuzeigen. Die FMA hat die Information an die ESMA zu übermitteln.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR40270475","since":"2025-09-29","amended_by":"BGBl. I Nr. 48/2025"} -->
+<!-- {"label":"§ 92","id":"NOR40275954","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **6. Abschnitt**
 **Aufsichtsbefugnisse**
@@ -1042,6 +1071,15 @@ zu erkennen;
 (3) Die FMA hat ein Verzeichnis der inländischen geregelten Märkte zu führen und dieses der Europäischen Kommission, ESMA und den zuständigen Behörden der anderen Mitgliedstaaten zu übermitteln.
 (4) Die FMA kann als zuständige Behörde für die Titel II und III der Verordnung (EU) Nr. 600/2014 durch Verordnung Ausnahmen von der Vorhandelstransparenz gemäß Art. 4 und 9 der Verordnung (EU) Nr. 600/2014 sowie Aufschub für die Nachhandelstransparenz gemäß Art. 7, Art. 11 Abs. 3, Art. 20 Abs. 2 und Art. 21 Abs. 4 und 4a der Verordnung (EU) Nr. 600/2014 gewähren.
 (5) Zur Aufsicht über jene Angelegenheiten der Wiener Börse, die keine sachliche Bindung an den Wertpapier- oder Warenhandel haben, ist die FMA im Einvernehmen mit der Bundesministerin für Digitalisierung und Wirtschaftsstandort zuständig.
+(6) Die FMA ist für Informationen gemäß § 17 Abs. 2 und § 81 Abs. 2 und 3 ESAPSammelstelle gemäß Art. 2 Nr. 2 der Verordnung (EU) 2023/2859 und hat diese Informationen im ESAP zugänglich zu machen.
+(7) Die Informationen gemäß § 17 Abs. 2 und § 81 Abs. 2 und 3 haben für die Zwecke des Abs. 6 folgende Anforderungen zu erfüllen:
+- 1. Sie sind in einem datenextrahierbaren Format gemäß Art. 2 Nr. 3 der Verordnung (EU) 2023/2859 zu übermitteln und
+- 2. sie haben folgende Metadaten zu enthalten:
+  - a) alle Namen des Marktbetreibers, auf den sich die Informationen beziehen,
+  - b) soweit verfügbar, die Rechtsträgerkennung des Marktbetreibers gemäß Art. 7 Abs. 4 Buchstabe b der Verordnung (EU) 2023/2859,
+  - c) die Art der Informationen gemäß der Einstufung in Art. 7 Abs. 4 Buchstabe c der Verordnung (EU) 2023/2859 und
+  - d) eine Angabe, ob die Informationen personenbezogene Daten enthalten.
+(8) Die FMA kann für die Übermittlung gemäß Abs. 6 durch Verordnung ein bestimmtes Format nach Maßgabe von Abs. 7, zusätzlich beizufügende Metadaten und die Übermittlungsmodalitäten festlegen, wenn dies unter Berücksichtigung der unionsrechtlichen Vorgaben zweckmäßig erscheint. Die FMA ist als datenschutzrechtliche Verantwortliche gemäß Art. 4 Nr. 7 der Datenschutz-Grundverordnung im Zusammenhang mit den Aufgaben gemäß Abs. 6 zur Verarbeitung von personenbezogenen Daten im Sinne der Datenschutz-Grundverordnung ermächtigt.
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR40270476","since":"2025-07-25","amended_by":"BGBl. I Nr. 48/2025"} -->
@@ -1249,14 +1287,14 @@ hat auf alle mit diesen Geschäften verbundenen Vergütungen, wie insbesondere P
 oder gegen die daran anknüpfenden Verpflichtungen gemäß der aufgrund der Verordnung (EU) Nr. 600/2014 oder der Richtlinien 2014/65/EU erlassenen delegierten Rechtsakte und Durchführungsverordnungen verstößt, begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 5 Millionen Euro oder bis zum Zweifachen des aus dem Verstoß gezogenen Nutzens, soweit sich dieser beziffern lässt, zu bestrafen.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40195629","since":"2018-01-03"} -->
+<!-- {"label":"§ 107","id":"NOR40275955","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 § 107. (1) Wer
 - 1. entgegen den Verfügungen des Börseunternehmens oder entgegen den Anordnungen der Aufsichtsbehörden über den Entfall von Börseversammlungen oder die Schließung von Börsen Börseversammlungen abhält oder an ihnen teilnimmt,
 - 2. eine Anzeigepflicht gemäß § 48 Abs. 1 und 2 oder eine Vorlagepflicht gemäß § 27 nicht oder nicht rechtzeitig erfüllt,
 - 3.
   - a) als Emittent seine Verpflichtung zur Veröffentlichung, Übermittlung oder Mitteilung
-    - aa) gemäß § 119 Abs. 1, 7, 8, 10 oder 12, § 122, § 123 Abs. 1 oder 4, § 126 oder § 127 oder
+    - aa) gemäß § 119 Abs. 1, 7 bis 9 oder 12, § 122, § 123 Abs. 1 oder 4, § 123a, § 126 oder § 127 oder
     - bb) gemäß einer aufgrund von § 119 Abs. 2, 6, 7 oder 9 oder § 123 Abs. 3 oder 6 erlassenen Verordnung der FMA
 nicht oder nicht rechtzeitig erfüllt oder
   - b) seine Verpflichtungen zur Veröffentlichung, Übermittlung oder Mitteilung gemäß § 119 Abs. 4 oder gemäß einer aufgrund von § 119 Abs. 5 zweiter und dritter Satz erlassenen Verordnung der FMA verletzt,
@@ -1268,7 +1306,8 @@ nicht oder nicht rechtzeitig erfüllt oder
 - 9. gegen die Anforderungen in Bezug auf die Auslagerung von Aufgaben gemäß § 22 verstößt,
 - 10. eine Anzeigepflicht gemäß § 83 nicht erfüllt,
 - 11. einen Beschuldigten entgegen einem gemäß § 153 Abs. 1 Z 10 verhängten Berufsverbot beschäftigt,
-begeht eine Verwaltungsübertretung und ist hinsichtlich der Z 1 bis 6, 9 bis 11 mit einer Geldstrafe bis zu 60 000 Euro und hinsichtlich Z 7 und 8 mit einer Geldstrafe bis 150 000 Euro zu bestrafen.
+- 12. gegen die Verpflichtung gemäß § 123a Abs. 3, sich eine Rechtsträgerkennung ausstellen zu lassen, verstößt,
+begeht eine Verwaltungsübertretung und ist hinsichtlich der Z 1 bis 6, 9 bis 12 mit einer Geldstrafe bis zu 60 000 Euro und hinsichtlich Z 7 und 8 mit einer Geldstrafe bis 150 000 Euro zu bestrafen.
 (2) Wer
 - 1. durch ungebührliches Verhalten den ordnungsgemäßen Handelsablauf und die Ruhe und Ordnung an der Börse stört,
 - 2. an Versammlungen, die ohne Konzession gemäß § 3 veranstaltet werden (Winkelbörsen), teilnimmt und die an ihnen erfolgten Abschlüsse oder Kurse öffentlich verbreitet,
@@ -1288,7 +1327,11 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 20 000 E
 - 2. eine ihm gemäß Titel II der Verordnung (EU) Nr. 600/2014 obliegende Veröffentlichungspflicht nicht erfüllt;
 - 3. eine ihm für den Widerruf der Zulassung eines Finanzinstruments vom Handel gemäß § 39 Abs. 8 obliegende Pflicht nicht erfüllt;
 - 4. eine ihm obliegende Meldepflicht im Hinblick auf die Einleitung des Verfahrens nach § 38 Abs. 4 gemäß § 39 Abs. 10 oder eine ihm obliegende Anzeigepflicht gemäß § 29 Abs. 8 nicht erfüllt;
-- 5. eine ihm obliegende Veröffentlichungspflicht gemäß § 28 Abs. 4 nicht erfüllt,
+- 5. eine ihm obliegende Veröffentlichungspflicht gemäß § 28 Abs. 4 nicht erfüllt;
+- 6. gegen die Verpflichtung zur Übermittlung der in § 48 Abs. 1, 2 und 4 genannten Informationen an die FMA gemäß § 48 Abs. 11, 12 oder 13 verstößt;
+- 7. gegen die Verpflichtung zur Übermittlung der in § 82 Abs. 2 Z 3, 4 und 6 genannten Informationen an die FMA gemäß § 82 Abs. 7, 8 oder 9 verstößt;
+- 8. gegen die Verpflichtung zur Übermittlung der in § 17 Abs. 2 und § 81 Abs. 2 und 3 genannten Informationen an die FMA gemäß § 92 Abs. 7 oder 8 verstößt;
+- 9. gegen die Verpflichtung, sich eine Rechtsträgerkennung ausstellen zu lassen, gemäß § 48 Abs. 14 oder § 82 Abs. 10 verstößt,
 begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen.
 (8) Wer als Verantwortlicher (§ 9 VStG) eines Börseunternehmens die Pflichten des § 7 Abs. 6 bis 9 und 11 verletzt, begeht eine Verwaltungsübertretung und ist von der FMA mit Freiheitsstrafe bis zu sechs Wochen oder mit einer Geldstrafe bis zu 150 000 Euro zu bestrafen.
 
@@ -1310,7 +1353,7 @@ innehaben, gegen die in § 105 Abs. 1 und § 106 angeführten Verpflichtungen ve
 § 109. Der jährliche Gesamtnettoumsatz ist jener, der im letzten geprüften Jahresabschluss ausgewiesen ist. Bei Wertpapierfirmen und Kreditinstituten ist der jährliche Gesamtnettoumsatz der Gesamtbetrag aller in Z 1 bis 7 der Anlage 2 zu § 43 BWG angeführten Erträge abzüglich der dort angeführten Aufwendungen; handelt es sich bei dem Unternehmen um eine Tochtergesellschaft, ist auf den jährlichen Gesamtnettoumsatz abzustellen, der im vorangegangenen Geschäftsjahr im konsolidierten Abschluss der Muttergesellschaft an der Spitze der Gruppe ausgewiesen ist. Soweit die FMA die Grundlagen für den jährlichen Gesamtumsatz nicht ermitteln oder berechnen kann, hat sie diese zu schätzen. Dabei sind alle Umstände zu berücksichtigen, die für die Schätzung von Bedeutung sind.
 
 ## § 110
-<!-- {"label":"§ 110","id":"NOR40195632","since":"2018-01-03"} -->
+<!-- {"label":"§ 110","id":"NOR40275956","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Veröffentlichungen von Maßnahmen und Sanktionen**
 § 110. (1) Maßnahmen gemäß § 93 Abs. 2 Z 4, Z 5, Z 7 und Z 9 bis 12, Abs. 5 und 7 sowie Geldstrafen gegen natürliche und juristische Personen wegen Verstößen gegen die in den §§ 105 und 106 angeführten Pflichten sind von der FMA unter Nennung der Namen der betroffenen Personen und unter Anführung der Art und des Charakters des zu Grunde liegenden Verstoßes umgehend auf der Internetseite der FMA bekannt zu machen.
@@ -1321,10 +1364,19 @@ innehaben, gegen die in § 105 Abs. 1 und § 106 angeführten Verpflichtungen ve
 - 3. die Durchführung laufender strafrechtlicher Ermittlungen gefährden würde.
 Liegen Gründe für eine anonyme Veröffentlichung gemäß Z 1 bis 3 vor und ist jedoch davon auszugehen, dass diese Gründe in absehbarer Zeit nicht mehr vorliegen werden, so kann die FMA von der Vornahme einer anonymen Veröffentlichung absehen und die Maßnahme oder Sanktion nach Wegfall der Gründe gemäß Z 1 bis 3 auch gemäß Abs. 1 bekannt machen.
 (4) Die FMA kann von einer Veröffentlichung gänzlich absehen, wenn eine Veröffentlichung gemäß Abs. 3 nicht ausreichend ist, um Gefahren für die Stabilität der Finanzmärkte eines Mitgliedstaats oder mehrerer Mitgliedstaaten der Europäischen Union abzuwenden oder wenn angesichts der Geringfügigkeit des Verstoßes die Verhältnismäßigkeit nur durch ein Absehen von einer Veröffentlichung gewahrt werden kann.
-(5) Wird einer Beschwerde oder einer Revision gegen einen Bescheid, der gemäß Abs. 1 oder 2 bekannt gemacht worden ist, in einem Verfahren vor dem Bundesverwaltungsgericht oder den Gerichtshöfen öffentlichen Rechts aufschiebende Wirkung zuerkannt, so hat die FMA dies in gleicher Weise bekannt zu machen.
+(5) Wird einer Beschwerde oder einer Revision gegen einen Bescheid, der gemäß Abs. 1 oder 2 bekannt gemacht worden ist, in einem Verfahren den Gerichtshöfen öffentlichen Rechts aufschiebende Wirkung zuerkannt, so hat die FMA dies in gleicher Weise bekannt zu machen.
 (6) Die FMA stellt sicher, dass jede Bekanntmachung sowie jede diesbezügliche Ergänzung im Einklang mit dieser Vorschrift vom Zeitpunkt ihrer Veröffentlichung an während eines Zeitraums von fünf Jahren auf ihrer Internetseite zugänglich bleibt. Dabei ist die Veröffentlichung personenbezogener Daten jedoch nur so lange aufrecht zu erhalten, so lange nicht eines der Kriterien gemäß Abs. 3 Z 1 bis 3 erfüllt werden würde oder dies die geltenden Datenschutzbestimmungen erfordern.
 (7) Hat die FMA eine Verwaltungsmaßnahme oder eine Sanktion der Öffentlichkeit bekannt gemacht, so unterrichtet sie ESMA gleichzeitig darüber.
 (8) Die FMA hat ESMA Sanktionen gemäß Abs. 1, die zwar verhängt, aber gemäß Abs. 2 Z 3 nicht bekanntgemacht wurden, sowie sämtliche Rechtsmittel im Zusammenhang mit Sanktionen und die Ergebnisse der Rechtsmittelverfahren mitzuteilen.
+(9) Die FMA ist für Informationen gemäß Abs. 1, 2 und 5 ESAPSammelstelle gemäß Art. 2 Nr. 2 der Verordnung (EU) 2023/2859 und hat diese Informationen im ESAP zugänglich zu machen.
+(10) Die Informationen gemäß Abs. 1, 2 und 5 haben für die Zwecke des Abs. 9 folgende Anforderungen zu erfüllen:
+- 1. Sie sind in einem datenextrahierbaren Format gemäß Art. 2 Nr. 3 der Verordnung (EU) 2023/2859 zu übermitteln und
+- 2. sie haben folgende Metadaten zu enthalten:
+  - a) alle Namen des Marktbetreibers, auf den sich die Informationen beziehen,
+  - b) soweit verfügbar, die Rechtsträgerkennung des Marktbetreibers gemäß Art. 7 Abs. 4 Buchstabe b der Verordnung (EU) 2023/2859,
+  - c) die Art der Informationen gemäß der Einstufung in Art. 7 Abs. 4 Buchstabe c der Verordnung (EU) 2023/2859 und
+  - d) eine Angabe, ob die Informationen personenbezogene Daten enthalten.
+(11) Die FMA kann für die Übermittlung gemäß Abs. 9 durch Verordnung ein bestimmtes Format nach Maßgabe von Abs. 10, zusätzlich beizufügende Metadaten und die Übermittlungsmodalitäten festlegen, wenn dies unter Berücksichtigung der unionsrechtlichen Vorgaben zweckmäßig erscheint. Die FMA ist als datenschutzrechtliche Verantwortliche gemäß Art. 4 Nr. 7 der Datenschutz-Grundverordnung im Zusammenhang mit den Aufgaben gemäß Abs. 9 zur Verarbeitung von personenbezogenen Daten im Sinne der Datenschutz-Grundverordnung ermächtigt.
 
 ## § 111
 <!-- {"label":"§ 111","id":"NOR40195633","since":"2018-01-03"} -->
@@ -1385,7 +1437,7 @@ Finanzinstrumente, die bis zum Zeitpunkt des Inkrafttretens des Bundesgesetzes B
 § 38 Abs. 5 ist auf Wertpapiere, die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes in der Fassung BGBl. I Nr. 150/2015 bereits zum amtlichen Handels gemäß § 64 BörseG in der Fassung BGBl. Nr. 555/1999 oder zum geregelten Freiverkehr gemäß § 67 BörseG in der Fassung BGBl. Nr. 555/1999 zugelassen sind, erst ab dem 1.1.2025 anzuwenden.
 
 ## § 118
-<!-- {"label":"§ 118","id":"NOR40195640","since":"2018-01-03"} -->
+<!-- {"label":"§ 118","id":"NOR40276299","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **2. Hauptstück**
 **Transparenzvorschriften und sonstige Pflichten der Emittenten**
@@ -1501,11 +1553,11 @@ Die FMA hat den von der Europäischen Kommission gemäß Art. 27 Abs. 2 bis 2c d
 - 5. festzustellen, dass ein Drittland aufgrund seiner Rechts- und Verwaltungsvorschriften die Gleichwertigkeit der Anforderungen an die Unabhängigkeit gemäß der Richtlinie 2004/109/EG sowie der einschlägigen Durchführungsmaßnahmen gewährleistet.
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR40195645","since":"2018-01-03"} -->
+<!-- {"label":"§ 123","id":"NOR40275957","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
-**Speichersystem und Behördenkompetenzen**
+**Speichersystem, ESAP-Sammelstelle und Behördenkompetenzen**
 § 123. (1) Veröffentlicht ein Emittent oder eine Person, die ohne Einverständnis des Emittenten die Zulassung von dessen Wertpapieren zum Handel an einem geregelten Markt beantragt hat, vorgeschriebene Informationen, so hat er oder sie diese Informationen gleichzeitig mit einem Veröffentlichungsbeleg dem Börseunternehmen und der FMA sowie der Oesterreichischen Kontrollbank AG (OeKB) zum Zwecke der Speicherung zu übermitteln. Die FMA darf diese Informationen auf ihrer Internetseite veröffentlichen. Die vorstehenden Verpflichtungen gelten nur bezüglich Emittenten, für die Österreich Herkunftsmitgliedstaat ist und gegenüber dem Börseunternehmen nur dann, wenn die Wertpapiere des Emittenten an einem geregelten Markt des Börseunternehmens zugelassen sind.
-(2) Die OeKB hat den Zugang zum Speichersystem auch über das europäische elektronische Zugangsportal zu ermöglichen.
+(2) Die OeKB fungiert im Rahmen ihrer Tätigkeit als Speichersystem nach Abs. 5 auch als ESAPSammelstelle für die Übermittlung von Informationen gemäß § 123a. Die OeKB ist als datenschutzrechtliche Verantwortliche gemäß Art. 4 Nr. 7 der Datenschutz-Grundverordnung im Zusammenhang mit diesen Informationen zur Verarbeitung von personenbezogenen Daten im Sinne der Datenschutz-Grundverordnung ermächtigt.
 (3) Die FMA hat den von der Europäischen Kommission gemäß Art. 27 Abs. 2 bis 2c der Richtlinie 2004/109/EG erlassenen Komitologiebestimmungen entsprechend durch Verordnung das Verfahren festzulegen, nach dem ein Emittent, ein Inhaber von Aktien oder anderen Finanzinstrumenten oder eine Person im Sinne des § 133 dem Börseunternehmen und der FMA Informationen gemäß Abs. 1 zu übermitteln hat, um eine Hinterlegung durch elektronische Hilfsmittel zu ermöglichen.
 (4) Ein Emittent oder eine Person, die die Zulassung zum Handel an einem geregelten Markt ohne Einverständnis des Emittenten beantragt hat, hat die vorgeschriebenen Informationen in einer Form bekannt zu geben, die in nicht diskriminierender Weise einen schnellen Zugang zu ihnen gewährleistet und sie dem amtlich bestellten System im Sinne des Abs. 5 zur Verfügung zu stellen. Der Emittent oder die Person, die ohne sein Einverständnis die Zulassung zum Handel an einem geregelten Markt beantragt hat, darf von Anlegern keine Gebühr für den Zugang zu den Informationen verlangen. Der Emittent muss auf Medien zurückgreifen, bei denen vernünftigerweise davon ausgegangen werden kann, dass sie die Informationen tatsächlich an die Öffentlichkeit in der gesamten Gemeinschaft weiterleiten. Sind Wertpapiere zum Handel lediglich an einem geregelten Markt in Österreich als Aufnahmemitgliedstaat, nicht aber im Herkunftsmitgliedstaat zugelassen, so hat die FMA die Veröffentlichung der vorgeschriebenen Informationen gemäß den Anforderungen dieses Absatzes sicherzustellen.
 (5) Die OeKB fungiert als amtlich bestelltes System für die zentrale Speicherung vorgeschriebener Informationen. Sie hat Mindestqualitätsnormen in Bezug auf Datensicherheit einzuhalten, Gewissheit über die Herkunft der Informationen, Zeitaufzeichnung und leichten Zugang der Endnutzer zu gewährleisten und sich auf das Hinterlegungsverfahren gemäß Abs. 1 abzustimmen. Sie ist berechtigt, für ihre Tätigkeit eine angemessene Vergütung zu verrechnen.
@@ -1513,9 +1565,27 @@ Die FMA hat den von der Europäischen Kommission gemäß Art. 27 Abs. 2 bis 2c d
 - 1. Mindestnormen für die Verbreitung vorgeschriebener Informationen gemäß Abs. 4;
 - 2. Mindestnormen für das zentrale Speicherungssystem gemäß Abs. 5.
 Die FMA kann auch eine Liste der Medien zusammenstellen und ständig aktualisieren, über die diese Informationen der Öffentlichkeit zur Kenntnis gebracht werden können.
+(7) Die FMA ist ESAPSammelstelle gemäß Art. 3 Abs. 2 der Verordnung (EU) 2023/2859 für die Erhebung von freiwillig übermittelter, in der Richtlinie 2004/109/EG angeführter Informationen. Die FMA kann für die Übermittlung dieser Daten durch Verordnung ein bestimmtes Format, zusätzlich beizufügende Metadaten und die Übermittlungsmodalitäten festlegen, wenn dies unter Berücksichtigung der unionsrechtlichen Vorgaben zweckmäßig erscheint. Die FMA ist als datenschutzrechtliche Verantwortliche gemäß Art. 4 Z 7 Datenschutz-Grundverordnung im Zusammenhang mit diesen Informationen zur Verarbeitung von personenbezogenen Daten im Sinne der Datenschutz-Grundverordnung ermächtigt.
+
+## § 123a
+<!-- {"label":"§ 123a","id":"NOR40275962","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
+
+**Übermittlung von Informationen für das ESAP**
+§ 123a. (1) Der Emittent oder jede andere Person, die ohne Zustimmung des Emittenten die Zulassung von dessen Wertpapieren zum Handel an einem geregelten Markt beantragt hat, hat die vorgeschriebenen Informationen gleichzeitig mit der Veröffentlichung gemäß § 123 Abs. 1 zum Zwecke der Zugänglichmachung über das ESAP an die OeKB zu übermitteln.
+(2) Die vorgeschriebenen Informationen sind in einem datenextrahierbaren Format oder, sofern nach Unionsrecht, insbesondere nach den gemäß Art. 23a Abs. 5 der Richtlinie 2004/109/EG erlassenen technischen Durchführungsstandards, oder nationalem Recht vorgeschrieben, in einem maschinenlesbaren Format zu übermitteln und haben folgende Metadaten zu enthalten:
+- 1. alle Namen des Emittenten, auf den sich die Informationen beziehen,
+- 2. die Rechtsträgerkennung des Emittenten gemäß Art. 7 Abs. 4 Buchstabe b der Verordnung (EU) 2023/2859,
+- 3. die Größenklasse des Emittenten gemäß Art. 7 Abs. 4 Buchstabe d der Verordnung (EU) 2023/2859,
+- 4. den Wirtschaftszweig bzw. die Wirtschaftszweige der wirtschaftlichen Tätigkeiten des Emittenten gemäß Art. 7 Abs. 4 Buchstabe e der Verordnung (EU) 2023/2859,
+- 5. die Art der Informationen gemäß der Einstufung in Art. 7 Abs. 4 Buchstabe c der Verordnung (EU) 2023/2859,
+- 6. eine Angabe, ob die Informationen personenbezogene Daten enthalten,
+- 7. weitere Angaben aufgrund eines gemäß Art. 23a Abs. 5 Buchstabe a der Richtlinie 2004/109/EG erlassenen technischen Durchführungsstandards.
+(3) Für die Zwecke von Abs. 2 Z 2 sind Emittenten verpflichtet sich eine Rechtsträgerkennung ausstellen zu lassen.
+(4) Soweit sich aus den Art. 5 Abs. 11, Art. 7 Abs. 4 der Verordnung (EU) 2023/2859, Art. 23a Abs. 5 der Richtlinie 2004/109/EG oder gemäß diesen Bestimmungen erlassenen technischen Durchführungsstandards der Kommission zusätzliche Metadaten oder weitere Spezifikationen zu Art und Weise der Übermittlung von Informationen ergeben, können diese von der Sammelstelle auch gegenüber den nach Abs. 1 zur Übermittlung Verpflichteten vorgesehen werden, wenn dies unter Berücksichtigung der unionsrechtlichen Vorgaben zweckmäßig erscheint.
+(5) Verwirft die OeKB eine nach Abs. 1 übermittelte Information gemäß den Bestimmungen des Art. 5 Abs. 2 oder 3 der Verordnung (EU) 2023/2859, so bleibt hiervon die Möglichkeit der Speicherung und des Zugangs der Information nach § 123 Abs. 5 unberührt.
 
 ## § 124
-<!-- {"label":"§ 124","id":"NOR40195646","since":"2018-01-03"} -->
+<!-- {"label":"§ 124","id":"NOR40275949","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **2. Abschnitt**
 **Melde- und Veröffentlichungspflichten**
@@ -1762,9 +1832,9 @@ innehaben, gegen die in § 141 angeführten Verpflichtungen verstoßen haben.
 Die Bestimmungen des VStG bleiben durch diese Ziffern unberührt. Die von der FMA gemäß § 141, § 142 und § 143 verhängten Geldstrafen fließen dem Bund zu.
 
 ## § 145
-<!-- {"label":"§ 145","id":"NOR40195667","since":"2018-01-03"} -->
+<!-- {"label":"§ 145","id":"NOR40275958","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
-§ 145. (1) Geldstrafen gegen natürliche und juristische Personen wegen Verstößen gegen die in § 141 angeführten Pflichten oder wegen Verstößen gegen § 119 Abs. 7, § 122, § 123 Abs. 1 oder 3 oder § 135 Abs. 1 oder gemäß einer aufgrund von § 119 Abs. 8 oder § 123 Abs. 2 oder 5 erlassenen Verordnung der FMA sind von der FMA, einschließlich der Identität der betroffenen Personen und der Informationen zu Art und Charakter des zu Grunde liegenden Verstoßes sowie gegebenenfalls der eingelegten Rechtsmittel, umgehend im Internet bekannt zu machen. Wenn ein Rechtsmittel nach der Bekanntmachung eingelegt wird, hat die FMA die Bekanntmachung entsprechend zu ändern.
+§ 145. (1) Geldstrafen gegen natürliche und juristische Personen wegen Verstößen gegen die in § 141 angeführten Pflichten oder wegen Verstößen gegen § 119 Abs. 7, § 122, § 123 Abs. 1 oder 3, § 123a oder § 135 Abs. 1 oder gemäß einer aufgrund von § 119 Abs. 8 oder § 123 Abs. 2 oder 5 erlassenen Verordnung der FMA sind von der FMA, einschließlich der Identität der betroffenen Personen und der Informationen zu Art und Charakter des zu Grunde liegenden Verstoßes sowie gegebenenfalls der eingelegten Rechtsmittel, umgehend im Internet bekannt zu machen. Wenn ein Rechtsmittel nach der Bekanntmachung eingelegt wird, hat die FMA die Bekanntmachung entsprechend zu ändern.
 (2) Die Bekanntgabe gemäß Abs. 1 hat auf anonymer Basis zu erfolgen, wenn eine namentliche Bekanntgabe
 - 1. einer sanktionierten natürlichen Person unverhältnismäßig wäre oder
 - 2. die Stabilität der Finanzmärkte eines Mitgliedstaats oder mehrerer Mitgliedstaaten der Europäischen Union gefährden würde oder
@@ -1773,6 +1843,12 @@ Die Bestimmungen des VStG bleiben durch diese Ziffern unberührt. Die von der FM
 Liegen Gründe für eine anonyme Veröffentlichung gemäß Z 1 bis 4 vor und ist jedoch davon auszugehen, dass diese Gründe in absehbarer Zeit nicht mehr vorliegen werden, so kann die FMA von der Vornahme einer anonymen Veröffentlichung absehen und die Sanktion nach Wegfall der Gründe gemäß Z 1 bis 4 auch gemäß Abs. 1 bekannt geben.
 (3) Der von einer Veröffentlichung Betroffene kann eine Überprüfung der Rechtmäßigkeit der Veröffentlichung gemäß Abs. 1 oder 2 in einem bescheidmäßig zu erledigenden Verfahren bei der FMA beantragen. Die FMA hat in diesem Falle die Einleitung eines solchen Verfahrens in gleicher Weise bekannt zu machen. Wird im Rahmen der Überprüfung die Rechtswidrigkeit der Veröffentlichung festgestellt, so hat die FMA die Veröffentlichung richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen. Wird einer Beschwerde gegen einen Bescheid, der gemäß Abs. 1 oder 2 bekannt gemacht worden ist, in einem Verfahren vor den Gerichtshöfen öffentlichen Rechts aufschiebende Wirkung zuerkannt, so hat die FMA dies in gleicher Weise bekannt zu machen. Die Veröffentlichung ist richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen, wenn der Bescheid aufgehoben wird.
 (4) Ist eine Veröffentlichung gemäß Abs. 1 oder 2 nicht aufgrund einer Entscheidung gemäß Abs. 3 zu widerrufen oder aus dem Internetauftritt zu entfernen, so ist sie für mindestens fünf Jahre aufrecht zu erhalten. Dabei ist die Veröffentlichung personenbezogener Daten jedoch nur so lange aufrecht zu erhalten, so lange nicht eines der Kriterien gemäß Abs. 2 Z 1 bis 4 erfüllt werden würde.
+(5) Die FMA ist ESAPSammelstelle für die Informationen gemäß Abs. 1 und hat diese Informationen im ESAP zugänglich zu machen. Die Informationen sind in einem datenextrahierbaren Format bereitzustellen und haben folgende Metadaten zu enthalten:
+- 1. alle Namen der natürlichen oder juristischen Personen, auf die sich die Informationen beziehen,
+- 2. soweit verfügbar die Rechtsträgerkennung der juristischen Person gemäß Art. 7 Abs. 4 Buchstabe b der Verordnung (EU) 2023/2859,
+- 3. die Art der Informationen gemäß der Einstufung in Art. 7 Abs. 4 Buchstabe c der Verordnung (EU) 2023/2859,
+- 4. eine Angabe, ob die Informationen personenbezogene Daten enthalten.
+(6) Die FMA ist als datenschutzrechtliche Verantwortliche gemäß Art. 4 Nr. 7 der Datenschutz-Grundverordnung im Zusammenhang mit den Aufgaben gemäß Abs. 5 zur Verarbeitung von personenbezogenen Daten im Sinne der Datenschutz-Grundverordnung ermächtigt.
 
 ## § 146
 <!-- {"label":"§ 146","id":"NOR40195668","since":"2018-01-03"} -->
@@ -1798,7 +1874,7 @@ Liegen Gründe für eine anonyme Veröffentlichung gemäß Z 1 bis 4 vor und ist
 § 149. Für die Verhängung von Verwaltungsstrafen gemäß den §§ 141 bis 143 ist in erster Instanz die FMA zuständig.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR40195672","since":"2018-01-03"} -->
+<!-- {"label":"§ 150","id":"NOR40275950","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **6. Abschnitt**
 **Übergangsbestimmungen**
@@ -1834,6 +1910,14 @@ Ab dem 1. Jänner 2020 sind alle Jahresfinanzberichte gemäß § 124 in einem ei
 **Aufsichtsbefugnisse**
 **Zuständige Behörde**
 § 152. Die FMA ist unbeschadet der Zuständigkeit der ordentlichen Gerichte die zuständige Behörde für die Zwecke der Verordnung (EU) Nr. 596/2014 über Marktmissbrauch (Marktmissbrauchsverordnung) und zur Aufhebung der Richtlinie 2003/6/EG und der Richtlinien 2003/124/EG, 2003/125/EG und 2004/72/EG, ABl. Nr. L 173 vom 12.06.2014 S. 1. Sie hat die Kommission, die ESMA und die anderen zuständigen Behörden der anderen Mitgliedstaaten hievon entsprechend in Kenntnis zu setzen. Die FMA hat die Anwendung der Bestimmungen dieser Verordnung im Inland, auf alle im Inland ausgeführten Handlungen und auf im Ausland ausgeführte Handlungen in Bezug auf Instrumente, die zum Handel an einem geregelten Markt zugelassen sind, für die eine Zulassung zum Handel auf einem solchen Markt beantragt wurde, die auf einer Versteigerungsplattform versteigert wurden oder die auf einem im Inland betriebenen multilateralen oder organisierten Handelssystem gehandelt werden oder für die eine Einbeziehung in den Handel auf einem multilateralen Handelssystem im Inland beantragt wurde, zu gewährleisten.
+
+## § 152a
+<!-- {"label":"§ 152a","id":"NOR40275963","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
+
+**ESAP-Sammelstelle**
+§ 152a. (1) Die FMA ist für die Informationen gemäß Art. 17 Abs. 1 und 2 und Art. 19 Abs. 3 der Verordnung (EU) Nr. 596/2014 ESAPSammelstelle im Sinne des Art. 2 Nr. 2 der Verordnung (EU) 2023/2859 gemäß Art. 21a Abs. 3 der Verordnung (EU) Nr. 596/2014 und hat diese Informationen im ESAP zugänglich zu machen.
+(2) Die FMA ist Sammelstelle im Sinne des Art. 2 Nr. 2 der Verordnung (EU) 2023/2859 gemäß Art. 3 Abs. 2 der Verordnung (EU) 2023/2859 für die Erhebung freiwillig übermittelter Informationen, die in der Verordnung (EU) Nr. 596/2014 angeführt sind.
+(3) Die FMA kann für die Übermittlung der Daten gemäß Abs. 1 und 2 durch Verordnung ein bestimmtes Format, zusätzlich beizufügende Metadaten und die Übermittlungsmodalitäten festlegen, wenn dies unter Berücksichtigung der unionsrechtlichen Vorgaben zweckmäßig erscheint. Die FMA ist als datenschutzrechtliche Verantwortliche gemäß Art. 4 Nr. 7 der Datenschutz-Grundverordnung im Zusammenhang mit den Aufgaben gemäß Abs. 1 und 2 zur Verarbeitung von personenbezogenen Daten im Sinne der Datenschutz-Grundverordnung ermächtigt.
 
 ## § 153
 <!-- {"label":"§ 153","id":"NOR40238338","since":"2021-11-01","amended_by":"BGBl. I Nr. 190/2021"} -->
@@ -1876,7 +1960,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 5 
 (2) Im Falle der vorsätzlichen Begehung der in Abs. 1 Z 1 und 3 bezeichneten Tat ist der Versuch strafbar.
 
 ## § 155
-<!-- {"label":"§ 155","id":"NOR40234482","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
+<!-- {"label":"§ 155","id":"NOR40275959","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Andere Verwaltungsübertretungen**
 § 155. (1) Wer
@@ -1885,7 +1969,10 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 5 
 - 3. seine Verpflichtungen in Bezug auf Insiderlisten gemäß Art. 18 der Verordnung (EU) Nr. 596/2014 nicht erfüllt oder gegen daran anknüpfende Verpflichtungen gemäß der aufgrund Art. 18 Abs. 9 der Verordnung (EU) Nr. 596/2014 erlassenen technischen Durchführungsstandards verstößt,
 - 4. seine Verpflichtungen in Bezug auf Eigengeschäfte gemäß Art. 19 der Verordnung (EU) Nr. 596/2014 nicht erfüllt oder gegen daran anknüpfende Verpflichtungen gemäß der aufgrund Art. 19 Abs. 15 der Verordnung (EU) Nr. 596/2014 erlassenen technischen Durchführungsstandards verstößt,
 - 5. entgegen Art. 20 Abs. 1 der Verordnung (EU) Nr. 596/2014 oder der aufgrund Art. 20 Abs. 3 der Verordnung (EU) Nr. 596/2014 erlassenen technischen Durchführungsstandards Anlageempfehlungen oder andere Informationen, durch die eine Anlagestrategie empfohlen oder vorgeschlagen wird, erstellt oder verbreitet,
-begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe bis zum Dreifachen des aus dem Verstoß gezogenen Nutzens einschließlich eines vermiedenen Verlustes, soweit sich der Nutzen beziffern lässt oder hinsichtlich der Z 1 und 2 mit einer Geldstrafe bis zu 1 Million Euro oder hinsichtlich der Z 3 bis 5 mit einer Geldstrafe bis zu 500 000 Euro zu bestrafen.
+- 6. gegen Art. 21a Abs. 1 der Verordnung (EU) Nr. 596/2014 verstößt, indem er die Informationen gemäß Art. 17 Abs. 1 und 2 der Verordnung (EU) Nr. 596/2014 nicht oder nicht in der vorgeschriebenen Weise gleichzeitig mit der Veröffentlichung dieser Informationen an die FMA übermittelt,
+- 7. gegen Art. 21a Abs. 2 der Verordnung (EU) Nr. 596/2014 verstößt, indem er sich keine Rechtsträgerkennung ausstellen lässt,
+- 8. gegen Art. 21a Abs. 1 der Verordnung (EU) Nr. 596/2014 verstößt, indem er die Informationen gemäß Art. 19 Abs. 3 der Verordnung (EU) Nr. 596/2014 nicht oder nicht in der vorgeschriebenen Weise gleichzeitig mit der Veröffentlichung dieser Informationen an die FMA übermittelt,
+begeht eine Verwaltungsübertretung und ist von der FMA hinsichtlich der Z 6 bis 8 mit einer Geldstrafe bis zu 60 000 Euro, hinsichtlich der Z 1 bis 5 mit einer Geldstrafe bis zum Dreifachen des aus dem Verstoß gezogenen Nutzens einschließlich eines vermiedenen Verlustes, soweit sich der Nutzen beziffern lässt oder hinsichtlich der Z 1 und 2 mit einer Geldstrafe bis zu 1 Million Euro oder hinsichtlich der Z 3 bis 5 mit einer Geldstrafe bis zu 500 000 Euro zu bestrafen.
 (Anm.: Abs. 2 aufgehoben durch Art. 2 Z 15, BGBl. I Nr. 98/2021)
 (3) Die FMA ist ermächtigt, mit Verordnung den in Art. 19 Abs. 8 der Verordnung (EU) Nr. 596/2014 festgelegten Schwellenwert auf Basis der Ermächtigung in Art. 19 Abs. 9 der Verordnung (EU) Nr. 596/2014 auf 20 000 Euro anzuheben, wenn dies der Verwaltungsvereinfachung dient und dem Informationsbedürfnis der Anleger zweckmäßig ist.
 (4) Bei Aufschub der Veröffentlichung von Insiderinformationen gemäß Art. 17 Abs. 4 der Verordnung (EU) Nr. 569/2014 hat der Emittent die FMA unmittelbar nach Offenlegung der Insiderinformation über den Aufschub zu informieren und der FMA auf Verlangen schriftlich zu erläutern, inwieweit die Voraussetzungen für einen Aufschub erfüllt wurden.
@@ -2193,6 +2280,18 @@ betraut.
 (4) Wer gegen die Bestimmungen der Verordnung (EU) Nr. 236/2012 oder Maßnahmen der FMA gemäß Art. 18 Abs. 1, 19 Abs. 2, 20 Abs. 2, 21 Abs. 1 oder 23 Abs. 1 der Verordnung (EU) Nr. 236/2012 verstößt, begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe bis zu 150 000 Euro zu bestrafen. Das VStG ist anzuwenden. Der Versuch ist strafbar. Ein erzielter Vermögensvorteil ist von der FMA als verfallen zu erklären. §§ 145 und 146 sind in Bezug auf eine Amtshandlung oder eine Sanktion wegen Verstößen nach diesem Absatz anzuwenden.
 (5) Die FMA übermittelt ESMA jährlich einen zusammenfassenden Bericht über alle gemäß Abs. 4 verhängten Sanktionen und ergriffenen Verwaltungsmaßnahmen. Im Falle einer öffentlichen Bekanntmachung gemäß Abs. 3 letzter Satz informiert die FMA zur gleichen Zeit ESMA darüber.
 
+## § 176a
+<!-- {"label":"§ 176a","id":"NOR40275964","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
+
+**ESAP-Sammelstelle**
+§ 176a. (1) Die FMA ist für die Informationen gemäß Art. 6 Abs. 1 der Verordnung (EU) Nr. 236/2012 die ESAPSammelstelle im Sinne des Art. 2 Nr. 2 der Verordnung (EU) 2023/2859 gemäß Art. 11a Abs. 3 der Verordnung (EU) Nr. 236/2012 und hat diese Informationen im ESAP zugänglich zu machen.
+(2) Die FMA ist Sammelstelle im Sinne des Art. 2 Nr. 2 der Verordnung (EU) 2023/2859 gemäß Art. 3 Abs. 2 der Verordnung (EU) 2023/2859 für die Erhebung freiwillig übermittelter Informationen, die in der Verordnung (EU) Nr. 236/2012 angeführt sind.
+(3) Die FMA kann für die Übermittlung der Daten gemäß Abs. 1 und 2 durch Verordnung ein bestimmtes Format, zusätzlich beizufügende Metadaten und die Übermittlungsmodalitäten festlegen, wenn dies unter Berücksichtigung der unionsrechtlichen Vorgaben zweckmäßig erscheint. Die FMA ist als datenschutzrechtliche Verantwortliche gemäß Art. 4 Nr. 7 der Datenschutz-Grundverordnung im Zusammenhang mit den Aufgaben gemäß Abs. 1 und 2 zur Verarbeitung von personenbezogenen Daten im Sinne der Datenschutz-Grundverordnung ermächtigt.
+(4) Wer
+- 1. gegen Art. 11a Abs. 1 der Verordnung (EU) Nr. 236/2012 verstößt, indem er die Informationen gemäß Art. 6 Abs. 1 der Verordnung (EU) Nr. 236/2012 nicht oder nicht in der vorgeschriebenen Weise gleichzeitig mit der Veröffentlichung dieser Informationen an die FMA übermittelt oder
+- 2. gegen Art. 11a Abs. 2 der Verordnung (EU) Nr. 236/2012 verstößt, indem er sich keine Rechtsträgerkennung ausstellen lässt,
+begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen.
+
 ## § 177
 <!-- {"label":"§ 177","id":"NOR40216696","since":"2019-06-10","amended_by":"BGBl. I Nr. 64/2019"} -->
 
@@ -2363,7 +2462,7 @@ Die Informationen nach diesem Absatz haben auf den Websites der Stimmrechtsberat
 begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von bis zu 25 000 Euro zu bestrafen. Eine Bestrafung gemäß der Z 6 hat zu entfallen, sofern von der in § 185 Abs. 1 vorgesehenen Möglichkeit der öffentlichen Erklärung, warum die Entscheidung gefallen ist, eine oder mehrere Anforderungen gemäß den Z 1 oder 2 nicht zu erfüllen, Gebrauch gemacht wurde.
 
 ## § 190
-<!-- {"label":"§ 190","id":"NOR40270483","since":"2025-09-29","amended_by":"BGBl. I Nr. 48/2025"} -->
+<!-- {"label":"§ 190","id":"NOR40276301","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **6. Hauptstück**
 **Schlussbestimmungen**
@@ -2423,7 +2522,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von
 § 192. Das Börseunternehmen hat auf Antrag eines Emittenten mit Bescheid die Umreihung von Wertpapieren vom Amtlichen Handel an jener Wertpapierbörse, an der nach seiner Satzung bestimmte Wertpapiere nicht (mehr) gehandelt werden dürfen, in den Amtlichen Handel einer anderen inländischen Wertpapierbörse, an der ein weiterer Handel nach der Satzung des die andere Börse leitenden und verwaltenden Börseunternehmens zulässig ist, auszusprechen. Der Umreihungsbescheid löst für sich allein keine Prospekt- oder sonstigen Publizitätspflichten des Emittenten aus.
 
 ## § 192a
-<!-- {"label":"§ 192a","id":"NOR40270480","since":"2025-09-29","amended_by":"BGBl. I Nr. 48/2025"} -->
+<!-- {"label":"§ 192a","id":"NOR40276302","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Umsetzungshinweis**
 § 192a. (1) Mit dem Bundesgesetz BGBl. I Nr. 107/2017 wird die Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, zuletzt geändert durch die Richtlinie (EU) 2016/1034, ABl. Nr. L 175 vom 23.06.2016 S. 8, in der Fassung der Berichtigung, ABl. Nr. L 64 vom 10.03.2017 S. 116 und die delegierte Richtlinie (EU) 2017/593 zur Ergänzung der Richtlinie 2014/65/EU im Hinblick auf den Schutz der Finanzinstrumente und Gelder von Kunden, Produktüberwachungspflichten und Vorschriften für die Entrichtung beziehungsweise Gewährung oder Entgegennahme von Gebühren, Provisionen oder anderen monetären oder nicht-monetären Vorteilen, ABl. Nr. L 87 vom 31.03.2017 S. 500 umgesetzt.
@@ -2444,7 +2543,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von
 § 193. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 194
-<!-- {"label":"§ 194","id":"NOR40271091","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 194","id":"NOR40275960","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Inkrafttreten**
 § 194. (1) Dieses Bundesgesetz tritt am 3. Jänner 2018 in Kraft. § 94 ist auf Geschäftsjahre der FMA anzuwenden, die nach dem 31. Dezember 2017 beginnen.
@@ -2461,6 +2560,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von
 (12) § 10 Abs. 1, § 11 Abs. 1, § 21 Abs. 1 Z 2, § 190 Abs. 5 Z 19 und 20 sowie § 192a Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2024 treten mit 17. Jänner 2025 in Kraft. § 21 Abs. 1 Z 3 tritt mit Ablauf des 16. Jänner 2025 außer Kraft.
 (13) Das Inhaltsverzeichnis hinsichtlich § 18, § 10 Abs. 6, 6a und 6b, § 15 Abs. 1a, die Überschrift zu § 18, § 19 Abs. 5, § 20 Abs. 1, 1b, 1c, 2, 4 und 6, § 21 Abs. 1 Z 8 bis 10, § 77 Abs. 3, § 80 Abs. 2a, § 92 Abs. 4, § 106 Abs. 1 Z 7, 35, 37 bis 40, 43, 46, 50 und 51, § 190 Abs. 4 Z 16 und Abs. 5 Z 13 sowie § 192a Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2025 treten mit 29. September 2025 in Kraft. Das Inhaltsverzeichnis hinsichtlich der §§ 16 und 76, § 16 samt Überschrift, § 76 samt Überschrift und § 106 Abs. 1 Z 42 treten mit Ablauf des 28. September 2025 außer Kraft.
 (14) § 140 Abs. 3 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
+(15) Das Inhaltsverzeichnis hinsichtlich der §§ 75a, 123, 123a, 152a und 176a, § 48 Abs. 11 bis 14, § 75a samt Überschrift, § 82 Abs. 7 bis 10, § 92 Abs. 6 bis 8, § 107 Abs. 1 Z 3 lit. a sublit. aa, Z 12, § 107 Abs. 1 Schlussteil, § 107 Abs. 7 Z 5 bis 9, § 110 Abs. 5 und 9 bis 11, § 118 Abs. 1 Z 18 bis 22, die Überschrift zu § 123 und § 123 Abs. 2 und Abs. 7, § 123a samt Überschrift, § 145 Abs. 1, 5 und 6, § 152a samt Überschrift, § 155 Abs. 1, § 176a samt Überschrift, § 190 Abs. 4 Z 8, 19 und 20 und Abs. 5 Z 12, 17, Z 21 und 22 und § 192a Abs. 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 123a, § 145 Abs. 1, Abs. 5 und 6 sind ab 10. Juli 2026 anzuwenden. § 152a und § 155 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 sind ab dem 10. Jänner 2028 anzuwenden. § 48 Abs. 11 bis 14, § 75a, § 82 Abs. 7 bis 10, § 92 Abs. 6 bis 8, § 110 Abs. 9 bis 11, § 123 Abs. 7 und § 176a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 sind ab dem 10. Jänner 2030 anzuwenden. Die FMA hat der ESMA bis zum 9. Jänner 2028 mitzuteilen, dass sie Sammelstelle gemäß Art. 21a Abs. 3 der Verordnung (EU) Nr. 596/2014 ist. Die FMA hat der ESMA bis zum 9. Jänner 2030 mitzuteilen, dass sie Sammelstelle gemäß Art. 87a Abs. 3 erster Unterabsatz der Richtlinie 2014/65/EU und Sammelstelle gemäß Art. 3 Abs. 2 der Verordnung (EU) 2023/2859 für die Erhebung freiwillig übermittelter Informationen ist, die in der Richtlinie 2004/109/EG, der Verordnung (EU) Nr. 236/2012, der Verordnung (EU) Nr. 596/2014, der Richtlinie 2014/65/EU und der Verordnung (EU) Nr. 600/2014 angeführt sind.
 
 ## § 195
 <!-- {"label":"§ 195","id":"NOR40216693","since":"2019-06-10","amended_by":"BGBl. I Nr. 64/2019"} -->
