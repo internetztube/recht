@@ -1465,7 +1465,13 @@ Finanzinstrumente, die bis zum Zeitpunkt des Inkrafttretens des Bundesgesetzes B
 - 14. Mitgliedstaat: jeder Staat, der dem Europäischen Wirtschaftsraum angehört;
 - 15. Person: eine natürliche oder eine juristische Person einschließlich eingetragener Personengesellschaften ohne Rechtspersönlichkeit und Investmentfonds gemäß § 3 Abs. 2 Z 30 InvFG 2011;
 - 16. förmliche Vereinbarung: eine rechtsverbindlich abgeschlossene Vereinbarung;
-- 17. geregelter Markt: ein geregelter Markt gemäß § 1 Z 2.
+- 17. geregelter Markt: ein geregelter Markt gemäß § 1 Z 2;
+- 18. ESAP: das zentrale europäische Zugangsportal (European Single Access Point), das gemäß der Verordnung (EU) 2023/2859 eingerichtet wird;
+- 19. datenextrahierbares Format: ein Format gemäß Art. 2 Nr. 3 der Verordnung (EU) 2023/2859;
+- 20. maschinenlesbares Format: ein Format gemäß Art. 2 Nr. 13 der Richtlinie (EU) 2019/1024;
+- 21. personenbezogene Daten: Daten gemäß Art. 4 Nr. 1 der Verordnung (EU) 2016/679;
+- 22. ESAP-Sammelstelle: eine Sammelstelle im Sinne von Art. 2 Nr. 2 der Verordnung (EU) 2023/2859.
+- 23. Nachhaltigkeitsberichterstattung: die Nachhaltigkeitsberichterstattung im Sinne von Art. 2 Nummer 18 der Richtlinie 2013/34/EU.
 (2) Die FMA hat den von der Europäischen Kommission gemäß Art. 27 Abs. 2 bis 2c der Richtlinie 2004/109/EG erlassenen Komitologiebestimmungen entsprechend durch Verordnung
 - 1. für die Zwecke des § 118 Abs. 1 Z 7 festzulegen, nach welchen Verfahren ein Emittent die Wahl des Herkunftsmitgliedstaats zu treffen hat;
 - 2. den Dreijahreszeitraum in Verbindung mit der Geschäftstätigkeit des Emittenten an etwaige neue gemeinschaftsrechtliche Bestimmungen über die Zulassung zum Handel an einem geregelten Markt anzupassen, wenn dies für die in § 118 Abs. 1 Z 7 in Verbindung mit § 1 Z 14 lit. a sublit. bb, lit. b, lit. c und lit. d genannte Wahl des Herkunftsmitgliedstaats angezeigt sein sollte;
@@ -1597,8 +1603,16 @@ Die FMA kann auch eine Liste der Medien zusammenstellen und ständig aktualisier
 - 2. den Lagebericht;
 - 3. Erklärungen, in denen die gesetzlichen Vertreter des Emittenten unter Angabe ihres Namens und ihrer Stellung bestätigen,
   - a) dass der im Einklang mit den maßgebenden Rechnungslegungsstandards aufgestellte Abschluss ihres Wissens ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage des Emittenten oder der Gesamtheit der in die Konsolidierung einbezogenen Unternehmen vermittelt;
-  - b) dass der Lagebericht den Geschäftsverlauf, das Geschäftsergebnis oder die Lage der Gesamtheit der in die Konsolidierung einbezogenen Unternehmen so darstellt, dass ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage entsteht, und dass er die wesentlichen Risiken und Ungewissheiten, denen sie ausgesetzt sind, beschreibt.
-(2) Ist der Emittent verpflichtet, einen Konzernabschluss aufzustellen, so hat der geprüfte Jahresabschluss den Konzernabschluss und den Jahresabschluss des Emittenten als Mutterunternehmen zu umfassen. Der Bestätigungsvermerk ist in vollem Umfang zusammen mit dem Jahresfinanzbericht zu veröffentlichen.
+  - b) dass der Lagebericht den Geschäftsverlauf, das Geschäftsergebnis oder die Lage der Gesamtheit der in die Konsolidierung einbezogenen Unternehmen so darstellt, dass ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage entsteht, dass er die wesentlichen Risiken und Ungewissheiten, denen sie ausgesetzt sind, beschreibt und gegebenenfalls, dass er im Einklang mit den Standards für die Nachhaltigkeitsberichterstattung nach Art. 29b der Richtlinie 2013/34/EU und mit den gemäß Art. 8 Abs. 4 der Verordnung (EU) 2020/852 angenommenen Spezifikationen erstellt wurde.
+(2) Ist der Emittent verpflichtet, einen Konzernabschluss aufzustellen, so hat der geprüfte Jahresabschluss den Konzernabschluss und den Jahresabschluss des Emittenten als Mutterunternehmen zu umfassen. Der Jahresabschluss, Konzernabschluss und Lagebericht sind im einheitlichen elektronischen Berichtsformat gemäß der delegierten Verordnung (EU) 2019/815 zur Ergänzung der Richtlinie 2004/109/EG im Hinblick auf technische Regulierungsstandards für die Spezifikation eines einheitlichen elektronischen Berichtsformats, ABl. Nr. L 143 vom 29.5.2019 S. 1, aufzustellen und in der Fassung des im genannten einheitlichen elektronischen Berichtsformat zu erstellenden Jahresfinanzberichtes dem bestellten Abschlussprüfer zur Prüfung zu übergeben. Der Bestätigungsvermerk und der Zusicherungsvermerk zur Nachhaltigkeitsberichterstattung nach Art. 28a der Richtlinie 2006/43/EG werden zusammen mit dem Jahresfinanzbericht vollständig veröffentlicht.
+
+## § 124a
+<!-- {"label":"§ 124a","id":"NOR40275951","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
+
+**Nachhaltigkeitsberichterstattung von ausländischen Emittenten**
+§ 124a. (1) Der Lagebericht des Emittenten ist gemäß den Art. 19, 19a, 20 und 29d Abs. 1 der Richtlinie 2013/34/EU aufzustellen und hat gegebenenfalls die gemäß Art. 8 Abs. 4 der Verordnung (EU) 2020/852 angenommenen Spezifikationen zu umfassen.
+(2) Ist der Emittent verpflichtet, einen konsolidierten Abschluss aufzustellen, so ist der konsolidierte Lagebericht gemäß den Art. 29, 29a und 29d Abs. 2 der Richtlinie 2013/34/EU aufzustellen und hat gegebenenfalls die gemäß Art. 8 Abs. 4 der Verordnung (EU) 2020/852 angenommenen Spezifikationen zu umfassen.
+(3) Der (konsolidierte) Lagebericht des Emittenten ist gemäß Art. 34 der Richtlinie 2013/34/EU zu prüfen und das Prüfungsurteil und die Erklärung zum Lagebericht sowie gegebenenfalls ein Prüfungsurteil über die Nachhaltigkeitsberichterstattung sind abzugeben.
 
 ## § 125
 <!-- {"label":"§ 125","id":"NOR40195647","since":"2018-01-03"} -->
@@ -1879,11 +1893,11 @@ Liegen Gründe für eine anonyme Veröffentlichung gemäß Z 1 bis 4 vor und ist
 **6. Abschnitt**
 **Übergangsbestimmungen**
 § 150. Nach Inkrafttreten dieses Bundesgesetzes gelten folgende Übergangsbestimmungen:
-- 1. (Zu § 124)
-Ab dem 1. Jänner 2020 sind alle Jahresfinanzberichte gemäß § 124 in einem einheitlichen elektronischen Berichtsformat zu erstellen sofern die FMA auf ihrer Internetseite bekannt gegeben hat, dass die gemäß Art. 4 Abs. 7 der Richtlinie 2013/50/EU durchzuführende Kosten-Nutzen-Analyse durch ESMA erfolgt ist.
+(Anm.: Z 1 aufgehoben durch Art. 17 Z 7, BGBl. I Nr. 6/2026)
 - 2. ( zu § 121 und § 145 Abs. 4)
 § 121 und § 145 Abs. 4 treten hinsichtlich der Pflichten für Zwecke der vorzunehmenden Datenverarbeitung mit 25. Mai 2018 außer Kraft. Die für Zwecke dieser Bestimmungen vorzunehmenden Datenverarbeitungen erfüllen die Voraussetzungen des Art. 35 Abs. 10 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, für einen Entfall der Datenschutz-Folgenabschätzung.
 § 121 und § 145 Abs. 4 sind hinsichtlich der Pflichten für Zwecke der vorzunehmenden Datenverarbeitung vor 25. Mai 2018 nicht anzuwenden, sofern die Anforderungen der Datenschutz-Grundverordnung eingehalten werden.
+- 3. § 124 Abs. 2 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2026 ist erstmals für Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2025 beginnen.
 
 ## § 151
 <!-- {"label":"§ 151","id":"NOR40195673","since":"2018-01-03"} -->
@@ -2477,7 +2491,8 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von
 - 5. Richtlinie (EU) 2016/2341 über die Tätigkeiten und die Beaufsichtigung von Einrichtungen der betrieblichen Altersversorgung, ABl. Nr. L 354 vom 23.12.2016 S. 37;
 - 6. Richtlinie 2003/71/EG betreffend den Prospekt, der beim öffentlichen Angebot von Wertpapieren oder bei deren Zulassung zum Handel zu veröffentlichen ist, und zur Änderung der Richtlinie 2001/34/EG, ABl. Nr. L 345 vom 31.12.2003 S. 64, zuletzt geändert durch die Richtlinie 2014/51/EU, ABl. Nr. L 153 vom 22.05.2014 S. 1;
 - 7. Richtlinie 2003/87/EG über ein System für den Handel mit Treibhausgasemissionszertifikaten in der Gemeinschaft und zur Änderung der Richtlinie 96/61/EG des Rates, ABl. Nr. L 275 vom 25.10.2003 S. 32, zuletzt geändert durch den Beschluss (EU) Nr. 2015/1814, ABl. Nr. L 264 vom 09.10.2015 S. 1;
-- 8. Richtlinie 2004/109/EG zur Harmonisierung der Transparenzanforderungen in Bezug auf Informationen über Emittenten, deren Wertpapiere zum Handel auf einem geregelten Markt zugelassen sind, und zur Änderung der Richtlinie 2001/34/EG, ABl. Nr. L 390 vom 31.12.2004 S. 38, zuletzt geändert durch die Richtlinie 2013/50/EU, ABl. Nr. L 294 vom 06.11.2013 S. 13;
+- 8. Richtlinie 2004/109/EG zur Harmonisierung der Transparenzanforderungen in Bezug auf Informationen über Emittenten, deren Wertpapiere zum Handel auf einem geregelten Markt zugelassen sind, und zur Änderung der Richtlinie 2001/34/EG, ABl. Nr. L 390 vom 31.12.2004 S. 38, in der Fassung der Richtlinie (EU) 2023/2864, ABl. Nr. L 2023/2864 vom 20.12.2023, in der Fassung der Berichtigung ABl. Nr. L 2024/90411 vom 15.07.2024;
+- 8a. Richtlinie 2006/43/EG über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, zur Änderung der Richtlinien 78/660/EWG und 83/349/EWG und zur Aufhebung der Richtlinie 84/253/EWG, ABl. Nr. L 157 vom 9.6.2006 S. 87;
 - 9. Richtlinie 2009/65/EG zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW), ABl. Nr. L 302 vom 17.11.2009 S. 32, zuletzt geändert durch die Richtlinie 2014/91/EU, ABl. Nr. L 257 vom 28.08.2014 S. 186;
 - 10. Richtlinie 2009/138/EG betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II), ABl. L 335 vom 25.11.2009 S. 1, zuletzt geändert durch die Richlinie (EU) 2016/2341, ABl. Nr. L 354 vom 23.12.2016 S. 37;
 - 11. Richtlinie 2011/61/EU über die Verwalter alternativer Investmentfonds und zur Änderung der Richtlinien 2003/41/EG und 2009/65/EG und der Verordnungen (EG) Nr. 1060/2009 und (EU) Nr. 1095/2010, ABl. Nr. L 174 vom 01.07.2011 S. 1, zuletzt geändert durch die Berichtigung, ABl. L 348 vom 21.12.2016 S. 83, zuletzt geändert durch die Richtlinie 2014/65/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349;
@@ -2487,7 +2502,10 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von
 - 15. Richtlinie 2013/50/EU zur Änderung der Richtlinie 2004/109/EG zur Harmonisierung der Transparenzanforderungen in Bezug auf Informationen über Emittenten, deren Wertpapiere zum Handel auf einem geregelten Markt zugelassen sind, der Richtlinie 2003/71/EG betreffend den Prospekt, der beim öffentlichen Angebot von Wertpapieren oder bei deren Zulassung zum Handel zu veröffentlichen ist, sowie der Richtlinie 2007/14/EG mit Durchführungsbestimmungen zu bestimmten Vorschriften der Richtlinie 2004/109/EG, ABl. Nr. L 294 vom 06.11.2013 S. 13, in der Fassung der Berichtigung, ABl. Nr. L 14 vom 18.01.2014 S. 35;
 - 16. Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, in der Fassung der Richtlinie 2024/2811, ABl. Nr. L 2024/2811 vom 14.11.2024;
 - 17. Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1;
-- 18. Richtlinie (EU) 2017/828 zur Änderung der Richtlinie 2007/36/EG im Hinblick auf die Förderung der langfristigen Mitwirkung der Aktionäre, ABl. Nr. L 132 vom 20.05.2017 S. 1.
+- 18. Richtlinie (EU) 2017/828 zur Änderung der Richtlinie 2007/36/EG im Hinblick auf die Förderung der langfristigen Mitwirkung der Aktionäre, ABl. Nr. L 132 vom 20.05.2017 S. 1;
+- 19. Richtlinie (EU) 2023/2864 zur Änderung bestimmter Richtlinien in Bezug auf die Einrichtung und die Funktionsweise des zentralen europäischen Zugangsportals, ABl. Nr. L 2023/2864 vom 20.12.2023, in der Fassung der Berichtigung ABl. Nr. L 2024/90411 vom 15.07.2024;
+- 20. Richtlinie (EU) 2019/1024 über offene Daten und die Weiterverwendung von Informationen des öffentlichen Sektors, ABl. L 172 vom 26.06.2019, S. 56.
+- 21. Richtlinie (EU) 2022/2464 zur Änderung der Verordnung (EU) Nr. 537/2014 und der Richtlinien 2004/109/EG, 2006/43/EG und 2013/34/EU hinsichtlich der Nachhaltigkeitsberichterstattung von Unternehmen, ABl. Nr. L 322 vom 16.12.2022 S. 15.
 (5) Soweit in diesem Bundesgesetz auf Verordnungen der Europäischen Union verwiesen wird, sind diese, sofern nichts Anderes angeordnet ist, in der nachfolgend genannten Fassung anzuwenden:
 - 1. Verordnung (EG) Nr. 45/2001 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten durch die Organe und Einrichtungen der Gemeinschaft und zum freien Datenverkehr, ABl. Nr. L 8 vom 12.01.2001 S. 1;
 - 2. Verordnung (EG) Nr. 1606/2002 betreffend die Anwendung internationaler Rechnungslegungsstandards, ABl. Nr. L 243 vom 19.07.2002 S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 297/2008, ABl. Nr. L 97 vom 09.04.2008 S. 62;
@@ -2500,15 +2518,18 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von
 - 9. Verordnung (EU) Nr. 236/2012 über Leerverkäufe und bestimmte Aspekte von Credit Default Swaps, ABl. Nr. L 86 vom 24.03.2012 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 909/2014, ABl. Nr. L 257 vom 28.08.2014 S. 1;
 - 10. Verordnung (EU) Nr. 648/2012 über OTC-Derivate, zentrale Gegenparteien und Transaktionsregister, ABl. Nr. L 201 vom 27.07.2012 S. 1, zuletzt geändert durch die delegierte Verordnung (EU) 2017/610, ABl. Nr. L 86 vom 31.03.2017 S. 3;
 - 11. Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 2016/1014, ABl. Nr. L 171 vom 29.06.2016 S. 153, in der Fassung der Berichtigung, ABl. Nr. L 20 vom 25.01.2017 S. 3;
-- 12. Richtlinie Richtlinie Verordnung (EU) Nr. 596/2014 über Marktmissbrauch (Marktmissbrauchsverordnung) und zur Aufhebung der Richtlinie 2003/6/EG und der Richtlinien 2003/124/EG, 2003/125/EG und 2004/72/EG ABl. Nr. L 173 vom 12.06.2014 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 2019/2115, ABl. Nr. L 320 vom 11.12.2019 S. 1.
+- 12. Verordnung (EU) Nr. 596/2014 über Marktmissbrauch (Marktmissbrauchsverordnung) und zur Aufhebung der Richtlinie 2003/6/EG und der Richtlinien 2003/124/EG, 2003/125/EG und 2004/72/EG ABl. Nr. L 173 vom 12.06.2014 S. 1, in der Fassung der Verordnung (EU) 2023/2869, ABl. Nr. L 2023/2869 vom 20.12.2023;
 - 13. Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84, in der Fassung der Verordnung (EU) 2024/2809, ABl. Nr. L 2024/2809 vom 14.11.2024;
 - 14. Verordnung (EU) Nr. 909/2014 zur Verbesserung der Wertpapierlieferungen und -abrechnungen in der Europäischen Union und über Zentralverwahrer sowie zur Änderung der Richtlinien 98/26/EG und 2014/65/EU und der Verordnung (EU) Nr. 236/2012, ABl. Nr. L 257 vom 28.08.2014 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 2016/1033, ABl. Nr. L 175 vom 30.06.2016 S. 1, in der Fassung der Berichtigung, ABl. Nr. L 349 vom 21.12.2016 S. 5;
 - 15. Delegierte Verordnung (EU) 2017/565 zur Ergänzung der Richtlinie 2014/65/EU in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie, ABl. Nr. L 87 S. 1;
 - 16. Delegierte Verordnung (EU) 2017/567 zur Ergänzung der Verordnung (EU) Nr. 600/2014 im Hinblick auf Begriffsbestimmungen, Transparenz, Portfoliokomprimierung und Aufsichtsmaßnahmen zur Produktintervention und zu den Positionen, ABl. Nr. L 87 S. 90, in der Fassung der Berichtigung, ABl. Nr. L 251 vom 29.09.2017 S. 30;
-- 17. Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1;
+- 17. Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 74 vom 04.03.2021 S. 35;
 - 18. die Verordnung (EU) 2017/1129 über den Prospekt, der beim öffentlichen Angebot von Wertpapieren oder bei deren Zulassung zum Handel an einem geregelten Markt zu veröffentlichen ist und zur Aufhebung der Richtlinie 2003/71/EG, ABl. Nr. L 168 vom 30.06.2017 S. 12;
 - 19. Verordnung (EU) 2018/1212 zur Festlegung von Mindestanforderungen zur Umsetzung der Bestimmungen der Richtlinie 2007/36/EG in Bezug auf die Identifizierung der Aktionäre, die Informationsübermittlung und die Erleichterung der Ausübung der Aktionärsrechte, ABl. Nr. L 223 vom 04.09.2018 S. 1;
-- 20. Verordnung (EU) 2022/2554 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011, ABl. Nr. L 333 vom 27.12.2022 S. 1.
+- 20. Verordnung (EU) 2022/2554 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011, ABl. Nr. L 333 vom 27.12.2022 S. 1;
+- 21. Verordnung (EU) 2023/2859 zur Einrichtung eines zentralen europäischen Zugangsportals für den zentralisierten Zugriff auf öffentlich verfügbare, für Finanzdienstleistungen, Kapitalmärkte und Nachhaltigkeit relevante Informationen, ABl. Nr. L 2023/2859 vom 20.12.2023, in der Fassung der Richtlinie (EU) 2024/1760, ABl. Nr. L 2024/1760 vom 05.07.2024;
+- 22. Verordnung (EU) 2023/2869 zur Änderung bestimmter Verordnungen in Bezug auf die Einrichtung und die Funktionsweise des zentralen europäischen Zugangsportals, ABl. Nr. L 2023/2869 vom 20.12.2023.
+- 23. Verordnung (EU) 2020/852 über die Einrichtung eines Rahmens zur Erleichterung nachhaltiger Investitionen und zur Änderung der Verordnung (EU) 2019/2088, ABl. Nr. L 198 vom 22.6.2020 S. 13.
 (6) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 
 ## § 191
@@ -2535,6 +2556,8 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von
 (8) Das Bundesgesetz BGBl. I Nr. 112/2024 dient der Umsetzung der Richtlinie (EU) 2022/2556 zur Änderung der Richtlinien 2009/65/EG, 2009/138/EG, 2011/61/EU, 2013/36/EU, 2014/59/EU, 2014/65/EU, (EU) 2015/2366 und (EU) 2016/2341 hinsichtlich der digitalen operationalen Resilienz im Finanzsektor, ABl. Nr. L 333 vom 27.12.2022 S. 153.
 (Anm.: Abs. 9 wurde nicht vergeben)
 (10) Das Bundesgesetz BGBl. I Nr. 48/2025 dient der Umsetzung der Richtlinie (EU) 2024/790 zur Änderung der Richtlinie 2014/65/EU über Märkte für Finanzinstrumente, ABl. Nr. L 2024/790 vom 08.03.2024 und dem Wirksamwerden der Verordnung (EU) 2024/791 zur Änderung der Verordnung (EU) Nr. 600/2014 in Bezug auf die Erhöhung der Datentransparenz, die Beseitigung von Hindernissen für die Entstehung konsolidierter Datenticker, die Optimierung der Handelspflichten und das Verbot der Annahme von Rückvergütungen für die Weiterleitung von Wertpapieraufträgen, ABl. Nr. L 2024/791 vom 08.03.2024.
+(11) Das Bundesgesetz BGBl. I Nr. 5/2026 dient der Umsetzung der Richtlinie (EU) 2023/2864 und dem wirksamen Vollzug der Verordnung (EU) 2023/2859 sowie der Verordnung (EU) 2023/2869.
+(12) Das Bundesgesetz BGBl. I Nr. 6/2026 dient der Umsetzung der Richtlinie (EU) 2022/2464.
 
 ## § 193
 <!-- {"label":"§ 193","id":"NOR40216692","since":"2019-06-10","amended_by":"BGBl. I Nr. 64/2019"} -->
