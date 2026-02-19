@@ -22,27 +22,30 @@ language_status: "official"
 - 3. für Sicherheiten im Zusammenhang mit der Teilnahme an einem System und für Sicherheiten im Zusammenhang mit Maßnahmen der Zentralbanken der Vertragsstaaten des EWR-Abkommens oder der Europäischen Zentralbank auf Grund ihrer besonderen Aufgabenstellung als Zentralbanken.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40234445","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
+<!-- {"label":"§ 2","id":"NOR40275661","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 § 2. (1) System im Sinne dieses Bundesgesetzes ist eine Vereinbarung über das Clearing, mit oder ohne Einschaltung einer zentralen Gegenpartei, oder die Durchführung von Zahlungs- und Übertragungsaufträgen gemäß § 10 nach gemeinsamen Regeln und vereinheitlichten Vorgaben, die
-- 1. von unbeschadet der Regelung in Abs. 3 zweiter Satz mindestens drei Teilnehmern geschlossen wird, ohne Mitrechnung des Betreibers des Systems, einer etwaigen Verrechnungsstelle, zentralen Gegenpartei oder Clearingstelle oder eines etwaigen indirekten Teilnehmers;
+- 1. von – unbeschadet der Regelung in Abs. 3 zweiter Satz – mindestens drei Teilnehmern geschlossen wird, ohne Mitrechnung des Betreibers des Systems, einer etwaigen Verrechnungsstelle, zentralen Gegenpartei oder Clearingstelle oder eines etwaigen indirekten Teilnehmers;
 - 2. dem Recht eines von den Teilnehmern gewählten Vertragsstaates des EWR-Abkommens unterliegt. Die Teilnehmer haben sich für das Recht eines Vertragsstaates des EWR-Abkommens zu entscheiden, in dem einer der Teilnehmer seine Hauptverwaltung hat;
 - 3. der Europäischen Wertpapier- und Marktaufsichtsbehörde gemäß Art. 10 Abs. 1 der Richtlinie 98/26/EG von dem Vertragsstaat des EWR-Abkommens, dessen Recht gemäß Z 2 maßgeblich ist, als dem Art. 2 lit. a dritter Gedankenstrich der Richtlinie 98/26/EG entsprechend, gemeldet worden ist.
 (2) Die Oesterreichische Nationalbank hat über Antrag der Teilnehmer eine dem inländischen Recht unterliegende Vereinbarung zur Durchführung von Zahlungs- und Übertragungsaufträgen gemäß § 10 nach gemeinsamen Regeln und vereinheitlichten Vorgaben, die den Voraussetzungen der Z 1 und 2 entspricht, durch Bescheid als System anzuerkennen, wenn die Regeln zweckdienlich sind. Sobald sie die Vereinbarung als System anerkannt hat, hat sie diese als dem Artikel 2 lit. a dritter Gedankenstrich der Richtlinie 98/26/EG entsprechend, sowie den Systembetreiber in ihrer Eigenschaft als gemäß Art. 10 Abs. 1 der Richtlinie 98/26/EG zuständige Stelle der Europäischen Wertpapier- und Marktaufsichtsbehörde – ESMA (Verordnung (EU) Nr. 1095/2010) zu melden.
 (3) Zur Vermeidung allfälliger Systemrisiken kann eine Vereinbarung im Sinne des Abs. 1 Z 1 und 2 auch dann als System anerkannt werden, wenn neben Zahlungs- und Übertragungsaufträgen gemäß § 10 in beschränktem Umfang andere Anlageinstrumente betreffende Aufträge ausgeführt werden sollen. Weiters, jedoch nicht für den vorgenannten Fall, kann zur Vermeidung allfälliger Systemrisiken eine Vereinbarung im Sinne des Abs. 1 als System anerkannt werden, wenn es sich um eine Vereinbarung bloß zwischen zwei Teilnehmern handelt, ohne Mitrechnung einer etwaigen Verrechnungsstelle, zentralen Gegenpartei oder Clearingstelle oder eines etwaigen indirekten Teilnehmers.
 (4) Als System gelten auch von den anderen Vertragsstaaten des EWR-Abkommens nach der Durchführung eines Verfahrens in der Art des Abs. 3 gemeldete Vereinbarungen. Ebenso hat die Oesterreichische Nationalbank Systeme, die sie gemäß Abs. 3 anerkannt hat, der Europäischen Kommission im Sinne des Abs. 2 zu melden.
+(4a) Systeme aus Drittstaaten stehen den Systemen gemäß Abs. 1 gleich, sofern sie im Wesentlichen den Anforderungen von Art. 2 Buchstabe a erster Spiegelstrich der Richtlinie 98/26/EG entsprechen. Die Oesterreichische Nationalbank hat über Antrag eines Teilnehmers diese Gleichwertigkeit durch Bescheid festzustellen.
 (5) Eine Vereinbarung zwischen interoperablen Systemen stellt kein System dar.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40234446","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
+<!-- {"label":"§ 3","id":"NOR40275662","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 § 3. (1) Institute sind:
-- 1. Österreichische Kreditinstitute und Kreditinstitute im Sinne des Art. 3 Z 1 der Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.06.2013 S. 338, einschließlich der in Art. 2 Abs. 5 derselben Richtlinie bezeichneten Institute;
+- 1. Österreichische Kreditinstitute und Kreditinstitute im Sinne des Art. 4 Abs. 1 Nr. 1 der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, einschließlich der in Art. 2 Abs. 5 der Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.06.2013 S.338, angeführten Einrichtungen;
 - 2. Wertpapierfirmen im Sinne des Art. 4 Abs. 1 Nr. 1 der Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, mit Ausnahme der in Art. 2 Abs. 1 derselben Richtlinie bezeichneten Institute;
 - 3. Körperschaften öffentlichen Rechts sowie Unternehmen, die mit einer öffentlichen Garantie ausgestattet sind;
-- 4. Unternehmen mit Hauptverwaltung außerhalb der Gemeinschaft, deren Tätigkeit der eines Kreditinstituts oder einer Wertpapierfirma der Gemeinschaft im Sinne von Z 1 und 2 entspricht,
-die Teilnehmer eines Systems sind und für die Erfüllung der finanziellen Verpflichtungen auf Grund von Zahlungs- und Übertragungsaufträgen innerhalb dieses Systems haften.
-(2) Führt ein dem inländischen Recht unterliegendes System ausschließlich Übertragungsaufträge gemäß § 10 Abs. 1 Z 2 durch, können auch andere als in Abs. 1 genannte Unternehmen, die für die Erfüllung der finanziellen Verpflichtungen auf Grund von Zahlungs- bzw. Überweisungsaufträgen innerhalb des Systems haften, als Institute anerkannt werden. Dies ist jedoch nur möglich, wenn dem System sonst mindestens drei Teilnehmer angehören, die unter eine der in Abs. 1 genannten Kategorien fallen, und die Oesterreichische Nationalbank dies über den Antrag der Teilnehmer im Einzelfall unter dem Aspekt des Systemsrisikos bewilligt.
+- 4. Unternehmen mit Hauptverwaltung außerhalb der Union, deren Tätigkeit der eines Kreditinstituts oder einer Wertpapierfirma der Union im Sinne von Z 1 und 2 entspricht;
+- 5. Zahlungsinstitute im Sinne des Art. 4 Nr. 4 der Richtlinie (EU) 2015/2366 über Zahlungsdienste im Binnenmarkt, zur Änderung der Richtlinien 2002/65/EG, 2009/110/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010 sowie zur Aufhebung der Richtlinie 2007/64/EG, ABl. Nr. L 337 vom 23.12.2015 S. 35, ausgenommen natürliche oder juristische Personen, für die eine Ausnahme gemäß Art. 32 oder 33 der Richtlinie (EU) 2015/2366 gilt;
+- 6. E-Geld-Institute im Sinne des Art. 2 Nr. 1 der Richtlinie 2009/110/EG über die Aufnahme, Ausübung und Beaufsichtigung der Tätigkeit von EGeld-Instituten, zur Änderung der Richtlinien 2005/60/EG und 2006/48/EG sowie zur Aufhebung der Richtlinie 2000/46/EG, ABl. Nr. L 267 vom 10.10.2009 S. 7, ausgenommen juristische Personen, für die eine Ausnahme gemäß Art. 9 Abs. 1 der Richtlinie 2009/110/EG gilt.
+(1a) Ein Institut gemäß Abs. 1 Z 1 bis 4, das Teilnehmer eines Systems ist, haftet für die Erfüllung der finanziellen Verpflichtungen aufgrund von Zahlungs- bzw. Übertragungsaufträgen innerhalb dieses Systems. Ein Institut gemäß Abs. 1 Z 5 und 6, das an einem System beteiligt ist, dessen Geschäft darin besteht, Zahlungs- bzw. Übertragungsaufträge gemäß § 10 Abs. 1 Z 1 auszuführen, haftet für die Erfüllung der finanziellen Verpflichtungen aufgrund dieser Zahlungs- bzw. Übertragungsaufträge innerhalb dieses Systems.
+(2) Führt ein dem inländischen Recht unterliegendes System ausschließlich Zahlungs- bzw. Übertragungsaufträge gemäß § 10 Abs. 1 Z 2 durch, können auch andere als in Abs. 1 genannte Unternehmen, die für die Erfüllung der finanziellen Verpflichtungen auf Grund von Zahlungs- bzw. Überweisungsaufträgen innerhalb des Systems haften, als Institute anerkannt werden. Dies ist jedoch nur möglich, wenn dem System sonst mindestens drei Teilnehmer angehören, die unter eine der in Abs. 1 genannten Kategorien fallen, und die Oesterreichische Nationalbank dies über den Antrag der Teilnehmer im Einzelfall unter dem Aspekt des Systemsrisikos bewilligt.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40234447","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
@@ -60,9 +63,9 @@ die Teilnehmer eines Systems sind und für die Erfüllung der finanziellen Verpf
 § 6. Die Clearingstelle ist eine Organisation, die für die Berechnung der Nettopositionen der Institute, einer etwaigen zentralen Gegenpartei und/oder einer etwaigen Verrechnungsstelle zuständig ist.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40234450","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
+<!-- {"label":"§ 7","id":"NOR40275663","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
-§ 7. Teilnehmer ist ein Institut, eine zentrale Gegenpartei, eine Verrechnungsstelle, eine Clearingstelle, ein Systembetreiber oder ein Clearingmitglied einer zentralen Gegenpartei mit Zulassung gemäß Art. 17 der Verordnung (EU) Nr. 648/2012.
+§ 7. Teilnehmer ist ein Institut, eine zentrale Gegenpartei, eine Verrechnungsstelle, eine Clearingstelle, ein Systembetreiber oder ein Clearingmitglied einer zentralen Gegenpartei mit Zulassung gemäß Art. 17 der Verordnung (EU) Nr. 648/2012. Je nach den Regeln des Systems kann ein und derselbe Teilnehmer als zentrale Gegenpartei, als Verrechnungsstelle oder als Clearingstelle auftreten oder alle diese Funktionen ganz oder teilweise ausüben.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40234451","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
@@ -166,9 +169,10 @@ Sicherheiten dieser Art können zur Befriedigung der besicherten Forderungen ver
 § 20. Die Oesterreichische Nationalbank hat die ihr gemäß § 75 Abs. 1 Z 3 IO erstatteten Mitteilungen unverzüglich an den Europäischen Ausschuss für Systemrisiken, die anderen Behörden gemäß Art. 6 Abs. 2 der Richtlinie 98/26/EG sowie der ESMA weiterzuleiten. Die Oesterreichische Nationalbank hat gemäß der Verordnung (EU) Nr. 1095/2010 für die Zwecke dieses Gesetzes mit der ESMA zusammenzuarbeiten. Die Oesterreichische Nationalbank hat der ESMA gemäß Artikel 35 der Verordnung (EU) Nr. 1095/2010 alle für die Ausführung ihrer Aufgaben erforderlichen Informationen zur Verfügung zu stellen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40122559","since":"2011-06-30","amended_by":"BGBl. I Nr. 91/2010"} -->
+<!-- {"label":"§ 21","id":"NOR40275664","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
-§ 21. Der Systembetreiber hat der Oesterreichischen Nationalbank mitzuteilen, wer seine Teilnehmer, einschließlich etwaiger indirekter Teilnehmer, sind, und hat ihr jede diesbezügliche Änderung unverzüglich mitzuteilen. Ein Systembetreiber, der diese Mitteilungen unterlässt, begeht eine Verwaltungsübertretung und ist von der Behörde mit Geldstrafe bis zu 30 000 Euro zu bestrafen.
+§ 21. (1) Der Systembetreiber gemäß § 2 Abs. 1 hat der Oesterreichischen Nationalbank mitzuteilen, wer seine Teilnehmer, einschließlich etwaiger indirekter Teilnehmer, sind, und hat ihr jede diesbezügliche Änderung unverzüglich mitzuteilen. Ein Systembetreiber, der diese Mitteilungen unterlässt, begeht eine Verwaltungsübertretung und ist von der Behörde mit Geldstrafe bis zu 30 000 Euro zu bestrafen.
+(2) Ein in Österreich niedergelassener Teilnehmer eines Systems aus einem Drittstaat gemäß § 2 Abs. 4a hat der Oesterreichischen Nationalbank seine Teilnahme an einem solchen System mitzuteilen und hat ihr jede diesbezügliche Änderung unverzüglich mitzuteilen.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12057966","since":"1999-12-10"} -->
@@ -181,12 +185,13 @@ Sicherheiten dieser Art können zur Befriedigung der besicherten Forderungen ver
 § 22a. Ein System, das vor dem 30. Juni 2011 mit Bescheid als System gemäß § 2 Abs. 2 anerkannt wurde, gilt für die Zwecke dieses Gesetzes weiterhin als anerkannt. Ein Zahlungs- und Transferauftrag, der vor dem 30. Juni 2011 in ein System eingebracht, aber erst nach diesem Zeitpunkt abgewickelt wurde, wird als Zahlungs- und Transferauftrag im Sinne dieses Gesetzes betrachtet.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40135010","since":"2011-12-29","amended_by":"BGBl. I Nr. 145/2011"} -->
+<!-- {"label":"§ 23","id":"NOR40275665","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 § 23. (1) Dieses Bundesgesetz tritt am 10. Dezember 1999 in Kraft.
 (2) § 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
 (3) § 2 Abs. 1, 2 und 5, § 3 Abs. 1 Z 1 und 2, § 7 Abs. 1 und 3, § 8, § 9, § 10 Abs. 1 Z 1, § 13, § 14, § 14a, § 14b, § 14c, § 15 Abs. 1, 2, 4 und 5, § 17, § 18, § 21 und § 22a in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2010 treten mit 30. Juni 2011 in Kraft.
 (4) § 2 Abs. 2, § 19, § 20 und § 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2011 treten mit 31. Dezember 2011 in Kraft.
+(5) § 2 Abs. 4a, § 3 Abs. 1 Z 1, 4 bis 6, Abs. 1a, Abs. 2, § 7 sowie § 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40135011","since":"2011-12-31","amended_by":"BGBl. I Nr. 145/2011"} -->
