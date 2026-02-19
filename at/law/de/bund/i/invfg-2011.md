@@ -163,6 +163,20 @@ nach Maßgabe von § 69 mit Ausnahme der in § 73 genannten Techniken und Instru
 (2) Im Hinblick auf das Erlöschen der Konzession finden die §§ 7 und 7a BWG Anwendung.
 (3) Eine Verwaltungsgesellschaft kann ihre Auflösung nicht beschließen, bevor ihr Recht zur Verwaltung aller OGAW gemäß § 60 geendet hat.
 
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR40275947","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
+
+**Veröffentlichung im ESAP**
+§ 7a. (1) Die Informationen über jede gemäß § 6 Abs. 3 erteilte Konzession sind von der FMA im europäischen Zugangsportal (European Single Access Point – ESAP) zugänglich zu machen, wobei die FMA Sammelstelle im Sinne von Art. 2 Nr. 2 der Verordnung (EU) 2023/2859 ist.
+(2) Die Informationen gemäß Abs. 1 haben die folgenden Anforderungen zu erfüllen:
+- 1. Sie sind in einem datenextrahierenden Format im Sinne von Art. 2 Nr. 3 der Verordnung (EU) 2023/2859 zu übermitteln und
+- 2. sie haben die folgenden Metadaten zu enthalten:
+  - a) alle Namen der Verwaltungsgesellschaft, auf die sich die Informationen beziehen;
+  - b) soweit verfügbar, die Rechtsträgerkennung der Verwaltungsgesellschaft gemäß Art. 7 Abs. 4 Buchstabe b der Verordnung (EU) 2023/2859;
+  - c) die Art der Informationen gemäß der Einstufung in Art. 7 Abs. 4 Buchstabe c der Verordnung (EU) 2023/2859;
+  - d) eine Angabe, ob die Informationen personenbezogene Daten enthalten.
+(3) Die FMA kann für die Übermittlung der Daten gemäß Abs. 1 durch Verordnung nach Maßgabe von Abs. 2 ein bestimmtes Format, zusätzlich beizufügende Metadaten und die Übermittlungsmodalitäten festlegen, wenn dies unter Berücksichtigung der unionsrechtlichen Vorgaben zweckmäßig erscheint.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40249868","since":"2023-02-01","amended_by":"BGBl. I Nr. 237/2022"} -->
 
@@ -1910,7 +1924,7 @@ Diese wesentlichen Elemente muss der Anleger verstehen können, ohne dass hierf�
 (4) Hinsichtlich der genauen Ausgestaltung des KID im Sinne der Abs. 1 bis 3 ist die Verordnung (EU) Nr. 583/2010 maßgeblich.
 
 ## § 136
-<!-- {"label":"§ 136","id":"NOR40239678","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
+<!-- {"label":"§ 136","id":"NOR40275940","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **4. Abschnitt**
 **Veröffentlichungen und Informationsmodalitäten**
@@ -1927,14 +1941,14 @@ Diese wesentlichen Elemente muss der Anleger verstehen können, ohne dass hierf�
 Die Rechenschaftsberichte und Halbjahresberichte müssen der Öffentlichkeit an den in der wesentlichen Anlegerinformation und im Prospekt genannten Stellen oder in anderer, von der FMA durch Verordnung genehmigter Form zugänglich sein. Die Abwicklungsberichte müssen der Öffentlichkeit in gleicher Art und Weise wie die Rechenschaftsberichte zugänglich sein.
 (3) Weiters hat der OGAW den Ausgabe-, Verkaufs-, Rücknahme- oder Auszahlungspreis seiner Anteile jedes Mal dann in geeigneter Weise, wenn eine Ausgabe, ein Verkauf, eine Rücknahme oder Auszahlung seiner Anteile stattfindet, zu veröffentlichen, mindestens aber zweimal im Monat. Die FMA kann einem OGAW jedoch gestatten, diese Veröffentlichung nur einmal monatlich vorzunehmen, sofern sich dies nicht nachteilig auf die Interessen der Anteilinhaber auswirkt.
 (4) Durch dieses Bundesgesetz angeordnete Veröffentlichungen können erfolgen:
-- 1. im Amtsblatt zur Wiener Zeitung oder sonst in wenigstens einer Zeitung mit Verbreitung im gesamten Bundesgebiet oder
+- 1. auf der elektronischen Verlautbarungs- und Informationsplattform des Bundes (EVI) oder sonst in wenigstens einer Zeitung mit Verbreitung im gesamten Bundesgebiet oder
 - 2. durch Zur-Verfügung-Stellen an das Publikum in gedruckter Form kostenlos beim Sitz der Verwaltungsgesellschaft oder, im Falle des Vertriebs von Anteilen von in einem anderen Mitgliedstaat bewilligten OGAW im Inland, beim Sitz des Kreditinstituts gemäß § 141 Abs. 1 oder
 - 3. in elektronischer Form auf der Internet-Seite der Verwaltungsgesellschaft und gegebenenfalls auf der Internet-Seite der die Anteile platzierenden oder verkaufenden Finanzintermediäre einschließlich der Zahlstellen oder
 - 4. in elektronischer Form auf der Internet-Seite einer von der FMA dazu gegen angemessene Vergütung beauftragten Einrichtung, wenn die FMA entschieden hat, diese Dienstleistung anzubieten.
 (5) Im Fall von Veröffentlichungen in elektronischer Form gemäß Abs. 4 Z 3 und 4 mit Ausnahme der nach Abs. 3 zu veröffentlichenden Angaben (Ausgabe- und Rücknahmepreis) muss dem Anleger von der Verwaltungsgesellschaft, vom Anbieter, von der die Zulassung zum Handel beantragenden Person oder von den Finanzintermediären, die die Anteile platzieren oder verkaufen, auf Verlangen eine Papierversion kostenlos zur Verfügung gestellt werden. Im Fall einer Veröffentlichung in Papierform gemäß Abs. 4 Z 2 hat die Verwaltungsgesellschaft auf Verlangen des Anlegers eine elektronische Version gemäß § 133 zu übermitteln.
 
 ## § 137
-<!-- {"label":"§ 137","id":"NOR40245910","since":"2023-01-01","amended_by":"BGBl. I Nr. 112/2022"} -->
+<!-- {"label":"§ 137","id":"NOR40275941","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Information an die FMA**
 § 137. (1) Ein in Österreich bewilligter OGAW hat der FMA
@@ -1944,10 +1958,12 @@ Die Rechenschaftsberichte und Halbjahresberichte müssen der Öffentlichkeit an 
 zu übermitteln. Die in Z 1 und 2 genannten Unterlagen sind der FMA im Wege der Meldestelle (§ 23 KMG 2019) gemäß § 129 Abs. 2 zu übermitteln. Auf Ersuchen der zuständigen Behörden des Herkunftmitgliedstaates der Verwaltungsgesellschaft hat der OGAW die Unterlagen gemäß Z 1 bis 3 auch diesen Behörden zu Verfügung zu stellen.
 (2) Zusätzlich zu den in Abs. 1 genannten Unterlagen hat der in Österreich bewilligte Feeder-OGAW der FMA den Prospekt, das in § 134 genannte KID einschließlich jeder einschlägigen Änderung sowie die Rechenschaftsberichte und Halbjahresberichte des Master-OGAW innerhalb der Fristen des Abs. 3 in deutscher oder englischer Sprache oder sonst entsprechend dem Sprachenregime gemäß Art. 27 der Verordnung (EU) 2017/1129 zu übermitteln.
 (3) Der geprüfte Rechenschaftsbericht und der Prüfbericht über den Rechenschaftsbericht oder im Falle der Abwicklung der Abwicklungsbericht und der Prüfbericht über den Abwicklungsbericht sind von der Verwaltungsgesellschaft längstens innerhalb von vier Monaten nach Abschluss des Rechnungsjahres des OGAW der FMA vorzulegen. Der Halbjahresbericht ist der FMA innerhalb von zwei Monaten nach Ende des Berichtszeitraumes vorzulegen.
+(3a) Die Informationen gemäß Abs. 1 sind der FMA als ESAPSammelstelle jedoch jedenfalls gleichzeitig mit deren Veröffentlichung zum Zwecke der Zugänglichmachung über das zentrale europäische Zugangsportal (European Single Access Point – ESAP) zu übermitteln. Die Informationen sind selbst dann spätestens gleichzeitig mit deren Veröffentlichung an die FMA zu übermitteln, wenn dies zu einer Unterschreitung der unter Abs. 3 angeführten Fristen führt. Die FMA fungiert betreffend diese Informationen als Sammelstelle im Sinne des Art. 2 Nr. 2 der Verordnung (EU) 2023/2859. Die FMA ist als datenschutzrechtliche Verantwortliche gemäß Art. 4 Nr. 7 der Datenschutz-Grundverordnung im Zusammenhang mit diesen Informationen zur Verarbeitung von personenbezogenen Daten im Sinne der Datenschutz-Grundverordnung ermächtigt.
+(3b) Die FMA kann für die Übermittlung der Daten gemäß Abs. 3a durch Verordnung, nach Maßgabe von Abs. 138 Abs. 9 ein bestimmtes Format, zusätzlich beizufügende Metadaten und die Übermittlungsmodalitäten festlegen, wenn dies unter Berücksichtigung der unionsrechtlichen Vorgaben zweckmäßig erscheint.
 (4) Hat die Verwaltungsgesellschaft oder gegebenenfalls Investmentgesellschaft ein Basisinformationsblatt im Sinne der Verordnung (EU) Nummer 1286/2014 erstellt, ist kein Kundeninformationsdokument gemäß Abs. 1 und 2 zu übermitteln und gemäß Abs. 1 zur Verfügung zu stellen.
 
 ## § 138
-<!-- {"label":"§ 138","id":"NOR40245911","since":"2023-01-01","amended_by":"BGBl. I Nr. 112/2022"} -->
+<!-- {"label":"§ 138","id":"NOR40275942","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Zeitpunkt und Art der Bereitstellung von Prospekt, KID und Rechenschaftsberichten für die Anleger**
 § 138. (1) Die Verwaltungsgesellschaft hat für jeden OGAW, den sie verwaltet und den sie direkt oder über eine andere natürliche oder juristische Person, die in ihrem Namen und unter ihrer vollen und unbedingten Haftung handelt, verkauft, den Anlegern rechtzeitig vor der angebotenen Zeichnung der Anteile des OGAW
@@ -1968,6 +1984,15 @@ zur Verfügung zu stellen.
 (6) Weiters ist im Falle einer Verschmelzung den Anteilinhabern des übertragenden OGAW eine aktuelle Fassung des Kundeninformationsdokuments des übernehmenden OGAW gemäß § 133 zu dem in § 120 Abs. 6 angegebenen Zeitpunkt zur Verfügung zu stellen. Werden aufgrund der vorgeschlagenen Verschmelzung Änderungen am Kundeninformationsdokument für die Anleger des übernehmenden OGAW vorgenommen, so ist das geänderte Kundeninformationsdokument den Anteilinhabern des übernehmenden OGAW gemäß § 133 zu dem in § 120 Abs. 6 angegebenen Zeitpunkt zu übermitteln.
 (7) Ein in Österreich bewilligter OGAW hat den Anlegern in Österreich sämtliche Unterlagen und Informationen gemäß diesem Hauptstück jedenfalls in deutscher Sprache zur Verfügung zu stellen. Im Hinblick auf einen in einem anderen Mitgliedstaat bewilligten OGAW gilt § 142.
 (8) Hat die Verwaltungsgesellschaft oder gegebenenfalls Investmentgesellschaft ein Basisinformationsblatt im Sinne der Verordnung (EU) Nummer 1286/2014 bereitgestellt und auf ihrer Website veröffentlicht, gelten die Vorgaben gemäß Abs. 1 Z 1, Abs. 2, Abs. 3 Z 1, Abs. 5 und Abs. 6 als erfüllt. Abs. 4 ist mit der Maßgabe anzuwenden, dass die im Basisinformationsdokument beschriebene Form zu befolgen ist.
+(9) Die Informationen gemäß § 137 Abs. 1 haben für die Zwecke des § 137 Abs. 3a die nachstehenden Anforderungen zu erfüllen:
+- 1. Sie sind in einem datenextrahierbaren Format im Sinne von Art. 2 Nr. 3 der Verordnung (EU) 2023/2859 oder, sofern nach Unionsrecht, insbesondere nach den gemäß Art. 82b Abs. 6 der Richtlinie 2009/65/EG erlassenen technischen Durchführungsstandards, vorgeschrieben, in einem maschinenlesbaren Format gemäß Art. 2 Nr. 4 der Verordnung (EU) 2023/2859 zu übermitteln;
+- 2. sie haben die folgenden Metadaten zu enthalten:
+  - a) alle Namen des OGAW, auf den sich die Informationen beziehen;
+  - b) die Rechtsträgerkennung des OGAW gemäß Art. 7 Abs. 4 Buchstabe b der Verordnung (EU) 2023/2859;
+  - c) die Größenklasse des OGAW gemäß Artikel 7 Abs. 4 Buchstabe d der Verordnung (EU) 2023/2859;
+  - d) die Art der Informationen gemäß der Einstufung in Art. 7 Abs. 4 Buchstabe c der Verordnung (EU) 2023/2859;
+  - e) eine Angabe, ob die Informationen personenbezogene Daten enthalten.
+(10) Für die Zwecke des Abs. 9 Z 2 lit. b sind OGAW verpflichtet, sich eine Rechtsträgerkennung ausstellen zu lassen.
 
 ## § 139
 <!-- {"label":"§ 139","id":"NOR40245912","since":"2022-07-20","amended_by":"BGBl. I Nr. 112/2022"} -->
@@ -2023,7 +2048,7 @@ Die in Z 1 und 2 genannten Informationen enthalten eine eindeutige Beschreibung 
 (7) Die FMA hat im Rahmen der Vollziehung der Abs. 1 bis 6 Aufgaben und Befugnisse gemäß §§ 11 Abs. 4, 38 Abs. 1 und 6, 143 Abs. 1 Z 1 und 2, 157 Abs. 7, 158 Abs. 3 und 162 Abs. 1 und 2, einschließlich der Möglichkeit, die Vorlage von Angaben zu verlangen, die erforderlich sind, um die Einhaltung der für diese OGAW maßgebenden Bestimmungen, für die die FMA verantwortlich ist, zu beaufsichtigen und Maßnahmen im Falle einer Verletzung einer dieser Bestimmungen zu setzen. Unbeschadet sonstiger Überwachungstätigkeiten und Aufsichtsbefugnisse gemäß §§ 11 Abs. 4, 38 Abs. 1, 143 Abs. 1 Z 1 und 2 und Abs. 2 hat die FMA ab dem Datum der Übermittlung gemäß Abs. 6 davon abzusehen, dem betroffenen OGAW vorzuschreiben, dass dieser die Einhaltung der in Art. 5 der Verordnung (EU) 2019/1156 genannten nationalen Rechts- und Verwaltungsvorschriften, die die Vertriebsanforderungen regeln, nachweisen muss.
 
 ## § 140
-<!-- {"label":"§ 140","id":"NOR40239682","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
+<!-- {"label":"§ 140","id":"NOR40275939","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Vertrieb von Anteilen von in einem anderen Mitgliedstaat bewilligten OGAW im Inland**
 § 140. (1) Die Anteile eines von einem anderen Mitgliedstaat bewilligten OGAW dürfen in Österreich vertrieben werden, sobald der FMA die vollständigen Unterlagen und Informationen gemäß § 139 Abs. 1 und 1a und die Bescheinigung gemäß § 139 Abs. 2 von der zuständigen Behörde des Herkunftmitgliedstaates des OGAW übermittelt wurden.
@@ -2074,6 +2099,14 @@ durch Verwaltungsgesellschaften mit Sitz im Inland laufend zu überwachen. Dazu 
 (2) § 23 KMG 2019 betreffend die Aufgaben der Meldestelle gilt auch für den Anwendungsbereich dieses Bundesgesetzes.
 (3) Die FMA und die Oesterreichische Nationalbank arbeiten zur wirksamen Erfüllung ihrer jeweiligen Aufgaben nach Maßgabe des BWG und dieses Bundesgesetzes zusammen.
 (4) Bei der Zusammenarbeit mit anderen Behörden ist § 72 BWG anzuwenden.
+
+## § 143a
+<!-- {"label":"§ 143a","id":"NOR40275948","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
+
+**ESAP-Sammelstelle für die Verordnung (EU) 2019/2088 und freiwillig übermittelte Informationen**
+§ 143a. (1) Die FMA ist Sammelstelle im Sinne des Art. 2 Nr. 2 der Verordnung (EU) 2023/2859 gemäß Art. 18a Abs. 1 und 3 der Verordnung (EU) 2019/2088 für Verwaltungsgesellschaften und hat diese Informationen im ESAP zugänglich zu machen. Die FMA ist als datenschutzrechtliche Verantwortliche gemäß Art. 4 Nr. 7 der Datenschutz-Grundverordnung im Zusammenhang mit diesen Informationen zur Verarbeitung von personenbezogenen Daten im Sinne der Datenschutz-Grundverordnung ermächtigt.
+(2) Die FMA ist Sammelstelle im Sinne des Art. 2 Nr. 2 der Verordnung (EU) 2023/2859 gemäß Art. 3 Abs. 2 der Verordnung (EU) 2023/2859 für die Erhebung freiwillig übermittelter Informationen, die in der Richtlinie 2009/65/EG und der Verordnung (EU) 2019/2088, sofern die Informationen von Verwaltungsgesellschaften übermittelt wurden, angeführt sind.
+(3) Die FMA kann für die Übermittlung der Daten gemäß Abs. 1 und 2 durch Verordnung ein bestimmtes Format, zusätzlich beizufügende Metadaten und die Übermittlungsmodalitäten festlegen, wenn dies unter Berücksichtigung der unionsrechtlichen Vorgaben zweckmäßig erscheint.
 
 ## § 144
 <!-- {"label":"§ 144","id":"NOR40204826","since":"2018-08-21","amended_by":"BGBl. I Nr. 67/2018"} -->
@@ -2168,7 +2201,7 @@ Die FMA kann bei der Übermittlung der Informationen darauf hinweisen und im Fal
 (Anm.: Abs. 2 aufgehoben durch Art. 16 Z 8, BGBl. I Nr. 118/2016)
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR40173473","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
+<!-- {"label":"§ 150","id":"NOR40275943","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Veröffentlichungen**
 § 150. (1) Soferne es sich nicht um Maßnahmen mit Ermittlungscharakter handelt, hat die FMA rechtskräftig angeordnete Maßnahmen nach § 148 Abs. 1, 2 und 5 mitsamt der Identität der betroffenen Personen und den Informationen zu Art und Charakter des zu Grunde liegenden Verstoßes umgehend im Internet bekannt zu machen, nachdem die betreffende Person über die Entscheidung, mit der die Maßnahme verhängt wurde, unterrichtet wurde. Die Veröffentlichung ist auch um jede gerichtliche dem Grunde nach bestätigende Entscheidung zu ergänzen.
@@ -2180,6 +2213,15 @@ Die FMA kann bei der Übermittlung der Informationen darauf hinweisen und im Fal
   - a) die Stabilität der Finanzmärkte nicht gefährdet wird oder
   - b) bei Maßnahmen, die als geringfügig angesehen werden, bei einer Bekanntmachung solcher Entscheidungen die Verhältnismäßigkeit gewahrt ist.
 Wird entschieden, eine Sanktion oder eine Maßnahme in anonymisierter Form bekanntzumachen, kann die Bekanntmachung der einschlägigen Angaben um einen angemessenen Zeitraum aufgeschoben werden, wenn davon auszugehen ist, dass die Gründe für eine anonymisierte Bekanntmachung im Laufe dieses Zeitraums wegfallen werden.
+(3a) Die Informationen gemäß Abs. 1 bis 3 sind von der FMA im ESAP zugänglich zu machen, wobei die FMA Sammelstelle im Sinne des Art. 2 Nr. 2 der Verordnung (EU) 2023/2859 ist.
+(3b) Die Informationen gemäß Abs. 1 bis 3 haben für die Zwecke des Abs. 3a die folgenden Anforderungen zu erfüllen:
+- 1. Sie sind in einem datenextrahierbaren Format im Sinne von Art. 2 Nr. 3 der Verordnung (EU) 2023/2859 zu übermitteln;
+- 2. sie haben die folgenden Metadaten zu enthalten:
+  - a) alle Namen der Verwaltungsgesellschaft, auf die sich die Informationen beziehen;
+  - b) soweit verfügbar, die Rechtsträgerkennung der Verwaltungsgesellschaft gemäß Art. 7 Abs. 4 Buchstabe b der Verordnung (EU) 2023/2859;
+  - c) die Art der Informationen gemäß der Einstufung in Art. 7 Abs. 4 Buchstabe c der Verordnung (EU) 2023/2859;
+  - d) eine Angabe, ob die Informationen personenbezogene Daten enthalten.
+(3c) Die FMA kann für die Übermittlung der Daten gemäß Abs. 3a durch Verordnung, nach Maßgabe des Abs. 3b, ein bestimmtes Format, zusätzlich beizufügende Metadaten und die Übermittlungsmodalitäten festlegen, wenn dies unter Berücksichtigung der unionsrechtlichen Vorgaben zweckmäßig erscheint. Die FMA ist als datenschutzrechtliche Verantwortliche gemäß Art. 4 Nr. 7 der Datenschutz-Grundverordnung im Zusammenhang mit den Aufgaben gemäß Abs. 3a zur Verarbeitung von personenbezogenen Daten im Sinne der Datenschutz-Grundverordnung ermächtigt.
 (4) Die FMA kann durch Kundmachung im Internet, Abdruck im „Amtsblatt zur Wiener Zeitung“ oder in einer Zeitung mit Verbreitung im gesamten Bundesgebiet die Öffentlichkeit informieren, dass eine namentlich genannte natürliche oder juristische Person (Person) zur Ausgabe von OGAW-Anteilen (§ 50 Abs. 1), zur Verwaltung von Investmentfonds (§ 1 Abs. 1 Z 13 BWG in Verbindung mit § 5 Abs. 2 Z 1 und 2 dieses Bundesgesetzes) oder zur Anlageberatung oder Verwahrung (§ 5 Abs. 2 Z 4) nicht berechtigt ist, sofern diese Person dazu Anlass gegeben hat und eine Information der Öffentlichkeit nach Art und Schwere des Verstoßes erforderlich ist, die Stabilität der Finanzmärkte nicht ernstlich gefährdet ist, nicht nachteilig für die Interessen der Anleger ist und im Hinblick auf mögliche Nachteile des Betroffenen verhältnismäßig ist. Diese Veröffentlichungsmaßnahmen können auch kumulativ getroffen werden. Diese Person muss in der Veröffentlichung eindeutig identifizierbar sein; zu diesem Zweck können, soweit der FMA bekannt, auch Geschäftsanschrift oder Wohnanschrift und Firmenbuchnummer, Internetadresse, Telefonnummer und Telefaxnummer angegeben werden.
 (5) Der von einer Veröffentlichung Betroffene kann eine Überprüfung der Rechtmäßigkeit der Veröffentlichung gemäß Abs. 1, 2, 3 oder 4 in einem bescheidmäßig zu erledigenden Verfahren bei der FMA beantragen. Die FMA hat in diesem Falle die Einleitung eines solchen Verfahrens in gleicher Weise bekannt zu machen. Wird im Rahmen der Überprüfung die Rechtswidrigkeit der Veröffentlichung festgestellt, so hat die FMA die Veröffentlichung richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen. Wird einem Rechtsmittel gegen eine Maßnahme oder Sanktion, die gemäß Abs. 1, 2, 3 oder 4 bekannt gemacht worden ist, in einem Verfahren vor den Gerichtshöfen öffentlichen Rechts aufschiebende Wirkung zuerkannt, so hat die FMA dies in gleicher Weise bekannt zu machen. Die Veröffentlichung ist richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen, wenn die Maßnahme oder Sanktion aufgehoben wird.
 (6) Ist eine Veröffentlichung gemäß Abs. 1, 2 oder 3 nicht aufgrund einer Entscheidung gemäß Abs. 5 zu widerrufen oder aus dem Internetauftritt zu entfernen, so ist sie für mindestens fünf Jahre aufrecht zu erhalten. Dabei ist die Veröffentlichung personenbezogener Daten jedoch nur so lange aufrecht zu erhalten, so lange nicht eines der Kriterien gemäß Abs. 3 erster Satz erfüllt werden würde.
@@ -2579,7 +2621,7 @@ ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroh
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 115/2015)
 
 ## § 190
-<!-- {"label":"§ 190","id":"NOR40243400","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
+<!-- {"label":"§ 190","id":"NOR40275944","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Verwaltungsstrafen**
 § 190. (1) Wer
@@ -2592,7 +2634,7 @@ ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroh
 - 7. ohne hiezu berechtigt zu sein, eine Bezeichnung gemäß Art. 6 der Verordnung (EU) 2017/1131 führt,
 begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen.
 (2) Wer als Verantwortlicher (§ 9 VStG) einer Kapitalanlagegesellschaft oder einer Verwaltungsgesellschaft,
-- 1. die Anzeigepflichten gemäß §§ 37, 113 Abs. 1, 125 Abs. 3, 137 oder 151 verletzt;
+- 1. die Anzeigepflichten gemäß den §§ 37, 113 Abs. 1, 125 Abs. 3, 137, 138 Abs. 9 oder 151 verletzt;
 - 2. die Meldepflichten gemäß §§ 152 oder 153 verletzt;
 - 3. die Pflichten gemäß §§ 10 bis 35, 39 Abs. 1, 42 oder 45 dieses Bundesgesetzes, Art. 3 Abs. 4, Art. 9, Art. 10 Abs. 2, Art. 11, Art. 14 Abs. 1 oder Art. 21 bis 24 der Delegierten Verordnung (EU) 2016/438 verletzt;
 - 4. die §§ 46 Abs. 2 und 3, 47 Abs. 1 und 2, 49, 52, 53 Abs. 4, 57, 59, 60 Abs. 1 oder 2, 61, 63 oder 65 verletzt;
@@ -2618,11 +2660,14 @@ oder gegen die daran anknüpfenden Verpflichtungen gemäß der aufgrund der Vero
 - 17. die Zulassung von Geldmarktfonds gemäß Art. 4 der Verordnung (EU) 2017/1131 aufgrund falscher Angaben oder durch andere irreguläre Mittel erhalten hat;
 - 18. gegen die Anforderungen an Marketing-Anzeigen gemäß Art. 4 der Verordnung (EU) 2019/1156 verstößt;
 - 19. in der Werbung für einen OGAW gegen Art. 13 der Verordnung (EU) 2019/2088 verstößt;
+- 19a. gegen die Verpflichtung zur Übermittlung der in Art. 3 Abs. 1 und 2, Art. 4 Abs. 1, 3 und 4, Art. 5 Abs. 1 und Art. 10 Abs. 1 der Verordnung (EU) 2019/2088 genannten Informationen gleichzeitig mit deren Veröffentlichung an die FMA gemäß Art. 18a der Verordnung (EU) 2019/2088 verstößt;
+- 19b. gegen die Verpflichtung, sich eine Rechtsträgerkennung ausstellen zu lassen, gemäß Art. 18a Abs. 2 der Verordnung (EU) 2019/2088 verstößt;
 - 20. gegen die Verpflichtung zur Transparenz in vorvertraglichen Informationen und regelmäßigen Berichten
   - a) bei ökologisch nachhaltigen Investitionen gemäß Art. 5 der Verordnung (EU) 2020/852,
   - b) bei Finanzprodukten, mit denen ökologische Merkmale gemäß Art. 6 der Verordnung (EU) 2020/852 beworben werden oder
   - c) bei anderen Finanzprodukten gemäß Art. 7 der Verordnung (EU) 2020/852
-verstößt,
+verstößt;
+- 21. gegen die Verpflichtung, sich gemäß § 138 Abs. 10 eine Rechtsträgerkennung ausstellen zu lassen, verstößt,
 begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen.
 (2a) Wer als Verantwortlicher (§ 9 VStG) einer Kapitalanlagegesellschaft oder einer Verwaltungsgesellschaft die Konzessionserteilung nach § 5 Abs. 1 durch unrichtige Angaben oder durch täuschende Handlungen herbeigeführt oder anderweitig erschlichen hat, begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu fünf Millionen Euro oder bis zu dem Zweifachen des aus dem Verstoß gezogenen Nutzens, soweit sich dieser beziffern lässt, zu bestrafen.
 (3) Wer als Verantwortlicher (§ 9 VStG) einer Verwaltungsgesellschaft aus einem anderen Mitgliedstaat gemäß § 36
@@ -2756,12 +2801,12 @@ Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 - 4. Die Herausgabeansprüche gemäß Z 3 verjähren mit Ablauf des 31. Dezember 2032.
 
 ## § 196
-<!-- {"label":"§ 196","id":"NOR40263481","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
+<!-- {"label":"§ 196","id":"NOR40276367","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Verweise und Verordnungen**
 § 196. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden, außer es ist ausdrücklich anderes angeordnet.
 (2) Wenn in diesem Bundesgesetz auf folgende Rechtsakte der Europäischen Union verwiesen wird, sind diese, sofern nichts Anderes angeordnet ist, jeweils in der folgenden Fassung anzuwenden:
-- 1. Richtlinie 2009/65/EG zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW), ABl. Nr. L 302 vom 17.11.2009 S. 32, in der Fassung der Richtlinie (EU) 2021/2261 zur Änderung der Richtlinie 2009/65/EG im Hinblick auf die Verwendung von Basisinformationsblättern durch Verwaltungsgesellschaften von Organismen für gemeinsame Anlagen in Wertpapieren (OGAW), ABl. Nr. L 455 vom 20.12.2021 S. 15;
+- 1. Richtlinie 2009/65/EG zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW), ABl. Nr. L 302 vom 17.11.2009 S. 32, in der Fassung der Richtlinie (EU) 2023/2864, ABl. Nr. L 2023/2864 vom 20.12.2023;
 - 2. Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen und zur Änderung der Richtlinie 2002/87/EG über die zusätzliche Beaufsichtigung der Kreditinstitute, Versicherungsunternehmen und Wertpapierfirmen eines Finanzkonglomerats, ABl. Nr. L 176 vom 27.06.2013 S. 338 in der Fassung der Richtlinie (EU) 2021/338, ABl. Nr. L 68 vom 26.02.2021 S. 14;
 - 3. Richtlinie 2010/43/EU zur Durchführung der Richtlinie 2009/65/EG im Hinblick auf organisatorische Anforderungen, Interessenkonflikte, Wohlverhalten, Risikomanagement und den Inhalt der Vereinbarung zwischen Verwahrstelle und Verwaltungsgesellschaft, ABl. Nr. L 176 vom 10.07.2010 S. 42, in der Fassung der Delegierten Richtlinie (EU) 2021/1270, ABl. Nr. L 277 vom 02.08.2021 S. 141;
 - 4. Richtlinie 2010/44/EU zur Durchführung der Richtlinie 2009/65/EG in Bezug auf Bestimmungen über Fondsverschmelzungen, Master-Feeder-Strukturen und das Anzeigeverfahren, ABl. Nr. L 176 vom 10.07.2010 S. 28 in der Fassung der Berichtigung der Richtlinie, ABl. Nr. L 179 vom 14.07.2010 S. 16;
@@ -2783,17 +2828,21 @@ Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 - 21. Verordnung (EU) 2017/1131 vom 14. Juni 2017 über Geldmarktfonds ABl. Nr. L 169 vom 30.06.2017 S. 8 in der Fassung der Delegierten Verordnung (EU) 2018/990 der Kommission vom 10. April 2018 zur Änderung und Ergänzung der Verordnung (EU) 2017/1131 in Bezug auf einfache, transparente und standardisierte (STS-) Verbriefungen und forderungsgedeckte Geldmarktpapiere (ABCP), Anforderungen an im Rahmen von umgekehrten Pensionsgeschäften entgegengenommene Vermögenswerte und Methoden zur Bewertung der Kreditqualität, ABl. Nr. L 177 vom 13.07.2018 S. 1;
 - 22. Verordnung (EU) 2017/2402 zur Festlegung eines allgemeinen Rahmens für Verbriefungen und zur Schaffung eines spezifischen Rahmens für einfache, transparente und standardisierte Verbriefung und zur Änderung der Richtlinien 2009/65/EG, 2009/138/EG, 2011/61/EU und der Verordnungen (EG) Nr. 1060/2009 und (EU) Nr. 648/2012, ABl. Nr. L 347 vom 28.12.2017 S. 35 in der Fassung der Verordnung (EU) 2021/557 zur Änderung der Verordnung (EU) 2017/2402 zur Festlegung eines allgemeinen Rahmens für Verbriefungen und zur Schaffung eines spezifischen Rahmens für einfache, transparente und standardisierte Verbriefung mit dem Ziel, die Erholung von der COVID-19-Krise zu fördern, ABl. Nr. L 116 vom 06.04.2021 S. 1;
 - 23. Verordnung (EU) 2019/1156 zur Erleichterung des grenzüberschreitenden Vertriebs von Organismen für gemeinsame Anlagen und zur Änderung der Verordnungen (EU) Nr. 345/2013, (EU) Nr. 346/2013 und (EU) Nr. 1286/2014, ABl. Nr. L 188 vom 12.07.2019 S. 55;
-- 24. Verordnung (EU) 2019/2088 über nachhaltigkeitsbezogene Offenlegungspflichten im Finanzdienstleistungssektor, ABl. Nr. L 17 vom 09.12.2019 S. 1, in der Fassung der Verordnung (EU) 2020/852, ABl. Nr. L 198 vom 22.06.2020 S. 13;
+- 24. Verordnung (EU) 2019/2088 über nachhaltigkeitsbezogene Offenlegungspflichten im Finanzdienstleistungssektor, ABl. Nr. L 17 vom 09.12.2019 S. 1, in der Fassung der Verordnung (EU) 2023/2869, ABl. Nr. L 2023/2869 vom 20.12.2023;
 - 25. Verordnung (EU) 2020/852 über die Einrichtung eines Rahmens zur Erleichterung nachhaltiger Investitionen und zur Änderung der Verordnung (EU) 2019/2088, ABl. Nr. L 198 vom 22.06.2020 S. 13;
 - 26. Delegierte Richtlinie (EU) 2021/1270 zur Änderung der Richtlinie 2010/43/EU in Bezug auf die von Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) zu berücksichtigenden Nachhaltigkeitsrisiken und – faktoren, ABl. Nr. L 277 vom 02.08.2021 S. 141;
 - 27. Verordnung (EU) Nr. 1286/2014 über Basisinformationsblätter für verpackte Anlageprodukte für Kleinanleger und Versicherungsanlageprodukte (PRIIP), ABl. Nr. L 352 vom 09.12.2014 S. 1 in der Fassung der Verordnung (EU) 2019/1156 zur Erleichterung des grenzüberschreitenden Vertriebs von Organismen für gemeinsame Anlagen und zur Änderung der Verordnungen (EU) Nr. 345/2013, (EU) Nr. 346/2013 und (EU) Nr. 1286/2014, ABl. Nr. L 188 vom 12.07.2019 S. 55.
 - 28. Verordnung (EU) 2019/2033 über Aufsichtsanforderungen an Wertpapierfirmen und zur Änderung der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 575/2013, (EU) Nr. 600/2014 und (EU) Nr. 806/2014, ABl. Nr. L 314 vom 05.12.2019 S. 1, in der Fassung der Berichtigung ABl. Nr. L 261 vom 22.07.2021 S. 60;
 - 29. Verordnung (EU) 2022/2554 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011, ABl. Nr. L 333 vom 27.12.2022 S. 1.
+(Anm.: Z 30 tritt mit 25.6.2026 in Kraft)
+- 31. Verordnung (EU) 2023/2859 zur Einrichtung eines zentralen europäischen Zugangsportals für den zentralisierten Zugriff auf öffentlich verfügbare, für Finanzdienstleistungen, Kapitalmärkte und Nachhaltigkeit relevante Informationen, ABl. Nr. L 2023/2859 vom 20.12.2023, in der Fassung der Richtlinie (EU) 2024/1760, ABl. Nr. L 2024/1760 vom 05.07.2024;
+- 32. Richtlinie (EU) 2023/2864 zur Änderung bestimmter Richtlinien in Bezug auf die Einrichtung und die Funktionsweise des zentralen europäischen Zugangsportals, ABl. Nr. L 2023/2864 vom 20.12.2023, in der Fassung der Berichtigung ABl. Nr. L 2024/90411 vom 15.07.2024;
+- 33. Verordnung (EU) 2023/2869 zur Änderung bestimmter Verordnungen in Bezug auf die Einrichtung und die Funktionsweise des zentralen europäischen Zugangsportals, ABl. Nr. L 2023/2869 vom 20.12.2023.
 (3) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 (4) Soweit in anderen Bundesgesetzen auf Bestimmungen des InvFG 1993 verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## § 196a
-<!-- {"label":"§ 196a","id":"NOR40263479","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
+<!-- {"label":"§ 196a","id":"NOR40276298","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Umsetzungshinweis**
 § 196a. (1) Mit dem Bundesgesetz BGBl. I Nr. 77/2011 werden
@@ -2849,7 +2898,7 @@ geschaffen.
 - 3. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 200
-<!-- {"label":"§ 200","id":"NOR40271093","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 200","id":"NOR40275946","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Inkrafttreten**
 § 200. (1) Dieses Bundesgesetz tritt mit 1. September 2011 in Kraft.
@@ -2895,6 +2944,7 @@ geschaffen.
 (38) § 10 Abs. 4a, § 36 Abs. 4 erster und dritter Satz, § 196 Abs. 2 Z 29 und § 196a Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2024 treten mit 17. Jänner 2025 in Kraft.
 (39) § 3 Abs. 2 Z 36 und 37, § 74 Abs. 1, 2 und 3 Z 3, § 196 Abs. 2 Z 27, 29 und 30 sowie § 196a Abs. 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2025 treten mit 25. Juni 2026 in Kraft.
 (40) § 157 Abs. 6 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
+(41) Das Inhaltsverzeichnis hinsichtlich der §§ 7a und 143a, § 7a samt Überschrift, § 137 Abs. 3a und 3b, § 138 Abs. 9 und 10, § 143a samt Überschrift, die Überschrift zu § 150, § 150 Abs. 3a bis 3c, § 190 Abs. 2 Z 1, 19a, 19b, 20 und 21, § 196 Abs. 2 Z 1, 24, 31 bis 33 und § 196a Abs. 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 7a, § 138 Abs. 9 und 10, § 143a Abs. 1, § 150 Abs. 3a bis 3c und § 190 Abs. 2 Z 1, 19a, 19b und 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 sind ab dem 10. Jänner 2028 anzuwenden. § 143a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 ist ab dem 10. Jänner 2030 anzuwenden. Die FMA hat der ESMA bis zum 9. Jänner 2030 mitzuteilen, dass sie Sammelstelle gemäß Art. 3 Abs. 2 der Verordnung (EU) 2023/2859 für die Erhebung freiwillig übermittelter Informationen ist, die in der Richtlinie 2009/65/EG und der Verordnung (EU) 2019/2088 angeführt sind.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40200808","since":"2018-04-25"} -->
