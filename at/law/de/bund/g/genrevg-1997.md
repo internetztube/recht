@@ -32,7 +32,7 @@ language_status: "official"
 (5) Der Antrag, einen von einem Revisionsverband bestellten Revisor gemäß den Abs. 3 oder 4 zu entheben, kann erst gestellt werden, wenn die Genossenschaft beziehungsweise der Revisor den Revisionsverband um die Bestellung eines anderen Revisors ersucht hat und der Revisionsverband dieses Ersuchen abgelehnt oder nicht binnen drei Wochen hierüber entschieden hat. Im Fall des Abs. 3 ist dieses Ersuchen binnen zwei Wochen ab der Bekanntgabe des Revisors zu stellen. Der Antrag bei Gericht ist binnen zwei Wochen ab Kenntnis der Entscheidung des Revisionsverbands oder ab dem Ablauf der für diese Entscheidung offenen Frist zu stellen. Im Verfahren ist dem Revisionsverband Gelegenheit zu geben, einen anderen Revisor zu bestellen oder dem Gericht für den Fall, daß dem Antrag auf Enthebung stattgegeben wird, andere Revisoren namhaft zu machen. Soweit gegen die namhaft gemachten Revisoren keine Bedenken im Sinn des Abs. 3 bestehen, ist der Revisor aus deren Kreis zu bestellen.
 
 ## Art. 1 § 3
-<!-- {"label":"Art. 1 § 3","id":"NOR40227797","since":"2021-01-01","amended_by":"BGBl. I Nr. 26/2021"} -->
+<!-- {"label":"Art. 1 § 3","id":"NOR40275612","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Auswahl des Revisors**
 § 3. (1) Als Revisor darf bestellt werden:
@@ -42,7 +42,7 @@ language_status: "official"
   - b) ein Wirtschaftsprüfer, der entweder über eine aufrechte Bescheinigung gemäß § 35 oder § 36 APAG oder an seiner Stelle der Prüfungsbetrieb des Revisionsverbandes darüber verfügt, er für den Revisionsverband tätig wird und ihm dieser die Methode der Qualitätssicherung vorgibt, oder
   - c) eine Wirtschaftsprüfungsgesellschaft, die über eine aufrechte Bescheinigung gemäß § 35 oder § 36 APAG verfügt.
 (2) Gesetzliche Vertreter, Mitglieder des Aufsichtsrats, Arbeitnehmer oder Mitglieder der zu prüfenden Genossenschaft sowie sonstige Personen, bei denen die Besorgnis der Befangenheit besteht oder ein Ausschlussgrund vorliegt, dürfen nicht als Revisoren bestellt werden. Ein Revisor hat derartige Umstände dem Vorstand des Revisionsverbands, der ihn bestellt hat, oder dem Gericht, das ihn bestellt hat, unverzüglich bekanntzugeben.
-(3) Die bloße Mitgliedschaft in einem Revisionsverband bewirkt keine Befangenheit oder Ausgeschlossenheit des von diesem Revisionsverband bestellten Revisors bei der Durchführung einer Revision, einer Abschlussprüfung oder einer Bankprüfung. Die Befangenheit oder Ausgeschlossenheit eines Organmitglieds oder Mitarbeiters eines Revisionsverbands kann nicht den Schluss begründen, dass auch eine andere Person, die bei diesem Revisionsverband oder einem anderen unter derselben Bezeichnung agierenden Revisionsverband angestellt oder von diesem Revisionsverband bestellt worden ist, befangen oder ausgeschlossen wäre, es sei denn, dass der Mitarbeiter oder das Organmitglied auf das Ergebnis der Prüfung Einfluss nehmen kann. Die Revisionsverbände haben Vorkehrungen zu treffen, um sicherzustellen, dass die Revisoren und Personen, die möglicherweise in der Lage wären, Einfluss auf Abschlussprüfungen zu nehmen, die Grundsätze der Unabhängigkeit einhalten.
+(3) Die bloße Mitgliedschaft in einem Revisionsverband bewirkt keine Befangenheit oder Ausgeschlossenheit des von diesem Revisionsverband bestellten Revisors bei der Durchführung einer Revision, einer Abschlussprüfung, einer Prüfung der Nachhaltigkeitsberichterstattung oder einer Bankprüfung. Die Befangenheit oder Ausgeschlossenheit eines Organmitglieds oder Mitarbeiters eines Revisionsverbands kann nicht den Schluss begründen, dass auch eine andere Person, die bei diesem Revisionsverband oder einem anderen unter derselben Bezeichnung agierenden Revisionsverband angestellt oder von diesem Revisionsverband bestellt worden ist, befangen oder ausgeschlossen wäre, es sei denn, dass der Mitarbeiter oder das Organmitglied auf das Ergebnis der Prüfung Einfluss nehmen kann. Die Revisionsverbände haben Vorkehrungen zu treffen, um sicherzustellen, dass die Revisoren und Personen, die möglicherweise in der Lage wären, Einfluss auf Abschlussprüfungen oder Prüfungen der Nachhaltigkeitsberichterstattung zu nehmen, die Grundsätze der Unabhängigkeit einhalten.
 
 ## Art. 1 § 4
 <!-- {"label":"Art. 1 § 4","id":"NOR40109065","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
@@ -95,12 +95,12 @@ language_status: "official"
 (3) Die Kosten der Revision dürfen nicht von der Erbringung zusätzlicher Leistungen für das geprüfte Unternehmen beeinflusst oder bestimmt sein und an keinerlei Bedingungen geknüpft werden.
 
 ## Art. 1 § 10
-<!-- {"label":"Art. 1 § 10","id":"NOR40227798","since":"2021-01-01","amended_by":"BGBl. I Nr. 26/2021"} -->
+<!-- {"label":"Art. 1 § 10","id":"NOR40275613","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Verantwortlichkeit des Revisors und des Revisionsverbands**
 § 10. (1) Der Revisor, der Revisionsverband und ihre Gehilfen sowie die bei der Revision mitwirkenden gesetzlichen Vertreter des Revisionsverbands oder einer Prüfungsgesellschaft sind zur Verschwiegenheit verpflichtet. Sie dürfen nicht unbefugt Geschäfts- und Betriebsgeheimnisse verwerten, die sie bei ihrer Tätigkeit erfahren haben. Ist eine Prüfungsgesellschaft Revisor, so besteht die Verpflichtung zur Verschwiegenheit auch gegenüber dem Aufsichtsrat der Prüfungsgesellschaft und dessen Mitgliedern. Wer vorsätzlich oder fahrlässig seine Pflichten verletzt, ist der Genossenschaft und, wenn ein Unternehmen im Sinne des § 1 Abs. 2 geschädigt worden ist, auch diesem zum Ersatz des daraus entstehenden Schadens verpflichtet. Mehrere Personen haften als Gesamtschuldner.
 (2) Der Revisor ist zur gewissenhaften und unparteiischen Revision verpflichtet. Verletzt er vorsätzlich oder fahrlässig diese Pflicht, so ist er der Genossenschaft und, wenn ein Unternehmen im Sinne des § 1 Abs. 2 geschädigt worden ist, auch diesem zum Ersatz des daraus entstandenen Schadens verpflichtet. Mehrere Revisoren haften als Gesamtschuldner. Die Ersatzpflicht aus der Revision abschlussprüfungspflichtiger Genossenschaften (§ 22 Abs. 6 GenG) richtet sich nach § 275 Abs. 2 UGB, bei der Revision anderer Genossenschaften ist sie mit 350 000 Euro bei Fahrlässigkeit beschränkt. Diese Beschränkungen gelten auch, wenn an der Revision mehrere Revisoren beteiligt waren, mehrere zum Ersatz verpflichtende Handlungen begangen wurden oder durch diese Handlungen auch Pflichten gemäß § 275 Abs. 2 UGB verletzt wurden, und ohne Rücksicht darauf, ob andere Beteiligte vorsätzlich gehandelt haben. Ergibt sich die Haftung des Revisors auch aus seiner Tätigkeit als Bankprüfer, so bestimmt sich die Beschränkung der Ersatzpflicht nach § 62a BWG.
-(3) Für Ersatzansprüche gegen einen Revisor aus der Revision (Abs. 2), der Abschlussprüfung (§ 275 Abs. 2 UGB) und der Bankprüfung haftet der Revisionsverband als Ausfallsbürge. Auch soweit der Revisionsverband aus der Verletzung ihn selbst treffender Pflichten haftet, gilt für ihn die jeweilige Beschränkung dieser Ersatzansprüche.
+(3) Für Ersatzansprüche gegen einen Revisor aus der Revision (Abs. 2), der Abschlussprüfung oder Prüfung der Nachhaltigkeitsberichterstattung (§ 275 Abs. 2 UGB) und der Bankprüfung haftet der Revisionsverband als Ausfallsbürge. Auch soweit der Revisionsverband aus der Verletzung ihn selbst treffender Pflichten haftet, gilt für ihn die jeweilige Beschränkung dieser Ersatzansprüche.
 (4) Wenn Ersatzansprüche gegen einen Revisor gemäß Abs. 3 nicht durch einen Revisionsverband ausreichend sichergestellt sind, hat der Revisor seine Bestellung abzulehnen, es sei denn, dass diese Ersatzansprüche sowohl dem Grunde als auch der Höhe nach im Deckungsumfang einer anderen Vermögensschaden-Haftpflichtversicherung enthalten sind.
 (5) Die Ersatzpflicht kann durch Vertrag weder ausgeschlossen noch beschränkt werden. Sie verjährt in fünf Jahren ab Schadenseintritt.
 
@@ -179,21 +179,25 @@ language_status: "official"
 (4) Zur Beschlussfähigkeit der Kommission ist die Anwesenheit aller Mitglieder erforderlich. Die Mitglieder können sich von ihren Stellvertretern vertreten lassen.
 
 ## Art. 1 § 16
-<!-- {"label":"Art. 1 § 16","id":"NOR40227801","since":"2021-01-01","amended_by":"BGBl. I Nr. 26/2021"} -->
+<!-- {"label":"Art. 1 § 16","id":"NOR40275615","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Inhalt und Ablauf der Prüfung**
 § 16. (1) Die Fachprüfung zum Genossenschaftsrevisor umfasst alle im folgenden genannten Sachgebiete, besteht aus einem schriftlichen und mündlichen Teil und dient der Feststellung, ob der Prüfungskandidat eine theoretische Ausbildung auf dem Niveau eines Universitätsabschlusses erhalten hat. Die Prüfung hat überdies die Fähigkeit des Prüfungskandidaten zur praktischen Anwendung der erforderlichen theoretischen Kenntnisse bei der Revision und der Abschlussprüfung zu gewährleisten.
 (2) Die Prüfung der theoretischen Kenntnisse muss unter besonderer Beachtung des Genossenschafts- und Revisionsrechts folgende Sachgebiete umfassen:
-- 1. Theorie und Grundsätze des allgemeinen Rechnungswesens,
-  - a) Vorschriften und Grundsätze für die Aufstellung des Jahresabschlusses und des konsolidierten Abschlusses sowie Bewertung und Erfolgsermittlung,
-  - b) betriebliches Rechnungswesen und Kostenrechnung,
+- 1. Kerngebiete:
+  - a) Theorie und Grundsätze des allgemeinen Rechnungswesens,
+  - b) Vorschriften und Grundsätze für die Aufstellung des Jahresabschlusses und des konsolidierten Abschlusses sowie Bewertung und Erfolgsermittlung,
   - c) internationale Rechnungslegungsstandards,
-  - d) wirtschaftliches Prüfungswesen,
-  - e) Analyse des Jahresabschlusses,
-  - f) internationale Prüfungsgrundsätze,
-  - g) Gebarungsprüfung,
-  - h) Risikomanagement und interne Kontrolle und
-  - i) gesetzliche und standesrechtliche Vorschriften für Abschlussprüfung und Abschlussprüfer, Berufsgrundsätze und Unabhängigkeit und
+  - d) Analyse des Jahresabschlusses,
+  - e) Kostenrechnung und betriebliches Rechnungswesen,
+  - f) Risikomanagement und interne Kontrolle,
+  - g) wirtschaftliches Prüfungswesen und berufsspezifische Fertigkeiten einschließlich internationaler Prüfungsgrundsätze nach Art. 26 der Abschlussprüfungs-Richtlinie,
+  - h) Gebarungsprüfung,
+  - i) gesetzliche und standesrechtliche Vorschriften für Abschlussprüfung und Abschlussprüfer, Berufsgrundsätze und Unabhängigkeit,
+  - j) gesetzliche Vorschriften und Standards für die Aufstellung der jährlichen und der konsolidierten Nachhaltigkeitsberichterstattung,
+  - k) Nachhaltigkeitsanalyse,
+  - l) Due-Diligence-Prozesse mit Blick auf Nachhaltigkeitsaspekte und
+  - m) rechtliche Anforderungen an und Standards für die Bestätigung der Nachhaltigkeitsberichterstattung nach Art. 26a der Abschlussprüfungs-Richtlinie;
 - 2. soweit die Rechnungsprüfung und die Revision davon berührt werden,
   - a) Gesellschaftsrecht und Corporate Governance,
   - b) Insolvenzrecht,
@@ -206,7 +210,12 @@ language_status: "official"
   - i) Mathematik und Statistik,
   - j) wesentliche Grundzüge der betrieblichen Finanzverwaltung und
   - k) Bankrecht und gemeinnütziges Wohnungsrecht.
-(3) Die schriftliche Prüfung besteht aus vier Klausurarbeiten, von denen sich eine schwerpunktmäßig mit der Rechnungslegung, eine mit der Pflichtprüfung von Jahresabschlüssen und Konzernabschlüssen von Genossenschaften und Kapitalgesellschaften, eine mit Betriebswirtschaftslehre und eine mit Rechtslehre zu befassen hat. Die Prüfungsfragen für jede Klausurarbeit sind so zu stellen, dass diese vom Prüfungskandidaten in drei Stunden ausgearbeitet werden können. Die jeweilige Klausurarbeit ist nach dreieinhalb Stunden zu beenden.
+(3) Die schriftliche Prüfung besteht aus vier Klausurarbeiten, die sich schwerpunktmäßig mit folgenden Themen zu befassen haben:
+- 1. Rechnungslegung und sonstige Unternehmensberichterstattung einschließlich der gesetzlichen Vorschriften und Standards für die Aufstellung der jährlichen und der konsolidierten Nachhaltigkeitsberichterstattung,
+- 2. Pflichtprüfung von Jahresabschlüssen und Konzernabschlüssen von Genossenschaften und Kapitalgesellschaften einschließlich der Standards für die Bestätigung der Nachhaltigkeitsberichterstattung nach Art. 26a Abschlussprüfungs-Richtlinie,
+- 3. Betriebswirtschaftslehre und
+- 4. Rechtslehre.
+Die Prüfungsfragen für jede Klausurarbeit sind so zu stellen, dass diese vom Prüfungskandidaten in drei Stunden ausgearbeitet werden können. Die jeweilige Klausurarbeit ist nach dreieinhalb Stunden zu beenden.
 (4) Über die bestandene Prüfung ist dem Prüfungskandidaten ein Zeugnis auszustellen, das von allen Kommissionsmitgliedern zu unterfertigen ist.
 (5) Die Prüfungskandidaten haben für jeden Prüfungsabschnitt (Klausurarbeit, mündliche Prüfung, Wiederholung von mündlichen Teilprüfungen, Mündliche Ergänzungsprüfung für Wirtschaftsprüfer) eine vom Vorstand der Vereinigung Österreichischer Revisionsverbände per Beschluss festzusetzende Prüfungsgebühr zu bezahlen, die höchstens die Hälfte der im Zusammenhang mit dieser Prüfung pro Kandidat anteilig anfallenden Kosten ausmachen darf. Die andere Hälfte ist von den Mitgliedern der VÖR nach dem Verhältnis der von ihnen in den letzten drei Jahren vor der konkreten Prüfung entsandten Prüfungskandidaten zu bezahlen.
 (6) Wenn der Prüfungswerber nachweist, dass die Entrichtung der Prüfungsgebühr in der nach Abs. 5 festgesetzten Höhe für ihn wegen seiner Einkommensverhältnisse, insbesondere unter Berücksichtigung allfälliger Sorgepflichten und des Fehlens einer Kostenübernahmezusage seines Revisionsverbandes, eine erhebliche wirtschaftliche Härte darstellt, dann ist über seinen Antrag die Prüfungsgebühr vom Vorstand der Vereinigung Österreichischer Revisionsverbände entsprechend den Einkommensverhältnissen und Sorgepflichten des Prüfungswerbers und gegebenenfalls unter Berücksichtigung der Gründe für das Fehlen einer Kostenübernahmezusage des entsendenden Revisionsverbandes zu ermäßigen. Die Prüfungsgebühr ist in diesem Fall mit mindestens zwei Fünftel des nach Abs. 5 festgesetzten Betrages festzusetzen. Die Differenz zum ursprünglich nach Abs. 5 festgesetzten Betrag ist von den Mitgliedern der VÖR unter sinngemäßer Anwendung des Abs. 5 Satz 2 zu bezahlen.
@@ -239,6 +248,13 @@ language_status: "official"
 
 § 17c. Die Vereinigung Österreichischer Revisionsverbände hat mit Verordnung Regeln zur internen Organisation des Prüfbetriebs von Revisionsverbänden gemäß internationalen Standards und europarechtlichen Vorgaben zu erlassen. Für diese Verordnung gilt § 17b Abs. 2 entsprechend.
 
+## Art. 1 § 17d
+<!-- {"label":"Art. 1 § 17d","id":"NOR40275619","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
+
+**Praxiszeiten Nachhaltigkeitsberichterstattung**
+§ 17d. (1) Die für eine Eintragung als Abschlussprüfer im öffentlichen Register gemäß § 52 APAG erforderliche Praxiszeit hat zumindest acht Monate zu umfassen und aus einer praktischen Ausbildung in der Bestätigung jährlicher oder konsolidierter Nachhaltigkeitsberichterstattung oder anderen nachhaltigkeitsbezogenen Leistungen zu bestehen. Diese Praxiszeit kann im Rahmen der Praxiszeit gemäß § 13 Abs. 2 und 3 absolviert werden.
+(2) Auf Antrag des Revisors hat die Vereinigung Österreichischer Revisionsverbände für Zwecke der Eintragung im Register gemäß § 52 APAG zu bestätigen, dass die Praxiszeit gemäß Abs. 1 absolviert wurde. Mit dem Antrag sind geeignete Nachweise vorzulegen.
+
 ## Art. 1 § 18
 <!-- {"label":"Art. 1 § 18","id":"NOR40098245","since":"2008-05-08","amended_by":"BGBl. I Nr. 70/2008"} -->
 
@@ -247,7 +263,7 @@ language_status: "official"
 (2) Eingetragene Revisoren, die keinem Revisionsverband angehören, haben der Vereinigung österreichischer Revisionsverbände in jedem dritten Kalenderjahr nach ihrem Ausscheiden aus einem Revisionsverband unaufgefordert zu bescheinigen, dass sie in den letzten drei Jahren einer facheinschlägigen Tätigkeit in einem Umfang nachgegangen sind, der das Fortbestehen ihrer fachlichen Befähigung sichert. Unterbleibt diese Bescheinigung, so erlischt die Zulassung zum Revisor und die Person ist aus der Liste der zugelassenen Revisoren zu streichen. Bei einem Antrag auf Wiedereintragung ist zu bescheinigen, dass die ordnungsgemäße Erfüllung der Aufgaben eines Revisors durch den Antragsteller nach wie vor gewährleistet ist.
 
 ## Art. 1 § 18a
-<!-- {"label":"Art. 1 § 18a","id":"NOR40098246","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
+<!-- {"label":"Art. 1 § 18a","id":"NOR40275616","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Niederlassung**
 § 18a. (1) Staatsangehörige eines anderen Mitgliedstaates der EU oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft sind nach Maßgabe des Abs. 2 berechtigt, sich auf dem Gebiet der Republik Österreich zur Ausübung des Berufes Revisor niederzulassen.
@@ -265,16 +281,18 @@ language_status: "official"
 (4) Die Zulassung hat zu erfolgen, wenn die allgemeinen Voraussetzungen für die Zulassung vorliegen und die geltend gemachte Berufsqualifikation dem des angestrebten Berufes Revisor gleichwertig ist. Die fachliche Befähigung ist durch die Vorlage entsprechender Nachweise zu bescheinigen. Diesen Ausbildungsnachweisen ist jeder Ausbildungsnachweis oder jede Gesamtheit von Berufsqualifikationsnachweisen, die von einer zuständigen Behörde in einem Mitgliedstaat ausgestellt wurden, gleichgestellt, sofern sie eine in der Gemeinschaft erworbene Ausbildung abschließen und von diesem Mitgliedstaat als gleichwertig anerkannt werden und in Bezug auf die Aufnahme oder Ausübung des Berufes Revisor dieselben Rechte verleihen oder auf die Ausübung dieses Berufes vorbereiten.
 (5) Eine mangelnde Gleichwertigkeit der geltend gemachten Berufsqualifikation ist durch die Absolvierung einer Eignungsprüfung auszugleichen. Unter einer Eignungsprüfung sind Prüfungen im Sinn der Art. 14 und 44 der Richtlinie 2006/43/EG über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen vom 17. Mai 2006, ABl. Nr. L 157 S. 87, zu verstehen.
 (6) Die Gegenstände der Eignungsprüfung für Revisoren sind:
-- – Berufsgrundsätze und Unabhängigkeit und,
-- – soweit die Rechnungsprüfung und die Revision davon berührt werden, Gesellschaftsrecht,
-- – Insolvenzrecht,
-- – Steuerrecht,
-- – Bürgerliches Recht und Unternehmensrecht sowie
-- – Arbeitsrecht und Sozialversicherungsrecht.
+- 1. Berufsgrundsätze und Unabhängigkeit und,
+- 2. soweit die Rechnungsprüfung und die Revision davon berührt werden,
+  - a) Gesellschaftsrecht und Corporate Governance,
+  - b) Insolvenzrecht,
+  - c) Steuerrecht,
+  - d) Bürgerliches Recht und Unternehmensrecht,
+  - e) Arbeitsrecht und Sozialversicherungsrecht und
+  - f) Bankrecht und gemeinnütziges Wohnungsrecht.
 (7) Die Eignungsprüfung ist mündlich abzulegen. Für das Prüfungsverfahren gelten die Bestimmungen der §§ 15 bis 17 über mündliche Prüfungen.
 
 ## Art. 1 § 19
-<!-- {"label":"Art. 1 § 19","id":"NOR40098247","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
+<!-- {"label":"Art. 1 § 19","id":"NOR40275617","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Dritter Abschnitt**
 **Revisionsverbände**
@@ -293,8 +311,8 @@ language_status: "official"
 - 2. grobe und nachhaltige Vernachlässigung der dienstrechtlichen Pflichten als Revisor,
 - 3. Nichteinhaltung von Berufsgrundsätzen,
 - 4. Wegfall der Zulassungsvoraussetzungen,
-- 5. nachhaltige Nichteinhaltung von Qualitätssicherungsmaßnahmen nach § 2 Abs. 2 A-QSG,
-- 6. Verwirklichung von in seiner Person begründeten Umständen, durch die der Revisor von der Vornahme von Revisionen, Abschlussprüfungen und/oder Bankprüfungen nicht nur im Verhältnis zu einem einzelnen Mitglied des Revisionsverbands, sondern zu sämtlichen Mitgliedern oder einer ganzen Gruppe von Mitgliedern gesetzlich ausgeschlossen ist.
+- 5. nachhaltige Nichteinhaltung von Regeln für die interne Qualitätssicherung (§ 23 Abs. 1 APAG),
+- 6. Verwirklichung von in seiner Person begründeten Umständen, durch die der Revisor von der Vornahme von Revisionen, Abschlussprüfungen, Prüfungen der Nachhaltigkeitsberichterstattung oder Bankprüfungen nicht nur im Verhältnis zu einem einzelnen Mitglied des Revisionsverbands, sondern zu sämtlichen Mitgliedern oder einer ganzen Gruppe von Mitgliedern gesetzlich ausgeschlossen ist,
 - 7. der Eintritt einer Änderung des Arbeitsumfangs oder der Organisation der Revisionstätigkeit und
 - 8. der Anspruch auf eine gesetzliche Alterspension.
 
@@ -412,7 +430,7 @@ language_status: "official"
 (2) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen ist, die mit dem Inkrafttreten dieses Bundesgesetzes aufgehoben oder geändert werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40263713","since":"2024-07-23","amended_by":"BGBl. I Nr. 133/2024"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40275618","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 32. (1) § 10 Abs. 2 und § 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2000 treten mit 1. Jänner 2002 in Kraft.
@@ -430,6 +448,12 @@ language_status: "official"
 (13) § 19a und § 26 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2018 treten mit 1. Jänner 2019 in Kraft.
 (14) § 3 Abs. 1, § 10 Abs. 4, § 13 Abs. 2 und 3, § 14, § 14a samt Überschrift und § 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2021 treten mit 1. Jänner 2021 in Kraft. Eine vor Inkrafttreten dieser Novelle erfolgte Zulassung zur Fachprüfung gilt danach als Zulassung zur neu geregelten Fachprüfung. Teilprüfungen die vor Inkrafttreten dieser Novelle erfolgreich abgelegt wurden, sind als Teilprüfungen nach dem neuen Recht entsprechend anzurechnen, wobei insbesondere eine vor Inkrafttreten erfolgreich abgelegte schriftliche Klausurarbeit aus Rechnungslegung und Pflichtprüfung von Jahresabschlüssen nach Inkrafttreten sowohl als erfolgreich abgelegte Klausur aus Rechnungslegung als auch als erfolgreich abgelegte Klausur aus Pflichtprüfung von Jahresabschlüssen gilt. Vor Inkrafttreten dieses Bundesgesetzes bestandene Teilprüfungen verfallen zehn Jahre nach der Zulassung zum Prüfungsverfahren.
 (18) § 5 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 133/2024 tritt mit 1. Jänner 2025 in Kraft.
+(15) § 3 Abs. 3, § 10 Abs. 3, § 16 Abs. 2 und 3, § 17d, § 18a Abs. 6 und § 19 Abs. 5 in der Fassung des Nachhaltigkeitsberichtsgesetzes, BGBl. I Nr. 6/2026, treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(16) Auf folgende Personen ist § 16 Abs. 2 und 3 in der Fassung vor dem Nachhaltigkeitsberichtsgesetz weiterhin anzuwenden; § 17d in der Fassung des Nachhaltigkeitsberichtsgesetzes ist auf diese Personen nicht anzuwenden:
+- 1. Personen, die die Zulassung als Revisor vor dem 1. Jänner 2024 erlangt haben;
+- 2. Personen, die zum 1. Jänner 2024 das Verfahren zur Zulassung als Revisor durchlaufen, sofern sie dieses Verfahren bis zum 1. Jänner 2026 abschließen; diese Personen haben die erforderlichen Kenntnisse gemäß § 16 Abs. 2 Z 1 lit. j bis m in der Fassung des Nachhaltigkeitsberichtsgesetzes im Wege der Weiterbildungsverpflichtung zu erwerben.
+(17) Personen, die die beiden schriftlichen Klausurarbeiten aus Rechnungslegung und Pflichtprüfung gemäß § 16 Abs. 3 noch in der Fassung vor dem Nachhaltigkeitsberichtsgesetz erfolgreich abgelegt, aber das Verfahren zur Zulassung als Revisor nicht bis zum 1. Jänner 2026 abgeschlossen haben, müssen, um bei Vorliegen aller sonstigen Voraussetzungen vor dem 1. Jänner 2029 als Revisor zugelassen zu werden, eine Ergänzungsprüfung ablegen. Diese Ergänzungsprüfung hat die durch das Nachhaltigkeitsberichtsgesetz in § 16 Abs. 3 Z 1 und 2 hinzugekommenen Prüfungsinhalte zu umfassen. Die Prüfungsfragen der Klausurarbeit sind so zu stellen, dass sie vom Bewerber in einer Stunde ausgearbeitet werden können. Die jeweilige Klausurarbeit ist nach einer Stunde und zehn Minuten zu beenden. Dasselbe gilt hinsichtlich der einzelnen schriftlichen Klausurarbeit, wenn jemand nur eine der beiden schriftlichen Klausurarbeiten aus Rechnungslegung und Pflichtprüfung noch in der Fassung vor dem Nachhaltigkeitsberichtsgesetz erfolgreich abgelegt hat.
+(18) § 12 in der Fassung des Nachhaltigkeitsberichtsgesetzes tritt mit 1. April 2026 in Kraft und ist auf Zwangsstrafen anzuwenden, die wegen einer Säumnis verhängt werden, die nach dem 31. März 2025 beginnt oder fortdauert.
 
 ## Art. 5 § 1
 <!-- {"label":"Art. 5 § 1","id":"NOR40065528","since":"2005-07-05","amended_by":"BGBl. I Nr. 59/2005"} -->
