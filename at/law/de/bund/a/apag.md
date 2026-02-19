@@ -13,7 +13,7 @@ language_status: "official"
 # Abschlussprüfer-Aufsichtsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40186080","since":"2016-08-12"} -->
+<!-- {"label":"§ 1","id":"NOR40276310","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **1. Teil**
 **Allgemeines**
@@ -26,7 +26,7 @@ language_status: "official"
 (4) Soweit nicht in einem anderen Bundesgesetz anderes bestimmt ist, regelt dieses Bundesgesetz auch die Aufsicht über Unternehmen von öffentlichem Interesse gemäß § 189a Z 1 lit. a und d des Unternehmensgesetzbuches, dRGBl. S. 219/1897, betreffend die Einhaltung abschlussprüfungsrelevanter Verpflichtungen, insbesondere der Verpflichtungen gemäß § 92 Abs. 4a des Aktiengesetzes, BGBl. Nr. 98/1965, § 30g Abs. 4a des Gesetzes über Gesellschaften mit beschränkter Haftung, RGBl. Nr. 58/1906, § 51 Abs. 3a des SE-Gesetzes, BGBl. I Nr. 67/2004, § 24c Abs. 6 des Gesetzes vom 9. April 1873 über Erwerbs- und Wirtschaftsgenossenschaften, RGBl. Nr. 70/1873, sowie Art. 16 und 17 der Verordnung (EU) Nr. 537/2014.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40186081","since":"2016-08-12"} -->
+<!-- {"label":"§ 2","id":"NOR40275671","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes sind bzw. ist
@@ -56,7 +56,7 @@ language_status: "official"
 - 24. „Qualifizierter Assistent“ ein im Rahmen einer Qualitätssicherungsprüfung mitwirkender Wirtschaftsprüfer, Steuerberater oder Berufsanwärter, der mindestens drei Jahre Berufserfahrung hat und davon mindestens 50 vH in der Abschlussprüfung tätig war.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40186082","since":"2016-08-12"} -->
+<!-- {"label":"§ 3","id":"NOR40275672","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **2. Teil**
 **Organisation**
@@ -69,7 +69,7 @@ language_status: "official"
 (6) Die APAB ist Verwaltungsstrafbehörde.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40186083","since":"2016-08-12"} -->
+<!-- {"label":"§ 4","id":"NOR40276311","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Aufgaben und Befugnisse der Abschlussprüferaufsichtsbehörde (APAB)**
 § 4. (1) Die APAB ist die zuständige Behörde im Sinne des Art. 2 Z 10 der Richtlinie 2006/43/EG und des Art. 3 der Verordnung (EU) Nr. 537/2014. Die APAB hat alle in diesem Bundesgesetz und in der Verordnung (EU) Nr. 537/2014 festgelegten behördlichen Aufgaben wahrzunehmen und Befugnisse auszuüben.
@@ -101,7 +101,7 @@ language_status: "official"
 - 2. der Aufsichtsrat.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40186085","since":"2016-08-12"} -->
+<!-- {"label":"§ 6","id":"NOR40275673","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Vorstand**
 § 6. (1) Der Vorstand der APAB besteht aus zwei Mitgliedern.
@@ -121,7 +121,7 @@ language_status: "official"
 (5) Der Vorstand hat dem Aufsichtsrat vierteljährlich einen Bericht über die Aufsichtsführung im Berichtszeitraum zu geben. Weiters ist dem Aufsichtsrat über die geplante Aufsichtspolitik und die für die folgende Berichtsperiode zu setzenden Tätigkeitsschwerpunkte zu berichten.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40186087","since":"2016-08-12"} -->
+<!-- {"label":"§ 8","id":"NOR40275674","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Ende der Funktion als Vorstand**
 § 8. (1) Die Funktion eines Mitgliedes des Vorstandes der APAB endet
@@ -139,7 +139,7 @@ language_status: "official"
 (4) Der Bundesminister für Finanzen hat bei Gefahr in Verzug das betreffende Mitglied des Vorstandes sofort abzuberufen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40201441","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 9","id":"NOR40275675","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Aufsichtsrat**
 § 9. (1) Der Aufsichtsrat der APAB besteht aus dem Vorsitzenden, dem Stellvertreter des Vorsitzenden und zwei weiteren Mitgliedern.
@@ -169,7 +169,7 @@ Der Bundesminister für Finanzen der und der Bundesminister für Wissenschaft, F
 (5) Umlaufbeschlüsse sind nur in begründeten Ausnahmefällen, und wenn kein Mitglied des Aufsichtsrates widerspricht, zulässig. Umlaufbeschlüsse können nur mit der Stimmenmehrheit aller Mitglieder des Aufsichtsrates gefasst werden. Eine Stimmenthaltung ist nicht zulässig. Umlaufbeschlüsse sind vom Vorsitzenden (Stellvertreter) schriftlich festzuhalten, über das Ergebnis der Beschlussfassung ist in der nächstfolgenden Sitzung des Aufsichtsrates Bericht zu erstatten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40186090","since":"2016-08-12"} -->
+<!-- {"label":"§ 11","id":"NOR40275676","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Aufgaben des Aufsichtsrates**
 § 11. (1) Der Aufsichtsrat hat die Geschäftsführung der APAB zu überwachen. § 95 Abs. 2 und 3 des Aktiengesetzes (AktG), BGBl. Nr. 98/1965, ist anzuwenden.
@@ -189,7 +189,7 @@ Der Bundesminister für Finanzen der und der Bundesminister für Wissenschaft, F
 (8) Verletzt ein Mitglied des Vorstandes Bestimmungen dieses Bundesgesetzes, oder der Geschäftsordnung, ohne dass bereits eine grobe Pflichtverletzung gemäß § 8 Abs. 3 Z 3 vorliegt, so hat der Aufsichtsrat das betreffende Mitglied schriftlich aufzufordern, unverzüglich den rechtmäßigen Zustand wieder herzustellen und künftig Pflichtverletzungen zu unterlassen. Im Wiederholungs- oder Fortsetzungsfall hat der Aufsichtsrat den Bundesminister für Finanzen im Hinblick auf § 8 Abs. 3 zu verständigen, es sei denn, dass dies nach Art und Schwere des Vergehens unangemessen wäre.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40186091","since":"2016-08-12"} -->
+<!-- {"label":"§ 12","id":"NOR40275677","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Qualitätsprüfungskommission**
 § 12. (1) Zur Durchführung der Qualitätssicherungsprüfungen ist in der APAB als Beirat eine Qualitätsprüfungskommission einzurichten.
@@ -200,7 +200,7 @@ Der Bundesminister für Finanzen der und der Bundesminister für Wissenschaft, F
 (6) Die Mitglieder und Ersatzmitglieder der Qualitätsprüfungskommission sind ehrenamtlich tätig.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40186092","since":"2016-08-12"} -->
+<!-- {"label":"§ 13","id":"NOR40275678","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Aufgaben der Qualitätsprüfungskommission**
 § 13. (1) Die APAB hat die Qualitätsprüfungskommission anzuhören vor:
@@ -215,7 +215,7 @@ Der Bundesminister für Finanzen der und der Bundesminister für Wissenschaft, F
 - 3. im Rahmen von Verwaltungsverfahren der APAB.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40186093","since":"2016-08-12"} -->
+<!-- {"label":"§ 14","id":"NOR40275679","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Aufsicht über die APAB**
 § 14. (1) Der Bundesminister für Finanzen hat die Aufsicht über die APAB dahin auszuüben, dass die APAB die ihr gesetzlich obliegenden Aufgaben erfüllt, bei Besorgung ihrer Aufgaben die Gesetze und Verordnungen nicht verletzt und ihren Aufgabenbereich nicht überschreitet.
@@ -232,7 +232,7 @@ Der Bundesminister für Finanzen der und der Bundesminister für Wissenschaft, F
 (3) Für die Arbeitnehmer der APAB ist das Bundes-Gleichbehandlungsgesetz (B-GlBG), BGBl. Nr. 100/1993, anzuwenden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40186095","since":"2016-08-12"} -->
+<!-- {"label":"§ 16","id":"NOR40275680","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Haftung für die Tätigkeit der APAB**
 § 16. (1) Für die von Organen und Bediensteten der APAB sowie von Mitgliedern der Qualitätsprüfungskommission in Erfüllung der in § 4 genannten Aufgaben zugefügten Schäden haftet der Bund nach den Bestimmungen des Amtshaftungsgesetzes (AHG), BGBl. Nr. 20/1949. Schäden im Sinne dieser Bestimmung sind solche, die Rechtsträgern unmittelbar zugefügt wurden, die der Aufsicht nach diesem Bundesgesetz unterliegen. Die APAB sowie deren Bedienstete und Organe haften dem Geschädigten nicht.
@@ -241,7 +241,7 @@ Der Bundesminister für Finanzen der und der Bundesminister für Wissenschaft, F
 (4) Die APAB und die Qualitätsprüfungskommission haben den Bund in Amtshaftungs- und Rückersatzverfahren nach Abs. 1 und 2 zu unterstützen, soweit dies für die Durchführung dieser Verfahren erforderlich ist. Dabei darf der Eingriff in das Grundrecht auf Datenschutz der jeweiligen betroffenen natürlichen oder juristischen Person nur in der gelindesten zum Ziel führenden Art vorgenommen werden. Sie hat insbesondere alle Informationen und Unterlagen, die das Amtshaftungs- oder Rückersatzverfahren betreffen, zur Verfügung zu stellen sowie dafür zu sorgen, dass der Bund das Wissen und die Kenntnisse der Organe und Bediensteten der APAB über die verfahrensgegenständlichen Aufsichtsmaßnahmen in Anspruch nehmen kann.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40270980","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 17","id":"NOR40275681","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Geheimhaltungspflicht und Schutz personenbezogener Daten**
 § 17. (1) Die Vorschriften über die Geheimhaltungspflicht gemäß § 46 Abs. 1 bis 4 des Beamten-Dienstrechtsgesetzes 1979 (BDG 1979), BGBl. Nr. 333/1979, gelten sinngemäß für
@@ -255,7 +255,7 @@ Der Bundesminister für Finanzen der und der Bundesminister für Wissenschaft, F
 (4) Die APAB hat gemäß § 14 Datenschutzgesetz 2000 – DSG 2000, BGBl I. Nr. 165/1999, Datensicherheitsmaßnahmen, insbesondere hinsichtlich der Zutritts- und Zugriffsberechtigungen, der Protokollierung sowie der Dokumentation der getroffenen Maßnahmen, zu ergreifen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40270981","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 18","id":"NOR40275682","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Budget**
 § 18. (1) Die gesamte Gebarung der APAB und alle Ausgaben haben nach den Grundsätzen der Zweckmäßigkeit, Wirtschaftlichkeit und Sparsamkeit zu erfolgen.
@@ -267,7 +267,7 @@ Der Bundesminister für Finanzen der und der Bundesminister für Wissenschaft, F
 (7) Der Vorstand hat den Mitgliedern des Aufsichtsrates aussagekräftige Informationen über die wesentlichen Positionen des Planbudgets und des Investitions- und Stellenplans ehestmöglich, in der Regel zwei Wochen vor der betreffenden Sitzung des Aufsichtsrates, zu übermitteln. Der Vorstand hat hierbei erforderlichenfalls jene Informationen zu bezeichnen, die der Geheimhaltung gemäß § 6 Abs. 1 IFG unterliegen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40186098","since":"2016-08-12"} -->
+<!-- {"label":"§ 19","id":"NOR40275683","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Jahresabschluss**
 § 19. (1) Das Geschäftsjahr der APAB ist das Kalenderjahr. Die APAB hat für das vergangene Geschäftsjahr den Jahresabschluss in Form der Bilanz und der Gewinn- und Verlustrechnung aufzustellen. Im Übrigen sind die Bestimmungen des dritten Buches des UGB auf den Jahresabschluss anzuwenden, sofern in diesem Bundesgesetz nichts anderes bestimmt ist.
@@ -277,7 +277,7 @@ Der Bundesminister für Finanzen der und der Bundesminister für Wissenschaft, F
 (5) Der Vorstand hat den geprüften und vom Aufsichtsrat genehmigten Jahresabschluss auf der Website der APAB zu veröffentlichen und in den Jahresbericht der APAB aufzunehmen. Der Jahresabschluss ist jeweils bis zur Veröffentlichung des nächstfolgenden Jahresabschlusses zur Einsicht im Internet bereit zu halten.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40186099","since":"2016-08-12"} -->
+<!-- {"label":"§ 20","id":"NOR40275684","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Kosten der Aufsicht**
 § 20. (1) Die APAB hat für jeden der folgenden Aufsichtsbereiche eine eigene Kostenstelle zu bilden. Sie hat bei der internen Organisation für die weitest mögliche direkte Zuordnung der Aufsichtskosten (Personal- und Sachaufwand, Abschreibungen und sonstige Aufwendungen) zu diesen Kostenstellen Vorsorge zu treffen. Jene Kosten, die einer bestimmten Kostenstelle nicht direkt zugeordnet werden können, sind der Kostenstelle „Sonstige Kosten der Aufsicht“ zuzuordnen. Diese Kostenstellen sind:
@@ -291,7 +291,7 @@ Der Bundesminister für Finanzen der und der Bundesminister für Wissenschaft, F
 (3) Für das Planbudget ist eine kostenstellenbezogene Kostenschätzung zu erstellen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40186100","since":"2016-08-12"} -->
+<!-- {"label":"§ 21","id":"NOR40275685","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Finanzierung und Verwaltungsbeiträge**
 § 21. (1) Die Finanzierung der APAB setzt sich aus folgenden Beiträgen zusammen:
@@ -331,7 +331,7 @@ Der Bundesminister für Finanzen der und der Bundesminister für Wissenschaft, F
 (13) Die aufgrund von Abs. 12 zu entrichtenden Verwaltungskostenbeiträge fließen der APAB zu.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40186101","since":"2016-08-12"} -->
+<!-- {"label":"§ 22","id":"NOR40275686","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Rücklage für unvorhergesehene Belastungen**
 § 22. (1) Die APAB hat im Budget für die Bedeckung unvorhergesehener Belastungen eine Rücklage zu bilden, die nur für unvorhergesehene Belastungen verwendet werden darf.
@@ -339,7 +339,7 @@ Der Bundesminister für Finanzen der und der Bundesminister für Wissenschaft, F
 (3) Die Rücklage ist im Jahresabschluss auszuweisen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40186102","since":"2016-10-01"} -->
+<!-- {"label":"§ 23","id":"NOR40275687","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **3. Teil**
 **Aufgaben und Befugnisse**
@@ -373,7 +373,7 @@ Der Bundesminister für Finanzen der und der Bundesminister für Wissenschaft, F
 (5) Die Vorschriften dieses Bundesgesetzes gelten auch für freiwillige Qualitätssicherungsprüfungen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40186103","since":"2016-10-01"} -->
+<!-- {"label":"§ 24","id":"NOR40275688","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **2. Abschnitt**
 **Qualitätssicherungsprüfungen**
@@ -386,13 +386,13 @@ Der Bundesminister für Finanzen der und der Bundesminister für Wissenschaft, F
 (6) Unterliegt ein Abschlussprüfer oder eine Prüfungsgesellschaft Inspektionen, ist im Rahmen von Qualitätssicherungsprüfungen nur die Durchführung von Abschlussprüfungen bei Unternehmen, die nicht von öffentlichem Interesse sind, zu prüfen. Informationen zum internen Qualitätssicherungssystem werden diesfalls aus den Inspektionen zur Verfügung gestellt.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40186104","since":"2016-10-01"} -->
+<!-- {"label":"§ 25","id":"NOR40275689","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Intervalle der Qualitätssicherungsprüfungen**
 § 25. Prüfungsbetriebe von Abschlussprüfern und Prüfungsgesellschaften sind mindestens alle sechs Jahre einer Qualitätssicherungsprüfung zu unterziehen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40186105","since":"2016-10-01"} -->
+<!-- {"label":"§ 26","id":"NOR40275690","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Qualitätssicherungsprüfer**
 § 26. (1) Qualitätssicherungsprüfungen dürfen nur von anerkannten Qualitätssicherungsprüfern durchgeführt werden.
@@ -420,7 +420,7 @@ Der Bundesminister für Finanzen der und der Bundesminister für Wissenschaft, F
 (9) Aufgrund des rechtskräftigen Widerrufs der Anerkennung als Qualitätssicherungsprüfer hat die Streichung aus der Liste der Qualitätssicherungsprüfer zu erfolgen. Die Gültigkeit der vor dem Widerruf durchgeführten Qualitätssicherungsprüfungen bleibt unberührt.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40186106","since":"2016-10-01"} -->
+<!-- {"label":"§ 27","id":"NOR40275691","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Qualitätssicherungsprüfungen durch Prüfungsgesellschaften**
 § 27. (1) Wird eine Prüfungsgesellschaft mit der Durchführung einer Qualitätssicherungsprüfung beauftragt, so muss der für die Qualitätssicherungsprüfung Verantwortliche als Qualitätssicherungsprüfer eingetragen und Vorstandsmitglied oder Geschäftsführer oder vertretungsbefugter Personengesellschafter oder angestellter Revisor der Prüfungsgesellschaft sein.
@@ -433,7 +433,7 @@ Der Bundesminister für Finanzen der und der Bundesminister für Wissenschaft, F
 § 28. Qualitätssicherungsprüfer sind berechtigt, unter ihrer Verantwortung entsprechend qualifizierte Assistenten zur Durchführung der Qualitätssicherungsprüfung heranzuziehen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40186108","since":"2016-10-01"} -->
+<!-- {"label":"§ 29","id":"NOR40275692","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Bestellung des Qualitätssicherungsprüfers**
 § 29. (1) Der zu überprüfende Abschlussprüfer oder die zu überprüfende Prüfungsgesellschaft hat bei der APAB die Durchführung einer Qualitätssicherungsprüfung zu beantragen. Hierzu sind unter Einhaltung der für die Berufsausübung geltenden Unvereinbarkeitsregeln drei Qualitätssicherungsprüfer für die Durchführung einer Qualitätssicherungsprüfung vorzuschlagen. Erstreckt sich ein Prüfungsbetrieb auf mehrere Abschlussprüfer oder Prüfungsgesellschaften, können diese gemeinsam einen solchen Vorschlag einbringen.
@@ -453,7 +453,7 @@ Der Bundesminister für Finanzen der und der Bundesminister für Wissenschaft, F
 - 5. Regelungen zu Werkverträgen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40186109","since":"2016-10-01"} -->
+<!-- {"label":"§ 30","id":"NOR40275693","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Unabhängigkeit des Qualitätssicherungsprüfers**
 § 30. (1) Ein Qualitätssicherungsprüfer darf eine Qualitätssicherungsprüfung nicht durchführen, wenn dies den für die berufliche Ausübung geltenden Unvereinbarkeitsregeln zuwiderläuft. Wechselseitige Qualitätssicherungsprüfungen sind unzulässig.
@@ -461,7 +461,7 @@ Der Bundesminister für Finanzen der und der Bundesminister für Wissenschaft, F
 (3) Die Qualitätssicherungsprüfer haben gegenüber der APAB zu erklären, dass zwischen ihnen und dem zu überprüfenden Abschlussprüfer bzw. der zu überprüfenden Prüfungsgesellschaft keine Interessenkonflikte bestehen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40186110","since":"2016-10-01"} -->
+<!-- {"label":"§ 31","id":"NOR40275694","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Honorierung der Qualitätssicherungsprüfung**
 § 31. (1) Die Kosten der Qualitätssicherungsprüfung hat der zu überprüfende Abschlussprüfer oder die zu überprüfende Prüfungsgesellschaft zu tragen.
@@ -475,7 +475,7 @@ Der Bundesminister für Finanzen der und der Bundesminister für Wissenschaft, F
 (6) Die APAB hat innerhalb einer Frist von längstens zwei Wochen nach Auswertung des schriftlichen Prüfberichtes das Honorar an den Qualitätsprüfer zu überweisen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40186111","since":"2016-10-01"} -->
+<!-- {"label":"§ 32","id":"NOR40275695","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Vorzeitige Beendigung der Qualitätssicherungsprüfung**
 § 32. (1) Die Durchführung der Qualitätssicherungsprüfung kann vom Qualitätssicherungsprüfer oder von dem zu überprüfenden Abschlussprüfer oder von der zu überprüfenden Prüfungsgesellschaft nur aus wichtigem Grund vorzeitig beendet werden. Wichtige Gründe sind insbesondere
@@ -486,7 +486,7 @@ Der Bundesminister für Finanzen der und der Bundesminister für Wissenschaft, F
 (3) Wurde die Qualitätssicherungsprüfung vorzeitig beendet, so hat der Qualitätssicherungsprüfer einen Bericht über das Ergebnis seiner bisherigen Prüfung zu verfassen und den Grund für die vorzeitige Beendigung bekannt zu geben. Der Bericht ist vom Qualitätssicherungsprüfer dem zu überprüfenden Abschlussprüfer oder der zu überprüfenden Prüfungsgesellschaft und der APAB vorzulegen und von dieser dem nachfolgend bestellten Qualitätssicherungsprüfer zur Verfügung zu stellen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40186112","since":"2016-10-01"} -->
+<!-- {"label":"§ 33","id":"NOR40275696","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Mitwirkungspflichten**
 § 33. (1) Der zu überprüfende Abschlussprüfer oder die zu überprüfende Prüfungsgesellschaft und jene Personen, die den Beruf gemeinsam mit diesen ausüben, sind verpflichtet,
@@ -496,7 +496,7 @@ Der Bundesminister für Finanzen der und der Bundesminister für Wissenschaft, F
 (2) Der zu überprüfende Abschlussprüfer oder die zu überprüfende Prüfungsgesellschaft und jene Personen, die den Beruf gemeinsam mit diesen ausüben, unterliegen im Verhältnis zum Qualitätssicherungsprüfer und seinen Assistenten gemäß § 28 nicht der berufsmäßigen Verschwiegenheitspflicht.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40186113","since":"2016-10-01"} -->
+<!-- {"label":"§ 34","id":"NOR40275697","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Prüfbericht**
 § 34. (1) Der Qualitätssicherungsprüfer hat über die erfolgte Qualitätssicherungsprüfung einen schriftlichen Prüfbericht zu verfassen. Die APAB hat durch Verordnung den Aufbau und die inhaltliche Gestaltung des schriftlichen Prüfberichts des Qualitätssicherungsprüfers zu regeln. Diese Verordnung hat insbesondere die Angaben im Prüfbericht zu regeln hinsichtlich:
@@ -508,7 +508,7 @@ Der Bundesminister für Finanzen der und der Bundesminister für Wissenschaft, F
 (4) Die APAB ist berechtigt, dem Qualitätssicherungsprüfer Ergänzungen des schriftlichen Prüfberichts aufzutragen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40186114","since":"2016-10-01"} -->
+<!-- {"label":"§ 35","id":"NOR40275698","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Bescheinigung**
 § 35. (1) Die APAB hat die bei ihr eingelangten schriftlichen Prüfberichte innerhalb einer Frist von acht Wochen nach Einlangen auszuwerten und unter Berücksichtigung des Vorschlags der Qualitätsprüfungskommission gemäß § 13 mit Bescheid über die Erteilung oder Versagung einer Bescheinigung zu entscheiden. Bezieht sich ein Prüfbericht auf mehrere Antragsteller, ist über die Erteilung oder Versagung einer Bescheinigung für jeden Antragsteller gesondert zu entscheiden. Die APAB hat die erfolgreiche Teilnahme an der Qualitätssicherungsprüfung zu bescheinigen, wenn
@@ -521,7 +521,7 @@ Der Bundesminister für Finanzen der und der Bundesminister für Wissenschaft, F
 (5) Eine Bescheinigung kann nicht übertragen werden oder übergehen. Im Falle einer Änderung der Firma gemäß den §§ 17 bis 37 UGB ist auf Antrag unter Vorlage eines aktuellen Firmenbuchauszuges eine neue Bescheinigung auszustellen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40186115","since":"2016-10-01"} -->
+<!-- {"label":"§ 36","id":"NOR40275699","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Vorläufige Bescheinigung bei Neuaufnahme eines Prüfungsbetriebes**
 § 36. (1) Wer erstmalig beabsichtigt, einen Auftrag zur Durchführung einer Abschlussprüfung anzunehmen, hat dies der APAB unverzüglich anzuzeigen und die Erteilung einer vorläufigen Bescheinigung zu beantragen. Dieser Anzeige sind der Nachweis über eine aufrechte Berufsbefugnis als Wirtschaftsprüfer oder die Anerkennung als Wirtschaftsprüfungsgesellschaft oder die Eintragung als Revisor oder die Anerkennung als Revisionsverband sowie ein Nachweis der getroffenen Qualitätssicherungsmaßnahmen gemäß § 23 Abs. 2 Z 1 anzuschließen.
@@ -529,7 +529,7 @@ Der Bundesminister für Finanzen der und der Bundesminister für Wissenschaft, F
 (3) Abschlussprüfer oder Prüfungsgesellschaften, denen eine Bescheinigung gemäß Abs. 2 erteilt worden ist, müssen sich bis spätestens zum Ablauf der Befristung der Bescheinigung gemäß Abs. 2 einer Qualitätssicherungsprüfung unterzogen haben, andernfalls ist die Eintragung im öffentlichen Register von Amts wegen zu löschen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40186116","since":"2016-10-01"} -->
+<!-- {"label":"§ 37","id":"NOR40275700","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Erteilung einer Bescheinigung bei Wiederaufnahme eines Prüfungsbetriebes**
 § 37. Wird nach Ablauf von zwölf Monaten nach
@@ -542,7 +542,7 @@ Der Bundesminister für Finanzen der und der Bundesminister für Wissenschaft, F
 neuerlich eine Bescheinigung erteilt, ist diese auf einen Zeitraum von höchstens 18 Monaten zu befristen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40186117","since":"2016-10-01"} -->
+<!-- {"label":"§ 38","id":"NOR40275701","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Anordnung von Maßnahmen**
 § 38. (1) Die APAB kann aufgrund der Erkenntnisse aus der Qualitätssicherungsprüfung mit Bescheid Maßnahmen anordnen, wenn
@@ -558,7 +558,7 @@ neuerlich eine Bescheinigung erteilt, ist diese auf einen Zeitraum von höchsten
 (7) Die Anordnung von Maßnahmen hat zu unterbleiben, wenn der überprüfte Abschlussprüfer oder die überprüfte Prüfungsgesellschaft auf die Erteilung einer Bescheinigung verzichtet.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40186118","since":"2016-10-01"} -->
+<!-- {"label":"§ 39","id":"NOR40275702","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Versagung der Bescheinigung**
 § 39. Die Bescheinigung ist mit Bescheid zu versagen, wenn
@@ -567,7 +567,7 @@ neuerlich eine Bescheinigung erteilt, ist diese auf einen Zeitraum von höchsten
 - 3. bei der Durchführung der Qualitätssicherungsprüfung schwerwiegend gegen Bestimmungen dieses Bundesgesetzes verstoßen wurde.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40186119","since":"2016-10-01"} -->
+<!-- {"label":"§ 40","id":"NOR40275703","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Widerruf der Bescheinigung**
 § 40. (1) Die APAB hat eine erteilte Bescheinigung mit Bescheid zu widerrufen, wenn sich nachträglich herausstellt, dass eine Bescheinigung nicht zu erteilen war.
@@ -575,7 +575,7 @@ neuerlich eine Bescheinigung erteilt, ist diese auf einen Zeitraum von höchsten
 (3) Ab Widerruf der Bescheinigung sind weitere Abschlussprüfungshandlungen zu unterlassen. Die Gültigkeit von Abschlüssen aufgrund davor bereits abgeschlossener Prüfungen bleibt unberührt.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40186120","since":"2016-10-01"} -->
+<!-- {"label":"§ 41","id":"NOR40275704","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Entzug der Bescheinigung**
 § 41. (1) Die APAB hat einem Abschlussprüfer oder einer Prüfungsgesellschaft die Bescheinigung über die erfolgreiche Teilnahme an der Qualitätssicherungsprüfung mit Bescheid zu entziehen, wenn
@@ -588,13 +588,13 @@ neuerlich eine Bescheinigung erteilt, ist diese auf einen Zeitraum von höchsten
 (5) Der Entzug der Bescheinigung ist im jährlichen öffentlichen Bericht der APAB gemäß § 4 Abs. 2 Z 12 zu veröffentlichen. Der Entzug der Bescheinigung ist im öffentlichen Register gemäß den §§ 52 bis 54 ersichtlich zu machen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40186121","since":"2016-10-01"} -->
+<!-- {"label":"§ 42","id":"NOR40275705","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Erlöschen der Bescheinigung**
 § 42. Die Bescheinigung gemäß den §§ 35 und 36 erlischt gleichzeitig mit dem Erlöschen der Berufsberechtigung Wirtschaftsprüfer, spätestens jedoch mit dem Zeitpunkt der Endigung eines Fortführungsrechts gemäß den §§ 107 bis 113 WTBG. Die Kammer der Wirtschaftstreuhänder hat das Erlöschen der Berufsberechtigung Wirtschaftsprüfer der APAB elektronisch oder in Papierform unter Anschluss der entsprechenden Nachweise zu melden. Die APAB hat die Löschung des jeweiligen Abschlussprüfers oder der jeweiligen Prüfungsgesellschaft im öffentlichen Register gemäß den §§ 52 bis 54 unverzüglich vorzunehmen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40186122","since":"2016-10-01"} -->
+<!-- {"label":"§ 43","id":"NOR40275706","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **3. Abschnitt**
 **Inspektionen**
@@ -604,13 +604,13 @@ neuerlich eine Bescheinigung erteilt, ist diese auf einen Zeitraum von höchsten
 (3) Bei Inspektionen festgestellte Mängel im Qualitätssicherungssystem eines zu überprüfenden Abschlussprüfers oder einer zu überprüfenden Prüfungsgesellschaft werden dem Qualitätssicherungsprüfer zur Verfügung gestellt.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40186123","since":"2016-10-01"} -->
+<!-- {"label":"§ 44","id":"NOR40275707","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Intervalle von Inspektionen**
 § 44. Inspektionen sind gemäß Art. 26 Abs. 2 der Verordnung (EU) Nr. 537/2014 bei Abschlussprüfern und Prüfungsgesellschaften, die Unternehmen von öffentlichem Interesse, die unter § 221 Abs. 3 erster Satz UGB fallen, mindestens alle drei Jahre und bei Unternehmen von öffentlichem Interesse, die unter § 221 Abs. 1 und 2 UGB fallen, mindestens alle sechs Jahre durchzuführen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40186124","since":"2016-10-01"} -->
+<!-- {"label":"§ 45","id":"NOR40275708","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Anzeige- und Informationspflichten**
 § 45. (1) Abschlussprüfer und Prüfungsgesellschaften, die Unternehmen von öffentlichem Interesse prüfen, dürfen einen Auftrag zur Abschlussprüfung nur bei Vorliegen einer aufrechten Bescheinigung gemäß § 35 annehmen. Die erstmalige Annahme eines Auftrages zur Durchführung einer Abschlussprüfung eines Unternehmens von öffentlichem Interesse ist vom Abschlussprüfer oder der Prüfungsgesellschaft unverzüglich der APAB anzuzeigen.
@@ -630,26 +630,26 @@ neuerlich eine Bescheinigung erteilt, ist diese auf einen Zeitraum von höchsten
 § 47. Die Inspektionen erstrecken sich auf die in Art. 26 Abs. 6 der Verordnung (EU) Nr. 537/2014 genannten Bereiche sowie die in Art. 26 Abs. 7 der Verordnung (EU) Nr. 537/2014 genannten Grundsätze und Verfahren für die interne Qualitätssicherung.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40186127","since":"2016-10-01"} -->
+<!-- {"label":"§ 48","id":"NOR40275709","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Informationsrecht**
 § 48. Inspektoren sind berechtigt, alle Auskünfte zu verlangen und in alle Unterlagen Einsicht zu nehmen, die zur Durchführung der Inspektion erforderlich sind. Der zu prüfende Abschlussprüfer oder die Prüfungsgesellschaft sind zur Mitwirkung gemäß § 33 verpflichtet.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40186128","since":"2016-10-01"} -->
+<!-- {"label":"§ 49","id":"NOR40275710","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Maßnahmen**
 § 49. Bei Erkenntnissen und Schlussfolgerungen aus Inspektionen ist Art. 26 Abs. 8 Verordnung (EU) Nr. 537/2014 anzuwenden. Empfehlungen sind mit Bescheid festzulegen, in welchem auch die Frist für die nachweisliche Umsetzung dieser Empfehlungen festzusetzen ist. Diese Frist längstens neun Monate betragen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40186129","since":"2016-10-01"} -->
+<!-- {"label":"§ 50","id":"NOR40275711","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Inspektionsbericht**
 § 50. (1) Nach Abschluss der Inspektion ist ein Bericht gemäß Art. 26 Abs. 9 der Verordnung (EU) Nr. 537/2014 zu erstellen.
 (2) Einem Abschlussprüfer oder einer Prüfungsgesellschaft, die ausschließlich Unternehmen von öffentlichem Interesse gemäß § 2 Z 9 prüft, hat die APAB auf Antrag sowie unter den Voraussetzungen und nach Maßgabe des § 35 Abs. 1 eine Bescheinigung gemäß § 35 Abs. 1 zu erteilen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40186130","since":"2016-10-01"} -->
+<!-- {"label":"§ 51","id":"NOR40275712","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **4. Abschnitt**
 **Informationspflichten bei Konzernabschlussprüfungen**
@@ -659,7 +659,7 @@ neuerlich eine Bescheinigung erteilt, ist diese auf einen Zeitraum von höchsten
 (4) Abweichend von Abs. 3 trägt der Konzernabschlussprüfer für den Fall, dass ein Mutter- oder Tochterunternehmen eines Konzerns von einem oder mehreren Abschlussprüfern oder Prüfungsgesellschaften aus einem Drittstaat geprüft wird, das nicht über eine Vereinbarung zur Zusammenarbeit gemäß § 78 verfügt, zudem dafür Sorge, dass, sollte dies verlangt werden, die zusätzlichen Unterlagen zu den von diesem Abschlussprüfer oder Prüfungsgesellschaften bzw. von diesen Abschlussprüfern oder Prüfungsgesellschaften aus einem Drittstaat durchgeführten Prüfungsarbeiten samt der für die Konzernabschlussprüfung relevanten Arbeitspapiere ordnungsgemäß ausgehändigt werden. Zur Sicherstellung dieser Aushändigung bewahrt der Konzernabschlussprüfer eine Kopie dieser Unterlagen auf oder vereinbart andernfalls mit dem Abschlussprüfer oder Prüfungsgesellschaften bzw. den Abschlussprüfern oder Prüfungsgesellschaften aus einem Drittstaat, dass auf Antrag unbeschränkter Zugang gestattet wird, oder er trifft sonstige geeignete Maßnahmen. Verhindern rechtliche oder andere Hindernisse, dass die die Prüfung betreffenden Arbeitspapiere aus einem Drittstaat an den Konzernabschlussprüfer weitergegeben werden können, müssen die vom Konzernabschlussprüfer aufbewahrten Unterlagen Nachweise dafür enthalten, dass er die geeigneten Verfahren durchgeführt hat, um Zugang zu den Prüfungsunterlagen zu erhalten, und, im Fall anderer als durch die Rechtsvorschriften des betroffenen Drittstaates entstandener rechtlicher Hindernisse, Nachweise für das Vorhandensein eines solchen Hindernisses.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40186131","since":"2016-10-01"} -->
+<!-- {"label":"§ 52","id":"NOR40276312","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **5. Abschnitt**
 **Registrierung**
@@ -673,7 +673,7 @@ neuerlich eine Bescheinigung erteilt, ist diese auf einen Zeitraum von höchsten
 (7) Das öffentliche Register ist grundsätzlich in deutscher Sprache zu führen. Die APAB kann jedoch mehrere Amtssprachen der Europäischen Union für die Eintragung von Informationen zuzulassen. Übersetzungen sind beglaubigt vorzulegen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40186132","since":"2016-10-01"} -->
+<!-- {"label":"§ 53","id":"NOR40275713","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Registrierung von Abschlussprüfern**
 § 53. (1) Für Abschlussprüfer hat das öffentliche Register folgende Angaben zu enthalten:
@@ -689,7 +689,7 @@ neuerlich eine Bescheinigung erteilt, ist diese auf einen Zeitraum von höchsten
 (3) Abschlussprüfer, die in einem Drittstaat zugelassen sind, sind im öffentlichen Register eindeutig kenntlich zu machen. Abs. 1 ist entsprechend anzuwenden.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40186133","since":"2016-10-01"} -->
+<!-- {"label":"§ 54","id":"NOR40275714","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Registrierung von Prüfungsgesellschaften**
 § 54. (1) Für Prüfungsgesellschaften hat das öffentliche Register folgende Angaben zu enthalten:
@@ -707,7 +707,7 @@ neuerlich eine Bescheinigung erteilt, ist diese auf einen Zeitraum von höchsten
 (3) Prüfungsgesellschaften, die in einem Drittstaat zugelassen sind, sind im öffentlichen Register eindeutig kenntlich zu machen. Abs. 1 ist entsprechend anzuwenden. Bei der Eintragung in das öffentliche Register sind eine öffentlich beglaubigte Abschrift des Gesellschaftsvertrages bzw. der Satzung beizufügen.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40186134","since":"2016-10-01"} -->
+<!-- {"label":"§ 55","id":"NOR40276313","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **6. Abschnitt**
 **Transparenzbericht**
@@ -715,7 +715,7 @@ neuerlich eine Bescheinigung erteilt, ist diese auf einen Zeitraum von höchsten
 § 55. Abschlussprüfer und Prüfungsgesellschaften, die Unternehmen von öffentlichem Interesse prüfen, haben alljährlich einen Transparenzbericht gemäß Art. 13 der Verordnung (EU) Nr. 537/2014 zu erstellen, zu veröffentlichen und der APAB anzuzeigen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40186135","since":"2016-10-01"} -->
+<!-- {"label":"§ 56","id":"NOR40275715","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **7. Abschnitt**
 **Fortbildung**
@@ -731,7 +731,7 @@ neuerlich eine Bescheinigung erteilt, ist diese auf einen Zeitraum von höchsten
 - 3. zeitlicher und sachlicher Umfang der kontinuierlichen Fortbildung.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40186136","since":"2016-10-01"} -->
+<!-- {"label":"§ 57","id":"NOR40275716","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **8. Abschnitt**
 **Standardsetzung**
@@ -739,7 +739,7 @@ neuerlich eine Bescheinigung erteilt, ist diese auf einen Zeitraum von höchsten
 § 57. Von der Kammer der Wirtschaftstreuhänder, dem Institut österreichischer Wirtschaftsprüfer oder der Vereinigung Österreichischer Revisionsverbände entwickelte Berufsgrundsätze und Standards für die interne Qualitätssicherung von Prüfungsgesellschaften sowie von Prüfungsstandards bedürfen der Zustimmung der APAB.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40186137","since":"2016-10-01"} -->
+<!-- {"label":"§ 58","id":"NOR40275717","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **9. Abschnitt**
 **Meldepflichten**
@@ -749,14 +749,14 @@ neuerlich eine Bescheinigung erteilt, ist diese auf einen Zeitraum von höchsten
 (3) Die gerichtliche Enthebung als bestellter Revisor ist der APAB vom Revisionsverband unverzüglich zu melden. Die Meldung hat schriftlich unter Anschluss des Nachweises der gerichtlichen Enthebung zu erfolgen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40186138","since":"2016-10-01"} -->
+<!-- {"label":"§ 59","id":"NOR40275718","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Weitere Meldepflichten für Abschlussprüfer und Prüfungsgesellschaften**
 § 59. (1) Meldungen gemäß § 53 Abs. 1 Z 5 und § 54 Abs. 1 Z 4 sind von Abschlussprüfern und Prüfungsgesellschaften gemeinsam unterfertigt bei der APAB einzubringen.
 (2) Abschlussprüfer und Prüfungsgesellschaften haben Meldungen gemäß den §§ 52 bis 54 an die APAB elektronisch oder in Papierform unter Anschluss der entsprechenden Nachweise vorzunehmen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40186139","since":"2016-10-01"} -->
+<!-- {"label":"§ 60","id":"NOR40275719","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Meldepflichten von Interessenvertretungen**
 § 60. Die Kammer der Wirtschaftstreuhänder für Wirtschaftsprüfer und die Vereinigung der Österreichischen Revisionsverbände für eingetragene Revisoren haben der APAB folgende Änderungen bezüglich des Erlöschens einer Berufsberechtigung und des Widerrufs einer Zulassung als Revisor unverzüglich zu melden:
@@ -771,7 +771,7 @@ neuerlich eine Bescheinigung erteilt, ist diese auf einen Zeitraum von höchsten
 - 9. Fortführung der Tätigkeit aus der Berufsberechtigung durch einen Kurator oder Liquidator, ausgenommen der Kurator oder Liquidator verfügt über eine Bescheinigung gemäß § 35 oder § 36.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40186140","since":"2016-10-01"} -->
+<!-- {"label":"§ 61","id":"NOR40275720","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **10. Abschnitt**
 **Untersuchungen und Sanktionen**
@@ -781,7 +781,7 @@ neuerlich eine Bescheinigung erteilt, ist diese auf einen Zeitraum von höchsten
 (3) Die APAB ist berechtigt, von Abschlussprüfern und Prüfungsgesellschaften die erforderlichen Auskünfte einzuholen und die erforderlichen Daten zu verarbeiten; dieses Recht umfasst auch die Befugnis, vor Ort in alle Unterlagen, die für die Untersuchung relevant sind, Einsicht zu nehmen und sich Auszüge davon herstellen zu lassen.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40186141","since":"2016-10-01"} -->
+<!-- {"label":"§ 62","id":"NOR40275721","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Sanktionen**
 § 62. (1) Die APAB ist befugt, bei Verstößen gegen Bestimmungen dieses Bundesgesetzes und der Verordnung (EU) Nr. 537/2014, folgende Sanktionen zu verhängen:
@@ -795,7 +795,7 @@ neuerlich eine Bescheinigung erteilt, ist diese auf einen Zeitraum von höchsten
 (2) In den Fällen des Abs. 1 Z 1 und Z 3 bis 7 ist von der APAB ein schriftlicher Bescheid zu erlassen. Im Fall des Abs. 1 Z 2 kann der von der Veröffentlichung Betroffene eine Überprüfung der Rechtmäßigkeit der Veröffentlichung in einem bescheidmäßig zu erledigenden Verfahren bei der APAB beantragen. Die APAB hat in diesem Falle die Einleitung eines solchen Verfahrens in gleicher Weise bekannt zu machen. Wird im Rahmen einer Überprüfung die Rechtswidrigkeit der Veröffentlichung festgestellt, so hat die APAB die Veröffentlichung richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder von der Website zu entfernen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40186142","since":"2016-10-01"} -->
+<!-- {"label":"§ 63","id":"NOR40275722","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Bemessung von Sanktionen**
 § 63. Bei der Festsetzung von Art und Höhe von Sanktionen hat die APAB allen relevanten Umständen Rechnung zu tragen. Dabei ist insbesondere zu berücksichtigen:
@@ -807,7 +807,7 @@ neuerlich eine Bescheinigung erteilt, ist diese auf einen Zeitraum von höchsten
 - 6. früherer Verstöße der verantwortlichen Person.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40186143","since":"2016-10-01"} -->
+<!-- {"label":"§ 64","id":"NOR40276314","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Bekanntmachung von Sanktionen**
 § 64. (1) Die APAB hat auf ihrer Website alle Sanktionen zu veröffentlichen, die wegen Verstößen gegen die Bestimmungen dieses Bundesgesetzes oder der Verordnung (EU) Nr. 537/2014 verhängt wurden, bei denen alle Rechtsmittel ausgeschöpft oder die entsprechenden Rechtsmittelfristen abgelaufen sind, unverzüglich nachdem die belangte natürliche oder juristische Person über diese Entscheidung informiert wurde. Dabei sind die Art des Verstoßes zu nennen. Die Veröffentlichung darf keine personenbezogenen Daten enthalten.
@@ -818,7 +818,7 @@ neuerlich eine Bescheinigung erteilt, ist diese auf einen Zeitraum von höchsten
 (3) Die APAB sorgt dafür, dass jede öffentliche Bekanntmachung gemäß Abs. 1 von verhältnismäßiger Dauer ist und mindestens fünf Jahre auf ihrer Website zugänglich bleibt. Längstens nach zehn Jahren ist eine Bekanntmachung zu löschen.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40186144","since":"2016-10-01"} -->
+<!-- {"label":"§ 65","id":"NOR40275723","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Strafbestimmungen**
 § 65. (1) Eine mit einer Geldstrafe in Höhe von 400 bis 5 000 Euro zu bestrafende Verwaltungsübertretung begeht, wer
@@ -852,7 +852,7 @@ neuerlich eine Bescheinigung erteilt, ist diese auf einen Zeitraum von höchsten
 (4) Die nach den Vorschriften dieses Bundesgesetzes verhängten Geldstrafen fließen dem Bund zu.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40186145","since":"2016-10-01"} -->
+<!-- {"label":"§ 66","id":"NOR40275724","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Meldung von Verstößen**
 § 66. (1) Die APAB hat über wirksame Mechanismen zu verfügen, die dazu ermutigen, Verstöße oder den Verdacht eines Verstoßes gegen die Bestimmungen dieses Bundesgesetze, gegen auf Grund dieses Bundesgesetzes erlassene Verordnungen oder Bescheide, gegen die Bestimmungen der Verordnung (EU) Nr. 537/2014 oder anderer abschlussprüfungsrelevanter Bestimmungen anzuzeigen.
@@ -864,21 +864,21 @@ neuerlich eine Bescheinigung erteilt, ist diese auf einen Zeitraum von höchsten
 (3) Abschlussprüfer und Prüfungsgesellschaften haben über angemessene Verfahren zu verfügen, die es ihren Mitarbeitern unter Wahrung der Vertraulichkeit ihrer Identität ermöglichen, betriebsinterne Verstöße gegen die Bestimmungen dieses Bundesgesetze, gegen auf Grund dieses Bundesgesetzes erlassene Verordnungen oder Bescheide, gegen die Bestimmungen der Verordnung (EU) Nr. 537/2014 oder anderer abschlussprüfungsrelevanter Bestimmungen an eine geeignete Stelle zu melden. Die Verfahren nach diesem Absatz müssen den Anforderungen des Abs. 2 Z 2 bis 4 entsprechen.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40186146","since":"2016-10-01"} -->
+<!-- {"label":"§ 67","id":"NOR40275725","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Informationsaustausch**
 § 67. (1) Die APAB übermittelt dem Ausschuss der Aufsichtsstellen jährlich aggregierte Informationen über alle gemäß diesem Bundesgesetz verhängten Sanktionen.
 (2) Die APAB unterrichtet den Ausschuss der Aufsichtsstellen unverzüglich über alle vorübergehenden Verbote gemäß § 62 Abs. 1 Z 3, 4 und 6.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40186147","since":"2016-10-01"} -->
+<!-- {"label":"§ 68","id":"NOR40275726","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **11. Abschnitt**
 **Marktüberwachung**
 § 68. Die APAB hat die Überwachung des inländischen Marktes gemäß Art. 27 Abs. 1 der Verordnung (EU) Nr. 537/2014 durchzuführen und die Berichterstattung gemäß Art. 27 Abs. 2 der Verordnung (EU) Nr. 537/2014 vorzunehmen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40186148","since":"2016-10-01"} -->
+<!-- {"label":"§ 69","id":"NOR40275727","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **2. Hauptstück**
 **Europäische und internationale Zusammenarbeit**
@@ -909,7 +909,7 @@ neuerlich eine Bescheinigung erteilt, ist diese auf einen Zeitraum von höchsten
 (13) Mit dem Erlöschen der Zulassung zur Ausübung der Tätigkeit des Abschlussprüfers im Herkunftsstaat erlischt die Zulassung in Österreich. Erhält die APAB von der zuständigen Behörde des Herkunftsstaates die Information über das Erlöschen der Zulassung, hat sie die Eintragung im öffentlichen Register von Amts wegen zu löschen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40186149","since":"2016-10-01"} -->
+<!-- {"label":"§ 70","id":"NOR40275728","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Anerkennung von Prüfungsgesellschaften**
 § 70. (1) Eine Prüfungsgesellschaft mit Zulassung in einem anderen Mitgliedstaat der Europäischen Union oder einem anderen EWR-Vertragsstaat ist berechtigt, Abschlussprüfungen durchzuführen, wenn der verantwortliche Prüfer, der die Abschlussprüfung im Namen der Prüfungsgesellschaft durchführt, Wirtschaftsprüfer oder ein gemäß § 69 zugelassener Abschlussprüfer ist.
@@ -918,7 +918,7 @@ neuerlich eine Bescheinigung erteilt, ist diese auf einen Zeitraum von höchsten
 (4) Mit dem Erlöschen oder dem Wegfall der Zulassung im Herkunftsstaat erlischt die Anerkennung in Österreich.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40186150","since":"2016-10-01"} -->
+<!-- {"label":"§ 71","id":"NOR40275729","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **2. Abschnitt**
 **Europäische Kooperation**
@@ -930,7 +930,7 @@ neuerlich eine Bescheinigung erteilt, ist diese auf einen Zeitraum von höchsten
 - 4. eine Abschlussprüfer oder eine Prüfungsgesellschaft aus anderen Gründen nicht mehr registriert ist.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40186151","since":"2016-10-01"} -->
+<!-- {"label":"§ 72","id":"NOR40275730","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Zusammenarbeit mit den zuständigen Stellen auf Unionsebene und den anderen Vertragsstaaten des Europäischen Wirtschaftsraumes**
 § 72. (1) Die APAB ist die zuständige Stelle für die Zusammenarbeit mit den zuständigen Behörden anderer Mitgliedstaaten der Europäischen Union, mit anderen EWR-Vertragsstaaten und den einschlägigen Europäischen Aufsichtsbehörden. Die APAB hat diesen zuständigen Stellen auf deren Ersuchen in Bezug auf die Zulassung, das öffentliche Register, die externe Qualitätssicherungsprüfung, die öffentliche Aufsicht, die Inspektionen, die Untersuchungen und Sanktionen Amtshilfe zu leisten. Insbesondere erfolgt ein Informationsaustausch mit den zuständigen Behörden und eine Zusammenarbeit bei Untersuchungen im Zusammenhang mit der Durchführung von Abschlussprüfungen. Betrifft die Zusammenarbeit Abschlussprüfer oder Prüfungsgesellschaften, die Unternehmen von öffentlichem Interesse prüfen, sind die Anforderungen des Art. 31 der Verordnung (EU) Nr. 537/2014 zu berücksichtigen.
@@ -951,7 +951,7 @@ neuerlich eine Bescheinigung erteilt, ist diese auf einen Zeitraum von höchsten
 (10) Bei der Zusammenarbeit mit den zuständigen Stellen anderer Mitgliedstaaten der Europäischen Union oder anderen EWR-Vertragsstaaten sind die Verschwiegenheitsbestimmungen des Art. 34 der Verordnung (EU) Nr. 537/2014 einzuhalten.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40195140","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 73","id":"NOR40275731","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Gegenseitige Anerkennung der mitgliedstaatlichen oder EWR-vertragsstaatlichen Regelungen**
 § 73. (1) Bei der Anwendung der Rechtsvorschriften und Aufsichtsregeln ist das Herkunftslandprinzip anzuwenden. Es gelten die Rechtsvorschriften und Aufsichtsregeln des Herkunftsstaats.
@@ -961,7 +961,7 @@ neuerlich eine Bescheinigung erteilt, ist diese auf einen Zeitraum von höchsten
 (5) Ist ein Abschlussprüfer oder eine Prüfungsgesellschaft infolge einer Zulassung gemäß § 2 Z 2 oder 3 oder § 74 registriert und erteilt dieser Abschlussprüfer oder diese Prüfungsgesellschaft Bestätigungsvermerke in Bezug auf Jahresabschlüsse oder konsolidierte Abschlüsse gemäß § 75 Abs. 1, unterliegt der Abschlussprüfer oder die Prüfungsgesellschaft hinsichtlich der Aufsicht, der Qualitätssicherungsprüfungen, Inspektionen, Untersuchungen und Sanktionen der APAB.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40186153","since":"2016-10-01"} -->
+<!-- {"label":"§ 74","id":"NOR40275732","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **3. Abschnitt**
 **Abschlussprüfer und Prüfungsgesellschaften aus Drittstaaten**
@@ -971,7 +971,7 @@ neuerlich eine Bescheinigung erteilt, ist diese auf einen Zeitraum von höchsten
 (3) Über die Zulassung von Abschlussprüfern, die in einem Drittstaat zugelassen sind, entscheidet die APAB mit Bescheid.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40195141","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 75","id":"NOR40275733","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Registrierung von Abschlussprüfern**
 § 75. (1) Abschlussprüfer aus Drittstaaten sind verpflichtet, sich nach den Bestimmungen des § 52 und § 53 registrieren zu lassen, wenn sie beabsichtigen, den Bestätigungsvermerk für einen gesetzlich vorgeschriebenen Jahresabschluss oder konsolidierten Abschluss eines Unternehmens mit Sitz außerhalb der Europäischen Union oder dem EWR, dessen übertragbare Wertpapiere oder andere von ihm ausgegebene Wertpapiere auf einem geregelten Markt im Sinne des § 1 Z 2 BörseG 2018, in Österreich zum Handel zugelassen sind, zu erteilen, es sei denn, das Unternehmen gibt ausschließlich Schuldtitel aus, die eines der folgenden Merkmale aufweisen:
@@ -998,7 +998,7 @@ durchzuführen.
 (10) Mit dem Erlöschen oder dem Wegfall der Zulassung im Drittstaat ist die Eintragung im öffentlichen Register in Österreich zu löschen.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40195142","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 76","id":"NOR40275734","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Registrierung von Prüfungsgesellschaften**
 § 76. (1) Prüfungsgesellschaften aus Drittstaaten sind verpflichtet, sich nach den Bestimmungen des § 52 und § 54 registrieren zu lassen, wenn sie beabsichtigen, den Bestätigungsvermerk für einen gesetzlich vorgeschriebenen Jahresabschluss oder konsolidierten Abschluss einer Gesellschaft mit Sitz außerhalb der Europäischen Union oder dem EWR, deren übertragbare Wertpapiere oder andere von ihr ausgegebene Wertpapiere auf einem geregelten Markt im Sinne des § 1 Z 2 BörseG 2018 in Österreich zum Handel zugelassen sind, zu erteilen, es sei denn, das Unternehmen gibt ausschließlich Schuldtitel aus, die eines der folgenden Merkmale aufweisen:
@@ -1025,7 +1025,7 @@ durchzuführen.
 (10) Mit dem Erlöschen oder dem Wegfall der Zulassung im Drittstaat ist die Eintragung im öffentlichen Register in Österreich zu löschen.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40186156","since":"2016-10-01"} -->
+<!-- {"label":"§ 77","id":"NOR40275735","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Ausnahmen bei Gleichwertigkeit**
 § 77. (1) Die APAB kann auf der Grundlage der Gegenseitigkeit einen Abschlussprüfer oder eine Prüfungsgesellschaft aus einem Drittstaat von
@@ -1043,7 +1043,7 @@ ausnehmen.
 - 2. die Hauptpunkte ihrer Kooperationsvereinbarungen mit zuständigen Stellen in Drittstaaten hinsichtlich der öffentlichen Aufsicht, der Qualitätssicherung, der Inspektionen sowie der Untersuchungen und Sanktionen auf der Grundlage von Abs. 1 und 2.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40186157","since":"2016-10-01"} -->
+<!-- {"label":"§ 78","id":"NOR40275736","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **4. Abschnitt**
 **Zusammenarbeit mit den zuständigen Stellen der Drittstaaten**
@@ -1075,7 +1075,7 @@ ausnehmen.
 (7) Bei der Offenlegung von Informationen aus Drittstaaten oder gegenüber Drittstaaten sind Art. 37 und Art. 38 der Verordnung (EU) Nr. 537/2014 anzuwenden.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40195143","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 79","id":"NOR40275737","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **4. Teil**
 **Schluss- und Übergangsbestimmungen**
@@ -1092,7 +1092,7 @@ ausnehmen.
 (3) Die Mitteilung gemäß Abs. 2 Z 2 ist vom Bundesminister für Finanzen auch an den Ausschuss der Aufsichtsstellen zu übermitteln.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40186159","since":"2016-08-12"} -->
+<!-- {"label":"§ 80","id":"NOR40275738","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Wechselseitige Hilfeleistungspflichten**
 § 80. (1) Alle Behörden und alle auf Grund gesetzlicher Bestimmungen zur Vertretung wirtschaftlicher Interessen berufenen oder auf Grund freier Vereinbarung hierzu errichteten Körperschaften sind verpflichtet, der APAB auf Verlangen die zur Erfüllung ihrer Aufgaben erforderlichen Auskünfte zu erteilen, insoweit dies gemäß den Bestimmungen des DSG 2000 zulässig ist.
@@ -1121,7 +1121,7 @@ ausnehmen.
 § 83. Die APAB ist von sämtlichen Steuern (mit Ausnahme der Umsatzsteuer), Gebühren und sonstigen Abgaben befreit.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40201442","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 84","id":"NOR40275739","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Übergangsbestimmungen**
 § 84. (1) Die APAB gilt mit der Wirksamkeit der Bestellung des ersten Vorstandes und Aufsichtsrates als errichtet. Die behördliche Zuständigkeit der APAB beginnt mit 1. Oktober 2016. Die Qualitätskontrollbehörde und der Arbeitsausschuss für externe Qualitätsprüfungen haben der APAB spätestens zu diesem Zeitpunkt alle Akten und Datenbestände zu übergeben. Das gesamte Vermögen des Arbeitsausschusses für externe Qualitätsprüfungen geht mit Beginn der behördlichen Zuständigkeit der APAB auf die APAB über.
@@ -1143,12 +1143,13 @@ ausnehmen.
 (17) Die Funktionsperiode der vom Bundeskanzler gemäß § 9 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2016 bestellten Mitglieder des Aufsichtsrates endet mit Ablauf von zwei Monaten nach Inkrafttreten des § 9 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40270982","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 85","id":"NOR40275650","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Inkrafttreten**
 § 85. (1) § 23 bis § 78 treten mit 1. Oktober 2016 in Kraft.
 (2) § 73 Abs. 4, § 75 Abs. 1 und 2, § 76 Abs. 1 und 2 und § 79 Abs. 1 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft.
 (3) Das Inhaltsverzeichnis, § 17 samt Überschrift und § 18 Abs. 7 letzter Satz in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
+(4) § 1 Abs. 2 Z 1 bis 3, § 4 Abs. 4 bis 6, § 52 Abs. 8, § 55 Abs. 1 und 2 und § 64 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 4 Abs. 4 und 6, § 52 Abs. 8, § 64 Abs. 4 sind ab 10. Jänner 2030 anzuwenden. Die APAB hat der Europäischen Wertpapier- und Marktaufsichtsbehörde (ESMA) bis zum 9. Jänner 2030 mitzuteilen, dass sie ESAPSammelstelle gemäß Art. 13a Abs. 3 der Verordnung (EU) Nr. 537/2014 und ESAPSammelstelle gemäß Art. 3 Abs. 2 der Verordnung (EU) 2023/2859 für die Erhebung freiwillig übermittelter, in der Richtlinie 2006/43/EG und der Verordnung (EU) Nr. 537/2014 angeführter Informationen ist.
 
 ## § 86
 <!-- {"label":"§ 86","id":"NOR40186165","since":"2016-08-12"} -->
@@ -1157,7 +1158,7 @@ ausnehmen.
 § 86. Das A-QSG und die Abschlussprüfungs-Qualitätssicherungsrichtlinie (A-QSRL), BGBl. II Nr. 251/2006, treten mit Ablauf des 30. September 2016 außer Kraft.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40201443","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 87","id":"NOR40275740","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Vollziehung**
 § 87. Mit der Vollziehung des § 6 Abs. 2 ist die Bundesregierung betraut. Mit der Vollziehung des § 9 Abs. 3 und 5 sind der Bundesminister für Finanzen und der Bundesminister für Wissenschaft, Forschung und Wirtschaft betraut. Mit der Vollziehung der übrigen Bestimmungen dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
