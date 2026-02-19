@@ -96,14 +96,14 @@ Mit diesem Bundesgesetz wird die Richtlinie (EU) 2015/2366 über Zahlungsdienste
 § 15. Den Vorsitz in der Generalversammlung führt der Präsident des Generalrates oder bei seiner Verhinderung sein Vertreter.
 
 ## Art. 3 § 16
-<!-- {"label":"Art. 3 § 16","id":"NOR40130225","since":"2011-08-01","amended_by":"BGBl. I Nr. 50/2011"} -->
+<!-- {"label":"Art. 3 § 16","id":"NOR40275534","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 § 16. Der Wirkungskreis der Generalversammlung umfaßt:
 - 1. die Entgegennahme des Berichtes des Generalrates über die Geschäftsführung des abgelaufenen Geschäftsjahres;
 - 2. die Genehmigung des Jahresabschlusses und die Erteilung der Entlastung an den Generalrat und das Direktorium nach Anhörung des Berichtes der Rechnungsprüfer;
 - 3. die Beschlussfassung über die Verwendung des bilanzmäßigen Überschusses und Festsetzung des zu verteilenden Gewinnes;
 (Anm.: Z 4 aufgehoben durch BGBl. I Nr. 50/2011)
-- 5. die Wahl von einem Rechnungsprüfer und einem Ersatzrechnungsprüfer;
+- 5. die Wahl von einem Rechnungsprüfer;
 (Anm.: Z 6 und 7 aufgehoben durch BGBl. I Nr. 50/2011)
 - 8. die Festlegung des Ausmaßes der dem Präsidenten und dem Vizepräsidenten gebührenden Vergütung;
 (Anm.: Z 9 aufgehoben durch BGBl. I Nr. 50/2011)
@@ -226,13 +226,15 @@ Mit diesem Bundesgesetz wird die Richtlinie (EU) 2015/2366 über Zahlungsdienste
 (4) Die Mitglieder des Direktoriums nehmen an den Sitzungen des Generalrates mit beratender Stimme teil.
 
 ## Art. 5 § 37
-<!-- {"label":"Art. 5 § 37","id":"NOR40167803","since":"2015-01-14","amended_by":"BGBl. I Nr. 4/2015"} -->
+<!-- {"label":"Art. 5 § 37","id":"NOR40275535","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **ARTIKEL V**
 **Rechnungsprüfer**
-§ 37. (1) Die Generalversammlung hat unter Bedachtnahme auf Art. 27 ESZB/EZB-Statut einen Rechnungsprüfer und einen Ersatzrechnungsprüfer für eine mehrjährige Periode, längstens für die Dauer von fünf Jahren zu wählen. Nicht zum Rechnungsprüfer oder Ersatzrechnungsprüfer können Wirtschaftsprüfer oder Wirtschaftsprüfungsgesellschaften gewählt werden, die einen Bestätigungsvermerk gemäß § 274 UGB über die Prüfung des Jahresabschlusses der Oesterreichischen Nationalbank bereits in fünf Fällen gezeichnet haben; dies gilt in den Fällen, in denen die Prüfung nicht von einer natürlichen Person als Rechnungsprüfer durchgeführt wird, auch für den Prüfungsleiter und diejenigen Personen, die den Bestätigungsvermerk unterfertigt haben. Die Rotationsbestimmungen gelten nicht nach einer Unterbrechung der Prüfungstätigkeit für zumindest zwei aufeinander folgende Geschäftsjahre.
+§ 37. (1) Die Generalversammlung hat unter Bedachtnahme auf Art. 27 ESZB/EZB-Statut einen Rechnungsprüfer und einen Ersatzrechnungsprüfer für eine mehrjährige Periode, längstens für die Dauer von fünf Jahren zu wählen. (Anm. 1) Nicht zum Rechnungsprüfer können Wirtschaftsprüfer oder Wirtschaftsprüfungsgesellschaften gewählt werden, die einen Bestätigungsvermerk gemäß § 274 UGB über die Prüfung des Jahresabschlusses der Oesterreichischen Nationalbank bereits in fünf Fällen gezeichnet haben; dies gilt in den Fällen, in denen die Prüfung nicht von einer natürlichen Person als Rechnungsprüfer durchgeführt wird, auch für den Prüfungsleiter und diejenigen Personen, die den Bestätigungsvermerk unterfertigt haben. Die Rotationsbestimmungen gelten nicht nach einer Unterbrechung der Prüfungstätigkeit für zumindest zwei aufeinander folgende Geschäftsjahre.
 (2) Der Rechnungsprüfer hat den Jahresabschluss zu prüfen und über das Ergebnis seiner Prüfung schriftlich Bericht zu erstatten. Er ist berechtigt, vom Direktorium alle zur Erfüllung seiner Aufgaben erforderlichen Aufklärungen zu verlangen und insbesondere auch in die Bücher der Bank Einsicht zu nehmen.
 (3) Der Rechnungsprüfer ist zur gewissenhaften und unparteiischen Prüfung und zur Verschwiegenheit verpflichtet.
+(__________
+Anm. 1: Art. 19 Z 2 des Nachhaltigkeitsberichtsgesetzes – NaBeG, BGBl. I Nr. 6/2026, lautet: „In § 37 Abs. 1 erster Satz wird der Wortlaut „und einem Ersatzrechnungsprüfer“ gestrichen.“. Diese Novellierungsanweisung konnte nicht eingearbeitet werden.)
 
 ## Art. 6 § 38
 <!-- {"label":"Art. 6 § 38","id":"NOR40198716","since":"2018-01-03","amended_by":"BGBl. I Nr. 150/2017"} -->
@@ -335,7 +337,7 @@ zu erstatten und die diesbezüglich geforderten Unterlagen vorzulegen.
 (3) Die Oesterreichische Nationalbank hat auf dem Gebiet der Finanzmarktstabilität dem Bundesminister für Finanzen und der FMA Beobachtungen und Feststellungen grundsätzlicher Art oder besonderer Bedeutung mitzuteilen und auf Verlangen die erforderlich erscheinenden sachlichen Aufklärungen zu geben und Unterlagen zur Verfügung zu stellen sowie Gutachten zu erstatten.
 
 ## Art. 8 § 44c
-<!-- {"label":"Art. 8 § 44c","id":"NOR40178095","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
+<!-- {"label":"Art. 8 § 44c","id":"NOR40275533","since":"2026-02-19","amended_by":"BGBl. I Nr. 7/2026"} -->
 
 **Wahrung der Finanzmarktstabilität**
 § 44c. (1) Die Oesterreichische Nationalbank trägt unbeschadet § 44b im Inland zur Wahrung der Finanzmarktstabilität und Reduzierung des systemischen und prozyklisch wirkenden Risikos bei, indem sie insbesondere
@@ -429,13 +431,13 @@ zu erstatten und die diesbezüglich geforderten Unterlagen vorzulegen.
 § 63. Die Einziehung von Banknoten wird durch die EZB festgelegt.
 
 ## Art. 12 § 67
-<!-- {"label":"Art. 12 § 67","id":"NOR40171494","since":"2015-07-20","amended_by":"BGBl. I Nr. 68/2015"} -->
+<!-- {"label":"Art. 12 § 67","id":"NOR40275536","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **ARTIKEL XII**
 **Rechnungslegung**
 § 67. (1) Das Geschäftsjahr der Oesterreichischen Nationalbank beginnt am 1. Jänner und endet am 31. Dezember.
 (2) Die Bilanz sowie die Gewinn- und Verlustrechnung sind unter Heranziehung der vom EZB-Rat gemäß Artikel 26 Abs. 4 des ESZB/EZB-Statutes erlassenen Vorschriften aufzustellen und mit 31. Dezember jeden Jahres abzuschließen. Im übrigen finden bei der Erstellung der Bilanz sowie der Gewinn- und Verlustrechnung die Grundsätze der ordnungsmäßigen Buchführung Anwendung.
-(3) Die Bestimmungen des dritten Buches des Unternehmensgesetzbuches – UGB, dRGBl. S. 219/1897, finden nur insoweit Anwendung, als sie mit diesem Bundesgesetz in Einklang stehen; insbesondere sind die §§ 199, 225 Abs. 3 und 6, 227, 237 Abs. 1 Z 5, sowie 244 bis 267b UGB nicht anzuwenden.
+(3) Die Bestimmungen des dritten Buches des Unternehmensgesetzbuches – UGB, dRGBl. S. 219/1897, finden nur insoweit Anwendung, als sie mit diesem Bundesgesetz in Einklang stehen; insbesondere sind die §§ 199, 225 Abs. 3 und 6, 227, 237 Abs. 1 Z 5, 243b, sowie 244 bis 267b UGB nicht anzuwenden.
 
 ## Art. 12 § 68
 <!-- {"label":"Art. 12 § 68","id":"NOR40171495","since":"2015-07-20","amended_by":"BGBl. I Nr. 68/2015"} -->
