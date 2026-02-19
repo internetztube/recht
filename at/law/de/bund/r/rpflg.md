@@ -241,7 +241,7 @@ language_status: "official"
 (3) Dem Richter bleibt die Erledigung von Anträgen nach § 6b GUG vorbehalten.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40258424","since":"2024-01-01","amended_by":"BGBl. I Nr. 179/2023"} -->
+<!-- {"label":"§ 22","id":"NOR40275625","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Wirkungskreis in Sachen des Firmenbuchs**
 § 22. (1) Der Wirkungskreis in Sachen des Firmenbuchs umfaßt alle mit seiner Führung zusammenhängenden Geschäfte, einschließlich der Verfahren nach § 280a UGB, wenn der Rechtsträger seinen Sitz in einem EU-Mitgliedstaat hat.
@@ -266,7 +266,8 @@ language_status: "official"
 - 5. Angelegenheiten nach dem EWIVG;
 - 6. Angelegenheiten nach dem SEG und dem SCEG, ausgenommen Beschlüsse über Eintragungen nach § 3 Abs. 1 Z 8, 9, 12, 13 und 14 sowie § 5a Z 3 FBG;
 - 7. Angelegenheiten nach dem GesAusG;
-- 8. Angelegenheiten nach dem EUUmgrG.
+- 8. Angelegenheiten nach dem EUUmgrG;
+- 9. die Durchführung des ordentlichen Verfahrens über die Verhängung einer Zwangsstrafe nach § 284 UGB wegen des Verstoßes bei einer mittelgroßen oder großen Gesellschaft oder Genossenschaft und die Führung von Strafverfahren nach § 9 Drittlandunternehmen-Berichterstattungsgesetz – DriBeG, BGBl. I Nr. 6/2026.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40249230","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
@@ -471,7 +472,7 @@ language_status: "official"
 § 44. (Anm.: Änderung des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896)
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40263292","since":"2024-07-19","amended_by":"BGBl. I Nr. 91/2024"} -->
+<!-- {"label":"§ 45","id":"NOR40275626","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Inkrafttreten**
 § 45. (1) Dieses Bundesgesetz tritt am 1. Jänner 1986 in Kraft.
@@ -496,6 +497,7 @@ language_status: "official"
 (19) § 22 Abs. 2 in der Fassung des Gesellschaftsrechtlichen Mobilitätsgesetzes, BGBl. I Nr. 78/2023, tritt mit 1. August 2023 in Kraft.
 (20) § 22 Abs. 2 in der Fassung des Gesellschaftsrechts-Änderungsgesetzes 2023, BGBl. I Nr. 179/2023, tritt mit 1. Jänner 2024 in Kraft.
 (21) § 21 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2024 tritt mit 1. September 2024 in Kraft.
+(22) § 22 Abs. 2 in der Fassung des Nachhaltigkeitsberichtsgesetzes, BGBl. I Nr. 6/2026, tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40192665","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
