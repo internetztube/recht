@@ -135,7 +135,7 @@ Die Lehrpläne der 10. bis einschließlich der vorletzten Schulstufe an zumindes
 (6) Die Anzahl der Klassen an Unterstufen von allgemein bildenden höheren Schulen, an denen Modellversuche durchgeführt werden, darf 10 vH der Anzahl der Klassen an Unterstufen von allgemein bildenden höheren Schulen im Bundesgebiet nicht übersteigen. Dieser Absatz gilt sinngemäß für private allgemein bildende höhere Schulen mit Öffentlichkeitsrecht.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40244962","since":"2022-07-01","amended_by":"BGBl. I Nr. 96/2022"} -->
+<!-- {"label":"§ 8","id":"NOR40275484","since":"2026-02-19","amended_by":"BGBl. I Nr. 2/2026"} -->
 
 **§ 8. Begriffsbestimmungen**
 Im Sinne dieses Bundesgesetzes sind zu verstehen:
@@ -149,7 +149,7 @@ Im Sinne dieses Bundesgesetzes sind zu verstehen:
   - aa) für Schüler, für die eine Förderungsbedürftigkeit durch die unterrichtende Lehrperson festgestellt wurde oder die sich für diesen ergänzenden Unterricht anmelden,
   - bb) in Sonderschulen auch für Schüler, die auf den Übertritt in eine Schule, die keine Sonderschule ist, vorbereitet werden sollen,
   - cc) in Pflichtgegenständen, die leistungsdifferenziert geführt werden, nach Maßgabe der Bestimmungen des § 12 Abs. 6 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986,
-  - dd) in der unterrichtsfreien Zeit (Sommerschule) zur Wiederholung und Vertiefung von Lehrinhalten eines oder mehrerer vergangener Unterrichtsjahre, zur Vorbereitung auf ein kommendes Schuljahr, zur Vorbereitung der Aufnahme in eine andere Schulart, zur Vorbereitung oder Durchführung eines nationalen oder internationalen Wettbewerbs sowie zur Vorbereitung auf eine abschließende Prüfung;
+  - dd) in der unterrichtsfreien Zeit (Sommerschule) zur Wiederholung und Vertiefung von Lehrinhalten eines oder mehrerer vergangener Unterrichtsjahre, zur Vorbereitung auf ein kommendes Schuljahr, zur Sprachförderung in Deutsch, zur Vorbereitung der Aufnahme in eine andere Schulart, zur Vorbereitung oder Durchführung eines nationalen oder internationalen Wettbewerbs sowie zur Vorbereitung auf eine abschließende Prüfung;
 - h) unter Freigegenständen jene Unterrichtsgegenstände, zu deren Besuch eine Anmeldung für jedes Unterrichtsjahr erforderlich ist, die beurteilt werden und deren Beurteilung – außer wenn an diesem anstelle eines Pflichtgegenstandes teilgenommen wird – keinen Einfluß auf den erfolgreichen Abschluß einer Schulstufe hat;
 - i) unter unverbindlichen Übungen jene Unterrichtsveranstaltungen, zu deren Besuch eine Anmeldung für jedes Unterrichtsjahr erforderlich ist und die nicht beurteilt werden;
 - j) unter ganztägigen Schulformen Schulen mit Tagesbetreuung, an denen neben dem Unterricht eine Tagesbetreuung angeboten wird, wobei zum Besuch der Tagesbetreuung eine Anmeldung erforderlich ist und die Tagesbetreuung aus folgenden Bereichen besteht:
@@ -267,23 +267,36 @@ Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu bet
 Diese Schulcluster sind als „Schulcluster“ mit einem auf die Region, auf die inhaltlichen Ausrichtungen oder auf andere Gegebenheiten hinweisenden Zusatz zu bezeichnen. Zuständig ist die Bildungsdirektion desjenigen Bundeslandes, in dem die Schulen gelegen sind; bei landesübergreifender Bildung von Schulclustern haben die betreffenden Bildungsdirektionen einvernehmlich vorzugehen.
 
 ## § 8h
-<!-- {"label":"§ 8h","id":"NOR40213808","since":"2019-04-25","amended_by":"BGBl. I Nr. 35/2019"} -->
+<!-- {"label":"§ 8h","id":"NOR40275485","since":"2026-02-19","amended_by":"BGBl. I Nr. 2/2026"} -->
 
 **Deutschförderklassen und Deutschförderkurse**
 § 8h. (1) Schülerinnen und Schülern von allgemein bildenden Pflichtschulen sowie von mittleren und höheren Schulen, die gemäß § 4 Abs. 2 lit. a oder Abs. 5 des Schulunterrichtsgesetzes wegen mangelnder Kenntnis der Unterrichtssprache als außerordentliche Schülerinnen oder Schüler aufgenommen wurden, sind nach Maßgabe der Testergebnisse gemäß den §§ 4 Abs. 2a und 18 Abs. 14 des Schulunterrichtsgesetzes in Deutschförderklassen und Deutschförderkursen jene Sprachkenntnisse zu vermitteln, die sie befähigen, dem Unterricht der betreffenden Schulstufe zu folgen.
 (2) Deutschförderklassen sind vom Schulleiter oder von der Schulleiterin jedenfalls ab einer Schülerzahl von acht Schülerinnen und Schülern (auch klassen-, schulstufen- oder schulartübergreifend) einzurichten, bei denen die Feststellung der Kenntnisse der Unterrichtssprache gemäß den §§ 4 Abs. 2a oder 18 Abs. 14 des Schulunterrichtsgesetzes ergeben hat, dass sie weder als ordentliche Schüler aufgenommen werden können noch über jene Kenntnisse verfügen, die eine besondere Förderung in Deutschförderkursen erlauben. Sie dauern ein Semester und sind so oft, längstens jedoch vier Mal, zu besuchen, bis auf Grund der Testergebnisse gemäß § 18 Abs. 14 des Schulunterrichtsgesetzes eine Sprachförderung in Deutschförderkursen erfolgen kann oder der Unterricht ohne besondere Sprachförderung besucht werden kann. Bei einer zu geringen Schülerzahl sind die betreffenden Schülerinnen und Schüler in der jeweiligen Klasse grundsätzlich integrativ nach dem Deutschförderplan, sechs Wochenstunden jedoch parallel zum Unterricht in der Klasse zu unterrichten.
 (3) Deutschförderkurse sind vom Schulleiter oder von der Schulleiterin jedenfalls ab einer Schülerzahl von acht Schülerinnen und Schülern (auch klassen-, schulstufen- oder schulartübergreifend) einzurichten, bei denen die Feststellung der Kenntnisse der Unterrichtssprache gemäß den §§ 4 Abs. 2a oder 18 Abs. 14 des Schulunterrichtsgesetzes ergeben hat, dass sie zwar nicht als ordentliche Schüler aufgenommen werden können, aber keine besondere Förderung in Deutschförderklassen benötigen. Sie dauern ein oder höchstens zwei Unterrichtsjahre und können nach Erreichen der erforderlichen Sprachkompetenz gemäß § 18 Abs. 15 des Schulunterrichtsgesetzes durch die Schülerin oder den Schüler auch nach kürzerer Dauer beendet werden. In Deutschförderkursen ist im Ausmaß von sechs Wochenstunden parallel zum Unterricht von Pflichtgegenständen nach dem im betreffenden Lehrplan verordneten Pflichtgegenstand Deutsch (gegebenenfalls mit den Schwerpunkten oder Lehrplan-Zusätzen „für Schülerinnen und Schüler mit nichtdeutscher Muttersprache“ oder „Deutsch als Zweitsprache“) zu unterrichten. Bei einer zu geringen Schülerzahl sind die betreffenden Schülerinnen und Schüler in der jeweiligen Klasse integrativ zu unterrichten.
-(4) Bei der Durchführung von Deutschförderklassen und Deutschförderkursen sind im Sinne der Qualitätssicherung und -entwicklung verpflichtend Diagnoseinstrumente einzusetzen, auf deren Grundlage individuelle Förderpläne zu erstellen sind. Der Einsatz von Förderinstrumenten und das Erreichen der Förderziele sind zu dokumentieren.
+(3a) Im Rahmen der Durchführung von Deutschförderklassen und Deutschförderkursen können an einzelnen Schulen bei Vorliegen eines Sprachförderkonzepts auf Anweisung der Schulleitung in Absprache mit den beteiligten Lehrpersonen Deutschfördermaßnahmen schulautonom umgesetzt werden. Dabei gelten die Abs. 2 und 3 mit der Maßgabe, dass
+- 1. die darin vorgesehenen Mindestschülerzahlen nur als Grundlage für die Berechnung und Zuweisung der Lehrpersonalressourcen an die Schule heranzuziehen sind,
+- 2. die Deutschförderklasse und der Deutschförderkurs auch unbeschadet der darin vorgesehenen Mindestschülerzahl parallel zum Unterricht geführt werden kann,
+- 3. die darin für die parallele Führung von Deutschförderklassen bzw. Deutschförderkursen vorgesehenen Mindestwochenstundenanzahlen unterschritten werden können und
+- 4. Schülerinnen und Schüler der Deutschförderklasse und des Deutschförderkurses nach den für sie jeweils geltenden Lehrplanbestimmungen gemeinsam parallel zum Unterricht in der Regelklasse unterrichtet werden können.
+(3b) Das Sprachförderkonzept gemäß Abs. 3a ist bis spätestens 31. März des vorangehenden Schuljahres der zuständigen Schulbehörde zur Kenntnis zu bringen und hat folgende Punkte zu umfassen:
+- 1. die organisatorische Umsetzung der Deutschförderung an der Schule,
+- 2. die pädagogische Umsetzung der Deutschförderung,
+- 3. die Qualifizierung der Lehrpersonen und
+- 4. die Zielbeschreibung und -erreichung.
+(4) Bei der Durchführung von Deutschförderklassen und Deutschförderkursen sowie bei der schulautonomen Durchführung der Deutschförderung sind im Sinne der Qualitätssicherung und entwicklung verpflichtend Diagnoseinstrumente einzusetzen, auf deren Grundlage individuelle Förderpläne zu erstellen sind. Der zuständige Bundesminister kann mit Verordnung festlegen, welche Diagnoseinstrumente für den Einsatz geeignet sind. Der Einsatz von Förderinstrumenten und das Erreichen der Förderziele sind zu dokumentieren.
 (5) Abs. 1, 3 und 4 gelten für Berufsschulen mit der Maßgabe, dass
 - 1. Deutschförderkurse auch für Schülerinnen und Schüler, die als ordentliche oder gemäß § 4 Abs. 5 des Schulunterrichtsgesetzes als außerordentliche Schülerinnen und Schüler aufgenommen wurden, eingerichtet werden können und
 - 2. das Ausmaß der Deutschförderkurse höchstens vier Wochenstunden umfasst.
-(6) (Grundsatzbestimmung) Die Abs. 1 bis 3 und 5 gelten hinsichtlich der Regelungen der äußeren Organisation an öffentlichen Pflichtschulen (ausgenommen Praxisschulen und die in Art. V Z 1 und 2 der 5. SchOG-Novelle, BGBl. Nr. 323/1975, genannten öffentlichen Schulen) als Grundsatzbestimmungen.
+(6) (Grundsatzbestimmung) Die Abs. 1 bis 3a und 5 gelten hinsichtlich der Regelungen der äußeren Organisation an öffentlichen Pflichtschulen (ausgenommen Praxisschulen und die in Art. V Z 1 und 2 der 5. SchOG-Novelle, BGBl. Nr. 323/1975, genannten öffentlichen Schulen) als Grundsatzbestimmungen.
 
 ## § 8i
-<!-- {"label":"§ 8i","id":"NOR40244963","since":"2022-07-01","amended_by":"BGBl. I Nr. 96/2022"} -->
+<!-- {"label":"§ 8i","id":"NOR40275486","since":"2026-02-19","amended_by":"BGBl. I Nr. 2/2026"} -->
 
 **Sommerschule**
-§ 8i. (1) Die Durchführung von Förderunterricht in der unterrichtsfreien Zeit gemäß § 8 lit. g sublit. dd (Sommerschule), die klassen-, schulstufen-, schulstandort- und schulartenübergreifend erfolgen kann, bedarf abweichend von § 8a Abs. 1 Z 3 der Zustimmung der Schulbehörde und des Schulerhalters. Die Schulbehörde darf die Zustimmung nur erteilen, wenn zumindest sechs Schülerinnen oder Schüler bis zum Ende des Unterrichtsjahres angemeldet sind. Die Anzahl der Schülerinnen und Schüler einer Gruppe oder eines Kurses hat mindestens sechs und bis einschließlich der 8. Schulstufe höchstens 15 zu betragen. Der Unterricht kann entweder von Lehrpersonen oder von Lehramtsstudierenden unter Betreuung durch die Schulleitung oder die mit der Leitung der Sommerschule betrauten Lehrperson erteilt werden. An Bildungsanstalten für Elementarpädagogik kann dieser Förderunterricht auch zur Erfüllung von Praktika gemäß § 20 Abs. 3 und 4 SchUG sowie § 78 SchOG in den Praxiskindergärten, die zu diesem Zweck während des Zeitraumes gemäß § 2 Abs. 9 Schulzeitgesetz 1985 geöffnet werden dürfen, durchgeführt werden.
+§ 8i. (1) Die Durchführung von Förderunterricht in der unterrichtsfreien Zeit gemäß § 8 lit. g sublit. dd (Sommerschule) kann klassen-, schulstufen-, schulstandort- und schulartenübergreifend erfolgen und bedarf abweichend von § 8a Abs. 1 Z 3 der Zustimmung der Schulbehörde, außer in dem Fall, in dem Schülerinnen und Schüler zur Teilnahme an der Sommerschule mit Sprachförderung in Deutsch (§ 12 Abs. 6a des Schulunterrichtsgesetzes) verpflichtet sind. Die gemäß § 14 Abs. 6 des Pflichtschulerhaltungs-Grundsatzgesetzes, BGBl. Nr. 163/1955, für die Einrichtung der Sommerschule notwendige Zustimmung des Schulerhalters bleibt davon unberührt. Die Schulbehörde hat dem Bundesminister für Bildung
+- 1. die Gruppenplanung mit Ende des Unterrichtsjahres und
+- 2. die tatsächliche Gruppendurchschnittsgröße nach Durchführung der Sommerschule
+zur Kenntnis zu bringen. Zur Sicherstellung der Sommerschule mit Sprachförderung in Deutsch (§ 12 Abs. 6a des Schulunterrichtsgesetzes) hat die Schulbehörde die dafür vorgesehenen Schulstandorte bis zum 31. Jänner jedes Jahres mit Verordnung festzulegen. Der Unterricht kann entweder von Lehrpersonen oder von Lehramtsstudierenden unter Betreuung durch die Schulleitung oder die mit der Leitung der Sommerschule betraute Lehrperson erteilt werden. An Bildungsanstalten für Elementarpädagogik kann dieser Förderunterricht auch zur Erfüllung von Praktika gemäß § 20 Abs. 3 und 4 des Schulunterrichtsgesetzes sowie gemäß § 78 in den Praxiskindergärten, die zu diesem Zweck während des Zeitraumes gemäß § 2 Abs. 9 des Schulzeitgesetzes 1985 geöffnet werden dürfen, durchgeführt werden.
 (2) (Grundsatzbestimmung) Abs. 1 gilt hinsichtlich der Regelungen der äußeren Organisation an öffentlichen Pflichtschulen (ausgenommen Praxisschulen) und die in Artikel V Z 1 und 2 der 5. SchOG-Novelle, BGBl. Nr. 323/1975, genannten öffentlichen Pflichtschulen als Grundsatzbestimmung.
 
 ## § 9
@@ -303,7 +316,7 @@ Diese Schulcluster sind als „Schulcluster“ mit einem auf die Region, auf die
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 116/2008)
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40252101","since":"2023-09-01","amended_by":"BGBl. I Nr. 37/2023"} -->
+<!-- {"label":"§ 10","id":"NOR40275487","since":"2026-02-19","amended_by":"BGBl. I Nr. 2/2026"} -->
 
 **Lehrplan der Volksschule**
 § 10. (1) Im Lehrplan (§ 6) der Grundstufe I sind für Kinder, die die Vorschulstufe besuchen, als verbindliche Übungen vorzusehen: Religion, Deutsch, mathematische Früherziehung, Sachbegegnung, Verkehrs- und Mobilitätsbildung, Kunst und Gestaltung, Musik, Rhythmik, Spiel, Technik und Design, Bewegung und Sport.
@@ -312,7 +325,7 @@ Diese Schulcluster sind als „Schulcluster“ mit einem auf die Region, auf die
 - 2. als verbindliche Übungen: Verkehrs- und Mobilitätsbildung; für Schüler, die für den zweisprachigen Unterricht an Volksschulen für sprachliche Minderheiten angemeldet sind, ist eine lebende Fremdsprache als unverbindliche Übung vorzusehen;
 - 3. eine lebende Fremdsprache in der Grundstufe I als verbindliche Übung und in der Grundstufe II als Pflichtgegenstand und für zumindest teilweise englischsprachig geführte Schulen Englisch als Unterrichtssprache.
 (3) Im Lehrplan (§ 6) der Oberstufe sind vorzusehen:
-- 1. als Pflichtgegenstände: Religion, Deutsch, Lebende Fremdsprache, Geschichte und Politische Bildung, Geographie und wirtschaftliche Bildung, Mathematik, Geometrisches Zeichnen, Biologie und Umweltbildung, Physik und Chemie, Musik, Kunst und Gestaltung, Technik und Design, Ernährung und Haushalt, Bewegung und Sport;
+- 1. als Pflichtgegenstände: Religion, Deutsch, Lebende Fremdsprache, Geschichte und Politische Bildung, Geografie und wirtschaftliche Bildung, Mathematik, Geometrisches Zeichnen, Biologie und Umweltbildung, Chemie, Physik, Digitale Grundbildung, Musik, Kunst und Gestaltung, Technik und Design, Ernährung und Haushalt, Bewegung und Sport;
 - 2. als verbindliche Übung: Bildungs- und Berufsorientierung in der 7. und 8. Schulstufe.
 (4) Für Kinder mit sonderpädagogischem Förderbedarf findet der Lehrplan der Volksschule insoweit Anwendung, als erwartet werden kann, daß ohne Überforderung die Bildungs- und Lehraufgabe des betreffenden Unterrichtsgegenstandes grundsätzlich erreicht wird; im übrigen findet der der Behinderung entsprechende Lehrplan der Sonderschule Anwendung.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 116/2008)
@@ -376,7 +389,7 @@ zu führen.
 (3) Unter Beachtung des Prinzips der inklusiven Pädagogik ist Schülerinnen und Schülern mit sonderpädagogischem Förderbedarf, die in eine Mittelschule aufgenommen wurden, eine der Aufgabe der Sonderschule (§ 22) entsprechende Bildung zu vermitteln, wobei entsprechend den Lernvoraussetzungen der Schülerin und des Schülers die Unterrichtsziele der Mittelschule anzustreben sind.
 
 ## § 21b
-<!-- {"label":"§ 21b","id":"NOR40247643","since":"2023-09-01","amended_by":"BGBl. I Nr. 165/2022"} -->
+<!-- {"label":"§ 21b","id":"NOR40275488","since":"2026-02-19","amended_by":"BGBl. I Nr. 2/2026"} -->
 
 **Lehrplan der Mittelschule**
 § 21b. (1) Im Lehrplan (§ 6) der Mittelschule sind vorzusehen:
@@ -386,16 +399,18 @@ zu führen.
   - c) ökonomischer und lebenskundlicher (einschließlich praxisbezogener) Schwerpunktbereich,
   - d) musisch-kreativer Schwerpunktbereich;
 - 2. als verbindliche Übung: in der 3. und 4. Klasse Bildungs- und Berufsorientierung.
+Bestimmungen über den Pflichtgegenstand Lebende Fremdsprache sind auf den Pflichtgegenstand Englisch als Unterrichtssprache, soweit eine Abweichung nicht ausdrücklich vorgesehen ist, sinngemäß anzuwenden.
 (2) Im Lehrplan sind für die 6. bis 8. Schulstufe in den Pflichtgegenständen Deutsch, Mathematik und Lebende Fremdsprache die Leistungsniveaus „Standard“ und „Standard AHS“ vorzusehen. Die Anforderungen des Leistungsniveaus „Standard AHS“ haben jenen der Unterstufe der allgemeinbildenden höheren Schule zu entsprechen. Der Lehrplan hat weiters förderdidaktische Maßnahmen vorzusehen, um die Schülerinnen und Schüler nach Möglichkeit zum Bildungsziel des Leistungsniveaus „Standard AHS“ zu führen.
 (3) Im Lehrplan für Sonderformen der Mittelschule (§ 21f) ist auf den Schwerpunkt der Ausbildung Bedacht zu nehmen.
 (4) Für Schüler mit sonderpädagogischem Förderbedarf findet der Lehrplan der Mittelschule insoweit Anwendung, als erwartet werden kann, dass ohne Überforderung die Bildungs- und Lehraufgabe des betreffenden Unterrichtsgegenstandes grundsätzlich erreicht wird; im Übrigen findet der der Behinderung entsprechende Lehrplan der Sonderschule Anwendung. Für körperbehinderte und sinnesbehinderte Schüler, die nach erfolgreichem Abschluss der 4. Schulstufe einer Volksschule oder einer nach dem Lehrplan der Volksschule geführten Sonderschule in die Mittelschule aufgenommen werden, hat die zuständige Schulbehörde unter Bedachtnahme auf die Behinderung und die Förderungsmöglichkeiten sowie die grundsätzliche Aufgabe der Mittelschule (§ 21a) Abweichungen vom Lehrplan festzulegen.
 
 ## § 21c
-<!-- {"label":"§ 21c","id":"NOR40247628","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
+<!-- {"label":"§ 21c","id":"NOR40275489","since":"2026-02-19","amended_by":"BGBl. I Nr. 2/2026"} -->
 
 **Aufnahmsvoraussetzungen**
 § 21c. (1) Die Aufnahme in die Mittelschule setzt den erfolgreichen Abschluss der 4. Stufe der Volksschule voraus. Die Aufnahme von Schülern mit sonderpädagogischem Förderbedarf setzt den Besuch der 4. Stufe der Volksschule oder der entsprechenden Stufe der Sonderschule voraus.
 (2) Die Aufnahme in eine Mittelschule unter besonderer Berücksichtigung der musischen, der sportlichen oder der englischsprachigen Ausbildung setzt die im Hinblick auf die besondere Aufgabe der Sonderform erforderliche Eignung voraus, die durch eine Eignungsprüfung festzustellen ist.
+(3) Eine Feststellung gemäß § 28 Abs. 2 des Schulunterrichtsgesetzes ersetzt den erfolgreichen Abschluss der 4. Stufe der Volksschule gemäß Abs. 1 erster Satz.
 
 ## § 21d
 <!-- {"label":"§ 21d","id":"NOR40212155","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
@@ -605,11 +620,11 @@ Hierüber hat die Bildungsdirektion nach Anhörung des Schulgemeinschaftsausschu
 (6) Das Werkschulheim umfasst eine fünfjährige Oberstufe, in der neben der höheren Allgemeinbildung eine Handwerksausbildung zu vermitteln ist.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40247662","since":"2023-09-01","amended_by":"BGBl. I Nr. 165/2022"} -->
+<!-- {"label":"§ 39","id":"NOR40275492","since":"2026-02-19","amended_by":"BGBl. I Nr. 2/2026"} -->
 
 **§ 39. Lehrplan der allgemeinbildenden höheren Schulen**
 (1) In den Lehrplänen (§ 6) der allgemein bildenden höheren Schulen und deren in § 36 genannten Formen sind als Pflichtgegenstände vorzusehen:
-Religion, Deutsch, eine lebende Fremdsprache (für zumindest teilweise englischsprachig geführte Schulen auch Englisch als Unterrichtssprache), Latein (im Gymnasium, in den anderen Formen alternativ zur weiteren lebenden Fremdsprache), eine weitere Fremdsprache, Geschichte und Politische Bildung, Geographie und wirtschaftliche Bildung, Mathematik, Biologie und Umweltbildung, Physik, Digitale Grundbildung, Chemie, Psychologie und Philosophie, Informations- und Kommunikationstechnologie, Musik, Kunst und Gestaltung, Technik und Design (ausgenommen am Oberstufenrealgymnasium), Bewegung und Sport, ferner die für die einzelnen Formen der allgemein bildenden höheren Schulen im Hinblick auf deren spezifische Bildungsinhalte (§ 36) erforderlichen Pflichtgegenstände. In den Lehrplänen aller Formen der Oberstufe sind weiters in der 6. bis 8. Klasse Wahlpflichtgegenstände als alternative Pflichtgegenstände in einem solchen Stundenausmaß vorzusehen, dass unter Einbeziehung der sonstigen Pflichtgegenstände das Gesamtstundenausmaß der Pflichtgegenstände in der Oberstufe für alle Schüler gleich ist. Die Wahlpflichtgegenstände dienen der Ergänzung, Erweiterung oder Vertiefung der im ersten Satz angeführten Pflichtgegenstände und der spezifischen Bildungsinhalte der einzelnen Formen der allgemein bildenden höheren Schulen (§ 36). Ab der 9. Schulstufe ist für jene Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen, der Pflichtgegenstand Ethik im Ausmaß von zwei Wochenstunden vorzusehen.
+Religion, Deutsch, eine lebende Fremdsprache (für zumindest teilweise englischsprachig geführte Schulen auch Englisch als Unterrichtssprache), Latein (im Gymnasium, in den anderen Formen alternativ zur weiteren lebenden Fremdsprache), eine weitere Fremdsprache, Geschichte und Politische Bildung, Geografie und wirtschaftliche Bildung, Mathematik, Biologie und Umweltbildung, Physik, Digitale Grundbildung, Chemie, Psychologie und Philosophie, Medien und Informatik, Musik, Kunst und Gestaltung, Technik und Design (ausgenommen am Oberstufenrealgymnasium), Bewegung und Sport, ferner die für die einzelnen Formen der allgemein bildenden höheren Schulen im Hinblick auf deren spezifische Bildungsinhalte (§ 36) erforderlichen Pflichtgegenstände. In den Lehrplänen aller Formen der Oberstufe sind weiters in der 6. bis 8. Klasse Wahlpflichtgegenstände als alternative Pflichtgegenstände in einem solchen Stundenausmaß vorzusehen, dass unter Einbeziehung der sonstigen Pflichtgegenstände das Gesamtstundenausmaß der Pflichtgegenstände in der Oberstufe für alle Schüler gleich ist. Die Wahlpflichtgegenstände dienen der Ergänzung, Erweiterung oder Vertiefung der im ersten Satz angeführten Pflichtgegenstände und der spezifischen Bildungsinhalte der einzelnen Formen der allgemein bildenden höheren Schulen (§ 36). Ab der 9. Schulstufe ist für jene Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen, der Pflichtgegenstand Ethik im Ausmaß von zwei Wochenstunden vorzusehen.
 (1a) Im Lehrplan (§ 6) der in § 36 Z 1 genannten Formen der allgemein bildenden höheren Schule sind überdies als verbindliche Übungen vorzusehen:
 in der 3. und 4. Klasse Bildungs- und Berufsorientierung.
 (2) Eine unterschiedliche Gestaltung der Lehrpläne der Unterstufe der allgemeinbildenden höheren Schule und der Mittelschule darf den Übertritt von Schülerinnen und Schülern der Mittelschule in die allgemeinbildende höhere Schule (§ 40 Abs. 2 bis 3) nicht erschweren. § 21b Abs. 2 zweiter Satz ist anzuwenden.
@@ -774,10 +789,10 @@ Bundeswerkschulheim (unter Anführung der handwerklichen Fachrichtung).
 (2) Soweit im folgenden die erfolgreiche Ablegung der Lehrabschlußprüfung vorgeschrieben ist, ist dieser der Abschluß einer Schule gleichzusetzen, der gemäß § 28 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, die Lehrabschlußprüfung ersetzt.
 
 ## § 55a
-<!-- {"label":"§ 55a","id":"NOR40244967","since":"2022-07-01","amended_by":"BGBl. I Nr. 96/2022"} -->
+<!-- {"label":"§ 55a","id":"NOR40275495","since":"2026-02-19","amended_by":"BGBl. I Nr. 2/2026"} -->
 
 **Lehrpläne**
-§ 55a. (1) In den Lehrplänen (§ 6) der berufsbildenden mittleren Schulen sind als Pflichtgegenstände vorzusehen: Religion, Deutsch, eine lebende Fremdsprache, Politische Bildung, Bewegung und Sport, in den Lehrplänen der mehrjährigen Fachschulen darüber hinaus Geschichte und Geographie, ferner die für die einzelnen Arten der berufsbildenden mittleren Schulen im Hinblick auf die künftige Berufstätigkeit erforderlichen in den folgenden Bestimmungen näher umschriebenen Pflichtgegenstände. Ab der 9. Schulstufe ist für jene Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen, der Pflichtgegenstand Ethik im Ausmaß von zwei Wochenstunden vorzusehen.
+§ 55a. (1) In den Lehrplänen (§ 6) der berufsbildenden mittleren Schulen sind als Pflichtgegenstände vorzusehen: Religion, Deutsch, eine lebende Fremdsprache, Politische Bildung, Bewegung und Sport, in den Lehrplänen der mehrjährigen Fachschulen darüber hinaus Geschichte und Geografie, ferner die für die einzelnen Arten der berufsbildenden mittleren Schulen im Hinblick auf die künftige Berufstätigkeit erforderlichen in den folgenden Bestimmungen näher umschriebenen Pflichtgegenstände. Ab der 9. Schulstufe ist für jene Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen, der Pflichtgegenstand Ethik im Ausmaß von zwei Wochenstunden vorzusehen.
 (1a) Für Schüler mit sonderpädagogischem Förderbedarf, die integrativ in einer einjährigen Fachschule für wirtschaftliche Berufe unterrichtet werden, findet der Lehrplan der einjährigen Fachschule für wirtschaftliche Berufe insoweit Anwendung, als erwartet werden kann, dass ohne Überforderung die Bildungs- und Lehraufgabe des betreffenden Unterrichtsgegenstandes grundsätzlich erreicht wird; im Übrigen findet der der Behinderung entsprechende Lehrplan der Sonderschule Anwendung.
 (2) Für körperbehinderte und sinnesbehinderte Schüler hat die zuständige Schulbehörde unter Bedachtnahme auf die Behinderung und die Förderungsmöglichkeiten sowie die grundsätzliche Erfüllung der Aufgabe der betreffenden Art und Fachrichtung der berufsbildenden mittleren Schule Abweichungen vom Lehrplan festzulegen.
 (3) Weiters können Wahlpflichtgegenstände als alternative Pflichtgegenstände in einem solchen Stundenausmaß vorgesehen werden, dass unter Einbeziehung der sonstigen Pflichtgegenstände das Gesamtstundenausmaß der Pflichtgegenstände für alle Schülerinnen und Schüler gleich ist. Die Wahlpflichtgegenstände dienen der Ergänzung, Erweiterung oder Vertiefung der Pflichtgegenstände und der spezifischen Bildungsinhalte der jeweiligen Schulart, Schulform oder Fachrichtung.
@@ -959,10 +974,10 @@ Aufnahmsbewerberinnen und Aufnahmsbewerber der Mittelschule haben aus jenen leis
 (2) An berufsbildenden höheren Schulen mit besonderen Anforderungen in künstlerischer oder pädagogischer Hinsicht ist durch eine Eignungsprüfung festzustellen, ob die Aufnahmsbewerberin oder der Aufnahmsbewerber den Anforderungen der zu vermittelnden Berufsausbildung in künstlerischer bzw. pädagogischer Hinsicht entspricht.
 
 ## § 68a
-<!-- {"label":"§ 68a","id":"NOR40244969","since":"2022-07-01","amended_by":"BGBl. I Nr. 96/2022"} -->
+<!-- {"label":"§ 68a","id":"NOR40275496","since":"2026-02-19","amended_by":"BGBl. I Nr. 2/2026"} -->
 
 **Lehrpläne**
-§ 68a. (1) In den Lehrplänen (§ 6) der berufsbildenden höheren Schulen sind als Pflichtgegenstände vorzusehen: Religion, Deutsch, lebende Fremdsprache(n), Geschichte, Geographie, Politische Bildung, Bewegung und Sport, ferner die für die einzelnen Arten der berufsbildenden höheren Schulen im Hinblick auf die künftige Berufstätigkeit erforderlichen in den folgenden Bestimmungen näher umschriebenen Pflichtgegenstände. Ab der 9. Schulstufe ist für jene Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen, der Pflichtgegenstand Ethik im Ausmaß von zwei Wochenstunden vorzusehen.
+§ 68a. (1) In den Lehrplänen (§ 6) der berufsbildenden höheren Schulen sind als Pflichtgegenstände vorzusehen: Religion, Deutsch, lebende Fremdsprache(n), Geschichte, Geografie, Politische Bildung, Bewegung und Sport, ferner die für die einzelnen Arten der berufsbildenden höheren Schulen im Hinblick auf die künftige Berufstätigkeit erforderlichen in den folgenden Bestimmungen näher umschriebenen Pflichtgegenstände. Ab der 9. Schulstufe ist für jene Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen, der Pflichtgegenstand Ethik im Ausmaß von zwei Wochenstunden vorzusehen.
 (2) Für körperbehinderte und sinnesbehinderte Schüler hat die zuständige Schulbehörde unter Bedachtnahme auf die Behinderung und die Förderungsmöglichkeiten sowie die grundsätzliche Erfüllung der Aufgabe der betreffenden Art und Fachrichtung der berufsbildenden höheren Schule Abweichungen vom Lehrplan festzulegen, sofern nicht mit der Befreiung von Pflichtgegenständen gemäß § 11 Abs. 6 des Schulunterrichtsgesetzes das Auslangen gefunden wird.
 (3) Weiters können Wahlpflichtgegenstände als alternative Pflichtgegenstände in einem solchen Stundenausmaß vorgesehen werden, dass unter Einbeziehung der sonstigen Pflichtgegenstände das Gesamtstundenausmaß der Pflichtgegenstände für alle Schülerinnen und Schüler gleich ist. Die Wahlpflichtgegenstände dienen der Ergänzung, Erweiterung oder Vertiefung der Pflichtgegenstände und der spezifischen Bildungsinhalte der jeweiligen Schulart, Schulform oder Fachrichtung.
 
@@ -1205,7 +1220,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 (9) Die genehmigten und durchgeführten Erasmus+Aktivitäten müssen auf der Webseite veröffentlicht werden.
 
 ## § 128e
-<!-- {"label":"§ 128e","id":"NOR40244971","since":"2022-07-01","amended_by":"BGBl. I Nr. 96/2022"} -->
+<!-- {"label":"§ 128e","id":"NOR40275497","since":"2026-02-19","amended_by":"BGBl. I Nr. 2/2026"} -->
 
 **„Bildungsanstalt für Leistungssport“ und „Bildungsanstalt für darstellende Kunst“**
 § 128e. (1) Eine Schule gemäß § 3 Abs. 4 Z 6 und 7 kann ganz oder teilweise als Bildungsanstalt für Leistungssport, im Fall der Z 2 lit. b als Bildungsanstalt für darstellende Kunst (im Folgenden Bildungsanstalt) geführt werden, wenn
@@ -1225,7 +1240,7 @@ vorliegen.
 - 1. ein Statut der Bildungsanstalt,
 - 2. einen Kooperationsvertrag gemäß Abs. 1 Z 2, dessen Vertragsdauer frühestens mit dem Tag der Genehmigung durch die Bundesministerin oder den Bundesminister beginnen darf, sowie
 - 3. eine gesamthafte Darstellung der mittelfristigen Planung für die kommenden sechs Schuljahre.
-(4) Die Bildungsanstalt ist berechtigt, ab der 9. Schulstufe schulautonome, von schulunterrichts-, schulorganisations- und schulzeitrechtlichen Regelungen abweichende, Regelungen in folgenden Bereichen und im jeweils angeführten Ausmaß zu treffen:
+(4) Die Bildungsanstalt für Leistungssport ist berechtigt, ab der 9. Schulstufe, die Bildungsanstalt für darstellende Kunst ab der 5. Schulstufe, schulautonome, von schulunterrichts-, schulorganisations- und schulzeitrechtlichen Regelungen abweichende, Regelungen in folgenden Bereichen und im jeweils angeführten Ausmaß zu treffen:
 - 1. Aufnahmsverfahren und Eignungsprüfungsvoraussetzungen und -verfahren unter Einbindung von Kooperationspartnern,
 - 2. Unterrichtsorganisation, wobei jedenfalls Klassen (Jahrgänge) vorzusehen sind und der Beginn des Schuljahres um höchstens drei Wochen vorverlegt werden kann,
 - 3. Führung des Unterrichtsgegenstandes „Bewegung und Sport“, wobei dieser durch einen Unterrichtsgegenstand, der sich mit den theoretischen Grundlagen des Sportes oder vergleichbaren theoretischen künstlerischen Leistungen auseinandersetzt, einen Unterrichtsgegenstand, der mit Sport oder Kunst im Hinblick auf eine zukünftige Berufstätigkeit gemäß der Aufgabe der jeweiligen Schule im Zusammenhang steht, oder ein durch den Kooperationspartner durchgeführtes, durch die Schule anerkanntes „Basistraining“ ganz oder teilweise ersetzt werden kann,
@@ -1279,8 +1294,20 @@ Private Bildungsanstalten können vom Höchstmaß der Schulveranstaltungen, die 
 § 130c. (1) An Neuen Mitteschulen können die §§ 8a, 21a sowie 21b dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018 bereits im Schuljahr 2019/20 angewendet werden. Dabei ist § 7 Abs. 1 erster Satz, 2, 3 erster Satz, 5 und 6 anzuwenden. Darüber hinaus darf eine Durchführung an einer Schule nur erfolgen, wenn die Erziehungsberechtigten von mindestens der Hälfte der Schülerinnen und Schüler und mindestens die Hälfte der Lehrerinnen und Lehrer der betreffenden Schule zustimmen. Die zuständige Schulbehörde hat die Durchführung zu betreuen und zu beaufsichtigen.
 (2) Für Aufnahmsbewerberinnen und Aufnahmsbewerber an allgemeinbildenden höheren und berufsbildenden mittleren und höheren Schulen, die die Hauptschule bis Ablauf des Schuljahres 2018/19 oder die Neue Mittelschule bis Ablauf des Schuljahres 2019/20 oder die Pflichtschulabschluss-Prüfung nach dem Pflichtschulabschluss-Prüfungs-Gesetz, BGBl. I Nr. 72/2012, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017 oder einer früheren Fassung, bis Ablauf des Schuljahres 2022/23 abgeschlossen haben, gelten die §§ 40, 55 und 68 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 101/2018.
 
+## § 130d
+<!-- {"label":"§ 130d","id":"NOR40275499","since":"2026-02-19","amended_by":"BGBl. I Nr. 2/2026"} -->
+
+**Übergangsbestimmung zur Festlegung der Schulstandorte der Sommerschule für das Schuljahr 2025/2026**
+§ 130d. Abweichend von § 8i Abs. 1 vierter Satz sind die Schulstandorte für die Sommerschule mit Sprachförderung in Deutsch für das Schuljahr 2025/2026 spätestens zwei Wochen nach Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 2/2026 durch die zuständige Schulbehörde mit Verordnung festzulegen.
+
+## § 130e
+<!-- {"label":"§ 130e","id":"NOR40275500","since":"2026-02-19","amended_by":"BGBl. I Nr. 2/2026"} -->
+
+**Übergangsbestimmung zur Umsetzung schulautonomer Deutschfördermaßnahmen für das Schuljahr 2026/2027**
+§ 130e. Abweichend von § 8h Abs. 3b sind Sprachförderkonzepte für die schulautonome Umsetzung von Deutschfördermaßnahmen (§ 8h Abs. 3a) für das Schuljahr 2026/2027 der zuständigen Schulbehörde bis spätestens 15. April 2026 zur Kenntnis zu bringen.
+
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40264623","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
+<!-- {"label":"§ 131","id":"NOR40275498","since":"2026-02-19","amended_by":"BGBl. I Nr. 2/2026"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 131. (1) Dieses Bundesgesetz tritt nach Maßgabe der folgenden Bestimmungen in Kraft:
@@ -1481,6 +1508,12 @@ Teil C des II. Hauptstückes (§§ 94 bis 109) tritt mit Ablauf des 31. August 2
 (51) Die nachstehend genannten Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2024 treten wie folgt in bzw. außer Kraft:
 - 1. § 7 Abs. 3 und § 8c Abs. 2 treten mit dem Ablauf des Tages der Kundmachung in Kraft,
 - 2. § 130d, § 132, § 132b und § 132c samt Überschriften treten mit dem Ablauf des Tages der Kundmachung außer Kraft.
+(52) Die nachstehend genannten Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2026 treten wie folgt in bzw. außer Kraft:
+- 1. § 8 lit. g sublit. dd, § 8h Abs. 3a, 3b und 4, § 8i Abs. 1, § 10 Abs. 3 Z 1, § 21b Abs. 1, § 21c Abs. 3, § 39 Abs. 1, § 55a Abs. 1, § 68a Abs. 1, § 128e Abs. 4 und § 130e samt Überschrift treten mit Ablauf des Tages der Kundmachung in Kraft;
+- 2. § 130d samt Überschrift tritt mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 31. Dezember 2026 außer Kraft;
+- 3. § 6 Abs. 2, 2a und 2b tritt mit 1. August 2027 in Kraft;
+- 4. § 35 Abs. 4, § 37 Abs. 1, 2 und 4, § 39 Abs. 5, § 40 Abs. 6 und § 45 Abs. 2 treten mit 1. September 2027 in Kraft; gleichzeitig tritt § 37 Abs. 6 außer Kraft;
+- 5. (Grundsatzbestimmung) § 8h Abs. 6 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 131a
 <!-- {"label":"§ 131a","id":"NOR40212199","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
