@@ -13,21 +13,25 @@ language_status: "official"
 # Referenzwerte-Vollzugsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40239665","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
+<!-- {"label":"§ 1","id":"NOR40275795","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Zweck dieses Gesetzes**
 § 1. (1) Dieses Bundesgesetz dient dem Wirksamwerden der Verordnung (EU) 2016/1011 über Indizes, die bei Finanzinstrumenten und Finanzkontrakten als Referenzwert oder zur Messung der Wertentwicklung eines Investmentfonds verwendet werden, und zur Änderung der Richtlinien 2008/48/EG und 2014/17/EU sowie der Verordnung (EU) Nr. 596/2014, ABl. Nr. L 171 vom 29.06.2016 S. 1., in der Fassung der Berichtigung ABl. Nr. L 306 vom 15.11.2016, S. 43.
 (2) Das Bundesgesetz BGBl. I Nr. 198/2021 dient dem Wirksamwerden
 - 1. der Verordnung (EU) 2019/2089 zur Änderung der Verordnung (EU) 2016/1011 hinsichtlich EU-Referenzwerte für den klimabedingten Wandel, hinsichtlich auf das Übereinkommen von Paris abgestimmter EU-Referenzwerte sowie hinsichtlich nachhaltigkeitsbezogener Offenlegungen für Referenzwerte, ABl. Nr. L 317 vom 09.12.2019 S. 17 und
 - 2. der Verordnung (EU) 2021/168 zur Änderung der Verordnung (EU) 2016/1011 im Hinblick auf die Ausnahme bestimmter Devisenkassakurs-Referenzwerte aus Drittstaaten und die Bestimmung von Ersatz-Referenzwerten für bestimmte eingestellte Referenzwerte und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 49 vom 12.02.2021, S. 6.
+(3) Das Bundesgesetz BGBl. I Nr. 5/2026 dient dem wirksamen Vollzug der Verordnung (EU) 2023/2859 zur Einrichtung eines zentralen europäischen Zugangsportals für den zentralisierten Zugriff auf öffentlich verfügbare, für Finanzdienstleistungen, Kapitalmärkte und Nachhaltigkeit relevante Informationen, ABl. Nr. L 2023/2859 vom 20.12.2023, in der Fassung der Richtlinie (EU) 2024/1760, ABl. Nr. L 2024/1760 vom 05.07.2024, sowie der Verordnung (EU) 2023/2869 zur Änderung bestimmter Verordnungen in Bezug auf die Einrichtung und die Funktionsweise des zentralen europäischen Zugangsportals, ABl. Nr. L 2023/2869 vom 20.12.2023.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40239666","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
+<!-- {"label":"§ 2","id":"NOR40275796","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Zuständige Behörde**
 § 2. (1) Die Finanzmarktaufsichtsbehörde (FMA) ist die für Österreich zuständige Behörde gemäß Art. 40 Abs. 1 der Verordnung (EU) 2016/1011. Sie nimmt unbeschadet der ihr in anderen Bundesgesetzen zugewiesenen Aufgaben die den zuständigen Behörden gemäß Art. 40 Abs. 1 der Verordnung (EU) 2016/1011 zukommenden Aufgaben und Befugnisse wahr und hat die Einhaltung der Vorschriften dieses Bundesgesetzes und der Verordnung (EU) 2016/1011 zu überwachen.
 (2) Die FMA hat bei der Vollziehung dieses Bundesgesetzes und der Verordnung (EU) 2016/1011 der europäischen Konvergenz der Aufsichtsinstrumente und Aufsichtsverfahren Rechnung zu tragen. Zu diesem Zweck hat die FMA die Leitlinien, Empfehlungen und anderen von der Europäischen Wertpapier- und Marktaufsichtsbehörde – ESMA (Verordnung (EU) Nr. 1095/2010) beschlossenen Maßnahmen im Anwendungsbereich der Verordnung (EU) 2016/1011 anzuwenden. Die FMA kann von diesen Leitlinien und Empfehlungen abweichen, sofern dafür ein berechtigter Grund, insbesondere Widerspruch zu bundesgesetzlichen Vorschriften, vorliegt.
 (3) Die Finanzmarktaufsichtsbehörde (FMA) ist die für Österreich einschlägige Behörde gemäß Art. 23b Abs. 7 der Verordnung (EU) 2016/1011. Sie nimmt unbeschadet der ihr in anderen Bundesgesetzen zugewiesenen Aufgaben die den betreffenden nationalen Behörden gemäß Art. 23b Abs. 5a und 6 der Verordnung (EU) 2016/1011 zukommenden Aufgaben und Befugnisse wahr.
+(4) Die FMA ist für die Informationen gemäß Art. 4 Abs. 5, Art. 11 Abs. 1 Buchstabe c, Art. 12 Abs. 3, Art. 13 Abs. 1, Art. 25 Abs. 7, Art. 26 Abs. 3, Art. 27 Abs. 1 und Art. 28 Abs. 1 der Verordnung (EU) 2016/1011 die ESAP-Sammelstelle im Sinne des Art. 2 Nr. 2 der Verordnung (EU) 2023/2859 gemäß Art. 28a Abs. 3 der Verordnung (EU) 2016/1011 und hat diese Informationen im ESAP zugänglich zu machen.
+(5) Die FMA ist Sammelstelle im Sinne des Art. 2 Nr. 2 der Verordnung (EU) 2023/2859 gemäß Art. 3 Abs. 2 der Verordnung (EU) 2023/2859 für die Erhebung freiwillig übermittelter Informationen, die in der Verordnung (EU) 2016/1011 angeführt sind.
+(6) Die FMA kann für die Übermittlung der Daten gemäß Abs. 4 und 5 durch Verordnung ein bestimmtes Format, zusätzlich beizufügende Metadaten und die Übermittlungsmodalitäten festlegen, wenn dies unter Berücksichtigung der unionsrechtlichen Vorgaben zweckmäßig erscheint. Die FMA ist als datenschutzrechtliche Verantwortliche gemäß Art. 4 Nr. 7 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 74 vom 04.03.2021 S. 35, im Zusammenhang mit den Aufgaben gemäß Abs. 4 und 5 zur Verarbeitung von personenbezogenen Daten im Sinne der Verordnung (EU) 2016/679 ermächtigt.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40194858","since":"2018-01-01"} -->
@@ -46,7 +50,7 @@ language_status: "official"
 - 10. alle erforderlichen Maßnahmen zu ergreifen, damit die Öffentlichkeit ordnungsgemäß über die Bereitstellung eines Referenzwertes informiert wird, unter anderem durch die Richtigstellung vergangener Beiträge zum Referenzwert oder zu den Referenzwert-Werten, einschließlich der Verpflichtung des jeweiligen Administrators oder einer Person, die den Referenzwert veröffentlicht oder verbreitet hat, oder beiden, eine Berichtigung zu veröffentlichen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40239670","since":"2022-12-31","amended_by":"BGBl. I Nr. 198/2021"} -->
+<!-- {"label":"§ 4","id":"NOR40275797","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Strafbestimmungen**
 § 4. (1) Wer ohne die nach Art. 34 der Verordnung (EU) 2016/1011 erforderliche Zulassung oder Registrierung als Administrator tätig ist, begeht eine Verwaltungsübertretung und ist von der FMA
@@ -67,7 +71,9 @@ in beiden Fällen bis zu dem Dreifachen des aus dem Verstoß erzielten Gewinns o
 - 9. gegen die Anforderungen in Bezug auf einen nicht signifikanten Referenzwert gemäß Art. 26 der Verordnung (EU) 2016/1011,
 - 10. gegen die Anforderungen in Bezug auf die Transparenz und den Verbraucherschutz gemäß Art. 27 und 28 der Verordnung (EU) 2016/1011 oder
 - 11. gegen die Anforderungen und die Meldepflicht gemäß Art. 34 Abs. 2 der Verordnung (EU) 2016/1011
-verstößt, begeht eine Verwaltungsübertretung und ist von der FMA hinsichtlich der Z 3 mit Geldstrafe bis zu 100 000 Euro und hinsichtlich der Z 1, 2 und 4 bis 11 mit Geldstrafe bis zu 500 000 Euro oder in beiden Fällen bis zu dem Dreifachen des aus dem Verstoß erzielten Gewinns oder vermiedenen Verlustes, soweit sich dieser beziffern lässt, zu bestrafen.
+- 12. gegen die Verpflichtung zur Übermittlung der in Art. 4 Abs. 5, Art. 11 Buchstabe c, Art. 12 Abs. 3, Art. 13 Abs. 1, Art. 25 Abs. 7, Art. 26 Abs. 3, Art. 27 Abs. 1 und Art. 28 Abs. 1 der Verordnung (EU) 2016/2011 genannten Informationen gleichzeitig mit deren Veröffentlichung an die FMA gemäß Art. 28a der Verordnung (EU) 2016/1011 oder
+- 13. gegen die Verpflichtung, sich eine Rechtsträgerkennung ausstellen zu lassen, gemäß Art. 28a Abs. 2 der Verordnung (EU) 2016/1011
+verstößt, begeht eine Verwaltungsübertretung und ist von der FMA hinsichtlich der Z 13 und 14 mit Geldstrafe bis zu 60 000 Euro, hinsichtlich der Z 3 mit Geldstrafe bis zu 100 000 Euro und hinsichtlich der Z 1, 2 und 4 bis 11 mit Geldstrafe bis zu 500 000 Euro oder in beiden Fällen bis zu dem Dreifachen des aus dem Verstoß erzielten Gewinns oder vermiedenen Verlustes, soweit sich dieser beziffern lässt, zu bestrafen.
 (3) Wer als Verantwortlicher (§ 9 VStG) eines beaufsichtigten Kontributors gemäß Art. 3 Abs. 1 Nr. 10 der Verordnung (EU) 2016/1011
 - 1. gegen die Verpflichtungen in Bezug auf die Unternehmensführung und Kontrolle gemäß Art. 16 der Verordnung (EU) 2016/1011,
 - 1a. gegen die Anforderungen in Bezug auf einen EU-Referenzwert für den klimabedingten Wandel oder einen Paris-abgestimmten EU-Referenzwert gemäß Art. 19a Abs. 1 der Verordnung (EU) 2016/1011 verstößt oder
@@ -201,8 +207,9 @@ Bei der Erlassung der Verordnung ist auf Art und Anzahl der von einem Kostenpfli
 § 15. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40239669","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
+<!-- {"label":"§ 16","id":"NOR40275798","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Inkrafttreten**
 § 16. (1) § 2 dieses Bundesgesetzes tritt mit dem auf die Kundmachung folgenden Tag in Kraft, die übrigen Bestimmungen dieses Bundesgesetzes treten mit 1. Jänner 2018 in Kraft.
 (2) § 1, § 2 Abs. 3, § 4 Abs. 2 Z 6a, § 4 Abs. 3, und § 6 Abs. 1 Z 7a in der Fassung des Bundesgesetzes BGBl. I Nr. 198/2021 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 4 Abs. 2 Z 6b und § 6 Abs. 1 Z 7b in der Fassung des Bundesgesetzes BGBl. I Nr. 198/2021 treten mit 31. Dezember 2022 in Kraft.
+(3) § 1 Abs. 3 und § 2 Abs. 4 bis 6 sowie § 4 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 2 Abs. 4 und § 4 Abs. 2 Z 12 und 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 sind ab dem 10. Jänner 2028 anzuwenden. § 2 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 ist ab dem 10. Jänner 2030 anzuwenden. Die FMA hat der ESMA bis zum 9. Jänner 2030 mitzuteilen, dass sie Sammelstelle gemäß Art. 3 Abs. 2 der Verordnung (EU) 2023/2859 für die Erhebung freiwillig übermittelter Informationen ist, die in der Verordnung (EU) 2016/1011 angeführt sind.

@@ -29,7 +29,7 @@ language_status: "official"
 (3) Abweichend von Abs. 2 sind die §§ 7 bis 31, 33 bis 35 und 38 bis 51 auf die in Art. 1 Abs. 2 und Abs. 5 der Verordnung (EU) 2019/2033 genannten Wertpapierfirmen nicht anzuwenden; stattdessen werden die genannten Wertpapierfirmen gemäß Bankwesengesetz – BWG, BGBl. Nr. 532/1993, beaufsichtigt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40250257","since":"2023-02-01"} -->
+<!-- {"label":"§ 2","id":"NOR40275830","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes gelten folgende Begriffsbestimmungen:
@@ -72,9 +72,12 @@ besteht;
 - 33. gemischte EUMutterfinanzholdinggesellschaft: eine gemischte EUMutterfinanzholdinggesellschaft gemäß Art. 4 Abs. 1 Nr. 58 der Verordnung (EU) 2019/2033;
 - 34. Zulassung: die Konzession einer Wertpapierfirma gemäß § 3 Abs. 5 WAG 2018;
 - 35. Satzung: entsprechend der Rechtsform des Unternehmens die Satzung, der Gesellschafts- oder der Genossenschaftsvertrag.
+(Anm.: Z 36 und 37 treten mit 25.6.2026 in Kraft)
+- 38. ESAP: das zentrale europäische Zugangsportal (European Single Access Point), das gemäß der Verordnung (EU) 2023/2859 eingerichtet wird;
+- 39. ESAP-Sammelstelle: eine Sammelstelle im Sinne des Art. 2 Nr. 2 der Verordnung (EU) 2023/2859.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40250258","since":"2023-02-01"} -->
+<!-- {"label":"§ 3","id":"NOR40275831","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **2. Abschnitt**
 **Grundsätze der Beaufsichtigung**
@@ -86,6 +89,8 @@ besteht;
 - 1. den Namen der natürlichen oder juristischen Person, der Wertpapierfirma, der Finanzholdinggesellschaft oder der gemischten Finanzholdinggesellschaft, die für den Verstoß verantwortlich ist, und die Art des Verstoßes gemäß § 50 öffentlich bekannt machen;
 - 2. das Einstellen der von der verantwortlichen natürlichen oder juristischen Person gesetzten Verhaltensweise und die künftige Unterlassung anordnen;
 - 3. Mitgliedern der Geschäftsleitung oder des Aufsichtsrats der Wertpapierfirma oder jeder anderen für einen Verstoß oder Missstand verantwortlichen natürlichen Person die Ausübung ihrer Tätigkeiten in Wertpapierfirmen oder Kreditinstituten untersagen.
+(5) Die FMA ist ESAPSammelstelle gemäß Art. 3 Abs. 2 der Verordnung (EU) 2023/2859 für die Erhebung freiwillig übermittelter Informationen, die in der Verordnung (EU) 2019/2033 und der Richtlinie (EU) 2019/2034 angeführt sind.
+(6) Die FMA kann für die Übermittlung der Daten gemäß Abs. 5 durch Verordnung ein bestimmtes Format, zusätzlich beizufügende Metadaten und die Übermittlungsmodalitäten festlegen, wenn dies unter Berücksichtigung der unionsrechtlichen Vorgaben zweckmäßig erscheint. Die FMA ist als datenschutzrechtliche Verantwortliche gemäß Art. 4 Nr. 7 der Datenschutz-Grundverordnung im Zusammenhang mit den Aufgaben gemäß Abs. 5 zur Verarbeitung von personenbezogenen Daten im Sinne der Datenschutz-Grundverordnung ermächtigt.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40270439","since":"2025-07-25","amended_by":"BGBl. I Nr. 49/2025"} -->
@@ -462,13 +467,24 @@ zu verlangen.
 § 33. Die FMA hat die Abwicklungsbehörde über die von einer Wertpapierfirma, die in den Anwendungsbereich des BaSAG fällt, gemäß § 28 Abs. 2 Z 1 verlangten zusätzlichen Eigenmittel sowie über möglicherweise einer solchen Wertpapierfirma empfohlene Korrekturen gemäß § 30 Abs. 2 zu unterrichten.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40250289","since":"2023-02-01"} -->
+<!-- {"label":"§ 34","id":"NOR40275832","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Veröffentlichungspflichten**
-§ 34. Die FMA kann
+§ 34. (1) Die FMA kann
 - 1. Wertpapierfirmen, die nicht als kleine und nicht-verflochtene Wertpapierfirmen gemäß Art. 12 Abs. 1 der Verordnung (EU) 2019/2033 einzustufen sind, und Wertpapierfirmen gemäß Art. 46 Abs. 2 der Verordnung (EU) 2019/2033 dazu verpflichten, die in Art. 46 der Verordnung (EU) 2019/2033 genannten Angaben mehr als einmal jährlich zu veröffentlichen, und Fristen für diese Veröffentlichung setzen;
 - 2. Wertpapierfirmen, die nicht als kleine und nicht-verflochtene Wertpapierfirmen gemäß Art. 12 Abs. 1 der Verordnung (EU) 2019/2033 einzustufen sind, und Wertpapierfirmen gemäß Art. 46 Abs. 2 der Verordnung (EU) 2019/2033 dazu verpflichten, für andere Veröffentlichungen als den Jahresabschluss bestimmte Medien, insbesondere ihre Websites, zu nutzen;
 - 3. Mutterunternehmen dazu verpflichten, jährlich entweder in Vollform oder durch einen Verweis auf gleichwertige Angaben eine Beschreibung ihrer rechtlichen Struktur und der Unternehmensführungs- und Organisationsstruktur der Wertpapierfirmengruppe gemäß § 16 Abs. 1 und § 13 WAG 2018 zu veröffentlichen.
+(2) Wertpapierfirmen oder Mutterunternehmen haben die Informationen gemäß Abs. 1 gleichzeitig mit der Veröffentlichung zum Zwecke der Zugänglichmachung über das ESAP an die FMA zu übermitteln. Die FMA ist für diese Informationen ESAPSammelstelle.
+(3) Die Informationen gemäß Abs. 1 haben folgende Anforderungen zu erfüllen:
+- 1. Sie sind in einem datenextrahierbaren Format gemäß Art. 2 Nr. 3 der Verordnung (EU) 2023/2859 oder, sofern nach Unionsrecht, insbesondere nach den gemäß Art. 44a Abs. 5 der Richtlinie (EU) 2019/2034 erlassenen technischen Durchführungsstandards, vorgeschrieben, in einem maschinenlesbaren Format gemäß Art. 2 Nr. 4 der Verordnung (EU) 2023/2859 zu übermitteln und
+- 2. sie haben folgende Metadaten zu enthalten:
+  - a) alle Namen der Wertpapierfirma oder des Mutterunternehmens, auf die oder das sich die Informationen beziehen,
+  - b) die Rechtsträgerkennung der Wertpapierfirma oder des Mutterunternehmens gemäß Art. 7 Abs. 4 Buchstabe b der Verordnung (EU) 2023/2859,
+  - c) die Größenklasse der Wertpapierfirma oder des Mutterunternehmens gemäß Art. 7 Abs. 4 Buchstabe d der Verordnung (EU) 2023/2859,
+  - d) die Art der Informationen gemäß der Einstufung in Art. 7 Abs. 4 Buchstabe c der Verordnung (EU) 2023/2859 und
+  - e) eine Angabe, ob die Informationen personenbezogene Daten enthalten.
+(4) Die FMA kann für die Übermittlung der Daten gemäß Abs. 2 durch Verordnung ein bestimmtes Format nach Maßgabe von Abs. 3, zusätzlich beizufügende Metadaten und die Übermittlungsmodalitäten festlegen, wenn dies unter Berücksichtigung der unionsrechtlichen Vorgaben zweckmäßig erscheint. Die FMA ist als datenschutzrechtliche Verantwortliche gemäß Art. 4 Nr. 7 der Datenschutz-Grundverordnung im Zusammenhang mit den Aufgaben gemäß Abs. 2 zur Verarbeitung von personenbezogenen Daten im Sinne der Datenschutz-Grundverordnung ermächtigt.
+(5) Für die Zwecke von Abs. 3 Z 2 lit. b sind Wertpapierfirmen und Mutterunternehmen verpflichtet, sich eine Rechtsträgerkennung ausstellen zu lassen.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40250290","since":"2023-02-01"} -->
@@ -636,7 +652,7 @@ zu informieren.
 (3) Die Angaben sind in einem festgelegten Format zu veröffentlichen und regelmäßig zu aktualisieren. Sie müssen über eine einzige Zugangsadresse abrufbar sein.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40250304","since":"2023-02-01"} -->
+<!-- {"label":"§ 49","id":"NOR40275833","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **9. Abschnitt**
 **Strafbestimmungen, Veröffentlichung von Maßnahmen und Sanktionen, Meldung an die EBA**
@@ -650,6 +666,8 @@ zu informieren.
 - 6. Informationen nicht meldet oder unvollständige oder falsche Angaben macht und damit gegen die in Teil 6 (Offenlegung von Wertpapierfirmen) der Verordnung (EU) 2019/2033 festgelegten Bestimmungen verstößt;
 - 7. Zahlungen an Inhaber von Instrumenten leistet, die Teil der Eigenmittel der Wertpapierfirma sind, sofern solche Zahlungen gemäß den Art. 28, 52 oder 63 der Verordnung (EU) Nr. 575/2013 an Inhaber von Eigenmittelinstrumenten nicht zulässig sind;
 - 8. es zulässt, dass eine oder mehrere Personen, die die Vorschriften des § 5 Abs. 1 Z 9a BWG, des § 28a Abs. 5 oder 6 BWG oder einer Bestimmung in einem anderen Mitgliedstaat, die Art. 91 der Richtlinie 2013/36/EU umsetzt, nicht einhalten, Mitglieder des Leitungsorgans werden oder bleiben;
+- 9. gegen die Verpflichtung zur Übermittlung der in § 34 Abs. 1 genannten Informationen an die FMA gemäß § 34 Abs. 2, 3 oder 4 verstößt;
+- 10. gegen die Verpflichtung, sich eine Rechtsträgerkennung ausstellen zu lassen, gemäß § 34 Abs. 5 verstößt;
 begeht eine Verwaltungsübertretung und ist von der FMA gemäß Abs. 4 Z 2 mit Geldstrafe zu bestrafen.
 (2) Die FMA kann Geldstrafen gegen juristische Personen verhängen, wenn natürliche Personen, die entweder allein oder als Teil eines Organs der juristischen Person gehandelt haben und eine Führungsposition innerhalb der juristischen Person aufgrund
 - 1. der Befugnis zur Vertretung der juristischen Person,
@@ -677,7 +695,7 @@ innehaben, gegen die in Abs. 1 angeführten Verpflichtungen verstoßen haben.
 (9) Die von der FMA gemäß diesem Bundesgesetz verhängten Geldstrafen fließen dem Bund zu.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40250305","since":"2023-02-01"} -->
+<!-- {"label":"§ 50","id":"NOR40275834","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Veröffentlichung von Maßnahmen und Sanktionen**
 § 50. (1) Maßnahmen gemäß § 3 Abs. 4 oder verhängte Verwaltungsstrafen gemäß § 49 sind nach Eintritt der Rechtskraft von der FMA einschließlich der Identität der betroffenen Person und den Informationen zu Art und Charakter des Verstoßes umgehend auf der offiziellen Internetseite der FMA bekannt zu machen, nachdem die betroffene Person über die Verwaltungsstrafe unterrichtet wurde und sofern die Veröffentlichung erforderlich und verhältnismäßig ist. § 22c Abs. 1 FMABG gilt sinngemäß.
@@ -691,6 +709,15 @@ innehaben, gegen die in Abs. 1 angeführten Verpflichtungen verstoßen haben.
 (6) Der von einer Veröffentlichung gemäß Abs. 1 Betroffene kann eine Überprüfung der Rechtmäßigkeit der Veröffentlichung in einem bescheidmäßig zu erledigenden Verfahren bei der FMA beantragen. Die FMA hat in diesem Falle die Einleitung eines solchen Verfahrens in gleicher Weise bekannt zu machen wie die ursprüngliche Veröffentlichung. Wird im Rahmen der Überprüfung die Rechtswidrigkeit der Veröffentlichung festgestellt, so hat die FMA die Veröffentlichung richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen.
 (7) Wird einer Beschwerde oder einer Revision gegen einen Bescheid, der gemäß Abs. 1 oder 2 bekannt gemacht worden ist, in einem Verfahren vor dem Bundesverwaltungsgericht oder den Gerichtshöfen öffentlichen Rechts aufschiebende Wirkung zuerkannt, so hat die FMA dies in gleicher Weise bekannt zu machen.
 (8) Die FMA hat zu überwachen, dass gemäß dieser Bestimmung veröffentlichte Angaben mindestens fünf Jahre auf ihrer Internetseite zugänglich bleiben. Personenbezogene Daten dürfen nur im Einklang mit den geltenden Datenschutzvorschriften auf der Internetseite der FMA verbleiben und sind im Falle einer Entscheidung, mit der eine mit Rechtsmittel angefochtene Maßnahme oder Verwaltungsstrafe gemäß Abs. 1 aufgehoben wird, zu anonymisieren.
+(9) Die FMA ist für Informationen gemäß Abs. 1, 2 und 7 ESAPSammelstelle und hat diese Informationen im ESAP zugänglich zu machen.
+(10) Die Informationen gemäß Abs. 1, 2 und 7 haben für die Zwecke des Abs. 9 folgende Anforderungen zu erfüllen:
+- 1. Sie sind in einem datenextrahierbaren Format gemäß Art. 2 Nr. 3 der Verordnung (EU) 2023/2859 zu übermitteln und
+- 2. sie haben folgende Metadaten zu enthalten:
+  - a) alle Namen der Wertpapierfirma, auf die sich die Informationen beziehen,
+  - b) soweit verfügbar, die Rechtsträgerkennung der Wertpapierfirma gemäß Art. 7 Abs. 4 Buchstabe b der Verordnung (EU) 2023/2859,
+  - c) die Art der Informationen gemäß der Einstufung in Art. 7 Abs. 4 Buchstabe c der Verordnung (EU) 2023/2859 und
+  - d) eine Angabe, ob die Informationen personenbezogene Daten enthalten.
+(11) Die FMA kann für die Übermittlung der Daten gemäß Abs. 9 durch Verordnung ein bestimmtes Format nach Maßgabe von Abs. 10, zusätzlich beizufügende Metadaten und die Übermittlungsmodalitäten festlegen, wenn dies unter Berücksichtigung der unionsrechtlichen Vorgaben zweckmäßig erscheint. Die FMA ist als datenschutzrechtliche Verantwortliche gemäß Art. 4 Nr. 7 der Datenschutz-Grundverordnung im Zusammenhang mit den Aufgaben gemäß Abs. 9 zur Verarbeitung von personenbezogenen Daten im Sinne der Datenschutz-Grundverordnung ermächtigt.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40250306","since":"2023-02-01"} -->
@@ -709,7 +736,7 @@ innehaben, gegen die in Abs. 1 angeführten Verpflichtungen verstoßen haben.
 - 2. (zu § 47) Wertpapierfirmen haben die Meldungen gemäß § 47 und den Art. 54 und 55 der Verordnung (EU) 2019/2033, welche Meldezeiträume zwischen dem Inkrafttreten der Verordnung (EU) 2019/2033 und des Bundesgesetzes BGBl. I Nr. 237/2022 betreffen, abweichend von den auf Grund des Art. 54 Abs. 3 Buchstabe b der Verordnung (EU) 2019/2033 und § 47 Abs. 3 festgelegten Meldefristen binnen eines Monats zu übermitteln, wobei die Frist im Falle der Meldungen gemäß § 47 mit Inkrafttreten der auf Grund von § 47 Abs. 3 erlassenen Verordnung und im Falle der Meldungen gemäß Art. 54 und 55 der Verordnung (EU) 2019/2033 mit Inkrafttreten des Bundesgesetzes BGBl. I Nr. 237/2022 zu laufen beginnt.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40250308","since":"2023-02-01"} -->
+<!-- {"label":"§ 53","id":"NOR40275836","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Verweise und Verordnungen**
 § 53. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts Anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
@@ -724,15 +751,19 @@ innehaben, gegen die in Abs. 1 angeführten Verpflichtungen verstoßen haben.
 - 8. Verordnung (EU) Nr. 1093/2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/78/EG, ABl. Nr. L 331 vom 15.12.2010 S. 12, in der Fassung der Verordnung (EU) 2019/2175, ABl. Nr. L 334 vom 27.12.2019 S. 1;
 - 9. Verordnung (EU) Nr. 1095/2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Wertpapier- und Marktaufsichtsbehörde), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/77/EG, ABl. Nr. L 331 vom 15.12.2010 S. 84, in der Fassung der Verordnung (EU) 2021/23, ABl. Nr. L 22 vom 22.01.2021 S. 1;
 - 10. Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 74 vom 04.03.2021 S. 35;
-- 11. Verordnung (EU) Nr. 648/2012 über OTC-Derivate, zentrale Gegenparteien und Transaktionsregister, ABl. Nr. L 201 vom 27.07.2012 S. 1, in der Fassung der Verordnung (EU) 2021/168, ABl. Nr. L 49 vom 12.02.2021 S. 6.
+- 11. Verordnung (EU) Nr. 648/2012 über OTC-Derivate, zentrale Gegenparteien und Transaktionsregister, ABl. Nr. L 201 vom 27.07.2012 S. 1, in der Fassung der Verordnung (EU) 2021/168, ABl. Nr. L 49 vom 12.02.2021 S. 6;
+- 12. Verordnung (EU) 2023/2859 zur Einrichtung eines zentralen europäischen Zugangsportals für den zentralisierten Zugriff auf öffentlich verfügbare, für Finanzdienstleistungen, Kapitalmärkte und Nachhaltigkeit relevante Informationen, ABl. Nr. L 2023/2859 vom 20.12.2023, in der Fassung der Richtlinie (EU) 2024/1760, ABl. Nr. L 2024/1760 vom 05.07.2024;
+- 13. Richtlinie (EU) 2023/2864 zur Änderung bestimmter Richtlinien in Bezug auf die Einrichtung und die Funktionsweise des zentralen europäischen Zugangsportals, ABl. Nr. L 2023/2864 vom 20.12.2023, in der Fassung der Berichtigung ABl. Nr. L 2024/90411 vom 15.07.2024.
 (3) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40250309","since":"2023-02-01"} -->
+<!-- {"label":"§ 54","id":"NOR40275838","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Umsetzungshinweis**
 § 54. (1) Mit dem Bundesgesetz BGBl. I Nr. 237/2022 wird die Richtlinie (EU) 2019/2034 über die Beaufsichtigung von Wertpapierfirmen und zur Änderung der Richtlinien 2002/87/EG, 2009/65/EG, 2011/61/EU, 2013/36/EU, 2014/59/EU und 2014/65/EU, ABl. Nr. L 314 vom 05.12.2019 S. 64, in der Fassung der Berichtigung ABl. Nr. L 214 vom 17.06.2021 S. 74 umgesetzt.
 (2) Dieses Bundesgesetz dient dem Wirksamwerden der Verordnung (EU) 2019/2033 über Aufsichtsanforderungen an Wertpapierfirmen und zur Änderung der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 575/2013, (EU) Nr. 600/2014 und (EU) Nr. 806/2014, ABl. Nr. L 314 vom 05.12.2019 S. 1, in der Fassung der Berichtigung ABl. Nr. L 261 vom 22.07.2021 S. 60.
+(Anm.: Abs. 3 tritt mit 25.6.2026 in Kraft)
+(4) Das Bundesgesetz BGBl. I Nr. 5/2026 dient der Umsetzung der Richtlinie (EU) 2023/2864 und dem wirksamen Vollzug der Verordnung (EU) 2023/2859.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR40250310","since":"2023-02-01"} -->
@@ -741,11 +772,12 @@ innehaben, gegen die in Abs. 1 angeführten Verpflichtungen verstoßen haben.
 § 55. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40270447","since":"2025-07-25","amended_by":"BGBl. I Nr. 49/2025"} -->
+<!-- {"label":"§ 56","id":"NOR40275839","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Inkrafttreten**
 § 56. (1) Dieses Bundesgesetz tritt mit dem 01.02.2023 in Kraft.
 (2) § 2 Z 35, 36 und 37, § 16 Abs. 1 Z 2, § 20 Abs. 1 Z 4 und 5, § 20 Abs. 6a, § 25 Abs. 2a, Einleitungsteil des § 28 Abs. 2, § 28 Abs. 2 Z 13 und 14, § 53 Abs. 2 Z 11 sowie § 54 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2025 treten mit 25. Juni 2026 in Kraft.
+(3) § 2 Z 37 bis 39, § 3 Abs. 5 und 6, § 34, § 50 Abs. 9 bis 11, § 53 Abs. 2 Z 11 bis 13 und § 54 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 3 Abs. 5 und 6, § 34, § 50 Abs. 9 bis 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 sind ab dem 10. Jänner 2030 anzuwenden. Die FMA hat der ESMA bis zum 9. Jänner 2030 mitzuteilen, dass sie Sammelstelle gemäß Art. 44a Abs. 3 erster Unterabsatz der Richtlinie (EU) 2019/2034 und Sammelstelle gemäß Art. 3 Abs. 2 der Verordnung (EU) 2023/2859 für die Erhebung freiwillig übermittelter Informationen ist, die in der Verordnung (EU) 2019/2033 und der Richtlinie (EU) 2019/2034 angeführt sind.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40270448","since":"2025-07-25","amended_by":"BGBl. I Nr. 49/2025"} -->
