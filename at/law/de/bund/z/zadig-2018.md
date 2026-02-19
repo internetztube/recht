@@ -164,7 +164,7 @@ zur gewerblichen Erbringung und Ausführung von Zahlungsdiensten im gesamten Geb
 - 47. sichere Kommunikation: ein Kommunikationsverfahren, das den Anforderungen des delegierten Rechtsaktes, den die Europäische Kommission gemäß Art. 98 der Richtlinie (EU) 2015/2366 zu erlassen hat, entspricht.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40201148","since":"2018-06-01"} -->
+<!-- {"label":"§ 5","id":"NOR40275840","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **2. Abschnitt**
 **Zugang zu Zahlungsinfrastruktur**
@@ -177,11 +177,41 @@ zur gewerblichen Erbringung und Ausführung von Zahlungsdiensten im gesamten Geb
 - 1. die Absicherung bestimmter Risiken, wie beispielsweise Erfüllungsrisiko, operationelles Risiko und unternehmerisches Risiko, und
 - 2. den Schutz der finanziellen und operativen Stabilität des Zahlungssystems.
 Jeder Zahlungsdienstleister hat vor seinem Beitritt zu einem Zahlungssystem dem Betreiber des Zahlungssystems und den übrigen Teilnehmern den Nachweis zu erbringen, dass seine internen Vorkehrungen hinreichend solide sind, um allen Arten von Risiken im Sinne der Z 1 und 2 standhalten zu können. Während der Dauer der Teilnahme an einem Zahlungssystem hat der Zahlungsdienstleister zu gewährleisten, dass diese Anforderungen laufend erfüllt werden.
-(3) Die Bestimmungen gemäß Abs. 1 und 2 gelten nicht für
-- 1. Zahlungssysteme im Sinne des § 2 des Finalitätsgesetzes und
-- 2. Zahlungssysteme, die ausschließlich aus einer einzigen Gruppe angehörenden Zahlungsdienstleistern bestehen.
-Ein Teilnehmer eines benannten Systems gemäß Z 1, der einem konzessionierten oder registrierten Zahlungsdienstleister, der kein Teilnehmer des Systems ist, gestattet, Überweisungsaufträge über das System zu erteilen, hat anderen konzessionierten oder registrierten Zahlungsdienstleistern auf Antrag dieselbe Möglichkeit in objektiver, verhältnismäßiger und nichtdiskriminierender Weise zu gewähren. Der Teilnehmer hat dem beantragenden Zahlungsdienstleister bei einer Ablehnung eine umfassende Begründung mitzuteilen.
+(3) Die Bestimmungen gemäß Abs. 1 und 2 gelten nicht für Zahlungssysteme, die ausschließlich aus einer einzigen Gruppe angehörenden Zahlungsdienstleistern bestehen. Ein Teilnehmer eines benannten Zahlungssystems im Sinne des § 2 des Finalitätsgesetzes, der einem konzessionierten oder registrierten Zahlungsdienstleister, der kein Teilnehmer des Systems ist, gestattet, Überweisungsaufträge über das System zu erteilen, hat anderen konzessionierten oder registrierten Zahlungsdienstleistern auf Antrag dieselbe Möglichkeit in objektiver, verhältnismäßiger und nichtdiskriminierender Weise zu gewähren. Der Teilnehmer hat dem beantragenden Zahlungsdienstleister bei einer Ablehnung eine umfassende Begründung mitzuteilen.
 (4) Wer gegen Abs. 1 verstößt, ist dem Betroffenen zur Beseitigung, bei Wiederholungsgefahr zur Unterlassung und bei Verschulden zur Leistung von Schadenersatz verpflichtet. Die Aufgaben und Zuständigkeiten der Bundeswettbewerbsbehörde, des Bundeskartellanwalts und der Kartellgerichtsbarkeit nach dem Kartellgesetz 2005, BGBl. I Nr. 61/2005, sowie der Oesterreichischen Nationalbank nach § 44a NBG bleiben unberührt.
+
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR40275849","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
+
+**Bedingungen für die Beantragung der Teilnahme an benannten Zahlungssystemen**
+§ 5a. (1) Zur Sicherung der Stabilität und Integrität von Zahlungssystemen verfügen Zahlungsinstitute und EGeld-Institute, die die Teilnahme an im Einklang mit der Richtlinie 98/26/EG benannten Systemen beantragen oder an solchen Systemen teilnehmen, über
+- 1. eine Beschreibung der Maßnahmen, die zur Sicherung der Geldbeträge der Zahlungsdienstnutzer ergriffen wurden,
+- 2. eine Beschreibung der Regelungen zur Unternehmenssteuerung und der internen Kontrollmechanismen des Zahlungsinstituts oder EGeld-Instituts für die Zahlungsdienste oder EGeld-Dienste, die es zu erbringen beabsichtigt, einschließlich der Verwaltungs-, Risikomanagement- und Rechnungslegungsverfahren, sowie eine Beschreibung der Regelungen für die Nutzung von Diensten der Informations- und Kommunikationstechnologie des Zahlungsinstituts oder EGeld-Instituts, in Bezug auf Art. 6 und 7 der Verordnung (EU) 2022/2554, sowie
+- 3. einen Abwicklungsplan im Falle eines Ausfalls.
+(2) Für die Zwecke von Abs. 1 Z 1 gilt Folgendes:
+- 1. Sichert das Zahlungsinstitut oder EGeld-Institut die Geldbeträge des Zahlungsdienstnutzers durch Hinterlegung von Geldbeträgen auf einem gesonderten Konto bei einem Kreditinstitut oder durch Investition in von den zuständigen Behörden des Herkunftsmitgliedstaats als solche definierte sichere liquide Aktiva mit niedrigem Risiko ab, so enthält die Beschreibung der Sicherungsmaßnahmen
+  - a) eine Beschreibung der Investitionsstrategie, damit sichergestellt ist, dass die ausgewählten Aktiva sicher und liquide und mit einem niedrigen Risiko verbunden sind,
+  - b) die Anzahl und Funktionen der Personen, die Zugang zu dem Sicherungskonto haben,
+  - c) eine Beschreibung des Verwaltungs- und Kontenabstimmungsprozesses, mit dem sichergestellt wird, dass die Geldbeträge des Zahlungsdienstnutzers in seinem Interesse gegen Ansprüche anderer Gläubiger des Zahlungsinstituts oder EGeld-Instituts abgesichert sind, insbesondere im Falle einer Insolvenz,
+  - d) eine Kopie des Entwurfs des Vertrags mit dem Kreditinstitut, sowie
+  - e) eine ausdrückliche Erklärung des Zahlungsinstituts oder EGeld-Instituts, dass Art. 10 der Richtlinie (EU) 2015/2366 eingehalten wird.
+- 2. Sichert das Zahlungsinstitut oder EGeld-Institut die Geldbeträge der Zahlungsdienstnutzer durch eine Versicherungspolizze oder eine vergleichbare Garantie eines Versicherungsunternehmens oder eines Kreditinstituts ab, so enthält die Beschreibung der Sicherungsmaßnahmen
+  - a) eine Bestätigung, dass die Versicherungspolizze oder vergleichbare Garantie eines Versicherungsunternehmens oder eines Kreditinstituts von einem Unternehmen stammt, das nicht Teil derselben Gruppe wie das Zahlungsinstitut oder EGeld-Institut ist,
+  - b) Einzelheiten zum bestehenden Kontenabstimmungsverfahren, mit dem sichergestellt wird, dass die Versicherungspolizze oder vergleichbare Garantie ausreicht, um die Sicherungspflichten des Zahlungsinstituts oder EGeld-Instituts zu jeder Zeit zu erfüllen,
+  - c) Dauer und Bedingungen einer Verlängerung der Absicherung, sowie
+  - d) eine Kopie oder einen Entwurf des Versicherungsvertrags oder der vergleichbaren Garantie.
+(3) Für die Zwecke von Abs. 1 Z 2 wird in der Beschreibung nachgewiesen, dass die Regelungen zur Unternehmenssteuerung, die internen Kontrollmechanismen und die Regelungen für die Nutzung von Diensten der Informations- und Kommunikationstechnologie verhältnismäßig, angemessen, zuverlässig und ausreichend sind. Darüber hinaus umfassen die Regelungen zur Unternehmenssteuerung und die internen Kontrollmechanismen
+- 1. eine Darstellung der vom Zahlungsinstitut oder EGeld-Institut ermittelten Risiken, einschließlich der Art der Risiken und der Verfahren, die das Zahlungsinstitut oder EGeld-Institut zur Bewertung und Vermeidung solcher Risiken eingerichtet hat oder einrichten wird,
+- 2. die verschiedenen Verfahren zur Durchführung von regelmäßigen und ständigen Kontrollen, einschließlich Angaben zur Häufigkeit der Kontrollen und zum hierfür zugewiesenen Personal,
+- 3. die Rechnungslegungsverfahren, anhand derer das Zahlungsinstitut oder EGeld-Institut seine Finanzinformationen erfassen und melden wird,
+- 4. den Namen sowie einen aktuellen Lebenslauf der Person oder der Personen, die für die internen Kontrollfunktionen, einschließlich der regelmäßigen und ständigen Kontrolle sowie der Kontrolle der Einhaltung, verantwortlich ist oder sind,
+- 5. die Namen von Prüfern, die keine Abschlussprüfer gemäß Art. 2 Nr. 2 der Richtlinie 2006/43/EG sind,
+- 6. die Zusammensetzung des Leitungsorgans sowie gegebenenfalls anderer Aufsichtsorgane oder -ausschüsse,
+- 7. eine Beschreibung dessen, wie ausgelagerte Aufgaben überwacht und kontrolliert werden, damit die Qualität der internen Kontrollen des Zahlungsinstituts oder EGeld-Instituts nicht beeinträchtigt wird,
+- 8. eine Beschreibung dessen, wie alle Agenten und Zweigniederlassungen im Rahmen der internen Kontrollen des Zahlungsinstituts oder EGeld-Instituts überwacht und kontrolliert werden, sowie
+- 9. eine Beschreibung der Steuerung der Unternehmensgruppe, falls es sich beim Zahlungsinstitut oder EGeld-Institut um eine Tochtergesellschaft eines regulierten Unternehmens in einem anderen EUMitgliedstaat handelt.
+(4) Für die Zwecke von Abs. 1 Z 3 wird der Abwicklungsplan an die geplante Größe und das geplante Geschäftsmodell des Zahlungsinstituts oder EGeld-Instituts angepasst. Der Abwicklungsplan enthält eine Beschreibung der vom Zahlungsinstitut oder EGeld-Institut im Falle der Beendigung seiner Zahlungsdienste zu ergreifenden Risikominderungsmaßnahmen, die die Ausführung noch ausstehender Zahlungsvorgänge und die Beendigung bestehender Verträge gewährleisten würden.
+(5) Die FMA hat die Einhaltung der Anforderungen gemäß Abs. 1 bis 4 durch die Zahlungsinstitute und EGeld-Institute zu überprüfen, soweit dies noch nicht bei der Prüfung der Angaben und Unterlagen gemäß § 9 Abs. 1 oder § 4 Abs. 1 und 2 EGeld-Gesetz 2010 im Rahmen des Konzessionsverfahrens erfolgte.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40201149","since":"2018-06-01"} -->
@@ -405,22 +435,22 @@ In die Summe geht jeder Wert mit seinem positiven oder negativen Vorzeichen ein.
 - 2. dem Zahlungsinstitut gestatten, dass seine Eigenmittel einem Betrag entsprechen, der bis zu 20 vH niedriger ist als der Betrag, der sich aus der Anwendung der gemäß Abs. 1 gewählten Methode ergeben würde.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40201161","since":"2018-06-01"} -->
+<!-- {"label":"§ 18","id":"NOR40275841","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Sicherung der Kundengelder**
-§ 18. (1) Zahlungsinstitute haben alle Geldbeträge, die sie von den Zahlungsdienstnutzern oder über einen anderen Zahlungsdienstleister für die Ausführung von Zahlungsvorgängen entgegengenommen haben, nach einer der beiden folgenden Varianten zu sichern;
+§ 18. (1) Zahlungsinstitute und EGeld-Institute gemäß § 3 Abs. 2 Z 2 haben alle Geldbeträge, die sie von den Zahlungsdienstnutzern oder über einen anderen Zahlungsdienstleister für die Ausführung von Zahlungsvorgängen entgegengenommen haben, nach einer der beiden folgenden Varianten zu sichern;
 - 1. Variante A
   - a) Die Geldbeträge dürfen zu keinem Zeitpunkt mit den Geldbeträgen anderer natürlicher oder juristischer Personen als der Zahlungsdienstnutzer, für die sie gehalten werden, vermischt werden;
-  - b) die Geldbeträge müssen, wenn sie sich am Ende des auf den Tag ihres Eingangs folgenden Geschäftstags noch in Händen des Zahlungsinstituts befinden und,
+  - b) die Geldbeträge müssen, wenn sie sich am Ende des auf den Tag ihres Eingangs folgenden Geschäftstags noch in Händen des Zahlungsinstituts oder des EGeld-Instituts gemäß § 3 Abs. 2 Z 2 befinden und,
     - aa) sofern es sich um den Zahlungsdienstleister des Zahlers handelt, noch nicht an einen anderen Zahlungsdienstleister transferiert, oder
     - bb) sofern es sich um den Zahlungsdienstleister des Empfängers handelt, noch nicht dem Zahlungsempfänger übergeben worden sind,
-auf einem gesonderten Treuhand-Konto bei einem Kreditinstitut hinterlegt oder abgesondert vom Vermögen des Zahlungsinstituts in sichere liquide Aktiva mit niedrigem Risiko gemäß Abs. 4 veranlagt werden und
+auf einem gesonderten Treuhand-Konto bei einem Kreditinstitut oder einer Zentralbank nach Ermessen dieser Zentralbank hinterlegt oder abgesondert vom Vermögen des Zahlungsinstituts oder des EGeld-Instituts gemäß § 3 Abs. 2 Z 2 in sichere liquide Aktiva mit niedrigem Risiko gemäß Abs. 4 veranlagt werden und
   - c) die Geldbeträge sind in einer Weise identifizierbar zu halten, dass sie zu jeder Zeit dem einzelnen Zahlungsdienstnutzer im Hinblick auf dessen jeweiligen Anteil betragsmäßig zuordenbar sind.
 Der Zahlungsdienstnutzer kann im Falle der Exekution gegen seinen Zahlungsdienstleister Widerspruch erheben (§ 37 EO), wenn sich die Exekution auf die nach lit. c gesicherten Beträge bezieht. Unter denselben Voraussetzungen hat der Zahlungsdienstnutzer im Fall eines Konkurses über das Vermögen seines Zahlungsdienstleisters das Recht auf Aussonderung (§ 44 der Insolvenzordnung – IO, RGBl. Nr. 337/1914).
 - 2. Variante B
-Die Geldbeträge müssen durch eine Versicherungspolizze oder eine andere vergleichbare Garantie eines Versicherungsunternehmens oder eines Kreditinstituts, die oder das nicht zur selben Gruppe gehört wie das Zahlungsinstitut selbst, in Höhe eines Betrags abgesichert werden, der demjenigen entspricht, der ohne die Versicherungspolizze oder eine andere vergleichbare Garantie getrennt geführt werden müsste und im Falle der Zahlungsunfähigkeit des Zahlungsinstituts auszuzahlen wäre.
+Die Geldbeträge müssen durch eine Versicherungspolizze oder eine andere vergleichbare Garantie eines Versicherungsunternehmens oder eines Kreditinstituts, die oder das nicht zur selben Gruppe gehört wie das Zahlungsinstitut oder das EGeld-Institut gemäß § 3 Abs. 2 Z 2 selbst, in Höhe eines Betrags abgesichert werden, der demjenigen entspricht, der ohne die Versicherungspolizze oder eine andere vergleichbare Garantie getrennt geführt werden müsste und im Falle der Zahlungsunfähigkeit des Zahlungsinstituts oder des EGeld-Instituts gemäß § 3 Abs. 2 Z 2 auszuzahlen wäre.
 (2) Muss ein Zahlungsinstitut Geldbeträge gemäß Abs. 1 absichern und ist ein Teil dieser Geldbeträge für zukünftige Zahlungsvorgänge zu verwenden, während der verbleibende Teil für Nicht-Zahlungsdienste verwendet werden muss, so gelten die Auflagen gemäß Abs. 1 auch für diesen Anteil der für zukünftige Zahlungsvorgänge zu verwendenden Geldbeträge. Ist der Anteil für zukünftige Zahlungsvorgänge variabel oder nicht im Voraus bekannt, kann ein Zahlungsinstitut einen repräsentativen Anteil heranziehen, der typischerweise für Zahlungsdienste verwendet wird, sofern sich dieser repräsentative Anteil nach Auffassung der FMA auf der Grundlage historischer Daten mit hinreichender Sicherheit schätzen lässt.
-(3) Das Zahlungsinstitut hat der FMA während des laufenden Geschäftsbetriebes auf Aufforderung darzulegen und nachzuweisen, dass es ausreichende Maßnahmen ergriffen hat, um die in Abs. 1 und 2 genannten Anforderungen zu erfüllen. Wird der Nachweis nicht erbracht oder sind die Maßnahmen nicht ausreichend, so hat die FMA das Zahlungsinstitut aufzufordern, die erforderlichen Nachweise zu erbringen oder Vorkehrungen zu treffen, die geeignet und erforderlich sind, die bestehenden Mängel zu beseitigen. Die FMA hat dafür eine angemessene Frist zu bestimmen. Werden die Nachweise oder Vorkehrungen nicht oder nicht fristgerecht vorgelegt oder getroffen, kann die FMA Maßnahmen gemäß § 94 Abs. 1 und 8 setzen.
+(3) Das Zahlungsinstitut oder, soweit anwendbar, das EGeld-Institut gemäß § 3 Abs. 2 Z 2 hat der FMA während des laufenden Geschäftsbetriebes auf Aufforderung darzulegen und nachzuweisen, dass es ausreichende Maßnahmen ergriffen hat, um die in Abs. 1 und 2 genannten Anforderungen zu erfüllen. Wird der Nachweis nicht erbracht oder sind die Maßnahmen nicht ausreichend, so hat die FMA das Zahlungsinstitut oder, soweit anwendbar, das EGeld-Institut gemäß § 3 Abs. 2 Z 2 aufzufordern, die erforderlichen Nachweise zu erbringen oder Vorkehrungen zu treffen, die geeignet und erforderlich sind, die bestehenden Mängel zu beseitigen. Die FMA hat dafür eine angemessene Frist zu bestimmen. Werden die Nachweise oder Vorkehrungen nicht oder nicht fristgerecht vorgelegt oder getroffen, kann die FMA Maßnahmen gemäß § 94 Abs. 1 und 8 setzen.
 (4) Sichere Aktiva mit niedrigem Risiko gemäß Abs. 1 Z 1 lit. b sublit. bb sind Aktiva, die unter eine der Kategorien gemäß Art. 336 Abs. 1 Tabelle 1 der Verordnung (EU) Nr. 575/2013 fallen, für die die Eigenkapitalanforderung für das spezifische Risiko nicht höher als 1,6 vH ist, wobei jedoch andere qualifizierte Positionen gemäß Art. 336 Abs. 4 der Verordnung (EU) Nr. 575/2013 ausgeschlossen sind. Weiters sind sichere Aktiva mit niedrigem Risiko auch Anteile an einem Organismus für gemeinsame Anlagen in Wertpapieren (OGAW) im Sinne der Richtlinie 2009/65/EG, der ausschließlich in die im vorstehenden Satz bezeichneten Aktiva investiert. Die FMA kann unter außergewöhnlichen Umständen mittels Verordnung bestimmen, welche der im ersten und zweiten Satz bezeichneten Aktiva keine sicheren liquiden Aktiva mit niedrigem Risiko für die Zwecke des Abs. 1 Z 1 lit. b sublit. bb darstellen. Sie hat dabei die Sicherheit, den Fälligkeitstermin, den Wert oder andere Risikofaktoren der im ersten und zweiten Satz bezeichneten Aktiva zu bewerten und auf diese Faktoren in ihrer Verordnung Bedacht zu nehmen.
 
 ## § 19
@@ -1222,7 +1252,7 @@ Diese Verpflichtung gilt auch für Zahlungen innerhalb eines Zahlungsdienstleist
 (2) Der Zahlungsdienstleister hat der FMA jährlich eine aktualisierte und umfassende Bewertung der operationellen und sicherheitsrelevanten Risiken im Zusammenhang mit den erbrachten Zahlungsdiensten zu übermitteln. Die Bewertung hat insbesondere darzulegen, ob Risikominderungsmaßnahmen und Kontrollmechanismen, die zur Beherrschung von Risiken ergriffenen werden, angemessen sind. Die FMA kann festlegen, dass die Aktualisierung der Bewertung in kürzeren Abständen vorgenommen werden muss.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40263623","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
+<!-- {"label":"§ 86","id":"NOR40275842","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Meldung von Vorfällen**
 § 86. (1) Im Falle eines schwerwiegenden Betriebs- oder Sicherheitsvorfalls hat ein Zahlungsdienstleister dies der FMA unverzüglich mitzuteilen. Wenn sich der Vorfall auf die finanziellen Interessen seiner Zahlungsdienstnutzer auswirkt oder auswirken könnte, hat der Zahlungsdienstleister unverzüglich seine Zahlungsdienstnutzer über den Vorfall zu benachrichtigen. Die Benachrichtigung hat über alle Maßnahmen aufzuklären, die Zahlungsdienstnutzer ergreifen können, um die negativen Auswirkungen des Vorfalls zu begrenzen.
@@ -1233,7 +1263,7 @@ Diese Verpflichtung gilt auch für Zahlungen innerhalb eines Zahlungsdienstleist
 - 2. die Übermittlung der Meldungen gemäß diesem Absatz ausschließlich an die Oesterreichische Nationalbank, soweit die FMA dadurch in der Wahrnehmung ihrer Aufgaben nach diesem oder anderen Bundesgesetzen nicht beeinträchtigt wird.
 (5) Vor Erlassung der in Abs. 4 vorgesehenen Verordnungen ist die Oesterreichische Nationalbank anzuhören.
 (6) Die Meldungen gemäß Abs. 4 sind in standardisierter Form mittels elektronischer Übermittlung zu erstatten. Die Übermittlung hat bestimmten, von der FMA nach Anhörung der Oesterreichischen Nationalbank bekannt zu gebenden Mindestanforderungen zu entsprechen.
-(7) Abs. 1 und Abs. 3 sind nicht anzuwenden auf:
+(7) Abs. 1 und 2 sind nicht anzuwenden auf:
 - 1. Zahlungsdienstleister gemäß § 1 Abs. 3 Z 1 bis 3;
 - 2. Kontoinformationsdienstleister gemäß § 4 Z 19;
 - 3. Zahlungsinstitute, die gemäß Art. 32 Abs. 1 der Richtlinie (EU) 2015/2366 ausgenommen sind;
@@ -1253,7 +1283,7 @@ Diese Verpflichtung gilt auch für Zahlungen innerhalb eines Zahlungsdienstleist
 (5) Der kontoführende Zahlungsdienstleister hat einem Zahlungsauslösedienstleister und einem Kontoinformationsdienstleister zu gestatten, sich auf die Authentifizierungsverfahren zu stützen, die er dem Zahlungsdienstnutzer gemäß den Abs. 1 und 3 bereitstellt – in Fällen, in denen ein Zahlungsauslösedienstleister beteiligt ist auch jene Authentifizierungsverfahren gemäß Abs. 2.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR40252035","since":"2023-04-21","amended_by":"BGBl. I Nr. 33/2023"} -->
+<!-- {"label":"§ 88","id":"NOR40275843","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **5. Hauptstück**
 **Aufsicht, Strafbestimmungen und sonstige Maßnahmen**
@@ -1278,9 +1308,10 @@ die durch Zahlungsdienstleister gemäß § 1 Abs. 3 Z 1 bis 6 sowie durch Zweigs
 (6) Die Aufgaben, Rechte und Pflichten der Oesterreichischen Nationalbank im Bereich der Zahlungssystemaufsicht nach § 44a NBG bleiben von den Bestimmungen dieses Bundesgesetzes unberührt.
 (7) Ein Antrag gemäß Art. 4 Abs. 4 der Verordnung (EU) Nr. 260/2012 auf befristete Ausnahme von den Anforderungen gemäß Art. 4 Abs. 1 Buchstabe b der Verordnung (EU) Nr. 260/2012 für neue Massenzahlverfahren ist bei der FMA zu stellen, sofern der Antragsteller seinen Sitz im Inland hat. Die FMA hat im Verfahren gemäß Art. 4 Abs. 4 der Verordnung (EU) Nr. 260/2012 eine gutachterliche Äußerung der Oesterreichischen Nationalbank über das Vorliegen der Voraussetzungen für ein neues Massenzahlverfahren gemäß Art. 4 Abs. 4 der Verordnung (EU) Nr. 260/2012 einzuholen.
 (8) Die FMA hat bei der Vollziehung der Bestimmungen dieses Bundesgesetzes, einschließlich der Erlassung und Vollziehung der auf Grundlage dieses Bundesgesetzes sowie der Richtlinie (EU) 2015/2366 erlassenen nationalen und EU-Verordnungen, der europäischen Konvergenz der Aufsichtsinstrumente und Aufsichtsverfahren Rechnung zu tragen. Zu diesem Zweck hat sich die FMA an den Tätigkeiten der EBA zu beteiligen sowie Leitlinien, Empfehlungen und andere von der EBA beschlossenen Maßnahmen zu berücksichtigen. Die FMA kann von diesen Leitlinien und Empfehlungen abweichen, sofern dafür berechtigte Gründe, insbesondere Widerspruch zu bundesgesetzlichen Vorschriften, vorliegen.
+(9) Die FMA ist die zuständige Behörde für die Zwecke des Art. 15 Abs. 3 und 4 der Verordnung (EU) Nr. 260/2012. Die Meldungen sind in standardisierter Form elektronisch an die Oesterreichische Nationalbank zu übermitteln.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40243449","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
+<!-- {"label":"§ 89","id":"NOR40275844","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Kostenbestimmung**
 § 89. (1) Die Zuordnung der Kosten der Zahlungsdiensteaufsicht innerhalb des Rechnungskreises 1 gemäß § 19 Abs. 1 Z 1 FMABG zu den kostenpflichtigen Zahlungsinstituten hat nach den Abs. 2 und 3 zu erfolgen. Kostenpflichtig sind Zahlungsinstitute gemäß § 4 Z 4 lit. a und Zweigstellen gemäß § 27. Kosten der Zahlungsdiensteaufsicht über Kreditinstitute sind Kosten im Rahmen der Bankenaufsicht.
@@ -1288,7 +1319,7 @@ die durch Zahlungsdienstleister gemäß § 1 Abs. 3 Z 1 bis 6 sowie durch Zweigs
 (3) Aus dem Verhältnis der Kostenzahl jedes Zahlungsinstitutes gemäß Abs. 1 zur Summe aller Kostenzahlen ist für jedes Zahlungsinstitut eine Verhältniszahl zu errechnen. Die Aufteilung der im Rechnungskreis 1 nach Abzug allfälliger Erträge gemäß Abs. 5 zu ersetzenden Kosten auf die einzelnen Kostenpflichtigen erfolgt jeweils unter Anwendung ihrer Verhältniszahl.
 (4) Ergibt die nach Abs. 3 durchgeführte Berechnung für ein Zahlungsinstitut einen Betrag von weniger als 2 000 Euro, so sind dem Zahlungsinstitut 2 000 Euro als Aufsichtskosten vorzuschreiben (Mindestbetrag); der Differenzbetrag zwischen dem rechnerischen Kostenanteil und dem Mindestbetrag ist von der FMA einer Rückstellung zuzuführen, die im nächstfolgenden Jahresabschluss auszuweisen ist.
 (5) Die gemäß Abs. 4 in einem Geschäftsjahr gebildete Rückstellung ist im nächstfolgenden Jahresabschluss der FMA aufzulösen; der hieraus entstehende Ertrag ist abweichend von § 19 Abs. 4 FMABG nur von den Kosten des Rechnungskreises 1 abzuziehen.
-(6) Ergibt die nach Abs. 3 durchgeführte Berechnung für ein Zahlungsinstitut einen Betrag in Höhe von mehr als 1,25 vT seiner Kostenzahl (Abs. 2), so ist dem Zahlungsinstitut ein Betrag von 1,25 vT seiner Kostenzahl als Aufsichtskosten vorzuschreiben.
+(6) Ergibt die nach Abs. 3 durchgeführte Berechnung für ein Zahlungsinstitut einen Betrag in Höhe von mehr als 1,5 vT seiner Kostenzahl (Abs. 2), so ist dem Zahlungsinstitut ein Betrag von 1,5 vT seiner Kostenzahl als Aufsichtskosten vorzuschreiben.
 (7) Sind auf ein Zahlungsinstitut sowohl die Voraussetzungen des Abs. 4 als auch des Abs. 6 anwendbar, so ist nur Abs. 4 anzuwenden.
 (8) Zweigstellen gemäß § 27 ist der in Abs. 4 genannte Mindestbetrag vorzuschreiben. Die Abs. 2 bis 7 sind auf die Kostenbemessung für Zweigstellen nicht anzuwenden, jedoch hat die FMA die den Zweigstellen vorgeschriebenen Kosten bei der Bemessung der Kosten für die übrigen Institute im Rechnungskreis 1 gemäß Abs. 3 entsprechend zu berücksichtigen. § 19 Abs. 5 und 6 FMABG sind bei der Erlassung der Kostenbescheide mit der Maßgabe anzuwenden, dass
 1. die Vorauszahlungen jeweils mit 100 vH des Pauschalbetrags zu bemessen sind und
@@ -1437,7 +1468,7 @@ Stellt der Abschlussprüfer sonstige Mängel, nicht besorgniserregende Veränder
 (5) Wer als Betreiber eines Zahlungssystems gegen die Bestimmungen des § 5 Abs. 1 oder 2 verstößt, begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 30 000 Euro zu bestrafen.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40201243","since":"2018-06-01"} -->
+<!-- {"label":"§ 100","id":"NOR40275845","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Strafbestimmungen für Verantwortliche (§ 9 VStG)**
 § 100. (1) Wer als Verantwortlicher (§ 9 VStG) eines Zahlungsinstitutes gemäß § 4 Z 4 lit. a oder einer Zweigstelle gemäß § 28
@@ -1450,7 +1481,7 @@ Stellt der Abschlussprüfer sonstige Mängel, nicht besorgniserregende Veränder
 verstößt, oder
 - 3. die schriftliche Anzeige eines jeden Erwerbes und jeder Abtretung einer qualifizierten Beteiligung gemäß § 19 Abs. 1 und 3 an die FMA unterlässt,
 begeht eine Verwaltungsübertretung und ist von der FMA hinsichtlich der Z 1 mit Geldstrafe bis zu 100 000 Euro und hinsichtlich der Z 2 bis 3 mit Geldstrafe bis zu 60 000 Euro zu bestrafen.
-(2) Wer als Verantwortlicher (§ 9 VStG) eines Zahlungsinstituts gemäß § 4 Z 4 lit. a oder einer Zweigstelle gemäß § 28 die Sicherungspflichten gemäß § 18 verletzt, begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 100 000 Euro zu bestrafen.
+(2) Wer als Verantwortlicher (§ 9 VStG) eines Zahlungsinstituts gemäß § 4 Z 4 lit. a, eines EGeld-Instituts gemäß § 3 Abs. 2 EGeldgesetz 2010 oder einer Zweigstelle gemäß § 28 die Sicherungspflichten gemäß § 18 verletzt, begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 100 000 Euro zu bestrafen.
 (3) Wer als Abschlussprüfer eines Zahlungsinstituts gemäß § 4 Z 4 lit. a oder einer Zweigstelle gemäß § 28 seine Meldepflichten gemäß § 95 Abs. 1, 2 oder 3 verletzt, begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 100 000 Euro zu bestrafen.
 (4) Wer als Verantwortlicher (§ 9 VStG) eines Zahlungsinstituts gemäß § 4 Z 4 lit. a oder einer Zweigstelle gemäß § 28 unterlässt, der FMA entgegen § 25 Abs. 3 den Jahresabschluss rechtzeitig vorzulegen, begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 20 000 Euro zu bestrafen.
 (5) Bei der Ermittlung in Verwaltungsstrafverfahren gemäß § 99 und gemäß den Abs. 1 bis 4 und 6 bis 9 kommen der FMA alle Kompetenzen gemäß § 93 Abs. 2 zu.
@@ -1491,6 +1522,32 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 10
 - 4. die nach Z 3 erhobenen Entgelte angemessen und an den anfallenden Kosten ausgerichtet zu gestalten,
 begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 10 000 Euro zu bestrafen.
 (Anm.: Abs. 4 aufgehoben durch Art. 4 Z 13, BGBl. I Nr. 33/2023)
+
+## § 101a
+<!-- {"label":"§ 101a","id":"NOR40275850","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
+
+**Strafbestimmungen für Zahlungsdienstleister im Zusammenhang mit Echtzeitüberweisungen und Empfängerüberprüfungen**
+§ 101a. (1) Wer gegen die Bestimmungen der Verordnung (EU) Nr. 260/2012 verstößt, indem er
+- 1. entgegen Art. 5a Abs. 1 erster Unterabsatz nicht die Versendung und den Empfang von Echtzeitüberweisungen anbietet,
+- 2. entgegen Art. 5a Abs. 1 zweiter Unterabsatz nicht die Erreichbarkeit von Zahlungskonten für Echtzeitüberweisungen sicherstellt, vorausgesetzt es liegt kein Fall der Nichtverfügbarkeit gemäß Art. 11 Abs. 1c vor,
+- 3. Echtzeitüberweisungen entgegen den Anforderungen gemäß Art. 5a Abs. 4 Buchstaben a bis e ausführt,
+- 4. entgegen Art. 5a Abs. 5 das Zahlungskonto nicht unverzüglich wieder auf den Stand bringt, auf dem es sich ohne Zahlungsvorgang befunden hätte,
+- 5. entgegen Art. 5a Abs. 6 dem Zahlungsdienstnutzer auf dessen Verlangen nicht die Festlegung eines per Echtzeitüberweisung versendbaren Höchstbetrags nach Maßgabe der dortigen Vorgaben ermöglicht,
+- 6. entgegen Art. 5a Abs. 7 nicht die Möglichkeit zur Bündelung von Zahlungsaufträgen bietet,
+- 7. entgegen Art. 5b Abs. 1 für die Versendung und Entgegennahme von EuroEchtzeitüberweisungen höhere Entgelte erhebt als für die Versendung und Entgegennahme anderer Überweisungen,
+- 8. entgegen Art. 5b Abs. 2 für die Empfängerüberprüfung bei Zahlungsaufträgen ein Entgelt verrechnet,
+- 9. entgegen Art. 5c Abs. 1 bei Zahlungsaufträgen keine Empfängerüberprüfung erbringt oder eine Empfängerprüfung erbringt, die nicht den Vorgaben des Art. 5c Abs. 1 entspricht,
+- 10. entgegen Art. 5c Abs. 2 nicht sicherstellt, dass die Angaben zum Zahlungsempfänger bei Zahlungsaufträgen korrekt sind,
+- 11. entgegen Art. 5c Abs. 3 nicht über solide interne Verfahren verfügt, mit denen sichergestellt wird, dass die Angaben zu den Zahlungsempfängern korrekt sind,
+- 12. entgegen Art. 5c Abs. 4 die Empfängerprüfung im Falle papiergestützter Zahlungsaufträge nicht zum Zeitpunkt des Eingangs des Zahlungsauftrags durchführt,
+- 13. entgegen Art. 5c Abs. 5 nicht sicherstellt, dass die Erbringung der Empfängerüberprüfung bei Zahlungsaufträgen und der unter Art. 5c Abs. 2 beschriebenen Dienstleistung den Zahler nicht an der Autorisierung der betreffenden Überweisung hindert,
+- 14. entgegen Art. 5c Abs. 6 es Zahlungsdienstnutzern, bei denen es sich nicht um Verbraucher handelt, nicht ermöglicht, auf die Empfängerüberprüfung bei Zahlungsaufträgen zu verzichten, wenn sie mehrere Zahlungsaufträge als Bündel einreichen oder nicht sicherstellt, dass Zahlungsdienstleister jederzeit das Recht haben, die Empfängerüberprüfung nach Verzicht wieder in Anspruch zu nehmen,
+- 15. entgegen Art. 5c Abs. 7 keine oder keine ordnungsgemäße Unterrichtung des Zahlungsdienstnutzers durchführt,
+begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 10 000 Euro zu bestrafen.
+(2) Wer als Zahlungsdienstleister, der Echtzeitüberweisungen gemäß Art. 2 Nr. 1a der Verordnung (EU) Nr. 260/2012 anbietet, entgegen Art. 5d Abs. 1 der Verordnung (EU) Nr. 260/2012 nicht unverzüglich nach Inkrafttreten einer neuen oder geänderten gezielten finanziellen restriktiven Maßnahme sowie mindestens einmal pro Kalendertag eine Überprüfung durchführt, ob einer seiner Zahlungsdienstnutzer eine Person oder Einrichtung ist, die einer solchen Maßnahme unterliegt, begeht eine Verwaltungsübertretung und ist von der FMA
+- 1. im Falle einer juristischen Person mit Geldstrafe bis zu 10 vH des jährlichen Gesamtnettoumsatzes im vorangegangenen Geschäftsjahr,
+- 2. im Falle einer natürlichen Person mit Geldstrafe bis zu 5 000 000 Euro
+zu bestrafen. Für die Zwecke von Z 1 ist der maßgebliche Umsatz für den Fall, dass es sich bei der juristischen Person um ein Tochterunternehmen eines Mutterunternehmens gemäß Art. 2 Nr. 9 der Richtlinie 2013/34/EU oder eines sonstigen Unternehmens, das tatsächlich einen beherrschenden Einfluss auf diese juristische Person ausübt, handelt, der Umsatz, der sich aus dem konsolidierten Abschluss des obersten Mutterunternehmens im vorangegangenen Geschäftsjahr ergibt.
 
 ## § 102
 <!-- {"label":"§ 102","id":"NOR40201245","since":"2018-06-01"} -->
@@ -1640,7 +1697,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 10
 § 116. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40263624","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
+<!-- {"label":"§ 117","id":"NOR40275846","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Verweise**
 § 117. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden, außer es ist ausdrücklich anderes angeordnet.
@@ -1654,24 +1711,28 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 10
 - 6. Richtlinie 2009/138/EG betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit, ABl. Nr. L 335 vom 17.12.2009 S. 1, zuletzt geändert durch die Richtlinie (EU) 2016/2341, ABl. Nr. L 354 vom 23.12.2016 S. 37, in der Fassung der Berichtigung, ABl. Nr. L 108 vom 28.04.2015 S. 8;
 - 7. Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, zuletzt geändert durch die Richtlinie (EU) 2016/1034, ABl. Nr. L 175 S. 8, in der Fassung der Berichtigung, ABl. Nr. L 64 vom 10.03.2017 S. 116;
 - 8. Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates und der Richtlinie 2006/70/EG der Kommission, ABl. Nr. L 141 vom 05.06.2015 S. 73;
-- 9. Richtlinie (EU) 2015/2366 über Zahlungsdienste im Binnenmarkt, zur Änderung der Richtlinien 2002/65/EG, 2009/110/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010 sowie zur Aufhebung der Richtlinie 2007/64/EG, ABl. Nr. L 337 vom 23.12.2015 S. 35, in der Fassung der Berichtigung, ABl. Nr. L 169 vom 28.06.2016 S. 18;
+- 9. Richtlinie (EU) 2015/2366 über Zahlungsdienste im Binnenmarkt, zur Änderung der Richtlinien 2002/65/EG, 2009/110/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010 sowie zur Aufhebung der Richtlinie 2007/64/EG, ABl. Nr. L 337 vom 23.12.2015 S. 35, in der Fassung der Verordnung (EU) 2024/886, ABl. Nr. L 2024/886 vom 19.03.2024;
+- 10. Richtlinie 98/26/EG über die Wirksamkeit von Abrechnungen in Zahlungs- sowie Wertpapierliefer- und -abrechnungssystemen, ABl. Nr. L 166 vom 11.06.1998 S. 45, in der Fassung der Verordnung (EU) 2024/886, ABl. Nr. L 2024/886 vom 19.03.2024;
+- 11. Richtlinie 2006/43/EG über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, zur Änderung der Richtlinien 78/660/EWG und 83/349/EWG des Rates und zur Aufhebung der Richtlinie 84/253/EWG des Rates, ABl. Nr. L 157 vom 09.06.2006 S. 87, in der Fassung der Richtlinie (EU) 2023/2864, ABl. Nr. L 2023/2864 vom 20.12.2023;
+- 12. Richtlinie 2013/34/EU über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG des Rates, ABl. Nr. L 182 vom 29.06.2013 S 19, in der Fassung der Richtlinie (EU) 2024/1306, ABl. Nr. L 2024/1306 vom 08.05.2024.
 (4) Soweit in diesem Bundesgesetz auf Verordnungen der Europäischen Union Bezug genommen wird, sind diese, sofern nichts Anderes angeordnet ist, in der nachfolgend genannten Fassung maßgeblich:
 - 1. Verordnung (EU) Nr. 45/2001 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten durch die Organe und Einrichtungen der Gemeinschaft und zum freien Datenverkehr, ABl. Nr. L 8 vom 12.01.2001 S. 1;
 - 2. Verordnung (EU) 2021/1230 über grenzüberschreitende Zahlungen in der Union, ABl. Nr. L 274 vom 30.07.2021 S. 20;
 - 3. Verordnung (EU) Nr. 1092/2010 über die Finanzaufsicht der Europäischen Union auf Makroebene und zur Errichtung eines Europäischen Ausschusses für Systemrisiken, ABl. Nr. L 331 vom 15.12.2010 S 1;
 - 4. Verordnung (EU) Nr. 1093/2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/78/EG der Kommission, ABl. Nr. L 331 vom 15.12.2010 S. 12;
-- 5. Verordnung (EU) Nr. 260/2012 zur Festlegung der technischen Vorschriften und der Geschäftsanforderungen für Überweisungen und Lastschriften in Euro und zur Änderung der Verordnung (EG) Nr. 924/2009, ABl. Nr. L 94 vom 30.03.2012 S. 22;
+- 5. Verordnung (EU) Nr. 260/2012 zur Festlegung der technischen Vorschriften und der Geschäftsanforderungen für Überweisungen und Lastschriften in Euro und zur Änderung der Verordnung (EG) Nr. 924/2009, ABl. Nr. L 94 vom 30.03.2012 S. 22, in der Fassung der Verordnung (EU) 2024/886, ABl. Nr. L 2024/886 vom 19.03.2024;
 - 6. Durchführungsverordnung (EU) Nr. 646/2012 mit Bestimmungen über Geldbußen und Zwangsgelder gemäß der Verordnung (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates, ABl. Nr. L 187 vom 17.07.2012 S. 29;
 - 7. Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 646/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1;
 - 8. Delegierte Verordnung (EU) Nr. 241/2014 zur Ergänzung der Verordnung (EU) Nr. 575/2013 des Europäischen Parlaments und des Rates im Hinblick auf technische Regulierungsstandards für die Eigenmittelanforderungen an Institute, ABl. Nr. L 74 vom 14.03.2014 S. 8;
 - 9. Verordnung (EU) 2015/751 über Interbankenentgelte für kartengebundene Zahlungsvorgänge, ABl. Nr. L 123 vom 19.05.2015 S. 1;
 - 10. Verordnung (EU) 2015/847 über die Übermittlung von Angaben bei Geldtransfers und zur Aufhebung der Verordnung (EU) Nr. 1781/2006, ABl. Nr. L 141 vom 05.06.2015 S. 1;
 - 11. Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1;
-- 12. Verordnung (EU) 2022/2554 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011, ABl. Nr. L 333 vom 27.12.2022 S. 1.
+- 12. Verordnung (EU) 2022/2554 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011, ABl. Nr. L 333 vom 27.12.2022 S. 1;
+- 13. Verordnung (EU) Nr. 2024/886 zur Änderung der Verordnungen (EU) Nr. 260/2012 und (EU) 2021/1230 und der Richtlinien 98/26/EG und (EU) 2015/2366 im Hinblick auf Echtzeitüberweisungen in Euro, ABl. Nr. L 2024/886 vom 19.03.2024.
 (5) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 
 ## § 117a
-<!-- {"label":"§ 117a","id":"NOR40263625","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
+<!-- {"label":"§ 117a","id":"NOR40275847","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Umsetzungshinweis**
 § 117a. (1) Mit dem Bundesgesetz BGBl. I Nr. 17/2018 wird die Richtlinie (EU) 2015/2366 über Zahlungsdienste im Binnenmarkt, zur Änderung der Richtlinien 2002/65/EG, 2009/110/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010 sowie zur Aufhebung der Richtlinie 2007/64/EG, ABl. Nr. L 337 vom 23.12.2015 S. 35, umgesetzt.
@@ -1679,6 +1740,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 10
 (3) Das Bundesgesetz BGBl. I Nr. 201/2021 dient der Umsetzung der Richtlinie (EU) 2019/713 zur Bekämpfung von Betrug und Fälschung im Zusammenhang mit unbaren Zahlungsmitteln und zur Ersetzung des Rahmenbeschlusses 2001/413/JI des Rates, ABl. Nr. L 123 vom 10.05.2019 S. 18.
 (4) Das Bundesgesetz BGBl. I Nr. 33/2023 dient dem Wirksamwerden der Verordnung (EU) Nr. 2021/1230 über grenzüberschreitende Zahlungen in der Union, ABl. Nr. L 274 vom 30.07.2021 S. 20.
 (5) Das Bundesgesetz BGBl. I Nr. 112/2024 dient der Umsetzung der Richtlinie (EU) 2022/2556 zur Änderung der Richtlinien 2009/65/EG, 2009/138/EG, 2011/61/EU, 2013/36/EU, 2014/59/EU, 2014/65/EU, (EU) 2015/2366 und (EU) 2016/2341 hinsichtlich der digitalen operationalen Resilienz im Finanzsektor, ABl. Nr. L 333 vom 27.12.2022 S. 153.
+(6) Das Bundesgesetz BGBl. I Nr. 5/2026 dient dem Wirksamwerden der Verordnung (EU) Nr. 2024/886 zur Änderung der Verordnungen (EU) Nr. 260/2012 und (EU) 2021/1230 und der Richtlinien 98/26/EG und (EU) 2015/2366 im Hinblick auf Echtzeitüberweisungen in Euro, ABl. Nr. L 2024/886 vom 19.03.2024.
 
 ## § 118
 <!-- {"label":"§ 118","id":"NOR40201261","since":"2018-06-01"} -->
@@ -1690,7 +1752,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 10
 - 3. hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR40263626","since":"2024-07-20","amended_by":"BGBl. I Nr. 112/2024"} -->
+<!-- {"label":"§ 119","id":"NOR40275848","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Inkrafttreten**
 § 119. (1) Dieses Bundesgesetz tritt mit 1. Juni 2018 in Kraft.
@@ -1698,6 +1760,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 10
 (3) § 86 Abs. 3 bis 6, § 88 Abs. 3 Z 3 und § 117a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2022 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 (4) § 89 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2022 ist auf Geschäftsjahre der FMA anzuwenden, die nach dem 31. Dezember 2021 beginnen.
 (5) § 3 Abs. 3 Z 10, § 9 Abs. 1 Z 5, 6 und 8, § 9 Abs. 3, § 21 Abs. 1, § 85 Abs. 1a, § 86 Abs. 7, § 117 Abs. 4 Z 11 und 12 und § 117a Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2024 treten mit 17. Jänner 2025 in Kraft.
+(6) Das Inhaltsverzeichnis hinsichtlich § 5a und § 101a, § 5 Abs. 3, § 5a samt Überschrift, § 18 Abs. 1 erster Satz, Z 1 lit. b, Z 2 und Abs. 3, § 86 Abs. 7 Einleitungsteil, § 88 Abs. 9, § 89 Abs. 6, § 100 Abs. 2, § 101a samt Überschrift, § 117 Abs. 3 Z 10 bis 12 und Abs. 4 Z 5, 12 und 13 sowie § 117a Abs. 6 in der Fassung des Bundesgesetzes BGBl. Nr. 5/2026 (Anm.: BGBl. I Nr. 5/2026) treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 89 Abs. 6 ist auf Geschäftsjahre der FMA anzuwenden, die nach dem 31. Dezember 2025 beginnen.
 
 ## § 120
 <!-- {"label":"§ 120","id":"NOR40201263","since":"2018-06-01"} -->
