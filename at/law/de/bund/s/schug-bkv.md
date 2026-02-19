@@ -268,7 +268,7 @@ zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 d
 § 23a. Über einzelne Module kann auf Antrag des Studierenden auch ohne Besuch des Moduls bis zum Ende des Halbjahres, welches von seiner Zahl dem vorletzten Semester der Ausbildung entspricht, eine Modulprüfung abgelegt werden. Prüfer ist ein vom Schulleiter (bei Abteilungsgliederung an berufsbildenden Schulen vom Abteilungsvorstand) zu bestellender fachkundiger Lehrer. § 23 Abs. 3 bis 6, 8 und 9 finden Anwendung. Eine Wiederholung von Modulprüfungen ist nicht zulässig.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40264639","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
+<!-- {"label":"§ 24","id":"NOR40275525","since":"2026-02-19","amended_by":"BGBl. I Nr. 2/2026"} -->
 
 **Zeugnisse**
 § 24. (1) Dem Studierenden ist am Ende jedes Halbjahres ein Zeugnis über alle in diesem Halbjahr absolvierten Module und auf seinen Antrag ein Zeugnis über sämtliche zu einem bestimmten Zeitpunkt erfolgreich oder nicht erfolgreich abgeschlossene Module auszustellen.
@@ -283,7 +283,7 @@ zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 d
 - 8. einen Vermerk über eine allfällige Ablegung einer vorgezogenen Teilprüfung (§ 35 Abs. 4) und über die Beurteilung im Prüfungsgebiet bzw. in den Prüfungsgebieten,
 - 9. Ort und Datum der Ausstellung, Unterschrift der Schulleitung (bei Abteilungsgliederung des Abteilungsvorstandes), Rundsiegel der Schule oder Amtssignatur (§ 19 Abs. 1 des EGovernment-Gesetzes – E-GovG, BGBl. I Nr. 10/2004) anstelle von Unterschrift und Rundsiegel.
 (3) Im Zeitpunkt des erfolgreichen Abschlusses aller Module über die lehrplanmäßigen Pflichtgegenstände und der Teilnahme an verbindlichen Übungen ist ein Abschlusszeugnis auszustellen, wenn nicht gemäß § 39 Abs. 1 ein Zeugnis über eine abschließende Prüfung ausgestellt wird. In das Abschlusszeugnis können Vermerke über durch den Schulbesuch erworbene Berechtigungen (auch im Hinblick auf die EU-rechtliche Anerkennung von Diplomen und beruflichen Befähigungsnachweisen) aufgenommen werden.
-(Anm.: Abs. 4 aufgehoben durch Art. 3 Z 2a, BGBl. I Nr. 121/2024)
+(4) Für die Formulare von Zeugnissen sind die für öffentliche Schulen vorgesehenen Unterdruckpapiere zu verwenden.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40119696","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
@@ -366,7 +366,7 @@ zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 d
 (5) An allgemein bildenden höheren Schulen kann bis einschließlich des Schuljahres 2028/29 anstelle der abschließende Arbeit gemäß Abs. 3 Z 1 lit. b eine weitere Klausurarbeit gemäß Abs. 3 Z 1 oder eine weitere mündliche Teilprüfung gemäß Abs. 3 Z 2 abgelegt werden. In der Verordnung gemäß Abs. 4 ist ein Datum festzulegen, bis zu welchem die Prüfungskandidatin oder der -kandidat der Schulleitung schriftlich bekannt zu geben hat, ob sie oder er eine abschließende Arbeit verfassen oder eine weitere (zusätzliche) schriftliche Klausurarbeit oder mündliche Teilprüfung ablegen will. Die Anmeldezahlen sind an die Bildungsdirektionen zu melden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40264641","since":"2025-03-01","amended_by":"BGBl. I Nr. 121/2024"} -->
+<!-- {"label":"§ 34","id":"NOR40275526","since":"2026-02-19","amended_by":"BGBl. I Nr. 2/2026"} -->
 
 **Prüfungskommission**
 § 34. (1) Bei der Vorprüfung gehören den Prüfungskommissionen der einzelnen Prüfungsgebiete als Mitglieder an:
@@ -378,15 +378,15 @@ zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 d
   - a) die Schulleiterin oder der Schulleiter (Schulleitung) oder
   - b) die Schulleitung einer anderen Schule oder
   - c) eine Abteilungsvorständin oder ein Abteilungsvorstand,
-- 2. die Schulleitung, wenn sie nicht gemäß Z 1 zum Vorsitz bestellt wurde, der Fachvorstand oder wenn kein Fachvorstand bestellt ist, eine vom Schulleiter zu bestellende fachkundige Lehrperson oder der Studienkoordinator oder die Studienkoordinatorin,
+- 2. die Schulleitung oder ein von dieser zu bestellender Abteilungsvorstand, wenn weder die Schulleitung noch ein Abteilungsvorstand gemäß Z 1 lit. a oder c zum Vorsitz bestellt wurde, der Fachvorstand oder wenn kein Fachvorstand bestellt ist, eine vom Schulleiter zu bestellende fachkundige Lehrperson oder der Studienkoordinator oder die Studienkoordinatorin,
 - 3. jene Lehrperson, welche die abschließende Arbeit gemäß § 33 Abs. 3 Z 1 betreut hat oder den das jeweilige Prüfungsgebiet der Klausurprüfung oder der mündlichen Prüfung bildenden Unterrichtsgegenstand in der betreffenden Klasse unterrichtet hat (Prüfer), und
 - 4. bei Prüfungsgebieten der mündlichen Prüfung sowie bei mündlichen Kompensationsprüfungen der Klausurprüfung eine von der Schulleitung zu bestimmende fachkundige Lehrperson, beim Prüfungsgebiet „Religion“ eine Religionslehrperson (Beisitzender).
 Wenn für ein Prüfungsgebiet mehrere Lehrpersonen als Prüferin oder Prüfer gemäß Z 3 in Betracht kommen, hat die Schulleitung einen, wenn es die fachlichen Anforderungen erfordern jedoch höchstens zwei fachkundige Lehrpersonen als Prüferin oder Prüfer zu bestellen. Bei Bestellung von zwei Personen kommt diesen gemeinsam eine Stimme zu und erfolgt im Fall einer mündlichen Prüfung oder einer mündlichen Kompensationsprüfung keine Bestellung eines Beisitzers oder einer Beisitzerin gemäß Z 4. Wenn für ein Prüfungsgebiet keine fachkundige Lehrperson bzw. Religionslehrperson als Beisitzerin oder Beisitzer gemäß Z 4 zur Verfügung steht, hat die zuständige Schulbehörde eine fachkundige Lehrperson bzw. Religionslehrperson einer anderen Schule als Beisitzerin oder Beisitzer zu bestellen.
-(3) Für einen Beschluss der Prüfungskommission ist die Anwesenheit aller Kommissionsmitglieder und die unbedingte Mehrheit der abgegebenen Stimmen erforderlich. Stimmenthaltungen sind unzulässig. Bei Prüfungsgebieten der mündlichen Prüfung sowie bei mündlichen Kompensationsprüfungen der Klausurprüfung kommt den Prüfern/Prüferinnen und dem Beisitzer/der Beisitzerin jeweils gemeinsam eine Stimme zu. Im Falle der Verhinderung des Vorsitzenden und erforderlichenfalls bei mündlichen Kompensationsprüfungen erfolgt die Vorsitzführung durch eine von der Schulleitung zu bestellende Lehrperson. Wenn ein anderes Mitglied der jeweiligen Prüfungskommission verhindert ist oder wenn die Funktion des Prüfers mit der Funktion eines anderen Kommissionsmitgliedes zusammenfällt, hat die Schulleitung für das betreffende Mitglied eine Stellvertretung zu bestellen.
+(3) Für einen Beschluss der Prüfungskommission ist die Anwesenheit aller Kommissionsmitglieder und die unbedingte Mehrheit der abgegebenen Stimmen erforderlich. Stimmenthaltungen sind unzulässig. Bei Stimmengleichheit gibt die Stimme der vorsitzführenden Person den Ausschlag. Bei Prüfungsgebieten der mündlichen Prüfung sowie bei mündlichen Kompensationsprüfungen der Klausurprüfung kommt den Prüfern/Prüferinnen und dem Beisitzer/der Beisitzerin jeweils gemeinsam eine Stimme zu. Im Falle der Verhinderung des Vorsitzenden und erforderlichenfalls bei mündlichen Kompensationsprüfungen erfolgt die Vorsitzführung durch eine von der Schulleitung zu bestellende Lehrperson. Wenn ein anderes Mitglied der jeweiligen Prüfungskommission verhindert ist oder wenn die Funktion des Prüfers mit der Funktion eines anderen Kommissionsmitgliedes zusammenfällt, hat die Schulleitung für das betreffende Mitglied eine Stellvertretung zu bestellen.
 (4) An Höheren Lehranstalten für Pflege und Sozialbetreuung hat bei der fachlichen Prüfung in der Fachrichtung Pflege ein weiteres Mitglied der Prüfungskommission anzugehören. Dieses Mitglied muss über eine Ausbildung für Lehraufgaben gemäß § 65a des Gesundheits- und Krankenpflegegesetzes (GuKG), BGBl. I Nr. 108/1997, verfügen und ist von der Leitung der Sanitätsdirektion des Landes zu nominieren.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40196897","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 35","id":"NOR40275527","since":"2026-02-19","amended_by":"BGBl. I Nr. 2/2026"} -->
 
 **Prüfungstermine**
 § 35. (1) Vorprüfungen haben nach den Aufgaben und dem Lehrplan der betreffenden Schulform für das erstmalige Antreten am Ende des dritten Semesters vor der erstmaligen Zulassung zur Klausurprüfung oder innerhalb der beiden der erstmaligen Zulassung zur Klausurprüfung vorangehenden Semester stattzufinden. Die konkreten Prüfungstermine für die einzelnen Prüfungsgebiete (Teilprüfungen) sind nach Maßgabe näherer Regelungen durch Verordnung des zuständigen Regierungsmitglieds sowie unter Bedachtnahme auf die lehrplanmäßigen Erfordernisse durch die zuständige Schulbehörde festzulegen.
@@ -407,6 +407,7 @@ Prüfungstermin ist der Termin gemäß Abs. 2 Z 3 lit. a, b oder c jeweils nach 
 - 2. für die einzelnen standardisierten Klausurarbeiten der Klausurprüfung durch das zuständige Regierungsmitglied und für die übrigen Klausurarbeiten der Klausurprüfung durch den Schulleiter oder die Schulleiterin nach Herstellen des Einvernehmens mit dem oder der Vorsitzenden und
 - 3. für allfällige mündliche Kompensationsprüfungen von standardisierten Klausurarbeiten durch das zuständige Regierungsmitglied, für die mündliche Prüfung, allfällige mündliche Kompensationsprüfungen von nicht standardisierten Klausurarbeiten sowie die Präsentation und Diskussion der abschließenden Arbeit gemäß § 33 Abs. 3 Z 1 durch den Schulleiter oder die Schulleiterin nach Herstellen des Einvernehmens mit dem oder der Vorsitzenden.
 Die zuständige Schulbehörde und der Schulleiter oder die Schulleiterin haben bei der Festlegung von Prüfungsterminen gemäß Z 2 und 3 unter Bedachtnahme auf die durch das zuständige Regierungsmitglied festgelegten Prüfungstermine für die standardisierten Klausurarbeiten vorzusehen, dass zwischen der letzten Klausurarbeit und dem Beginn der mündlichen Prüfung ein angemessener, mindestens zwei Wochen umfassender Zeitraum liegt.
+(4a) Ist die gesamte oder teilweise Durchführung der Klausurprüfung, der mündlichen Prüfung, einer allfälligen Kompensationsprüfung oder der Präsentation und Diskussion der abschließenden Arbeit (Abs. 4 Z 2 und 3) aufgrund zwingender Gründe zum festgelegten Zeitpunkt organisatorisch nicht möglich oder schwerwiegend beeinträchtigt oder ist das Erreichen des Prüfungsortes für eine größere Anzahl der Prüfungskandidatinnen und -kandidaten nicht zumutbar, so hat die zuständige Schulbehörde, bei standardisierten Klausurprüfungen und deren mündlichen Kompensationsprüfungen im Einvernehmen mit dem zuständigen Bundesminister, durch Verordnung einen Ersatzprüfungstermin für die betroffene Schule festzulegen. Dieser hat ehestmöglich nach Wegfall des Verhinderungsgrundes vor Beginn des nächsten Prüfungstermins gemäß Abs. 2 Z 2 und 3 stattzufinden.
 (5) Im Falle der gerechtfertigten Verhinderung ist der Prüfungskandidat oder die Prüfungskandidatin berechtigt, die betreffende Prüfung oder die betreffenden Prüfungen nach Wegfall des Verhinderungsgrundes sowie nach Maßgabe der organisatorischen Möglichkeit im selben Prüfungstermin abzulegen.
 
 ## § 36
@@ -802,7 +803,7 @@ Protokolle und Aufzeichnungen sind unter Beachtung der Zugriffsbeschränkungen u
 (2) Die Bestimmungen des Religionsunterrichtsgesetzes bleiben unberührt.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40264646","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
+<!-- {"label":"§ 69","id":"NOR40275528","since":"2026-02-19","amended_by":"BGBl. I Nr. 2/2026"} -->
 
 **Inkrafttreten**
 § 69. (1) Dieses Bundesgesetz tritt mit 1. März 1997 in Kraft.
@@ -858,6 +859,9 @@ Anwendung. Mit Zustimmung des Schulgemeinschaftsausschusses können die Bestimmu
 - 4. § 72a Abs. 2 samt Überschrift tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft;
 - 5. § 24 Abs. 4 sowie § 72b samt Überschrift treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes außer Kraft;
 - 6. § 33 Abs. 5 tritt mit 1. Jänner 2030 außer Kraft.
+(xx) Die nachstehend genannten Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2026 treten wie folgt in Kraft:
+- 1. Das Inhaltsverzeichnis, § 24 Abs. 4 und § 35 Abs. 4a treten mit Ablauf des Tages der Kundmachung in Kraft;
+- 2. § 34 Abs. 2 und 3 tritt mit Ablauf des Tages der Kundmachung in Kraft und findet auf abschließende Prüfungen ab dem Haupttermin 2026 Anwendung.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40202561","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
