@@ -464,7 +464,7 @@ Der Dritte kann seinerseits diese Funktionen unter den gleichen Bedingungen weit
 (20) Der AIFM hat den Treuhänder gemäß Abs. 18 der FMA vor Bestellung bekanntzugeben. Hat die FMA gegen die Bestellung Bedenken, so kann sie verlangen, dass binnen einer angemessenen Frist ein anderer Treuhänder benannt wird. Unterlässt dies der AIFM oder hat die FMA auch gegen die Bestellung des neu vorgeschlagenen Treuhänders Bedenken, so hat der AIFM für den AIF eine Verwahrstelle gemäß Abs. 3 zu beauftragen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40153865","since":"2013-07-22"} -->
+<!-- {"label":"§ 20","id":"NOR40275651","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **4. Teil**
 **Transparenzanforderungen**
@@ -1045,13 +1045,13 @@ eingesetzt wird.
 § 53. Der AIFM und der AIF dürfen dieselben allgemeinen Bezeichnungen verwenden, die sie in dem Staat, in dem sie ihren Sitz haben, berechtigterweise führen. Der AIFM muss jedoch solchen Bezeichnungen geeignete klarstellende Zusätze beifügen, wenn die Gefahr der Irreführung besteht.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40243418","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
+<!-- {"label":"§ 54","id":"NOR40275652","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **9.Teil**
 **Zuständige Behörden**
 **1. Abschnitt**
 **Benennung, Befugnisse und Rechtsbehelfe**
-**Benennung der zuständigen Behörde**
+**Benennung der zuständigen Behörde und ESAP-Sammelstelle**
 § 54. (1) Die FMA ist zuständig für die Wahrnehmung der Aufgaben aufgrund dieses Bundesgesetzes und der Richtlinie 2011/61/EU. Die FMA hat durch geeignete Methoden zu überwachen, dass AIFM ihren Verpflichtungen gemäß diesem Bundesgesetz und gemäß der Richtlinie 2011/61/EU, gegebenenfalls auf der Grundlage der von ESMA entwickelten Leitlinien, nachkommen.
 (2) Die FMA ist die für Österreich zuständige Behörde gemäß
 - 1. Art. 3 lit. m der Verordnung (EU) Nr. 345/2013 über Europäische Risikokapitalfonds und
@@ -1062,6 +1062,16 @@ unbeschadet der ihr in anderen Bundesgesetzen zugewiesenen Aufgaben mit der Regi
 - 1. der Vorschriften der Verordnung (EU) 2019/2088 über nachhaltigkeitsbezogene Offenlegungspflichten im Finanzdienstleistungssektor und
 - 2. der Vorschriften der Art. 5, 6 und 7 der Verordnung (EU) 2020/852 über die Einrichtung eines Rahmens zur Erleichterung nachhaltiger Investitionen
 durch AIFM, Verwalter eines qualifizierten Risikokapitalfonds, Verwalter eines qualifizierten Fonds für soziales Unternehmertum und Verwalter eines europäischen langfristigen Investmentfonds laufend zu überwachen. Dazu stehen der FMA unbeschadet der Befugnisse, die ihr in diesen Verordnungen zugewiesen werden, insbesondere die Befugnisse gemäß § 56 Abs. 2 Z 1, 2, 3, 5, 8, 9 und 11 zu.
+(4) Die FMA ist die Sammelstelle im Sinne des Art. 2 Nr. 2 der Verordnung (EU) 2023/2859 gemäß Art. 18a Abs. 3 der Verordnung (EU) 2019/2088 für AIFM und hat diese Informationen im ESAP zugänglich zu machen.
+(5) Die FMA ist Sammelstelle im Sinne des Art. 2 Nr. 2 der Verordnung (EU) 2023/2859 gemäß Art. 3 Abs. 2 der Verordnung (EU) 2023/2859 für die Erhebung freiwillig übermittelter Informationen, die in
+- 1. der Richtlinie 2011/61/EU,
+- 2. der Verordnung (EU) Nr. 345/2013,
+- 3. der Verordnung (EU) Nr. 346/2013,
+- 4. der Verordnung (EU) 2015/760,
+- 5. der Verordnung (EU) 2017/1131 und
+- 6. der Verordnung (EU) 2019/2088, sofern die Informationen von AIFM übermittelt wurden,
+angeführt sind.
+(6) Die FMA kann für die Übermittlung der Daten gemäß Abs. 4 und 5 durch Verordnung ein bestimmtes Format, zusätzlich beizufügende Metadaten und die Übermittlungsmodalitäten festlegen, wenn dies unter Berücksichtigung der unionsrechtlichen Vorgaben zweckmäßig erscheint.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR40153900","since":"2013-07-22"} -->
@@ -1083,7 +1093,7 @@ Die Art der Maßnahmen gemäß Z 1 und Z 2 ist von der FMA den zuständigen Beh�
 (11) Besteht zwischen den betreffenden zuständigen Behörden keine Einigkeit in Bezug auf eine von einer zuständigen Behörde nach den Abs. 4 bis 10 getroffene Maßnahme, so kann die FMA die Angelegenheit ESMA zur Kenntnis bringen, die im Rahmen der ihr durch Art. 19 der Verordnung (EU) Nr. 1095/2010 übertragenen Befugnisse tätig werden kann.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40243419","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
+<!-- {"label":"§ 56","id":"NOR40275653","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Befugnisse und Kosten der FMA**
 § 56. (1) Die FMA hat unbeschadet der ihr in anderen Bundesgesetzen oder EU-Verordnungen zugewiesenen Aufgaben gegenüber AIF, gemäß § 4 Abs. 1 konzessionierte oder gemäß § 1 Abs. 5 Z 1 registrierte AIFM, EU-AIFM aus anderen Mitgliedstaaten im Rahmen des § 55, Nicht-EU-AIFM, Dritte im Rahmen des § 18 sowie Verwahrstellen gemäß § 19 die Einhaltung dieses Bundesgesetzes, sowie der auf Basis der Richtlinie 2011/61/EU erlassenen delegierten Rechtsakte zu überwachen und alle erforderlichen Maßnahmen zu treffen, um das ordnungsgemäße Funktionieren der Märkte in den Fällen zu gewährleisten, in denen die Tätigkeit eines oder mehrerer AIF am Markt für ein Finanzinstrument das ordnungsgemäße Funktionieren dieses Marktes gefährden könnte.
@@ -1123,6 +1133,7 @@ halten,
 - 1. Die Bemessungsgrundlagen der einzelnen Arten von Kostenvorschreibungen;
 - 2. die Termine für die Kostenbescheide und die Fristen für die Zahlungen der Kostenpflichtigen.
 Die AIFM haben der FMA alle erforderlichen Auskünfte über die Grundlagen der Kostenbemessung zu erteilen.
+(7) Die FMA ist als datenschutzrechtliche Verantwortliche gemäß Art. 4 Nr. 7 der Datenschutz-Grundverordnung im Zusammenhang mit den Aufgaben gemäß § 54 Abs. 4 und 5 zur Verarbeitung von personenbezogenen Daten im Sinne der Datenschutz-Grundverordnung ermächtigt.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR40153902","since":"2013-07-22"} -->
@@ -1147,7 +1158,7 @@ Die AIFM haben der FMA alle erforderlichen Auskünfte über die Grundlagen der K
 (4) Die FMA als zuständige Behörde des Referenzmitgliedstaats des betreffenden Nicht-EU-AIFM kann ESMA auffordern, einen Beschluss gemäß Art. 47 Abs. 5 ff der Richtlinie 2011/61/EU zu überprüfen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40243424","since":"2022-12-30","amended_by":"BGBl. I Nr. 36/2022"} -->
+<!-- {"label":"§ 60","id":"NOR40275654","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Verwaltungsstrafen und Veröffentlichungen**
 § 60. (1) Wer
@@ -1176,6 +1187,8 @@ begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldst
   - b) bei Finanzprodukten, mit denen ökologische Merkmale gemäß Art. 6 der Verordnung (EU) 2020/852 beworben werden oder
   - c) bei anderen Finanzprodukten gemäß Art. 7 der Verordnung (EU) 2020/852
 verstößt;
+- 11f. gegen die Verpflichtung zur Übermittlung der in Art. 3 Abs. 1 und 2, Art. 4 Abs. 1, 3 und 4, Art. 5 Abs. 1 und Art. 10 Abs. 1 der Verordnung (EU) 2019/2088 genannten Informationen gleichzeitig mit deren Veröffentlichung an die FMA gemäß Art. 18a der Verordnung (EU) 2019/2088;
+- 11g. gegen die Verpflichtung, sich eine Rechtsträgerkennung ausstellen zu lassen, gemäß Art. 18a Abs. 2 der Verordnung (EU) 2019/2088;
 - 12. gegen die Informationspflichten des § 25 verstößt;
 - 13. gegen die Offenlegungspflicht des § 26 verstößt;
 - 14. gegen die Bestimmungen der § 27 und § 28 Abs. 1 verstößt;
@@ -1298,12 +1311,12 @@ Die FMA als zuständige Behörde hat die ersuchenden zuständigen Behörden übe
 - 6. sonstige Informationen, die wichtig sind, um zu verstehen, wie die Verwaltung und der Vertrieb von AIF durch AIFM in der Union in der Praxis funktioniert.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40264189","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
+<!-- {"label":"§ 71","id":"NOR40275655","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Verweise und Verordnungen**
 § 71. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden, außer es ist ausdrücklich anderes angeordnet.
 (2) Wenn in diesem Bundesgesetz auf folgende Rechtsakte der Europäischen Union verwiesen wird, sind diese, sofern nichts Anderes angeordnet ist, jeweils in der folgenden Fassung anzuwenden:
-- 1. Richtlinie 2011/61/EU über die Verwalter alternativer Investmentfonds und zur Änderung der Richtlinien 2003/41/EG und 2009/65/EG und der Verordnungen (EG) Nr. 1060/2009 und (EU) Nr. 1095/2010, ABl. Nr. L 174 vom 01.07.2011 S. 1, in der Fassung der Richtlinie (EU) 2019/2034, ABl. Nr. L 314 vom 05.12.2019 S. 64;
+- 1. Richtlinie 2011/61/EU über die Verwalter alternativer Investmentfonds und zur Änderung der Richtlinien 2003/41/EG und 2009/65/EG und der Verordnungen (EG) Nr. 1060/2009 und (EU) Nr. 1095/2010, ABl. Nr. L 174 vom 01.07.2011 S. 1, in der Fassung der Richtlinie (EU) 2023/2864, ABl. Nr. L 2023/2864 vom 20.12.2023;
 - 2. Richtlinie (EU) 2016/2341 über die Tätigkeiten und die Beaufsichtigung von Einrichtungen der betrieblichen Altersversorgung, ABl. Nr. L 354 vom 23.12.2016 S. 37;
 - 3. Richtlinie 2009/65/EG zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW), ABl. Nr. L 302 vom 17.11.2009 S. 32, in der Fassung der Richtlinie (EU) 2021/2261, ABl. Nr. L 455 vom 20.12.2021 S. 15;
 - 4. Richtlinie 2013/34/EU über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG, ABl. Nr. L 182 vom 29.06.2013 S. 19, in der Fassung der Richtlinie (EU) 2021/2101, ABl. Nr. L 429 vom 01.12.2021 S. 1;
@@ -1322,22 +1335,25 @@ Die FMA als zuständige Behörde hat die ersuchenden zuständigen Behörden übe
 - 17. Richtlinie 2012/30/EU zur Koordinierung der Schutzbestimmungen, die in den Mitgliedstaaten den Gesellschaften im Sinne des Artikels 54 Absatz 2 des Vertrages über die Arbeitsweise der Europäischen Union im Interesse der Gesellschafter sowie Dritter für die Gründung der Aktiengesellschaft sowie für die Erhaltung und Änderung ihres Kapitals vorgeschrieben sind, um diese Bestimmungen gleichwertig zu gestalten, ABl. Nr. L 315 vom 14.11.2012 S. 74, aufgehoben durch die Richtlinie 2014/59/EU zur Festlegung eines Rahmens für die Sanierung und Abwicklung von Kreditinstituten und Wertpapierfirmen und zur Änderung der Richtlinie 82/891/EWG, der Richtlinien 2001/24/EG, 2002/47/EG, 2004/25/EG, 2005/56/EG, 2007/36/EG, 2011/35/EU, 2012/30/EU und 2013/36/EU sowie der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 190;
 - 18. Verordnung (EU) Nr. 1094/2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/79/EG, ABl. Nr. L 331 vom 15.12.2010 S. 48, in der Fassung der Verordnung (EU) 2019/2175, ABl. Nr. L 334 vom 27.12.2019 S. 1;
 - 19. Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 074 vom 04.03.2021 S. 35;
-- 20. Verordnung (EU) Nr. 345/2013 über Europäische Risikokapitalfonds, ABl. Nr. L 115 vom 25.04.2013, S. 1, in der Fassung der Verordnung (EU) 2019/1156, ABl. Nr. L 188 vom 12.07.2019 S. 55;
-- 21. Verordnung (EU) Nr. 346/2013 über Europäische Fonds für soziales Unternehmertum, ABl. Nr. L 115 vom 25.04.2013, S. 18, in der Fassung der Verordnung (EU) 2019/1156, ABl. Nr. L 188 vom 12.07.2019 S. 55;
-- 22. Verordnung (EU) 2015/760 über europäische langfristige Investmentfonds, ABl. Nr. L 123 vom 19.05.2015, S. 98, in der Fassung der Verordnung (EU) 2023/606, ABl. Nr. L 80 vom 20.03.2023 S. 1;
-- 23. Verordnung (EU) 2017/1131 über Geldmarktfonds, ABl. Nr. L 169 vom 30.06.2017 S. 8 in der Fassung der Delegierten Verordnung (EU) 2018/990, ABl. Nr. L 177 vom 13.07.2018 S. 1;
+- 20. Verordnung (EU) Nr. 345/2013 über Europäische Risikokapitalfonds, ABl. Nr. L 115 vom 25.04.2013 S. 1, in der Fassung der Verordnung (EU) 2023/2869, ABl. Nr. L 2023/2869 vom 20.12.2023;
+- 21. Verordnung (EU) Nr. 346/2013 über Europäische Fonds für soziales Unternehmertum, ABl. Nr. L 115 vom 25.04.2013 S. 18, in der Fassung der Verordnung (EU) 2023/2869, ABl. Nr. L 2023/2869 vom 20.12.2023;
+- 22. Verordnung (EU) 2015/760 über europäische langfristige Investmentfonds, ABl. Nr. L 123 vom 19.05.2015 S. 98, in der Fassung der Verordnung (EU) 2023/2869, ABl. Nr. L 2023/2869 vom 20.12.2023;
+- 23. Verordnung (EU) 2017/1131 über Geldmarktfonds, ABl. Nr. L 169 vom 30.06.2017 S. 8, in der Fassung der Verordnung (EU) 2023/2869, ABl. Nr. L 2023/2869 vom 20.12.2023;
 - 24. Verordnung (EU) 2017/2402 zur Festlegung eines allgemeinen Rahmens für Verbriefungen und zur Schaffung eines spezifischen Rahmens für einfache, transparente und standardisierte Verbriefung und zur Änderung der Richtlinien 2009/65/EG, 2009/138/EG, 2011/61/EU und der Verordnungen (EG) Nr. 1060/2009 und (EU) Nr. 648/2012, ABl. Nr. L 347 vom 28.12.2017 S. 35, in der Fassung der Verordnung (EU) 2021/557, ABl. Nr. L 116 vom 06.04.2021 S. 1;
 - 25. Verordnung (EU) 2019/1156 zur Erleichterung des grenzüberschreitenden Vertriebs von Organismen für gemeinsame Anlagen und zur Änderung der Verordnungen (EU) Nr. 345/2013, (EU) Nr. 346/2013 und (EU) Nr. 1286/2014, ABl. Nr. L 188 vom 12.07.2019 S. 55;
-- 26. Verordnung (EU) 2019/2088 über nachhaltigkeitsbezogene Offenlegungspflichten im Finanzdienstleistungssektor, ABl. Nr. L 17 vom 09.12.2019 S. 1, in der Fassung der Verordnung (EU) 2020/852, ABl. Nr. L 198 vom 22.06.2020 S. 13;
+- 26. Verordnung (EU) 2019/2088 über nachhaltigkeitsbezogene Offenlegungspflichten im Finanzdienstleistungssektor, ABl. Nr. L 17 vom 09.12.2019 S. 1, in der Fassung der Verordnung (EU) 2023/2869, ABl. Nr. L 2023/2869 vom 20.12.2023;
 - 27. Verordnung (EU) 2020/852 über die Einrichtung eines Rahmens zur Erleichterung nachhaltiger Investitionen und zur Änderung der Verordnung (EU) 2019/2088, ABl. Nr. L 198 vom 22.06.2020 S. 13;
 - 28. Verordnung (EU) 2017/1129 über den Prospekt, der beim öffentlichen Angebot von Wertpapieren oder bei deren Zulassung zum Handel an einem geregelten Markt zu veröffentlichen ist und zur Aufhebung der Richtlinie 2003/71/EG, ABl. 168 vom 30.06.2017 S. 12, in der Fassung der Verordnung (EU) 2021/337, ABl. Nr. L 68 vom 26.02.2021 S. 1;
 - 29. Richtlinie 2014/59/EU zur Festlegung eines Rahmens für die Sanierung und Abwicklung von Kreditinstituten und Wertpapierfirmen und zur Änderung der Richtlinie 82/891/EWG, der Richtlinien 2001/24/EG, 2002/47/EG, 2004/25/EG, 2005/56/EG, 2007/36/EG, 2011/35/EU, 2012/30/EU und 2013/36/EU sowie der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 190, in der Fassung der Verordnung (EU) 2021/23, ABl. Nr. 22 vom 22.02.2021 S. 1;
 - 30. Verordnung (EU) 2019/2033 über Aufsichtsanforderungen an Wertpapierfirmen und zur Änderung der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 575/2013, (EU) Nr. 600/2014 und (EU) Nr. 806/2014, ABl. Nr. L 314 vom 05.12.2019 S. 1, in der Fassung der Berichtigung ABl. Nr. L 261 vom 22.07.2021 S. 60;
-- 31. Verordnung (EU) 2022/2554 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011, ABl. Nr. L 333 vom 27.12.2022 S. 1.
+- 31. Verordnung (EU) 2022/2554 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011, ABl. Nr. L 333 vom 27.12.2022 S. 1;
+- 32. Verordnung (EU) 2023/2859 zur Einrichtung eines zentralen europäischen Zugangsportals für den zentralisierten Zugriff auf öffentlich verfügbare, für Finanzdienstleistungen, Kapitalmärkte und Nachhaltigkeit relevante Informationen, ABl. Nr. L 2023/2859 vom 20.12.2023, in der Fassung der Richtlinie (EU) 2024/1760, ABl. Nr. L 2024/1760 vom 05.07.2024;
+- 33. Richtlinie (EU) 2023/2864 zur Änderung bestimmter Richtlinien in Bezug auf die Einrichtung und die Funktionsweise des zentralen europäischen Zugangsportals, ABl. Nr. L 2023/2864 vom 20.12.2023, in der Fassung der Berichtigung ABl. Nr. L 2024/90411 vom 15.07.2024;
+- 34. Verordnung (EU) 2023/2869 zur Änderung bestimmter Verordnungen in Bezug auf die Einrichtung und die Funktionsweise des zentralen europäischen Zugangsportals, ABl. Nr. L 2023/2869 vom 20.12.2023.
 (3) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 
 ## § 71a
-<!-- {"label":"§ 71a","id":"NOR40263562","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
+<!-- {"label":"§ 71a","id":"NOR40276266","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Umsetzungshinweis**
 § 71a. (1) Mit dem Bundesgesetz BGBl. I Nr. 135/2013 werden
@@ -1372,7 +1388,7 @@ geschaffen.
 § 73. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Finanzen betraut.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40264186","since":"2024-07-20","amended_by":"BGBl. I Nr. 112/2024"} -->
+<!-- {"label":"§ 74","id":"NOR40275656","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Inkrafttreten**
 § 74. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 35 bis 37, §§ 39 bis 46, § 56 Abs. 5 und 6 und § 60 mit 22. Juli 2013 in Kraft. § 60 tritt mit dem der Kundmachung folgenden Tag in Kraft. §§ 35 bis 37 und §§ 39 bis 46 gelten gemäß dem von der Europäischen Kommission nach Artikel 67 Abs. 6 der Richtlinie 2011/61/EU erlassenen delegierten Rechtsakte und erst ab dem darin bestimmten Zeitpunkt.
@@ -1397,6 +1413,7 @@ geschaffen.
 (20) § 58 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2023 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (21) § 48a Abs. 1, § 71 Abs. 2 Z 22 sowie § 71a Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2024 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 (22) § 16 Abs. 2, § 71 Abs. 2 Z 31 sowie § 71a Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2024 treten mit 17. Jänner 2025 in Kraft.
+(23) Das Inhaltsverzeichnis hinsichtlich § 54, die Überschrift zu § 54, § 54 Abs. 4 bis 6, § 56 Abs. 7, § 60 Abs. 2 Z 11f und 11g, § 71 Abs. 2 Z 1, 20 bis 23, 26 und 32 bis 34 und § 71a Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 54 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 ist ab dem 10. Jänner 2028 anzuwenden. Die FMA hat der ESMA bis zum 9. Jänner 2028 mitzuteilen, dass sie Sammelstelle gemäß Art. 18a Abs. 3 der Verordnung (EU) 2019/2088 ist. § 54 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 ist ab dem 10. Jänner 2030 anzuwenden. Die FMA hat der ESMA bis zum 9. Jänner 2030 mitzuteilen, dass sie Sammelstelle gemäß Art. 3 Abs. 2 der Verordnung (EU) 2023/2859 für die Erhebung freiwillig übermittelter Informationen ist, die in der Richtlinie 2011/61/EU, der Verordnung (EU) Nr. 345/2013, der Verordnung (EU) Nr. 346/2013, der Verordnung (EU) 2015/760, der Verordnung (EU) 2017/1131 und der Verordnung (EU) 2019/2088 angeführt sind.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195157","since":"2017-07-27"} -->
