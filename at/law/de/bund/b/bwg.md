@@ -160,7 +160,7 @@ das oder die von der FMA oder einer Behörde oder Stelle gemäß § 77 Abs. 5 Z 
 (Anm.: Z 76 aufgehoben durch BGBl. I Nr. 184/2013)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40263577","since":"2024-07-20","amended_by":"BGBl. I Nr. 112/2024"} -->
+<!-- {"label":"§ 3","id":"NOR40275918","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Ausnahmen**
 § 3. (1) Die Bestimmungen dieses Bundesgesetzes und der Verordnung (EU) Nr. 575/2013 finden keine Anwendung auf
@@ -205,7 +205,7 @@ und für die nicht auf deren Antrag mit Bescheid der FMA festgestellt wurde, das
 (4) Auf Kreditinstitute, die zum Betrieb des Investmentgeschäftes berechtigt sind, sind die §§ 4 und 5 sowie die übrigen Bestimmungen dieses Bundesgesetzes nur soweit anzuwenden, wie das InvFG 2011 dies anordnet; Abs. 8 ist anzuwenden.
 (4a) Für Kreditinstitute, die zum Betrieb des Immobilienfondsgeschäfts gemäß § 1 Abs. 1 Z 13a berechtigt sind, gilt, dass
 - 1. die §§ 22 bis 24d, 25, 27a, 28a Abs. 5a und 5b, 39 Abs. 2d, 3, 4, 6 und Abs. 5 letzter Satz, 39a, 42 Abs. 1 letzter Satz, 43 Abs. 1a, 57 Abs. 5, 69 Abs. 3 bis 3d und 6, 70 Abs. 1e, 4a und 4b, 70b bis 70d, 73 Abs. 1b und 6, 74 Abs. 1 in Verbindung mit Abs. 6 Z 3 lit. a sowie § 75 dieses Bundesgesetzes und die Teile 3 bis 8 der Verordnung (EU) Nr. 575/2013 nicht anwendbar sind;
-- 2. die Eigenmittel unabhängig von der Eigenmittelanforderung zu keiner Zeit unter den gemäß § 10 Abs. 5 Z 1 WAG 2018 zu ermittelnden Betrag absinken dürfen.
+- 2. die Eigenmittel unabhängig von der Eigenmittelanforderung zu keiner Zeit unter den gemäß Art. 13 Abs. 1 der Verordnung (EU) 2019/2033 zu ermittelnden Betrag absinken dürfen.
 (5) Soweit die ausschließliche Geschäftstätigkeit einer Verbriefungsspezialgesellschaft in der Ausgabe von Schuldverschreibungen, in der Aufnahme von Krediten, im Abschluss von Sicherungsgeschäften sowie im Abschluss auf diese Geschäftstätigkeit bezogener Hilfsgeschäfte besteht, um Forderungen gemäß Art. 5 Nummer 1 der Verordnung (EU) Nr. 575/2013 eines Originators zu erwerben oder mit solchen Forderungen verbundene Risiken zu übernehmen, stellt diese Geschäftstätigkeit kein Bankgeschäft dar; jedoch hat die Verbriefungsspezialgesellschaft hinsichtlich Forderungen gemäß Art. 5 Nummer 1 der Verordnung (EU) Nr. 575/2013, deren Originator ein Kreditinstitut ist, § 38 in gleicher Weise einzuhalten wie das als Originator fungierende Kreditinstitut und das Kreditinstitut, dem die Verwaltung der Forderungen übertragen ist.
 (6) Auf Kreditinstitute, die aufgrund ihrer Satzung ausschließlich Schuldverschreibungen treuhändig für Rechnung anderer Kreditinstitute ausgeben, wobei das emittierende Kreditinstitut nur das Gestionsrisiko trägt, sind § 1a Abs. 2 und die §§ 22 bis 24d nicht anzuwenden.
 (7) Für Kreditinstitute, die zum Betrieb des Betrieblichen Vorsorgekassengeschäfts berechtigt sind, gilt, dass
@@ -731,10 +731,10 @@ Die FMA hat bei der Erlassung einer Verordnung gemäß erstem Satz Art. 101 Abs.
 (5) Sind bei einem Institut, das einen internen Ansatz für das Marktrisiko verwendet, die gemäß Art. 366 der Verordnung (EU) Nr. 575/2013 festgestellten Überschreitungen so zahlreich, dass der interne Ansatz nicht oder nicht mehr präzise genug ist, hat die FMA wirksame und angemessene Maßnahmen zu ergreifen, damit das Institut eine rasche Verbesserung des internen Ansatzes vornimmt oder die Bewilligung zu widerrufen.
 
 ## § 21b
-<!-- {"label":"§ 21b","id":"NOR40268763","since":"2025-03-18","amended_by":"BGBl. I Nr. 6/2025"} -->
+<!-- {"label":"§ 21b","id":"NOR40275919","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Sonstige Verordnungsermächtigungen der FMA**
-§ 21b. (1) Die FMA ist ermächtigt, die ihr durch Art. 6 Abs. 4, Art. 18 Abs. 3 und 5 bis 8, Art. 26, Art. 27 Abs. 1 Buchstabe a, Art. 77, Art. 78, Art. 89 Abs. 3, Art. 124 Abs. 1a und 2, Art. 125 Abs. 3, Art. 129 Abs. 1 Buchstabe c und Abs. 3, Art. 147 Abs. 5, Art. 164 Abs. 6, Art. 178 Abs. 1 Buchstabe b und Abs. 2 Buchstabe d, Art. 298 Abs. 4, Art. 311 Abs. 3, Art. 327 Abs. 2, Art. 329 Abs. 1, Art. 336 Abs. 4 Buchstabe a, Art. 380, Art. 395 Abs. 1, Art. 473, Art. 481 Abs. 2, Art. 495 Abs. 1, Art. 495e und Art. 500a Abs. 2 der Verordnung (EU) Nr. 575/2013 eingeräumten Befugnisse oder Befugnisse, die ihr in den gemäß Art. 394, Art. 415 und Teil 7a der Verordnung (EU) Nr. 575/2013 erlassenen technischen Durchführungsstandards eingeräumt werden, durch Verordnung auszuüben.
+§ 21b. (1) Die FMA ist ermächtigt, die ihr durch Art. 6 Abs. 4, Art. 18 Abs. 3 und 5 bis 8, Art. 26, Art. 27 Abs. 1 Buchstabe a, Art. 77, Art. 78, Art. 89 Abs. 3, Art. 124 Abs. 8 und 9, Art. 125 Abs. 2, Art. 126 Abs. 2, Art. 129 Abs. 1 Buchstabe c und Abs. 3, Art. 147 Abs. 5, Art. 164 Abs. 5 und 6, Art. 178 Abs. 1 Buchstabe b und Abs. 2 Buchstabe d, Art. 298 Abs. 4, Art. 311 Abs. 3, Art. 327 Abs. 2, Art. 329 Abs. 1, Art. 336 Abs. 4 Buchstabe a, Art. 380, Art. 395 Abs. 1, Art. 473, Art. 481 Abs. 2, Art. 495 Abs. 1, Art. 495e und Art. 500a Abs. 2 der Verordnung (EU) Nr. 575/2013 eingeräumten Befugnisse oder Befugnisse, die ihr in den gemäß Art. 394, Art. 415 und Teil 7a der Verordnung (EU) Nr. 575/2013 erlassenen technischen Durchführungsstandards eingeräumt werden, durch Verordnung auszuüben.
 (2) Die FMA hat durch Verordnung die Prozentsätze und Faktoren nach Art. 465 Abs. 2, Art. 467 Abs. 3, Art. 468 Abs. 2 UA 1, Art. 468 Abs. 3, Art. 478 Abs. 3, Art. 479 Abs. 4, Art. 480 Abs. 3, Art. 481 Abs. 5 und Art. 486 Abs. 6 der Verordnung (EU) Nr. 575/2013 festzulegen und dabei auf das volkswirtschaftliche Interesse an einem funktionsfähigen Bankwesen und auf die Finanzmarktstabilität Bedacht zu nehmen. Vor Erlassung einer solchen Verordnung hat die FMA die Zustimmung des Bundesministers für Finanzen einzuholen.
 (3) Die FMA hat bei der Erlassung einer Verordnung technische Regulierungs- und Durchführungsstandards gemäß Art. 10 und 15 der Verordnung (EU) Nr. 1093/2010 zu berücksichtigen, die im inhaltlichen Zusammenhang mit den in Abs. 1 und 2 angeführten Bestimmungen der Verordnung (EU) Nr. 575/2013 stehen.
 
@@ -950,6 +950,12 @@ Die FMA hat bei Erlass der Verordnung nähere Berechnungsvorschriften festzulege
 - 1. Das Erbringen der notwendigen Nachweise und Voraussetzungen systemischer Risiken aus Fremdkapitalfinanzierungen von Immobilien für die Gefährdung der Finanzmarktstabilität;
 - 2. die Information über das Vorliegen systemischer Risiken aus Fremdkapitalfinanzierungen von Immobilien an den ESRB.
 (6) Die FMA hat die gemäß Abs. 2 und 3 festgesetzten Maßnahmen vor Ablauf der vorgesehenen Frist zu überprüfen. Liegen die Voraussetzungen für die Anwendung der gemäß Abs. 2 und 3 festgesetzten Maßnahmen weiterhin vor, kann die FMA die Verordnung erforderlichenfalls überarbeiten und jeweils um bis zu zwei Jahre verlängern. Die FMA hat vor Verlängerung der Dauer der gesetzten Maßnahmen eine Empfehlung des Finanzmarktstabilitätsgremiums, eine gutachtliche Äußerung der Oesterreichischen Nationalbank über das Vorliegen von systemischen Risiken aus Fremdkapitalfinanzierungen von Immobilien und die Zustimmung des Bundesministers für Finanzen einzuholen. Weicht die FMA von dieser Empfehlung ab, hat sie dies dem Finanzmarktstabilitätsgremium unter Beilage der maßgeblichen Unterlagen schriftlich zu begründen.
+
+## § 23i
+<!-- {"label":"§ 23i","id":"NOR40275924","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
+
+**Analyse der Auswirkungen makroprudenzieller Maßnahmen auf die Realwirtschaft**
+§ 23i. Die FMA hat im Rahmen ihrer Begründungen zu den Verordnungen gemäß den §§ 23a, 23c, 23d, 23e, 23g und 23h auch die zu erwartenden Auswirkungen auf die Realwirtschaft sowohl für den Fall der Nichtdurchführung der beabsichtigten Maßnahmen als auch für den Fall der Durchführung der beabsichtigten Maßnahmen zu erörtern und dies zu veröffentlichen. Die Oesterreichische Nationalbank hat der FMA zu diesem Zwecke in ihren gutachtlichen Äußerungen gemäß den §§ 23a, 23c, 23d, 23e, 23g und 23h entsprechende Informationen zur Verfügung zu stellen.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40234574","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
@@ -1626,7 +1632,7 @@ Die FMA kann auf Antrag eines Kreditinstitutes, das einem Zentralinstitut angesc
 (7) Bei Kreditinstitutsgruppen hat die interne Revision des übergeordneten Kreditinstitutes die Aufgaben der internen Konzernrevision wahrzunehmen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40181465","since":"2016-06-17","amended_by":"BGBl. I Nr. 43/2016"} -->
+<!-- {"label":"§ 43","id":"NOR40275873","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **XII. Rechnungslegung**
 **Allgemeine Bestimmungen**
@@ -1814,7 +1820,7 @@ Die FMA kann auf Antrag eines Kreditinstitutes, das einem Zentralinstitut angesc
 (4) Das Kreditinstitut hat dem Bankprüfer auf dessen Anfrage über Aufsichtsmaßnahmen, einschließlich den Stand laufender Verwaltungsverfahren zu informieren und in diesem Zusammenhang relevante Unterlagen zur Verfügung zu stellen.
 
 ## § 60a
-<!-- {"label":"§ 60a","id":"NOR40181473","since":"2016-06-17","amended_by":"BGBl. I Nr. 43/2016"} -->
+<!-- {"label":"§ 60a","id":"NOR40275874","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Ausnahmen für Revisionsverbände von Kreditgenossenschaften und den Sparkassenprüfungsverband**
 § 60a. (1) Für die Prüfungsverbände der Kreditgenossenschaften und für den Sparkassenprüfungsverband gelten Art. 4, Art. 6, Art. 8 Abs. 5 lit. a, Art. 16 und Art. 17 Abs. 1 bis 6 der Verordnung (EU) Nr. 537/2014 über spezifische Anforderungen an die Abschlussprüfung bei Unternehmen von öffentlichem Interesse und zur Aufhebung des Beschlusses 2005/909/EG, ABl. Nr. L 158 vom 27.05.2014 S. 77, in der Fassung der Berichtigung ABl. Nr. L 170 vom 11.06.2014 S. 66, nicht.
@@ -1823,14 +1829,14 @@ Die FMA kann auf Antrag eines Kreditinstitutes, das einem Zentralinstitut angesc
 (4) Soferne juristische Personen zu auftragsverantwortlichen Revisoren bestellt werden, gelten für diese juristische Personen die Ausnahmen gemäß dieser Bestimmung nicht.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40189828","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 61","id":"NOR40275875","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 § 61. (1) Bankprüfer sind die zum Abschlussprüfer bestellten beeideten Wirtschaftsprüfer oder Wirtschaftsprüfungsgesellschaften und die Prüfungsorgane (Revisoren, Prüfungsstelle des Sparkassen-Prüfungsverbandes) gesetzlich zuständiger Prüfungseinrichtungen. Die genossenschaftlichen Prüfungsverbände und die Prüfungsstelle des Sparkassen-Prüfungsverbandes haben in Verbindung mit der Sicherungseinrichtung gemäß § 1 Abs. 1 ESAEG Aufgaben im Rahmen eines Früherkennungssystems bei den ihnen angeschlossenen Kreditinstituten wahrzunehmen. Für Kreditinstitute, die dem Fachverband der Banken und Bankiers oder dem Fachverband der Landes-Hypothekenbanken angehören, sind die Aufgaben des Früherkennungssystems von der Sicherungseinrichtung gemäß § 1 Abs. 1 ESAEG wahrzunehmen; die Bankprüfer dieser Kreditinstitute haben mit der betroffenen Sicherungseinrichtung für Zwecke des Früherkennungssystems zusammenzuarbeiten. Die Oesterreichische Nationalbank wird ermächtigt, Datenmeldungen der Kreditinstitute, die die vorgenannten Sicherungseinrichtungen für Zwecke des Früherkennungssystems benötigen, an die betroffenen Sicherungseinrichtungen weiterzuleiten.
 (2) Zu Bankprüfern dürfen Personen, bei denen Ausschließungsgründe gemäß § 62 dieses Bundesgesetzes vorliegen oder eine Befangenheit oder Ausgeschlossenheit gemäß §§ 271, 271a oder 271b UGB besteht, nicht bestellt werden; bei Wirtschaftsprüfern und Wirtschaftsprüfungsgesellschaften dürfen auch Ausschlussgründe nach anderen bundesgesetzlichen Bestimmungen nicht vorliegen; bei Kreditgenossenschaften und Aktiengesellschaften gemäß § 92 Abs. 7 ist § 268 Abs. 4 UGB nicht anzuwenden. Auf die Prüfungsstelle des Sparkassen-Prüfungsverbandes ist § 271a UGB mit der Maßgabe anzuwenden, dass die dort genannten Ausschließungsgründe für die „beauftragten Prüfer“ (§ 3 der Anlage zu § 24 SpG) gelten.
 (3) Die FMA hat die Anwendung der Bestimmungen von Art. 16 und Art. 17 der Verordnung (EU) Nr. 537/2014 sicherzustellen. Die FMA ist weiters bei Kreditinstituten die zuständige Behörde gemäß Art. 12 Abs. 1 der Verordnung (EU) Nr. 537/2014.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40234586","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
+<!-- {"label":"§ 62","id":"NOR40275876","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 § 62. Als Ausschließungsgründe sind Umstände anzusehen, die die ordnungsgemäße Prüfung nicht wahrscheinlich erscheinen lassen. Ausschließungsgründe liegen insbesondere vor, wenn:
 - 1. Der Bankprüfer wegen mangelnder Vorbildung fachlich nicht geeignet ist und die für die Bankprüfung erforderlichen Eigenschaften oder Erfahrungen nicht besitzt. Die theoretische und praktische Befähigung zur Bankprüfung ist durch eine staatliche oder staatlich anerkannte berufliche Eignungsprüfung auf dem Niveau eines Hochschulabschlusses gemäß Art. 4 der Richtlinie 84/253/EWG nachzuweisen. Die Fachprüfung gemäß § 13 Genossenschaftsrevisionsgesetz 1997 GenRevG 1997, BGBl. I Nr. 127/1997, gilt als solche Eignungsprüfung. Die praktische Erfahrung ist mit einer zumindest dreijährigen Tätigkeit bei einem anerkannten Revisionsverband oder beim Sparkassen-Prüfungsverband oder bei einem Wirtschaftsprüfer oder einer Wirtschaftsprüfungsgesellschaft als gegeben anzusehen, wenn sich die Tätigkeit insbesondere auf die Prüfung von Jahresabschlüssen oder von Konzernabschlüssen und auf die Prüfung der Gebarung von Genossenschaften, Sparkassen oder Kapitalgesellschaften erstreckt;
@@ -1855,7 +1861,7 @@ Die FMA kann auf Antrag eines Kreditinstitutes, das einem Zentralinstitut angesc
 - 17. der Bankprüfer in den letzten fünf Jahren seine Berichtspflichten gemäß § 63 Abs. 3 dieses Bundesgesetzes oder gemäß § 273 Abs. 2 UGB verletzt hat; dies gilt in Fällen, in denen die Prüfung von einer Wirtschaftsprüfungsgesellschaft als Bankprüfer durchgeführt wird, für die nach § 77 Abs. 9 WTBG 2017 für den Prüfungsauftrag namhaft gemachten natürlichen Personen.
 
 ## § 62a
-<!-- {"label":"§ 62a","id":"NOR40156160","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 62a","id":"NOR40275877","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 § 62a. Die Ersatzpflicht von Bankprüfern beschränkt sich bei Kreditinstituten mit einer Bilanzsumme
 - 1. bis zu 200 Millionen Euro auf 2 Millionen Euro,
@@ -1868,7 +1874,7 @@ Die FMA kann auf Antrag eines Kreditinstitutes, das einem Zentralinstitut angesc
 je geprüftem Kreditinstitut. Bei Vorsatz ist die Ersatzpflicht unbegrenzt. Im Übrigen ist für die Ersatzpflicht von Bankprüfern § 275 Abs. 2 UGB anzuwenden.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40234587","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
+<!-- {"label":"§ 63","id":"NOR40275878","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 § 63. (1) Die Bestellung von Bankprüfern mit Ausnahme von solchen, die Prüfungsorgane gesetzlich zuständiger Prüfungseinrichtungen sind, hat vor Beginn des zu prüfenden Geschäftsjahres zu erfolgen und ist der FMA unverzüglich schriftlich anzuzeigen; wenn eine Wirtschaftsprüfungsgesellschaft zum Bankprüfer bestellt ist, so sind in der Anzeige auch die nach § 77 Abs. 9 WTBG 2017 für den Prüfungsauftrag namhaft gemachten natürlichen Personen anzugeben. Jede Änderung dieser Personen ist der FMA unverzüglich anzuzeigen. Die FMA kann gegen die Bestellung eines Bankprüfers oder gegen eine bestimmte nach § 77 Abs. 9 WTBG 2017 namhaft gemachte natürliche Person Widerspruch im Sinne des § 270 Abs. 3 UGB erheben, wenn der begründete Verdacht des Vorliegens eines Ausschließungsgrundes gemäß § 61 Abs. 2 oder einer sonstigen Befangenheit besteht; soweit die Bestellung anzeigepflichtig war, hat der Widerspruch innerhalb eines Monats zu erfolgen. Über den Widerspruch hat das Gericht unter Berücksichtigung der Ausschließungsgründe zu entscheiden; bis zur rechtskräftigen gerichtlichen Entscheidung darf der Bankprüfer oder die nach § 77 Abs. 9 WTBG 2017 namhaft gemachte natürliche Person weder Prüfungshandlungen vornehmen noch dürfen diesen dem Bankgeheimnis unterliegende Auskünfte durch das Kreditinstitut erteilt werden.
 (Anm.: Abs. 1a und 1b aufgehoben durch BGBl. I Nr. 33/2005)
@@ -1924,7 +1930,7 @@ zumindest mit einer negativen Zusicherung zu verbinden. Zu Abs. 4 Z 13 und 14 ha
 (8) Anzeigen des Bankprüfers gemäß Art. 7 Unterabsatz 2 der Verordnung (EU) Nr. 537/2014 sind an die FMA zu richten und den Geschäftsleitern sowie dem Aufsichtsrat oder dem sonst nach Gesetz oder Satzung zuständigen Aufsichtsorgan des geprüften Unternehmens unverzüglich zur Kenntnis zu bringen und haben die dem Bankprüfer bekannten Tatsachen für die in Art. 7 Unterabsatz 1 genannten Unregelmäßigkeiten darzustellen.
 
 ## § 63a
-<!-- {"label":"§ 63a","id":"NOR40203201","since":"2018-09-01","amended_by":"BGBl. I Nr. 36/2018"} -->
+<!-- {"label":"§ 63a","id":"NOR40275879","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 § 63a. (1) Der Aufsichtsrat oder das sonst nach Gesetz oder Satzung zuständige Aufsichtsorgan eines Kreditinstituts kann Wirtschaftsprüfer oder Wirtschaftsprüfungsgesellschaften mit der Durchführung von Prüfungen der Gesetzmäßigkeit und Ordnungsmäßigkeit des gesamten Unternehmens beauftragen oder zu diesem Zweck gesetzlich zuständige Prüfungseinrichtungen um die Bestellung eines Prüfers ersuchen. Sie sind mit einem entsprechenden Prüfungsauftrag zu versehen. Auf die im Auftrag des Aufsichtsorgans tätigen Prüfer ist § 61 Abs. 2 anzuwenden. Der im Auftrag des Aufsichtsorgans tätige Prüfer hat hierüber gemäß Abs. 3 an den Vorsitzenden des Aufsichtsorgans zu berichten. Der Prüfer hat den Vorsitzenden des Aufsichtsorgans unverzüglich zu verständigen, wenn hierbei gravierende Mängel in Bezug auf die Ordnungsmäßigkeit oder Gesetzmäßigkeit des Unternehmens festgestellt werden. Im Übrigen unterliegen die vom Aufsichtsorgan bestellten Prüfer der Verpflichtung zur Wahrung des Bankgeheimnisses gemäß § 38.
 (2) Die Kreditinstitute sind verpflichtet, den vom Aufsichtsorgan bestellten Prüfern Prüfungshandlungen gemäß § 71 Abs. 2 und Abs. 3 Z 1 bis 3 zu ermöglichen.
@@ -2076,7 +2082,7 @@ Unbeschadet Z 1 und 2 ist die FMA nicht verpflichtet, aufsichtliche Maßnahmen z
 (6) Entsteht der FMA im Zuge ihrer Aufsichtstätigkeit, insbesondere der Evaluierung der Unternehmensleitung, des Geschäftsmodells oder der Tätigkeiten eines Kreditinstituts der begründete Verdacht, dass im Zusammenhang mit diesem Kreditinstitut Geldwäsche oder Terrorismusfinanzierung stattfinden, stattgefunden haben oder diese Straftaten versucht wurden oder dass ein erhöhtes Risiko hiefür besteht, so hat die FMA diesen Verdacht unverzüglich der EBA mitzuteilen. Im Falle eines potenziell erhöhten Risikos für Geldwäsche oder Terrorismusfinanzierung hat die FMA Kontakt mit der EBA aufzunehmen, um ihre Bewertung unverzüglich zu übermitteln. Die FMA hat gegebenenfalls angemessene Maßnahmen zu ergreifen, um den unrechtmäßigen Zustand abzustellen.
 
 ## § 69a
-<!-- {"label":"§ 69a","id":"NOR40249824","since":"2023-02-01","amended_by":"BGBl. I Nr. 237/2022"} -->
+<!-- {"label":"§ 69a","id":"NOR40275921","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Zuordnung der Kosten**
 § 69a. (1) Für die Kosten der Bankenaufsicht, die nicht Kosten nach dem Bundesgesetz über die Sanierung und Abwicklung von Banken (BaSAG) oder Kosten für die Beaufsichtigung von Sicherungseinrichtungen nach dem ESAEG sind, ist im Rechnungskreis 1 (Kosten der Bankenaufsicht) gemäß § 19 Abs. 1 Z 1 FMABG ein Subrechnungskreis zu bilden. Die Zuordnung dieser Kosten innerhalb des einzurichtenden Subrechnungskreises zu den kostenpflichtigen Kreditinstituten und Finanzholdinggesellschaften hat nach den Abs. 2, 3 und 4a zu erfolgen. Kostenpflichtig sind:
@@ -2092,7 +2098,7 @@ Unbeschadet Z 1 und 2 ist die FMA nicht verpflichtet, aufsichtliche Maßnahmen z
 (4) Ergibt die nach Abs. 3 durchgeführte Berechnung für ein Kreditinstitut einen Betrag von weniger als 2 000 Euro, so sind dem Kreditinstitut 2 000 Euro als Aufsichtskosten vorzuschreiben (Mindestbetrag); der Differenzbetrag zwischen dem rechnerischen Kostenanteil und dem Mindestbetrag ist von der FMA einer Rückstellung zuzuführen, die im nächstfolgenden Jahresabschluss auszuweisen ist.
 (4a) Abweichend von den Abs. 2 und 3 sind Finanzholdinggesellschaften und gemischten Finanzholdinggesellschaften nach Abs. 1 Z 3 1 000 Euro vorzuschreiben.
 (5) Die gemäß Abs. 4 in einem Geschäftsjahr gebildete Rückstellung ist im nächstfolgenden Jahresabschluss der FMA aufzulösen; der hieraus entstehende Ertrag ist abweichend von § 19 Abs. 4 FMABG nur von den Kosten des Rechnungskreises 1 abzuziehen.
-(6) Ergibt die nach Abs. 3 durchgeführte Berechnung für ein Kreditinstitut einen Betrag in Höhe von mehr als 1,25 vT seiner Kostenzahl (Abs. 2), so ist dem Kreditinstitut ein Betrag von 1,25 vT seiner Kostenzahl als Aufsichtskosten vorzuschreiben.
+(6) Ergibt die nach Abs. 3 durchgeführte Berechnung für ein Kreditinstitut einen Betrag in Höhe von mehr als 1,30 vT seiner Kostenzahl (Abs. 2) im Geschäftsjahr 2026, 1,36 vT seiner Kostenzahl im Geschäftsjahr 2027, 1,43 vT seiner Kostenzahl im Geschäftsjahr 2028 und 1,5 vT seiner Kostenzahl ab dem Geschäftsjahr 2029, so ist dem Kreditinstitut ein Betrag von 1,30 vT seiner Kostenzahl im Geschäftsjahr 2026, 1,36 vT seiner Kostenzahl im Geschäftsjahr 2027, 1,43 vT seiner Kostenzahl im Geschäftsjahr 2028 und 1,5 vT seiner Kostenzahl ab dem Geschäftsjahr 2029 als Aufsichtskosten vorzuschreiben.
 (7) Sind auf ein Kreditinstitut sowohl die Voraussetzungen des Abs. 4 als auch des Abs. 6 anwendbar, so ist nur Abs. 4 anzuwenden.
 (8) Kreditinstituten, die ausschließlich zum Betrieb eines oder beider der in § 1 Abs. 1 Z 22 und § 103j Abs. 2 dieses Bundesgesetzes in Verbindung mit § 1 Abs. 2 Z 6 ZaDiG 2018 genannten Geschäfte berechtigt sind, sowie Repräsentanzen von Kreditinstituten (§ 73) ist der in Abs. 4 genannte Mindestbetrag vorzuschreiben. Die Abs. 1 bis 7 finden auf die Kostenbemessung solcher Institute selbst keine Anwendung, jedoch hat die FMA die solchen Instituten vorgeschriebenen Kosten bei der Bemessung der Kosten für die übrigen Institute im Rechnungskreis 1 gemäß Abs. 3 entsprechend zu berücksichtigen. § 19 Abs. 5 und 6 FMABG ist bei der Erlassung der Kostenbescheide mit der Maßgabe anzuwenden, dass
 - 1. die Vorauszahlungen jeweils mit 100 vH des Pauschalbetrags zu bemessen sind,
@@ -2431,7 +2437,7 @@ hat die Oesterreichische Nationalbank diesen im Einklang mit Art. 11 der Verordn
 (11) Während ihrer Funktionsperiode haben der Staatskommissär und dessen Stellvertreter die für die fachkundige Ausübung ihrer Aufsichtstätigkeit erforderlichen Fortbildungen nachweislich zu absolvieren.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40270456","since":"2025-09-01","amended_by":"BGBl. I Nr. 37/2025"} -->
+<!-- {"label":"§ 77","id":"NOR40275922","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Zusammenarbeit und Datenverarbeitung**
 § 77. (1) Die Erteilung von amtlichen Auskünften durch die FMA an zuständige Behörden im Ausland ist zulässig, wenn
@@ -2464,7 +2470,8 @@ eng zusammen, um sicherzustellen, dass alle Tätigkeiten dieser Drittlandsgruppe
 - 17. Einlagensicherung und Anlegerentschädigung;
 - 18. Maßnahmen gemäß § 70 Abs. 2, den Eintritt von Überschuldung oder Zahlungsunfähigkeit, Geschäftsaufsicht, Konkurs und Abwicklung;
 - 19. Meldungen, die von zuständigen Behörden von Mitgliedstaaten und von solchen Drittländern, mit denen der Rat der Europäischen Union in Anwendung des Art. 48 der Richtlinie 2013/36/EU ein Abkommen geschlossen hat, im Rahmen der Zusammenarbeit gemäß den in Abs. 5 genannten Richtlinienbestimmungen oder Abkommen eingelangt sind;
-- 20. Auskünfte, die gemäß Abs. 2 oder gemäß einer zwischenstaatlichen Vereinbarung gemäß § 77a erteilt wurden.
+- 20. Auskünfte, die gemäß Abs. 2 oder gemäß einer zwischenstaatlichen Vereinbarung gemäß § 77a erteilt wurden;
+- 21. Informationen, die gemäß § 77e bereitgestellt werden.
 (5) Die Erteilung von Auskünften und die Übermittlung von Unterlagen einschließlich der Weiterleitung von Daten gemäß Abs. 4 und von Daten, die die FMA gemäß ihren Befugnissen ermitteln kann, ist im Rahmen der Amtshilfe zulässig sowie an
 - 1. Mitglieder des Europäischen Systems der Finanzaufsicht (ESFS) gemäß Art. 2 Abs. 2 der Verordnung (EU) Nr. 1093/2010;
 - 2. zuständige Behörden von Drittländern, mit denen der Rat der Europäischen Union in Anwendung des Art. 48 der Richtlinie 2013/36/EU ein Abkommen geschlossen hat;
@@ -2580,6 +2587,18 @@ in dem das Mutterunternehmen seinen Sitz hat, die Beaufsichtigung auf konsolidie
 (2) Soweit die FMA in Umsetzung des einschlägigen Unionsrechts im Sinne des Art. 4 Abs. 3 der Verordnung (EU) Nr. 1024/2013 durch dieses Bundesgesetz dazu ermächtigt wurde, ihr zukommende Befugnisse durch Verordnung auszuüben, und diese Befugnisse durch die Europäische Zentralbank gemäß Art. 4 der Verordnung (EU) Nr. 1024/2013 auf Basis innerstaatlicher Rechtsvorschriften ausgeübt werden, finden die durch dieses Bundesgesetz für die FMA zur Ausübung dieser Befugnisse festgelegten Verfahren auf die Europäische Zentralbank keine Anwendung.
 (3) Zur effektiven Wahrnehmung der ihnen durch dieses Bundesgesetz übertragenen Aufgaben und Befugnisse im Rahmen des einheitlichen Aufsichtsmechanismus gemäß Art. 6 der Verordnung (EU) Nr. 1024/2013 haben die FMA und die Oesterreichische Nationalbank ihre Aktivitäten innerhalb des einheitlichen Aufsichtsmechanismus zu koordinieren und einander sämtliche Informationen, Anbringen und Ersuchen unverzüglich wechselseitig zur Verfügung zu stellen.
 (4) Die in diesem Bundesgesetz vorgesehenen Verpflichtungen von FMA und Oesterreichischer Nationalbank zur Einstellung von Daten in die gemäß § 79 Abs. 3 von der Oesterreichischen Nationalbank zu unterhaltende gemeinsame Datenbank für bankaufsichtliche Analysen entfallen, soweit diese Daten in eine im Rahmen des einheitlichen Aufsichtsmechanismus errichtete Datenbank der Europäischen Zentralbank einzustellen sind und diese Daten sowohl der FMA als auch der Oesterreichischen Nationalbank jederzeit zugänglich sind.
+
+## § 77e
+<!-- {"label":"§ 77e","id":"NOR40275925","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
+
+**Zugänglichkeit von Informationen im zentralen europäischen Zugangsportal**
+§ 77e. (1) Die FMA hat als ESAPSammelstelle gemäß Art. 2 Nr. 2 der Verordnung (EU) 2023/2859 dem zentralen europäischen Zugangsportal (European Single Access Point – ESAP) die Informationen gemäß § 23c Abs. 9 und § 99c Abs. 2 und 3 bereitzustellen. Dabei sind diese Informationen in einem datenextrahierbaren Format gemäß Art. 2 Nr. 3 der Verordnung (EU) 2023/2859 zu übermitteln und haben folgende Metadaten zu enthalten:
+- 1. alle Namen der natürlichen Person oder des Instituts, auf die oder das sich die Informationen beziehen;
+- 2. soweit verfügbar, die Rechtsträgerkennung des Instituts gemäß Art. 7 Abs. 4 Buchstabe b der Verordnung (EU) 2023/2859;
+- 3. die Art der Information gemäß der Einstufung in Art. 7 Abs. 4 Buchstabe c der Verordnung (EU) 2023/2859;
+- 4. eine Angabe, ob die Informationen personenbezogene Daten enthalten.
+(2) Die FMA ist Sammelstelle gemäß Art. 3 Abs. 2 der Verordnung (EU) 2023/2859 für die Erhebung freiwillig übermittelter, in der Verordnung (EU) Nr. 575/2013 und der Richtlinie 2013/36/EU angeführter Informationen.
+(3) Die FMA ist ermächtigt, durch Verordnung die Datenformate der nach den Abs. 2 und 3 übermittelten Informationen sowie beizufügende Metadaten und die Übermittlungsmodalitäten festzulegen, wenn dies unter Berücksichtigung der unionsrechtlichen Vorgaben zweckmäßig erscheint.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR40266408","since":"2025-02-11","amended_by":"BGBl. I Nr. 5/2025"} -->
@@ -2981,7 +3000,7 @@ begeht, soweit die genannten Bestimmungen gemäß § 11 Abs. 5 oder § 13 Abs. 4
 (6) Bei Verletzung einer Verpflichtung gemäß § 10 Abs. 5 über die Anzeige von Änderungen der Bedingungen der Angaben nach § 10 Abs. 2 Z 2 bis 4 und Abs. 4 Z 2, § 10 Abs. 6, § 20 Abs. 3, § 25 Abs. 5, § 73 Abs. 1 Z 1 hinsichtlich Satzungsänderungen, § 73 Abs. 1 Z 4 und 7, § 73 Abs. 1 Z 11 und 14, § 73 Abs. 1b sowie § 73 Abs. 2 hat die FMA von der Einleitung und Durchführung eines Verwaltungsstrafverfahrens abzusehen, wenn die nicht ordnungsgemäß erstattete Anzeige nachgeholt wurde, bevor die FMA oder die Oesterreichische Nationalbank Kenntnis von dieser Übertretung erlangt hat. Dies gilt auch für Verfahren nach § 99d Abs. 1 und 2.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40234602","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
+<!-- {"label":"§ 99","id":"NOR40275880","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 § 99. (1) Wer
 - 1. als Verantwortlicher (§ 9 VStG) einer Finanzholdinggesellschaft oder einer gemischten Finanzholdinggesellschaft die schriftliche Anzeige gemäß § 73 Abs. 1a unterlässt;
@@ -3520,6 +3539,11 @@ haben dies binnen vier Wochen der FMA anzuzeigen. Die FMA hat in diesen Fällen 
 
 § 103z1. Die FMA hat die Konzession von Kreditinstituten, die bis zum Zeitpunkt des Inkrafttretens des § 4 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 237/2022 gemäß § 4 Abs. 1 BWG in der Fassung vor dem Bundesgesetz BGBl. I Nr. 237/2022 konzessioniert waren und deren Geschäftsgegenstand zur Gänze von § 3 Abs. 2 WAG 2018 in der Fassung des Bundesgesetzes BGBl. I Nr. 237/2022 abgedeckt ist, durch Bescheid zurückzunehmen und bei Vorliegen der Voraussetzungen gemäß § 3 Abs. 5 WAG 2018 in eine Konzession gemäß WAG 2018 überzuführen, falls diese Kreditinstitute nicht nach wie vor eine Konzession gemäß § 4 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 237/2022 benötigen.
 
+## § 103z2
+<!-- {"label":"§ 103z2","id":"NOR40275926","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
+
+§ 103z2. § 77 Abs. 4 Z 21 und § 77e Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 sind ab dem 10. Jänner 2030 anzuwenden. § 69a Abs. 6 ist auf Geschäftsjahre der FMA anzuwenden, die nach dem 31. Dezember 2025 beginnen.
+
 ## § 104
 <!-- {"label":"§ 104","id":"NOR12052478","since":"1994-01-01"} -->
 
@@ -3527,7 +3551,7 @@ haben dies binnen vier Wochen der FMA anzuzeigen. Die FMA hat in diesen Fällen 
 § 104. Die Worte „Bank“ und „öffentlich-rechtliche Kreditanstalt“ werden in allen Bundesgesetzlichen Regelungen durch die Worte „Kreditinstitut“ und „öffentlich-rechtliches Kreditinstitut“ ersetzt.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40268768","since":"2025-03-18","amended_by":"BGBl. I Nr. 6/2025"} -->
+<!-- {"label":"§ 105","id":"NOR40276263","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Verweise und Verordnungen**
 § 105. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
@@ -3591,7 +3615,7 @@ haben dies binnen vier Wochen der FMA anzuzeigen. Die FMA hat in diesen Fällen 
 (3) § 99b, § 99d Abs. 5 und § 103 Z 9a in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit Ablauf des 2. Jänner 2018 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40273371","since":"2025-12-24","amended_by":"BGBl. I Nr. 96/2025"} -->
+<!-- {"label":"§ 107","id":"NOR40275923","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3726,6 +3750,7 @@ haben dies binnen vier Wochen der FMA anzuzeigen. Die FMA hat in diesen Fällen 
 (117) § 21 Abs. 5, § 21b Abs. 1, § 33 Abs. 6, § 69 Abs. 1, § 79 Abs. 3 Z 7, § 98 Abs. 5d und § 105 Abs. 5 Z 2, Abs. 24 und 25 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2025 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (118) § 38 Abs. 1 zweiter und dritter Satz, § 69b Abs. 1 Z 5 und 7, § 77 Abs. 1 Z 1, § 103c Z 6 und § 103g Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2025 treten mit 1. September 2025 in Kraft.
 (119) § 38 Abs. 2 Z 10 und 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2025 sind erstmals ab dem 1. Jänner 2026 anzuwenden.
+(120) § 3 Abs. 4a Z 2, § 21b Abs. 1, § 23i samt Überschrift, § 69a Abs. 6, § 105 Abs. 5 Z 1 und Abs. 20 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 treten mit Ablauf des Tages der Kundmachung in Kraft. § 30 Abs. 7b in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 tritt mit 1. Jänner 2025 in Kraft. Das Inhaltsverzeichnis hinsichtlich § 77d und § 77e samt Überschriften, § 77 Abs. 4, § 77e samt Überschrift, § 103z2, § 105 Abs. 26 und § 109 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 63 Abs. 4 Z 8 tritt mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 5/2026 außer Kraft. Die FMA hat der ESMA bis zum 9. Jänner 2030 mitzuteilen, dass sie Sammelstelle gemäß Art. 3 Abs. 2 der Verordnung (EU) 2023/2859 für die Erhebung freiwillig übermittelter, in der Verordnung (EU) Nr. 575/2013 und der Richtlinie 2013/36/EU angeführter Informationen ist.
 ______________
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
@@ -3742,7 +3767,7 @@ ______________
 - 6. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40263583","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
+<!-- {"label":"§ 109","id":"NOR40275882","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Umsetzungshinweis**
 § 109. (1) Mit dem Bundesgesetz BGBl. I Nr. 98/2021 wird die Richtlinie (EU) 2019/878 zur Änderung der Richtlinie 2013/36/EU im Hinblick auf von der Anwendung ausgenommene Unternehmen, Finanzholdinggesellschaften, gemischte Finanzholdinggesellschaften, Vergütung, Aufsichtsmaßnahmen und -befugnisse und Kapitalerhaltungsmaßnahmen, ABl. Nr. L 150 vom 07.06.2019 S. 253, in der Fassung der Berichtigung ABl. Nr. 212 vom 3.7.2020 S 20, umgesetzt.
