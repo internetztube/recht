@@ -61,7 +61,7 @@ zur Verbesserung der schulischen Infrastrukturen und für Personalkosten im Frei
 <!-- {"label":"§ 3","id":"NOR40275476","since":"2026-02-19","amended_by":"BGBl. I Nr. 3/2026"} -->
 
 **Zweckzuschüsse und Förderungen zur Verbesserung der schulischen Infrastrukturen für ganztägige Schulformen**
-§ 3. (1) Für die Verbesserung der schulischen Infrastrukturen ganztägiger Schulformen können die Länder den Schulerhaltern für infrastrukturelle Maßnahmen Mittel gemäß § 2 zur Verfügung stellen.
+§ 3. (1) Für die Verbesserung der schulischen Infrastrukturen ganztägiger Schulformen können die Länder den Schulerhaltern für infrastrukturelle Maßnahmen Mittel gemäß § 2 zur Verfügung stellen. Die jeweiligen Ausbaugrade der Schulerhalter in Relation zu den Zielsetzungen gemäß § 1 Abs. 1 sind hierbei zu berücksichtigen.
 (1a) Der Höchstbetrag je Gruppe in der schulischen Tagesbetreuung beträgt einmalig 60 000 Euro, höchstens jedoch die nachzuweisenden, tatsächlich angefallenen Investitionskosten. Maßgeblich ist die Zahl der Gruppen, um die die ganztägige Schulform durch die Investition erweitert wurde.
 (2) Aus den gemäß § 2 je Bundesland zur Verfügung stehenden Mitteln können den Schulerhaltern Mittel in Höhe von bis zu 85 % des Höchstbetrages gemäß Abs. 1a gewährt werden, höchstens jedoch die nachzuweisenden, tatsächlich angefallenen Investitionskosten abzüglich allfällig gewährter Förderungen der Länder oder Zuwendungen Dritter zur Verbesserung der schulischen Infrastrukturen der ganztägigen Schulform.
 (3) Diese Mittel werden insbesondere für
@@ -78,7 +78,7 @@ den Schulerhaltern bereitgestellt.
 <!-- {"label":"§ 4","id":"NOR40275477","since":"2026-02-19","amended_by":"BGBl. I Nr. 3/2026"} -->
 
 **Zweckzuschüsse und Förderungen für Maßnahmen im Personalbereich für ganztägige Schulformen**
-§ 4. (1) Die Mittel gemäß § 2 werden zur Abdeckung von tatsächlich anfallenden Personalkosten im Freizeitbereich in der schulischen Tagesbetreuung sowie für außerschulische Betreuungsangebote an ganztägigen Schulformen in den Ferienzeiten bzw. an für schulfrei erklärten Tagen gewährt.
+§ 4. (1) Die Mittel gemäß § 2 werden zur Abdeckung von tatsächlich anfallenden Personalkosten im Freizeitbereich in der schulischen Tagesbetreuung sowie für außerschulische Betreuungsangebote an ganztägigen Schulformen in den Ferienzeiten bzw. an für schulfrei erklärten Tagen gewährt. Die jeweiligen Ausbaugrade der Schulerhalter in Relation zu den Zielsetzungen gemäß § 1 Abs. 1 sind hierbei zu berücksichtigen.
 (2) Der Höchstbetrag je eingerichteter Gruppe in der schulischen Tagesbetreuung beträgt 10 000 Euro jährlich, höchstens jedoch die nachzuweisenden, tatsächlich angefallenen Personalkosten. Für Gruppen mit Kindern mit sonderpädagogischem Förderbedarf kann der Betrag von 10 000 Euro entsprechend der Richtlinien gemäß § 6 erhöht, maximal jedoch verdoppelt, werden.
 (3) Der Höchstbetrag der Mittel für Personalkosten für außerschulische Betreuungsangebote an ganztägigen Schulformen in den Ferienzeiten bzw. an für schulfrei erklärten Tagen beträgt pro eingerichteter Gruppe jährlich 7 000 Euro, höchstens jedoch die nachzuweisenden, tatsächlich angefallenen Personalkosten.
 (4) Aus den gemäß § 2 je Bundesland zur Verfügung stehenden Mitteln können den Schulerhaltern Mittel in Höhe von bis zu 85 % des Höchstbetrages gemäß Abs. 2 bzw. 3 gewährt werden.
@@ -129,7 +129,7 @@ Die Länder haben der zuständigen Bundesministerin oder dem zuständigen Bundes
 <!-- {"label":"§ 9","id":"NOR40275478","since":"2026-02-19","amended_by":"BGBl. I Nr. 3/2026"} -->
 
 **Auszahlung der Zweckzuschüsse**
-§ 9. (1) Die Auszahlung der Zweckzuschüsse an die Länder erfolgt jährlich nach vorheriger bedarfsgerechter Anforderung durch die Länder unter Berücksichtigung bereits ausgezahlter und nicht verbrauchter Mittel und der Ausbaupläne gemäß § 5 Abs. 7 im März durch das Bundesministerium für Bildung, Wissenschaft und Forschung.
+§ 9. (1) Die Auszahlung der Zweckzuschüsse an die Länder erfolgt jährlich nach vorheriger bedarfsgerechter Anforderung durch die Länder unter Berücksichtigung bereits ausgezahlter und nicht verbrauchter Mittel und der Ausbaupläne gemäß § 5 Abs. 7 im März durch das Bundesministerium für Bildung.
 (2) Nicht verbrauchte Mittel gemäß § 2 Abs. 2 und 2c eines Jahres sind, sofern sie nicht gemäß § 2 Abs. 3 übertragen werden, spätestens im jeweils übernächsten Jahr an den Bund zurückzuzahlen. Eine Rückzahlung aller nicht verbrauchten Mittel hat jedenfalls im Jahr 2033 zu erfolgen.
 
 ## § 10
