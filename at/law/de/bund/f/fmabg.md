@@ -21,7 +21,7 @@ language_status: "official"
 (3) Die Bestimmungen der Gewerbeordnung 1994 – GewO 1994, BGBl. Nr. 194/1994, sind auf die FMA nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40268770","since":"2025-03-18","amended_by":"BGBl. I Nr. 6/2025"} -->
+<!-- {"label":"§ 2","id":"NOR40275741","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 § 2. (1) Zur Bankenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
 - 1. im Bankwesengesetz – BWG, BGBl. Nr. 532/1993 Art. I,
@@ -90,6 +90,7 @@ geregelt und der FMA zugewiesen sind.
 - 23. im Wertpapierfirmengesetz – WPFG, BGBl. I Nr. 237/2022,
 - 24. im Wagniskapitalfondsgesetz – WKFG, BGBl. I Nr. 111/2023,
 - 25. im Sanktionengesetz 2024,
+- 26. in der Verordnung (EU) 2023/2631 über europäische grüne Anleihen sowie fakultative Offenlegungen zu als ökologisch nachhaltig vermarkteten Anleihen und zu an Nachhaltigkeitsziele geknüpften Anleihen ABl. Nr. L 2023/2631 vom 30.11.2023 in der Fassung der Verordnung (EU) 2023/2869, ABl. Nr. L 2023/2869 vom 20.12.2023, und im EuGBVerordnung-Vollzugsgesetz – EuGB-VVG, BGBl. I Nr. 5/2026,
 geregelt und der FMA zugewiesen sind.
 (4) Zur Pensionskassenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
 - 1. im Pensionskassengesetz – PKG, BGBl. Nr. 281/1990,
@@ -165,10 +166,10 @@ Die Einbringung des Antrags zur Beschlussfassung der Bundesregierung über die v
 Der Bundesminister für Finanzen hat die Oesterreichische Nationalbank vor der Abberufung eines von ihr namhaft gemachten Mitglieds anzuhören; bei Gefahr in Verzug ist jedoch unter gleichzeitiger Verständigung der Oesterreichischen Nationalbank das betreffende Mitglied des Vorstandes sofort abzuberufen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40198698","since":"2018-01-03","amended_by":"BGBl. I Nr. 149/2017"} -->
+<!-- {"label":"§ 8","id":"NOR40275742","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Aufsichtsrat**
-§ 8. (1) Der Aufsichtsrat der FMA besteht aus dem Vorsitzenden, dem Stellvertreter des Vorsitzenden, sechs weiteren Mitgliedern sowie zwei kooptierten Mitgliedern. Der Vorsitzende, der Stellvertreter und die weiteren Mitglieder des Aufsichtsrates, ausgenommen die kooptierten Mitglieder, sind vom Bundesminister für Finanzen zu bestellen. Für die Funktion des Stellvertreters des Vorsitzenden sowie dreier weiterer Mitglieder des Aufsichtsrates sind von der Oesterreichischen Nationalbank Personen namhaft zu machen. Der Aufsichtsrat hat zusätzlich zwei von der Wirtschaftskammer Österreich namhaft gemachte Mitglieder zu kooptieren, denen jedoch kein Stimmrecht zukommt. Zu Mitgliedern des Aufsichtsrates dürfen nur geeignete und zuverlässige Personen bestellt oder kooptiert werden, die nicht vom Wahlrecht in den Nationalrat ausgeschlossen sind.
+§ 8. (1) Der Aufsichtsrat der FMA besteht aus dem Vorsitzenden, dem Stellvertreter des Vorsitzenden, sechs weiteren Mitgliedern sowie zwei kooptierten Mitgliedern. Der Vorsitzende, der Stellvertreter und die weiteren Mitglieder des Aufsichtsrates, ausgenommen die kooptierten Mitglieder, sind vom Bundesminister für Finanzen zu bestellen. Für die Funktion des Stellvertreters des Vorsitzenden sowie dreier weiterer Mitglieder des Aufsichtsrates sind von der Oesterreichischen Nationalbank Personen namhaft zu machen. Der Aufsichtsrat hat zusätzlich zwei von der Wirtschaftskammer Österreich namhaft gemachte Mitglieder zu kooptieren, denen jedoch kein Stimmrecht zukommt. Zu Mitgliedern des Aufsichtsrates dürfen nur geeignete und zuverlässige Personen bestellt oder kooptiert werden, die nicht vom Wahlrecht in den Nationalrat ausgeschlossen sind. Die Mitglieder des Aufsichtsrates sind bei der Ausübung ihres Mandats an keine Weisungen der sie entsendenden Institutionen gebunden.
 (2) Die Dauer der Funktionsperiode der Mitglieder des Aufsichtsrates beträgt fünf Jahre; die Wiederbestellung ist zulässig.
 (3) Die Funktion eines Mitgliedes des Aufsichtsrates endet:
 - 1. mit Ablauf der Funktionsperiode,
@@ -220,7 +221,7 @@ Der Bundesminister für Finanzen hat vor der Abberufung eines von der Oesterreic
 § 12. Der Aufsichtsrat hat sich eine Geschäftsordnung zu geben, die der Genehmigung des Bundesministers für Finanzen bedarf. Der Aufsichtsrat hat die Dienstverträge mit den Vorstandsmitgliedern abzuschließen und den Abschlussprüfer zu bestellen. Der Aufsichtsrat ist weiters für die Entlastung der Mitglieder des Vorstandes im Zusammenhang mit der Genehmigung des Jahresabschlusses (§ 10 Abs. 2 Z 4) zuständig.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40270956","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 13","id":"NOR40275743","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Finanzmarktstabilitätsgremium**
 § 13. (1) Zur Stärkung der Finanzmarktstabilität und Reduzierung des systemischen und prozyklisch wirkenden Risikos wird beim Bundesministerium für Finanzen ein Finanzmarktstabilitätsgremium eingerichtet. Die Mitglieder und deren Stellvertreter sind durch die Bundesregierung auf Vorschlag des Bundesministers für Finanzen zu bestellen. Der Bundesminister für Finanzen hat dabei die Nominierungsrechte gemäß Abs. 4 zu beachten.
@@ -233,6 +234,7 @@ Der Bundesminister für Finanzen hat vor der Abberufung eines von der Oesterreic
 - 2. die Förderung der Zusammenarbeit und des Meinungsaustausches der im Ausschuss vertretenen Institutionen in Normal- und Krisenzeiten,
 - 3. gutachterliche Äußerungen, Empfehlungen und Aufforderungen im Zusammenhang mit merklichen Änderungen in der Intensität des systemischen Risikos (§ 2 Z 41 BWG) oder von prozyklisch wirkenden Risiken (Art. 136 der Richtlinie 2013/36/EU) und zur Einschätzung möglicher erheblicher Auswirkungen auf die Finanzstabilität gemäß § 48 Abs. 2 Z 2 BaSAG oder Art. 14 Abs. 2 lit. b der Verordnung (EU) Nr. 806/2014,
 - 4. die Abgabe von Risikohinweisen und Empfehlungen gemäß § 13a Abs. 1 und 2 sowie deren Veröffentlichung gemäß § 13a Abs. 4,
+- 4a. die Erörterung der Einschätzungen der Oesterreichischen Nationalbank gemäß § 44c Abs. 1 Z 4 NBG,
 - 5. die Beratung über den Umgang mit Warnungen und Empfehlungen des Europäischen Ausschusses für Systemrisiken,
 - 6. eine jährliche Berichterstattung an den Nationalrat.
 (4) Das Finanzmarktstabilitätsgremium besteht aus
@@ -333,11 +335,19 @@ In jenen Fällen, in denen der Vorstand der FMA von der Veranlassung einer Aussc
 (6) Durch eine im Finanzplan, Investitions- oder Stellenplan angeführte bindende Grundlage werden Ansprüche oder Verbindlichkeiten weder begründet noch aufgehoben.
 (7) Der Vorstand hat den Mitgliedern des Aufsichtsrates und den kostenpflichtigen Institutionen im Wege von deren gesetzlicher Interessensvertretung aussagekräftige Informationen über die wesentlichen Positionen des Finanzplans und des Investitions- und Stellenplans ehestmöglich, in der Regel zwei Wochen vor der betreffenden Sitzung des Aufsichtsrates, zu übermitteln. Der Vorstand hat hierbei erforderlichenfalls jene Informationen zu bezeichnen, die der Geheimhaltung gemäß § 6 Abs. 1 IFG unterliegen. Die kostenpflichtigen Institutionen sind berechtigt, zu den übermittelten Informationen im Wege ihrer gesetzlichen Interessensvertretung sowie durch innerhalb dieser Interessensvertretung bestehende Fachorganisationen Stellung zu nehmen. Der Vorstand ist verpflichtet, solche Stellungnahmen dem Aufsichtsrat unverzüglich zur Kenntnis zu bringen.
 
+## § 17a
+<!-- {"label":"§ 17a","id":"NOR40275747","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
+
+**Mehrjähriger Finanzplan**
+§ 17a. (1) Der Vorstand der FMA hat einen Finanzplan mit einem Planungshorizont von drei Jahren (mehrjähriger Finanzplan) aufzustellen, der bei der Haushaltsführung und Personalbewirtschaftung einen mittelfristigen strategischen Planungshorizont sicherstellen soll und dem Aufsichtsrat zur Kenntnisnahme vorzulegen ist.
+(2) In den mehrjährigen Finanzplan sind sämtliche im Planungshorizont (Abs. 1) zu erwartenden Einnahmen und voraussichtlich zu leistenden Ausgaben der FMA voneinander getrennt in voller Höhe (brutto) aufzunehmen. Die Voranschlagsbeträge sind zu errechnen oder, wenn dies nicht möglich ist, zu schätzen. Durch Angaben im mehrjährigen Finanzplan werden Ansprüche oder Verbindlichkeiten weder begründet noch aufgehoben.
+(3) Der Vorstand hat dem Aufsichtsrat jährlich über die Einhaltung des mehrjährigen Finanzplanes zu berichten und gegebenenfalls Anpassungen vorzuschlagen. Der mehrjährige Finanzplan ist samt Erläuterungen dem Aufsichtsrat erstmalig zum 31. Oktober 2026 und die aktualisierte Version bis längstens 31. Oktober des laufenden Geschäftsjahres zur Kenntisnahme vorzulegen. Der Aufsichtsrat hat ehestmöglich, jedoch spätestens bis 15. Dezember des laufenden Geschäftsjahres über die Kenntnisnahme des mehrjährigen Finanzplans zu beschließen.
+
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40264182","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
+<!-- {"label":"§ 18","id":"NOR40275744","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Jahresabschluss**
-§ 18. (1) Die FMA hat für das vergangene Geschäftsjahr den Jahresabschluss in Form der Jahresbilanz und der Gewinn- und Verlustrechnung unter Beachtung der Fristen gemäß Abs. 3 aufzustellen. Im Übrigen sind die Bestimmungen des dritten Buches des Unternehmensgesetzbuches – UGB, DRGBl. 1897 S 219, auf den Jahresabschluss anzuwenden, sofern in diesem Bundesgesetz nichts anderes bestimmt ist. Die von der Oesterreichischen Nationalbank mitgeteilten Kosten der Bankenaufsicht gemäß § 79 Abs. 4b BWG, soweit sie acht Millionen Euro nicht übersteigen, sowie gemäß § 3 Abs. 5 BaSAG in Verbindung mit § 79 Abs. 4b BWG, soweit sie zwei Millionen Euro nicht übersteigen, sowie gemäß § 6 Abs. 6 ESAEG, soweit sie 500 000 Euro nicht übersteigen, und der Versicherungsaufsicht gemäß § 182 Abs. 7 VAG 2016, soweit sie 500 000 Euro nicht übersteigen, und der gemäß § 5 Abs. 3 DORA-VG mitgeteilten Kosten, soweit sie 500 000 Euro nicht übersteigen, und der Wertpapieraufsicht gemäß § 26 Abs. 4 WPFG, soweit sie 500 000 Euro nicht übersteigen, und der Wertpapieraufsicht gemäß § 22 Abs. 5 MiCA-VVG, sind in der Gewinn- und Verlustrechnung der FMA unter den sonstigen betrieblichen Aufwendungen gesondert auszuweisen.
+§ 18. (1) Die FMA hat für das vergangene Geschäftsjahr den Jahresabschluss in Form der Jahresbilanz und der Gewinn- und Verlustrechnung unter Beachtung der Fristen gemäß Abs. 3 aufzustellen. Im Übrigen sind die Bestimmungen des dritten Buches des Unternehmensgesetzbuches – UGB, DRGBl. 1897 S 219, auf den Jahresabschluss anzuwenden, sofern in diesem Bundesgesetz nichts anderes bestimmt ist. Die von der Oesterreichischen Nationalbank mitgeteilten Kosten der Bankenaufsicht gemäß § 79 Abs. 4b BWG, soweit sie acht Millionen Euro nicht übersteigen, sowie gemäß § 3 Abs. 5 BaSAG in Verbindung mit § 79 Abs. 4b BWG, soweit sie zwei Millionen Euro nicht übersteigen, sowie gemäß § 6 Abs. 6 ESAEG, soweit sie 500 000 Euro nicht übersteigen, und der Versicherungsaufsicht gemäß § 182 Abs. 7 VAG 2016, soweit sie 500 000 Euro nicht übersteigen, und der gemäß § 5 Abs. 3 DORA-VG mitgeteilten Kosten, soweit sie 500 000 Euro nicht übersteigen, und der Wertpapieraufsicht gemäß § 26 Abs. 4 WPFG, soweit sie 500 000 Euro nicht übersteigen, und der Wertpapieraufsicht gemäß § 22 Abs. 5 MiCA-VVG, soweit sie 500 000 Euro nicht übersteigen, sind in der Gewinn- und Verlustrechnung der FMA unter den sonstigen betrieblichen Aufwendungen gesondert auszuweisen.
 (2) Der Jahresabschluss und die Kostenabrechnung gemäß § 19 Abs. 1 sind von einem Wirtschaftsprüfer oder einer Wirtschaftsprüfungsgesellschaft zu prüfen. § 273 UGB ist anzuwenden.
 (3) Der geprüfte Jahresabschluss samt Kostenabrechnung ist vom Vorstand dem Aufsichtsrat innerhalb von fünf Monaten nach Ablauf des vorangegangenen Geschäftsjahres zur Genehmigung vorzulegen. Die Beschlussfassung des Aufsichtsrates über die Genehmigung des Jahresabschlusses samt Kostenabrechnung hat so rechtzeitig zu erfolgen, dass der Vorstand den Jahresabschluss samt Kostenabrechnung dem Bundesminister für Finanzen innerhalb von sechs Monaten nach Ablauf des vorangegangenen Geschäftsjahres übermitteln und gemäß Abs. 6 veröffentlichen kann.
 (4) Der Aufsichtsrat hat die Mitglieder des Vorstandes zu entlasten, wenn der Jahresabschluss und die Kostenabrechnung genehmigt wurde, die Geschäftsführung im abgelaufenen Geschäftsjahr jeweils ordnungsgemäß erfolgt ist und der Entlastung keine im abgelaufenen Geschäftsjahr gesetzte Pflichtverletzung entgegensteht, die einen Abberufungsgrund gemäß § 7 Abs. 3 Z 3 oder 5 darstellt.
@@ -345,7 +355,7 @@ In jenen Fällen, in denen der Vorstand der FMA von der Veranlassung einer Aussc
 (6) Der Vorstand hat den geprüften und vom Aufsichtsrat genehmigten Jahresabschluss in der Internet-Homepage der FMA zu veröffentlichen und eine Hinweisbekanntmachung mit Angabe der Internet-Adresse der FMA in der Wiener Zeitung oder einem anderen im gesamten Bundesgebiet erhältlichen Bekanntmachungsblatt zu veranlassen. Der Jahresabschluss ist jeweils bis zur Veröffentlichung des nächstfolgenden Jahresabschlusses zur Einsicht im Internet bereit zu halten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40266396","since":"2026-01-01","amended_by":"BGBl. I Nr. 151/2024"} -->
+<!-- {"label":"§ 19","id":"NOR40275745","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Kosten der Aufsicht**
 § 19. (1) Die FMA hat für jeden der in § 2 Abs. 1 bis 4 genannten Aufsichtsbereiche einen eigenen Rechnungskreis zu bilden. Sie hat bei der internen Organisation für die weitestmögliche direkte Zuordnung der Aufsichtskosten (Personal- und Sachaufwand, Abschreibungen und sonstige Aufwendungen) zu diesen Rechnungskreisen Vorsorge zu treffen. Jene Kosten, die einem bestimmten Rechnungskreis nicht direkt zugeordnet werden können, sind gemäß Abs. 2 auf die einzelnen Rechnungskreise aufzuteilen. Diese Rechnungskreise sind:
@@ -362,14 +372,15 @@ Mit dem Jahresabschluss gemäß § 18 ist auch eine rechnungskreisbezogene Koste
 - 2. gemäß § 3 Abs. 5 BaSAG in Verbindung mit § 79 Abs. 4b BWG mitgeteilten Kosten der Bankenaufsicht den Betrag von zwei Millionen Euro, oder
 - 3. gemäß § 6 Abs. 6 ESAEG mitgeteilten Kosten der Bankenaufsicht den Betrag von 500 000 Euro, oder
 - 4. gemäß § 182 Abs. 7 VAG 2016 mitgeteilten Kosten der Versicherungsaufsicht den Betrag von 500 000 Euro, oder
-- 5. gemäß § 26 Abs. 4 WPFG mitgeteilten Kosten der Wertpapieraufsicht den Betrag von 500 000 Euro
+- 5. gemäß § 26 Abs. 4 WPFG mitgeteilten Kosten der Wertpapieraufsicht den Betrag von 500 000 Euro, oder
+- 6. gemäß § 22 Abs. 5 MiCAVVG mitgeteilte Kosten der Wertpapieraufsicht den Betrag von 500 000 Euro
 erreicht haben, ist abweichend vom ersten Satzteil jeweils dieser Teilbetrag in der Vorauszahlung mit 100 vH vorzuschreiben. Auf Grund dieser Vorschreibungen haben die Kostenpflichtigen den vorgeschriebenen Betrag in vier gleichen Teilen jeweils bis spätestens 15. Jänner, April, Juli und Oktober des betreffenden Jahres zu leisten.
 (5a) Die FMA hat der Oesterreichischen Nationalbank für die Kosten ihrer Aufgaben und Tätigkeiten nach dem BWG sowie der Verordnung (EU) Nr. 1024/2013 Erstattungsbeträge zu leisten. Die Erstattungsbeträge sind auf Grund der für das jeweils vorangegangene Geschäftsjahr gemäß § 79 Abs. 4b BWG mitgeteilten Kosten der Bankenaufsicht zu bemessen und betragen höchstens acht Millionen Euro. Die Erstattung erfolgt bis spätestens Ende März des nächstfolgenden Geschäftsjahres.
 (5b) Die FMA hat der Oesterreichischen Nationalbank für die Kosten der gutachtlichen Äußerungen gemäß § 182 Abs. 5 VAG 2016 Erstattungsbeträge zu leisten. Die Erstattungsbeträge sind auf Grund der für das jeweils vorangegangene Geschäftsjahr gemäß § 182 Abs. 7 VAG 2016 mitgeteilten Kosten zu bemessen und betragen höchstens 500 000 Euro. Die Erstattung erfolgt bis spätestens Ende März des nächstfolgenden Geschäftsjahres.
 (5c) Die FMA hat der Oesterreichischen Nationalbank für die Kosten ihrer Tätigkeit für den Bereich der Sanierung und Abwicklung von Unternehmen gemäß § 3 Abs. 5 BaSAG in Verbindung mit § 79 BWG Erstattungsbeiträge zu leisten. Die Erstattungsbeiträge sind auf Grund der für das jeweils vorausgegangene Geschäftsjahr gemäß § 3 Abs. 5 BaSAG in Verbindung mit § 79 Abs. 4b BWG mitgeteilten Kosten der Aufsicht nach dem BaSAG zu bemessen und betragen höchstens zwei Millionen Euro. Die Erstattung erfolgt bis spätestens Ende März des nächstfolgenden Geschäftsjahres.
 (5d) Die FMA hat der Oesterreichischen Nationalbank für die Kosten ihrer Tätigkeit für den Bereich der Beaufsichtigung der Sicherungseinrichtungen gemäß § 5 Abs. 2 Z 4 ESAEG und § 6 ESAEG Erstattungsbeiträge zu leisten. Die Erstattungsbeiträge sind auf Grund der für das jeweils vorausgegangene Geschäftsjahr gemäß § 6 Abs. 6 ESAEG mitgeteilten Kosten der Aufsicht nach dem ESAEG zu bemessen und betragen höchstens 500 000 Euro. Die Erstattung erfolgt bis spätestens Ende März des nächstfolgenden Geschäftsjahres.
 (5e) Die FMA hat der Oesterreichischen Nationalbank für die Kosten ihrer Tätigkeiten gemäß § 26 Abs. 2 WPFG Erstattungsbeiträge zu leisten. Die Erstattungsbeiträge sind auf Grund der für das jeweils vorausgegangene Geschäftsjahr mitgeteilten Kosten der Aufsicht nach dem WPFG zu bemessen und betragen höchstens 500 000 Euro. Die Erstattung erfolgt bis spätestens Ende März des nächstfolgenden Geschäftsjahres.
-(5f) Die FMA hat der Oesterreichischen Nationalbank für die Kosten ihrer Aufgaben und Tätigkeiten nach dem MiCAVVG Erstattungsbeträge zu leisten. Die Erstattungsbeträge sind auf Grund der für das jeweils vorangegangene Geschäftsjahr gemäß § 22 Abs. 5 MiCAVVG mitgeteilten und der Wertpapieraufsicht zuzuordnenden Kosten zu bemessen. Die Erstattung erfolgt bis spätestens Ende März des nächstfolgenden Geschäftsjahres.
+(5f) Die FMA hat der Oesterreichischen Nationalbank für die Kosten ihrer Aufgaben und Tätigkeiten nach dem MiCAVVG Erstattungsbeträge zu leisten. Die Erstattungsbeträge sind auf Grund der für das jeweils vorangegangene Geschäftsjahr gemäß § 22 Abs. 5 MiCAVVG mitgeteilten und der Wertpapieraufsicht zuzuordnenden Kosten zu bemessen und betragen höchstens 500 000 Euro. Die Erstattung erfolgt bis spätestens Ende März des nächstfolgenden Geschäftsjahres.
 (5g) Die FMA hat der Oesterreichischen Nationalbank für die Kosten ihrer Aufgaben und Tätigkeiten in Zusammenhang mit den gutachtlichen Äußerungen gemäß § 6 DORA-VG Erstattungsbeiträge zu leisten. Die Erstattungsbeiträge sind auf Grund der für das jeweils vorausgegangene Geschäftsjahr mitgeteilten Kosten gemäß § 6 Abs. 3 DORA-VG zu bemessen und betragen höchstens 500 000 Euro. Die Erstattung erfolgt bis spätestens Ende März des nächstfolgenden Geschäftsjahres.
 (6) Die FMA hat in den Kostenbescheiden gemäß Abs. 5 abzusprechen über:
 - 1. die Höhe der auf den einzelnen Kostenpflichtigen im jeweiligen Rechnungskreis entfallenden Kosten aus der Jahresabrechnung für das vorangegangene Geschäftsjahr;
@@ -683,6 +694,16 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 - 4. jährliche Kosten der FMA für die Bearbeitung der Anträge gemäß § 23 insgesamt und je Rechnungskreis;
 - 5. jährliche Einnahmen der FMA aufgrund der Einhebung der Verwaltungskostenbeiträge gemäß § 23 Abs. 8 insgesamt und je Rechnungskreis.
 
+## § 26f
+<!-- {"label":"§ 26f","id":"NOR40275748","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
+
+§ 26f. Abweichend von § 19 Abs. 1, Abs. 5 Z 1 und Abs. 5a gilt für die Geschäftsjahre 2026, 2027 und 2028 anstatt des dort jeweils genannten Betrags von „acht Millionen Euro“ ein Betrag von „sieben Millionen Euro“. Die FMA kann in diesen Geschäftsjahren den Erstattungsbetrag darüber hinaus in Ausnahmefällen auch von sieben Millionen Euro auf 6,5 Millionen Euro reduzieren, wenn die aufgrund der in diesen Geschäftsjahren gemäß § 69a Abs. 6 BWG jeweils geltenden Kostendeckel nicht ausreichen, um eine Unterfinanzierung der FMA im Rechnungskreis 1 zu verhindern.
+
+## § 26g
+<!-- {"label":"§ 26g","id":"NOR40275749","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
+
+§ 26g. Der Bundesminister für Finanzen hat bis zum 30. November 2027 die einschlägigen nationalen Rechtsvorschriften betreffend die Bankenaufsicht im Hinblick auf die Identifikation von gegebenenfalls bestehenden, zusätzlichen Synergien zu evaluieren und in einem Bericht festzuhalten. Im Rahmen dieser Evaluierung sind auch die aktuellen und prognostizierten Kosten der Bankenaufsicht zu erheben und zu bewerten, wobei insbesondere die Anzahl der Kreditinstitute sowie deren Bilanzsumme zu berücksichtigen sind. Darüber hinaus sind im Bericht mögliche Synergien insbesondere bei der FMA und OeNB sowie allenfalls vorhandene Kostenersparnispotenziale zu identifizieren und mögliche gesetzliche Anpassungen für das Jahr 2027 zu berichten.
+
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40020513","since":"2001-08-08"} -->
 
@@ -690,7 +711,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 § 27. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40270960","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 28","id":"NOR40275746","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **In-Kraft-Treten und Vollziehung**
 § 28. (1) Die Bestimmungen der § 2, § 12, § 13, § 15 Abs. 1 Z 1 und Abs. 2 bis 9, § 18, § 19, § 20, § 21, § 22 und § 23 dieses Bundesgesetzes samt Überschriften treten mit 1. April 2002 in Kraft.
@@ -748,6 +769,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 (54) § 19 Abs. 4 erster Satz tritt mit 1. Jänner 2026 in Kraft.
 (55) § 2 Abs. 1 Z 25 (neu) und 26, § 22b Abs. 1 und § 22d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2025 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (56) § 13 Abs. 8, § 14 Abs. 2, § 17 Abs. 7 zweiter Satz und § 23a Abs. 3 Schlussteil in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
+(57) § 2 Abs 3 Z 26, § 8 Abs. 1, § 17a samt Überschrift, § 18 Abs. 1, § 19 Abs. 5f, § 26f und § 26g in der Fassung des Bundesgesetzes BGBl. Nr. 5/2026 (Anm.: BGBl. I Nr. 5/2026) treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40020515","since":"2001-08-08"} -->
