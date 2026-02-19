@@ -83,6 +83,11 @@ language_status: "official"
 **Erlass und Rückerstattung des Studienbeitrags für ukrainische Staatsangehörige**
 § 4a. Studierenden mit ukrainischer Staatsangehörigkeit ist der Studienbeitrag für das Wintersemester 2024/25, das Sommersemester 2025 und das Wintersemester 2025/2026 zu erlassen bzw. rückzuerstatten. Die ukrainische Staatsangehörigkeit ist durch eine Urkunde über die Angehörigeneigenschaft zu diesem Staat oder einen Reisepass nachzuweisen.
 
+## § 4b
+<!-- {"label":"§ 4b","id":"NOR40276198","since":"2026-02-19","amended_by":"BGBl. II Nr. 28/2026"} -->
+
+§ 4b. Studierenden mit ukrainischer Staatsangehörigkeit an Universitäten gemäß § 1 Z 1 ist der Studienbeitrag für das Sommersemester 2026 zu erlassen bzw. rückzuerstatten.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40246756","since":"2022-08-09","amended_by":"BGBl. II Nr. 301/2022"} -->
 
@@ -100,7 +105,7 @@ language_status: "official"
 § 6. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der geltenden Fassung anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40268494","since":"2025-02-22","amended_by":"BGBl. II Nr. 23/2025"} -->
+<!-- {"label":"§ 7","id":"NOR40276197","since":"2026-02-19","amended_by":"BGBl. II Nr. 28/2026"} -->
 
 **Inkrafttreten**
 § 7. (1) Diese Verordnung tritt mit 1. Juli 2019 in Kraft und ist erstmals für die Einhebung des Studienbeitrages für das Sommersemester 2020 anzuwenden.
@@ -109,7 +114,8 @@ language_status: "official"
 (4) § 4a Abs. 1 erster Satz in der Fassung der Verordnung 187/2023 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (5) § 4a Abs. 1 erster Satz in der Fassung der Verordnung BGBl. II Nr. 20/2024 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (6) § 4a samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 205/2024 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
-(6) (Anm.: gemeint (7)) § 4a erster Satz in der Fassung der Verordnung BGBl. II Nr. 23/2025 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(7) § 4a erster Satz in der Fassung der Verordnung BGBl. II Nr. 23/2025 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(8) § 4b in der Fassung der Verordnung BGBl. II Nr. 28/2026 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40216323","since":"2019-07-01"} -->
