@@ -66,7 +66,7 @@ language_status: "official"
 § 4. Überbetriebliche Pensionskassen sind berechtigt, Pensionskassengeschäfte für Anwartschafts- und Leistungsberechtigte mehrerer Arbeitgeber durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40209121","since":"2019-01-01","amended_by":"BGBl. I Nr. 81/2018"} -->
+<!-- {"label":"§ 5","id":"NOR40275760","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Begriffsbestimmungen**
 § 5. Im Sinne dieses Bundesgesetzes sind:
@@ -94,7 +94,11 @@ Eine unbeschränkte Nachschusspflicht liegt vor, wenn jede Deckungslücke gemä�
 - 5. Herkunftsmitgliedstaat: der Mitgliedstaat, in dem die Einrichtung in ein nationales Register eingetragen oder zugelassen ist und ihre Hauptverwaltung hat;
 - 6. Tätigkeitsmitgliedstaat: der Mitgliedstaat, dessen sozial- und arbeitsrechtlichen Vorschriften für die Beziehung zwischen dem Arbeitgeber und den Arbeitnehmern für die betriebliche Altersversorgung maßgebend sind;
 - 7. Ort der Hauptverwaltung: der Ort, an dem die wichtigsten strategischen Entscheidungen getroffen werden;
-- 8. dauerhafter Datenträger: ein Medium, das es dem Anwartschafts- oder Leistungsberechtigten gestattet, an ihn persönlich gerichtete Informationen derart zu speichern, dass er sie in der Folge für eine für die Zwecke der Informationen angemessene Dauer einsehen kann, und das die unveränderte Wiedergabe der gespeicherten Informationen ermöglicht.
+- 8. dauerhafter Datenträger: ein Medium, das es dem Anwartschafts- oder Leistungsberechtigten gestattet, an ihn persönlich gerichtete Informationen derart zu speichern, dass er sie in der Folge für eine für die Zwecke der Informationen angemessene Dauer einsehen kann, und das die unveränderte Wiedergabe der gespeicherten Informationen ermöglicht;
+- 9. ESAP: das zentrale europäische Zugangsportal (European Single Access Point), das gemäß der Verordnung (EU) 2023/2859 eingerichtet wird;
+- 10. datenextrahierbares Format: ein Format gemäß Art. 2 Nr. 3 der Verordnung (EU) 2023/2859;
+- 11. maschinenlesbares Format: ein Format gemäß Art. 2 Nr. 13 der Richtlinie (EU) 2019/1024;
+- 12. ESAP-Sammelstelle: eine Sammelstelle im Sinne von Art. 2 Nr. 2 der Verordnung (EU) 2023/2859.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40209122","since":"2019-01-01","amended_by":"BGBl. I Nr. 81/2018"} -->
@@ -337,7 +341,7 @@ ersetzt werden. Die von der zuständigen Justiz- oder Verwaltungsbehörde oder d
 (7) Die in den Abs. 5 und 6 genannten Urkunden, Erklärungen und Bescheinigungen dürfen bei ihrer Vorlage nicht älter als drei Monate sein.
 
 ## § 11g
-<!-- {"label":"§ 11g","id":"NOR40209162","since":"2019-01-01","amended_by":"BGBl. I Nr. 81/2018"} -->
+<!-- {"label":"§ 11g","id":"NOR40275761","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Grundsätze der Vergütungspolitik**
 § 11g. (1) Die Pensionskasse hat für
@@ -352,6 +356,7 @@ eine Vergütungspolitik einzuführen und umzusetzen, die der Größe und interne
 - 4. die Vergütungspolitik ist mit einem soliden und wirksamen Risikomanagement vereinbar und ermutigt nicht zur Übernahme von Risiken, die mit den Risikoprofilen und Vorschriften der Pensionskasse unvereinbar sind;
 - 5. die Vergütungspolitik gilt für die Pensionskasse selbst und für die Dienstleister gemäß § 11h, sofern diese nicht in den Anwendungsbereich der Richtlinien 2009/65/EG, 2009/138/EG, 2011/61/EU, 2013/36 EU oder 2014/65/EU fallen.
 (3) Die Pensionskasse legt die allgemeinen Grundsätze der Vergütungspolitik fest, überprüft und aktualisiert sie mindestens alle drei Jahre. Die Vergütungspolitik und ihre Überwachung unterliegen klaren, transparenten und effizienten Regeln. Sofern die Verordnung (EU) 2016/679 nicht etwas anderes vorsieht, veröffentlicht die Pensionskasse Informationen zu ihrer Vergütungspolitik in regelmäßigen Abständen.
+(4) Die Pensionskasse hat ihre Vergütungspolitik gleichzeitig mit der Veröffentlichung gemäß Abs. 3 unter Berücksichtigung von § 36b zum Zwecke der Zugänglichmachung über das ESAP an die FMA zu übermitteln. Die FMA ist für diese Informationen ESAP-Sammelstelle.
 
 ## § 11h
 <!-- {"label":"§ 11h","id":"NOR40209163","since":"2019-01-01","amended_by":"BGBl. I Nr. 81/2018"} -->
@@ -906,7 +911,7 @@ Veranlagungen in Anteilscheine von Investmentfonds, Immobilienfonds und AIF sind
 - 10. Kriterien für die Aufhebung der Widmung von Wertpapieren als Daueranlage (§ 23 Abs. 1 Z 3a).
 
 ## § 25a
-<!-- {"label":"§ 25a","id":"NOR40209139","since":"2019-01-01","amended_by":"BGBl. I Nr. 81/2018"} -->
+<!-- {"label":"§ 25a","id":"NOR40275762","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Erklärung über die Grundsätze der Veranlagungspolitik**
 § 25a. (1) Die Pensionskasse hat für jede Veranlagungs- und Risikogemeinschaft eine schriftliche Erklärung über die Grundsätze der Veranlagungspolitik aufzustellen. Diese Erklärung hat jedenfalls
@@ -920,7 +925,7 @@ zu umfassen.
 (1a) Soferne die Pensionskasse mehrere VRG oder Sub-VG mit unterschiedlichen Veranlagungsstrategien (§ 12 Abs. 6 und 7) anbietet, so hat sie die unterschiedlichen Veranlagungsstrategien nach qualitativen und quantitativen Kriterien zu definieren und die Unterschiede in einer überblicksartigen Aufstellung leicht verständlich darzustellen.
 (2) Die Erklärung über die Grundsätze der Veranlagungspolitik ist unverzüglich nach einer wesentlichen Änderung der Veranlagungspolitik zu aktualisieren, mindestens aber alle drei Jahre zu überprüfen.
 (3) Die Erklärung über die Grundsätze der Veranlagungspolitik ist für jede VRG in der jeweils aktuellen Fassung öffentlich zugänglich zu machen.
-(Anm.: Abs. 4 aufgehoben durch Art. 2 Z 49, BGBl. I Nr. 81/2018)
+(4) Die Pensionskasse hat ihre Erklärung über die Grundsätze der Veranlagungspolitik gleichzeitig mit der Veröffentlichung gemäß Abs. 3 unter Berücksichtigung von § 36b zum Zwecke der Zugänglichmachung über das ESAP an die FMA zu übermitteln. Die FMA ist für diese Informationen ESAP-Sammelstelle.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40209140","since":"2019-01-01","amended_by":"BGBl. I Nr. 81/2018"} -->
@@ -1005,7 +1010,7 @@ Die Satzung kann darüber hinaus weitere Geschäfte der Zustimmung des Aufsichts
 (7) Sind nach dem abschließenden Ergebnis der Prüfung des Rechenschaftsberichtes der Veranlagungs- und Risikogemeinschaft keine Einwendungen zu erheben, so hat der Abschlußprüfer dies durch folgenden Vermerk zu bestätigen: „Die Buchführung und der Abschluß entsprechen nach meiner/unserer pflichtgemäßen Prüfung den gesetzlichen Vorschriften. Der Rechenschaftsbericht vermittelt unter Beachtung der Grundsätze ordnungsgemäßer Buchführung ein möglichst getreues Bild der Lage der Veranlagungs- und Risikogemeinschaft.“
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR40209142","since":"2019-01-01","amended_by":"BGBl. I Nr. 81/2018"} -->
+<!-- {"label":"§ 30a","id":"NOR40275763","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 § 30a. (1) Die Pensionskasse hat
 - 1. den Jahresabschluss der Pensionskasse,
@@ -1018,7 +1023,7 @@ längstens innerhalb von sechs Monaten nach Abschluss des Geschäftsjahres der F
 (3) Für die Offenlegung für Pensionskassen gilt folgendes:
 - 1. Die offenzulegende Bilanz braucht nur die mit Buchstaben und römischen Zahlen bezeichneten Posten zu enthalten und
 - 2. der offenzulegende Anhang braucht nur die Angaben gemäß § 203 Abs. 5 letzter Satz, § 222 Abs. 2, § 223 Abs. 1, 2 und 5, § 226 Abs. 1, § 237 Abs. 1 Z 1 und 6, § 239 Abs. 1 Z 1 und Abs. 2 UGB zu enthalten.
-(Anm.: Abs. 4 aufgehoben durch Art. 2 Z 57, BGBl. I Nr. 81/2018)
+(4) Die Pensionskasse hat ihren Jahresabschluss und Lagebericht gleichzeitig mit der Offenlegung gemäß § 277 UGB unter Berücksichtigung von § 36b zum Zwecke der Zugänglichmachung über das ESAP an die FMA zu übermitteln. Die FMA ist für diese Informationen ESAPSammelstelle.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40209143","since":"2018-12-01","amended_by":"BGBl. I Nr. 81/2018"} -->
@@ -1238,10 +1243,32 @@ Veranlagungs- und Risikogemeinschaften zur Gesamtanzahl der Veranlagungs- und Ri
 (3) Die FMA hat die Gliederung der Quartalsausweise durch Verordnung festzusetzen; bei der Erlassung dieser Verordnung hat sie auf das volkswirtschaftliche Interesse an einem funktionierenden Pensionskassenwesen Bedacht zu nehmen.
 
 ## § 36a
-<!-- {"label":"§ 36a","id":"NOR40209152","since":"2019-01-01","amended_by":"BGBl. I Nr. 81/2018"} -->
+<!-- {"label":"§ 36a","id":"NOR40275764","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Form der Kommunikation mit der FMA – elektronische Übermittlung**
-§ 36a. Die FMA kann durch Verordnung vorschreiben, dass die Anzeigen und Übermittlungen gemäß § 6a Abs. 1 und 2, § 7 Abs. 7, § 11f Abs. 3, § 11h Abs. 4, § 12 Abs. 5, § 12a Abs. 1 Z 6, § 21e Abs. 5, § 22a Abs. 4, § 26 Abs. 1, § 30a Abs. 1 und 1a, § 31 Abs. 2, § 33b Abs. 1 und 2 und § 36 Abs. 1 und 2 ausschließlich in elektronischer Form zu erfolgen haben sowie bestimmten Gliederungen, technischen Mindestanforderungen und Übermittlungsmodalitäten zu entsprechen haben. Die FMA hat sich dabei an den Grundsätzen der Wirtschaftlichkeit und Zweckmäßigkeit zu orientieren und dafür zu sorgen, dass die jederzeitige elektronische Verfügbarkeit der Daten für die FMA gewährleistet bleibt und Aufsichtsinteressen nicht beeinträchtigt werden. Die FMA hat geeignete Vorkehrungen dafür zu treffen, dass sich die Meldepflichtigen oder gegebenenfalls ihre Einbringungsverantwortlichen während eines angemessenen Zeitraums im System über die Richtigkeit und Vollständigkeit der von ihnen oder ihren Einbringungsverantwortlichen erstatteten Meldedaten vergewissern können.
+§ 36a. (1) Die FMA kann durch Verordnung vorschreiben, dass die Anzeigen und Übermittlungen gemäß § 6a Abs. 1 und 2, § 7 Abs. 7, § 11f Abs. 3, § 11h Abs. 4, § 12 Abs. 5, § 12a Abs. 1 Z 6, § 21e Abs. 5, § 22a Abs. 4, § 26 Abs. 1, § 30a Abs. 1 und 1a, § 31 Abs. 2, § 33b Abs. 1 und 2 und § 36 Abs. 1 und 2 ausschließlich in elektronischer Form zu erfolgen haben sowie bestimmten Gliederungen, technischen Mindestanforderungen und Übermittlungsmodalitäten zu entsprechen haben. Die FMA hat sich dabei an den Grundsätzen der Wirtschaftlichkeit und Zweckmäßigkeit zu orientieren und dafür zu sorgen, dass die jederzeitige elektronische Verfügbarkeit der Daten für die FMA gewährleistet bleibt und Aufsichtsinteressen nicht beeinträchtigt werden. Die FMA hat geeignete Vorkehrungen dafür zu treffen, dass sich die Meldepflichtigen oder gegebenenfalls ihre Einbringungsverantwortlichen während eines angemessenen Zeitraums im System über die Richtigkeit und Vollständigkeit der von ihnen oder ihren Einbringungsverantwortlichen erstatteten Meldedaten vergewissern können.
+(2) Die FMA kann für die Übermittlung der Daten gemäß § 11g Abs. 4, § 25a Abs. 4, § 30a Abs. 4 und § 36c Abs. 1 und 2 durch Verordnung ein bestimmtes Format, zusätzlich beizufügende Metadaten und die Übermittlungsmodalitäten festlegen, wenn dies unter Berücksichtigung der unionsrechtlichen Vorgaben zweckmäßig erscheint.
+
+## § 36b
+<!-- {"label":"§ 36b","id":"NOR40275770","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
+
+**Übermittlung von Informationen für das ESAP**
+§ 36b. (1) Die Informationen gemäß § 11g Abs. 4, § 25a Abs. 4 und § 30a Abs. 4 sind in einem datenextrahierbaren Format oder, sofern nach Unionsrecht, insbesondere nach den gemäß Art. 63a Abs. 5 der Richtlinie (EU) 2016/2341 erlassenen technischen Durchführungsstandards, vorgeschrieben, in einem maschinenlesbaren Format an die jeweilige ESAPSammelstelle zu übermitteln und haben folgende Metadaten zu enthalten:
+- 1. alle Namen der Pensionskasse, auf die sich die Informationen beziehen,
+- 2. die Rechtsträgerkennung der Pensionskasse gemäß Art. 7 Abs. 4 Buchstabe b der Verordnung (EU) 2023/2859,
+- 3. die Größenklasse der Pensionskasse gemäß Art. 7 Abs. 4 Buchstabe d der Verordnung (EU) 2023/2859,
+- 4. die Art der Informationen gemäß der Einstufung in Art. 7 Abs. 4 Buchstabe c der Verordnung (EU) 2023/2859,
+- 5. eine Angabe, ob die Informationen personenbezogene Daten enthalten,
+- 6. weitere Angaben aufgrund eines gemäß Art. 63a Abs. 5 Buchstabe a der Richtlinie (EU) 2016/2341 erlassenen technischen Durchführungsstandards.
+(2) Für die Zwecke von Abs. 1 Z 2 sind Pensionskassen verpflichtet sich eine Rechtsträgerkennung ausstellen zu lassen.
+(3) Die FMA ist als datenschutzrechtliche Verantwortliche gemäß Art. 4 Z 7 Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, im Zusammenhang mit den Aufgaben gemäß § 11g Abs. 4, § 25a Abs. 4 und § 30a Abs. 4 zur Verarbeitung von personenbezogenen Daten im Sinne der Datenschutz-Grundverordnung ermächtigt.
+
+## § 36c
+<!-- {"label":"§ 36c","id":"NOR40275771","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
+
+§ 36c. (1) Die FMA ist ESAPSammelstelle gemäß Art. 18a Abs. 3 der Verordnung (EU) 2019/2088 für Pensionskassen.
+(2) Die FMA ist ESAPSammelstelle gemäß Art. 3 Abs. 2 der Verordnung (EU) 2023/2859 für die Erhebung freiwillig übermittelter, in der Richtlinie (EU) 2016/2341 angeführter, sowie für die Erhebung freiwillig übermittelter, in der Verordnung (EU) 2019/2088 angeführter Informationen, sofern diese von Pensionskassen übermittelt werden.
+(3) Die FMA ist als datenschutzrechtliche Verantwortliche gemäß Art. 4 Z 7 der Datenschutz-Grundverordnung im Zusammenhang mit den Aufgaben gemäß Abs. 1 und 2 zur Verarbeitung von personenbezogenen Daten im Sinne der Datenschutz-Grundverordnung ermächtigt.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40119888","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
@@ -1316,7 +1343,7 @@ ___________
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 8/2005)
 
 ## § 46a
-<!-- {"label":"§ 46a","id":"NOR40243413","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
+<!-- {"label":"§ 46a","id":"NOR40275765","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 § 46a. (1) Wer als Verantwortlicher (§ 9 VStG) einer Pensionskasse
 - 1. die Anzeige der beabsichtigten Tätigkeit im Hoheitsgebiet eines anderen Mitgliedstaates nach § 11a Abs. 2 und 3 unterlässt;
@@ -1341,8 +1368,12 @@ ___________
   - a) bei ökologisch nachhaltigen Investitionen gemäß Art. 5 der Verordnung (EU) 2020/852,
   - b) bei Finanzprodukten, mit denen ökologische Merkmale gemäß Art. 6 der Verordnung (EU) 2020/852 beworben werden oder
   - c) bei anderen Finanzprodukten gemäß Art. 7 der Verordnung (EU) 2020/852
-verstößt,
-begeht eine Verwaltungsübertretung und ist von der FMA hinsichtlich der Z 1, 2, 4, 6 bis 8, 10, 12, 13 und 15 bis 17 mit Geldstrafe bis zu 6 000 Euro, hinsichtlich der Z 3, 5, 9, 11 und 14 mit Geldstrafe bis zu 30 000 Euro und hinsichtlich der Z 18 und 19 mit Geldstrafe bis zu 60 000 Euro zu bestrafen.
+verstößt;
+- 20. der Pflicht zur Übermittlung der Vergütungspolitik gemäß § 11g Abs. 4, der Veranlagungspolitik gemäß § 25a Abs. 4 und des Jahresabschlusses und Lageberichts gemäß § 30a Abs. 4 jeweils in dem gemäß § 36b vorgeschriebenen Format an die FMA nicht nachkommt;
+- 21. der Pflicht, sich gemäß § 36b Abs. 2 eine Rechtsträgerkennung ausstellen zu lassen, nicht nachkommt;
+- 22. der Pflicht zur Übermittlung der in Art. 3 Abs. 1 und 2, Art. 4 Abs. 1, 3 und 4, Art. 5 Abs. 1 und Art. 10 Abs. 1 der Verordnung (EU) 2019/2088 genannten Informationen gemäß Art. 18a Abs. 1 der Verordnung (EU) 2019/2088 an die FMA nicht nachkommt; oder
+- 23. der Pflicht, sich gemäß Art. 18a Abs. 2 der Verordnung (EU) 2019/2088 eine Rechtsträgerkennung ausstellen zu lassen, nicht nachkommt,
+begeht eine Verwaltungsübertretung und ist von der FMA hinsichtlich der Z 1, 2, 4, 6 bis 8, 10, 12, 13 und 15 bis 17 mit Geldstrafe bis zu 6 000 Euro, hinsichtlich der Z 3, 5, 9, 11 und 14 mit Geldstrafe bis zu 30 000 Euro und hinsichtlich der Z 18 bis 23 mit Geldstrafe bis zu 60 000 Euro zu bestrafen.
 (2) Wer in Ausübung einer Schlüsselfunktion gemäß § 21 Abs. 1 die schriftliche Anzeige von in § 21 Abs. 4 genannten Sachverhalten an die FMA unterlässt, begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 30 000 Euro zu bestrafen.
 (3) Wer als Abschlussprüfer die unverzügliche schriftliche Anzeige von in § 31 Abs. 3 genannten Sachverhalten an die FMA unterlässt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 60 000 Euro zu bestrafen.
 (4) Wer als Verantwortlicher (§ 9 VStG) einer Depotbank erforderliche Maßnahmen nach § 26 Abs. 2 unterlässt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 60 000 Euro zu bestrafen.
@@ -1360,7 +1391,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA hinsichtlich der Z 1, 2,
 § 47a. Die von der FMA gemäß § 46a Abs. 1 Z 3 bis 6, 9 bis 11, 17 und 19 und Abs. 2 verhängten Geldstrafen fließen dem Bund zu.
 
 ## § 47b
-<!-- {"label":"§ 47b","id":"NOR40209189","since":"2019-01-01","amended_by":"BGBl. I Nr. 81/2018"} -->
+<!-- {"label":"§ 47b","id":"NOR40275766","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Veröffentlichung von Maßnahmen und Sanktionen**
 § 47b. (1) Die FMA hat rechtskräftig angeordnete Maßnahmen nach § 33 Abs. 4, 5 und 6 sowie rechtskräftig verhängte Geldstrafen wegen Verstößen gemäß § 46a mitsamt der Identität der betroffenen Person unter Anführung der Art und des Charakters des zu Grunde liegenden Verstoßes auf der Internetseite der FMA bekannt zu machen, nachdem die betreffende Person über die Entscheidung, mit der die Maßnahme oder Sanktion verhängt wurde, unterrichtet wurde (Veröffentlichung). Die Veröffentlichung ist auch um jede gerichtliche dem Grunde nach bestätigende Entscheidung zu ergänzen.
@@ -1374,6 +1405,12 @@ Wird entschieden, eine Sanktion oder eine andere Maßnahme in anonymisierter For
 (3) Abs. 1 und 2 gelten nicht für Entscheidungen, mit denen Maßnahmen mit Ermittlungscharakter verhängt werden.
 (4) Der von der Veröffentlichung Betroffene kann eine Überprüfung der Rechtmäßigkeit der Veröffentlichung gemäß Abs. 1 in einem bescheidmäßig zu erledigenden Verfahren bei der FMA beantragen. Die FMA hat diesfalls die Einleitung eines solchen Verfahrens in gleicher Weise bekannt zu machen. Wird im Rahmen der Überprüfung die Rechtswidrigkeit der Veröffentlichung festgestellt, so hat die FMA die Veröffentlichung richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen.
 (5) Die FMA hat jede Veröffentlichung gemäß dieser Bestimmung fünf Jahre auf der Internetseite der FMA zugänglich zu machen. Eine Veröffentlichung personenbezogener Daten ist nur solange aufrecht zu erhalten, so lange nicht eines der Kriterien gemäß Abs. 2 Z 1 bis 3 erfüllt werden würde.
+(6) Die FMA ist ESAPSammelstelle für die Informationen gemäß Abs. 1 und 2 und hat diese Informationen im ESAP zugänglich zu machen. Die Informationen sind in einem datenextrahierbaren Format bereitzustellen und haben folgende Metadaten zu enthalten:
+- 1. alle Namen der Personen, gegen die die Sanktion oder andere Maßnahme verhängt wurde und auf die sich die Informationen beziehen,
+- 2. soweit verfügbar, die Rechtsträgerkennung gemäß Art. 7 Abs. 4 Buchstabe b der Verordnung (EU) 2023/2859 der Person, gegen die die Sanktion oder andere Maßnahme verhängt wurde,
+- 3. die Art der Informationen gemäß der Einstufung in Art. 7 Abs. 4 Buchstabe c der Verordnung (EU) 2023/2859 und
+- 4. eine Angabe, ob die Informationen personenbezogene Daten enthalten.
+(7) Die FMA ist als datenschutzrechtliche Verantwortliche gemäß Art. 4 Z 7 Datenschutz-Grundverordnung im Zusammenhang mit den Aufgaben gemäß Abs. 6 zur Verarbeitung von personenbezogenen Daten im Sinne der Datenschutz-Grundverordnung ermächtigt.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40118732","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
@@ -1504,27 +1541,29 @@ Die Frist für die Übermittlung der Daten betreffend das Geschäftsjahr 2019 be
 § 49a. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 49b
-<!-- {"label":"§ 49b","id":"NOR40263603","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
+<!-- {"label":"§ 49b","id":"NOR40275767","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Verweise und Verordnungen**
 § 49b. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 (1a) Soweit in diesem Bundesgesetz auf folgende Rechtsakte der Europäischen Union verwiesen wird, sind diese, sofern nichts Anderes angeordnet ist, in der nachfolgend genannten Fassung anzuwenden:
-- 1. Richtlinie (EU) 2016/2341 über die Tätigkeiten und die Beaufsichtigung von Einrichtungen der betrieblichen Altersversorgung, ABl. Nr. L 354 vom 23.12.2016 S. 37;
+- 1. Richtlinie (EU) 2016/2341 über die Tätigkeiten und die Beaufsichtigung von Einrichtungen der betrieblichen Altersversorgung, ABl. Nr. L 354 vom 23.12.2016 S. 37, in der Fassung der Richtlinie (EU) 2023/2864, ABl. Nr. L 2023/2864 vom 20.12.2023;
 - 2. Richtlinie 2009/65/EG zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW), ABl. Nr. L 302 vom 17.11.2009 S. 32, zuletzt geändert durch die Richtlinie 2014/91/EU, ABl. Nr. L 257 vom 28.08.2014 S. 186;
 - 3. Richtlinie 2009/138/EG betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II), ABl. L 335 vom 25.11.2009 S. 1, zuletzt geändert durch die Richtlinie (EU) 2016/2341, ABl. Nr. L 354 vom 23.12.2016 S. 37;
 - 4. Richtlinie 2011/61/EU über die Verwalter alternativer Investmentfonds und zur Änderung der Richtlinien 2003/41/EG und 2009/65/EG und der Verordnungen (EG) Nr. 1060/2009 und (EU) Nr. 1095/2010, ABl. Nr. L 174 vom 01.07.2011 S. 1, zuletzt geändert durch die Richtlinie 2014/65/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349;
 - 5. Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.06.2013 S. 338, zuletzt geändert durch die Richtlinie 2014/59/EU, ABl. Nr. L 173 vom 12.06.2014 S. 190, in der Fassung der Berichtigung, ABl. Nr. L 20 vom 15.01.2017 S. 1;
 - 6. Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, zuletzt geändert durch die Richtlinie (EU) 2016/1034, ABl. Nr. L 175 vom 23.06.2016 S. 8, in der Fassung der Berichtigung, ABl. Nr. L 64 vom 10.03.2017 S. 116;
 - 7. Verordnung (EU) Nr. 1094/2010 vom 24. November 2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/79/EG der Kommission – ABl. Nr. L 331 vom 15.12.2010, S. 48, zuletzt geändert durch die Richtlinie 2014/51/EU, ABl. Nr. L 153 vom 22.05.2014, S 1;
-- 8. Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1;
+- 8. Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 74 vom 04.03.2021 S. 35;
 - 9. Verordnung (EU) 2018/231 über die statistischen Berichtspflichten der Altersvorsorgeeinrichtungen (EZB/2018/2), ABl. Nr. L 45 vom 17.2.2018 S. 3;
-- 10. Verordnung (EU) 2019/2088 über nachhaltigkeitsbezogene Offenlegungspflichten im Finanzdienstleistungssektor, ABl. Nr. L 17 vom 09.12.2019 S. 1, in der Fassung der Verordnung (EU) 2020/852, ABl. Nr. L 198 vom 22.06.2020 S. 13;
+- 10. Verordnung (EU) 2019/2088 über nachhaltigkeitsbezogene Offenlegungspflichten im Finanzdienstleistungssektor, ABl. Nr. L 17 vom 09.12.2019 S. 1, in der Fassung der Verordnung (EU) 2023/2869, ABl. Nr. L 2023/2869 vom 20.12.2023;
 - 11. Verordnung (EU) 2020/852 über die Einrichtung eines Rahmens zur Erleichterung nachhaltiger Investitionen und zur Änderung der Verordnung (EU) 2019/2088, ABl. Nr. L 198 vom 22.06.2020 S. 13;
-- 12. Verordnung (EU) 2022/2554 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011, ABl. Nr. L 333 vom 27.12.2022 S. 1.
+- 12. Verordnung (EU) 2022/2554 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011, ABl. Nr. L 333 vom 27.12.2022 S. 1,
+- 13. Verordnung (EU) 2023/2859 zur Einrichtung eines zentralen europäischen Zugangsportals für den zentralisierten Zugriff auf öffentlich verfügbare, für Finanzdienstleistungen, Kapitalmärkte und Nachhaltigkeit relevante Informationen, ABl. Nr. L 2023/2859 vom 20.12.2023, in der Fassung der Richtlinie (EU) 2024/1760, ABl. Nr. L 2024/1760 vom 05.07.2024;
+- 14. Richtlinie (EU) 2023/2864 zur Änderung bestimmter Richtlinien in Bezug auf die Einrichtung und die Funktionsweise des zentralen europäischen Zugangsportals, ABl. Nr. L 2023/2864 vom 20.12.2023, in der Fassung der Berichtigung ABl. Nr. L 2024/90411 vom 15.07.2024.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden.
 
 ## § 49c
-<!-- {"label":"§ 49c","id":"NOR40263604","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
+<!-- {"label":"§ 49c","id":"NOR40275768","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Umsetzungshinweis**
 § 49c. (1) Durch das Bundesgesetz BGBl. Nr. 8/2005 wird die Richtlinie 2003/41/EG über die Tätigkeiten und die Beaufsichtigung von Einrichtungen der betrieblichen Altersversorgung, ABl. Nr. L 235 vom 23.09.2003, S 10, umgesetzt.
@@ -1534,6 +1573,7 @@ Die Frist für die Übermittlung der Daten betreffend das Geschäftsjahr 2019 be
 - 1. der Verordnung (EU) 2019/2088 über nachhaltigkeitsbezogene Offenlegungspflichten im Finanzdienstleistungssektor, ABl. Nr. L 17 vom 09.12.2019 S. 1, in der Fassung der Verordnung (EU) 2020/852, ABl. Nr. L 198 vom 22.06.2020 S. 13, und
 - 2. der Verordnung (EU) 2020/852 über die Einrichtung eines Rahmens zur Erleichterung nachhaltiger Investitionen und zur Änderung der Verordnung (EU) 2019/2088, ABl. Nr. L 198 vom 22.06.2020 S. 13.
 (5) Das Bundesgesetz BGBl. I Nr. 112/2024 dient der Umsetzung der Richtlinie (EU) 2022/2556 zur Änderung der Richtlinien 2009/65/EG, 2009/138/EG, 2011/61/EU, 2013/36/EU, 2014/59/EU, 2014/65/EU, (EU) 2015/2366 und (EU) 2016/2341 hinsichtlich der digitalen operationalen Resilienz im Finanzsektor, ABl. Nr. L 333 vom 27.12.2022 S. 153.
+(6) Das Bundesgesetz BGBl. I Nr. 5/2026 dient der Umsetzung der Richtlinie (EU) 2023/2864 zur Änderung bestimmter Richtlinien in Bezug auf die Einrichtung und die Funktionsweise des zentralen europäischen Zugangsportals, ABl. Nr. L 2023/2864 vom 20.12.2023, in der Fassung der Berichtigung ABl. Nr. L 2024/90411 vom 15.07.2024, und dem wirksamen Vollzug der Verordnung (EU) 2023/2859.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40062643","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
@@ -1546,7 +1586,7 @@ Die Frist für die Übermittlung der Daten betreffend das Geschäftsjahr 2019 be
 - 4. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40263605","since":"2024-07-20","amended_by":"BGBl. I Nr. 112/2024"} -->
+<!-- {"label":"§ 51","id":"NOR40275769","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Inkrafttreten; Außerkrafttreten**
 § 51. (1) Dieses Bundesgesetz tritt mit 1. Juli 1990 in Kraft, die §§ 2 Abs. 2, 24 Abs. 1, 3, 4, 6 und 7 sowie 48 in der Fassung des Bundesgesetzes BGBl. Nr. 20/1992 treten mit 1. Jänner 1991 in Kraft.
@@ -1594,6 +1634,7 @@ Die Frist für die Übermittlung der Daten betreffend das Geschäftsjahr 2019 be
 (43) § 5 Z 2a und 4 bis 8, § 6 Abs. 1, § 7 Abs. 1, 2a, 6 und 7, § 8 Abs. 2 Z 1 und Abs. 4, § 9 Z 6 und 9, § 11a Abs. 2 Z 2, Abs. 6 und 7, § 11b Abs. 1, 4, 5 und 9, §§ 11c bis 11h samt Überschriften, § 12 Abs. 1, § 12a Abs. 1 Z 5, § 14 Abs. 1 und 2, § 16a Abs. 4b, § 17, Abs. 1a bis 1c, § 19 Abs. 1a, 2, 2a, 3 bis 5b und 6, § 20 Abs. 1, 2a Z 2 und Abs. 3, § 21 samt Überschrift, §§ 21a bis 21e samt Überschriften, § 22a samt Überschrift, § 23 Abs. 1 Z 3, § 24a Abs. 8, § 25, § 25a Abs. 3, § 26 Abs. 1, 1a bis 1c und 4 bis 6, § 30 Abs. 4 und 5, § 30a Abs. 1, 1a und 2, § 33 Abs. 2 bis 2b, 3 und 8, § 33a Abs. 1, 3 Z 1 und 1a und Abs. 5, § 33c Abs. 5, § 33f Abs. 5, § 33g Abs. 1, 2 Z 1 und Abs. 4, §§ 33h und 33i samt Überschriften, § 34, § 35 Abs. 1, § 36, § 36a, § 46a Abs. 1 und 2, § 47, §§ 47a und 47b samt Überschriften, § 49 Abs. 3 und § 49b Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2018 treten mit 1. Jänner 2019 in Kraft. § 9 Z 10, § 11a Abs. 8, § 19 Abs. 7, § 20a samt Überschrift, § 25a Abs. 4, § 30a Abs. 4, § 32 samt Überschrift, § 33 Abs. 8a und 8b, die Anlage 1 und 2 zu Artikel I, § 30, sowie die Verordnung der Finanzmarktaufsichtsbehörde (FMA) über Mindeststandards für das Risikomanagement bei Pensionskassen, BGBl. II Nr. 360/2006, zuletzt geändert durch BGBl. II Nr. 145/2015, treten mit Ablauf des 31. Dezember 2018 außer Kraft.
 (44) § 7 Abs. 2, Z 9 Z 10, § 19 Abs. 2 Z 2 und 2a, § 30 Abs. 3, § 33 Abs. 2c und 2d, § 46a Abs. 1, § 49b Abs. 1 Z 9 bis 11 und § 49c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2022 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 12a Abs. 1 Z 8 tritt mit Ablauf des Tages der Kundmachung außer Kraft.
 (45) § 11e Abs. 5, § 49b Abs. 1a Z 11 und 12 und § 49c Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2024 treten mit 17. Jänner 2025 in Kraft.
+(46) § 5 Z 8 bis 12, § 11g Abs. 4, § 25a Abs. 4, § 30a Abs. 4, § 36a, § 36b, § 36c, § 46a Abs. 1 Z 19 bis 23, § 46a Abs. 1 Schlussteil, § 47b Abs. 6 und 7, § 49b Abs. 1a Z 1, 8, 10, 12 bis 14 und § 49c Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 11g Abs. 4, § 25a Abs. 4, § 30a Abs. 4, § 36b Abs. 1 und 2 und § 47b Abs. 6 in der Fassung BGBl. I Nr. 5/2026 sind ab 10. Jänner 2030 anzuwenden. Die FMA hat der Europäische Wertpapier- und Marktaufsichtsbehörde (ESMA) bis zum 9. Jänner 2028 mitzuteilen, dass sie ESAPSammelstelle gemäß Art. 18a Abs. 3 der Verordnung (EU) 2019/2088 für Pensionskassen ist und bis zum 9. Jänner 2030 mitzuteilen, dass sie ESAP-Sammelstelle für die Informationen gemäß Art. 63a Abs. 3 der Richtlinie (EU) 2016/2341 ist und dass sie ESAPSammelstelle gemäß Art. 3 Abs. 2 der Verordnung (EU) 2023/2859 für die Erhebung freiwillig übermittelter, in der Richtlinie (EU) 2016/2341, sowie für die Erhebung freiwillig übermittelter, in der Verordnung (EU) 2019/2088 angeführter Informationen, sofern sie von Pensionskassen übermittelt werden, ist.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40209190","since":"2018-12-01"} -->
