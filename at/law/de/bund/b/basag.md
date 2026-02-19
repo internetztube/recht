@@ -238,7 +238,7 @@ Auf Rechtsträger gemäß Z 2 bis 4 ist dieses Bundesgesetz nur dann anzuwenden,
 - 3. einen Rechtsanwalt, einen Wirtschaftsprüfer, eine Wirtschaftsprüfungsgesellschaft oder einen sonstigen fachlich geeigneten Sachverständigen zur Überwachung der von der Europäischen Kommission auferlegten Pflichten im Rahmen des Art. 19 Abs. 3 der Verordnung (EU) Nr. 806/2014 als Treuhänder oder andere unabhängige Person beauftragen. Diese Personen handeln diesfalls als Organe der Abwicklungsbehörde.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40166952","since":"2015-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40275800","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **2. Teil**
 **Vorbereitung**
@@ -256,7 +256,7 @@ Bei der Festlegung der Planinhalte haben die FMA und die Abwicklungsbehörde auf
 (2) Die FMA und die Abwicklungsbehörde haben bei der Festlegung gemäß Abs. 1 Folgendes zu berücksichtigen:
 - 1. die Auswirkungen, die der Ausfall eines Instituts aufgrund der Art seiner Geschäftstätigkeiten, seiner Beteiligungsstruktur, seiner Rechtsform, seines Risikoprofils, seiner Größe und seines Rechtsstatus, seiner Verflechtungen mit anderen Instituten oder dem Finanzsystem, des Umfangs und der Komplexität seiner Tätigkeiten, seiner Mitgliedschaft in einem institutsbezogenen Sicherungssystem gemäß Art. 113 Abs. 7 der Verordnung (EU) Nr. 575/2013 oder anderen gemeinsamen Systemen der wechselseitigen Solidarität gemäß Art. 113 Abs. 6 der Verordnung (EU) Nr. 575/2013 und der Erbringung von Wertpapierdienstleistungen oder der Ausübung von Anlagetätigkeiten gemäß Art. 4 Abs. 1 Nr. 2 der Richtlinie 2014/65/EU haben könnte; und
 - 2. die Frage, ob der Ausfall und die anschließende Verwertung im Wege eines Konkursverfahrens wahrscheinlich erhebliche nachteilige Auswirkungen auf die Finanzmärkte, auf andere Institute, die Refinanzierungsbedingungen oder die Gesamtwirtschaft hätten.
-(3) Die FMA und die Abwicklungsbehörde haben bei der Festlegung gemäß Abs. 1 und 2 eine gutachterliche Äußerung der Oesterreichischen Nationalbank einzuholen. Die FMA kann zum Zwecke der Festlegung gemäß Abs. 1 und 2 und die Abwicklungsbehörde zum Zwecke der Festlegung gemäß Abs. 1 Z 3 und Abs. 2 eine Verordnung erlassen, sofern diese Festlegungen für ein Vielzahl von Instituten erfolgen.
+(3) Die FMA und die Abwicklungsbehörde haben bei der Festlegung gemäß Abs. 1 und 2 eine gutachterliche Äußerung der Oesterreichischen Nationalbank einzuholen. Diese Verpflichtung besteht nicht in Bezug auf CRRWertpapierfirmen gemäß § 2 Z 3. Die FMA kann zum Zwecke der Festlegung gemäß Abs. 1 und 2 und die Abwicklungsbehörde zum Zwecke der Festlegung gemäß Abs. 1 Z 3 und Abs. 2 eine Verordnung erlassen, sofern diese Festlegungen für ein Vielzahl von Instituten erfolgen.
 (4) Die FMA und die Abwicklungsbehörde haben die EBA darüber zu unterrichten, wie sie Abs. 1 und 2 sowie die §§ 6 und 7 auf die Institute in ihrem Hoheitsgebiet anwenden.
 
 ## § 4a
@@ -1992,27 +1992,27 @@ festzulegen.
 (3) Ist die Abwicklungsbehörde die für eine Abwicklungsgruppe, die ein Kreditinstitutsverbund gemäß § 30a BWG ist, zuständige Abwicklungsbehörde, hat sie unter Berücksichtigung der Merkmale des § 30a Abs. 10 BWG und der von ihr bevorzugten Abwicklungsstrategie festzulegen, welche Unternehmen dieser Abwicklungsgruppe in welcher Höhe und Weise § 102 Abs. 4 bis 12 und § 103 Abs. 1 zu erfüllen haben, um zu gewährleisten, dass die Abwicklungsgruppe gesamthaft die Anforderungen gemäß Abs. 1 und 2 erfüllt.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40270430","since":"2025-07-24","amended_by":"BGBl. I Nr. 34/2025"} -->
+<!-- {"label":"§ 105","id":"NOR40275801","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Mindestbetrag an Eigenmitteln und berücksichtigungsfähigen Verbindlichkeiten bei Unternehmen, die selbst keine Abwicklungseinheiten sind**
 § 105. (1) Institute, die Tochterunternehmen einer Abwicklungseinheit oder eines Drittlandunternehmens aber selbst keine Abwicklungseinheiten sind, haben den in § 102 festgelegten Anforderungen auf Ebene des Einzelunternehmens nachzukommen.
 (2) Nach Anhörung der FMA kann die Abwicklungsbehörde einem Unternehmen gemäß § 1 Abs. 1 Z 2, 3 oder 4, das ein Tochterunternehmen einer Abwicklungseinheit aber selbst keine Abwicklungseinheit ist, einen Mindestbetrag an Eigenmitteln und berücksichtigungsfähigen Verbindlichkeiten vorschreiben.
 (3) Abweichend von Abs. 1 haben EUMutterunternehmen, die selbst keine Abwicklungseinheiten, aber Tochterunternehmen von Drittlandunternehmen sind, den in den §§ 102 und 103 festgelegten Anforderungen auf konsolidierter Basis nachzukommen.
-(3a) Abweichend von Abs. 1 und 2 kann die Abwicklungsbehörde beschließen, die in § 102 festgelegte Anforderung für die in der Z 1 genannten Tochterunternehmen auf konsolidierter Basis festzulegen, wenn die Abwicklungsbehörde zum Schluss kommt, dass alle folgenden Bedingungen erfüllt sind:
+(3a) Abweichend von Abs. 1 und 2 kann die Abwicklungsbehörde beschließen, die in § 102 festgelegte Anforderung für die in Abs. 1 und 2 genannten Tochterunternehmen auf konsolidierter Basis festzulegen, wenn die Abwicklungsbehörde zum Schluss kommt, dass alle folgenden Bedingungen erfüllt sind:
 - 1. Das Tochterunternehmen erfüllt eine der folgenden Bedingungen:
   - a) Das Tochterunternehmen wird direkt von der Abwicklungseinheit gehalten, wobei
     - aa) die Abwicklungseinheit eine EU-Mutterfinanzholdinggesellschaft oder eine gemischte EU-Mutterfinanzholdinggesellschaft ist;
     - bb) das Tochterunternehmen und die Abwicklungseinheit haben ihren Sitz in demselben Mitgliedstaat und sind Teil derselben Abwicklungsgruppe;
     - cc) die Abwicklungseinheit ist selbst außer an dem betroffenen Tochterunternehmen weder unmittelbar an einem Tochterinstitut noch einem anderen Tochterunternehmen gemäß § 1 Abs. 1, das selbst Anforderungen gemäß § 102 zu erfüllen hat, beteiligt;
     - dd) das Tochterunternehmen wäre nach Einschätzung der Abwicklungsbehörde unverhältnismäßig stark von den Abzugsregelungen des Art. 72e Abs. 5 der Verordnung (EU) Nr. 575/2013 betroffen;
-  - b) das Tochterunternehmen unterliegt der Anforderung gemäß § 70b BWG nur auf konsolidierter Basis und die Festlegung der Anforderung gemäß § 102 auf konsolidierter Basis führt nicht dazu, dass der Rekapitalisierungsbedarf der Teilgruppe, die aus Unternehmen innerhalb des betreffenden Konsolidierungskreises besteht, für die Zwecke des § 102 Abs. 1 Z 2 zu hoch angesetzt wird, insbesondere wenn im selben Konsolidierungskreis vorwiegend Abwicklungseinheiten vertreten sind oder
+  - b) das Tochterunternehmen unterliegt der Anforderung gemäß § 70b BWG nur auf konsolidierter Basis und die Festlegung der Anforderung gemäß § 102 auf konsolidierter Basis führt nicht dazu, dass der Rekapitalisierungsbedarf der Teilgruppe, die aus Unternehmen innerhalb des betreffenden Konsolidierungskreises besteht, für die Zwecke des § 102 Abs. 1 Z 2 zu hoch angesetzt wird, insbesondere wenn im selben Konsolidierungskreis vorwiegend Liquidationseinheiten vertreten sind oder
 - 2. die Einhaltung der Anforderung gemäß § 102 auf konsolidierter Basis anstelle der Einhaltung dieser Anforderungen auf Einzelbasis beeinträchtigt nicht wesentlich eines der Folgenden:
   - a) die Glaubwürdigkeit und Durchführbarkeit der Gruppenabwicklungsstrategie;
   - b) die Fähigkeit des Tochterunternehmens, seine Eigenmittelanforderung nach Ausübung der Herabschreibungs- und Umwandlungsbefugnisse zu erfüllen;
   - c) die Angemessenheit der internen Verlusttragungs- und Rekapitalisierungsmechanismen, einschließlich der Herabschreibung oder Umwandlung (§§ 70 bis 73) relevanter Kapitalinstrumente und berücksichtigungsfähiger Verbindlichkeiten des betreffenden Tochterunternehmens oder anderer Unternehmen der Abwicklungsgruppe.
 (4) Abwicklungsgruppen, die gemäß § 2 Z 82b lit. b bestimmt wurden, Kreditinstitute, die einer Zentralorganisation ständig zugeordnet, selbst aber keine Abwicklungseinheiten sind, eine Zentralorganisation, die keine Abwicklungseinheit ist, sowie alle Abwicklungseinheiten, die nicht den Anforderungen des § 104 Abs. 3 unterliegen, haben § 102 Abs. 15 bis 21 auf Ebene des Einzelunternehmens nachzukommen.
 (5) Für ein Unternehmen gemäß Abs. 1 bis 4 wird der Mindestbetrag an Eigenmitteln und berücksichtigungsfähigen Verbindlichkeiten gemäß den §§ 105b und 137, je nach Anwendbarkeit, und anhand der in § 102 festgelegten Anforderungen bestimmt.
-(5a) Erfüllt ein in Abs. 1 genanntes Unternehmen die in § 100 Abs. 1 genannte Anforderung auf konsolidierter Basis, so umfasst der Mindestbetrag an Eigenmitteln und berücksichtigungsfähigen Verbindlichkeiten dieses Unternehmens die folgenden Verbindlichkeiten, die gemäß Abs. 8 Z 1 von einem in der Union niedergelassenen und in die Konsolidierung dieses Unternehmens einbezogenen Tochterunternehmen begeben wurden:
+(5a) Erfüllt ein in Abs. 1 und 2 genanntes Unternehmen die in § 100 Abs. 1 genannte Anforderung auf konsolidierter Basis, so umfasst der Mindestbetrag an Eigenmitteln und berücksichtigungsfähigen Verbindlichkeiten dieses Unternehmens die folgenden Verbindlichkeiten, die gemäß Abs. 8 Z 1 von einem in der Union niedergelassenen und in die Konsolidierung dieses Unternehmens einbezogenen Tochterunternehmen begeben wurden:
 - 1. Verbindlichkeiten, die entweder direkt oder indirekt über andere Unternehmen derselben Abwicklungsgruppe, die nicht in die Konsolidierung des Unternehmens einbezogen sind und die in § 100 Abs. 1 genannte Anforderung auf konsolidierter Basis erfüllen, an die Abwicklungseinheit begeben und von dieser erworben wurden;
 - 2. Verbindlichkeiten, die an einen der bestehenden Anteilseigner begeben wurden, der nicht Teil derselben Abwicklungsgruppe ist.
 (5b) Die Verbindlichkeiten gemäß Abs. 5a Z 1 und 2 dürfen den Betrag nicht übersteigen, der sich ergibt, wenn von dem Betrag der in § 100 Abs. 1 genannten Anforderung, die für das in die Konsolidierung einbezogene Tochterunternehmen gilt, die Summe aus Z 1 und 2 abgezogen wird:
@@ -3108,6 +3108,27 @@ Das Vorliegen der Voraussetzung gemäß Z 1 bis 3 ist durch den Bankprüfer zu b
 (5) Zur Aufgabe des Portfolioabbaus zählt es auch, Übergangsdienstleistungen an solche Dritte zu erbringen, die am letzten Bilanzstichtag vor Antragstellung in den Konzernabschluss des Instituts einbezogen waren oder nach diesem Zeitpunkt bis zur Rechtskraft des Bescheids gemäß Abs. 1 als Konzerngesellschaften gegründet wurden. Übergangsdienstleistungen sind solche Dienstleistungen, die zum Zeitpunkt der Rechtskraft des Bescheids gemäß Abs. 1 auf vertraglicher Grundlage erbracht wurden und zu deren Fortführung eine Rechtspflicht besteht.
 (6) Auf die Abbaugesellschaft und auf die Abbaueinheit gemäß § 2 des Bundesgesetzes zur Schaffung einer Abbaueinheit – GSA, BGBl. I Nr. 51/2014, sind die im 4. Teil dieses Bundesgesetzes geregelten Befugnisse und Instrumente anwendbar. § 51 Abs. 1 Z 2 ist auf die Abbaueinheit gemäß § 2 GSA nicht anzuwenden.
 
+## § 162a
+<!-- {"label":"§ 162a","id":"NOR40275805","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
+
+**Zugänglichkeit von Informationen im zentralen europäischen Zugangsportal**
+§ 162a. (1) Das betreffende Unternehmen hat die Informationen gemäß § 43 und § 105c Abs. 3 zum Zwecke der Zugänglichmachung über das zentrale europäische Zugangsportal (European Single Access Point – ESAP) gleichzeitig mit ihrer Offenlegung an die FMA als ESAPSammelstelle gemäß Art. 2 Nr. 2 der Verordnung (EU) 2023/2859 zu übermitteln.
+(2) Die Informationen sind in einem datenextrahierbaren Format gemäß Art. 2 Nr. 3 der Verordnung (EU) 2023/2859 oder, sofern nach Unionsrecht, insbesondere nach den gemäß Art. 128a Abs. 6 der Richtlinie 2014/59/EU erlassenen technischen Durchführungsstandards, vorgeschrieben, in einem maschinenlesbaren Format gemäß Art. 2 Nr. 4 der Verordnung (EU) 2023/2859 zu übermitteln und haben folgende Metadaten zu enthalten:
+- 1. alle Namen des betreffenden Unternehmens, auf das sich die Informationen beziehen;
+- 2. die Rechtsträgerkennung des betreffenden Unternehmens gemäß Art. 7 Abs. 4 Buchstabe b der Verordnung (EU) 2023/2859;
+- 3. die Größenklasse des betreffenden Unternehmens gemäß Art. 7 Abs. 4 Buchstabe d der Verordnung (EU) 2023/2859;
+- 4. die Art der Informationen gemäß der Einstufung in Art. 7 Abs. 4 Buchstabe c der Verordnung (EU) 2023/2859;
+- 5. eine Angabe, ob die Informationen personenbezogene Daten enthalten.
+(3) Für die Zwecke von Abs. 2 Z 2 ist das betreffende Unternehmen verpflichtet, sich eine Rechtsträgerkennung ausstellen zu lassen.
+(4) Die FMA ist ESAPSammelstelle gemäß Art. 2 Nr. 2 der Verordnung (EU) 2023/2859 für Informationen gemäß § 46 Abs. 5, § 47a Abs. 8, § 68 Abs. 1, § 116 Abs. 2 Z 3 und 4 und § 155. Sie hat diese über das zentrale europäische Zugangsportal zugänglich zu machen. Dabei sind die Informationen in einem datenextrahierbaren Format gemäß Art. 2 Nr. 3 der Verordnung (EU) 2023/2869 zu übermitteln und haben folgende Metadaten zu enthalten:
+- 1. alle Namen des betreffenden Instituts, auf das sich die Informationen beziehen;
+- 2. soweit verfügbar, die Rechtsträgerkennung des Instituts gemäß Art. 7 Abs. 4 Buchstabe b der Verordnung (EU) 2023/2859;
+- 3. die Art der Information gemäß der Einstufung in Art. 7 Abs. 4 Buchstabe c der Verordnung (EU) 2023/2859;
+- 4. eine Angabe, ob die Informationen personenbezogene Daten enthalten.
+(5) Die FMA ist Sammelstelle gemäß Art. 3 Abs. 2 der Verordnung (EU) 2023/2859 für die Erhebung freiwillig übermittelter, in der Richtlinie 2014/59/EU angeführter Informationen.
+(6) Die FMA ist ermächtigt, durch Verordnung die Datenformate der nach Abs. 2 und 5 übermittelten Informationen sowie beizufügende Metadaten und die Übermittlungsmodalitäten festzulegen, wenn dies unter Berücksichtigung der unionsrechtlichen Vorgaben zweckmäßig erscheint.
+(7) Die FMA ist als datenschutzrechtliche Verantwortliche gemäß Art. 4 Nummer 7 der Verordnung (EU) 2016/679 in ihrer Funktion als ESAPSammelstelle gemäß Abs. 1, 4 und 5 zur Verarbeitung von personenbezogenen Daten im Sinne der Datenschutz-Grundverordnung ermächtigt.
+
 ## § 163
 <!-- {"label":"§ 163","id":"NOR40167111","since":"2015-01-01"} -->
 
@@ -3115,7 +3136,7 @@ Das Vorliegen der Voraussetzung gemäß Z 1 bis 3 ist durch den Bankprüfer zu b
 § 163. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 164
-<!-- {"label":"§ 164","id":"NOR40263614","since":"2025-01-17","amended_by":"BGBl. I Nr. 112/2024"} -->
+<!-- {"label":"§ 164","id":"NOR40275802","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Verweise**
 § 164. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
@@ -3130,7 +3151,9 @@ Das Vorliegen der Voraussetzung gemäß Z 1 bis 3 ist durch den Bankprüfer zu b
 - 8. Verordnung (EU) 2019/2033 über Aufsichtsanforderungen an Wertpapierfirmen und zur Änderung der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 575/2013, (EU) Nr. 600/2014 und (EU) Nr. 806/2014, ABl. Nr. L 314 vom 05.12.2019 S. 1, in der Fassung der Berichtigung ABl. Nr. L 261 vom 22.07.2021 S. 60.
 - 9. Richtlinie (EU) 2019/2034 über die Beaufsichtigung von Wertpapierfirmen und zur Änderung der Richtlinien 2002/87/EG, 2009/65/EG, 2011/61/EG, 2013/36/EU, 2014/59/EU und 2014/65/EU, ABl. Nr. L 314 vom 05.12.2019 S. 64, in der Fassung der Berichtigung ABl. Nr. L 214 vom 17.06.2021, S. 74.
 - 10. Verordnung (EU) 2021/23 über einen Rahmen für die Sanierung und Abwicklung zentraler Gegenparteien und zur Änderung der Verordnungen (EU) Nr. 1095/2010, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 806/2014 und (EU) 2015/2365 sowie der Richtlinien 2002/47/EG, 2004/25/EG, 2007/36/EG, 2014/59/EU und (EU) 2017/1132, ABl. Nr. L 22 vom 22.01.2021 S. 1;
-- 11. Verordnung (EU) 2022/2554 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011, ABl. Nr. L 333 vom 27.12.2022 S. 1.
+- 11. Verordnung (EU) 2022/2554 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011, ABl. Nr. L 333 vom 27.12.2022 S. 1;
+- 12. Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 74 vom 04.03.2021 S. 35;
+- 13. Verordnung (EU) 2023/2859 zur Einrichtung eines zentralen europäischen Zugangsportals für den zentralisierten Zugriff auf öffentlich verfügbare, für Finanzdienstleistungen, Kapitalmärkte und Nachhaltigkeit relevante Informationen, ABl. Nr. L 2023/2859 vom 20.12.2023, in der Fassung der Richtlinie (EU) 2024/1760, ABl. Nr. L 2024/1760 vom 05.07.2024.
 (Anm.: Abs. 3 und 4 aufgehoben durch Art. 8 Z 17, BGBl. I Nr. 237/2022)
 
 ## § 165
@@ -3147,7 +3170,7 @@ Das Vorliegen der Voraussetzung gemäß Z 1 bis 3 ist durch den Bankprüfer zu b
 § 166. Mit der Vollziehung dieses Bundesgesetzes ist bezüglich der Befreiung von Gebühren nach dem GGG 1984 der Bundesminister für Justiz, hinsichtlich § 32 Abs. 4, § 59, § 60, § 117, § 118 Abs. 5 und § 119 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz und hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 167
-<!-- {"label":"§ 167","id":"NOR40270433","since":"2025-07-24","amended_by":"BGBl. I Nr. 34/2025"} -->
+<!-- {"label":"§ 167","id":"NOR40275803","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Inkrafttreten und Anwendung**
 § 167. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2015 in Kraft.
@@ -3164,15 +3187,17 @@ Das Vorliegen der Voraussetzung gemäß Z 1 bis 3 ist durch den Bankprüfer zu b
 (12) § 2 Z 3, 3b und 21, § 3 Abs. 5, § 4a Abs. 1 bis 4, § 50 Abs. 4 und 5, § 100 Abs. 3 bis 5, § 125 Abs. 1 bis 4, § 126 Abs. 1, 2, 5 und 6, § 127 Abs. 1, § 160 Abs. 1 und 1a, § 164 Abs. 2, § 167 und § 168 in der Fassung des Bundesgesetzes BGBl. I Nr. 237/2022 treten mit 1. Februar 2023 in Kraft. § 123 Abs. 8 und § 164 Abs. 3 und 4 treten mit Ablauf des 31. Januar 2023 außer Kraft.
 (13) § 20 Abs. 5 Z 3 und 17, Anlage zu § 9 Z 16, Anlage zu § 21 Z 14, 14a, Anlage zu § 27 Z 4 und Z 4a, § 164 Abs. 2 Z 11 und § 168 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2024 treten mit 17. Jänner 2025 in Kraft.
 (14) § 2 Z 82c, § 102 Abs. 3a bis 3e, § 103 Abs. 4, § 105 Abs. 3a, 5a und 5b, § 105b Abs. 4, § 105c Abs. 4 und 6 und § 168 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2025 treten mit Ablauf des Tages der Kundmachung in Kraft; zugleich tritt § 102 Abs. 3 außer Kraft.
+(15) Das Inhaltsverzeichnis hinsichtlich § 162a sowie § 105 Abs. 3a, Abs. 3a Z 1 lit. b und Abs. 5a, § 152 Abs. 2 Z 5 bis 7, § 162a samt Überschrift, § 164 Abs. 2 Z 11 und 12 und § 168 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 162a Abs. 4 erster Satz ist ab dem 9. Jänner 2030 anzuwenden. § 162a Abs. 1 bis 3, Abs. 4 zweiter und dritter Satz und Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 sind ab dem 10. Jänner 2030 anzuwenden. Die FMA hat der ESMA bis zum 9. Jänner 2030 mitzuteilen, dass sie Sammelstelle gemäß Art. 3 Abs. 2 der Verordnung (EU) 2023/2859 für die Erhebung freiwillig übermittelter, in der Richtlinie 2014/59/EU angeführter Informationen ist.
 
 ## § 168
-<!-- {"label":"§ 168","id":"NOR40270434","since":"2025-07-24","amended_by":"BGBl. I Nr. 34/2025"} -->
+<!-- {"label":"§ 168","id":"NOR40275804","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Umsetzungshinweis**
 § 168. (1) Mit dem Bundesgesetz BGBl. I Nr. 98/2021 wird die Richtlinie (EU) 2019/879 zur Änderung der Richtlinie 2014/59/EU in Bezug auf die Verlustabsorptions- und Rekapitalisierungskapazität von Kreditinstituten und Wertpapierfirmen und der Richtlinie 98/26/EG, ABl. Nr. L 150 vom 07.06.2019 S. 296, umgesetzt.
 (2) Mit dem Bundesgesetz BGBl. I Nr. 237/2022 wird die Richtlinie (EU) 2019/2034 über die Beaufsichtigung von Wertpapierfirmen und zur Änderung der Richtlinien 2002/87/EG, 2009/65/EG, 2011/61/EG, 2013/36/EU, 2014/59/EU und 2014/65/EU, ABl. Nr. L 314 vom 05.12.2019 S. 64, in der Fassung der Berichtigung ABl. Nr. L 214 vom 17.06.2021 S. 74, umgesetzt.
 (3) Das Bundesgesetz BGBl. I Nr. 112/2024 dient der Umsetzung der Richtlinie (EU) 2022/2556 zur Änderung der Richtlinien 2009/65/EG, 2009/138/EG, 2011/61/EU, 2013/36/EU, 2014/59/EU, 2014/65/EU, (EU) 2015/2366 und (EU) 2016/2341 hinsichtlich der digitalen operationalen Resilienz im Finanzsektor, ABl. Nr. L 333 vom 27.12.2022 S. 153.
 (4) Das Bundesgesetz BGBl. I Nr. 34/2025 dient der Umsetzung von Art. 2 der Verordnung (EU) 2022/2036 zur Änderung der Verordnung (EU) Nr. 575/2013 und der Richtlinie 2014/59/EU im Hinblick auf die aufsichtliche Behandlung global systemrelevanter Institute mit einer multiplen Abwicklungsstrategie und auf Methoden für die indirekte Zeichnung von Instrumenten, die zur Erfüllung der Mindestanforderung an Eigenmittel und berücksichtigungsfähige Verbindlichkeiten berücksichtigungsfähig sind, ABl. Nr. L 275 vom 25.10.2022 S. 1 sowie der Umsetzung von Art. 1 der Richtlinie (EU) 2024/1174 zur Änderung der Richtlinie 2014/59/EU und der Verordnung (EU) Nr. 806/2014 im Hinblick auf bestimmte Aspekte der Mindestanforderung an Eigenmittel und berücksichtigungsfähige Verbindlichkeiten, ABl. Nr. L 2024/1174 vom 22.04.2024.
+(5) Mit dem Bundesgesetz BGBl. I Nr. 5/2026 wird die Richtlinie (EU) 2023/2864 zur Änderung bestimmter Richtlinien in Bezug auf die Einrichtung und die Funktionsweise des zentralen europäischen Zugangsportals, ABl. Nr. L 2023/2864 vom 20.12.2023, in der Fassung der Berichtigung ABl. Nr. L 2024/90411 vom 15.07.2024 umgesetzt.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195726","since":"2017-07-27"} -->

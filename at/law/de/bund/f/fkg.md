@@ -21,7 +21,7 @@ language_status: "official"
 § 1. Dieses Bundesgesetz regelt die zusätzliche Beaufsichtigung der Kreditinstitute, Versicherungsunternehmen und Wertpapierfirmen eines Finanzkonglomerats. Die Beaufsichtigung nach den Branchenvorschriften bleibt durch die Bestimmungen dieses Bundesgesetzes unberührt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40249857","since":"2023-02-01","amended_by":"BGBl. I Nr. 237/2022"} -->
+<!-- {"label":"§ 2","id":"NOR40275666","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Begriffsbestimmungen**
 § 2. Für die Zwecke dieses Bundesgesetzes gelten folgende Begriffsbestimmungen:
@@ -29,7 +29,7 @@ language_status: "official"
   - a) ein Kreditinstitut gemäß Art. 4 Abs. 1 Nummer 1 der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.6.2013 S. 1, sowie
   - b) eine Vermögensverwaltungsgesellschaft im Sinne des Art. 2 Abs. 1 lit. b der Richtlinie 2009/65/EG (ABl. Nr. L 302 vom 17. November 2009, S. 32) in der Fassung der Richtlinie 2011/61/EU (ABl. Nr. L 174 vom 1. Juli 2011, S. 1) oder ein Unternehmen, das seinen Sitz in einem Drittland hat und das gemäß der Richtlinie 2009/65/EG eine Zulassung benötigen würde, wenn sich sein Sitz in einem Vertragsstaat befände.
 - 2. „Versicherungsunternehmen“ ist ein Versicherungsunternehmen im Sinne von Art. 13 Z 1, 2 oder 3 der Richtlinie 2009/138/EG (ABl. Nr. L 335 vom 17. Dezember 2009, S. 1) in der Fassung der Richtlinie 2012/23/EU (ABl. Nr. L 249 vom 14. September 2012, S. 1).
-- 3. „Wertpapierfirma“ ist eine Wertpapierfirma im Sinne des Art. 4 Abs. 1 Z 1 der Richtlinie 2004/39/EG (ABl. Nr. L 145 vom 30. April 2004, S. 1) in der Fassung der Richtlinie 2010/78/EU (ABl. Nr. L 331 vom 15. Dezember 2010, S. 120), einschließlich der in Art. 4 Nummer 25 der Verordnung (EU) Nr. 575/2013 genannten Unternehmen, oder ein Unternehmen, das seinen Sitz in einem Drittland hat und das gemäß der Richtlinie 2004/39/EG eine Zulassung benötigen würde, wenn sich sein Sitz in einem Vertragsstaat befände.
+- 3. „Wertpapierfirma“ ist eine Wertpapierfirma im Sinne des Art. 4 Abs. 1 Nr. 1 der Richtlinie 2014/65/EU (ABl. Nr. L 173 vom 12.06.2014 S. 349) in der Fassung der Richtlinie (EU) 2023/2864 (ABl. Nr. L 2023/2864 vom 20.12.2023), einschließlich der in Art. 4 Nr. 25 der Verordnung (EU) Nr. 575/2013 genannten Unternehmen, oder ein Unternehmen, das seinen Sitz in einem Drittland hat und das gemäß der Richtlinie 2014/65/EU eine Zulassung benötigen würde, wenn sich sein Sitz in einem Vertragsstaat befände.
 - 3a. „Verwalter alternativer Investmentfonds“ ist ein Verwalter alternativer Investmentfonds gemäß Art. 4 Abs. 1 lit. b, l und ab der Richtlinie 2011/61/EU oder ein Unternehmen, das seinen Sitz in einem Drittland hat und das gemäß der Richtlinie 2011/61/EU eine Zulassung benötigen würde, wenn sich sein Sitz in der Union befände.
 - 4. „Rückversicherungsunternehmen“ ist ein Rückversicherungsunternehmen im Sinne des Art. 13 Z 4, 5 oder 6 der Richtlinie 2009/138/EG oder eine Zweckgesellschaft gemäß Art. 13 Z 26 der Richtlinie 2009/138/EG.
 - 5. „Beaufsichtigte Unternehmen“ sind Kreditinstitute, Versicherungsunternehmen, Rückversicherungsunternehmen, Wertpapierfirmen und Verwalter alternativer Investmentfonds.
@@ -198,7 +198,7 @@ Die nicht konsolidierten Unternehmen des Finanzkonglomerates sind auf Grund eine
 (6) Steht an der Spitze eines Finanzkonglomerats eine gemischte Finanzholdinggesellschaft, so gelten für diese in Bezug auf gruppeninterne Transaktionen die branchenspezifischen Vorschriften der im Finanzkonglomerat mit dem höheren Anteil vertretenen Finanzbranche.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40155634","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 11","id":"NOR40275667","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Interne Kontrollmechanismen und Risikomanagement**
 § 11. (1) In den beaufsichtigten Unternehmen müssen auf Finanzkonglomeratsebene ein angemessenes Risikomanagement und angemessene interne Kontrollmechanismen sowie eine ordnungsgemäße Verwaltung und ein ordnungsgemäßes Rechnungswesen vorhanden sein.
@@ -212,6 +212,16 @@ Die nicht konsolidierten Unternehmen des Finanzkonglomerates sind auf Grund eine
 - 2. ein ordnungsgemäßes Berichtswesen und ein ordnungsgemäßes Rechnungswesen zur Ermittlung, Quantifizierung, Überwachung und Kontrolle gruppeninterner Transaktionen und der Risikokonzentration.
 (4) In den zusätzlich beaufsichtigten Unternehmen müssen angemessene interne Kontrollverfahren für die Vorlage von Informationen und Auskünften bestehen, die für die Durchführung der zusätzlichen Beaufsichtigung von Belang sind.
 (5) Die beaufsichtigten Unternehmen haben auf der Ebene des Finanzkonglomerats alljährlich entweder vollständig oder durch Verweis auf gleichwertige Informationen eine Beschreibung ihrer Rechtsstruktur sowie Governance- und Organisationsstruktur zu veröffentlichen.
+(6) Die beaufsichtigten Unternehmen haben die Beschreibung ihrer Rechtsstruktur sowie Governance- und Organisationsstruktur gleichzeitig mit der Veröffentlichung gemäß Abs. 5 zum Zwecke der Zugänglichmachung über das zentrale europäische Zugangsportal (European Single Access Point – ESAP) an die FMA zu übermitteln. Die FMA ist für diese Informationen Sammelstelle gemäß Art. 2 Nr. 2 der Verordnung (EU) 2023/2859.
+(7) Die Informationen gemäß Abs. 6 sind in einem datenextrahierbaren Format gemäß Art. 2 Nr. 3 der Verordnung (EU) 2023/2859 oder, sofern nach Unionsrecht, insbesondere nach den gemäß Art. 30b Abs. 4 der Richtlinie 2002/87/EG erlassenen technischen Durchführungsstandards, vorgeschrieben, in einem maschinenlesbaren Format gemäß Art. 2 Nr. 4 der Verordnung (EU) 2023/2859 an die FMA zu übermitteln und haben folgende Metadaten zu enthalten:
+- 1. alle Namen des beaufsichtigten Unternehmens, auf das sich die Informationen beziehen,
+- 2. die Rechtsträgerkennung des beaufsichtigten Unternehmens gemäß Art. 7 Abs. 4 Buchstabe b der Verordnung (EU) 2023/2859,
+- 3. die Größenklasse des beaufsichtigten Unternehmens gemäß Art. 7 Abs. 4 Buchstabe d der Verordnung (EU) 2023/2859,
+- 4. die Art der Informationen gemäß der Einstufung in Art. 7 Abs. 4 Buchstabe c der Verordnung (EU) 2023/2859,
+- 5. eine Angabe, ob die Informationen personenbezogene Daten enthalten,
+- 6. weitere Angaben aufgrund eines gemäß Art. 30b Abs. 4 Buchstabe a der Richtlinie 2002/87/EG erlassenen technischen Durchführungsstandards.
+(8) Für die Zwecke von Abs. 7 Z 2 sind die beaufsichtigten Unternehmen verpflichtet sich eine Rechtsträgerkennung ausstellen zu lassen.
+(9) Die FMA kann für die Übermittlung der Daten gemäß § 11 Abs. 6 und § 14 Abs. 7 durch Verordnung ein bestimmtes Format, zusätzlich beizufügende Metadaten und die Übermittlungsmodalitäten festlegen, wenn dies unter Berücksichtigung der unionsrechtlichen Vorgaben zweckmäßig erscheint.
 
 ## § 11a
 <!-- {"label":"§ 11a","id":"NOR40155638","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
@@ -267,7 +277,7 @@ Die nicht konsolidierten Unternehmen des Finanzkonglomerates sind auf Grund eine
 (4) Verfügt ein Gericht das Ruhen der Stimmrechte gemäß Abs. 3, so hat es gleichzeitig einen Treuhänder zu bestellen, der die Voraussetzungen des Abs. 1 erfüllt, und diesem die Ausübung der Stimmrechte zu übertragen. Der Treuhänder hat Anspruch auf Ersatz seiner Auslagen und auf Vergütung für seine Tätigkeit, deren Höhe vom Gericht festzusetzen ist. Die gemischte Finanzholdinggesellschaft und das zusätzlich beaufsichtigte Unternehmen haften dafür zur ungeteilten Hand. Gegen Beschlüsse, womit die Höhe der Vergütung des Treuhänders und der ihm zu ersetzenden Auslagen bestimmt wird, steht den Verpflichteten der Rekurs offen. Gegen die Entscheidung des Oberlandesgerichtes findet ein weiterer Rechtszug nicht statt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40155636","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 14","id":"NOR40275668","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Meldungen und Zugang zu Informationen**
 § 14. (1) Die zusätzlich beaufsichtigten Unternehmen haben dafür zu sorgen, dass sie Zugang zu den für die Durchführung der zusätzlichen Beaufsichtigung zweckdienlichen Informationen haben, die die in die zusätzliche Beaufsichtigung einzubeziehenden Unternehmen betreffen. Insbesondere haben sie angemessene interne Verfahren für die Vorlage diesbezüglicher Informationen und Auskünfte einzurichten.
@@ -276,6 +286,7 @@ Die nicht konsolidierten Unternehmen des Finanzkonglomerates sind auf Grund eine
 (4) Die zusätzlich beaufsichtigten Unternehmen haben Berichte nach Abs. 3 auch der Oesterreichischen Nationalbank zu übermitteln. Die Oesterreichische Nationalbank hat zu den Meldungen der FMA gutachtliche Äußerungen zu erstatten.
 (5) Die FMA hat die Meldefrist und die Gliederung der Quartalsberichte durch Verordnung festzusetzen. Bei Erlassung dieser Verordnung hat sie auf die Finanzmarktstabilität Bedacht zu nehmen. Sie ist ermächtigt, durch Verordnung auf die Übermittlung nach Abs. 3 und 4 zu verzichten. Verordnungen nach diesem Absatz bedürfen der Zustimmung des Bundesministers für Finanzen.
 (6) Die Berichte nach Abs. 3 und 4 sind in standardisierter Form elektronisch zu übermitteln. Die Übermittlung muss bestimmten, von der FMA nach Anhörung der Oesterreichischen Nationalbank bekannt zu gebenden Mindestanforderungen entsprechen.
+(7) Die FMA ist Sammelstelle gemäß Art. 3 Abs. 2 der Verordnung (EU) 2023/2859 für die Erhebung freiwillig übermittelter, in der Richtlinie 2002/87/EG angeführter Informationen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40053603","since":"2005-01-01"} -->
@@ -304,7 +315,7 @@ Anm. 1: Art. 19 Z 1 der Novelle BGBl. I Nr. 107/2017 lautet: „In § 16 Abs. 2 
 § 17. Die FMA hat jede Aufsichtsmaßnahme zu ergreifen, die sie für erforderlich hält, um ein Umgehen der Branchenvorschriften durch die von ihr beaufsichtigten Unternehmen eines Finanzkonglomerats zu verhindern und gegen ein solches Vorgehen einzuschreiten.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40249858","since":"2022-12-31","amended_by":"BGBl. I Nr. 237/2022"} -->
+<!-- {"label":"§ 18","id":"NOR40275669","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **3. HAUPTSTÜCK**
 **ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN**
@@ -320,6 +331,7 @@ Anm. 1: Art. 19 Z 1 der Novelle BGBl. I Nr. 107/2017 lautet: „In § 16 Abs. 2 
 (10) § 2 Z 9, 10, 11, 12, 12a und 14 lit. a sublit. aa und § 5 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015 treten mit 20. Juli 2015 in Kraft.
 (11) § 16 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 tritt mit 3. Jänner 2018 in Kraft. § 16 Abs. 3 und 5 tritt mit Ablauf des 2. Jänner 2018 außer Kraft.
 (12) § 2 Z 6 und § 20 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 237/2022 treten mit 1. Februar 2023 in Kraft.
+(13) § 11 Abs. 6 bis 9, § 14 Abs. 7 und § 20 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 11 Abs. 6 bis 8 sind ab 10. Jänner 2030 anzuwenden. Die FMA hat der Europäischen Wertpapier- und Marktaufsichtsbehörde (ESMA) bis zum 9. Jänner 2030 mitzuteilen, dass sie Sammelstelle gemäß Art. 3 Abs. 2 der Verordnung (EU) 2023/2859 für die Erhebung freiwillig übermittelter, in der Richtlinie 2002/87/EG angeführter Informationen ist.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40053607","since":"2005-01-01"} -->
@@ -327,10 +339,14 @@ Anm. 1: Art. 19 Z 1 der Novelle BGBl. I Nr. 107/2017 lautet: „In § 16 Abs. 2 
 § 19. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 13 Abs. 3 zweiter bis fünfter Satz und Abs. 4 der Bundesminister für Justiz, hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40249859","since":"2023-02-01","amended_by":"BGBl. I Nr. 237/2022"} -->
+<!-- {"label":"§ 20","id":"NOR40275670","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 § 20. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nicht anderes bestimmt ist, in ihrer jeweils geltenden Fassung anzuwenden.
-(2) Soweit in diesem Bundesgesetz auf die Richtlinie 2002/87/EG verwiesen wird, so ist, sofern nicht Anderes angeordnet ist, die Richtlinie 2002/87/EG über die zusätzliche Beaufsichtigung der Kreditinstitute, Versicherungsunternehmen und Wertpapierfirmen eines Finanzkonglomerats und zur Änderung der Richtlinien 73/239/EWG, 79/267/EWG, 92/49/EWG, 92/96/EWG, 93/6/EWG und 93/22/EWG und der Richtlinien 98/78/EG und 2000/12/EG, ABl. Nr. L 35 vom 11.02.2003 S. 1, in der Fassung der Richtlinie (EU) 2019/2034, ABl. Nr. L 314 vom 05.12.2019 S. 64, anzuwenden.
+(2) Soweit in diesem Bundesgesetz auf Rechtsakte der Europäischen Union verwiesen wird, sind diese, sofern nichts Anderes angeordnet ist, in der nachfolgend genannten Fassung anzuwenden:
+- 1. Richtlinie 2002/87/EG über die zusätzliche Beaufsichtigung der Kreditinstitute, Versicherungsunternehmen und Wertpapierfirmen eines Finanzkonglomerats und zur Änderung der Richtlinien 73/239/EWG, 79/267/EWG, 92/49/EWG, 92/96/EWG, 93/6/EWG und 93/22/EWG und der Richtlinien 98/78/EG und 2000/12/EG, ABl. Nr. L 35 vom 11.02.2003 S. 1, in der Fassung der Richtlinie (EU) 2023/2864, ABl. Nr. L 2023/2864 vom 20.12.2023,
+- 2. Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 074 vom 04.03.2021 S. 35,
+- 3. Verordnung (EU) 2023/2859 zur Einrichtung eines zentralen europäischen Zugangsportals für den zentralisierten Zugriff auf öffentlich verfügbare, für Finanzdienstleistungen, Kapitalmärkte und Nachhaltigkeit relevante Informationen, ABl. Nr. L 2023/2859 vom 20.12.2023, in der Fassung der Richtlinie (EU) 2024/1760, ABl. Nr. L 2024/1760 vom 05.07.2024, anzuwenden.
+- 4. Richtlinie (EU) 2023/2864 zur Änderung bestimmter Richtlinien in Bezug auf die Einrichtung und die Funktionsweise des zentralen europäischen Zugangsportals, ABl. Nr. L 2023/2864 vom 20.12.2023, in der Fassung der Berichtigung ABl. Nr. L 2024/90411 vom 15.07.2024
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195200","since":"2017-07-27"} -->
