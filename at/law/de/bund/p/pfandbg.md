@@ -400,6 +400,27 @@ Die Vermögenswerte gemäß Abs. 2 Z 1 müssen den allgemeinen Bestimmungen zur 
 - 11. die Bedingungen für mögliche Fälligkeitsverschiebungen gemäß § 22.
 (2) Die FMA kann durch Verordnung Inhalt, Gliederung, Stichtage und Fristen der Übermittlung für die Berichte und Meldungen gemäß Abs. 1 sowie ein von Abs. 1 abweichendes Meldeintervall für die Übermittlung einzelner Bereiche festsetzen. Die Meldungen gemäß Abs. 1 sind in standardisierter Form mittels elektronischer Übermittlung zu erstatten. Die Übermittlung hat bestimmten, von der FMA bekannt zu gebenden Mindestanforderungen zu entsprechen. Die FMA hat sich dabei unter Berücksichtigung der europäischen Gepflogenheiten in diesem Bereich an den Grundsätzen der Wirtschaftlichkeit und Zweckmäßigkeit zu orientieren. In der Verordnung kann auch vorgesehen werden, dass die elektronische Übermittlung von einzelnen oder allen Meldungen gemäß Abs. 1 ausschließlich an die Oesterreichische Nationalbank zu erfolgen hat, wenn dies aus Gründen der Wirtschaftlichkeit zweckmäßig ist, die jederzeitige elektronische Verfügbarkeit der Daten für die FMA gewährleistet bleibt und Aufsichtsinteressen nicht beeinträchtigt werden. Soweit eine Meldung an die OeNB verordnet ist, hat die Übermittlung bestimmten, von der FMA nach Anhörung der Oesterreichischen Nationalbank bekannt zu gebenden Mindestanforderungen zu entsprechen.
 
+## § 29a
+<!-- {"label":"§ 29a","id":"NOR40275777","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
+
+**Zugänglichkeit von Informationen im zentralen europäischen Zugangsportal**
+§ 29a. (1) Kreditinstitute, die gedeckte Schuldverschreibungen begeben dürfen, haben die Informationen gemäß § 23 zum Zwecke der Zugänglichmachung über das zentrale europäische Zugangsportal (European Single Access Point – ESAP) gleichzeitig mit ihrer Offenlegung an die FMA als ESAPSammelstelle gemäß Art. 2 Nr. 2 der Verordnung (EU) 2023/2859 zu übermitteln.
+(2) Die Informationen sind in einem datenextrahierbaren Format gemäß Art. 2 Nr. 3 der Verordnung (EU) 2023/2859 oder, sofern nach Unionsrecht, insbesondere nach den gemäß Art. 26a Abs. 5 der Richtlinie (EU) 2019/2162 erlassenen technischen Durchführungsstandards, vorgeschrieben, in einem maschinenlesbaren Format gemäß Art. 2 Nr. 4 der Verordnung (EU) 2023/2859 zu übermitteln und haben folgende Metadaten zu enthalten:
+- 1. alle Namen des Kreditinstituts, das gedeckte Schuldverschreibungen begeben darf und auf das sich die Informationen beziehen;
+- 2. die Rechtsträgerkennung des Kreditinstituts, das gedeckte Schuldverschreibungen begeben darf, gemäß Art. 7 Abs. 4 Buchstabe b der Verordnung (EU) 2023/2859;
+- 3. die Größenklasse des Kreditinstituts, das gedeckte Schuldverschreibungen begeben darf, gemäß Art. 7 Abs. 4 Buchstabe d der Verordnung (EU) 2023/2859;
+- 4. die Art der Informationen gemäß der Einstufung in Art. 7 Abs. 4 Buchstabe c der Verordnung (EU) 2023/2859;
+- 5. eine Angabe, ob die Informationen personenbezogene Daten enthalten.
+(3) Für die Zwecke von Abs. 2 Z 2 ist das Kreditinstitut, das gedeckte Schuldverschreibungen begeben darf, dazu verpflichtet, sich eine Rechtsträgerkennung ausstellen zu lassen.
+(4) Die FMA ist ESAPSammelstelle gemäß Art. 2 Nr. 2 der Verordnung (EU) 2023/2859 für Informationen gemäß § 32 Abs. 1 Z 2 und 3 und § 37 Abs. 1. Sie hat diese über das zentrale europäische Zugangsportal zugänglich zu machen. Dabei sind die Informationen in einem datenextrahierbaren Format im Sinne von Art. 2 Nr. 3 der Verordnung (EU) 2023/2859 zu übermitteln und haben folgende Metadaten zu enthalten:
+- 1. alle Namen des Kreditinstituts, das gedeckte Schuldverschreibungen begeben darf und auf das sich die Informationen beziehen;
+- 2. soweit verfügbar, die Rechtsträgerkennung des Kreditinstituts, das gedeckte Schuldverschreibungen begeben darf, gemäß Art. 7 Abs. 4 Buchstabe b der Verordnung (EU) 2023/2859;
+- 3. die Art der Information gemäß der Einstufung in Art. 7 Abs. 4 Buchstabe c der Verordnung (EU) 2023/2859;
+- 4. eine Angabe, ob die Informationen personenbezogene Daten enthalten.
+(5) Die FMA ist Sammelstelle gemäß Art. 3 Abs. 2 der Verordnung (EU) 2023/2859 für die Erhebung freiwillig übermittelter, in der Richtlinie (EU) 2019/2162 aufgeführter Informationen.
+(6) Die FMA ist ermächtigt, durch Verordnung die Datenformate der nach Abs. 2 und 5 übermittelten Informationen sowie beizufügende Metadaten und die Übermittlungsmodalitäten festzulegen, wenn dies unter Berücksichtigung der unionsrechtlichen Vorgaben zweckmäßig erscheint.
+(7) Die FMA ist als datenschutzrechtliche Verantwortliche gemäß Art. 4 Z 7 Verordnung (EU) 2016/679 in ihrer Funktion als ESAPSammelstelle gemäß Abs. 1, 4 und 5 zur Verarbeitung von personenbezogenen Daten im Sinne der Datenschutz-Grundverordnung ermächtigt.
+
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40239921","since":"2022-07-08"} -->
 
@@ -440,7 +461,7 @@ berechtigt und verpflichtet.
 (2) Die FMA hat der EBA jährlich die Liste der Kreditinstitute gemäß Abs. 1 Z 2 und die Listen der gedeckten Schuldverschreibungen gemäß Abs. 1 Z 3 zu übermitteln.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40239924","since":"2022-07-08"} -->
+<!-- {"label":"§ 33","id":"NOR40275773","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **2. Abschnitt**
 **Verfahrens- und Strafbestimmungen**
@@ -466,8 +487,10 @@ verstößt;
 - 8. die in § 29 vorgesehenen Berichts- und Meldepflichten der FMA und Oesterreichischen Nationalbank wiederholt nicht innerhalb der vorgesehenen Fristen oder wiederholt nicht den gesetzlichen oder durch Verordnung festgelegten Formvorschriften entsprechend oder wiederholt unrichtig oder wiederholt unvollständig vorlegt;
 - 9. wissentlich über einen in das Deckungsregister eingetragenen Wert durch Veräußerung oder Belastung verfügt, obwohl die sonstigen in das Deckungsregister eingetragenen Werte zur vorschriftsmäßigen Deckung der gedeckten Schuldverschreibungen und der Ansprüche der Vertragspartner des Kreditinstituts aus deckungszugehörigen Sicherungsgeschäften (Derivatverträge) nicht ausreichen;
 - 10. gedeckte Schuldverschreibungen ohne die erforderliche Bescheinigung des internen oder externen Treuhänders gemäß § 19 Abs. 3 emittiert oder
-- 11. ohne hierzu berechtigt zu sein, gedeckte Schuldverschreibungen unter einer der Bezeichnungen gemäß § 24 Abs. 1 und 2 in Verkehr bringt,
-begeht eine Verwaltungsübertretung und ist von der FMA, je nachdem welcher Betrag höher ist, mit einer Geldstrafe bis zu 150 000 Euro oder bis zu dem Zweifachen des aus dem Verstoß gezogenen Vorteils, soweit sich dieser beziffern lässt, zu bestrafen.
+- 11. ohne hierzu berechtigt zu sein, gedeckte Schuldverschreibungen unter einer der Bezeichnungen gemäß § 24 Abs. 1 und 2 in Verkehr bringt;
+- 12. gegen die Übermittlungspflicht gemäß § 29a Abs. 1 verstößt;
+- 13. gegen die Verpflichtung, sich gemäß § 29a Abs. 3 eine Rechtsträgerkennung ausstellen zu lassen, verstößt,
+begeht eine Verwaltungsübertretung und ist von der FMA, je nachdem welcher Betrag höher ist, mit einer Geldstrafe bis zu 150 000 Euro oder bis zu dem Zweifachen des aus dem Verstoß gezogenen Vorteils, soweit sich dieser beziffern lässt, in den Fällen der Z 12 und 13 jedoch mit bis zu 60 000 Euro zu bestrafen.
 (2) Die von der FMA gemäß Abs. 1 verhängten Geldstrafen fließen dem Bund zu.
 
 ## § 34
@@ -565,7 +588,7 @@ unterliegen nicht den Anforderungen der Bestimmungen gemäß den §§ 5, 6, 9, 1
 § 40. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40239932","since":"2022-07-08"} -->
+<!-- {"label":"§ 41","id":"NOR40275774","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Verweise und Verordnungen**
 § 41. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
@@ -574,7 +597,8 @@ unterliegen nicht den Anforderungen der Bestimmungen gemäß den §§ 5, 6, 9, 1
 - 2. Verordnung (EU) Nr. 1093/2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/78/EG, ABl. Nr. L 331 vom 15.12.2010 S. 12, in der Fassung der Verordnung (EU) 2019/2175, ABl. Nr. L 334 vom 27.12.2019 S. 1;
 - 3. Verordnung (EU) Nr. 1095/2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Wertpapier- und Marktaufsichtsbehörde), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/77/EG, ABl. Nr. L 331 vom 15.12.2010 S. 84, in der Fassung der Verordnung (EU) 2019/2175, ABl. Nr. L 334 vom 27.12.2019 S. 1;
 - 4. Delegierte Verordnung (EU) 2015/61 zur Ergänzung der Verordnung (EU) Nr. 575/2013 in Bezug auf die Liquiditätsdeckungsanforderung an Kreditinstitute, ABl. Nr. L 11 vom 17.01.2015 S. 1, in der Fassung der delegierten Verordnung (EU) 2018/1620, ABl. Nr. L 271 vom 30.10.2018 S. 10;
-- 5. Verordnung (EU) Nr. 1024/2013 zur Übertragung besonderer Aufgaben im Zusammenhang mit der Aufsicht über Kreditinstitute auf die Europäische Zentralbank; ABl. Nr. L 287 vom 29.10.2013 S. 63.
+- 5. Verordnung (EU) Nr. 1024/2013 zur Übertragung besonderer Aufgaben im Zusammenhang mit der Aufsicht über Kreditinstitute auf die Europäische Zentralbank; ABl. Nr. L 287 vom 29.10.2013 S. 63;
+- 6. Verordnung (EU) 2023/2859 zur Einrichtung eines zentralen europäischen Zugangsportals für den zentralisierten Zugriff auf öffentlich verfügbare, für Finanzdienstleistungen, Kapitalmärkte und Nachhaltigkeit relevante Informationen, ABl. Nr. L 2023/2859 vom 20.12.2023, in der Fassung der Richtlinie (EU) 2024/1760, ABl. Nr. L 2024/1760 vom 05.07.2024.
 (3) Soweit in diesem Bundesgesetz auf Richtlinien der Europäischen Union Bezug genommen wird, sind diese, sofern nichts Anderes angeordnet ist, in der nachfolgend genannten Fassung anzuwenden:
 - 1. Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.06.2013, S. 338, zuletzt geändert durch die Richtlinie 2018/843, ABl. Nr. 156 vom 19.6.2018 S. 43;
 - 2. Richtlinie 2013/34/EU über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG, ABl. Nr. L 182 vom 29.06.2013 S. 19, zuletzt geändert durch die Richtlinie 2014/102/EU, ABl. Nr. L 334 vom 21.11.2014 S. 86;
@@ -583,10 +607,11 @@ unterliegen nicht den Anforderungen der Bestimmungen gemäß den §§ 5, 6, 9, 1
 (4) Verordnungen auf Grund dieses Bundesgesetzes dürfen bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen jedoch erst mit 8. Juli 2022 in Kraft treten.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40239933","since":"2022-07-08"} -->
+<!-- {"label":"§ 42","id":"NOR40275775","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Umsetzungshinweis**
-§ 42. Mit dem Bundesgesetz BGBl. I Nr. 199/2021 wird die Richtlinie (EU) 2019/2162 über die Emission gedeckter Schuldverschreibungen und die öffentliche Aufsicht über gedeckte Schuldverschreibungen und zur Änderung der Richtlinien 2009/65/EG und 2014/59/EU, ABl. Nr. L 328 vom 18.12.2019 S. 29, umgesetzt.
+§ 42. (1) Mit dem Bundesgesetz BGBl. I Nr. 199/2021 wird die Richtlinie (EU) 2019/2162 über die Emission gedeckter Schuldverschreibungen und die öffentliche Aufsicht über gedeckte Schuldverschreibungen und zur Änderung der Richtlinien 2009/65/EG und 2014/59/EU, ABl. Nr. L 328 vom 18.12.2019 S. 29, umgesetzt.
+(2) Mit dem Bundesgesetz BGBl. I Nr. 5/2026 wird die Richtlinie (EU) 2023/2864 zur Änderung bestimmter Richtlinien in Bezug auf die Einrichtung und die Funktionsweise des zentralen europäischen Zugangsportals, ABl. Nr. L 2023/2864 vom 20.12.2023, in der Fassung der Berichtigung ABl. Nr. L 2024/90411 vom 15.07.2024 umgesetzt.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40239934","since":"2022-07-08"} -->
@@ -597,7 +622,8 @@ unterliegen nicht den Anforderungen der Bestimmungen gemäß den §§ 5, 6, 9, 1
 - 2. hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40239935","since":"2022-07-08"} -->
+<!-- {"label":"§ 44","id":"NOR40275776","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Inkrafttreten**
-§ 44. Dieses Bundesgesetz tritt mit 8. Juli 2022 in Kraft. Ab 1. Jänner 2022 können Anträge zur Bewilligung von Programmen für gedeckte Schuldverschreibungen gemäß § 30 gestellt und solche Bewilligungen erteilt werden.
+§ 44. (1) Dieses Bundesgesetz tritt mit 8. Juli 2022 in Kraft. Ab 1. Jänner 2022 können Anträge zur Bewilligung von Programmen für gedeckte Schuldverschreibungen gemäß § 30 gestellt und solche Bewilligungen erteilt werden.
+(2) Das Inhaltsverzeichnis hinsichtlich § 29a sowie § 29a samt Überschrift, § 33 Abs. 1 Z 11 bis 13 und Schlussteil, § 41 Abs. 2 Z 5 und 6 und § 42 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 29a Abs. 4 erster Satz ist ab dem 9. Jänner 2030 anzuwenden. § 29a Abs. 1 bis 3, Abs. 4 zweiter und dritter Satz und Abs. 7 und § 33 Abs. 1 Z 11 bis 13 und Schlussteil in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 sind ab dem 10. Jänner 2030 anzuwenden. Die FMA hat der ESMA bis zum 9. Jänner 2030 mitzuteilen, dass sie Sammelstelle gemäß Art. 26a Abs. 3 der Richtlinie (EU) 2019/2162 ist und dass sie Sammelstelle gemäß Art. 3 Abs. 2 der Verordnung (EU) 2023/2859 für die Erhebung freiwillig übermittelter, in der Richtlinie (EU) 2019/2162 angeführter Informationen ist.
