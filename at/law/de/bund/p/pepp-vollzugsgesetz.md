@@ -13,10 +13,10 @@ language_status: "official"
 # PEPP-Vollzugsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40244718","since":"2022-06-11"} -->
+<!-- {"label":"§ 1","id":"NOR40275778","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Zweck dieses Gesetzes**
-§ 1. Dieses Bundesgesetz dient dem Wirksamwerden der Verordnung (EU) 2019/1238 über ein Paneuropäisches Privates Pensionsprodukt (PEPP), ABl. Nr. L 198 vom 25.07.2019 S. 1.
+§ 1. Dieses Bundesgesetz dient dem Wirksamwerden der Verordnung (EU) 2019/1238 über ein Paneuropäisches Privates Pensionsprodukt (PEPP), ABl. Nr. L 198 vom 25.07.2019 S. 1, in der Fassung der Verordnung (EU) 2023/2869 zur Änderung bestimmter Verordnungen in Bezug auf die Einrichtung und die Funktionsweise des zentralen europäischen Zugangsportals, ABl. Nr. L 2023/2869 vom 20.12.2023.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40244719","since":"2022-06-11"} -->
@@ -40,8 +40,16 @@ language_status: "official"
 (6) Die FMA hat mit der EIOPA zusammenzuarbeiten, um die jeweiligen Aufgaben im Rahmen der Verordnung (EU) 2019/1238 und auf Grund dieser Verordnung erlassener delegierter Rechtsakte und Durchführungsrechtsakte im Einklang mit der Verordnung (EU) Nr. 1094/2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/79/EG, ABl. Nr. L 331 vom 15.12.2010 S. 48 in der Fassung der Verordnung (EU) 2019/2175, ABl. Nr. L 334 vom 27.12.2019 S. 1, zu erfüllen.
 (7) Die FMA kann mit der EIOPA sämtliche Informationen und Unterlagen austauschen, die notwendig sind, um die jeweiligen Aufgaben im Rahmen der Verordnung (EU) 2019/1238 und auf Grund dieser Verordnung erlassener delegierter Rechtsakte und Durchführungsrechtsakte im Einklang mit der Verordnung (EU) Nr. 1094/2010 zu erfüllen, insbesondere um Zuwiderhandlungen gegen die Verordnung (EU) 2019/1238 und auf Grund dieser Verordnung erlassener delegierter Rechtsakte und Durchführungsrechtsakte festzustellen und abzustellen.
 
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR40275784","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
+
+**ESAP-Sammelstelle**
+§ 2a. (1) Die FMA ist die Sammelstelle im Sinne von Art. 2 Nr. 2 der Verordnung (EU) 2023/2859 (ESAPSammelstelle) gemäß Art. 70a Abs. 3 der Verordnung (EU) 2019/1238.
+(2) Die FMA ist Sammelstelle gemäß Art. 3 Abs. 2 der Verordnung (EU) 2023/2859 für die Erhebung von freiwillig übermittelter, in der Verordnung (EU) 2019/1238 angeführter Informationen.
+(3) Die FMA ist als datenschutzrechtliche Verantwortliche gemäß Art. 4 Z 7 Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, im Zusammenhang mit den Aufgaben gemäß Abs. 1 und 2 sowie Art. 70a Abs. 5 der Verordnung (EU) 2019/1238 zur Verarbeitung von personenbezogenen Daten im Sinne der Datenschutz-Grundverordnung ermächtigt.
+
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40244720","since":"2022-06-11"} -->
+<!-- {"label":"§ 3","id":"NOR40275779","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Befugnisse der FMA**
 § 3. (1) Der FMA stehen in ihrem Zuständigkeitsbereich gemäß § 2 neben den Befugnissen nach diesem Bundesgesetz in gleicher Art und in gleichem Umfang die Aufsichts- und Ermittlungsbefugnisse sowie Aufsichtsmittel aus den jeweils einschlägigen Aufsichtsgesetzen zur Verfügung, derer sie sich bei der Durchsetzung sonstiger Pflichten nach diesen Aufsichtsgesetzen bedienen kann.
@@ -51,9 +59,10 @@ language_status: "official"
 - 3. durch Kundmachung im Internet, Abdruck im „Amtsblatt zur Wiener Zeitung“ oder in einer Zeitung mit Verbreitung im gesamten Bundesgebiet die Öffentlichkeit informieren, dass
   - a) eine namentlich genannte natürliche oder juristische Person (Person) zum Angebot oder Vertrieb eines PEPPs nicht berechtigt ist, sofern diese Person dazu Anlass gegeben hat und eine Information der Öffentlichkeit erforderlich und im Hinblick auf mögliche Nachteile des Betroffenen verhältnismäßig ist. Diese Veröffentlichungsmaßnahmen können auch kumulativ getroffen werden. Die Person muss in der Veröffentlichung eindeutig identifizierbar sein. Zu diesem Zweck können, soweit der FMA bekannt, auch Geschäftsanschrift oder Wohnanschrift, Firmenbuchnummer, Internetadresse, Telefonnummer und Telefaxnummer angegeben werden;
   - b) es sich bei einem Produkt um kein PEPP handelt, wenn dieses Produkt mit der Bezeichnung „Paneuropäisches Privates Pensionsprodukt“ oder „PEPP“ angeboten oder vertrieben wird oder sonst der Eindruck vermittelt wird, dass es sich bei diesem Produkt um ein PEPP handelt, ohne dass das Produkt in das öffentliche Zentralregister der EIOPA gemäß Art. 13 der Verordnung (EU) 2019/1238 eingetragen ist.
+(3) Die FMA ist in ihrem Zuständigkeitsbereich gemäß § 2a bei Verstößen gegen Art. 70a Abs. 1 und 2 der Verordnung (EU) 2019/1238 gegenüber Rechtsträgern befugt, unter Androhung einer Zwangsstrafe mit Bescheid aufzutragen, den rechtmäßigen Zustand binnen jener Frist herzustellen, die im Hinblick auf die Umstände des Falles angemessen ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40244721","since":"2022-06-11"} -->
+<!-- {"label":"§ 4","id":"NOR40275780","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Strafbestimmungen**
 § 4. (1) Wer als Verantwortlicher (§ 9 des Verwaltungsstrafgesetzes 1991 – VStG, BGBl. Nr. 52/1991) eines PEPPAnbieters oder PEPPVertreibers gemäß § 2 Abs. 1
@@ -127,6 +136,7 @@ verletzt, welche diesen aufgrund einer Bestellung gemäß Art. 48 Abs. 1 der Ver
 innehaben, gegen die in Abs. 1 bis 7 angeführten Verbote oder Verpflichtungen verstoßen haben. Juristische Personen können wegen der in Abs. 1 bis 7 genannten Verstöße auch verantwortlich gemacht werden, wenn mangelnde Überwachung oder Kontrolle durch eine in Abs. 1 bis 7 genannte Person die Begehung dieser Verstöße durch eine für die juristische Person tätige Person ermöglicht hat. Im Falle einer Tatbegehung durch eine juristische Person ist diese juristische Person von der FMA mit einer Geldstrafe bis zu 5 000 000 Euro, bis zu 10 vH des jährlichen Gesamtumsatzes der betreffenden juristischen Person nach dem letzten verfügbaren Abschluss, der vom Leitungsorgan gebilligt wurde, oder bis zur zweifachen Höhe des aus dem Verstoß gezogenen Nutzens, sofern dieser sich beziffern lässt, zu bestrafen.
 (9) Handelt es sich bei der juristischen Person um eine Muttergesellschaft oder eine Tochtergesellschaft einer Muttergesellschaft, die nach der Richtlinie 2013/34/EU über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG, ABl. Nr. L 182 vom 29.06.2013 S. 19, in der Fassung der Richtlinie 2014/102/EU, ABl. Nr. L 334 vom 21.11.2014 S. 86, und der Berichtigung, ABl. Nr. L 369 vom 24.12.2014 S. 79, einen konsolidierten Abschluss aufzustellen hat, so ist der relevante jährliche Gesamtumsatz der jährliche Gesamtumsatz oder die entsprechende Einkunftsart nach dem einschlägigen Unionsrecht für die Rechnungslegung, der oder die im letzten verfügbaren konsolidierten Abschluss ausgewiesen ist, der vom Leitungsorgan der Muttergesellschaft an der Spitze gebilligt wurde.
 (10) Wer als Verantwortlicher (§ 9 VStG) eines PEPPAnbieters oder PEPPVertreibers gemäß § 2 Abs. 1 gegen Bescheide oder Verordnungen der FMA gemäß Art. 63 Abs. 1 der Verordnung (EU) 2019/1238 oder gegen Beschlüsse der EIOPA gemäß Art. 65 Abs. 2 der Verordnung (EU) 2019/1238 verstößt, begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von bis zu 70 000 Euro zu bestrafen.
+(11) Wer gegen Art. 70a Abs. 1 der Verordnung (EU) 2019/1238 verstößt, indem er das in Art. 26 Abs. 1 der Verordnung (EU) 2019/1238 genannte PEPPBasisinformationsblatt nicht oder nicht in der vorgeschriebenen Weise gleichzeitig mit der Veröffentlichung dieses PEPPBasisinformationsblatts an die FMA übermittelt oder gegen Art. 70a Abs. 2 der Verordnung (EU) 2019/1238 verstößt, begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40244722","since":"2022-06-11"} -->
@@ -219,10 +229,10 @@ Die FMA kann Gliederung und Inhalt des PEPP Supervisory Report durch Verordnung 
 (7) Sonstige Meldepflichten bleiben unberührt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40244731","since":"2022-06-11"} -->
+<!-- {"label":"§ 14","id":"NOR40275781","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Form der Kommunikation mit der FMA – elektronische Übermittlung**
-§ 14. Die FMA kann durch Verordnung vorschreiben, dass die Anzeigen und Übermittlungen gemäß § 13 Abs. 2 und 3 und gemäß Art. 6, Art. 8 Abs. 1 lit. a und Art. 21 der Verordnung (EU) 2019/1238 ausschließlich in elektronischer Form zu erfolgen haben sowie bestimmten Gliederungen, technischen Mindestanforderungen und Übermittlungsmodalitäten zu entsprechen haben. Die FMA hat sich dabei an den Grundsätzen der Wirtschaftlichkeit und Zweckmäßigkeit zu orientieren und dafür zu sorgen, dass die jederzeitige elektronische Verfügbarkeit der Daten für die FMA gewährleistet bleibt und Aufsichtsinteressen nicht beeinträchtigt werden. Die FMA hat geeignete Vorkehrungen dafür zu treffen, dass sich die Meldepflichtigen oder gegebenenfalls ihre Einbringungsverantwortlichen während eines angemessenen Zeitraums im System über die Richtigkeit und Vollständigkeit der von ihnen oder ihren Einbringungsverantwortlichen erstatteten Meldedaten vergewissern können.
+§ 14. Die FMA kann durch Verordnung vorschreiben, dass die Anzeigen und Übermittlungen gemäß § 2a Abs. 2, § 13 Abs. 2 und 3 und gemäß Art. 6, Art. 8 Abs. 1 lit. a, Art. 21 und Art. 70a Abs. 1 der Verordnung (EU) 2019/1238 ausschließlich in elektronischer Form zu erfolgen haben sowie bestimmten Gliederungen, technischen Mindestanforderungen und Übermittlungsmodalitäten zu entsprechen haben. Die FMA hat sich dabei an den Grundsätzen der Wirtschaftlichkeit und Zweckmäßigkeit zu orientieren und dafür zu sorgen, dass die jederzeitige elektronische Verfügbarkeit der Daten für die FMA gewährleistet bleibt und Aufsichtsinteressen nicht beeinträchtigt werden. Die FMA hat geeignete Vorkehrungen dafür zu treffen, dass sich die Meldepflichtigen oder gegebenenfalls ihre Einbringungsverantwortlichen während eines angemessenen Zeitraums im System über die Richtigkeit und Vollständigkeit der von ihnen oder ihren Einbringungsverantwortlichen erstatteten Meldedaten vergewissern können.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40244732","since":"2022-06-11"} -->
@@ -266,17 +276,22 @@ zuzuordnen, dem die Wahrnehmung von Aufsichtsaufgaben nach den in § 2 Abs. 1 Z 
 § 20. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf alle Geschlechter in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40244738","since":"2022-06-11"} -->
+<!-- {"label":"§ 21","id":"NOR40275782","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Verweise**
-§ 21. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+§ 21. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+(2) Soweit in diesem Bundesgesetz auf folgende Rechtsakte der Europäischen Union verwiesen wird, sind diese, sofern nichts anderes angeordnet ist, in der nachfolgend genannten Fassung anzuwenden:
+- 1. Verordnung (EU) 2019/1238 über ein Paneuropäisches Privates Pensionsprodukt (PEPP), ABl. Nr. L 198 vom 25.07.2019 S. 1, in der Fassung der Verordnung (EU) 2023/2869 zur Änderung bestimmter Verordnungen in Bezug auf die Einrichtung und die Funktionsweise des zentralen europäischen Zugangsportals, ABl. Nr. L 2023/2869 vom 20.12.2023;
+- 2. Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 74 vom 04.03.2021 S. 35;
+- 3. Verordnung (EU) 2023/2859 zur Einrichtung eines zentralen europäischen Zugangsportals für den zentralisierten Zugriff auf öffentlich verfügbare, für Finanzdienstleistungen, Kapitalmärkte und Nachhaltigkeit relevante Informationen, ABl. Nr. L 2023/2859 vom 20.12.2023, in der Fassung der Richtlinie (EU) 2024/1760, ABl. Nr. L 2024/1760 vom 05.07.2024.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40270984","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 22","id":"NOR40275783","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Inkrafttreten**
 § 22. (1) Dieses Bundesgesetz tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (2) § 16 samt Überschrift in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
+(3) § 1, § 2a samt Überschrift, § 3 Abs. 3, § 4 Abs. 11, § 14 und § 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 treten mit dem auf die Kundmachung folgenden Tag in Kraft. Die FMA hat der Europäischen Wertpapier- und Marktaufsichtsbehörde (ESMA) bis zum 9. Jänner 2028 mitzuteilen, dass sie Sammelstelle im Sinne von Art. 2 Nr. 2 der Verordnung (EU) 2023/2859 gemäß Art. 70a Abs. 3 der Verordnung (EU) 2019/1238 ist. Die FMA hat der ESMA bis zum 9. Jänner 2030 mitzuteilen, dass sie Sammelstelle gemäß Art. 3 Abs. 2 der Verordnung (EU) 2023/2859 für die Erhebung freiwillig übermittelter, in der Verordnung (EU) 2019/1238 angeführter Informationen ist.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40244740","since":"2022-06-11"} -->
