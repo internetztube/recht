@@ -343,7 +343,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 § 34. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40244985","since":"2022-07-01","amended_by":"BGBl. I Nr. 96/2022"} -->
+<!-- {"label":"§ 35","id":"NOR40275523","since":"2026-02-19","amended_by":"BGBl. I Nr. 2/2026"} -->
 
 **Inkrafttreten**
 § 35. (1) Die folgenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 647/1994 treten in Kraft:
@@ -416,6 +416,9 @@ Verordnungen auf Grund der in Z 2, 3 und 4 genannten Bestimmungen können bereit
 (19) § 5 Abs. 2, § 7 Z 9 und Z 10, § 21 samt Überschrift, § 40 und § 42 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 170/2021 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (20) § 8a Abs. 5 und § 31b in der Fassung des Bundesgesetzes BGBl. I Nr. 232/2021 treten mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (21) § 5 Abs. 2 und Abs. 4 letzter Satz, § 7 Z 4 und Z 5, § 15, der Schlussteil des § 17 Abs. 1 und § 42 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2022 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(22) Die nachstehend genannten Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2026 treten wie folgt in bzw. außer Kraft:
+- 1. § 5 Abs. 2, 2a und 2b tritt mit 1. August 2027 in Kraft;
+- 2. § 42 samt Überschrift tritt mit Ablauf des Tages der Kundmachung außer Kraft.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40225198","since":"2020-07-25","amended_by":"BGBl. I Nr. 80/2020"} -->
@@ -447,14 +450,3 @@ Verordnungen auf Grund der in Z 2, 3 und 4 genannten Bestimmungen können bereit
 
 **Übergangsbestimmung betreffend die Einführung der Mittelschule**
 § 41. Für Aufnahmsbewerberinnen und Aufnahmsbewerber an land- und forstwirtschaftlichen Lehranstalten, die die Hauptschule bis Ablauf des Schuljahres 2018/19 oder die Neue Mittelschule bis Ablauf des Schuljahres 2019/20 oder die Pflichtschulabschluss-Prüfung nach dem Pflichtschulabschluss-Prüfungs-Gesetz, BGBl. I Nr. 72/2012, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017 oder einer früheren Fassung, bis Ablauf des Schuljahres 2022/23 abgeschlossen haben, gilt der § 12 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 101/2018.
-
-## § 42
-<!-- {"label":"§ 42","id":"NOR40244986","since":"2022-07-01"} -->
-
-**Festlegung von Fristen und schuljahresübergreifenden Regelungen für die Schuljahre 2019/20 bis 2022/23 aufgrund von Maßnahmen zur Bekämpfung von COVID-19**
-§ 42. In Ausnahme zu den Bestimmungen dieses Bundesgesetzes kann der Bundesminister für Bildung, Wissenschaft und Forschung für die Schuljahre 2019/20 bis 2022/23 mit Verordnung
-- 1. bestehende Stichtage abweichend festsetzen und gesetzliche Fristen verkürzen, verlängern oder verlegen und
-- 2. die Schulleitung ermächtigen, in Abstimmung mit den die einzelnen Unterrichtsgegenstände unterrichtenden Lehrerinnen und Lehrern von der Aufteilung der Bildungs- und Lehraufgaben und des Lehrstoffes, auf die einzelnen Schulstufen in den Lehrplänen abzuweichen,
-- 3. den Einsatz von elektronischer Kommunikation für Unterricht und Leistungsfeststellung und beurteilung regeln und
-- 4. für einzelne Jahrgänge oder Gruppen oder Teile von diesen einen ortsungebundenen Unterricht mit oder ohne angeleitetem Erarbeiten des Lehrstoffes anordnen.
-Diese Verordnung muss unter Angabe der Geltungsdauer und einer neuen Regelung jene gesetzlichen Bestimmungen benennen, von welchen abgewichen werden soll und kann rückwirkend mit 16. März 2020 in Kraft gesetzt werden.
