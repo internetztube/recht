@@ -468,7 +468,7 @@ gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 30 Euro)
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 350 000 Euro sind bei der Neufestsetzung der Gebühren – zusätzlich zu den Änderungen nach Abs. 1 – jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40273743","since":"2026-01-01","amended_by":"BGBl. I Nr. 112/2025"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40275628","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes.
@@ -874,7 +874,7 @@ Anm. 16: ab 1.4.2025: 28 Euro)
 | b) Pauschalgebühren für sonstige Eintragungen | 68 Euro (Anm. 16) |
 | III. Firmenbuch- und Schiffsregisterauszüge, die einer Partei auf ihr Verlangen erteilt werden |
 | a) Auszug aus dem Hauptbuch des Firmenbuchs | 15 Euro (Anm. 17) |
-| b) Unterlage der Rechnungslegung | 15 Euro (Anm. 17) |
+| b) Unterlage der Rechnungslegung und Unternehmensberichterstattung | 15 Euro (Anm. 17) |
 | c) Schiffsregisterauszüge (Ergänzungen; Abschriften) | für jede angefangene Seite 3,53 Euro (Anm. 18) |
 | IV. Firmenbuchabfragen |
 | a) Abfragen nach § 34 Abs. 1 Firmenbuchgesetz – FBG (Einzelabfragen) |
@@ -919,7 +919,7 @@ Zu Z III:
 (Anm.: Z 17a aufgehoben durch BGBl. I Nr. 59/2005)
 18. Soweit Firmenbuchauszüge aus dem händisch geführten Firmenbuch hergestellt werden, sind die Vorschriften für Schiffsregisterauszüge sinngemäß anzuwenden.
 19. Ergänzungen, die einem bereits ausgefertigten Schiffsregisterauszug fortsetzungsweise beigesetzt werden, unterliegen der Gebühr nach Tarifpost 10 III; die Gebühr ist auch dann zu entrichten, wenn die Ergänzung ohne Verwendung einer weiteren Seite auf der zur Ausfertigung des ursprünglichen Schiffsregisterauszuges verwendeten Seite niedergeschrieben wird.
-20. Auszüge aus dem Hauptbuch des Firmenbuchs, Unterlagen der Rechnungslegung und Schiffsregisterauszüge (Ergänzungen, Abschriften) werden erst ausgefolgt, wenn die Gebühr hierfür beigebracht oder die Ermächtigung zum Gebühreneinzug erteilt ist.
+20. Auszüge aus dem Hauptbuch des Firmenbuchs, Unterlagen der Rechnungslegung und Unternehmensberichterstattung und Schiffsregisterauszüge (Ergänzungen, Abschriften) werden erst ausgefolgt, wenn die Gebühr hierfür beigebracht oder die Ermächtigung zum Gebühreneinzug erteilt ist.
 Zu Z IV:
 21. Abfragen des Bundes, der Länder und der Gemeinden zum Amtsgebrauch sowie sonstiger Körperschaften öffentlichen Rechts zur Erfüllung ihrer Aufgaben im Wege der Bundesrechenzentrum GmbH nach Z 1 bis 17 sind von Abfragegebühren befreit, sofern keine Weitergabe an Dritte erfolgt.
 22. Die Übermittlungs- und Verrechnungsstellen können bei Abfragen nach Tarifpost 10 Z IV einen von der Bundesministerin für Justiz zu genehmigenden für die eigene Tätigkeit angemessenen Zuschlag in Rechnung stellen.
@@ -1198,7 +1198,7 @@ Anm. 14: ab 1.4.2025: 3,04 Euro)
   - e) die Herstellung von Kopien oder Ausdrucken der Ausbildungsausweise und Beurteilungen von Rechtspraktikanten (§ 8 RPG) und der Beurteilungen des Ausbildungsstandes von Richteramtsanwärtern (§ 12 RStDG);
   - f) Amtsbestätigungen, die dem Insolvenzverwalter erteilt werden;
   - g) Amtsbestätigungen, die in Pflegschaftsverfahren und in Verlassenschaftssachen, in denen von Amts wegen keine Verlassenschaftsabhandlung stattfindet, ausgestellt werden.
-- 2. Abschriften aus dem Hauptbuch und den Hilfsverzeichnissen des Grundbuchs unterliegen der Gebühr nach Tarifpost 9 lit. d. Auszüge aus dem Hauptbuch des Firmenbuchs und aus dem Schiffsregister sowie Jahresabschlüsse unterliegen der Gebühr nach Tarifpost 10 Z III.
+- 2. Abschriften aus dem Hauptbuch und den Hilfsverzeichnissen des Grundbuchs unterliegen der Gebühr nach Tarifpost 9 lit. d. Auszüge aus dem Hauptbuch des Firmenbuchs und aus dem Schiffsregister sowie Unterlagen der Rechnungslegung und Unternehmensberichterstattung unterliegen der Gebühr nach Tarifpost 10 Z III.
 - 3. Die Gebühr nach lit. c Z 1 und 2 ist auch dann für jede Seite zu entrichten, wenn die Partei die Ausfolgung in elektronischer Form verlangt und aus Anlass dieses Verlangens bisher nur in Papierform vorhandene Aktenbestandteile eingescannt werden müssen.
 - 4. Für die Herstellung von Kopien und Ausdrucken sowie für die Übermittlung von Daten für statistische Zwecke, für wissenschaftliche oder historische Forschungszwecke, für wissenschaftliche Arbeiten oder für vergleichbare, im öffentlichen Interesse liegende Untersuchungen kann mit Entscheidung der Einsicht gewährenden Stelle von der Einhebung der Gerichtsgebühren wegen des öffentlichen Interesses der Justiz an der Untersuchung abgesehen oder an Stelle der Gerichtsgebühren ein pauschaler Kostenersatz, der die Verwaltungskosten deckt, festgesetzt werden.
 - 5. Sind in anderen Vorschriften Kostenersätze für die Erteilung anonymisierter Ausdrucke (§ 15a Abs. 2 OGHG, § 48a GOG) vorgesehen, treten diese an die Stelle der Gebühren nach dieser Tarifpost.
