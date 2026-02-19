@@ -58,7 +58,7 @@ zur Verbesserung der schulischen Infrastrukturen und für Personalkosten im Frei
 (5) Die für das Jahr 2020 vorgesehenen Anschubfinanzierungsmittel gemäß Abs. 2b können nach Maßgabe des § 3 auch für infrastrukturelle Maßnahmen des Schuljahres 2018/19 verwendet werden, die noch nicht nach einer der in Abs. 2b genannten Vereinbarungen gemäß Art. 15a B-VG gefördert wurden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40275471","since":"2025-09-01","amended_by":"BGBl. I Nr. 3/2026"} -->
+<!-- {"label":"§ 3","id":"NOR40275476","since":"2026-02-19","amended_by":"BGBl. I Nr. 3/2026"} -->
 
 **Zweckzuschüsse und Förderungen zur Verbesserung der schulischen Infrastrukturen für ganztägige Schulformen**
 § 3. (1) Für die Verbesserung der schulischen Infrastrukturen ganztägiger Schulformen können die Länder den Schulerhaltern für infrastrukturelle Maßnahmen Mittel gemäß § 2 zur Verfügung stellen.
@@ -75,7 +75,7 @@ den Schulerhaltern bereitgestellt.
 (4) Bei Qualitätsverbesserungen an bestehenden schulischen Tagesbetreuungen gelten die Abs. 1 bis 3 mit der Maßgabe, dass bei der Berechnung des Höchstbetrages gemäß Abs. 1a die Zahl der bestehenden Gruppen der ganztägigen Schulform maßgeblich ist, auf die sich die Qualitätsverbesserung bezieht.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40275472","since":"2025-09-01","amended_by":"BGBl. I Nr. 3/2026"} -->
+<!-- {"label":"§ 4","id":"NOR40275477","since":"2026-02-19","amended_by":"BGBl. I Nr. 3/2026"} -->
 
 **Zweckzuschüsse und Förderungen für Maßnahmen im Personalbereich für ganztägige Schulformen**
 § 4. (1) Die Mittel gemäß § 2 werden zur Abdeckung von tatsächlich anfallenden Personalkosten im Freizeitbereich in der schulischen Tagesbetreuung sowie für außerschulische Betreuungsangebote an ganztägigen Schulformen in den Ferienzeiten bzw. an für schulfrei erklärten Tagen gewährt.
@@ -126,7 +126,7 @@ Die Länder haben der zuständigen Bundesministerin oder dem zuständigen Bundes
 § 8. Die Länder überprüfen vor der Zuweisung von Mitteln an die Schulerhalter, ob die Erfordernisse für die Gewährung von Mitteln im Sinne der Zielsetzungen gemäß § 1 und entsprechend den Bedingungen gemäß § 5 sowie unter Beachtung der Richtlinien gemäß § 6 vorliegen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40275473","since":"2025-09-01","amended_by":"BGBl. I Nr. 3/2026"} -->
+<!-- {"label":"§ 9","id":"NOR40275478","since":"2026-02-19","amended_by":"BGBl. I Nr. 3/2026"} -->
 
 **Auszahlung der Zweckzuschüsse**
 § 9. (1) Die Auszahlung der Zweckzuschüsse an die Länder erfolgt jährlich nach vorheriger bedarfsgerechter Anforderung durch die Länder unter Berücksichtigung bereits ausgezahlter und nicht verbrauchter Mittel und der Ausbaupläne gemäß § 5 Abs. 7 im März durch das Bundesministerium für Bildung, Wissenschaft und Forschung.
@@ -159,15 +159,15 @@ Die Länder haben der zuständigen Bundesministerin oder dem zuständigen Bundes
 § 11a. Die gesamte Abwicklung im Zuständigkeitsbereich der Länder erfolgt durch die zuständige Stelle im jeweiligen Land, vorzugsweise die Bildungsdirektion.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40216050","since":"2019-09-01","amended_by":"BGBl. I Nr. 87/2019"} -->
+<!-- {"label":"§ 12","id":"NOR40275474","since":"2026-02-19","amended_by":"BGBl. I Nr. 3/2026"} -->
 
 **5. Abschnitt**
 **Schlussbestimmungen**
 **Vollziehung**
-§ 12. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung, im Hinblick auf die den § 6 im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen, betraut.
+§ 12. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Bildung, im Hinblick auf die den § 6 im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen, betraut.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40245804","since":"2022-07-29","amended_by":"BGBl. I Nr. 132/2022"} -->
+<!-- {"label":"§ 13","id":"NOR40275475","since":"2026-02-19","amended_by":"BGBl. I Nr. 3/2026"} -->
 
 **Inkrafttreten**
 § 13. (1) Dieses Bundesgesetz tritt mit 1. September 2017 in Kraft.
@@ -178,3 +178,6 @@ Die Länder haben der zuständigen Bundesministerin oder dem zuständigen Bundes
 - 3. § 1, § 2 Abs. 1 (in der Fassung der Z 1) und 4 Z 2 lit. e sowie § 7 treten mit 1. September 2018 in Kraft.
 (4) § 1 Abs. 1, § 1 Abs. 2, die Überschrift des 2. Abschnittes, § 2 samt Überschrift, § 3, § 4, § 5 samt Überschrift, § 6 samt Überschrift, § 7 samt Überschrift, § 8 samt Überschrift, § 9 samt Überschrift, § 10 Abs. 1, 1a, 1b und 2, § 11 samt Überschrift, § 11a samt Überschrift und § 12 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2019 treten mit 1. September 2019 in Kraft; gleichzeitig tritt § 4a samt Überschrift außer Kraft.
 (5) § 2 Abs. 2b, 3 und 4b und § 9 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 132/2022 treten mit 1. September 2022 in Kraft.
+(6) Die nachstehend genannten Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2026 treten wie folgt in Kraft:
+- 1. § 2 Abs. 2c, 3 und 4b, § 3 Abs. 1a und 2, § 4 Abs. 2, 3 und 4 sowie § 9 Abs. 2 treten rückwirkend mit 1. September 2025 in Kraft;
+- 2. § 9 Abs. 1 und § 12 treten mit dem Ablauf des Tages der Kundmachung in Kraft.
