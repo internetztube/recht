@@ -860,7 +860,7 @@ Soll durch die Depotbestätigung der Nachweis der gegenwärtigen Eigenschaft als
 § 91. Der Vorstand hat jeden Wechsel der Aufsichtsratsmitglieder unverzüglich zur Eintragung in das Firmenbuch anzumelden.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR40181334","since":"2016-06-17","amended_by":"BGBl. I Nr. 43/2016"} -->
+<!-- {"label":"§ 92","id":"NOR40275537","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Innere Ordnung des Aufsichtsrats**
 § 92. (1) Der Aufsichtsrat hat nach näherer Bestimmung der Satzung aus seiner Mitte einen Vorsitzenden und mindestens einen Stellvertreter zu wählen. Der Vorstand hat zum Firmenbuch anzumelden, wer gewählt ist.
@@ -869,25 +869,25 @@ Soll durch die Depotbestätigung der Nachweis der gegenwärtigen Eigenschaft als
 (3) Beschlußfassungen durch schriftliche Stimmabgabe sind nur zulässig, wenn kein Mitglied diesem Verfahren widerspricht. Dasselbe gilt für fernmündliche oder andere vergleichbare Formen der Beschlussfassung des Aufsichtsrats und seiner Ausschüsse.
 (4) Der Aufsichtsrat kann aus seiner Mitte einen oder mehrere Ausschüsse bestellen, namentlich zu dem Zweck, seine Verhandlungen und Beschlüsse vorzubereiten oder die Ausführung seiner Beschlüsse zu überwachen. Die gemäß § 110 ArbVG, BGBl. Nr. 22/1974, in der jeweils geltenden Fassung, in den Aufsichtsrat entsandten Mitglieder des Betriebsrats haben Anspruch darauf, daß in jedem Ausschuß des Aufsichtsrats mindestens ein von ihnen namhaft gemachtes Mitglied Sitz und Stimme hat; dies gilt nicht für Sitzungen und Abstimmungen, die die Beziehungen zwischen der Gesellschaft und Mitgliedern des Vorstands betreffen, ausgenommen Beschlüsse auf Bestellung oder Widerruf der Bestellung eines Vorstandsmitglieds sowie auf Einräumung von Optionen auf Aktien der Gesellschaft.
 (4a) In Gesellschaften im Sinn des § 189a Z 1 lit. a und lit. d UGB sowie in großen Gesellschaften, bei denen das Fünffache eines der in Euro ausgedrückten Größenmerkmale einer großen Gesellschaft (§ 221 Abs. 3 erster Satz in Verbindung mit Abs. 4 bis 6 UGB) überschritten wird (fünffach große Gesellschaften), ist ein Prüfungsausschuss nach folgenden Bestimmungen zu bestellen:
-- 1. Dem Prüfungsausschuss muss eine Person angehören, die über den Anforderungen des Unternehmens entsprechende Kenntnisse und praktische Erfahrung im Finanz- und Rechnungswesen und in der Berichterstattung verfügt (Finanzexperte). Vorsitzender des Prüfungsausschusses oder Finanzexperte darf nicht sein, wer in den letzten drei Jahren Vorstandsmitglied, leitender Angestellter (§ 80) oder Abschlussprüfer der Gesellschaft war, den Bestätigungsvermerk unterfertigt hat oder aus anderen Gründen nicht unabhängig oder unbefangen ist. Die Ausschussmitglieder müssen in ihrer Gesamtheit mit dem Sektor, in dem das geprüfte Unternehmen tätig ist, vertraut sein. Der Prüfungsausschuss hat zumindest zwei Sitzungen im Geschäftsjahr abzuhalten.
-- 2. Der Abschlussprüfer hat spätestens mit dem Bestätigungsvermerk einen zusätzlichen Bericht an den Prüfungsausschuss nach Art. 11 der Verordnung (EU) Nr. 537/2014 über spezifische Anforderungen an die Abschlussprüfung bei Unternehmen von öffentlichem Interesse und zur Aufhebung des Beschlusses 2005/909/EG, ABl. Nr. L 158 vom 27.5.2014, S. 77, in der Fassung der Berichtigung ABl. Nr. L 170 vom 11.6.2014, S. 66, zu erstatten. Der Abschlussprüfer ist den Sitzungen des Prüfungsausschusses, die sich mit der Vorbereitung der Feststellung des Jahresabschlusses (Konzernabschlusses) und dessen Prüfung beschäftigen, beizuziehen und hat über die Abschlussprüfung zu berichten.
+- 1. Dem Prüfungsausschuss muss eine Person angehören, die über den Anforderungen des Unternehmens entsprechende Kenntnisse und praktische Erfahrung im Finanz- und Rechnungswesen und in der Berichterstattung verfügt (Finanzexperte). Vorsitzender des Prüfungsausschusses oder Finanzexperte darf nicht sein, wer in den letzten drei Jahren Vorstandsmitglied, leitender Angestellter (§ 80) oder Abschlussprüfer der Gesellschaft war, den Bestätigungsvermerk oder Zusicherungsvermerk unterfertigt hat oder aus anderen Gründen nicht unabhängig oder unbefangen ist. Die Ausschussmitglieder müssen in ihrer Gesamtheit mit dem Sektor, in dem das geprüfte Unternehmen tätig ist, vertraut sein. Der Prüfungsausschuss hat zumindest zwei Sitzungen im Geschäftsjahr abzuhalten.
+- 2. Der Abschlussprüfer hat spätestens mit dem Bestätigungsvermerk einen zusätzlichen Bericht an den Prüfungsausschuss nach Art. 11 der Verordnung (EU) Nr. 537/2014 über spezifische Anforderungen an die Abschlussprüfung bei Unternehmen von öffentlichem Interesse und zur Aufhebung des Beschlusses 2005/909/EG, ABl. Nr. L 158 vom 27.5.2014, S. 77, in der Fassung der Berichtigung ABl. Nr. L 170 vom 11.6.2014, S. 66, zu erstatten. Der Abschlussprüfer ist den Sitzungen des Prüfungsausschusses, die sich mit der Vorbereitung der Feststellung des Jahresabschlusses (Konzernabschlusses) und dessen Prüfung beschäftigen, beizuziehen und hat über die Abschlussprüfung zu berichten. Der Prüfer der Nachhaltigkeitsberichterstattung ist den Sitzungen des Prüfungsausschusses, die sich mit der Prüfung der (konsolidierten) Nachhaltigkeitsberichterstattung beschäftigen, beizuziehen und hat darüber zu berichten.
 - 3. In Gesellschaften, an denen ein Mutterunternehmen unmittelbar oder mittelbar mehr als 75 Prozent der Anteile hält, muss kein Prüfungsausschuss bestellt werden, sofern im Mutterunternehmen ein solcher oder ein gleichwertiges Gremium dessen Aufgaben und sonstige Pflichten auf Konzernebene erfüllt. In diesem Fall ist der zusätzliche Bericht (Z 2 erster Satz) dem Prüfungsausschuss oder dem sonstigen Gremium des Mutterunternehmens sowie zugleich dem Aufsichtsrat des Tochterunternehmens zu erstatten. Die Bestellung eines Prüfungsausschusses kann bei fünffach großen Gesellschaften auch unterbleiben, wenn der Aufsichtsrat aus nicht mehr als vier Mitgliedern besteht, wie ein Prüfungsausschuss zusammengesetzt ist und dessen Aufgaben und sonstige Pflichten wahrnimmt; der zusätzliche Bericht ist diesfalls dem Aufsichtsrat zu erstatten.
 - 4. Zu den Aufgaben des Prüfungsausschusses gehören:
-  - a. die Überwachung des Rechnungslegungsprozesses sowie die Erteilung von Empfehlungen oder Vorschlägen zur Gewährleistung seiner Zuverlässigkeit;
-  - b. die Überwachung der Wirksamkeit des internen Kontrollsystems, gegebenenfalls des internen Revisionssystems, und des Risikomanagementsystems der Gesellschaft;
-  - c. die Überwachung der Abschlussprüfung und der Konzernabschlussprüfung unter Einbeziehung von Erkenntnissen und Schlussfolgerungen in Berichten, die von der Abschlussprüferaufsichtsbehörde nach § 4 Abs. 2 Z 12 APAG veröffentlicht werden;
-  - d. die Prüfung und Überwachung der Unabhängigkeit des Abschlussprüfers (Konzernabschlussprüfers), insbesondere im Hinblick auf die für die geprüfte Gesellschaft erbrachten zusätzlichen Leistungen; bei Gesellschaften im Sinn des § 189a Z 1 lit. a und lit. d UGB gelten Art. 5 der Verordnung (EU) Nr. 537/2014 und § 271a Abs. 6 UGB;
-  - e. die Erstattung des Berichts über das Ergebnis der Abschlussprüfung an den Aufsichtsrat und die Darlegung, wie die Abschlussprüfung zur Zuverlässigkeit der Finanzberichterstattung beigetragen hat, sowie die Rolle des Prüfungsausschusses dabei;
+  - a. die Überwachung des Rechnungslegungsprozesses und gegebenenfalls des Prozesses zur Nachhaltigkeitsberichterstattung, einschließlich des Prozesses zur elektronischen Berichterstattung nach § 243b Abs. 10 (§ 267a Abs. 11) UGB und des Verfahrens zur Ermittlung der Angaben nach § 243b Abs. 2 zweiter Satz (§ 267a Abs. 2 zweiter Satz) UGB, sowie die Erteilung von Empfehlungen oder Vorschlägen zur Gewährleistung ihrer Zuverlässigkeit;
+  - b. die Überwachung der Wirksamkeit des internen Kontrollsystems, gegebenenfalls des internen Revisionssystems, und des Risikomanagementsystems der Gesellschaft, auch soweit die Nachhaltigkeitsberichterstattung betroffen ist;
+  - c. die Überwachung der Abschlussprüfung, der Konzernabschlussprüfung und der Prüfung der (konsolidierten) Nachhaltigkeitsberichterstattung unter Einbeziehung von Erkenntnissen und Schlussfolgerungen in Berichten, die von der Abschlussprüferaufsichtsbehörde nach § 4 Abs. 2 Z 12 APAG veröffentlicht werden, sowie einer allfälligen Stellungnahme der Belegschaftsvertretung gemäß § 108 Abs. 5 ArbVG;
+  - d. die Prüfung und Überwachung der Unabhängigkeit des Abschlussprüfers (Konzernabschlussprüfers) und des Prüfers der (konsolidierten) Nachhaltigkeitsberichterstattung, insbesondere im Hinblick auf die für die geprüfte Gesellschaft erbrachten zusätzlichen Leistungen; bei Gesellschaften im Sinn des § 189a Z 1 lit. a und lit. d UGB gelten in Bezug auf (Konzern-)Abschlussprüfungen Art. 5 der Verordnung (EU) Nr. 537/2014 und § 271a Abs. 6 UGB;
+  - e. die Erstattung des Berichts über das Ergebnis der Abschlussprüfung und der Prüfung der Nachhaltigkeitsberichterstattung an den Aufsichtsrat und die Darlegung, wie die Abschlussprüfung und die Prüfung der Nachhaltigkeitsberichterstattung zur Zuverlässigkeit der Finanzberichterstattung und der Nachhaltigkeitsberichterstattung beigetragen haben, sowie die Rolle des Prüfungsausschusses dabei;
   - f. die Prüfung des Jahresabschlusses und die Vorbereitung seiner Feststellung, die Prüfung des Vorschlags für die Gewinnverteilung, des Lageberichts und gegebenenfalls des Corporate Governance-Berichts sowie die Erstattung des Berichts über die Prüfungsergebnisse an den Aufsichtsrat;
   - g. gegebenenfalls die Prüfung des Konzernabschlusses und des Konzernlageberichts, des konsolidierten Corporate Governance-Berichts sowie die Erstattung des Berichts über die Prüfungsergebnisse an den Aufsichtsrat;
-  - h. die Durchführung des Verfahrens zur Auswahl des Abschlussprüfers (Konzernabschlussprüfers) unter Bedachtnahme auf die Angemessenheit des Honorars sowie die Empfehlung für seine Bestellung an den Aufsichtsrat. Bei Gesellschaften im Sinn des § 189a Z 1 lit. a und lit. d UGB gilt Art. 16 der Verordnung (EU) Nr. 537/2014.
+  - h. die Durchführung des Verfahrens zur Auswahl des Abschlussprüfers (Konzernabschlussprüfers) und des Prüfers der (konsolidierten) Nachhaltigkeitsberichterstattung unter Bedachtnahme auf die Angemessenheit des Honorars sowie die Empfehlung für seine Bestellung an den Aufsichtsrat. Bei Gesellschaften im Sinn des § 189a Z 1 lit. a und lit. d UGB gilt in Bezug auf (Konzern-)Abschlussprüfungen Art. 16 der Verordnung (EU) Nr. 537/2014.
 (5) Der Aufsichtsrat oder sein Ausschuß ist nur dann beschlußfähig, wenn an der Sitzung mindestens drei Mitglieder teilnehmen (§ 95 Abs. 7 Satz 2 zweiter Halbsatz). Die Satzung kann eine höhere Zahl festsetzen. Die Beschlußfähigkeit eines Ausschusses, dem weniger als drei Aufsichtsratsmitglieder angehören, ist bei Anwesenheit seiner sämtlichen Mitglieder gegeben. Die schriftliche, fernmündliche oder eine andere vergleichbare Form der Stimmabgabe einzelner Aufsichtsratsmitglieder ist zulässig, wenn die Satzung oder der Aufsichtsrat dies vorsieht.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40109230","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 93","id":"NOR40275538","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Teilnahme an Sitzungen des Aufsichtsrats und seiner Ausschüsse**
-§ 93. (1) An den Sitzungen des Aufsichtsrats und seiner Ausschüsse dürfen Personen, die weder dem Aufsichtsrat noch dem Vorstand angehören, nicht teilnehmen. Sachverständige und Auskunftspersonen können zur Beratung über einzelne Gegenstände zugezogen werden. Den Sitzungen, die sich mit der Feststellung des Jahresabschlusses und deren Vorbereitung sowie mit der Prüfung des Jahresabschlusses (Konzernabschlusses) beschäftigen, ist jedenfalls der Abschlussprüfer (Konzernabschlussprüfer) zuzuziehen.
+§ 93. (1) An den Sitzungen des Aufsichtsrats und seiner Ausschüsse dürfen Personen, die weder dem Aufsichtsrat noch dem Vorstand angehören, nicht teilnehmen. Sachverständige und Auskunftspersonen können zur Beratung über einzelne Gegenstände zugezogen werden. Den Sitzungen, die sich mit der Feststellung des Jahresabschlusses und deren Vorbereitung sowie mit der Prüfung des Jahresabschlusses (Konzernabschlusses) beschäftigen, sind jedenfalls der Abschlussprüfer (Konzernabschlussprüfer) und der Prüfer der (konsolidierten) Nachhaltigkeitsberichterstattung zuzuziehen.
 (2) Aufsichtsratsmitglieder, die dem Ausschuß nicht angehören, können an den Ausschußsitzungen teilnehmen, wenn die Satzung oder der Vorsitzende des Aufsichtsrats nichts anderes bestimmt.
 (3) Die Satzung kann zulassen, daß an den Sitzungen des Aufsichtsrats und seiner Ausschüsse Personen, die dem Aufsichtsrat nicht angehören, an Stelle von Aufsichtsratsmitgliedern teilnehmen können, wenn sie von diesen hiezu schriftlich ermächtigt sind. Sie können auch schriftliche Stimmabgaben der Aufsichtsratsmitglieder überreichen.
 (4) Abweichende gesetzliche Vorschriften bleiben unberührt.
@@ -951,12 +951,19 @@ Zu den in den Z 1 und 2 genannten Geschäften kann die Satzung oder der Aufsicht
 (9) Sonstige gesetzliche Zustimmungspflichten des Aufsichtsrats bleiben unberührt.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40189218","since":"2016-12-06","amended_by":"BGBl. I Nr. 20/2017"} -->
+<!-- {"label":"§ 96","id":"NOR40275539","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Bericht an die Hauptversammlung**
-§ 96. (1) Der Vorstand hat dem Aufsichtsrat die Unterlagen gemäß § 222 Abs. 1 UGB, gegebenenfalls einen Vorschlag für die Gewinnverwendung sowie einen allfälligen gesonderten nichtfinanziellen Bericht vorzulegen. Der Aufsichtsrat hat diese Unterlagen innerhalb von zwei Monaten nach Vorlage zu prüfen, sich gegenüber dem Vorstand darüber zu erklären und einen Bericht an die Hauptversammlung zu erstatten.
-(2) In dem Bericht hat der Aufsichtsrat mitzuteilen, in welcher Art und in welchem Umfang er die Geschäftsführung der Gesellschaft während des Geschäftsjahrs geprüft hat, welche Stelle den Jahresabschluß und den Lagebericht sowie gegebenenfalls den gesonderten nichtfinanziellen Bericht, den Corporate Governance-Bericht und den Bericht über Zahlungen an staatliche Stellen geprüft hat und ob diese Prüfungen nach ihrem abschließenden Ergebnis zu wesentlichen Beanstandungen Anlaß gegeben haben.
-(3) Abs. 1 und 2 gelten sinngemäß auch für die Vorlage und Prüfung des Konzernabschlusses und des Konzernlageberichts sowie gegebenenfalls des gesonderten konsolidierten nichtfinanziellen Berichts, des konsolidierten Corporate Governance-Berichts und des konsolidierten Berichts über Zahlungen an staatliche Stellen.
+§ 96. (1) Der Vorstand hat dem Aufsichtsrat vorzulegen:
+  - 1. die in § 222 Abs. 1 UGB genannten Unterlagen;
+  - 2. gegebenenfalls einen Vorschlag für die Gewinnverwendung;
+  - 3. gegebenenfalls die in § 244 Abs. 1 UGB genannten Unterlagen;
+  - 4. gegebenenfalls den konsolidierten Bericht über Zahlungen an staatliche Stellen (§ 267c UGB);
+  - 5. gegebenenfalls den Ertragsteuerinformationsbericht (§ 4 CBCRVG);
+  - 6. gegebenenfalls eine Stellungnahme der Belegschaftsvertretung gemäß § 108 Abs. 5 ArbVG.
+Der Aufsichtsrat hat diese Unterlagen innerhalb von zwei Monaten nach Vorlage zu prüfen, sich gegenüber dem Vorstand darüber zu erklären und einen Bericht an die Hauptversammlung zu erstatten.
+(2) In dem Bericht hat der Aufsichtsrat mitzuteilen, in welcher Art und in welchem Umfang er die Geschäftsführung der Gesellschaft während des Geschäftsjahrs geprüft hat, welche Stelle die in Abs. 1 Z 1 und 3 bis 5 genannten Unterlagen geprüft hat und ob diese Prüfungen nach ihrem abschließenden Ergebnis zu wesentlichen Beanstandungen Anlaß gegeben haben.
+(Anm.: Abs. 3 aufgehoben durch Art. 3 Z 7, BGBl. I Nr. 6/2026)
 (4) Billigt der Aufsichtsrat den Jahresabschluss, so ist dieser festgestellt, wenn sich nicht Vorstand und Aufsichtsrat für eine Feststellung durch die Hauptversammlung entscheiden.
 
 ## § 97
@@ -1031,10 +1038,10 @@ Zu den in den Z 1 und 2 genannten Geschäften kann die Satzung oder der Aufsicht
 (2) Über Fragen der Geschäftsführung kann die Hauptversammlung nur entscheiden, wenn dies der Vorstand oder, sofern es sich um ein gemäß § 95 Abs. 5 seiner Zustimmung vorbehaltenes Geschäft handelt, der Aufsichtsrat verlangt.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR40216750","since":"2019-06-10","amended_by":"BGBl. I Nr. 63/2019"} -->
+<!-- {"label":"§ 104","id":"NOR40275540","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Ordentliche Hauptversammlung**
-§ 104. (1) Der Vorstand hat jährlich eine Hauptversammlung einzuberufen, die in den ersten acht Monaten des Geschäftsjahrs stattzufinden hat (ordentliche Hauptversammlung), und ihr den Jahresabschluss samt Lagebericht und allfälligem Corporate Governance-Bericht, den allfälligen Konzernabschluss samt Konzernlagebericht, gegebenenfalls den Vorschlag für die Gewinnverwendung und den vom Aufsichtsrat erstatteten Bericht (§ 96) vorzulegen.
+§ 104. (1) Der Vorstand hat jährlich eine Hauptversammlung einzuberufen, die in den ersten acht Monaten des Geschäftsjahrs stattzufinden hat (ordentliche Hauptversammlung), und ihr die in § 96 Abs. 1 genannten Unterlagen und den vom Aufsichtsrat erstatteten Bericht vorzulegen.
 (2) Die Tagesordnung der ordentlichen Hauptversammlung hat zu enthalten:
 - 1. die Vorlage der Unterlagen gemäß Abs. 1 und allenfalls die Feststellung des Jahresabschlusses (Abs. 3);
 - 2. die Beschlussfassung über die Verwendung des Bilanzgewinns, wenn im Jahresabschluss ein solcher ausgewiesen ist (Gewinnverwendung, Abs. 4);
@@ -1088,14 +1095,14 @@ Die Verhandlung über diese Gegenstände ist unter einem durchzuführen. Der Abs
 (4) Wenn die Einberufung nicht vom Vorstand oder vom Aufsichtsrat ausgeht, ist sie auch der Gesellschaft zur Kenntnis zu bringen.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR40216751","since":"2019-06-10","amended_by":"BGBl. I Nr. 63/2019"} -->
+<!-- {"label":"§ 108","id":"NOR40275541","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Bereitstellung von Informationen**
 § 108. (1) Der Vorstand und der Aufsichtsrat haben zu jedem Punkt der Tagesordnung, über den die Hauptversammlung beschließen soll, Vorschläge zur Beschlussfassung zu machen; zu Wahlen in den Aufsichtsrat, zur Beschlussfassung über die Vergütungspolitik sowie zur Bestellung von Abschluss- und Sonderprüfern hat nur der Aufsichtsrat Vorschläge zu machen. Dabei ist auf § 86 Abs. 7 und Abs. 9 sowie auf § 87 Abs. 2a Bedacht zu nehmen. Diese Verpflichtung entfällt, wenn die Hauptversammlung gemäß § 105 Abs. 3 oder Abs. 4 einberufen oder ein Punkt gemäß § 109 auf die Tagesordnung gesetzt wird.
 (2) In jedem Wahlvorschlag für den Aufsichtsrat ist auch anzugeben, aus wie vielen Mitgliedern sich der Aufsichtsrat bisher zusammengesetzt hat und wie viele Mitglieder nunmehr zu wählen wären, um diese Zahl wieder zu erreichen. In Gesellschaften, auf die § 86 Abs. 7 anzuwenden ist, ist zusätzlich anzugeben, wie viele der Sitze im Aufsichtsrat mindestens jeweils von Frauen und Männern besetzt sein müssen, um das Mindestanteilsgebot gemäß § 86 Abs. 7 zu erfüllen und ob ein Widerspruch gemäß § 86 Abs. 9 erhoben wurde. Jedem Vorschlag zur Wahl eines Aufsichtsratsmitglieds ist die Erklärung der vorgeschlagenen Person gemäß § 87 Abs. 2 anzuschließen.
 (3) Die Gesellschaft hat an ihrem Sitz ab dem 21. Tag vor der Hauptversammlung folgende Unterlagen zur Einsicht der Aktionäre aufzulegen oder auf ihrer im Firmenbuch eingetragenen Internetseite zugänglich zu machen:
 - 1. die Beschlussvorschläge gemäß Abs. 1, gegebenenfalls mit den Erklärungen gemäß § 87 Abs. 2, sowie jede sonstige für die Aktionäre bestimmte Erläuterung oder Begründung zu einem Punkt der Tagesordnung;
-- 2. im Fall der ordentlichen Hauptversammlung (§ 104) den Jahresabschluss mit dem Lagebericht und gegebenenfalls dem Corporate Governance-Bericht, den Konzernabschluss mit dem Konzernlagebericht, den Vorschlag für die Gewinnverwendung sowie den Bericht des Aufsichtsrats (§ 96);
+- 2. im Fall der ordentlichen Hauptversammlung (§ 104) die in § 96 Abs. 1 genannten Unterlagen sowie den Bericht des Aufsichtsrats;
 - 3. wenn die Hauptversammlung über die Zustimmung zu einem Vertrag beschließen soll, den Entwurf des Vertrags oder dessen wesentlichen Inhalt;
 - 4. alle sonstigen Berichte und Unterlagen, die der Hauptversammlung vorzulegen sind.
 (4) Eine börsenotierte Gesellschaft hat ab dem 21. Tag vor der Hauptversammlung folgende Informationen auf ihrer im Firmenbuch eingetragenen Internetseite zugänglich zu machen:
@@ -2544,7 +2551,7 @@ Die Prüfung der Angemessenheit der Barabfindung ist nicht erforderlich, wenn si
 § 260. Für Aktiengesellschaften, die auf Grund der hiefür geltenden gesetzlichen Bestimmungen als gemeinnützige Bauvereinigungen anerkannt sind, gelten die §§ 201 bis 211, 260, 274 und 275 UGB sinngemäß, die §§ 268 bis 273 und 276 UGB gelten nicht.
 
 ## § 262
-<!-- {"label":"§ 262","id":"NOR40258376","since":"2023-12-31","amended_by":"BGBl. I Nr. 178/2023"} -->
+<!-- {"label":"§ 262","id":"NOR40275542","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **FÜNFZEHNTER TEIL**
 **Übergangs- und Schlußbestimmungen**
@@ -2596,6 +2603,7 @@ Die Prüfung der Angemessenheit der Barabfindung ist nicht erforderlich, wenn si
 (44) § 178 Abs. 1 und 2, § 225m Abs. 6, § 226 Abs. 1 sowie § 243 in der Fassung des Gesellschaftsrechtlichen Digitalisierungsgesetzes 2022, BGBl. I Nr. 186/2022, treten mit 1. Dezember 2022 in Kraft.
 (45) § 95a Abs. 7 in der Fassung des Gesellschaftsrechtlichen Mobilitätsgesetzes, BGBl. I Nr. 78/2023, tritt mit 1. August 2023 in Kraft.
 (46) § 75 Abs. 2a, 2b und 2c tritt mit 1. Jänner 2024 in Kraft und ist auf Verurteilungen anzuwenden, deren Rechtskraft nach dem 31. Dezember 2023 eingetreten ist.
+(47) § 92 Abs. 4a, § 93 Abs. 1, § 96, § 104 Abs. 1 und § 108 Abs. 3 in der Fassung des Nachhaltigkeitsberichtsgesetzes, BGBl. I Nr. 6/2026, treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 266
 <!-- {"label":"§ 266","id":"NOR40109421","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->

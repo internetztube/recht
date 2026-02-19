@@ -1192,7 +1192,7 @@ begründet ist.
 § 107. In Betrieben, in denen Betriebsräte zu errichten sind, solche aber nicht bestehen, kann der betroffene Arbeitnehmer binnen zwei Wochen nach Zugang der Kündigung oder der Entlassung diese beim Gericht anfechten. § 105 Abs. 4a ist anzuwenden.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR40123099","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
+<!-- {"label":"§ 108","id":"NOR40275623","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Abschnitt 4**
 **Mitwirkung in wirtschaftlichen Angelegenheiten**
@@ -1206,6 +1206,7 @@ begründet ist.
 zu umfassen.
 (3) In Handelsbetrieben, Banken und Versicherungsunternehmen, in denen dauernd mindestens 30 Arbeitnehmer beschäftigt sind, in sonstigen Betrieben, in denen dauernd mindestens 70 Arbeitnehmer beschäftigt sind, sowie in Industrie- und Bergbaubetrieben hat der Betriebsinhaber dem Betriebsrat jährlich, spätestens einen Monat nach der Erstellung eine Abschrift des Jahresabschlusses und des Anhangs mit Ausnahme der Angaben des § 239 Abs. 1 Z 2 bis 4 Unternehmensgesetzbuch (UGB) für das vergangene Geschäftsjahr zu übermitteln. Geschieht dies nicht innerhalb von sechs Monaten nach dem Ende des Geschäftsjahres, so ist dem Betriebsrat durch Vorlage eines Zwischenabschlusses oder anderer geeigneter Unterlagen vorläufig Aufschluß über die wirtschaftliche und finanzielle Lage des Betriebes zu geben. Dem Betriebsrat sind die erforderlichen Erläuterungen und Aufklärungen zu geben.
 (4) Ist im Konzern nach den §§ 244 ff. UGB, ein Konzernabschluß zu erstellen, so ist der Konzernabschluß samt Konzernanhang einschließlich der erforderlichen Erläuterungen und Aufklärungen spätestens einen Monat nach der Erstellung dem Betriebsrat zu übermitteln.
+(5) Betriebsinhaber, die zur Nachhaltigkeitsberichterstattung nach § 243b UGB oder § 267a UGB verpflichtet sind, haben den Betriebsrat über die einschlägigen Informationen und die Mittel zur Einholung und Überprüfung von Nachhaltigkeitsinformationen zu unterrichten und über diese mit ihm zu beraten. Die Betriebsinhaber haben eine schriftliche Stellungnahme des Betriebsrats auch dem Aufsichtsrat vorzulegen.
 
 ## § 109
 <!-- {"label":"§ 109","id":"NOR40123100","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
@@ -2935,7 +2936,7 @@ zu erfolgen hat.
 § 271. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 272
-<!-- {"label":"§ 272","id":"NOR40272251","since":"2025-11-04","amended_by":"BGBl. I Nr. 75/2025"} -->
+<!-- {"label":"§ 272","id":"NOR40275624","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **IX. Teil**
 **Wirksamkeitsbeginn und Vollziehung**
@@ -2992,6 +2993,7 @@ zu erfolgen hat.
 (38) § 113 Abs. 2 Z 13 und 14, Abs. 4 Z 12 und 13, Abs. 5 Z 12 und 13, § 218 Abs. 3a, die Überschrift des VIII. Teiles, die Bezeichnung und Überschrift des 1. Hauptstückes des VIII. Teiles, § 258 Abs. 1 Einleitungsteil, Abs. 1 Z 1 und Abs. 3, § 259 Abs. 1 und 2, § 261 Abs. 1 und 3, § 262 samt Überschrift, die Bestimmungen des 2. und 3. Hauptstückes des VIII. Teiles sowie die Paragraphenbezeichnungen der §§ 271 und 272 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2023 treten mit 1. August 2023 in Kraft.
 (39) § 97 Abs. 1 Z 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2024 tritt mit 1. Jänner 2025 in Kraft.
 (40) § 1 Abs. 1 und Abs. 2 Z 1 sowie § 18 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2025 treten mit 1. Jänner 2026 in Kraft. Die zum 1. Jänner 2026 bestehende Kollektivvertragsfähigkeit von gesetzlichen Interessenvertretungen und freiwilligen Berufsvereinigungen der Arbeitnehmer erstreckt sich in ihrem fachlichen und räumlichen Wirkungsbereich auch auf freie Dienstnehmer gemäß § 4 Abs. 4 ASVG. Die zum 1. Jänner 2026 bestehende Kollektivvertragsfähigkeit von gesetzlichen Interessenvertretungen und freiwilligen Berufsvereinigungen der Arbeitgeber erstreckt sich in ihrem fachlichen und räumlichen Wirkungsbereich auch auf Dienstgeber freier Dienstnehmer gemäß § 4 Abs. 4 ASVG. Die zum 1. Jänner 2026 bestehende Kollektivvertragsfähigkeit von juristischen Personen öffentlichen Rechts gemäß § 7, von Vereinen gemäß § 4 Abs. 3 sowie von Arbeitgebern, denen die Kollektivvertragsfähigkeit durch Gesetz verliehen wurde, erstreckt sich auch auf die zu ihnen bestehenden freien Dienstverhältnisse gemäß § 4 Abs. 4 ASVG. Der Geltungsbereich der zum Zeitpunkt des Inkrafttretens geltenden Kollektivverträge bleibt unberührt, solange er nicht durch die Kollektivvertragsparteien abgeändert wird.
+(41) § 108 Abs. 5 in der Fassung des Nachhaltigkeitsberichtsgesetzes, BGBl. I Nr. 6/2026, tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40062844","since":"2005-02-16"} -->
