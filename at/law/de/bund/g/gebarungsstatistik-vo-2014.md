@@ -13,16 +13,13 @@ language_status: "official"
 # Gebarungsstatistik-VO 2014
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40158303","since":"2014-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40276317","since":"2026-02-20","amended_by":"BGBl. II Nr. 31/2026"} -->
 
 **Anordnung zur Erstellung der Statistik**
-§ 1. (1) Die Bundesanstalt Statistik Österreich hat unter Anwendung nachstehender europäischer Rechtsvorschriften Statistiken über die Gebarung im öffentlichen Sektor zu erstellen:
-- 1. Verordnung (EU) Nr. 549/2013 zum Europäischen System Volkswirtschaftlicher Gesamtrechnungen auf nationaler und regionaler Ebene in der Europäischen Union, ABl. Nr. L 174 vom 26.6.2013, S. 1.
-- 2. Verordnung (EG) Nr. 479/2009 über die Anwendung des dem Vertrag zur Gründung der Europäischen Gemeinschaft beigefügten Protokolls über das Verfahren bei einem übermäßigen Defizit, ABl. Nr. L 145 vom 10.6.2009, S. 1 in der Fassung der Verordnung (EU) Nr. 679/2010, ABl. Nr. L 198 vom 30.7.2010, S. 1,
-- 3. Verordnung (EG) Nr. 1221/2002 über die vierteljährlichen Konten des Staates für nichtfinanzielle Transaktionen, ABl. Nr. L 179 vom 9.7.2002, S. 1,
-- 4. Verordnung (EG) Nr. 501/2004 über die vierteljährlichen Finanzkonten des Staates, ABl. Nr. L 81 vom 19.03.2004, S. 1,
-- 5. Verordnung (EG) Nr. 1222/2004 über die Erhebung und Übermittlung von Daten zum vierteljährlichen öffentlichen Schuldenstand, ABl. Nr. L 233 vom 02.07.2004, S. 1,
-- 6. Richtlinie 2011/85/EU über die Anforderungen an die haushaltspolitischen Rahmen der Mitgliedstaaten, ABl. Nr. L 306 vom 23.11.2011, S. 41.
+§ 1. (1) Die Bundesanstalt Statistik Österreich hat unter Anwendung des Österreichischen Stabilitätspakts 2025, BlgNR 388 XXVIII. GP, sowie nachstehender europäischer Rechtsvorschriften Statistiken über die Gebarung im öffentlichen Sektor zu erstellen:
+- 1. Verordnung (EU) Nr. 549/2013 zum Europäischen System Volkswirtschaftlicher Gesamtrechnungen auf nationaler und regionaler Ebene in der Europäischen Union, ABl. Nr. L 174 vom 26.6.2013 S. 1, zuletzt geändert durch die Verordnung (EU) 2023/734, ABl. Nr. L 97 vom 05.04.2023 S. 1,
+- 2. Verordnung (EG) Nr. 479/2009 über die Anwendung des dem Vertrag zur Gründung der Europäischen Gemeinschaft beigefügten Protokolls über das Verfahren bei einem übermäßigen Defizit, ABl. Nr. L 145 vom 10.6.2009 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 220/2014, ABl. Nr. L 69 vom 08.03.2014 S. 101,
+- 3. Richtlinie 2011/85/EU über die Anforderungen an die haushaltspolitischen Rahmen der Mitgliedstaaten, ABl. Nr. L 306 vom 23.11.2011 S. 41, zuletzt geändert durch die Richtlinie (EU) 2024/1265, ABl. Nr. L 1265 vom 30.04.2024 S 1.
 (2) Für die Statistiken gemäß Abs. 1 hat die Bundesanstalt Statistik Österreich statistische Erhebungen im Sinne dieser Verordnungen durchzuführen.
 
 ## § 2
@@ -46,17 +43,17 @@ language_status: "official"
 (2) Die Bundesanstalt Statistik Österreich hat eine Liste der staatlichen Einheiten sowie der sonstigen öffentlichen Einheiten in elektronischer Form abrufbar auf der Homepage der Bundesanstalt Statistik Österreich www.statistik.at kundzumachen. Dies hat jährlich bis spätestens 31. März zu erfolgen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40158306","since":"2014-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40276318","since":"2026-02-20","amended_by":"BGBl. II Nr. 31/2026"} -->
 
 **Erhebungsmerkmale, Periodizität der Erhebung**
 § 4. Es sind folgende Merkmale zu erheben:
 - 1. bei den staatlichen Einheiten (Erhebungseinheiten gemäß § 3 Abs. 1 Z 1) die Daten des Rechnungsabschlusses, der Bilanz, der Gewinn- und Verlustrechnung sowie Daten über Eventualverbindlichkeiten, Beteiligungen am Kapital privater oder öffentlicher Unternehmen und über die Erwerbstätigkeit jährlich;
 - 2. beim Bund, bei den Ländern, bei den Gemeinden sowie bei den Sozialversicherungsträgern die aufgebuchten Stände der Daten gemäß Z 1 sowie bei den sonstigen Erhebungseinheiten gemäß § 3 Abs. 1 Z 1 die aufgebuchten Stände der Daten aus der Bilanz und der Gewinn- und Verlustrechnung vierteljährlich zum jeweiligen Quartalsende eines Kalenderjahres;
-- 3. beim Bund, bei den Ländern sowie bei den Sozialversicherungsträgern Haushaltsdaten auf Kassenbasis (oder gleichwertige Daten aus dem öffentlichen Rechnungswesen) monatlich;
+- 3. beim Bund, bei den Ländern, bei der Gemeinde Wien sowie bei den Sozialversicherungsträgern Haushaltsdaten auf Kassenbasis (oder gleichwertige Daten aus dem öffentlichen Rechnungswesen) monatlich; bei den Ländern und der Gemeinde Wien sind Voranschlagswerte monatlich mitzuliefern;
 - 4. bei den sonstigen öffentlichen Einheiten (Erhebungseinheiten gemäß § 3 Abs. 1 Z 2) die Bilanzdaten und die Daten der Gewinn- und Verlustrechnung jährlich.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40158307","since":"2014-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40276319","since":"2026-02-20","amended_by":"BGBl. II Nr. 31/2026"} -->
 
 **Durchführung der Erhebung**
 § 5. (1) Die staatlichen Einheiten (Erhebungseinheiten gemäß § 3 Abs. 1 Z 1), insbesondere Bund, Länder, Gemeinden und Gemeindeverbände, haben der Bundesanstalt Statistik Österreich zur Erstellung der Listen gemäß § 3 Abs. 2 beginnend mit 31. Jänner 2014 folgende Daten zu übermitteln:
@@ -64,13 +61,14 @@ language_status: "official"
 - 2. binnen zwei Monaten nach Einrichtung neu geschaffener Einheiten alle Daten und Informationen, die für die Zuordnung dieser Einheiten zu einer Sektorklassifikation durch die Bundesanstalt Statistik Österreich notwendig sind.
 (2) Die Übermittlung der in § 4 aufgelisteten Merkmale an die Bundesanstalt Statistik Österreich hat zu erfolgen:
 - 1. gemäß § 4 Z 1 von den staatlichen Einheiten (Erhebungseinheiten gemäß § 3 Abs. 1 Z 1) bis spätestens 31. Mai des Jahres, das dem betreffenden Budget- oder Geschäftsjahr folgt;
-- 2. gemäß § 4 Z 2 vom Bund, den Ländern und vom Hauptverband der Sozialversicherungsträger bis spätestens 25. des Folgemonats nach Quartalsende, betreffend das vierte Quartal innerhalb von fünf Wochen nach Quartalsende;
+- 2. gemäß § 4 Z 2 vom Bund bis spätestens 25. des Folgemonats nach Quartalsende, betreffend das vierte Quartal innerhalb von fünf Wochen nach Quartalsende;
+- 2a. gemäß § 4 Z 2 von den Ländern und vom Dachverband der Sozialversicherungsträger bis spätestens 25. des Folgemonats nach Quartalsende, betreffend das vierte Quartal innerhalb von sechs Wochen nach Quartalsende;
 - 3. gemäß § 4 Z 2 betreffend die Gemeinden innerhalb von vier Wochen und von den sonstigen Erhebungseinheiten gemäß § 3 Abs. 1 Z 1 innerhalb von sechs Wochen nach Quartalsende;
-- 4. gemäß § 4 Z 3 vom Bund, den Ländern sowie betreffend die Sozialversicherungsträger vom Hauptverband der österreichischen Sozialversicherungsträger bis spätestens 25. des Folgemonats; die Übermittlung der Daten der Monate März, Juni, September und Dezember kann entfallen, sofern diese Daten in der Meldung gemäß Z 2 enthalten sind.
+- 4. gemäß § 4 Z 3 vom Bund, den Ländern, der Gemeinde Wien sowie betreffend die Sozialversicherungsträger vom Dachverband der Sozialversicherungsträger bis spätestens 16. des Folgemonats;
 - 5. gemäß § 4 Z 4 von den sonstigen öffentlichen Einheiten (Erhebungseinheiten gemäß § 3 Abs. 1 Z 2) bis spätestens 31. Oktober des Jahres, das dem betreffenden Budget- oder Geschäftsjahr folgt.
 (3) Bedürfen die Daten gemäß § 4 Z 1 und 4 zu deren Verbindlichkeit einer Genehmigung von Organen der Erhebungseinheiten und liegt diese bis zum in Abs. 2 angegebenen Zeitpunkt nicht vor, so haben die betreffenden Erhebungseinheiten vorläufige Daten oder Schätzungen zu übermitteln. Die endgültigen Daten sind unverzüglich nach Vorliegen der Genehmigungen nachzuliefern.
-(4) Die Erhebungseinheiten haben die Daten und Informationen elektronisch in von der Bundesanstalt Statistik Österreich festgelegten Datenformaten zu übermitteln. Die für die Datenübermittlung zu verwendenden Datenformate sind von der Bundesanstalt Statistik Österreich nach Anhörung der staatlichen Einheiten und des Bundesministeriums für Finanzen festzulegen. Sie sind von der Bundesanstalt Statistik Österreich abrufbar auf der Homepage der Bundesanstalt Statistik Österreich www.statistik.at kundzumachen. Vor der Übermittlung der Daten des Bundes, der Länder und der Gemeinden sowie aller staatlichen Einheiten, deren Voranschläge bzw. Rechnungsabschlüsse gemäß Voranschlags- und Rechnungsabschlussverordnung 1997 - VRV 1997, BGBl. Nr. 787/1996 in der jeweils geltenden Fassung, gegliedert sind, sind diese auf die formelle Richtigkeit (Satzaufbau und Codierung) und auf Konformität mit den Rechnungslegungsvorschriften (Kontenplanverordnung 2013, BGBl. II Nr. 74/2012 in der jeweils geltenden Fassung, bzw. VRV 1997) zu überprüfen.
-(5) Die Daten des Bundes sind vom Bundesministerium für Finanzen, die Daten der Länder und der Gemeinden über die zuständigen Landesbehörden zu übermitteln. Die Landesbehörden haben die Daten der Gemeinden vor der Weiterleitung an die Bundesanstalt Statistik Österreich auf Plausibilität, insbesondere hinsichtlich der Konformität mit den Bestimmungen der VRV 1997 zu überprüfen. Das Prüfergebnis ist in einem Bericht festzuhalten und zeitgleich mit der Datenlieferung an die Bundesanstalt Statistik Österreich zu übermitteln.
+(4) Die Erhebungseinheiten haben die Daten und Informationen elektronisch in von der Bundesanstalt Statistik Österreich festgelegten Datenformaten zu übermitteln. Die für die Datenübermittlung zu verwendenden Datenformate sind von der Bundesanstalt Statistik Österreich nach Anhörung der staatlichen Einheiten und des Bundesministeriums für Finanzen festzulegen. Sie sind von der Bundesanstalt Statistik Österreich abrufbar auf der Homepage der Bundesanstalt Statistik Österreich www.statistik.at kundzumachen. Die Erhebungseinheiten haben die Daten vor der Übermittlung auf Konformität mit den für die jeweilige Erhebungseinheit geltenden Rechnungslegungsvorschriften und auf Konformität mit den festgelegten Datenformaten sowie auf Vollständigkeit zu überprüfen.
+(5) Die Daten des Bundes sind vom Bundesministerium für Finanzen, die Daten der Länder und der Gemeinden über die zuständigen Landesbehörden zu übermitteln. Die Landesbehörden haben die Daten der Gemeinden vor der Weiterleitung an die Bundesanstalt Statistik Österreich auf Plausibilität, insbesondere hinsichtlich der Konformität mit den Bestimmungen der Voranschlags- und Rechnungsabschlussverordnung 2015 – VRV 2015, BGBl. II Nr. 313/2015 in der jeweils geltenden Fassung, und hinsichtlich der Konformität mit den gemäß Abs. 4 festgelegten Datenformaten sowie auf Vollständigkeit zu überprüfen. Das Prüfergebnis ist in einem Bericht festzuhalten und zeitgleich mit der Datenlieferung an die Bundesanstalt Statistik Österreich zu übermitteln.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40158308","since":"2014-01-01"} -->
@@ -78,8 +76,14 @@ language_status: "official"
 **Weiterleitung von Daten an die Oesterreichische Nationalbank**
 § 6. Erhobene Daten, die für die Statistiken benötigt werden, die gemäß Devisengesetz 2004, BGBl. I Nr. 123/2003, oder aufgrund von Leitlinien oder Verordnungen der Europäischen Zentralbank von der Oesterreichischen Nationalbank zu erstellen sind, dürfen von der Bundesanstalt Statistik Österreich an die Oesterreichische Nationalbank in unanonymisierter Form übermittelt werden.
 
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR40276324","since":"2026-02-20","amended_by":"BGBl. II Nr. 31/2026"} -->
+
+**Veröffentlichung**
+§ 6a. Unbeschadet sonstiger Veröffentlichungspflichten sind die Ergebnisse aus den Erhebungen gemäß § 4 Z 3 (bei den Ländern inklusive Wien länderweise) durch die Bundesanstalt Statistik Österreich bis zum Ende des Folgemonats des Berichtszeitraums in maschinenlesbarer Form zu veröffentlichen.
+
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40158309","since":"2014-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40276320","since":"2026-02-20","amended_by":"BGBl. II Nr. 31/2026"} -->
 
 **Beratungsgremium**
 § 7. (1) Zur Unterstützung der Bundesanstalt Statistik Österreich bei der Erstellung von Statistiken gemäß § 1 Abs. 1 wird gemäß § 8 des Bundesministeriengesetzes 1986, BGBl. 76/1986, in der Fassung BGBl. I Nr. 35/2012, ein Beratungsgremium eingerichtet. Die Aufgaben dieses Gremiums sind insbesondere:
@@ -94,8 +98,8 @@ language_status: "official"
 - 3. Verbindungsstelle der Bundesländer und ein Vertreter für die Bundesländer insgesamt;
 - 4. Österreichischer Gemeindebund;
 - 5. Österreichischer Städtebund;
-- 6. Hauptverband der Sozialversicherungsträger.
-(3) Der von der Bundesanstalt entsandte Experte führt den Vorsitz. Hat die Bundesanstalt keinen Vertreter entsandt, führt der Vertreter des Bundesministeriums für Finanzen den Vorsitz. Die Sitzungen finden mindestens einmal jährlich statt.
+- 6. Dachverband der Sozialversicherungsträger.
+(3) Der von der Bundesanstalt entsandte Experte führt den Vorsitz. Hat die Bundesanstalt keinen Vertreter entsandt, führt der Vertreter des Bundesministeriums für Finanzen den Vorsitz. Die Sitzungen finden bei Bedarf statt.
 (4) Das Beratungsgremium gibt sich eine Geschäftsordnung.
 
 ## § 8
@@ -105,10 +109,10 @@ language_status: "official"
 § 8. Bei den Erhebungen besteht Auskunftspflicht gemäß § 9 des Bundesstatistikgesetzes 2000. Die Erhebungseinheiten haben ihre Angaben rechtzeitig, vollständig und nach bestem Wissen zu machen. Sie haben insbesondere Rückfragen der Bundesanstalt Statistik Österreich unverzüglich zu beantworten. Die Gebietskörperschaften können bei von ihnen kontrollierten Einheiten des öffentlichen Sektors, das sind insbesondere jene, die in ihrem Aufsichts- oder Beteiligungsbereich liegen, entsprechend eingebunden werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40158311","since":"2014-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40276321","since":"2026-02-20","amended_by":"BGBl. II Nr. 31/2026"} -->
 
 **Sonstige Mitwirkungspflicht**
-§ 9. Einheiten des öffentlichen Sektors haben auf Rückfrage der Bundesanstalt Statistik Österreich sämtliche Informationen zur Verfügung zu stellen, die zur Sektorklassifikation oder zur Überprüfung der vorgenommenen Sektorklassifikation von der Bundesanstalt Statistik Österreich benötigt werden.
+§ 9. Einheiten des öffentlichen Sektors haben auf Rückfrage der Bundesanstalt Statistik Österreich sämtliche Informationen zur Verfügung zu stellen, die zur Sektorklassifikation oder zur Überprüfung der vorgenommenen Sektorklassifikation von der Bundesanstalt Statistik Österreich benötigt werden. Einheiten, die aufgrund von der Bundesanstalt Statistik Österreich vorliegenden Informationen potenziell dem öffentlichen Sektor zuzuordnen sind, sind ebenfalls zu dieser Mitwirkung verpflichtet.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40158312","since":"2014-01-01"} -->
@@ -117,13 +121,14 @@ language_status: "official"
 § 10. Die Bundesanstalt Statistik Österreich hat die Auskunfts- und Mitwirkungspflichtigen über die Rechtsfolgen gemäß § 66 des Bundesstatistikgesetzes 2000 bei Verweigerung der Auskunft oder Mitwirkung und bei wissentlich unvollständigen oder nicht dem besten Wissen entsprechenden Angaben zu belehren. Eine Verweigerung von Auskünften ist dem Bundesministerium für Finanzen bekannt zu geben.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40158313","since":"2014-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40276322","since":"2026-02-20","amended_by":"BGBl. II Nr. 31/2026"} -->
 
 **Kosten**
-§ 11. Der Bundesanstalt Statistik Österreich wird der mit den Erhebungen und der Erstellung der Statistiken nach dieser Verordnung verbundene und nicht im Pauschalbetrag des § 32 Abs. 5 des Bundesstatistikgesetzes 2000 gedeckte Mehraufwand im Jahre 2013 in Höhe von 294 842 Euro, im Jahre 2014 in Höhe von 442 881 Euro und ab dem Jahr 2015 jährlich in Höhe von 573 763 Euro abgegolten. Der Kostenersatz ist auf der Basis des von der Bundesanstalt Statistik Österreich ermittelten „Verbraucherpreisindex 2010“ (bzw. des allenfalls an dessen Stelle tretenden Index) wertgesichert, wobei die Indexzahl für den Monat Jänner 2015 die Ausgangsbasis bildet. Alle Veränderungsraten sind auf eine Dezimalstelle zu berechnen. Der der Erhöhung oder Verminderung zugrundeliegende Indexwert gilt für die nächste Berechnung als Basiszahl.
+§ 11. Der Bundesanstalt Statistik Österreich wird der mit den Erhebungen und der Erstellung der Statistiken nach dieser Verordnung verbundene und nicht im Pauschalbetrag des § 32 Abs. 5 des Bundesstatistikgesetzes 2000 gedeckte Mehraufwand im Jahre 2013 in Höhe von 294 842 Euro, im Jahre 2014 in Höhe von 442 881 Euro und ab dem Jahr 2015 jährlich in Höhe von 573 763 Euro abgegolten. Der Kostenersatz ist auf der Basis des von der Bundesanstalt Statistik Österreich ermittelten „Verbraucherpreisindex 2010“ (bzw. des allenfalls an dessen Stelle tretenden Index) wertgesichert, wobei die Indexzahl für den Monat Jänner 2015 die Ausgangsbasis bildet. Alle Veränderungsraten sind auf eine Dezimalstelle zu berechnen. Der der Erhöhung oder Verminderung zugrundeliegende Indexwert gilt für die nächste Berechnung als Basiszahl. Der der Bundesanstalt Statistik Österreich aus der Novelle BGBl. II Nr. 31/2026 erwachsende darüberhinausgehende Mehraufwand wird ihr auf Basis einer zwischen dem Bundesminister für Finanzen und der Bundesanstalt Statistik Österreich abzuschließenden Vereinbarung abgegolten.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40158314","since":"2014-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40276323","since":"2026-02-20","amended_by":"BGBl. II Nr. 31/2026"} -->
 
 **Außerkraft- und Inkrafttreten**
-§ 12. Die Verordnung des Bundesministers für Finanzen über die Statistik der Gebarung im öffentlichen Sektor (Gebarungsstatistik-VO), BGBl. II Nr. 361/2002 in der Fassung BGBl. II Nr. 465/2004, tritt am 1. Jänner 2014 außer Kraft. Gleichzeitig tritt diese Verordnung in Kraft.
+§ 12. (1) Die Verordnung des Bundesministers für Finanzen über die Statistik der Gebarung im öffentlichen Sektor (Gebarungsstatistik-VO), BGBl. II Nr. 361/2002 in der Fassung BGBl. II Nr. 465/2004, tritt am 1. Jänner 2014 außer Kraft. Gleichzeitig tritt diese Verordnung in Kraft.
+(2) § 1 Abs. 1, § 4 Z 3, § 5 Abs. 2 Z 2, 2a und 4, § 5 Abs. 4 und 5, § 6a samt Überschrift, § 7 Abs. 2 Z 6 und Abs. 3, § 9 und § 11 in der Fassung der Verordnung BGBl. II Nr. 31/2026 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 5 Abs. 2 Z 4 ist erstmals auf die Lieferung der Haushaltsdaten des Monats Februar 2026 anzuwenden. Die monatliche Mitlieferung der Voranschlagswerte gemäß § 4 Z 3 durch die Länder hat nach der diesbezüglichen Anpassung der Datenschnittstelle zu erfolgen. Von den Ländern (inklusive Wien) sind nach der diesbezüglichen Anpassung der Datenschnittstelle einmalig auch die monatlichen Haushaltsdaten seit Jänner 2025 zu übermitteln.
