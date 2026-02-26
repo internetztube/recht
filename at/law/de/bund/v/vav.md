@@ -22,6 +22,12 @@ language_status: "official"
 - 1. genehmigungspflichtige und nach Maßgabe des § 10 für bereits genehmigte gewerbliche Betriebsanlagen, in denen unter Verwendung organischer Lösungsmittel die im Anhang 1 zu dieser Verordnung genannten Tätigkeiten durchgeführt werden und dabei der jährliche Lösungsmittelverbrauch (§ 2 Z 18) über den im Anhang 2 zu dieser Verordnung genannten Schwellenwerten liegt, und
 - 2. genehmigungspflichtige und nach Maßgabe des § 11 für bereits genehmigte gewerbliche Betriebsanlagen, in denen unter Verwendung organischer Lösungsmittel die im Anhang 1 zu dieser Verordnung genannten Tätigkeiten in einer VOC-Anlage (§ 2 Z 28) durchgeführt werden und dabei der jährliche Lösungsmittelverbrauch über 0,5 t sowie unter den im Anhang 2 zu dieser Verordnung genannten Schwellenwerten liegt.
 
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR40276371","since":"2026-02-26","amended_by":"BGBl. II Nr. 34/2026"} -->
+
+**BVT-Schlussfolgerungen**
+§ 1a. Abweichende oder zusätzliche Maßnahmen, die bei IPPC-Anlagen (§ 71b Z 1 der Gewerbeordnung 1994 – GewO 1994, BGBl. Nr. 194/1994, in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2024), zu treffen sind, um den sie betreffenden BVT-Schlussfolgerungen (§ 71b Z 3 GewO 1994) zu entsprechen, bleiben von dieser Verordnung unberührt.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40116593","since":"2010-03-11","amended_by":"BGBl. II Nr. 77/2010"} -->
 
@@ -166,10 +172,11 @@ von einem Sachkundigen nachweislich prüfen zu lassen. Bei Betriebsanlagen gemä
 (2) Betriebsanlagen gemäß § 1 Z 2, die bis zum Zeitpunkt des In-Kraft-Tretens dieser Verordnung dem Anwendungsbereich der Lackieranlagen-Verordnung unterlagen, müssen dem § 8 bis spätestens 31. Oktober 2004 entsprechen. Bis zu diesem Zeitpunkt gelten für solche Betriebsanlagen anstelle der im § 8 genannten Grenzwerte die Emissionsgrenzwerte der Lackieranlagen-Verordnung.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40033631","since":"2002-09-01"} -->
+<!-- {"label":"§ 12","id":"NOR40276372","since":"2026-02-26","amended_by":"BGBl. II Nr. 34/2026"} -->
 
 **In-Kraft-Treten**
-§ 12. Diese Verordnung tritt mit dem ihrer Kundmachung folgenden übernächsten Monatsersten in Kraft.
+§ 12. (1) Diese Verordnung tritt mit dem ihrer Kundmachung folgenden übernächsten Monatsersten in Kraft.
+(2) § 1a samt Überschrift, § 15 sowie Anhang 1 Allgemeiner Teil in der Fassung der Verordnung BGBl. II Nr. 34/2025 treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40033632","since":"2002-09-01"} -->
@@ -185,22 +192,20 @@ von einem Sachkundigen nachweislich prüfen zu lassen. Bei Betriebsanlagen gemä
 § 14. Die in dieser Verordnung verwendeten Funktionsbezeichnungen sind geschlechtsneutral zu verstehen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40116599","since":"2010-03-11","amended_by":"BGBl. II Nr. 77/2010"} -->
+<!-- {"label":"§ 15","id":"NOR40276369","since":"2026-02-26","amended_by":"BGBl. II Nr. 34/2026"} -->
 
 **Umsetzung von Rechtsakten der Europäischen Gemeinschaft**
-§ 15. (1) Durch diese Verordnung wird die Richtlinie 1999/13/EG des Rates vom 11. März 1999 über die Begrenzung von Emissionen flüchtiger organischer Verbindungen, die bei bestimmten Tätigkeiten und in bestimmten Anlagen bei der Verwendung organischer Lösungsmittel entstehen, ABl. Nr. L85 vom 29. 3. 1999, S 1, umgesetzt.
-(2) Durch diese Verordnung wird Artikel 13 der Richtlinie 2004/42/EG des Europäischen Parlaments und des Rates vom 21. April 2004 über die Begrenzung der Emissionen flüchtiger organischer Verbindungen aufgrund der Verwendung organischer Lösemittel in bestimmten Farben und Lacken und in Produkten der Fahrzeugreparaturlackierung sowie zur Änderung der Richtlinie 1999/13/EG, ABl. Nr. L 143 vom 30.4.2004 S. 87, umgesetzt.
-(3) Durch diese Verordnung wird Artikel 3 Z 1 und Z 2 lit. a und c i und ii der Richtlinie 2008/112/EG des Europäischen Parlaments und des Rates vom 16. Dezember 2008 zur Änderung der Richtlinien 76/768/EWG, 88/378/EWG und 1999/13/EG des Rates sowie der Richtlinien 2000/53/EG, 2002/96/EG und 2004/42/EG des Europäischen Parlaments und des Rates zwecks ihrer Anpassung an die Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, ABl. Nr. L 345 vom 23. 12. 2008, S. 68, umgesetzt.
+§ 15. Durch diese Verordnung wird Kapitel V („Sondervorschriften für Anlagen und Tätigkeiten, bei denen organische Lösungsmittel eingesetzt werden“) der Richtlinie 2010/75/EU über Industrieemissionen (integrierte Vermeidung und Verminderung der Umweltverschmutzung), ABl. Nr. L 334 vom 17.12.2010 S. 17, in der Fassung der Berichtigung ABl. Nr. L 158 vom 19.06.2012 S. 25, umgesetzt.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40033635","since":"2002-09-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40276370","since":"2026-02-26","amended_by":"BGBl. II Nr. 34/2026"} -->
 
 **Anhang 1**
 **(§ 1, § 2 Z 28, § 3 Abs. 2 bis 4, § 8)**
 **Liste der Tätigkeiten**
 **Allgemeiner Teil**
 In dieser Liste sind die Kategorien der Tätigkeiten im Sinne des § 1 angeführt. Zu der jeweiligen Tätigkeit gehört in jedem Fall auch die Reinigung der hierfür eingesetzten Geräte und Maschinen, soweit nicht anderes bestimmt ist.
-Beschichten ist jede Tätigkeit, bei der durch einfachen oder mehrfachen Auftrag eine oder mehrere Schichten eines Beschichtungsstoffes auf eine Oberfläche aufgebracht werden. Hiezu zählt nicht die Beschichtung von Trägerstoffen mit Metallen durch elektrophoretische und chemische Verfahren.
+Beschichten ist jede Tätigkeit, bei der durch einfachen oder mehrfachen Auftrag eine oder mehrere Schichten eines Beschichtungsstoffes auf eine Oberfläche aufgebracht werden. Hiezu zählt nicht die Beschichtung von Trägerstoffen mit Metallen durch elektrophoretische und chemische Verfahren. Wird im Zuge der Beschichtungstätigkeit derselbe Artikel in einer beliebigen Technik auch bedruckt, so gilt das Bedrucken als Teil der Beschichtungstätigkeit.
 **Spezieller Teil**
 **1. Drucken**
 Jede Tätigkeit zur Reproduktion von Text und bzw. oder Bildern, bei der mit Hilfe von Bildträgern Farbe auf beliebige Oberflächen aufgebracht wird. Hiezu gehören auch die Aufbringung von Klarlacken und Beschichtungsstoffen innerhalb einer Druckmaschine und die Laminierung im Zuge von Druckverfahren. Von dieser Verordnung werden ausschließlich die folgenden Druckverfahren erfasst:
