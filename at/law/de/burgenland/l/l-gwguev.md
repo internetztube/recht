@@ -20,25 +20,26 @@ language_status: "official"
 Diese Verordnung gilt für den Anwendungsbereich des Burgenländischen Bedienstetenschutzgesetzes 2001 (Bgld. BSchG 2001).
 
 ## § 1a
-<!-- {"label":"§ 1a","id":"LBG40027515","since":"2024-12-20","amended_by":"LGBl. Nr. 106/2024"} -->
+<!-- {"label":"§ 1a","id":"LBG40029175","since":"2026-02-27","amended_by":"LGBl. Nr. 21/2026"} -->
 
 **§ 1a**
 **Anwendung von Bestimmungen der Verordnung über die Gesundheitsüberwachung am Arbeitsplatz**
-(1) Auf die Durchführung von Eignungs- und Folgeuntersuchungen, bei Untersuchungen der Hörfähigkeit und bei sonstigen besonderen Untersuchungen finden die §§ 2 und 3 und die darauf Bezug habenden Teile der Anlagen 1 und 2 der Verordnung über die Gesundheitsüberwachung am Arbeitsplatz 2024 (VGÜ), BGBl. II Nr. 27/1997, in der Fassung der Verordnung BGBl. II Nr. 330/2024, festgelegten Untersuchungsrichtlinien Anwendung, mit der Maßgabe, dass
+(1) Auf die Durchführung von Eignungs- und Folgeuntersuchungen, bei Untersuchungen der Hörfähigkeit und bei sonstigen besonderen Untersuchungen finden die §§ 2 und 3 und die darauf Bezug habenden Teile der Anlagen 1 und 2 der Verordnung über die Gesundheitsüberwachung am Arbeitsplatz 2025 (VGÜ), BGBl. II Nr. 27/1997, in der Fassung der Verordnung BGBl. II Nr. 339/2025, festgelegten Untersuchungsrichtlinien Anwendung, mit der Maßgabe, dass
 - 1. an die Stelle des Wortes „Arbeitnehmer/innen“ und der Wortfolge „Arbeitnehmerinnen und Arbeitnehmer“ jeweils das Wort „Bedienstete“ in der jeweils grammatikalisch richtigen Form und an die Stelle der Worte „am Schichtende“ jeweils die Wortfolge „am Ende der Regeldienstzeit“ treten,
 - 2. in den §§ 2, 3 und 5 VGÜ die Überschriften entfallen,
 - 3. in § 2 Abs. 1 Z 13, § 2 Abs. 2 bis 4 VGÜ an die Stelle der Verweisung auf die §§ 4 und 41 ArbeitnehmerInnenschutzgesetz - ASchG jeweils die Verweisung auf die sinngemäß entsprechenden Bestimmungen der §§ 11 und 39 Abs. 1 und 2 Bgld. BSchG 2001 tritt.
 - (2) § 6 Abs. 7a und 7c VGÜ sind von der Anwendung ausgenommen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40027510","since":"2024-12-20","amended_by":"LGBl. Nr. 106/2024"} -->
+<!-- {"label":"§ 2","id":"LBG40029176","since":"2026-02-27","amended_by":"LGBl. Nr. 21/2026"} -->
 
 **§ 2**
 **Anwendung von Bestimmungen der GKV**
-(1) Die Bestimmungen des § 1 Abs. 2 bis 6, der Abschnitte 1 bis 5a, des § 40 Abs. 1 bis 3, des § 41 Abs. 12 sowie der Anhänge I, III, V und VI der Verordnung über Grenzwerte für Arbeitsstoffe sowie über gefährliche Arbeitsstoffe (Grenzwerteverordnung 2024 - GKV), BGBl. II Nr. 253/2001, in der Fassung der Verordnung BGBl. II Nr. 330/2024, sind in den Dienststellen des Landes, der Gemeinden und der Gemeindeverbände mit der Maßgabe anzuwenden, dass
+(1) Die Bestimmungen des § 1 Abs. 2 bis 6, der Abschnitte 1 bis 5, des § 34 Abs. 1 bis 3, des § 35 Abs. 12 sowie der Anhänge I, III und V der Verordnung über Grenzwerte für Arbeitsstoffe sowie über gefährliche Arbeitsstoffe (Grenzwerteverordnung 2025 - GKV), BGBl. II Nr. 253/2001, in der Fassung der Verordnung BGBl. II Nr. 339/2025, sind in den Dienststellen des Landes, der Gemeinden und der Gemeindeverbände mit der Maßgabe anzuwenden, dass
 - 1. an die Stelle der Begriffe „Arbeitnehmerin“ oder „Arbeitnehmer/innen“ der Begriff „Bedienstete“ sowie an die Stelle der Begriffe „Arbeitnehmer“ der Begriff „Bediensteter“,
 - 2. an die Stelle der Begriffe „Arbeitgeber“, „Arbeitgeberin“, „ArbeitgeberInnen“ oder „Arbeitgeber/innen“ der Begriff „Dienstgeber“, und
-- 3. an die Stelle des in der jeweils angebrachten grammatikalischen Form verwendeten Begriffs „zuständiges Arbeitsinspektorat“ hinsichtlich der Dienststellen des Landes der Begriff „Bedienstetenschutzkommission“ und hinsichtlich der Dienststellen der Gemeinden und Gemeindeverbände der Begriff „Gemeinderat im Wege des Bürgermeisters (der Verbandsversammlung, dem Gemeindeverbandsausschuss im Wege des Obmannes des Gemeindeverbandes)“
+- 3. an die Stelle des in der jeweils angebrachten grammatikalischen Form verwendeten Begriffs „Arbeitsinspektorat“ oder „zuständiges Arbeitsinspektorat“ hinsichtlich der Dienststellen des Landes der Begriff „Bedienstetenschutzkommission“ und hinsichtlich der Dienststellen der Gemeinden und Gemeindeverbände der Begriff „Gemeinderat im Wege des Bürgermeisters (der Verbandsversammlung, dem Gemeindeverbandsausschuss im Wege des Obmannes des Gemeindeverbandes)“ und
+- 4. an die Stelle der Wortfolge „Der/die für Arbeit zuständige Bundesminister/Bundesministerin“ die Wortfolge „Das für Arbeit zuständige Mitglied der Landesregierung
 in der jeweils grammatikalisch entsprechenden Form tritt.
 (2) Gemäß § 95 Abs. 1 und 2 Bgld. BSchG 2001 darf die Landesregierung (der Gemeinderat, die Verbandsversammlung, der Gemeindeverbandsausschuss) von den Bestimmungen des 4. Abschnitts der GKV keine Ausnahmen zulassen.
 (3)
@@ -61,27 +62,28 @@ in der jeweils grammatikalisch entsprechenden Form tritt.
 | § 14 Abs. 1 | § 69 | § 66 |
 | § 70 | § 67 |
 | § 71 Abs. 2 | § 68 Abs. 2 |
-| § 22 Abs. 2 | § 4 | § 11 |
+| § 22 Abs. 1 | § 52 Z 5 | § 50 Z 5 |
+| § 22 Abs. 4 | § 4 | § 11 |
 | § 41 | § 39 |
-| § 22 Abs. 4 | § 95 Abs. 2 | § 95 Abs. 1 |
-| § 47 | § 45 |
-| § 49 | § 47 |
+| § 22a Abs. 2 und 3, § 27 und 28 | § 43 | § 41 |
 | § 23 Abs. 1 Z 2 | § 69 | § 66 |
-| § 25 Abs. 1 | § 12 | § 6 |
-| § 25 Abs. 2 | § 14 | § 8 |
-| §§ 26, 27 und 28 | § 43 | § 41 |
+| § 25 | § 12 | § 6 |
+| § 25a Abs. 1 | § 14 | § 8 |
+| § 26 Abs. 2 | § 45 Abs. 4 | § 43 Abs. 4 |
 | § 29 Abs. 1 | § 46 Abs. 6 | § 44 Abs. 6 |
 | § 31 Abs. 3 und § 32 Abs. 4 | § 5 | § 12 |
-| GKV | ASchG verwiesen wird, | Bgld. BSchG 2001 zu verstehen. |
-(4) Soweit in § 10 Abs. 1 und § 10a Abs. 1 GKV
+| GKV | ASchG verwiesen wird, | Bgld. BSchG 2001 zu verstehen |
+(4) Soweit in § 10 Abs. 1, § 10a Abs. 1 und § 10b Abs. 1 GKV
 - 1. auf Bestimmungen des 4. Abschnitts des ASchG verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen des 4. Hauptstückes des Bgld. BSchG 2001 und
-- 2. auf das Chemikaliengesetz 1996 verwiesen wird, tritt an dessen Stelle das Chemikaliengesetz 1996, BGBl. I Nr. 53/1997, in der Fassung des Gesetzes BGBl. I Nr. 140/2020, und
-- 3. auf das Pflanzenschutzmittelgesetz 2011 verwiesen wird, tritt an dessen Stelle das Pflanzenschutzmittelgesetz 2011, BGBl. I Nr. 10/2011, in der Fassung des Gesetzes BGBl. I Nr. 73/2020.
+- 2. auf das Chemikaliengesetz 1996 verwiesen wird, tritt an dessen Stelle das Chemikaliengesetz 1996, BGBl. I Nr. 53/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 186/2023, und
+- 3. auf das Pflanzenschutzmittelgesetz 2011 verwiesen wird, tritt an dessen Stelle das Pflanzenschutzmittelgesetz 2011, BGBl. I Nr. 10/2011, in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2021.
 (5) Soweit § 22 Abs. 1 GKV das Zitat „Bauarbeiten im Sinne der BauV“ enthält, tritt an dessen Stelle das Zitat „Bauarbeiten im Sinne der BauV, BGBl. Nr. 340/1994, in der Fassung der Verordnung BGBl. II Nr. 241/2017“.
 (6) Verweise auf die GKV beziehen sich auf die in Abs. 1 angeführte Fassung.
+(7) Soweit in § 25a Abs. 2 Z 8 auf die Verordnung über die Gesundheitsüberwachung am Arbeitsplatz (VGÜ) verwiesen wird, tritt an deren Stelle die Verordnung über die Gesundheitsüberwachung am Arbeitsplatz (VGÜ), BGBl. II Nr. 27/1997, in der Fassung der Verordnung BGBl. II Nr. 339/2025.
+(8) Soweit in § 27 Abs. 2 GKV auf das Abfallwirtschaftsgesetz 2002 und auf die Recycling-Baustoffverordnung verwiesen wird, tritt an deren Stelle das Abfallwirtschaftsgesetz 2002 - AWG 2002, BGBl. I Nr. 102/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2024, und die Recycling-Baustoffverordnung - RBV, BGBl. II Nr. 181/2015, in der Fassung der Verordnung BGBl. II Nr. 290/2016.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40027511","since":"2024-12-20","amended_by":"LGBl. Nr. 106/2024"} -->
+<!-- {"label":"§ 3","id":"LBG40029177","since":"2026-02-27","amended_by":"LGBl. Nr. 21/2026"} -->
 
 **§ 3**
 **Umsetzungshinweise**
@@ -99,10 +101,12 @@ Durch diese Verordnung werden folgende Rechtsakte der Europäischen Union umgese
 - 11. Richtlinie 2019/130/EU zur Änderung der Richtlinie 2004/37/EG über den Schutz der Arbeitnehmer gegen Gefährdung durch Karzinogene oder Mutagene bei der Arbeit, ABl. Nr. L 30 vom 31.01.2019 S. 112;
 - 12. Richtlinie 2019/983/EU zur Änderung der Richtlinie 2004/37/EG über den Schutz der Arbeitnehmer gegen Gefährdung durch Karzinogene oder Mutagene bei der Arbeit, ABl. Nr. L 164 vom 20.06.2019 S. 123;
 - 13. Richtlinie 2019/1831/EU zur Festlegung einer fünften Liste von Arbeitsplatz-Richtgrenzwerten in Durchführung der Richtlinie 98/24/EG des Rates und zur Änderung der Richtlinie 2000/39/EG der Kommission, ABl. Nr. L 279 vom 31.10.2019 S. 31;
-- 14. Richtlinie 2022/431/EU zur Änderung der Richtlinie 2004/37/EG über den Schutz der Arbeitnehmer gegen Gefährdung durch Karzinogene oder Mutagene bei der Arbeit, ABl. Nr. L 88 vom 16.03.2022 S. 1.
+- 14. Richtlinie 2022/431/EU zur Änderung der Richtlinie 2004/37/EG über den Schutz der Arbeitnehmer gegen Gefährdung durch Karzinogene oder Mutagene bei der Arbeit, ABl. Nr. L 88 vom 16.03.2022 S. 1;
+- 15. Richtlinie 2023/2668/EU zur Änderung der Richtlinie 2009/148/EG über den Schutz der Arbeitnehmer gegen Gefährdung durch Asbest am Arbeitsplatz, ABl. Nr. L vom 30.11.2023;
+- 16. Richtlinie 2024/869/EU zur Änderung der Richtlinie 2004/37/EG und der Richtlinie 98/24/EG hinsichtlich der Grenzwerte für Blei und seine anorganischen Verbindungen sowie für Diisocyanate, ABl. Nr. L vom 19.03.2024.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40027512","since":"2024-12-20","amended_by":"LGBl. Nr. 106/2024"} -->
+<!-- {"label":"§ 4","id":"LBG40029178","since":"2026-02-27","amended_by":"LGBl. Nr. 21/2026"} -->
 
 **§ 4**
 **Inkrafttreten, Außerkrafttreten**
@@ -111,3 +115,4 @@ Durch diese Verordnung werden folgende Rechtsakte der Europäischen Union umgese
 (3) Die Änderungen der §§ 2 und 3 in der Fassung der Verordnung LGBl. Nr. 57/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (4) Die Änderungen der §§ 2 und 3 in der Fassung der Verordnung LGBl. Nr. 64/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (5) Der Titel, §§ 1a und 2 Abs. 1 und 3 und § 3 in der Fassung der Verordnung LGBl. Nr. 106/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(6) Der Titel, § 1a Abs. 1, § 2 Abs. 1, 3, 4, 7 und 8 und § 3 in der Fassung der Verordnung LGBl. Nr. 21/2026 treten mit dem der Kundmachung folgenden Tag in Kraft.
