@@ -96,13 +96,6 @@ language_status: "official"
 (5) Die Bestimmungen der Gewerbeordnung 1994 (GewO 1994), BGBl. Nr. 194, in der jeweils geltenden Fassung, sind auf die Gesellschaft nicht anzuwenden.
 (6) Bei Auflösung oder Aufhebung der Gesellschaft darf das Vermögen der Gesellschaft, soweit es die eingezahlten Kapitalanteile des Bundes und den gemeinen Wert der vom Bund geleisteten Sacheinlagen übersteigt, nur für gemeinnützige oder mildtätige Zwecke im Bereich der Familienförderung verwendet werden.
 
-## § 9
-<!-- {"label":"§ 9","id":"NOR40073535","since":"2006-01-01"} -->
-
-**Vergabebestimmungen**
-§ 9. (1) Die Gesellschaft ist öffentlicher Auftraggeber im Sinne des § 7 (1) Bundesvergabegesetz 2002 – BVergG, BGBl. I Nr. 99.
-(2) Für Aufträge des Bundes an die Gesellschaft, sowie auf die Inanspruchnahme von Leistungen von Dienststellen des Bundes durch die Gesellschaft ist, auch wenn dies jeweils entgeltlich erfolgt, das BVergG nicht anzuwenden. Gleiches gilt für sonstige Rechtsträger, die im Alleineigentum des Bundes stehen.
-
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40270919","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
 
@@ -166,11 +159,12 @@ Hinsichtlich jener Bediensteten, die gemäß § 11 Abs. 4 zu Arbeitnehmer/innen 
 § 17. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, bezieht sich dieser Verweis auf die jeweils geltende Fassung.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40270921","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 18","id":"NOR40275237","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Inkrafttreten**
 § 18. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
 (2) § 1 Abs. 4 und 5, § 3 Abs. 2 Z 6 und Abs. 3, § 5 Abs. 1, § 10 Abs. 1, § 11 Abs. 3 und § 20 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
+(3) § 9 samt Überschrift tritt mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 8/2026 außer Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40073545","since":"2006-01-01"} -->
