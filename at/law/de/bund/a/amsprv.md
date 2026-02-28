@@ -274,3 +274,9 @@ und örtlich für ganz Wien zuständig.
 
 § 25. (1) § 3 Z 1 in der Fassung der Verordnung BGBl. II Nr. 398/2023 tritt mit 1. Jänner 2024 in Kraft.
 (2) § 4 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 398/2023 tritt mit 26. Februar 2024 in Kraft.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR40276385","since":"2026-02-28","amended_by":"BGBl. II Nr. 36/2026"} -->
+
+§ 26. (1) § 3 Z 6 in der Fassung der Verordnung BGBl. II Nr. 36/2026 tritt mit 1. September 2026 in Kraft.
+(2) § 4 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 36/2026 tritt mit 9. März 2026 in Kraft.
