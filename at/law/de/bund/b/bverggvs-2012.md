@@ -36,7 +36,7 @@ language_status: "official"
 (3) Die Entscheidung über die Vergabe eines einzigen Vertrages darf nicht mit der Zielsetzung erfolgen, die Anwendung des BVergG 2018 oder dieses Bundesgesetzes zu umgehen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40207150","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
+<!-- {"label":"§ 3","id":"NOR40275245","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Begriffsbestimmungen**
 § 3. Im Geltungsbereich dieses Bundesgesetzes sind folgende Begriffsbestimmungen maßgebend:
@@ -67,7 +67,7 @@ language_status: "official"
     - aa) im nicht offenen Verfahren mit vorheriger Bekanntmachung: die Ausschreibung (Aufforderung zur Abgabe eines Teilnahmeantrages); die Nicht-Zulassung zur Teilnahme; die Aufforderung zur Angebotsabgabe; sonstige Festlegungen während der Angebotsfrist; das Ausscheiden eines Angebotes; die Widerrufsentscheidung; die Zuschlagsentscheidung;
     - bb) im Verhandlungsverfahren mit vorheriger Bekanntmachung: die Ausschreibung (Aufforderung zur Abgabe eines Teilnahmeantrages); die Nicht-Zulassung zur Teilnahme; die Aufforderung zur Angebotsabgabe; sonstige Festlegungen während der Verhandlungsphase bzw. während der Angebotsfrist; das Ausscheiden eines Angebotes; die Widerrufsentscheidung; die Zuschlagsentscheidung;
     - cc) im Verhandlungsverfahren ohne vorherige Bekanntmachung: die Aufforderung zur Angebotsabgabe; sonstige Festlegungen während der Verhandlungsphase bzw. während der Angebotsfrist; das Ausscheiden eines Angebotes; die Widerrufsentscheidung; die Zuschlagsentscheidung;
-    - dd) bei der Rahmenvereinbarung: hinsichtlich des zum Abschluss der Rahmenvereinbarung führenden Verfahrens die gesondert anfechtbaren Entscheidungen gemäß sublit. aa) bis cc) mit Ausnahme der Zuschlagsentscheidung; die Entscheidung, mit welchem Unternehmer bzw. mit welchen Unternehmern die Rahmenvereinbarung abgeschlossen werden soll; bei einer Rahmenvereinbarung, die mit mehreren Unternehmern abgeschlossen wurde, der erneute Aufruf zum Wettbewerb; das Ausscheiden eines Angebotes; die Widerrufsentscheidung; die Zuschlagsentscheidung;
+    - dd) bei der Rahmenvereinbarung: hinsichtlich des zum Abschluss der Rahmenvereinbarung führenden Verfahrens die gesondert anfechtbaren Entscheidungen gemäß sublit. aa) bis cc), wobei die Zuschlagsentscheidung die Entscheidung über den Abschluss der Rahmenvereinbarung darstellt; bei einer Rahmenvereinbarung, die mit mehreren Unternehmern abgeschlossen wurde, der erneute Aufruf zum Wettbewerb; das Ausscheiden eines Angebotes; die Widerrufsentscheidung; die Zuschlagsentscheidung;
     - ee) beim wettbewerblichen Dialog: die Ausschreibung; die Nicht-Zulassung zur Teilnahme; die Aufforderung zur Teilnahme; die Nichtberücksichtigung einer Lösung in der Dialogphase; den Abschluss der Dialogphase; die Aufforderung zur Angebotsabgabe, das Ausscheiden eines Angebotes; die Widerrufsentscheidung; die Zuschlagsentscheidung;
     - ff) bei der Direktvergabe: die Wahl des Vergabeverfahrens;
     - gg) bei der Direktvergabe mit vorheriger Bekanntmachung: die Wahl des Vergabeverfahrens; die Bekanntmachung.
@@ -114,7 +114,7 @@ language_status: "official"
 - 43. Zeitstempel ist ein qualifizierter elektronischer Zeitstempel, der den Anforderungen von Art. 3 Z 34 der Verordnung (EU) Nr. 910/2014 entspricht.
 - 44. Zentrale Beschaffungsstelle ist ein Auftraggeber gemäß § 4 Z 1 bis 3 bzw. ein Auftraggeber eines anderen Mitgliedstaates der EU oder einer sonstigen Vertragspartei des EWR-Abkommens, der die in diesen Rechtsvorschriften enthaltenen Anforderungen erfüllt, oder eine europäische öffentliche Einrichtung, der bzw. die
   - a) für Auftraggeber bestimmte Waren und/oder Dienstleistungen erwirbt oder
-  - b) für Auftraggeber Aufträge vergibt oder für Auftraggeber Rahmenvereinbarungen über Bau-, Liefer- oder Dienstleistungen abschließt.
+  - b) für Auftraggeber Aufträge vergibt.
 - 45. Zivile Beschaffung sind Vergabeverfahren, zur Beschaffung von nicht-militärischen Leistungen für logistische Zwecke; nicht-militärische Leistungen sind Leistungen deren Leistungsgegenstand andere als die in § 1 Abs. 1 Z 1 genannten Leistungsgegenstände betrifft.
 - 46. Zuschlagsentscheidung ist die an Bieter abgegebene, nicht verbindliche Absichtserklärung, welchem Bieter der Zuschlag erteilt werden soll.
 - 47. Zuschlagserteilung (Zuschlag) ist die an den Bieter abgegebene schriftliche Erklärung, sein Angebot anzunehmen.
@@ -170,7 +170,7 @@ ist.
 (3) Entgeltliche Aufträge, die sowohl prioritäre Dienstleistungen gemäß Anhang III als auch nicht prioritäre Dienstleistungen gemäß Anhang IV umfassen, gelten als prioritäre Dienstleistungsaufträge, wenn der Wert der Dienstleistungen gemäß Anhang III größer ist als derjenige der Dienstleistungen gemäß Anhang IV. Ist der Wert der Dienstleistungen gemäß Anhang IV größer als derjenige der Dienstleistungen gemäß Anhang III, so gelten die Aufträge als nicht prioritäre Dienstleistungsaufträge.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40180228","since":"2016-03-01","amended_by":"BGBl. I Nr. 7/2016"} -->
+<!-- {"label":"§ 9","id":"NOR40275247","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Vom Geltungsbereich des Gesetzes ausgenommene Vergabeverfahren**
 § 9. (1) Dieses Bundesgesetz gilt nicht
@@ -180,7 +180,7 @@ ist.
 - 4. für Aufträge, die besonderen Verfahrensregeln unterliegen und die auf Grund einer internationalen Übereinkunft oder Vereinbarung im Zusammenhang mit dem Aufenthalt von Truppen, die Unternehmen eines Mitgliedstaates der Europäischen Union oder eines Drittstaates betrifft, vergeben werden,
 - 5. für Aufträge, bei denen die Anwendung der Vorschriften dieses Bundesgesetzes den Bund oder ein Land zwingen würde, Auskünfte zu erteilen, deren Preisgabe seines Erachtens nach seinen wesentlichen Sicherheitsinteressen widerspricht,
 - 6. für Aufträge für die Zwecke nachrichtendienstlicher Tätigkeiten,
-- 7. für Aufträge, die im Rahmen eines Kooperationsprogramms vergeben werden, das auf Forschung und Entwicklung beruht und von mindestens zwei Mitgliedstaaten der Europäischen Union für die Entwicklung eines neuen Produkts und gegebenenfalls die späteren Phasen des gesamten oder eines Teils des Lebenszyklus dieses Produkts durchgeführt wird. Beim Abschluss eines solchen Kooperationsprogramms allein zwischen Mitgliedstaaten teilen die Mitgliedstaaten der Europäischen Kommission (Kommission) den Anteil der Forschungs- und Entwicklungsausgaben an den Gesamtkosten des Programms, die Vereinbarung über die Kostenteilung und gegebenenfalls den geplanten Anteil der Beschaffungen je Mitgliedstaat mit,
+- 7. für Aufträge, die im Rahmen eines Kooperationsprogramms vergeben werden, das auf Forschung und Entwicklung beruht und von mindestens zwei Mitgliedstaaten der Europäischen Union für die Entwicklung eines neuen Produkts und gegebenenfalls die späteren Phasen des gesamten oder eines Teils des Lebenszyklus dieses Produkts gemeinsam durchgeführt wird. Beim Abschluss eines solchen Kooperationsprogramms allein zwischen Mitgliedstaaten teilen die Mitgliedstaaten der Europäischen Kommission (Kommission) den Anteil der Forschungs- und Entwicklungsausgaben an den Gesamtkosten des Programms, die Vereinbarung über die Kostenteilung und gegebenenfalls den geplanten Anteil der Beschaffungen je Mitgliedstaat mit,
 - 8. für Aufträge, die in einem Drittland vergeben werden, einschließlich ziviler Beschaffungen im Rahmen des Einsatzes von Streit- oder Sicherheitskräften außerhalb des Gebiets der Europäischen Union, wenn der Einsatz es erfordert, dass sie mit im Einsatzgebiet ansässigen Wirtschaftsteilnehmern geschlossen werden,
 - 9. für Aufträge, die der Bund, ein Land oder eine Gemeinde an die Regierung eines anderen Mitgliedstaates der EU, einer sonstigen Vertragspartei des EWR-Abkommens oder eines Drittlandes vergibt, und die folgende Leistungen betreffen:
   - a) die Lieferung von Militärausrüstung oder sensibler Ausrüstung,
@@ -199,7 +199,9 @@ ist.
 - 18. für die Beauftragung einer zentralen Beschaffungsstelle durch Auftraggeber mit der Beschaffung von Bau-, Liefer- oder Dienstleistungen für diese Auftraggeber, sofern die zentrale Beschaffungsstelle bei der Beschaffung dieser Bau-, Liefer- oder Dienstleistungen die Bestimmungen dieses Bundesgesetzes befolgt,
 - 19. für die Beauftragung einer zentralen Beschaffungsstelle eines anderen Mitgliedstaates der EU oder einer sonstigen Vertragspartei des EWR-Abkommens durch Auftraggeber mit der Beschaffung von Bau-, Liefer- oder Dienstleistungen für diese Auftraggeber, sofern die zentrale Beschaffungsstelle bei der Beschaffung dieser Bau-, Liefer- oder Dienstleistungen Verfahrensregeln einhält, die mit allen Bestimmungen der Richtlinie 2009/81/EG im Einklang stehen,
 - 20. für die Beschaffung von Bau-, Liefer- oder Dienstleistungen durch Auftraggeber von einer europäischen öffentlichen Einrichtung als zentraler Beschaffungsstelle, sofern die europäische öffentliche Einrichtung bei der Beschaffung dieser Bau-, Liefer- oder Dienstleistungen Verfahrensregeln befolgt hat, die mit allen Bestimmungen der Richtlinie 2009/81/EG im Einklang stehen und sofern gegen die Auftragsvergaben wirksame Rechtsbehelfe eingelegt werden können, die den in Titel IV der Richtlinie 2009/81/EG vorgesehenen Rechtsbehelfen vergleichbar sind,
-- 21. für die Beauftragung einer europäischen öffentlichen Einrichtung durch Auftraggeber mit der Beschaffung von Bau-, Liefer- oder Dienstleistungen für diese Auftraggeber, sofern die europäische öffentliche Einrichtung bei der Beschaffung dieser Bau-, Liefer- oder Dienstleistungen Verfahrensregeln befolgt, die mit allen Bestimmungen der Richtlinie 2009/81/EG im Einklang stehen.
+- 21. für die Beauftragung einer europäischen öffentlichen Einrichtung durch Auftraggeber mit der Beschaffung von Bau-, Liefer- oder Dienstleistungen für diese Auftraggeber, sofern die europäische öffentliche Einrichtung bei der Beschaffung dieser Bau-, Liefer- oder Dienstleistungen Verfahrensregeln befolgt, die mit allen Bestimmungen der Richtlinie 2009/81/EG im Einklang stehen,
+- 22. Aufträge an einen öffentlichen Auftraggeber gemäß Art. 1 Z 17 der Richtlinie 2009/81/EG, der ein gemeinsames Vergabeverfahren durchgeführt und seinen Sitz in einem anderen Mitgliedstaat der EU oder in einer sonstigen Vertragspartei des EWR-Abkommens hat,
+- 23. Aufträge an die Kommission, die gemäß den Vorschriften der Verordnung (EU, Euratom) 2024/2509 über die Haushaltsordnung für den Gesamthaushaltsplan der Union, ABl. Nr. L 2024/2509 vom 26.9.2024, als zentrale Beschaffungsstelle gehandelt oder ein gemeinsames Vergabeverfahren durchgeführt hat.
 (2) Der Auftraggeber hat die für die Ausnahme vom Geltungsbereich dieses Bundesgesetzes maßgeblichen Gründe schriftlich festzuhalten.
 
 ## § 10
@@ -250,7 +252,7 @@ ab 1.1.2026: 5 404 000 Euro)
 (4) Erreicht oder übersteigt der kumulierte Wert der Lose den in § 10 Abs. 1 Z 2 genannten Schwellenwert nicht, so gelten die Bestimmungen dieses Bundesgesetzes für die Vergabe von Bauaufträgen im Unterschwellenbereich für die Vergabe aller Lose. Für die Wahl des Verfahrens zur Vergabe von Aufträgen im Unterschwellenbereich gilt als geschätzter Auftragswert der Wert des einzelnen Gewerkes.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40180230","since":"2016-03-01","amended_by":"BGBl. I Nr. 7/2016"} -->
+<!-- {"label":"§ 13","id":"NOR40275248","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Berechnung des geschätzten Auftragswertes bei Lieferaufträgen**
 § 13. (1) Bei Lieferaufträgen ist als geschätzter Auftragswert anzusetzen:
@@ -262,10 +264,10 @@ ab 1.1.2026: 5 404 000 Euro)
 - 2. der geschätzte Gesamtwert der aufeinander folgenden Aufträge, die während der auf die erste Lieferung folgenden zwölf Monate oder des auf die erste Lieferung folgenden Finanz- bzw. Haushaltsjahres, soweit dieses länger als zwölf Monate ist, vergeben werden.
 (3) Besteht eine Lieferung aus der Beschaffung gleichartiger Lieferleistungen in mehreren Losen, für die jeweils ein gesonderter Auftrag vergeben wird, so ist als geschätzter Auftragswert der geschätzte Gesamtwert aller dieser Lose anzusetzen.
 (4) Erreicht oder übersteigt der kumulierte Wert der Lose den in § 10 Abs. 1 Z 1 genannten Schwellenwert, so gelten die Bestimmungen dieses Bundesgesetzes für die Vergabe von Lieferaufträgen im Oberschwellenbereich für die Vergabe aller Lose. Dies gilt nicht für jene Lose, deren geschätzter Auftragswert weniger als 80 000 Euro beträgt, sofern der kumulierte Wert der vom Auftraggeber ausgewählten Lose 20 vH des kumulierten Wertes aller Lose nicht übersteigt. Für die Vergabe dieser Lose gelten die Bestimmungen dieses Bundesgesetzes für die Vergabe von Lieferaufträgen im Unterschwellenbereich; für die Wahl des Verfahrens gilt als geschätzter Auftragswert der Wert des einzelnen Loses.
-(5) Erreicht oder übersteigt der kumulierte Wert der Lose den in § 10 Abs. 1 Z 1 genannten Schwellenwert nicht, so gelten die Bestimmungen dieses Bundesgesetzes für die Vergabe von Lieferaufträgen im Unterschwellenbereich für die Vergabe aller Lose. Lose, deren geschätzter Auftragswert weniger als 75 000 Euro beträgt, können im Wege der Direktvergabe vergeben werden, sofern der kumulierte Wert der vom Auftraggeber ausgewählten Lose 40 vH des kumulierten Wertes aller Lose nicht übersteigt.
+(5) Erreicht oder übersteigt der kumulierte Wert der Lose den in § 10 Abs. 1 Z 1 genannten Schwellenwert nicht, so gelten die Bestimmungen dieses Bundesgesetzes für die Vergabe von Lieferaufträgen im Unterschwellenbereich für die Vergabe aller Lose. Für die Wahl des Verfahrens zur Vergabe von Aufträgen im Unterschwellenbereich gilt als geschätzter Auftragswert der Wert des einzelnen Loses.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40180231","since":"2016-03-01","amended_by":"BGBl. I Nr. 7/2016"} -->
+<!-- {"label":"§ 14","id":"NOR40275249","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Berechnung des geschätzten Auftragswertes bei Dienstleistungsaufträgen**
 § 14. (1) Bei Aufträgen über die folgenden Dienstleistungen ist als geschätzter Auftragswert anzusetzen:
@@ -279,7 +281,7 @@ ab 1.1.2026: 5 404 000 Euro)
 - 2. der geschätzte Gesamtwert der aufeinander folgenden Aufträge, die während der auf die erste Dienstleistungserbringung folgenden zwölf Monate oder des auf die erste Dienstleistungserbringung folgenden Finanz- bzw. Haushaltsjahres, soweit dieses länger als zwölf Monate ist, vergeben werden.
 (4) Besteht eine Dienstleistung aus der Erbringung gleichartiger Leistungen in mehreren Losen, für die jeweils ein gesonderter Auftrag vergeben wird, so ist als geschätzter Auftragswert der geschätzte Gesamtwert aller dieser Lose anzusetzen.
 (5) Erreicht oder übersteigt der kumulierte Wert der Lose den in § 10 Abs. 1 Z 1 genannten Schwellenwert, so gelten die Bestimmungen dieses Bundesgesetzes für die Vergabe von Dienstleistungsaufträgen im Oberschwellenbereich für die Vergabe aller Lose. Dies gilt nicht für jene Lose, deren geschätzter Auftragswert weniger als 80 000 Euro beträgt, sofern der kumulierte Wert der vom Auftraggeber ausgewählten Lose 20 vH des kumulierten Wertes aller Lose nicht übersteigt. Für die Vergabe dieser Lose gelten die Bestimmungen dieses Bundesgesetzes für die Vergabe von Dienstleistungsaufträgen im Unterschwellenbereich; für die Wahl des Verfahrens gilt als geschätzter Auftragswert der Wert des einzelnen Loses.
-(6) Erreicht oder übersteigt der kumulierte Wert der Lose den in § 10 Abs. 1 Z 1 genannten Schwellenwert nicht, so gelten die Bestimmungen dieses Bundesgesetzes für die Vergabe von Dienstleistungsaufträgen im Unterschwellenbereich für die Vergabe aller Lose. Lose, deren geschätzter Auftragswert weniger als 75 000 Euro beträgt, können im Wege der Direktvergabe vergeben werden, sofern der kumulierte Wert der vom Auftraggeber ausgewählten Lose 40 vH des kumulierten Wertes aller Lose nicht übersteigt.
+(6) Erreicht oder übersteigt der kumulierte Wert der Lose den in § 10 Abs. 1 Z 1 genannten Schwellenwert nicht, so gelten die Bestimmungen dieses Bundesgesetzes für die Vergabe von Dienstleistungsaufträgen im Unterschwellenbereich für die Vergabe aller Lose. Für die Wahl des Verfahrens zur Vergabe von Aufträgen im Unterschwellenbereich gilt als geschätzter Auftragswert der Wert des einzelnen Loses.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40136367","since":"2012-04-01"} -->
@@ -288,11 +290,11 @@ ab 1.1.2026: 5 404 000 Euro)
 § 15. Der geschätzte Auftragswert einer Rahmenvereinbarung ist der für ihre gesamte Laufzeit geschätzte Gesamtwert aller auf Grund dieser Rahmenvereinbarung voraussichtlich zu vergebenden Aufträge.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40207152","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
+<!-- {"label":"§ 16","id":"NOR40275250","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Änderung der Schwellen- oder Loswerte**
-§ 16. (1) Der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz kann durch Verordnung anstelle der in den §§ 10 Abs. 1, 13 Abs. 4 und 5, 14 Abs. 5 und 6, 30 Abs. 1 und 9, 32 Abs. 2, 33 Abs. 2, 104 Abs. 5, 117 sowie 123 Abs. 3, 5 und 6 festgesetzten Schwellen- oder Loswerte, soweit dies auf Grund von völkerrechtlichen Verpflichtungen Österreichs oder von unionsrechtlichen Vorschriften erforderlich oder zulässig ist oder dies im Interesse einer einheitlichen oder wirtschaftlicheren Vorgangsweise bei der Vergabe von Aufträgen zweckmäßig ist, andere Schwellen- oder Loswerte festsetzen.
-(2) Die Angleichung der Schwellenwerte gemäß den §§ 10 Abs. 1 und 117 an die von der Kommission gemäß dem Verfahren des Art. 68 der Richtlinie 2009/81/EG neu festgesetzten Schwellenwerte ist vom Bundesminister für Verfassung, Reformen, Deregulierung und Justiz im Bundesgesetzblatt kundzumachen.
+§ 16. (1) Die Bundesministerin für Justiz kann durch Verordnung anstelle der in den §§ 10 Abs. 1, 13 Abs. 4 und 5, 14 Abs. 5 und 6, 30 Abs. 1 und 8, 32 Abs. 2, 33 Abs. 2, 104 Abs. 5, 117 sowie 123 Abs. 3, 5 und 6 festgesetzten Schwellen- oder Loswerte, soweit dies auf Grund von völkerrechtlichen Verpflichtungen Österreichs oder von unionsrechtlichen Vorschriften erforderlich oder zulässig ist oder dies im Interesse einer einheitlichen oder wirtschaftlicheren Vorgangsweise bei der Vergabe von Aufträgen zweckmäßig ist, andere Schwellen- oder Loswerte festsetzen.
+(2) Die Angleichung der Schwellenwerte gemäß den §§ 10 Abs. 1 und 117 an die von der Kommission gemäß dem Verfahren des Art. 68 der Richtlinie 2009/81/EG neu festgesetzten Schwellenwerte ist von der Bundesministerin für Justiz im Bundesgesetzblatt kundzumachen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40136369","since":"2012-04-01"} -->
@@ -375,7 +377,7 @@ ab 1.1.2026: 5 404 000 Euro)
 § 24. Die Auftraggeber können bei der Vergabe von Aufträgen frei zwischen dem nicht offenen Verfahren mit vorheriger Bekanntmachung und dem Verhandlungsverfahren mit vorheriger Bekanntmachung wählen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40136377","since":"2012-04-01"} -->
+<!-- {"label":"§ 25","id":"NOR40275251","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Wahl des Verhandlungsverfahrens ohne vorherige Bekanntmachung**
 § 25. Aufträge können in den folgenden Fällen im Verhandlungsverfahren ohne vorherige Bekanntmachung vergeben werden:
@@ -390,7 +392,7 @@ ab 1.1.2026: 5 404 000 Euro)
 - 7. wenn der Lieferauftrag ausschließlich zu Forschungs-, und Entwicklungszwecken vergeben wird, wobei der Lieferauftrag jedoch nicht einer Serienfertigung zum Nachweis der Marktfähigkeit des Produktes oder der Deckung der Forschungs- und Entwicklungskosten dienen darf, oder
 - 8. für zusätzliche Lieferungen des ursprünglichen Unternehmers, die entweder zur teilweisen Erneuerung von gelieferten marktüblichen Waren oder Einrichtungen oder zur Erweiterung von Lieferungen oder bestehenden Einrichtungen bestimmt sind, und ein Wechsel des Auftragnehmers dazu führen würde, dass der Auftraggeber Waren mit unterschiedlichen technischen Merkmalen kaufen müsste und dies eine technische Unvereinbarkeit oder unverhältnismäßige technische Schwierigkeiten bei Gebrauch und Wartung mit sich bringen würde; die Laufzeit dieser Aufträge darf fünf Jahre nicht überschreiten, mit Ausnahme jener Fälle in denen dies auf Grund der zu erwartenden Nutzungsdauer der gelieferten Güter, Anlagen oder Systeme oder den durch einen Wechsel des Unternehmers entstehenden technischen Schwierigkeiten gerechtfertigt werden kann, oder
 - 9. wenn es sich um die Lieferung von Waren handelt, die an Börsen notiert und gekauft werden, oder
-- 10. wenn es sich um die Lieferung von Waren handelt, die zu besonders günstigen Bedingungen von einem Unternehmer beschafft werden können, der seine Geschäftstätigkeit endgültig einstellt, oder von einem Verwalter oder Liquidator im Rahmen eines Insolvenzverfahrens oder eines in den Rechts- oder Verwaltungsvorschriften der anderen Mitgliedstaaten der EU oder der sonstigen Vertragsparteien des EWR-Abkommens vorgesehenen gleichartigen Verfahrens erworben werden können, oder
+- 10. wenn es sich um die Lieferung von Waren handelt, die zu besonders günstigen Bedingungen von einem Unternehmer beschafft werden können, der seine Geschäftstätigkeit endgültig einstellt oder sich in einem Restrukturierungsverfahren befindet, von einem Restrukturierungsbeauftragten im Rahmen eines Restrukturierungsverfahrens, oder von einem Verwalter oder Liquidator im Rahmen eines Insolvenzverfahrens oder eines in den Rechts- oder Verwaltungsvorschriften der anderen Mitgliedstaaten der EU oder der sonstigen Vertragsparteien des EWR-Abkommens vorgesehenen gleichartigen Verfahrens erworben werden können, oder
 - 11. für zusätzliche Bau- oder Dienstleistungen, die weder in dem der Vergabe zugrunde liegenden Entwurf noch im ursprünglichen Auftrag vorgesehen sind, die aber wegen eines unvorhergesehenen Ereignisses zur Ausführung des darin beschriebenen Bau- oder Dienstleistung erforderlich sind, sofern der Auftrag an den Unternehmer vergeben wird, der den ersten Auftrag ausführt, der Gesamtwert der zusätzlichen Bau- oder Dienstleistungen 50 vH des Wertes des ursprünglichen Bau- oder Dienstleistungsauftrages nicht überschreitet, und entweder
   - a) eine Trennung dieser zusätzlichen Bau- oder Dienstleistungen vom ursprünglichen Auftrag in technischer oder wirtschaftlicher Hinsicht nicht ohne wesentlichen Nachteil für den Auftraggeber möglich ist, oder
   - b) eine Trennung vom ursprünglichen Auftrag zwar möglich wäre, die zusätzlichen Bau- oder Dienstleistungen aber für dessen Vollendung unbedingt erforderlich sind, oder
@@ -437,14 +439,14 @@ anzugeben.
 § 29. Die für die Durchführung eines Verhandlungsverfahrens ohne vorherige Bekanntmachung oder eines wettbewerblichen Dialoges maßgeblichen Gründe sind schriftlich festzuhalten.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40136382","since":"2012-04-01"} -->
+<!-- {"label":"§ 30","id":"NOR40275255","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **3. Abschnitt**
 **Nur im Unterschwellenbereich zugelassene Vergabeverfahren**
 **Vergabe von Aufträgen**
 § 30. (1) Sofern der geschätzte Auftragswert den in § 10 Abs. 1 Z 1 genannten Schwellenwert nicht erreicht oder übersteigt, können Bau-, Liefer- und prioritäre Dienstleistungsaufträge in einem Verfahren vergeben werden, das den unionsrechtlichen Grundfreiheiten und Grundsätze sowie des Diskriminierungsverbotes entspricht. Soweit dies auf Grund des Wertes und des Gegenstandes des Auftrages erforderlich erscheint, sind Aufträge grundsätzlich in einem Verfahren mit mehreren Unternehmern, durch das ein angemessener Grad von Öffentlichkeit gewährleistet ist und das dem Grundsatz des freien und lauteren Wettbewerbes entspricht, zu vergeben. Sofern eine Bekanntmachung zur Gewährleistung eines angemessenen Grades von Öffentlichkeit geboten ist, sind Bekanntmachungen gemäß § 47 Abs. 2 und 3 zu veröffentlichen. Eine Bekanntmachung mit den in Anhang VIII Teil A angeführten Angaben gemäß § 47 Abs. 2 ist jedenfalls bei Aufträgen erforderlich, deren geschätzter Auftragswert 200 000 Euro übersteigt. Von einer Bekanntmachung eines Verfahrens kann jedoch Abstand genommen werden, wenn eine der in den §§ 25 bzw. 31 Abs. 1 genannten Voraussetzungen vorliegt.
 (2) Für die Vergabe von Aufträgen in einem Verfahren gemäß Abs. 1 gelten ausschließlich der 1. Teil mit Ausnahme des § 3 Z 16, die §§ 4 bis 17, 18 Abs. 1 bis 3 und 5, 19, 35 Abs. 1 und 2, 36 und 37, 43, 85, und 115, der 3. und 4. Teil sowie die Vorschriften der Abs. 3 bis 9.
-(3) Die Befugnis, Leistungsfähigkeit und Zuverlässigkeit des erfolgreichen Bieters muss spätestens zum Zeitpunkt des Zuschlages vorliegen. An Unternehmer, über deren Vermögen ein Insolvenzverfahren eröffnet wurde oder die sich in Liquidation befinden oder ihre gewerbliche Tätigkeit einstellen, können jedoch Aufträge vergeben werden, wenn ihre Leistungsfähigkeit dazu hinreicht.
+(3) Die Befugnis, Leistungsfähigkeit und Zuverlässigkeit des erfolgreichen Bieters muss spätestens zum Zeitpunkt des Zuschlages vorliegen. An Unternehmer, bei denen ein Restrukturierungsverfahren durchgeführt wird oder über deren Vermögen ein Insolvenzverfahren eröffnet wurde oder die sich in Liquidation befinden oder ihre gewerbliche Tätigkeit einstellen, können jedoch Aufträge vergeben werden, wenn ihre Leistungsfähigkeit dazu hinreicht.
 (4) Als gesondert anfechtbare Entscheidung gilt jede nach außen in Erscheinung tretende Festlegung des Auftraggebers.
 (5) Der Auftraggeber hat den im Vergabeverfahren verbliebenen Bietern nachweislich mitzuteilen, welchem Bieter der Zuschlag erteilt werden soll. In dieser Mitteilung sind den verbliebenen Bietern das Ende der Stillhaltefrist gemäß Abs. 6, die Gründe für die Ablehnung ihres Angebotes, der Gesamtpreis sowie die Merkmale und Vorteile des erfolgreichen Angebotes bekannt zu geben, sofern nicht die Bekanntgabe dieser Informationen öffentlichen Interessen oder den berechtigten Geschäftsinteressen von Unternehmern widersprechen oder dem freien und lauteren Wettbewerb schaden würde. Eine Verpflichtung zur Mitteilung der Zuschlagsentscheidung besteht nicht, wenn
 - 1. der Zuschlag dem einzigen bzw. dem einzigen im Vergabeverfahren verbliebenen Bieter erteilt werden soll, oder
@@ -461,40 +463,39 @@ anzugeben.
 (9) Der Auftraggeber hat über jeden vergebenen Auftrag einen Vergabevermerk anzufertigen, aus dem die wesentlichen Vorgänge des Vergabeverfahrens und die dafür ausschlaggebenden Gründe ersichtlich sind. Bei Vergabeverfahren deren geschätzter Auftragswert 200 000 Euro übersteigt, ist ein Vergabevermerk gemäß § 112 anzufertigen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40136383","since":"2012-04-01"} -->
+<!-- {"label":"§ 31","id":"NOR40275252","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Zusätzliche Möglichkeiten der Wahl des Verhandlungsverfahrens ohne vorherige Bekanntmachung**
 § 31. (1) Im Unterschwellenbereich können Aufträge im Verhandlungsverfahren ohne vorherige Bekanntmachung vergeben werden, wenn
 - 1. auf Grund einer besonders günstigen Gelegenheit, die sich für einen sehr kurzen Zeitraum ergeben hat, Waren oder Dienstleistungen von einem Unternehmer zu einem Preis beschafft werden können, der erheblich unter den marktüblichen Preisen liegt, oder
-- 2. Dienstleistungen zu besonders günstigen Bedingungen von einem Unternehmer beschafft werden können, der seine Geschäftstätigkeit endgültig einstellt, oder von einem Verwalter oder Liquidator im Rahmen eines Insolvenzverfahrens oder eines in den Rechts- oder Verwaltungsvorschriften der anderen Mitgliedstaaten der EU oder der sonstigen Vertragsparteien des EWR-Abkommens vorgesehenen gleichartigen Verfahrens erworben werden.
+- 2. Dienstleistungen zu besonders günstigen Bedingungen von einem Unternehmer beschafft werden können, der seine Geschäftstätigkeit endgültig einstellt oder sich in einem Restrukturierungsverfahren befindet, von einem Restrukturierungsbeauftragten im Rahmen eines Restrukturierungsverfahrens, oder von einem Verwalter oder Liquidator im Rahmen eines Insolvenzverfahrens oder eines in den Rechts- oder Verwaltungsvorschriften der anderen Mitgliedstaaten der EU oder der sonstigen Vertragsparteien des EWR-Abkommens vorgesehenen gleichartigen Verfahrens erworben werden.
 (2) Auftraggeber können Aufträge über geistige Dienstleistungen in einem Verhandlungsverfahren ohne vorherige Bekanntmachung mit nur einem Unternehmer vergeben, sofern die Durchführung eines wirtschaftlichen Wettbewerbes auf Grund der Kosten des Beschaffungsvorganges für den Auftraggeber wirtschaftlich nicht vertretbar ist und der geschätzte Auftragswert 50vH des Schwellenwertes gemäß § 10 Abs. 1 Z 1 nicht erreicht.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40150664","since":"2013-07-12","amended_by":"BGBl. I Nr. 128/2013"} -->
+<!-- {"label":"§ 32","id":"NOR40275257","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Direktvergabe**
-§ 32. (1) Für die Vergabe von Aufträgen durch Auftraggeber im Wege der Direktvergabe gelten ausschließlich die §§ 1, 2, 3 Z 16, 4 bis 9, 11 bis 14, 16 Abs. 1, 17 Abs. 1 bis 4, 23 Abs. 8, 34 Abs. 2, 69, 70, der 3. bis 5. Teil sowie die Vorschriften der Abs. 2 bis 4.
-(2) Eine Direktvergabe ist nur zulässig, wenn der geschätzte Auftragswert 75 000 Euro nicht erreicht.
-(3) Die bei der Durchführung einer Direktvergabe gegebenenfalls eingeholten Angebote oder unverbindlichen Preisauskünfte sind entsprechend zu dokumentieren.
-(4) Die Befugnis, Leistungsfähigkeit und Zuverlässigkeit des erfolgreichen Bieters muss spätestens zum Zeitpunkt des Zuschlages vorliegen. An Unternehmer, über deren Vermögen ein Insolvenzverfahren eröffnet wurde oder die sich in Liquidation befinden oder die ihre gewerbliche Tätigkeit einstellen, können jedoch Aufträge im Wege der Direktvergabe vergeben werden, wenn ihre Leistungsfähigkeit dazu hinreicht.
+§ 32. (1) Für die Vergabe von Aufträgen durch Auftraggeber im Wege der Direktvergabe gelten ausschließlich die §§ 1, 2, 3 Z 16, 4 bis 9, 11 bis 14, 16 Abs. 1, 17 Abs. 1 bis 4, 21 , 23 Abs. 8, 34 Abs. 2, 69, 70, der 3. bis 5. Teil sowie die Vorschriften der Abs. 2 bis 4.
+(2) Eine Direktvergabe ist ausschließlich zulässig, wenn
+- 1. bei Bauaufträgen der geschätzte Auftragswert 200 000 Euro und
+- 2. bei Liefer- und Dienstleistungsaufträgen der geschätzte Auftragswert 150 000 Euro
+nicht erreicht.
+(3) Die bei der Durchführung einer Direktvergabe gegebenenfalls eingeholten Angebote oder unverbindlichen Preisauskünfte sind entsprechend zu dokumentieren. Übersteigt der geschätzte Auftragswert 50 000 Euro, hat sich der Auftraggeber um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften zu bemühen, sofern dem nicht sachliche Gründe entgegenstehen.
+(4) Die Befugnis, Leistungsfähigkeit und Zuverlässigkeit des erfolgreichen Bieters muss spätestens zum Zeitpunkt des Zuschlages vorliegen. An Unternehmer, bei denen ein Restrukturierungsverfahren durchgeführt wird oder über deren Vermögen ein Insolvenzverfahren eröffnet wurde oder die sich in Liquidation befinden oder die ihre gewerbliche Tätigkeit einstellen, können jedoch Aufträge im Wege der Direktvergabe vergeben werden, wenn ihre Leistungsfähigkeit dazu hinreicht.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40150665","since":"2013-07-12","amended_by":"BGBl. I Nr. 128/2013"} -->
+<!-- {"label":"§ 33","id":"NOR40275258","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Direktvergabe mit vorheriger Bekanntmachung**
-§ 33. (1) Für die Vergabe von Aufträgen durch Auftraggeber im Wege der Direktvergabe mit vorheriger Bekanntmachung gelten ausschließlich der 1. Teil mit Ausnahme des § 3 Z 22, die §§ 4 bis 9, 11 bis 14, 16 Abs. 1, 17 Abs. 1 bis 4, 23 Abs. 8, 34 Abs. 3, 35 Abs. 1 und 2, 69, 70, 111 Abs. 1, 115 Abs. 9, der 3. bis 5. Teil sowie die Vorschriften der Abs. 2 bis 7.
-(2) Eine Direktvergabe mit vorheriger Bekanntmachung ist nur zulässig, wenn der geschätzte Auftragswert
+§ 33. (1) Für die Vergabe von Aufträgen durch Auftraggeber im Wege der Direktvergabe mit vorheriger Bekanntmachung gelten ausschließlich der 1. Teil mit Ausnahme des § 3 Z 22, die §§ 4 bis 9, 11 bis 14, 16 Abs. 1, 17 Abs. 1 bis 4, 21 , 23 Abs. 8, 34 Abs. 3, 35 Abs. 1 und 2, 69, 70, 111 Abs. 1, 115 Abs. 9, der 3. bis 5. Teil sowie die Vorschriften der Abs. 2 bis 7.
+(2) Eine Direktvergabe mit vorheriger Bekanntmachung ist ausschließlich zulässig, wenn der geschätzte Auftragswert
 - 1. bei Liefer- und Dienstleistungsaufträgen 200 000 Euro und
-- 2. bei Bauaufträgen 500 000 Euro
+- 2. bei Bauaufträgen 2 000 000 Euro
 nicht erreicht.
-(3) Der Auftraggeber hat die beabsichtigte Vergabe eines Bau-, Liefer- oder Dienstleistungsauftrages mittels einer Direktvergabe mit vorheriger Bekanntmachung gemäß § 47 Abs. 2 und 3 bekannt zu machen. Die Bekanntmachung hat zumindest folgende Angaben zu enthalten:
-- 1. Bezeichnung des Auftraggebers,
-- 2. Gegenstand der Leistung sowie Erfüllungsort und Leistungsfrist,
-- 3. Hinweis, wo nähere Informationen über die zu vergebende Leistung sowie über den weiteren Verfahrensablauf verfügbar sind und
-- 4. ausdrückliche Bezeichnung als Direktvergabe mit vorheriger Bekanntmachung.
+(3) Der Auftraggeber hat die beabsichtigte Vergabe eines Bau-, Liefer- oder Dienstleistungsauftrages mittels einer Direktvergabe mit vorheriger Bekanntmachung gemäß § 47 Abs. 1 und 2 bekannt zu machen. Sofern der Auftraggeber ein eindeutiges grenzüberschreitendes Interesse feststellt, hat er die beabsichtigte Vergabe eines Bau-, Liefer- oder Dienstleistungsauftrages mittels einer Direktvergabe mit vorheriger Bekanntmachung gemäß § 42 bekannt zu machen und gemäß § 46 bekannt zu geben.
 (4) Der Auftraggeber muss objektive, nicht diskriminierende und mit dem Auftragsgegenstand zusammenhängende Kriterien festlegen, anhand derer die allenfalls vorgesehene Auswahl des Unternehmers bzw. der Unternehmer erfolgt, von dem bzw. denen Angebote eingeholt werden, und anhand derer das erfolgreiche Angebot bestimmt wird.
 (5) Der Auftraggeber hat den Unternehmern, die sich um eine Teilnahme am Verfahren zur Direktvergabe mit vorheriger Bekanntmachung beworben oder ein Angebot gelegt haben, unverzüglich nach Zuschlagserteilung mitzuteilen, welchem Unternehmer der Zuschlag erteilt wurde. In dieser Mitteilung ist der Gesamtpreis anzugeben.
-(6) Die Befugnis, Leistungsfähigkeit und Zuverlässigkeit des erfolgreichen Bieters muss spätestens zum Zeitpunkt des Zuschlages vorliegen. An Unternehmer, über deren Vermögen ein Insolvenzverfahren eröffnet wurde oder die sich in Liquidation befinden oder ihre gewerbliche Tätigkeit einstellen, können jedoch Aufträge im Wege der Direktvergabe mit vorheriger Bekanntmachung vergeben werden, wenn ihre Leistungsfähigkeit dazu hinreicht.
+(6) Die Befugnis, Leistungsfähigkeit und Zuverlässigkeit des erfolgreichen Bieters muss spätestens zum Zeitpunkt des Zuschlages vorliegen. An Unternehmer, bei denen ein Restrukturierungsverfahren durchgeführt wird oder über deren Vermögen ein Insolvenzverfahren eröffnet wurde oder die sich in Liquidation befinden oder ihre gewerbliche Tätigkeit einstellen, können jedoch Aufträge im Wege der Direktvergabe mit vorheriger Bekanntmachung vergeben werden, wenn ihre Leistungsfähigkeit dazu hinreicht.
 (7) Der Auftraggeber hat die Widerrufserklärung den Unternehmern, die sich um eine Teilnahme am Verfahren zur Direktvergabe mit vorheriger Bekanntmachung beworben oder ein Angebot gelegt haben, unverzüglich bekannt zu geben.
 
 ## § 34
@@ -522,20 +523,20 @@ nicht erreicht.
 (7) Niederschriften, Auskunftsersuchen von Unternehmern, Auskünfte des Auftraggebers sowie sämtliche der Vergabeentscheidung zu Grunde liegenden Erklärungen und Dokumente (zB Angebote, Nachweise) sind, sofern sie ausschließlich in elektronischer Form erstellt bzw. übermittelt werden, in jener Form und mit jenem Inhalt, die oder den sie zum Zeitpunkt des Verfassens oder des Absendens vom bzw. Einlangens beim Auftraggeber aufweisen, so eindeutig zu kennzeichnen, dass ein nachträgliches Verändern des Inhaltes sowie des Zeitpunktes des Verfassens, des Absendens vom bzw. des Einlangens beim Auftraggeber feststellbar ist.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40207154","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
+<!-- {"label":"§ 36","id":"NOR40275260","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Statistische Verpflichtungen der Auftraggeber**
-§ 36. (1) Auftraggeber haben bis zum 31. August jedes Jahres – bei Auftraggebern, die in den Vollziehungsbereich eines Landes fallen, im Wege der jeweiligen Landesregierung – dem Bundesminister für Digitalisierung und Wirtschaftsstandort zur Weiterleitung an die Kommission statistische Aufstellungen über die im vorangegangenen Jahr im Oberschwellenbereich vergebenen Aufträge zu übermitteln.
+§ 36. (1) Auftraggeber haben bis zum 31. August jedes Jahres – bei Auftraggebern, die in den Vollziehungsbereich eines Landes fallen, im Wege der jeweiligen Landesregierung – der Bundesministerin für Justiz zur Weiterleitung an die Kommission statistische Aufstellungen über die im vorangegangenen Jahr im Oberschwellenbereich vergebenen Aufträge zu übermitteln.
 (2) Die statistischen Aufstellungen gemäß Abs. 1 haben jedenfalls die nachfolgenden Angaben für Verfahren im Oberschwellenbereich zu enthalten:
-- 1. die Anzahl und den Wert der vergebenen Aufträge aufgeschlüsselt nach den Warenbereichen, nach den Bauarbeiten bzw. nach den Dienstleistungen gemäß den entsprechenden Kategorien des Gemeinsamen Vokabulars für das öffentliche Auftragswesen (CPV), sowie
+- 1. die Anzahl und den Wert der vergebenen Aufträge aufgeschlüsselt nach den Warenbereichen, nach den Bauarbeiten bzw. nach den Dienstleistungen gemäß den entsprechenden Kategorien des „Gemeinsamen Vokabulars für öffentliche Aufträge“ (CPV) gemäß der Verordnung (EG) Nr. 213/2008 zur Änderung der Verordnung (EG) Nr. 2195/2002 über das Gemeinsame Vokabular für öffentliche Aufträge (CPV) und der Vergaberichtlinien 2004/17/EG und 2004/18/EG im Hinblick auf die Überarbeitung des Vokabulars, ABl. Nr. L 74 vom 15.03.2008 S. 1, sowie
 - 2. Anzahl und Wert der Vergabeverfahren, die ohne vorherige Bekanntmachung durchgeführt wurden, aufgeschlüsselt nach den Ziffern gemäß § 25.
-(3) Soweit die Kommission im dafür vorgesehenen Verfahren festlegt, dass die statistischen Aufstellungen weitere, gegebenenfalls auch den Unterschwellenbereich betreffende Angaben zu enthalten haben, hat der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz durch Verordnung nähere Bestimmungen über diese, nach den Festlegungen der Kommission erforderlichen, weiteren Angaben zu erlassen.
+(3) Soweit die Kommission im dafür vorgesehenen Verfahren festlegt, dass die statistischen Aufstellungen weitere, gegebenenfalls auch den Unterschwellenbereich betreffende Angaben zu enthalten haben, hat die Bundesministerin für Justiz durch Verordnung nähere Bestimmungen über diese, nach den Festlegungen der Kommission erforderlichen, weiteren Angaben zu erlassen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40207155","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
+<!-- {"label":"§ 37","id":"NOR40275261","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Übermittlung von sonstigen Unterlagen**
-§ 37. Soweit dieses Bundesgesetz, mit Ausnahme des § 138, Mitteilungs- oder Berichtspflichten an die Kommission oder Vertragsparteien des EWR-Abkommens vorsieht, hat der Auftraggeber bei Vergabeverfahren – bei jenen, die in den Vollziehungsbereich eines Landes fallen, im Wege der jeweiligen Landesregierung – dem Bundesminister für Verfassung, Reformen, Deregulierung und Justiz die erforderlichen Unterlagen zur Verfügung zu stellen. Dieser hat die Unterlagen an die Kommission und an die anderen Vertragsparteien des EWR-Abkommens weiterzuleiten.
+§ 37. Soweit dieses Bundesgesetz, mit Ausnahme des § 138, Mitteilungs- oder Berichtspflichten an die Kommission oder Vertragsparteien des EWR-Abkommens vorsieht, hat der Auftraggeber bei Vergabeverfahren – bei jenen, die in den Vollziehungsbereich eines Landes fallen, im Wege der jeweiligen Landesregierung – der Bundesministerin für Justiz die erforderlichen Unterlagen zur Verfügung zu stellen. Diese hat die Unterlagen an die Kommission und an die anderen Vertragsparteien des EWR-Abkommens weiterzuleiten.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40136390","since":"2012-04-01"} -->
@@ -712,42 +713,48 @@ Die Vorinformation ist so bald als möglich nach Genehmigung des Vorhabens für 
 § 56. Die Teilnahme- und Angebotsfristen sind angemessen festzusetzen und sollten 37 bzw. 40 Tage nicht ohne wichtigen Grund unterschreiten. Zusätzliche Auskünfte und zusätzliche Unterlagen sollten grundsätzlich binnen vier Tagen erteilt bzw. zur Verfügung gestellt werden.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40136409","since":"2012-04-01"} -->
+<!-- {"label":"§ 57","id":"NOR40275259","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **4. Abschnitt**
 **Eignung der Unternehmer**
 **1. Unterabschnitt**
 **Von der Teilnahme am Vergabeverfahren auszuschließende Unternehmer**
 **Ausschlussgründe**
-§ 57. (1) Der Auftraggeber hat – unbeschadet der Abs. 2 und 3 Unternehmer von der Teilnahme am Vergabeverfahren auszuschließen, wenn
-- 1. der Auftraggeber Kenntnis von einer rechtskräftigen Verurteilung gegen sie oder – sofern es sich um juristische Personen, eingetragene Personengesellschaften oder Arbeitsgemeinschaften handelt – gegen in deren Geschäftsführung tätige physische Personen hat, die einen der folgenden Tatbestände betrifft: Wettbewerbsbeschränkende Absprachen bei Vergabeverfahren (§ 168b des Strafgesetzbuches – StGB, BGBl. Nr. 60/1974), Bestechung (§§ 302, 307, 308 und 310 StGB; § 10 des Bundesgesetzes gegen den unlauteren Wettbewerb 1984 UWG, BGBl. Nr. 448), Betrug (§§ 146 ff StGB), Untreue (§ 153 StGB), Geschenkannahme (§ 153a StGB), Förderungsmissbrauch (§ 153b StGB), Geldwäscherei (§ 165 StGB), Verrat von Staatsgeheimnissen (§ 252 StGB), Mitgliedschaft bei einer kriminellen Organisation (§ 278a StGB), Terroristische Vereinigung (§ 278b StGB), Terroristische Straftaten (§ 278c StGB), Terrorismusfinanzierung (§ 278d StGB), Ausbildung für terroristische Zwecke (§ 278e StGB) oder Aufforderung zu mit Strafe bedrohten Handlungen und Gutheißung mit Strafe bedrohter Handlungen (§ 282 StGB) bzw. einen entsprechenden Straftatbestand gemäß den Vorschriften des Landes, in dem der Unternehmer seinen Sitz hat,
-- 2. über ihr Vermögen ein Insolvenzverfahren eröffnet oder die Eröffnung eines Insolvenzverfahrens mangels kostendeckenden Vermögens abgewiesen wurde,
+§ 57. (1) Der Auftraggeber hat – unbeschadet der Abs. 2 und 3 – Unternehmer von der Teilnahme am Vergabeverfahren auszuschließen, wenn
+- 1. der Auftraggeber Kenntnis von einer rechtskräftigen Verurteilung gegen sie oder – sofern es sich um juristische Personen, eingetragene Personengesellschaften oder Arbeitsgemeinschaften handelt – gegen in deren Geschäftsführung tätige physische Personen hat, die einen der folgenden Tatbestände betrifft: Wettbewerbsbeschränkende Absprachen bei Vergabeverfahren (§ 168b des Strafgesetzbuches – StGB, BGBl. Nr. 60/1974), Mitgliedschaft bei einer kriminellen Vereinigung oder Organisation (§§ 278 und 278a StGB), Terroristische Vereinigung, Terroristische Straftaten, Terrorismusfinanzierung oder Ausbildung für terroristische Zwecke (§§ 278b bis 278e StGB), Missbrauch der Amtsgewalt, Bestechlichkeit, Vorteilsannahme, Vorteilsannahme zur Beeinflussung, Bestechung, Vorteilszuwendung, Vorteilszuwendung zur Beeinflussung, verbotene Intervention, Geschenkannahme und Bestechung von Bediensteten oder Beauftragten oder Verletzung des Amtsgeheimnisses (§§ 302, 304 bis 310 StGB und § 10 des Bundesgesetzes gegen den unlauteren Wettbewerb 1984 – UWG, BGBl. Nr. 448/1984), Betrug (§§ 146 bis 148 StGB), Untreue (§ 153 StGB), Geschenkannahme (§ 153a StGB), Förderungsmissbrauch (§ 153b StGB), Geldwäscherei (§ 165 StGB), Verrat von Staatsgeheimnissen (§ 252 StGB), Aufforderung zu mit Strafe bedrohten Handlungen und Gutheißung mit Strafe bedrohter Handlungen (§ 282 StGB) bzw. einen entsprechenden Straftatbestand gemäß den Vorschriften des Landes, in dem der Unternehmer seinen Sitz hat, oder
+- 2. ein Restrukturierungsverfahren durchgeführt wird oder über das Vermögen des Unternehmers ein Insolvenzverfahren eröffnet oder mangels kostendeckenden Vermögens kein Insolvenzverfahren eröffnet wurde,
 - 3. sie sich in Liquidation befinden oder ihre gewerbliche Tätigkeit einstellen oder eingestellt haben,
 - 4. gegen sie oder – sofern es sich um juristische Personen, eingetragene Personengesellschaften oder Arbeitsgemeinschaften handelt – gegen physische Personen, die in der Geschäftsführung tätig sind, ein rechtskräftiges Urteil wegen eines Deliktes ergangen ist, das ihre berufliche Zuverlässigkeit in Frage stellt,
 - 5. sie im Rahmen ihrer beruflichen Tätigkeit eine schwere Verfehlung, insbesondere eine Verletzung ihrer Pflicht zur Gewährleistung der Informations- oder Versorgungssicherheit im Rahmen eines früheren Auftrags begangen haben, die vom Auftraggeber nachweislich festgestellt wurde,
 - 6. sie nicht die erforderliche Vertrauenswürdigkeit aufweisen, um Risiken für die Sicherheit der Republik Österreich auszuschließen, und dies nachweislich, etwa durch geschützte Datenquellen, festgestellt wurde,
-- 7. sie ihre Verpflichtungen zur Zahlung der Sozialversicherungsbeiträge oder der Steuern und Abgaben in Österreich oder nach den Vorschriften des Landes, in dem sie niedergelassen sind, nicht erfüllt haben, oder
-- 8. sie sich bei der Erteilung von Auskünften betreffend die Befugnis, die berufliche Zuverlässigkeit, die technische Leistungsfähigkeit sowie die finanzielle und wirtschaftliche Leistungsfähigkeit in erheblichem Maße falscher Erklärungen schuldig gemacht oder diese Auskünfte nicht erteilt haben.
-(2) An Unternehmer, über deren Vermögen ein Insolvenzverfahren eröffnet wurde oder die sich in Liquidation befinden oder ihre gewerbliche Tätigkeit einstellen, können jedoch Aufträge im Verhandlungsverfahren gemäß den §§ 25 Abs. 1 Z 10 und 31 Abs. 1 vergeben werden, wenn ihre Leistungsfähigkeit dazu hinreicht.
+- 7. sie ihre Verpflichtungen zur Zahlung der Sozialversicherungsbeiträge oder der Steuern und Abgaben in Österreich oder nach den Vorschriften des Landes, in dem sie niedergelassen sind, nicht erfüllt haben,
+- 8. sie sich bei der Erteilung von Auskünften betreffend die Befugnis, die berufliche Zuverlässigkeit, die technische Leistungsfähigkeit sowie die finanzielle und wirtschaftliche Leistungsfähigkeit in erheblichem Maße falscher Erklärungen schuldig gemacht oder diese Auskünfte nicht erteilt haben, oder
+- 9. der Auftraggeber Kenntnis von einer rechtskräftigen Entscheidung eines Gerichtes oder einer Verwaltungsbehörde in Österreich, in einem anderen Mitgliedstaat der EU oder in einer sonstigen Vertragspartei des EWR-Abkommens hat, durch die der Unternehmer von der Teilnahme an Vergabeverfahren ausgeschlossen wurde.
+(2) An Unternehmer, bei denen ein Restrukturierungsverfahren durchgeführt wird oder über deren Vermögen ein Insolvenzverfahren eröffnet wurde oder die sich in Liquidation befinden oder ihre gewerbliche Tätigkeit einstellen, können jedoch Aufträge im Verhandlungsverfahren gemäß den §§ 25 Abs. 1 Z 10 und 31 Abs. 1 vergeben werden, wenn ihre Leistungsfähigkeit dazu hinreicht.
 (3) Von einem Ausschluss von Unternehmern gemäß Abs. 1 kann Abstand genommen werden, wenn
 - 1. auf deren Beteiligung in begründeten Ausnahmefällen aus zwingenden Gründen des Allgemeininteresses nicht verzichtet werden kann, oder
 - 2. im Falle des Abs. 1 Z 7 nur ein geringfügiger Rückstand hinsichtlich der Sozialversicherungsbeiträge oder der Steuern und Abgaben besteht.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40136410","since":"2012-04-01"} -->
+<!-- {"label":"§ 58","id":"NOR40275279","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **2. Unterabschnitt**
 **Eignungsanforderungen und Eignungsnachweise**
 **Zeitpunkt des Vorliegens der Eignung**
-§ 58. Unbeschadet der Regelung des § 18 Abs. 1 muss die Befugnis, Leistungsfähigkeit und Zuverlässigkeit spätestens
+§ 58. (1) Unbeschadet der Regelung des § 18 Abs. 1 muss die Befugnis, Leistungsfähigkeit und Zuverlässigkeit spätestens
 - 1. beim nicht offenen Verfahren mit vorheriger Bekanntmachung zum Zeitpunkt der Aufforderung zur Angebotsabgabe,
 - 2. beim Verhandlungsverfahren grundsätzlich zum Zeitpunkt der Aufforderung zur Angebotsabgabe,
 - 3. bei der Rahmenvereinbarung zum jeweils relevanten Zeitpunkt gemäß der gewählten Verfahrensart zum Abschluss der Rahmenvereinbarung gemäß Z 1 und 2 sowie bei einem erneuten Aufruf zum Wettbewerb zum Zeitpunkt des Ablaufes der Angebotsfrist,
 - 4. beim wettbewerblichen Dialog zum Zeitpunkt der Aufforderung zur Angebotsabgabe
 vorliegen.
+(2) Abweichend von Abs. 1 muss die Eignung hinsichtlich der Zuverlässigkeit und Leistungsfähigkeit gemäß § 59 Abs. 1 Z 2 bis 4
+- 1. spätestens zum Zeitpunkt des Ablaufes der für die Vorlage oder Vervollständigung von Nachweisen gemäß § 59 Abs. 3 gesetzten Frist,
+- 2. spätestens zum Zeitpunkt des Zugriffes des Auftraggebers auf ein Verzeichnis gemäß § 59 Abs. 5, oder
+- 3. spätestens zum Zeitpunkt des Ablaufes der für die Mängelbehebung betreffend die Eignung gesetzten Frist
+vorliegen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40136411","since":"2012-04-01"} -->
+<!-- {"label":"§ 59","id":"NOR40275280","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Eigenerklärung, Verlangen der Nachweise durch den Auftraggeber**
 § 59. (1) Der Auftraggeber hat festzulegen, mit welchen Nachweisen gemäß den §§ 60 bis 64 Unternehmer, die an einem Vergabeverfahren teilnehmen, ihre
@@ -757,7 +764,7 @@ vorliegen.
 - 4. technische Leistungsfähigkeit
 zu belegen haben. Nachweise dürfen nur so weit festgelegt werden, wie es durch den Gegenstand des Auftrages gerechtfertigt ist.
 (2) Bewerber oder Bieter können ihre Befugnis, Zuverlässigkeit und Leistungsfähigkeit auch durch die Vorlage einer Erklärung belegen, dass sie die vom Auftraggeber verlangten Eignungskriterien erfüllen und die festgelegten Nachweise auf Aufforderung unverzüglich beibringen können (Eigenerklärung). In einer solchen Erklärung sind die Befugnisse anzugeben, über die der Unternehmer konkret verfügt.
-(3) Bei der Vergabe von Aufträgen kann der Auftraggeber die Vorlage bestimmter Nachweise von bestimmten Bewerbern oder Bietern verlangen, sofern dies nach Auffassung des Auftraggebers erforderlich ist. Bei der Vergabe von Aufträgen im Oberschwellenbereich hat der Auftraggeber vor Zuschlagserteilung die Vorlage der festgelegten Nachweise vom Zuschlagsempfänger jedenfalls zu verlangen; bei einer Vergabe in Losen gilt dies nur, wenn der geschätzte Wert des einzelnen Loses den in § 10 Abs. 1 genannten jeweiligen Schwellenwert erreicht.
+(3) Bei der Vergabe von Aufträgen kann der Auftraggeber die Vorlage bestimmter Nachweise von bestimmten Bewerbern oder Bietern verlangen, sofern dies nach Auffassung des Auftraggebers erforderlich ist. Bei der Vergabe von Aufträgen, ausgenommen solchen gemäß § 130 Abs. 3 oder § 130 Abs. 4 Z 1, und beim Abschluss von Rahmenvereinbarungen im Oberschwellenbereich hat der Auftraggeber vor Zuschlagserteilung bzw. vor Abschluss der Rahmenvereinbarung die Vorlage der festgelegten Nachweise vom Zuschlagsempfänger bzw. von der Partei bzw. den Parteien der Rahmenvereinbarung jedenfalls zu verlangen; bei einer Vergabe in Losen gilt dies nur, wenn der geschätzte Wert des einzelnen Loses den in § 10 Abs. 1 genannten jeweiligen Schwellenwert erreicht.
 (4) Nach Maßgabe des Abs. 3 kann der Auftraggeber den Unternehmer auffordern, erforderliche Nachweise binnen einer angemessenen Frist vorzulegen bzw. vorgelegte Bescheinigungen binnen einer angemessenen Frist zu vervollständigen oder zu erläutern. Nachweise können auch in Kopie oder elektronisch vorgelegt werden.
 (5) Der Unternehmer kann den Nachweis der Befugnis, Zuverlässigkeit und Leistungsfähigkeit auch durch den Nachweis der Eintragung in einem einschlägigen, allgemein zugänglichen Verzeichnis eines Dritten führen, sofern diesem die vom Auftraggeber festgelegten Unterlagen in der vom Auftraggeber gewünschten Aktualität vorliegen und vom Auftraggeber selbst unmittelbar abrufbar sind. Der Unternehmer kann den Nachweis der Befugnis, Zuverlässigkeit und Leistungsfähigkeit auch mit anderen als den vom Auftraggeber festgelegten Unterlagen führen, sofern die festgelegten Unterlagen aus einem gerechtfertigten Grund nicht beigebracht werden können und die vorgelegten Unterlagen die gleiche Aussagekraft wie die ursprünglich festgelegten aufweisen. Der Nachweis der gleichen Aussagekraft ist vom Unternehmer nach Aufforderung zu erbringen.
 (6) Im Falle der Angebotslegung durch eine Arbeitsgemeinschaft oder eine Bietergemeinschaft hat jedes Mitglied die Befugnis für den ihm konkret zufallenden Leistungsteil nach Maßgabe der Abs. 2 und 3 nachzuweisen.
@@ -772,19 +779,19 @@ zu belegen haben. Nachweise dürfen nur so weit festgelegt werden, wie es durch 
 (2) Der Auftraggeber hat überdies über für die Zuschlagserteilung in Betracht kommende Bewerber, Bieter und deren Subunternehmer eine Auskunft aus der Verwaltungsstrafevidenz der Österreichischen Gesundheitskasse als Kompetenzzentrum Lohn und Sozialdumping Bekämpfung (Kompetenzzentrum LSDB) gemäß § 7n des Arbeitsvertragsrechts-Anpassungsgesetzes (AVRAG), BGBl. Nr. 459/1993, einzuholen, ob diesen eine rechtskräftige Entscheidung gemäß § 7k AVRAG zuzurechnen ist. Diese Auskunft darf nicht älter als sechs Monate sein.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40207161","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
+<!-- {"label":"§ 61","id":"NOR40275281","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Nachweis der beruflichen Zuverlässigkeit**
-§ 61. (1) Der Auftraggeber hat als Nachweis für die berufliche Zuverlässigkeit gemäß § 59 Abs. 1 Z 2 festzulegen, dass die Unternehmer zu belegen haben, dass kein Ausschlussgrund gemäß § 57 Abs. 1 vorliegt. Der Auftraggeber hat überdies über für die Zuschlagserteilung in Betracht kommende Bewerber, Bieter und deren Subunternehmer eine Auskunft aus der zentralen Verwaltungsstrafevidenz des Bundesministers für Finanzen gemäß § 28b des Ausländerbeschäftigungsgesetzes (AuslBG), BGBl. Nr. 218/1975, und eine Auskunft aus der Verwaltungsstrafevidenz des Kompetenzzentrums LSDB gemäß § 7n AVRAG einzuholen, ob diesen eine rechtskräftige Bestrafung gemäß § 28 Abs. 1 Z 1 AuslBG oder gemäß § 7i Abs. 4 oder 5 AVRAG zuzurechnen ist. Diese Auskünfte dürfen nicht älter als sechs Monate sein.
+§ 61. (1) Der Auftraggeber hat als Nachweis für die berufliche Zuverlässigkeit gemäß § 59 Abs. 1 Z 2 festzulegen, dass die Unternehmer zu belegen haben, dass kein Ausschlussgrund gemäß § 57 Abs. 1 vorliegt. Der Auftraggeber hat überdies über für die Zuschlagserteilung in Betracht kommende Bewerber, Bieter und deren Subunternehmer eine Auskunft aus der zentralen Verwaltungsstrafevidenz des Amtes für Betrugsbekämpfung gemäß § 28b des Ausländerbeschäftigungsgesetzes (AuslBG), BGBl. Nr. 218/1975, und eine Auskunft aus der Verwaltungsstrafevidenz des Kompetenzzentrums LSDB gemäß § 7n AVRAG einzuholen, ob diesen eine rechtskräftige Bestrafung gemäß § 28 Abs. 1 Z 1 AuslBG oder gemäß § 7i Abs. 4 oder 5 AVRAG zuzurechnen ist. Diese Auskünfte dürfen nicht älter als sechs Monate sein.
 (2) Der Nachweis kann für Ausschlussgründe
-- 1. gemäß § 57 Abs. 1 Z 1 bis 4 durch Vorlage eines Auszuges aus einem in Anhang V angeführten Berufs- oder Handelsregister, dem Strafregister oder einer gleichwertigen Bescheinigung einer Gerichts- oder Verwaltungsbehörde des Herkunftslandes des Unternehmers, aus der hervorgeht, dass diese Ausschlussgründe nicht vorliegen, sowie
+- 1. gemäß § 57 Abs. 1 Z 1 bis 4 durch Vorlage eines Auszuges aus einem in Anhang V angeführten Berufs- oder Handelsregister, dem Strafregister, der Registerauskunft für Verbände gemäß § 89m des Gerichtsorganisationsgesetzes – GOG, RGBl. Nr. 2171896, oder einer gleichwertigen Bescheinigung einer Gerichts- oder Verwaltungsbehörde des Herkunftslandes des Unternehmers, aus der hervorgeht, dass diese Ausschlussgründe nicht vorliegen, sowie
 - 2. gemäß § 57 Abs. 1 Z 7 durch Vorlage des letztgültigen Kontoauszuges der zuständigen Sozialversicherungsanstalt oder die letztgültige Rückstandsbescheinigung gemäß § 229a Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961, oder gleichwertiger Dokumente der zuständigen Behörden des Herkunftslandes des Unternehmers
 erbracht werden.
 (3) Werden die in Abs. 2 genannten Bescheinigungen, Rückstandsbescheinigungen, Kontoauszüge oder Dokumente im Herkunftsland des Unternehmers nicht ausgestellt oder werden darin nicht alle in § 57 Abs. 1 Z 1 bis 4 und 7 vorgesehenen Fälle erwähnt, kann der Auftraggeber eine eidesstattliche Erklärung oder eine entsprechende, vor einer dafür zuständigen Gerichts- oder Verwaltungsbehörde, vor einem Notar oder vor einer dafür qualifizierten Berufsorganisation des Herkunftslandes des Unternehmers abgegebene Erklärung des Unternehmers verlangen, dass kein Ausschlussgrund gemäß § 57 Abs. 1 Z 1 bis 4 und 7 vorliegt.
-(4) Die Behörden und Stellen, welche Bescheinigungen gemäß Abs. 2 und 3 ausstellen, sind vom Bundesminister für Digitalisierung und Wirtschaftsstandort dem Bundesminister für Europa, Integration und Äußeres zur Weiterleitung an die Kommission, die anderen Mitgliedstaaten der EU und die sonstigen Vertragspartei des EWR-Abkommens bekannt zu geben. Der Bundesminister für Digitalisierung und Wirtschaftsstandort hat den Bundesminister für Verfassung, Reformen, Deregulierung und Justiz über den Inhalt dieses Schreibens zu informieren.
+(4) Die Behörden und Stellen, welche Bescheinigungen gemäß Abs. 2 und 3 ausstellen, sind vom Bundesminister für Wirtschaft, Energie und Tourismus der Bundesministerin für europäische und internationale Angelegenheiten zur Weiterleitung an die Kommission, die anderen Mitgliedstaaten der EU und die sonstigen Vertragspartei des EWR-Abkommens bekannt zu geben. Der Bundesminister für Wirtschaft, Energie und Tourismus hat die Bundesministerin für Justiz über den Inhalt dieses Schreibens zu informieren.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40180237","since":"2016-03-01","amended_by":"BGBl. I Nr. 7/2016"} -->
+<!-- {"label":"§ 62","id":"NOR40275282","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Beurteilung der beruflichen Zuverlässigkeit**
 § 62. (1) Der Auftraggeber hat der Beurteilung der Zuverlässigkeit des Unternehmers insbesondere die gemäß § 61 Abs. 2 verlangten Nachweise und die gemäß § 61 Abs. 1 zweiter Satz eingeholten Auskünfte zugrunde zu legen. Ergibt sich aus diesen Bescheinigungen, dass ein rechtskräftiges Urteil im Sinne des § 57 Abs. 1 Z 1 oder 4 vorliegt oder stellt der Auftraggeber aufgrund dieser Bescheinigungen eine Verfehlung im Sinne des § 57 Abs. 1 Z 5 nachweislich fest oder erlangt der Auftraggeber auf andere Weise von einem solchen Urteil oder einer solchen Verfehlung nachweislich Kenntnis, so ist bei diesem Unternehmer die geforderte Zuverlässigkeit nicht gegeben, es sei denn, er macht glaubhaft, dass er trotz dieses Umstandes zuverlässig ist.
@@ -793,6 +800,7 @@ erbracht werden.
 - 2. die Einschaltung eines Organs der inneren Revision zur regelmäßigen Überprüfung der Einhaltung der maßgeblichen Vorschriften,
 - 3. die Einführung von internen Haftungs- und Schadenersatzregelungen zur Einhaltung der maßgeblichen Vorschriften.
 (3) Der Auftraggeber hat das Vorbringen des Unternehmers zu prüfen und bei der Beurteilung der Zuverlässigkeit die vom Unternehmer gesetzten Maßnahmen in ein Verhältnis zur Anzahl und zur Schwere der begangenen strafbaren Handlungen bzw. Verfehlungen zu setzen. Bei der Beurteilung der Schwere der rechtskräftigen Bestrafung gemäß § 28 Abs. 1 Z 1 AuslBG ist insbesondere die Anzahl der betroffenen Arbeitnehmer und die Dauer der illegalen Beschäftigung und bei der Beurteilung der Schwere der rechtskräftigen Bestrafung gemäß § 7i Abs. 4 oder 5 AVRAG ist insbesondere das Ausmaß der Unterentlohnung zu berücksichtigen. Liegen mehr als zwei rechtskräftige Bestrafungen gemäß § 28 Abs. 1 Z 1 AuslBG oder gemäß § 7i Abs. 4 oder 5 AVRAG vor oder erfolgten zwei rechtskräftige Bestrafungen innerhalb der letzten zwölf Monate, ist ein strengerer Maßstab anzulegen.
+(4) Ein Unternehmer, der durch eine rechtskräftige Entscheidung eines Gerichtes oder einer Verwaltungsbehörde in Österreich, in einem anderen Mitgliedstaat der EU oder in einer sonstigen Vertragspartei des EWR-Abkommens von der Teilnahme an Vergabeverfahren ausgeschlossen wurde, kann während des in dieser Entscheidung festgelegten Ausschlusszeitraumes seine Zuverlässigkeit nicht gemäß Abs. 2 und 3 glaubhaft machen.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40136415","since":"2012-04-01"} -->
@@ -1280,7 +1288,7 @@ Sind die zusätzlichen Unterlagen im Sinne der Z 1 nicht beim Auftraggeber verf�
 - 5. ob das Angebot den sonstigen Bestimmungen der Ausschreibung entspricht, insbesondere ob es formrichtig und vollständig ist.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR40207169","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
+<!-- {"label":"§ 104","id":"NOR40275283","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Prüfung der Angemessenheit der Preise – vertiefte Angebotsprüfung**
 § 104. (1) Die Angemessenheit der Preise ist in Bezug auf die ausgeschriebene oder alternativ angebotene Leistung und unter Berücksichtigung aller Umstände, unter denen sie zu erbringen sein wird, zu prüfen.
@@ -1290,7 +1298,7 @@ Sind die zusätzlichen Unterlagen im Sinne der Z 1 nicht beim Auftraggeber verf�
 - 2. nach Prüfung gemäß Abs. 2 begründete Zweifel an der Angemessenheit von Preisen bestehen.
 (4) Bei einer vertieften Angebotsprüfung ist zu prüfen, ob die Preise betriebswirtschaftlich erklär- und nachvollziehbar sind.
 (5) Im Zuge der vertieften Angebotsprüfung muss der Auftraggeber vom Bieter eine verbindliche schriftliche – bei minder bedeutsamen Unklarheiten auch mündliche oder telefonische – Aufklärung verlangen. Die anschließende Prüfung hat unter Berücksichtigung der eingegangenen Erläuterungen bzw. der vom Bieter allenfalls vorgelegten Nachweise zu erfolgen. Der Auftraggeber hat insbesondere Erläuterungen in Bezug auf die Wirtschaftlichkeit des gewählten Fertigungs- oder Bauverfahrens bzw. der Erbringung der Dienstleistung, die gewählten technischen Lösungen, außergewöhnlich günstige Bedingungen, über die der Bieter bei der Erbringung der Leistung verfügt, die Originalität der vom Bieter angebotenen Leistung, die am Ort der Leistungserbringung geltenden arbeits- und sozialrechtlichen Bestimmungen oder die etwaige Gewährung einer staatlichen Beihilfe an den Bieter bei der Überprüfung entsprechend zu berücksichtigen. Die vom Bieter erteilten Auskünfte sind der Niederschrift über die Prüfung der Angebote beizuschließen. Bei Vergabeverfahren im Unterschwellenbereich kann von der Vorgehensweise gemäß diesem Absatz abgesehen werden.
-(6) Stellt der Auftraggeber bei einem Vergabeverfahren im Oberschwellenbereich fest, dass ein Angebotspreis im Verhältnis zur Leistung ungewöhnlich niedrig ist, weil der betreffende Bieter eine staatliche Beihilfe erhalten hat, so darf er das Angebot allein aus diesem Grund nur dann ausscheiden, wenn der Bieter nach Aufforderung durch den Auftraggeber nicht innerhalb einer vom Auftraggeber festgesetzten angemessenen Frist nachweisen kann, dass die betreffende Beihilfe rechtmäßig gewährt wurde. Sofern ein Auftraggeber aus diesem Grund ein Angebot ausscheidet, hat er dies der Kommission im Wege des Bundesministers für Digitalisierung und Wirtschaftsstandort bekannt zu geben.
+(6) Stellt der Auftraggeber bei einem Vergabeverfahren im Oberschwellenbereich fest, dass ein Angebotspreis im Verhältnis zur Leistung ungewöhnlich niedrig ist, weil der betreffende Bieter eine staatliche Beihilfe erhalten hat, so darf er das Angebot allein aus diesem Grund nur dann ausscheiden, wenn der Bieter nach Aufforderung durch den Auftraggeber nicht innerhalb einer vom Auftraggeber festgesetzten angemessenen Frist nachweisen kann, dass die betreffende Beihilfe rechtmäßig gewährt wurde. Sofern ein Auftraggeber aus diesem Grund ein Angebot ausscheidet, hat er dies der Kommission im Wege des Bundesministers für Wirtschaft, Energie und Tourismus bekannt zu geben.
 
 ## § 105
 <!-- {"label":"§ 105","id":"NOR40136457","since":"2012-04-01"} -->
@@ -1322,20 +1330,20 @@ vorliegt.
 (2) Die Gründe für die Zuschlagsentscheidung sind schriftlich festzuhalten.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40136459","since":"2012-04-01"} -->
+<!-- {"label":"§ 107","id":"NOR40275285","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Bekanntgabe der Zuschlagsentscheidung**
 § 107. (1) Der Auftraggeber hat den im Vergabeverfahren verbliebenen Bietern nachweislich mitzuteilen, welchem Bieter der Zuschlag erteilt werden soll. In dieser Mitteilung sind den verbliebenen Bietern das jeweilige Ende der Stillhaltefrist gemäß § 108 Abs. 1, die Gründe für die Ablehnung ihres Angebotes, der Gesamtpreis sowie die Merkmale und Vorteile des erfolgreichen Angebotes bekannt zu geben, sofern nicht die Bekanntgabe dieser Informationen öffentlichen Interessen oder den berechtigten Geschäftsinteressen von Unternehmern widersprechen oder dem freien und lauteren Wettbewerb schaden würde.
 (2) Eine Verpflichtung zur Mitteilung der Zuschlagsentscheidung besteht nicht, wenn
 - 1. der Zuschlag dem einzigen bzw. dem einzigen im Vergabeverfahren verbliebenen Bieter erteilt werden soll, oder
 - 2. wenn auf Grund der in § 25 Z 3, 4, 9 10 oder 13 oder § 31 Abs. 1 genannten Voraussetzungen von einer Bekanntmachung des Verfahren Abstand genommen wurde, oder
-- 3. eine Leistung auf Grund einer Rahmenvereinbarung vergeben werden soll.
+- 3. eine Leistung auf Grund einer Rahmenvereinbarung gemäß § 130 Abs. 3 vergeben werden soll.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR40136460","since":"2012-04-01"} -->
+<!-- {"label":"§ 108","id":"NOR40275286","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Stillhaltefrist und Zuschlagserteilung**
-§ 108. (1) Der Auftraggeber darf den Zuschlag bei sonstiger absoluter Nichtigkeit nicht innerhalb der Stillhaltefrist erteilen. Die Stillhaltefrist beginnt mit der Absendung der Mitteilung der Zuschlagsentscheidung. Sie beträgt bei einer Übermittlung auf elektronischem Weg oder mittels Telefax zehn Tage, bei einer Übermittlung auf brieflichem Weg 15 Tage. Bei der Durchführung eines Vergabeverfahrens im Unterschwellenbereich verkürzt sich die Stillhaltefrist auf sieben Tage.
+§ 108. (1) Der Auftraggeber darf den Zuschlag bei sonstiger absoluter Nichtigkeit nicht innerhalb der Stillhaltefrist erteilen. Die Stillhaltefrist beginnt mit der Absendung der Mitteilung der Zuschlagsentscheidung. Sie beträgt bei einer Übermittlung auf elektronischem Weg oder mittels Telefax zehn Tage, bei einer Übermittlung auf brieflichem Weg 15 Tage. Bei der Durchführung eines Vergabeverfahrens im Unterschwellenbereich verkürzt sich die Stillhaltefrist auf sieben Tage. Keine Stillhaltefrist besteht, wenn eine Leistung aufgrund einer Rahmenvereinbarung vergeben werden soll.
 (2) Der Auftraggeber kann den zum Zeitpunkt der Zuschlagserteilung im Vergabeverfahren verbliebenen Bietern mitteilen, welchem Bieter der Zuschlag erteilt wurde. In dieser Mitteilung sind den verbliebenen Bietern die Gründe für die Ablehnung ihres Angebotes, der Gesamtpreis sowie die Merkmale und Vorteile des erfolgreichen Angebotes bekannt zu geben, sofern nicht die Bekanntgabe dieser Informationen öffentlichen Interessen oder den berechtigten Geschäftsinteressen von Unternehmern widersprechen oder dem freien und lauteren Wettbewerb schaden würde.
 
 ## § 109
@@ -1345,12 +1353,12 @@ vorliegt.
 § 109. Während der Zuschlagsfrist kommt das Vertragsverhältnis zu dem Zeitpunkt zustande, zu dem der Bieter die schriftliche Verständigung von der Annahme seines Angebotes erhält. Wird die Zuschlagsfrist überschritten, so entsteht das Vertragsverhältnis erst mit der schriftlichen Erklärung des Bieters, dass er den Auftrag annimmt. Zur Abgabe dieser Erklärung ist dem Bieter eine angemessene Frist zu setzen.
 
 ## § 110
-<!-- {"label":"§ 110","id":"NOR40207170","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
+<!-- {"label":"§ 110","id":"NOR40275253","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Form des Vertragsabschlusses**
 § 110. (1) Der Zuschlag ist durch Auftragsschreiben zu erteilen. Der Auftraggeber kann vom Auftragnehmer eine unterfertigte Auftragsbestätigung verlangen.
 (2) Sofern sich der Inhalt des Vertrags außer aus dem Angebot auch aus anderen Schriftstücken, die Zusatzvereinbarungen enthalten, ergibt, sind sämtliche Schriftstücke im Auftragsschreiben und, wenn eine Auftragsbestätigung verlangt wurde, auch in dieser anzuführen.
-(3) Der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz hat, sofern dies im Interesse der Sicherung des freien und lauteren Wettbewerbes, des Rechtsschutzes der Bieter sowie im Interesse einer einheitlichen und rechtssicheren Vorgangsweise erforderlich ist, durch Verordnung nähere Bestimmungen zum Vertragsabschluss auf elektronischem Weg, insbesondere zur Sicherstellung der Echtheit und Unverfälschtheit der elektronisch übermittelten Daten durch qualifizierte elektronische Signaturen sowie zur Sicherstellung der Vertraulichkeit, zu erlassen.
+(3) Die Bundesministerin für Justiz hat, sofern dies im Interesse der Sicherung des freien und lauteren Wettbewerbes, des Rechtsschutzes der Bieter sowie im Interesse einer einheitlichen und rechtssicheren Vorgangsweise erforderlich ist, durch Verordnung nähere Bestimmungen zum Vertragsabschluss auf elektronischem Weg, insbesondere zur Sicherstellung der Echtheit und Unverfälschtheit der elektronisch übermittelten Daten durch qualifizierte elektronische Signaturen sowie zur Sicherstellung der Vertraulichkeit, zu erlassen.
 
 ## § 111
 <!-- {"label":"§ 111","id":"NOR40136463","since":"2012-04-01"} -->
@@ -1362,21 +1370,22 @@ vorliegt.
 (2) Unmittelbar nach Abschluss des Verfahrens sind, außer im Fall eines noch nicht rechtskräftig entschiedenen Vergabekontrollverfahrens, auf Grund eines entsprechenden Antrages jenen Bietern, denen der Zuschlag nicht erteilt wurde, bzw. im Falle des Widerrufes allen Bewerbern oder Bietern die zurückzustellenden Ausarbeitungen, Pläne, Zeichnungen, Proben und dergleichen zurückzugeben.
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR40136464","since":"2012-04-01"} -->
+<!-- {"label":"§ 112","id":"NOR40275287","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Dokumentationspflichten**
-§ 112. (1) Auftraggeber haben einen Vergabevermerk über jeden vergebenen Auftrag, über jede abgeschlossene Rahmenvereinbarung bzw. einen Vermerk über den Widerruf eines Vergabeverfahrens anzufertigen, der mindestens Folgendes umfasst:
+§ 112. (1) Auftraggeber haben einen Vergabevermerk über jeden vergebenen Auftrag bzw. einen Vermerk über den Widerruf eines Vergabeverfahrens anzufertigen, der mindestens Folgendes umfasst:
 - 1. den Namen und die Anschrift des Auftraggebers,
-- 2. Gegenstand und Wert des Auftrages oder der Rahmenvereinbarung,
+- 2. Gegenstand und Wert des Auftrages,
 - 3. das gewählte Vergabeverfahren,
 - 4. die Begründung gemäß den §§ 29 und 34 für die Durchführung eines Verhandlungsverfahrens oder eines wettbewerblichen Dialoges,
 - 5. gegebenenfalls die Gründe, die die über sieben Jahre hinausgehende Laufzeit der Rahmenvereinbarung rechtfertigen,
 - 6. die Namen der berücksichtigten Bewerber und die Gründe für ihre Auswahl,
 - 7. die Namen der nicht zugelassenen Bewerber und die Gründe für ihre Nicht-Zulassung zur Teilnahme, die Namen der ausgeschlossenen Bewerber oder Bieter und die Gründe für deren Ausschluss, sowie die Namen der Bieter deren Angebote ausgeschieden wurden und die Gründe für das Ausscheiden,
-- 8. den Namen des erfolgreichen Bieters und die Gründe für die Auswahl seines Angebotes sowie – falls bekannt – den Anteil des Auftrages bzw. den Anteil an der Rahmenvereinbarung, den der erfolgreiche Bieter an Subunternehmer weiterzugeben beabsichtigt oder er weiterzugeben verpflichtet ist,
-- 9. gegebenenfalls die Gründe, aus denen der Auftraggeber auf die Vergabe eines Auftrages oder den Abschluss einer Rahmenvereinbarung verzichtet hat.
+- 8. den Namen des erfolgreichen Bieters und die Gründe für die Auswahl seines Angebotes sowie – falls bekannt – den Anteil des Auftrages, den der erfolgreiche Bieter an Subunternehmer weiterzugeben beabsichtigt oder er weiterzugeben verpflichtet ist,
+- 9. gegebenenfalls die Gründe, aus denen der Auftraggeber auf die Vergabe eines Auftrages verzichtet hat.
 (2) Bei Vergabeverfahren im Oberschwellenbereich ist der Vergabevermerk gemäß Abs. 1 oder dessen wesentlicher Inhalt der Kommission auf Anfrage zu übermitteln.
 (3) Bei Vergabeverfahren im Unterschwellenbereich kann der Auftraggeber von der Erstellung eines Vergabevermerkes oder eines Vermerkes über den Widerruf eines Vergabeverfahrens gemäß Abs. 1 Abstand nehmen, sofern die Angaben gemäß Abs. 1 Z 1 bis 9 ohne großen Aufwand aus der Vergabedokumentation ersichtlich sind.
+(4) Die Erstellung eines Vergabevermerkes gemäß Abs. 1 ist bei Aufträgen, die auf Grundlage von Rahmenvereinbarungen gemäß § 30 Abs. 3 oder 4 Z 1 vergeben wurden, nicht erforderlich.
 
 ## § 113
 <!-- {"label":"§ 113","id":"NOR40136465","since":"2012-04-01"} -->
@@ -1570,13 +1579,13 @@ Der Auftraggeber kann die Methode zur Beendigung der Auktion gemäß Z 1 bis 3 o
 - 2. bei der Vergabe des auf der Rahmenvereinbarung beruhenden öffentlichen Auftrags § 130 beachtet wird.
 
 ## § 129
-<!-- {"label":"§ 129","id":"NOR40136481","since":"2012-04-01"} -->
+<!-- {"label":"§ 129","id":"NOR40275290","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Abschluss von Rahmenvereinbarungen**
 § 129. (1) Der Auftraggeber hat in der Bekanntmachung gemäß § 38 oder – sofern ein Verhandlungsverfahren ohne vorherige Bekanntmachung durchgeführt wird – in der Aufforderung zur Angebotsabgabe anzugeben, ob eine Rahmenvereinbarung mit einem einzigen oder mit mehreren Unternehmern abgeschlossen werden soll. Soll eine Rahmenvereinbarung mit mehreren Unternehmern abgeschlossen werden, so hat der Auftraggeber die Anzahl der Unternehmer in der Bekanntmachung oder – sofern ein Verhandlungsverfahren ohne vorherige Bekanntmachung durchgeführt wird – in der Aufforderung zur Angebotsabgabe anzugeben. Nach Möglichkeit sind auch kleine und mittlere Unternehmen am Verfahren zum Abschluss einer Rahmenvereinbarung zu beteiligen.
 (2) An Unternehmer, die auf Grund einer Bekanntmachung ihr Interesse an einer bestimmten Rahmenvereinbarung dem Auftraggeber gegenüber bekunden, sind die Ausschreibungsunterlagen unverzüglich, jedoch spätestens innerhalb von sechs Tagen nach Eingang des Antrages, zu übermitteln oder nach entsprechender Verständigung elektronisch zur Verfügung zu stellen.
-(3) Die Parteien der Rahmenvereinbarung werden nach Durchführung eines nicht offenen Verfahrens mit vorheriger Bekanntmachung oder eines Verhandlungsverfahrens gemäß den §§ 25 und 31 Abs. 1 ermittelt. Eine Rahmenvereinbarung mit einem Unternehmer ist mit jenem Bieter abzuschließen, der das gemäß dem oder den bekannt gegebenen Zuschlagskriterien am besten bewertete Angebot gelegt hat. Eine Rahmenvereinbarung mit mehreren Unternehmern ist mit jenen Bietern abzuschließen, die die gemäß dem oder den bekannt gegebenen Zuschlagskriterien am besten bewerteten Angebote gelegt haben. Soll eine Rahmenvereinbarung mit mehreren Unternehmern abgeschlossen werden, so müssen mindestens drei Parteien daran beteiligt sein, sofern eine ausreichend große Zahl von Unternehmern die Eignungskriterien erfüllt hat und eine ausreichend große Zahl von zulässigen Angeboten abgegeben wurde. Die maßgeblichen Gründe für die Bewertung der Angebote sind in nachvollziehbarer Form festzuhalten. Der Auftraggeber hat den nicht berücksichtigten Bietern den Namen des Unternehmers bzw. die Namen der Unternehmer, mit dem bzw. denen die Rahmenvereinbarung abgeschlossen werden soll, nachweislich mitzuteilen. In dieser Mitteilung sind die Gründe der Nichtberücksichtigung sowie die Merkmale und Vorteile des erfolgreichen Angebotes bzw. der erfolgreichen Angebote bekannt zu geben, sofern nicht die Bekanntgabe dieser Informationen öffentlichen Interessen oder den berechtigten Geschäftsinteressen von Unternehmern widersprechen oder dem freien und lauteren Wettbewerb schaden würde. Eine Verpflichtung zur Mitteilung, mit welchem Unternehmer die Rahmenvereinbarung abgeschlossen werden soll, besteht nicht, wenn ein Verhandlungsverfahren gemäß § 25 Abs. 1 Z 3 oder 4 zum Abschluss der Rahmenvereinbarung durchgeführt wurde.
-(4) Der Auftraggeber darf die Rahmenvereinbarung bei sonstiger absoluter Nichtigkeit nicht innerhalb der Stillhaltefrist abschließen. Die Stillhaltefrist beginnt mit der Absendung der Mitteilung, mit welchem Unternehmer bzw. mit welchen Unternehmern die Rahmenvereinbarung abgeschlossen werden soll. Sie beträgt bei einer Übermittlung auf elektronischem Weg oder mittels Telefax zehn Tage, bei einer Übermittlung auf brieflichem Weg 15 Tage. Bei der Durchführung eines Vergabeverfahrens im Unterschwellenbereich verkürzt sich die Stillhaltefrist auf sieben Tage. Für eine freiwillige Bekanntgabe bzw. Bekanntmachung gelten die §§ 41 Abs. 2 und 47 Abs. 5 sinngemäß.
+(3) Die Parteien der Rahmenvereinbarung werden nach Durchführung eines nicht offenen Verfahrens mit vorheriger Bekanntmachung oder eines Verhandlungsverfahrens gemäß den §§ 25 und 31 Abs. 1 ermittelt. Eine Rahmenvereinbarung mit einem Unternehmer ist mit jenem Bieter abzuschließen, der das gemäß dem oder den bekannt gegebenen Zuschlagskriterien am besten bewertete Angebot gelegt hat. Eine Rahmenvereinbarung mit mehreren Unternehmern ist mit jenen Bietern abzuschließen, die die gemäß dem oder den bekannt gegebenen Zuschlagskriterien am besten bewerteten Angebote gelegt haben. Soll eine Rahmenvereinbarung mit mehreren Unternehmern abgeschlossen werden, so müssen mindestens drei Parteien daran beteiligt sein, sofern eine ausreichend große Zahl von Unternehmern die Eignungskriterien erfüllt hat und eine ausreichend große Zahl von zulässigen Angeboten abgegeben wurde. Die maßgeblichen Gründe für die Bewertung der Angebote sind in nachvollziehbarer Form festzuhalten.
+(4) Die §§ 107 bis 109 gelten mit der Maßgabe, dass bei einer Rahmenvereinbarung mit mehreren Unternehmern in der Zuschlagsentscheidung auch die Merkmale und Vorteile aller erfolgreichen Angebote sowie gegebenenfalls auch die Gründe für eine Reihung der Unternehmer, mit denen die Rahmenvereinbarung abgeschlossen werden soll, bekannt zu geben sind.
 (5) Das Instrument der Rahmenvereinbarung darf nicht missbräuchlich oder in einer Weise angewendet werden, durch die der Wettbewerb behindert, eingeschränkt oder verfälscht wird.
 (6) Die Laufzeit einer Rahmenvereinbarung darf sieben Jahre nicht überschreiten, mit Ausnahme jener Fälle in denen dies auf Grund der zu erwartenden Nutzungsdauer der gelieferten Güter, Anlagen oder Systeme oder den durch einen Wechsel des Unternehmers entstehenden technischen Schwierigkeiten gerechtfertigt werden kann. Die für eine längere Laufzeit ausschlaggebenden Gründe sind festzuhalten.
 (7) Auf den Widerruf einer Rahmenvereinbarung ist § 114 sinngemäß anzuwenden.
@@ -1705,21 +1714,21 @@ Die in den Z 4 bis 6 vorgesehenen Angaben können abweichend davon auch in einer
 (9) Für Anträge in Rechtsschutzverfahren gemäß diesem Bundesgesetz und die diesbezüglichen Verfahren vor dem Bundesverwaltungsgericht fallen keine Gebühren nach dem Gebührengesetz an.
 
 ## § 138
-<!-- {"label":"§ 138","id":"NOR40207173","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
+<!-- {"label":"§ 138","id":"NOR40275254","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **4. Teil**
 **Außerstaatliche Kontrolle und zivilrechtliche Bestimmungen**
 **Korrekturmechanismus und Verfahren der Republik Österreich mit der Kommission**
 § 138. (1) Wenn die Kommission in Angelegenheiten des öffentlichen Auftragswesens im Zusammenhang mit diesem Bundesgesetz die Republik Österreich zur Stellungnahme auffordert, oder die Republik Österreich auffordert, einen vermeintlichen Verstoß gegen die im Unionsrecht enthaltenen Vergabevorschriften zu beseitigen, so ist nach Maßgabe der folgenden Absätze vorzugehen.
-(2) Der Bundesminister für Europa, Integration und Äußeres hat für die rasche Weiterleitung von Informationen im Verkehr zwischen der Republik Österreich einerseits und der Kommission andererseits zu sorgen. Schreiben der Kommission in Angelegenheiten des Abs. 1 sind vom Bundesminister für Europa, Integration und Äußeres unverzüglich an den Bundeskanzler und den Bundesminister für Verfassung, Reformen, Deregulierung und Justiz weiterzuleiten. Sofern es sich um Auftraggeber handelt, die in den Vollziehungsbereich eines Landes fallen, ist die jeweilige Landesregierung zu informieren. Österreichische Stellungnahmen gegenüber der Kommission sind auf der Grundlage der vom Auftraggeber und von allenfalls betroffenen Unternehmern vorzulegenden schriftlichen Unterlagen des Vergabeverfahrens, gegebenenfalls nach Anhörung des Auftraggebers bzw. allfällig beteiligter Unternehmer, vom Bundesminister für Verfassung, Reformen, Deregulierung und Justiz vorzubereiten und vom Bundeskanzler abzugeben.
-(3) Soweit der Republik Österreich nach den Vorschriften des Unionsrechtes Mitteilungspflichten gegenüber der Kommission obliegen, hat der betroffene Auftraggeber bzw. die vergebende Stelle oder der betroffene Unternehmer dem Bundesminister für Verfassung, Reformen, Deregulierung und Justiz spätestens 15 Tage nach Eingang der genannten Aufforderung zwecks Weiterleitung an die Kommission folgende Unterlagen vorzulegen:
+(2) Die Bundesministerin für europäische und internationale Angelegenheiten hat für die rasche Weiterleitung von Informationen im Verkehr zwischen der Republik Österreich einerseits und der Kommission andererseits zu sorgen. Schreiben der Kommission in Angelegenheiten des Abs. 1 sind von der Bundesministerin für europäische und internationale Angelegenheiten unverzüglich an den Bundeskanzler und die Bundesministerin für Justiz weiterzuleiten. Sofern es sich um Auftraggeber handelt, die in den Vollziehungsbereich eines Landes fallen, ist die jeweilige Landesregierung zu informieren. Österreichische Stellungnahmen gegenüber der Kommission sind auf der Grundlage der vom Auftraggeber und von allenfalls betroffenen Unternehmern vorzulegenden schriftlichen Unterlagen des Vergabeverfahrens, gegebenenfalls nach Anhörung des Auftraggebers bzw. allfällig beteiligter Unternehmer, von der Bundesministerin für Justiz vorzubereiten und vom Bundeskanzler abzugeben.
+(3) Soweit der Republik Österreich nach den Vorschriften des Unionsrechtes Mitteilungspflichten gegenüber der Kommission obliegen, hat der betroffene Auftraggeber bzw. die vergebende Stelle oder der betroffene Unternehmer der Bundesministerin für Justiz spätestens 15 Tage nach Eingang der genannten Aufforderung zwecks Weiterleitung an die Kommission folgende Unterlagen vorzulegen:
 - 1. vollständige Unterlagen betreffend das bemängelte Vergabeverfahren und die von der Kommission gemäß Abs. 1 behauptete oder festgestellte Rechtswidrigkeit, allfällige sonstige zweckdienliche Unterlagen und
 - 2. entweder
   - a) einen Nachweis, dass die Rechtswidrigkeit beseitigt wurde, oder
   - b) eine ausführliche Begründung dafür, weshalb die Rechtswidrigkeit nicht beseitigt wurde, oder
   - c) die Mitteilung, dass das betreffende Vergabeverfahren entweder auf Betreiben des Auftraggebers oder aber im Rahmen eines Nachprüfungsverfahrens ausgesetzt wurde.
-(4) In einer Begründung gemäß Abs. 3 Z 2 lit. b kann insbesondere geltend gemacht werden, dass die behauptete Rechtswidrigkeit bereits Gegenstand eines Nachprüfungsverfahrens ist. In diesem Fall hat der Auftraggeber den Bundesminister für Verfassung, Reformen, Deregulierung und Justiz unverzüglich vom Ausgang dieses Verfahrens zwecks Verständigung der Kommission zu unterrichten.
-(5) Nach einer Mitteilung gemäß Abs. 3 Z 2 lit. c hat der Auftraggeber dem Bundesminister für Verfassung, Reformen, Deregulierung und Justiz gegebenenfalls unverzüglich die Beendigung der Aussetzung oder die Eröffnung eines neuen Vergabeverfahrens, das sich ganz oder teilweise auf das frühere Vergabeverfahren bezieht, zwecks Verständigung der Kommission bekannt zu geben. In einer derartigen neuerlichen Mitteilung ist entweder zu bestätigen, dass die behauptete Rechtswidrigkeit beseitigt wurde oder eine ausführliche Begründung dafür zu geben, weshalb die Rechtswidrigkeit nicht beseitigt wurde.
+(4) In einer Begründung gemäß Abs. 3 Z 2 lit. b kann insbesondere geltend gemacht werden, dass die behauptete Rechtswidrigkeit bereits Gegenstand eines Nachprüfungsverfahrens ist. In diesem Fall hat der Auftraggeber die Bundesministerin für Justiz unverzüglich vom Ausgang dieses Verfahrens zwecks Verständigung der Kommission zu unterrichten.
+(5) Nach einer Mitteilung gemäß Abs. 3 Z 2 lit. c hat der Auftraggeber der Bundesministerin für Justiz gegebenenfalls unverzüglich die Beendigung der Aussetzung oder die Eröffnung eines neuen Vergabeverfahrens, das sich ganz oder teilweise auf das frühere Vergabeverfahren bezieht, zwecks Verständigung der Kommission bekannt zu geben. In einer derartigen neuerlichen Mitteilung ist entweder zu bestätigen, dass die behauptete Rechtswidrigkeit beseitigt wurde oder eine ausführliche Begründung dafür zu geben, weshalb die Rechtswidrigkeit nicht beseitigt wurde.
 
 ## § 138a
 <!-- {"label":"§ 138a","id":"NOR40207179","since":"2019-04-18","amended_by":"BGBl. I Nr. 65/2018"} -->
@@ -1765,16 +1774,16 @@ Dies gilt auch für die in § 139 Abs. 3 genannten Ansprüche sowie für Ansprü
 (4) Ist die Entscheidung des Rechtsstreites von der Frage der Rechtswidrigkeit einer Entscheidung einer Vergabekontrollbehörde abhängig und hält das ordentliche Gericht die Entscheidung für rechtswidrig, so hat es das Verfahren zu unterbrechen und beim Verwaltungsgerichtshof mit Antrag gemäß Art. 133 Abs. 2 BVG die Feststellung der Rechtswidrigkeit der Entscheidung zu begehren. Nach Einlangen des Erkenntnisses des Verwaltungsgerichtshofes hat das ordentliche Gericht das Verfahren fortzusetzen und den Rechtsstreit unter Bindung an die Rechtsanschauung des Verwaltungsgerichtshofes zu entscheiden.
 
 ## § 144
-<!-- {"label":"§ 144","id":"NOR40207174","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
+<!-- {"label":"§ 144","id":"NOR40275291","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **5. Teil**
 **Straf-, Schluss- und Übergangsbestimmungen**
 **Strafbestimmungen**
-§ 144. (1) Wer als Auftraggeber, dessen Organe nicht gemäß Art. 20 B-VG weisungsgebunden sind, oder als von einem Verfahren im Anwendungsbereich dieses Bundesgesetzes zwischen der Republik Österreich und der Kommission betroffene vergebende Stelle oder betroffener Unternehmer seine Mitteilungs-, Auskunfts- oder Vorlagepflichten gemäß den §§ 36, 37 oder 138 oder gemäß dem § 336 Abs. 1 BVergG 2018 verletzt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 50 000 Euro zu bestrafen.
+§ 144. (1) Wer als Auftraggeber, dessen Organe nicht gemäß Art. 20 B-VG weisungsgebunden sind, oder als von einem Verfahren im Anwendungsbereich dieses Bundesgesetzes zwischen der Republik Österreich und der Kommission betroffene vergebende Stelle oder betroffener Unternehmer seine Bekanntmachungs-, Bekanntgabe-, Mitteilungs-, Auskunfts- oder Vorlagepflichten gemäß den §§ 36, 37, 42, 42a, 44, 46, 46a, 47, 47a oder 138 oder gemäß dem § 336 Abs. 1 BVergG 2018 verletzt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 50 000 Euro zu bestrafen.
 (2) Verwaltungsstrafen gemäß Abs. 1 sind von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, zu verhängen.
 
 ## § 145
-<!-- {"label":"§ 145","id":"NOR40207175","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
+<!-- {"label":"§ 145","id":"NOR40275292","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Inkrafttretens- und Übergangsvorschriften**
 § 145. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung zweitfolgenden Monatsersten in Kraft.
@@ -1791,6 +1800,13 @@ Dies gilt auch für die in § 139 Abs. 3 genannten Ansprüche sowie für Ansprü
 (6) Für das Inkrafttreten der durch das Vergaberechtsreformgesetz 2018, BGBl. I Nr. 65/2018, neu gefassten Bestimmungen gilt folgendes:
 - 1. Die Einträge zu § 138a und zum 5. Teil im Inhaltsverzeichnis, § 2, § 3 Z 15a, 27, 27a, 32b, 36 und 43, § 4 Z 4 und 5, § 16, § 35 Abs. 4, § 36 Abs. 1 und 3, § 37 samt Überschrift, § 41 Abs. 3, § 42, § 44 Abs. 1, § 54 Abs. 1, § 55 Z 2, § 61 Abs. 4, § 104 Abs. 6, § 110 Abs. 3, § 135, § 137 Abs. 5 und 8, § 138 Abs. 2 bis 5, die Überschrift des 5. Teiles, § 144 Abs. 1, § 148, § 150 und Anhang V lit. A treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig treten der Eintrag zu § 143 im Inhaltsverzeichnis und § 143 samt Überschrift außer Kraft.
 - 2. § 138a samt Überschrift tritt für Auftraggeber im Bereich der Bundesvollziehung mit 18. April 2019, für alle übrigen Auftraggeber mit 18. April 2020 in Kraft.
+(7) Für das Inkrafttreten der durch das Bundesgesetz BGBl. I Nr. 8/2026 neu gefassten Bestimmungen und für das Außerkrafttreten der durch dieses Bundesgesetz aufgehobenen Bestimmungen gilt Folgendes:
+- 1. Die §§ 3 Z 16 lit. a sublit. dd und Z 44, 9 Abs. 1 Z 7 sowie Z 21 bis 23, 13 Abs. 5, 14 Abs. 6, 16, 25 Z 10, 30 Abs. 3, 31 Abs. 1 Z 2, 32, 33 Abs. 1 bis 3 und 6, 36 Abs. 1 und 2 Z 1 sowie Abs. 3, 37, 57 Abs. 1 Z 1 und 2 und Z 7 bis 9 sowie Abs. 2, 58, 59 Abs. 3, 61 Abs. 1, Abs. 2 Z 1 und Abs. 4, 62 Abs. 4, 104 Abs. 6, 107 Abs. 2 Z 3, 108 Abs. 1, 110 Abs. 3, 112 Abs. 1 und 4, 129 Abs. 3 und 4, 138 Abs. 2 bis 5, 148 Abs. 1 Z 1 bis 5, 9 und 10 sowie Abs. 2 bis 4, 144 Abs. 1, 149 Abs. 2, 150 Z 2 und 3 sowie Z 7 bis 9 und Anhang V treten mit dem der Kundmachung folgenden Tag in Kraft.
+- 2. Die Einträge im Inhaltsverzeichnis zu den §§ 38, 41, 41a, 42a, 42b, 44, 45, 46, 46a, 47, 47a sowie den Anhängen VI, VIII und IX, die §§ 3 Z 20a, 20b, 24a und 31a, 30 Abs. 1, 8 und 9, die Überschrift von § 38, die §§ 41 bis 42b jeweils samt Überschrift, 44 bis 47a jeweils samt Überschrift, 53, 54 Abs. 1, 55 Z 2, 87 Abs. 1, 118 samt Überschrift, 123 Abs. 1 und 4, 148 Abs. 1 Z 7 und 8 sowie 150 Z 5 und Anhang VI, VIII und IX treten mit 1. Oktober 2026 in Kraft. Zugleich tritt die Verordnung des Bundesministers für Verfassung, Reformen, Deregulierung und Justiz über die Festlegung des Publikationsmediums für Bekanntmachungen gemäß dem Bundesvergabegesetz Verteidigung und Sicherheit 2012 (Publikationsmedienverordnung Verteidigung und Sicherheit 2019), BGBl. II Nr. 364/2018, außer Kraft.
+- 3. Für zum Zeitpunkt des In- bzw. Außerkrafttretens gemäß Z 1 bereits eingeleitete bzw. beendete Vergabeverfahren gilt Folgendes:
+  - a) Bereits eingeleitete Vergabeverfahren sind nach der zum Zeitpunkt der Einleitung des jeweiligen Vergabeverfahrens geltenden Rechtslage zu Ende zu führen.
+  - b) Bereits beim Bundesverwaltungsgericht anhängige Verfahren sind vom Bundesverwaltungsgericht nach der zum Zeitpunkt der Einleitung des jeweiligen Vergabeverfahrens geltenden Rechtslage fortzuführen.
+  - c) Hinsichtlich bereits beendeter Vergabeverfahren richtet sich die Durchführung von Feststellungsverfahren nach der zum Zeitpunkt der Einleitung des jeweiligen Vergabeverfahrens geltenden Rechtslage.
 
 ## § 146
 <!-- {"label":"§ 146","id":"NOR40136498","since":"2012-04-01"} -->
@@ -1805,44 +1821,48 @@ Dies gilt auch für die in § 139 Abs. 3 genannten Ansprüche sowie für Ansprü
 § 147. Soweit in anderen Rechtsvorschriften des Bundes auf Bestimmungen des BVergG 2006 verwiesen wird, treten für Verfahren im Anwendungsbereich dieses Bundesgesetzes an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## § 148
-<!-- {"label":"§ 148","id":"NOR40207176","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
+<!-- {"label":"§ 148","id":"NOR40275262","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Vollziehung**
 § 148. (1) Soweit die Vollziehung der in diesem Bundesgesetz geregelten Angelegenheiten nicht Landessache ist, ist mit der Vollziehung
-- 1. des § 138 Abs. 2 vierter Satz der Bundeskanzler und der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz,
-- 2. des § 138 Abs. 2 erster bis dritter Satz der Bundesminister für Europa, Integration und Äußeres,
-- 3. des § 61 Abs. 4 erster Satz der Bundesminister für Europa, Integration und Äußeres und der Bundesminister für Digitalisierung und Wirtschaftsstandort,
-- 4. der §§ 61 Abs. 4 letzter Satz und 104 Abs. 6 der Bundesminister für Digitalisierung und Wirtschaftsstandort,
-- 5. des § 148 Abs. 4 der Bundesminister für Landesverteidigung im Einvernehmen mit dem Bundesminister für Verfassung, Reformen, Deregulierung und Justiz,
-- 6. der §§ 16, 36 Abs. 1 und 3, 37, 42, 44 Abs. 1, 110 Abs. 3, 138 Abs. 3 bis 5, 142 und 148 Abs. 2 und 3 der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz,
-- 7. der übrigen Bestimmungen dieses Bundesgesetzes, soweit nur der Wirkungsbereich eines Bundesministers betroffen ist, dieser Bundesminister und
-- 8. im Übrigen die Bundesregierung
+- 1. des § 138 Abs. 2 vierter Satz der Bundeskanzler und die Bundesministerin für Justiz,
+- 2. des § 138 Abs. 2 erster bis dritter Satz die Bundesministerin für europäische und internationale Angelegenheiten,
+- 3. des § 61 Abs. 4 erster Satz die Bundesministerin für europäische und internationale Angelegenheiten und der Bundesminister für Wirtschaft, Energie und Tourismus,
+- 4. der §§ 61 Abs. 4 letzter Satz und 104 Abs. 6 der Bundesminister für Wirtschaft, Energie und Tourismus,
+- 5. des § 148 Abs. 4 die Bundesministerin für Landesverteidigung im Einvernehmen mit der Bundesministerin für Justiz,
+- 6. der §§ 16, 36 Abs. 1 und 3, 37, 42, 44 Abs. 1, 110 Abs. 3, 138 Abs. 3 bis 5, 142 und 148 Abs. 2 und 3 die Bundesministerin für Justiz,
+(Anm.: Z 7 und 8 treten mit 1.10.2026 in Kraft)
+- 9. der übrigen Bestimmungen dieses Bundesgesetzes, soweit nur der Wirkungsbereich eines Bundesministers oder einer Bundesministerin betroffen ist, dieser Bundesminister oder diese Bundesministerin und
+- 10. im Übrigen die Bundesregierung
 betraut.
-(2) Soweit völkerrechtliche Verpflichtungen Österreichs oder die Änderung unionsrechtlicher Vorschriften dies erfordern oder dies auf Grund von unionsrechtlichen Vorschriften zulässig ist, kann der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz durch Verordnung bestimmen, dass anstelle der Anhänge I bis X andere Abgrenzungen des Geltungsbereiches maßgeblich oder anstelle der aus den Anhängen ersichtlichen andere Listen der Berufsbezeichnungen oder Unionsvorschriften bzw. Angaben für Bekanntmachungen zu verwenden sind oder andere Merkmale für die Veröffentlichung bzw. andere Anforderungen an die Vorrichtungen für die Entgegennahme von elektronisch übermittelten Datensätzen gelten. Soweit dies im Interesse einer einheitlichen und sachgerechten Vorgangsweise bei der Vergabe von Aufträgen erforderlich ist, kann der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz durch Verordnung bestimmen, dass anstelle des Anhanges VIII andere Muster zur Bekanntmachung zu verwenden sind.
-(3) Sofern der Verweis in Anhang I Teil B auf die Militärgüterliste der EU an eine neue Fassung dieser Militärgüterliste angeglichen werden soll, hat der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz die Fundstelle der neuen Fassung der Militärgüterliste der EU im Bundesgesetzblatt kundzumachen.
-(4) Der Bundesminister für Landesverteidigung ist im Einvernehmen mit dem Bundesminister für Verfassung, Reformen, Deregulierung und Justiz ermächtigt, mit obersten Behörden im Verteidigungsbereich von anderen Mitgliedstaaten der Europäischen Union oder von Drittstaaten Verwaltungsübereinkommen zur Festlegung
+(2) Soweit völkerrechtliche Verpflichtungen Österreichs oder die Änderung unionsrechtlicher Vorschriften dies erfordern oder dies auf Grund von unionsrechtlichen Vorschriften zulässig ist, kann die Bundesministerin für Justiz durch Verordnung bestimmen, dass anstelle der Anhänge I bis X andere Abgrenzungen des Geltungsbereiches maßgeblich oder anstelle der aus den Anhängen ersichtlichen andere Listen der Berufsbezeichnungen oder Unionsvorschriften bzw. Angaben für Bekanntmachungen zu verwenden sind oder andere Merkmale für die Veröffentlichung bzw. andere Anforderungen an die Vorrichtungen für die Entgegennahme von elektronisch übermittelten Datensätzen gelten.
+(3) Sofern der Verweis in Anhang I Teil B auf die Militärgüterliste der EU an eine neue Fassung dieser Militärgüterliste angeglichen werden soll, hat die Bundesministerin für Justiz die Fundstelle der neuen Fassung der Militärgüterliste der EU im Bundesgesetzblatt kundzumachen.
+(4) Die Bundesministerin für Landesverteidigung ist im Einvernehmen mit der Bundesministerin für Justiz ermächtigt, mit obersten Behörden im Verteidigungsbereich von anderen Mitgliedstaaten der Europäischen Union oder von Drittstaaten Verwaltungsübereinkommen zur Festlegung
 - 1. besonderer Verfahrensregelungen über die Durchführung von bestimmten Vergabeverfahren oder
 - 2. von Maßnahmen zur Verbesserung der Transparenz bei und des Zuganges zu Vergabeverfahren der Vertragsparteien
 im Anwendungsbereich dieses Bundesgesetzes abzuschließen.
 
 ## § 149
-<!-- {"label":"§ 149","id":"NOR40136501","since":"2012-04-01"} -->
+<!-- {"label":"§ 149","id":"NOR40275297","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Verweisungen, personenbezogene Bezeichnungen**
 § 149. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, ist dies als Verweisung auf die jeweils geltende Fassung zu verstehen.
-(2) Alle in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
+(2) Alle in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für alle Geschlechter.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR40207177","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
+<!-- {"label":"§ 150","id":"NOR40275298","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Bezugnahme auf Rechtsakte der Union**
 § 150. Durch dieses Bundesgesetz werden folgende Rechtsakte der Union umgesetzt bzw. berücksichtigt:
 - 1. Verordnung (EWG, EURATOM) Nr. 1182/71 zur Festlegung der Regeln für die Fristen, Daten und Termine, ABl. Nr. L 124 vom 08.06.1971 S. 1.
-- 2. Verordnung (EG) Nr. 2195/2002 über das Gemeinsame Vokabular für öffentliche Aufträge (CPV), ABl. Nr. L 340 vom 16.12.2002 S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 569/2009 zur Anpassung einiger Rechtsakte, für die das Verfahren des Artikels 251 des Vertrags gilt, an den Beschluss 1999/468/EG in Bezug auf das Regelungsverfahren mit Kontrolle; Anpassung an das Regelungsverfahren mit Kontrolle – Vierter Teil, ABl. Nr. L 188 vom 18.07.2009 S. 14.
-- 3. Richtlinie 2009/81/EG über die Koordinierung der Verfahren zur Vergabe bestimmter Bau-, Liefer- und Dienstleistungsaufträge in den Bereichen Verteidigung und Sicherheit und zur Änderung der Richtlinien 2004/17/EG und 2004/18/EG, ABl. Nr. L 216 vom 20.08.2009 S. 76, zuletzt geändert durch die Verordnung (EU) 2017/2367 zur Änderung der Richtlinie 2009/81/EG im Hinblick auf die Schwellenwerte für Auftragsvergabeverfahren, ABl. Nr. L 337 vom 19.12.2017 S. 22.
+- 2. Verordnung (EG) Nr. 2195/2002 über das Gemeinsame Vokabular für öffentliche Aufträge (CPV), ABl. Nr. L 340 vom 16.12.2002 S. 1, zuletzt geändert durch die Verordnung (EU) 2022/943 zur Berichtigung bestimmter Sprachfassungen des Anhangs I der Verordnung (EG) Nr. 2195/2002 des Europäischen Parlaments und des Rates über das Gemeinsame Vokabular für öffentliche Aufträge (CPV), ABl. Nr. L 164 vom 20.06.2022 S. 6, in der Fassung der Berichtigung ABl. Nr. L 330 vom 18.12.2003 S. 34.
+- 3. Richtlinie 2009/81/EG über die Koordinierung der Verfahren zur Vergabe bestimmter Bau-, Liefer- und Dienstleistungsaufträge in den Bereichen Verteidigung und Sicherheit und zur Änderung der Richtlinien 2004/17/EG und 2004/18/EG, ABl. Nr. L 216 vom 20.08.2009 S. 76, in der Fassung der Berichtigung ABl. Nr. L 192 vom 21.07.2022 S. 36, zuletzt geändert durch die Delegierte Verordnung (EU) 2023/2510 zur Änderung der Richtlinie 2009/81/EG im Hinblick auf die Schwellenwerte für Liefer-, Dienstleistungs- und Bauaufträge, ABl. Nr. L 2023/2510 vom 16.11.2023.
 - 4. Richtlinie 2014/55/EU über die elektronische Rechnungsstellung bei öffentlichen Aufträgen, ABl. Nr. L 133 vom 06.05.2014 S. 1.
 - 5. Durchführungsverordnung (EU) 2015/1986 zur Einführung von Standardformularen für die Veröffentlichung von Vergabebekanntmachungen für öffentliche Aufträge und zur Aufhebung der Durchführungsverordnung (EU) Nr. 842/2011, ABl. Nr. L 296 vom 12.11.2015 S. 1.
 - 6. Durchführungsbeschluss (EU) 2017/1870 über die Veröffentlichung der Fundstelle der europäischen Norm für die elektronische Rechnungsstellung und die Liste von Syntaxen gemäß der Richtlinie 2014/55/EU, ABl. Nr. L 266 vom 17.10.2017 S. 19.
+- 7. Verordnung (EU) 2022/2560 über den Binnenmarkt verzerrende drittstaatliche Subventionen, ABl. Nr. L 330 vom 23.12.2022 S. 1.
+- 8. Verordnung (EU) 2023/2675 über den Schutz der Union und ihrer Mitgliedstaaten vor wirtschaftlichem Zwang durch Drittländer, ABl. Nr. L 2023/2675 vom 07.12.2023, in der Fassung der Berichtigung ABl. Nr. L 2024/90409 vom 10.07.2024.
+- 9. Richtlinie (EU) 2024/1203 über den strafrechtlichen Schutz der Umwelt und zur Ersetzung der Richtlinien 2008/99/EG und 2009/123/EG, ABl. Nr. L 2024/1203 vom 30.04.2024.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40276170","since":"2026-02-11","amended_by":"BGBl. II Nr. 20/2026"} -->
@@ -1971,7 +1991,7 @@ __________________
 1) Mit Ausnahme von Arbeitsverträgen.
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40207178","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
+<!-- {"label":"Anl. 5","id":"NOR40275300","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Anhang V**
 **Liste der einschlägigen Berufs- und Handelsregister bzw. Bescheinigungen und eidesstattlichen Erklärungen gemäß den §§ 60 Abs. 1 Z 1 und 61 Abs. 2 Z 1 *)**
@@ -1980,7 +2000,7 @@ __________________
 - – für Bulgarien das „Търговски регистър“;
 - – für Dänemark das „Erhvervs-og Selskabsstyrelsen“;
 - – für Deutschland das „Handelsregister“ und die „Handwerksrolle“;
-- – für Griechenland das „Μητρώο Εργοληπτικών Επιχειρήσεων“ MEEΠ des Ministeriums für Umwelt, Raumordnung und öffentliche Arbeiten (ΥΠΕΧΩΔΕ)/„Mitróo Ergoliptikón Epichiríseon“ – M.E.E.P. des Ministeriums für Umwelt, Raumordnung und öffentliche Arbeiten (YPECHODE);
+- – für Griechenland das „Μητρώο Εργοληπτικών Επιχειρήσεων“ – MEEΠ des Ministeriums für Umwelt, Raumordnung und öffentliche Arbeiten (ΥΠΕΧΩΔΕ)/„Mitróo Ergoliptikón Epichiríseon“ – M.E.E.P. des Ministeriums für Umwelt, Raumordnung und öffentliche Arbeiten (YPECHODE);
 - – für Spanien das „Registro oficial de Empresas Clasificadas del Ministerio de Hacienda“;
 - – für Frankreich das „Registre du commerce et des sociétés“ und das „Répertoire des métiers“;
 - – für Kroatien das „Sudski registar trgovačkih društava u Republici Hrvatskoj or Obrtni registar Republike Hrvatske“;
@@ -1993,7 +2013,6 @@ __________________
 - – für Rumänien das „Registrul Comerţului“;
 - – für Finnland das „Kaupparekisteri“ – „Handelsregistret“;
 - – für Schweden das „aktiebolags-, handels- eller föreningsregistren“;
-- – im Fall des Vereinigten Königreichs kann der Unternehmer aufgefordert werden, eine Bescheinigung des „Registrar of Companies“ oder über die von ihm abgegebene eidesstattliche Erklärung vorzulegen, dass er den betreffenden Beruf in dem Lande, in dem er niedergelassen ist, an einem bestimmten Ort und unter einer bestimmten Firmenbezeichnung ausübt;
 - – für die Tschechische Republik das „obchodní rejstřík“;
 - – für Estland das „Registrite ja Infosüsteemide Keskus“;
 - – im Fall Zyperns wird der Unternehmer aufgefordert, gemäß dem Gesetz über die Registrierung und Prüfung des zivilen Ingenieurwesens und der Bauunternehmer (Συμβούλιο Εγγραφής και Ελέγχου Εργοληπτών Οικοδομικών και Τεχνιών Έργων) eine Bescheinigung des Rates für die Registrierung und Prüfung des zivilen Ingenieurwesens und der Bauunternehmer vorzulegen;
@@ -2027,7 +2046,6 @@ _________________
 - – für Rumänien das „Registrul Comerţului“;
 - – für Finnland das „Kaupparekisteri“ – „Handelsregistret“;
 - – für Schweden das „aktiebolags-, handels- eller föreningsregistren“;
-- – im Fall des Vereinigten Königreichs kann der Unternehmer aufgefordert werden, eine Bescheinigung des „Registrar of Companies“ vorzulegen, aus der hervorgeht, dass die Lieferfirma „incorporated“ oder „registered“ ist, oder anderenfalls eine Bescheinigung über die von dem Betreffenden abgegebene eidesstattliche Erklärung, dass er den betreffenden Beruf in dem Lande, in dem er niedergelassen ist, an einem bestimmten Ort und unter einer bestimmten Firma ausübt;
 - – für Island die „Firmaskrá“;
 - – für Liechtenstein das „Gewerberegister“;
 - – für Norwegen das „Foretaksregisteret“;
@@ -2059,7 +2077,6 @@ _________________
 - – für Rumänien das „Registrul Comerţului“;
 - – für Finnland das „Kaupparekisteri“ – „Handelsregistret“;
 - – für Schweden das „aktiebolags-, handels- eller föreningsregistren“;
-- – im Fall des Vereinigten Königreichs kann der Unternehmer aufgefordert werden, eine Bescheinigung des „Registrar of Companies“ oder über die von dem Betreffenden abgegebene eidesstattliche Erklärung vorzulegen, dass er den betreffenden Beruf in dem Lande, in dem er niedergelassen ist, an einem bestimmten Ort und unter einer bestimmten Firma ausübt;
 - – für Island die „Firmaskrá“ und die „Hlutafélagaskrá“;
 - – für Liechtenstein das „Gewerberegister“;
 - – für Norwegen das „Foretaksregisteret“;
