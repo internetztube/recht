@@ -19,7 +19,7 @@ language_status: "official"
 § 1. Dieses Bundesgesetz regelt die Mindestziele für Auftraggeber bei der Beschaffung bzw. dem Einsatz sauberer Straßenfahrzeuge.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40236634","since":"2021-07-28"} -->
+<!-- {"label":"§ 2","id":"NOR40275238","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Geltungsbereich dieses Bundesgesetzes sind folgende Begriffsbestimmungen maßgebend:
@@ -31,8 +31,8 @@ language_status: "official"
 - 4. Sauberes Straßenfahrzeug ist entweder
   - a) ein sauberes leichtes Straßenfahrzeug: ein Fahrzeug der Klasse M1, M2 oder N1 gemäß Art. 4 Abs. 1 lit. a sublit. i und ii und lit. b sublit. i der Verordnung (EU) 2018/858 über die Genehmigung und die Marktüberwachung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge, zur Änderung der Verordnungen (EG) Nr. 715/2007 und (EG) Nr. 595/2009 und zur Aufhebung der Richtlinie 2007/46/EG, ABl. Nr. L 151 vom 14.6.2018 S. 1, dessen Auspuffemissionen den in Anhang I angegebenen Wert in CO2 g/km nicht überschreiten und dessen Luftschadstoffemissionen im praktischen Fahrbetrieb den in Anhang I festgelegten Prozentsatz der Emissionsgrenzwerte nicht überschreiten, oder
   - b) ein sauberes schweres Straßenfahrzeug: ein Fahrzeug der Klasse M3, N2 oder N3 gemäß Art. 4 Abs. 1 lit. a sublit. iii und lit. b sublit. ii und sublit. iii der Verordnung (EU) 2018/858, das
-    - aa) mit alternativen Kraftstoffen gemäß § 2 Z 1 des Bundesgesetzes zur Festlegung einheitlicher Standards beim Infrastrukturaufbau für alternative Kraftstoffe, BGBl. I Nr. 38/2018, betrieben wird, wobei Kraftstoffe ausgenommen sind, die aus Rohstoffen erzeugt wurden, bei welchen gemäß Art. 3 der delegierten Verordnung (EU) 2019/807 zur Ergänzung der Richtlinie (EU) 2018/2001 im Hinblick auf die Bestimmung der Rohstoffe mit hohem Risiko indirekter Landnutzungsänderungen, in deren Fall eine wesentliche Ausdehnung der Produktionsflächen auf Flächen mit hohem Kohlenstoffbestand zu beobachten ist, und die Zertifizierung von Biokraftstoffen, flüssigen Biobrennstoffen und Biomasse-Brennstoffen mit geringem Risiko indirekter Landnutzungsänderungen, ABl. Nr. L 133 vom 21.5.2019 S. 1, ein hohes Risiko indirekter Landnutzungsänderungen besteht; bei Fahrzeugen, die mit flüssigen Biokraftstoffen oder synthetischen oder paraffinhaltigen Kraftstoffen betrieben werden, dürfen diese Kraftstoffe nicht mit konventionellen fossilen Kraftstoffen vermischt werden, oder
-    - bb) ein Elektrofahrzeug gemäß § 2 Z 2 des Bundesgesetzes zur Festlegung einheitlicher Standards beim Infrastrukturaufbau für alternative Kraftstoffe ist.
+    - aa) mit alternativen Kraftstoffen gemäß Art. 2 Z 4 der Verordnung (EU) 2023/1804 über den Aufbau der Infrastruktur für alternative Kraftstoffe und zur Aufhebung der Richtlinie 2014/94/EU, ABl. Nr. L 234 vom 22.09.2023 S. 1, betrieben wird, wobei Kraftstoffe ausgenommen sind, die aus Rohstoffen erzeugt wurden, bei welchen gemäß Art. 3 der delegierten Verordnung (EU) 2019/807 zur Ergänzung der Richtlinie (EU) 2018/2001 im Hinblick auf die Bestimmung der Rohstoffe mit hohem Risiko indirekter Landnutzungsänderungen, in deren Fall eine wesentliche Ausdehnung der Produktionsflächen auf Flächen mit hohem Kohlenstoffbestand zu beobachten ist, und die Zertifizierung von Biokraftstoffen, flüssigen Biobrennstoffen und Biomasse-Brennstoffen mit geringem Risiko indirekter Landnutzungsänderungen, ABl. Nr. L 133 vom 21.5.2019 S. 1, ein hohes Risiko indirekter Landnutzungsänderungen besteht; bei Fahrzeugen, die mit flüssigen Biokraftstoffen oder synthetischen oder paraffinhaltigen Kraftstoffen betrieben werden, dürfen diese Kraftstoffe nicht mit konventionellen fossilen Kraftstoffen vermischt werden, oder
+    - bb) ein Elektrofahrzeug gemäß Art. 2 Z 22 der Verordnung (EU) 2023/1804 ist.
 - 5. Straßenfahrzeug ist ein Fahrzeug der Klasse M oder N gemäß Art. 4 Abs. 1 lit. a und b der Verordnung (EU) 2018/858.
 
 ## § 3
@@ -47,12 +47,12 @@ language_status: "official"
 - 5. der Nachrüstung von Straßenfahrzeugen zu sauberen Straßenfahrzeugen, soweit diese nicht bereits gemäß Z 4 erfasst ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40236636","since":"2021-07-28"} -->
+<!-- {"label":"§ 4","id":"NOR40275239","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Ausnahmen vom Geltungsbereich**
 § 4. Dieses Bundesgesetz gilt nicht für die Beschaffung bzw. den Einsatz von
 - 1. den in Art. 2 Abs. 2 und 3 sowie Anhang I Teil A Nrn. 5.2 bis 5.5 und Anhang I Teil A Nr. 5.7 der Verordnung (EU) 2018/858 genannten Straßenfahrzeugen und
-- 2. Straßenfahrzeugen der Klasse M3 gemäß Art. 4 Abs. 1 lit. a sublit. iii der Verordnung (EU) 2018/858, mit Ausnahme von Fahrzeugen der Klassen I und A gemäß Art. 3 Nrn. 2 und 3 der Verordnung (EG) Nr. 661/2009 über die Typgenehmigung von Kraftfahrzeugen, Kraftfahrzeuganhängern und von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge hinsichtlich ihrer allgemeinen Sicherheit, ABl. Nr. L 200 vom 31.7.2009 S. 1.
+- 2. Straßenfahrzeugen der Klasse M3 gemäß Art. 4 Abs. 1 lit. a sublit. iii der Verordnung (EU) 2018/858, mit Ausnahme von Fahrzeugen der Klasse M3 gemäß Art. 9 Abs. 6 der Verordnung (EU) 2019/2144 über die Typgenehmigung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge im Hinblick auf ihre allgemeine Sicherheit und den Schutz der Fahrzeuginsassen und von ungeschützten Verkehrsteilnehmern, zur Änderung der Verordnung (EU) 2018/858 und zur Aufhebung der Verordnungen (EG) Nr. 78/2009, (EG) Nr. 79/2009 und (EG) Nr. 661/2009 sowie der Verordnungen (EG) Nr. 631/2009, (EU) Nr. 406/2010, (EU) Nr. 672/2010, (EU) Nr. 1003/2010, (EU) Nr. 1005/2010, (EU) Nr. 1008/2010, (EU) Nr. 1009/2010, (EU) Nr. 19/2011, (EU) Nr. 109/2011, (EU) Nr. 458/2011, (EU) Nr. 65/2012, (EU) Nr. 130/2012, (EU) Nr. 347/2012, (EU) Nr. 351/2012, (EU) Nr. 1230/2012 und (EU) 2015/166 der Kommission, ABl. Nr. L 325 vom 16.12.2019 S. 1, in der Fassung der Berichtigung ABl. Nr. L 398 vom 11.11.2021 S. 29, zuletzt geändert durch die Delegierte Verordnung (EU) 2025/1122 zur Änderung der Verordnung (EU) 2019/2144, um den regulatorischen Entwicklungen in Bezug auf die vom Weltforum für die Harmonisierung der Regelungen für Kraftfahrzeuge der Wirtschaftskommission der Vereinten Nationen für Europa angenommenen Änderungen der UN-Regelungen Nr. 25, 34, 79, 100, 117, 127 und 152 und neuen UN-Regelungen Nr. 167, 169 und 171 Rechnung zu tragen, ABl. Nr. L 2025/1122 vom 12.08.2025.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40236637","since":"2021-07-28"} -->
@@ -65,33 +65,32 @@ language_status: "official"
 (5) Jeder weitere Bezugszeitraum erfasst eine Zeitspanne von jeweils fünf Jahren, beginnend mit 1. Jänner 2031. Für die Mindestanteile dieser Bezugszeiträume ist Abs. 4 anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40236638","since":"2021-07-28"} -->
+<!-- {"label":"§ 6","id":"NOR40275240","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Zurechnung zu einem Bezugszeitraum**
-§ 6. (1) Bei Aufträgen und Konzessionsverträgen gemäß § 3 Z 1 bis 4 sind die beschafften, einzusetzenden oder nachzurüstenden Straßenfahrzeuge jenem Bezugszeitraum zuzurechnen, in dem die Zuschlagserteilung im betreffenden Vergabeverfahren erfolgt.
+§ 6. (1) Bei Aufträgen und Konzessionsverträgen gemäß § 3 Z 1 bis 4 sind die beschafften, einzusetzenden oder nachzurüstenden Straßenfahrzeuge jenem Bezugszeitraum zuzurechnen, in dem die Zuschlagserteilung im betreffenden Vergabeverfahren erfolgt. Die Zuschlagserteilung zum Abschluss einer Rahmenvereinbarung ist für die Zurechnung nicht zu berücksichtigen.
 (2) Wird ein für die Erbringung einer Dienstleistung gemäß § 3 Z 2 oder 3 eingesetztes Straßenfahrzeug oder ein Straßenfahrzeug gemäß § 3 Z 5 zu einem sauberen Straßenfahrzeug nachgerüstet, ist dieses Straßenfahrzeug jenem Bezugszeitraum zuzurechnen, in welchem der Auftraggeber die Meldung über die Nachrüstung gemäß § 3 Z 2 oder 3 erhält bzw. in dem die Nachrüstung gemäß § 3 Z 5 abgeschlossen wurde.
 (3) Kommt es aufgrund einer Vertragsänderung oder aufgrund einer gerichtlichen Entscheidung zu einer nachträglichen Änderung der Gesamtzahl der beschafften, einzusetzenden oder nachzurüstenden Straßenfahrzeuge, ist diese Änderung im Zeitpunkt der Gültigkeit der Vertragsänderung bzw. der Rechtskraft der Entscheidung zu berücksichtigen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40236639","since":"2021-07-28"} -->
+<!-- {"label":"§ 7","id":"NOR40275241","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Berichterstattung**
-§ 7. (1) Jeder Auftraggeber, der in den jeweils vorangehenden drei Jahren Straßenfahrzeuge gemäß § 3 beschafft bzw. eingesetzt hat oder bei dem in den jeweils vorangehenden drei Jahren eine Änderung gemäß § 6 Abs. 2 oder 3 wirksam wurde, hat bis zum 10. Februar 2029 und danach alle drei Jahre der Bundesministerin für Justiz bzw. bei Auftraggebern, die in den Vollziehungsbereich eines Landes fallen, dem jeweiligen Landeshauptmann bzw. der jeweiligen Landeshauptfrau darüber einen Bericht gemäß Anhang III zu übermitteln.
-(2) Jeder Auftraggeber, der im jeweils vorangehenden Bezugszeitraum Straßenfahrzeuge gemäß § 3 beschafft bzw. eingesetzt hat oder bei dem im jeweils vorangehenden Bezugszeitraum eine Änderung gemäß § 6 Abs. 2 oder 3 wirksam wurde, hat bis zum 10. Februar nach Ende des jeweiligen Bezugszeitraumes der Bundesministerin für Justiz bzw. bei Auftraggebern, die in den Vollziehungsbereich eines Landes fallen, dem jeweiligen Landeshauptmann bzw. der jeweiligen Landeshauptfrau darüber einen gesonderten Gesamtbericht gemäß Anhang III zu übermitteln.
-(3) Alle Auftraggeber einer Erfassungsgemeinschaft haben bis zum 10. Februar nach Ende des jeweiligen Bezugszeitraumes gemeinsam einen gesonderten Gesamtbericht gemäß Anhang III zu übermitteln. In diesem Bericht sind die Daten gemäß Anhang III getrennt nach einzelnen Auftraggebern der Erfassungsgemeinschaft anzuführen. Der Gesamtbericht ist der Bundesministerin für Justiz bzw. wenn die Auftraggeber einer Erfassungsgemeinschaft in den Vollziehungsbereich eines Landes fallen, dem jeweiligen Landeshauptmann bzw. der jeweiligen Landeshauptfrau zu übermitteln. Sind die Auftraggeber einer Erfassungsgemeinschaft mehreren Vollziehungsbereichen zuzurechnen, ist der Gesamtbericht der Bundesministerin für Justiz zu übermitteln und dem jeweiligen Landeshauptmann bzw. der jeweiligen Landeshauptfrau zur Kenntnis zu bringen.
-(4) Die Bundesministerin für Justiz und jeder Landeshauptmann bzw. jede Landeshauptfrau haben jeweils eine gemeinsame Darstellung der jeweiligen Berichte gemäß Abs. 1 bis 3 zu erstellen. Jeder Landeshauptmann bzw. jede Landeshauptfrau hat bis zum 1. April des jeweiligen Berichtsjahres der Bundesministerin für Justiz die Darstellungen aus dem jeweiligen Vollziehungsbereich als Bericht gemäß Anhang III zu übermitteln.
-(5) Sofern dies einer homogeneren und effizienteren Abwicklung der Berichterstattung dient, kann die Bundesministerin für Justiz abweichend zu Abs. 1 bis 3 mit Verordnung die zentrale elektronische Einmeldung der Daten gemäß Anhang III im Wege eines zentralen elektronischen Meldesystems vorschreiben. (Anm. 1) In diesem Fall entfällt die Verpflichtung gemäß Abs. 4.
-(6) Die Bundesministerin für Justiz hat den Umsetzungsbericht gemäß Art. 10 Abs. 2 der Richtlinie 2009/33/EG über die Förderung sauberer Straßenfahrzeuge zur Unterstützung einer emissionsarmen Mobilität, ABl. Nr. L 120 vom 15.5.2009 S. 5, zu erstellen.
+§ 7. (1) Jeder Auftraggeber, der im jeweils vorangehenden Bezugszeitraum Straßenfahrzeuge gemäß § 3 beschafft bzw. eingesetzt hat oder bei dem im jeweils vorangehenden Bezugszeitraum eine Änderung gemäß § 6 Abs. 2 oder 3 wirksam wurde, hat bis zum 10. Februar nach Ende des jeweiligen Bezugszeitraumes der Bundesministerin für Justiz bzw. bei Auftraggebern, die in den Vollziehungsbereich eines Landes fallen, dem jeweiligen Landeshauptmann bzw. der jeweiligen Landeshauptfrau darüber einen gesonderten Gesamtbericht gemäß Anhang III zu übermitteln.
+(2) Alle Auftraggeber einer Erfassungsgemeinschaft haben bis zum 10. Februar nach Ende des jeweiligen Bezugszeitraumes gemeinsam einen gesonderten Gesamtbericht gemäß Anhang III zu übermitteln. In diesem Bericht sind die Daten gemäß Anhang III getrennt nach einzelnen Auftraggebern der Erfassungsgemeinschaft anzuführen. Der Gesamtbericht ist der Bundesministerin für Justiz bzw. wenn die Auftraggeber einer Erfassungsgemeinschaft in den Vollziehungsbereich eines Landes fallen, dem jeweiligen Landeshauptmann bzw. der jeweiligen Landeshauptfrau zu übermitteln. Sind die Auftraggeber einer Erfassungsgemeinschaft mehreren Vollziehungsbereichen zuzurechnen, ist der Gesamtbericht der Bundesministerin für Justiz zu übermitteln und dem jeweiligen Landeshauptmann bzw. der jeweiligen Landeshauptfrau zur Kenntnis zu bringen.
+(3) Die Bundesministerin für Justiz und jeder Landeshauptmann bzw. jede Landeshauptfrau haben jeweils eine gemeinsame Darstellung der jeweiligen Berichte gemäß Abs. 1 und 2 zu erstellen. Jeder Landeshauptmann bzw. jede Landeshauptfrau hat bis zum 1. April des jeweiligen Berichtsjahres der Bundesministerin für Justiz die Darstellungen aus dem jeweiligen Vollziehungsbereich als Bericht gemäß Anhang III zu übermitteln.
+(4) Sofern dies einer homogeneren und effizienteren Abwicklung der Berichterstattung dient, kann die Bundesministerin für Justiz abweichend zu Abs. 1 und 2 mit Verordnung die zentrale elektronische Einmeldung der Daten gemäß Anhang III im Wege eines zentralen elektronischen Meldesystems vorschreiben. (Anm. 1) In diesem Fall entfällt die Verpflichtung gemäß Abs. 3.
+(5) Die Bundesministerin für Justiz hat den Umsetzungsbericht gemäß Art. 10 Abs. 2 der Richtlinie 2009/33/EG über die Förderung sauberer Straßenfahrzeuge zur Unterstützung einer emissionsarmen Mobilität, ABl. Nr. L 120 vom 15.5.2009 S. 5, zu erstellen.
 (________________
 Anm. 1: vgl. BGBl. II Nr. 88/2025)
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40236640","since":"2021-07-28"} -->
+<!-- {"label":"§ 8","id":"NOR40275242","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Strafbestimmung**
 § 8. Wer als Auftraggeber
 - 1. ein Straßenfahrzeug der Klasse M3, N2 oder N3, das kein Straßenfahrzeug gemäß § 2 Z 4 lit. b sublit. bb ist, einem Mindestanteil für saubere schwere Straßenfahrzeuge gemäß § 5 zurechnet, dieses Fahrzeug jedoch mit anderen Kraftstoffen als jenen gemäß § 2 Z 4 lit. b sublit. aa betreibt, oder
-- 2. die Berichterstattungspflicht gemäß § 7 Abs. 1 bis 3 verletzt,
+- 2. die Berichterstattungspflicht gemäß § 7 Abs. 1 oder 2 verletzt,
 begeht eine Verwaltungsübertretung und ist im Falle der Z 1 mit einer Geldstrafe bis zu 30 000 Euro und im Falle der Z 2 mit einer Geldstrafe bis zu 10 000 Euro zu bestrafen.
 
 ## § 9
@@ -124,7 +123,7 @@ Hat der Auftraggeber den betreffenden Mindestanteil deshalb nicht erreicht, weil
 § 11. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich des § 9 Abs. 6 die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen und im Übrigen die Bundesministerin für Justiz betraut.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40236644","since":"2021-07-28"} -->
+<!-- {"label":"§ 12","id":"NOR40275243","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Inkrafttretensvorschriften und Umsetzungshinweis**
 § 12. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung folgenden Tag in Kraft.
@@ -133,7 +132,8 @@ Hat der Auftraggeber den betreffenden Mindestanteil deshalb nicht erreicht, weil
 - 2. – bei Vergabeverfahren ohne vorherige Bekanntmachung – der Auftraggeber das Vergabeverfahren nach Ablauf des 2. August 2021 eingeleitet hat.
 (3) Dieses Bundesgesetz gilt für alle Dienstleistungsaufträge gemäß § 3 Z 4 bzw. Nachrüstungen gemäß § 3 Z 5, deren Zuschlagserteilung nach Ablauf des 2. August 2021 erfolgte bzw. deren Nachrüstung nach diesem Zeitpunkt abgeschlossen wurde.
 (4) Dieses Bundesgesetz gilt nicht für Aufträge, die aufgrund einer Rahmenvereinbarung oder eines dynamischen Beschaffungssystems vergeben werden, bei welchen das jeweilige Vergabeverfahren vor Ablauf des 2. August 2021 gemäß Abs. 2 oder 3 bekannt gemacht oder eingeleitet wurde.
-(5) Mit diesem Bundesgesetz wird die Richtlinie 2009/33/EG über die Förderung sauberer Straßenfahrzeuge zur Unterstützung einer emissionsarmen Mobilität, ABl. Nr. L 120 vom 15.5.2009 S. 5, zuletzt geändert durch die Richtlinie 2019/1161 zur Änderung der Richtlinie 2009/33/EG über die Förderung sauberer und energieeffizienter Straßenfahrzeuge, ABl. Nr. L 188 vom 12.7.2019 S. 116, umgesetzt.
+(5) Mit diesem Bundesgesetz wird die Richtlinie 2009/33/EG über die Förderung sauberer Straßenfahrzeuge zur Unterstützung einer emissionsarmen Mobilität, ABl. Nr. L 120 vom 15.5.2009 S. 5, zuletzt geändert durch den Beschluss (EU) 2024/1254 zur Änderung der Richtlinien 2009/12/EG, 2009/33/EG und (EU) 2022/1999 und der Richtlinie 96/67/EG im Hinblick auf bestimmte Berichtspflichten in den Bereichen Straßenverkehr und Luftfahrt, ABl. Nr. L 2024/1254 vom 30.04.2024, zuletzt berichtigt durch ABl. Nr. L 220 vom 07.09.2023 S. 23, umgesetzt.
+(6) Die §§ 2 Z 4 lit. b sublit. aa und sublit. bb, 4 Z 2, 6 Abs. 1, 7, 8 Z 2 und 12 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2026 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40236645","since":"2021-07-28"} -->
