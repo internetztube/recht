@@ -490,7 +490,7 @@ das Erhebungsformular UHStat 2 bei der Bundesanstalt „Statistik Österreich“
 (3) Die Umstellung von Sozialversicherungsnummern bzw. Ersatzkennzeichen auf bPK gemäß § 25 Abs. 3 BilDokG 2020 für Zwecke der Bundesstatistik zum Bildungswesen und des Bildungsstandregisters hat bis zum Beginn des Studienjahres 2025/26 zu erfolgen. Sind die technischen Voraussetzungen bereits zu früheren Zeitpunkten gegeben, ist für die Übermittlung an die Bundesanstalt „Statistik Österreich“ das vbPK-AS zu verwenden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40255050","since":"2023-08-01","amended_by":"BGBl. II Nr. 233/2023"} -->
+<!-- {"label":"Anl. 1","id":"NOR40277079","since":"2026-03-01","amended_by":"BGBl. II Nr. 84/2026"} -->
 
 **Anlage 1 zu § 6 Anhang zum Diplom (Diploma Supplement)**
 - 1. Rahmenformular für die deutschsprachige Version (Anhang zum Diplom):
@@ -507,7 +507,7 @@ Dieser Anhang zum Diplom wurde nach dem von der Europäischen Kommission, dem Eu
 | 2.4 | Name und Status der Einrichtung (falls nicht mit 2.3 identisch), die das Studium durchgeführt hat (in der Originalsprache) |
 | 2.5 | Im Unterricht/bei den Prüfungen verwendete Sprache(n) |
 | 3 | Angaben zu Niveau und Dauer der Qualifikation |
-| 3.1 | Niveau der Qualifikation |
+| 3.1 | Niveau (Stufe) der Qualifikation |
 | 3.2 | Gesetzliche Dauer des Studiums (Regelstudiendauer) in ECTS-Anrechnungspunkten und/oder Jahren (Semestern) |
 | 3.3 | Zugangsvoraussetzung(en) (allgemeine Universitätsreife) |
 | 4 | Angaben zum Inhalt des abgeschlossenen Studiums und zu den erzielten Ergebnissen |
@@ -515,7 +515,7 @@ Dieser Anhang zum Diplom wurde nach dem von der Europäischen Kommission, dem Eu
 | 4.2 | Lernergebnisse des Studiums |
 | 4.3 | Details zum Studium, individuell erworbene ECTS-Anrechnungspunkte und Noten |
 | 4.4 | Notensystem und, wenn verfügbar, ECTS-Einstufungstabelle | Einzelnoten: – „sehr gut“ (1) – „gut“ (2) – „befriedigend“ (3) – „genügend“ (4) – „nicht genügend“ (5) Positive Leistung, wo keine genaue Differenzierung erfolgt: – „mit Erfolg teilgenommen“ Negative Leistung, wo keine genaue Differenzierung erfolgt: – „ohne Erfolg teilgenommen“ |
-| 4.5 | Gesamtbeurteilung der Qualifikation (in der Originalsprache) | „Mit Auszeichnung/gutem Erfolg bestanden“ bzw. „Bestanden“ auf der Basis der Gesamtnote bzw. „nicht zutreffend“ |
+| 4.5 | Gesamtnote | Ziffernmäßig errechnete Gesamtnote (nach ECTS-Anrechnungspunkten gewichtet und auf zwei Kommastellen gerundet, wobei aufzurunden ist, wenn die Tausendstelstelle mindestens den Wert 5 hat) bzw. „nicht zutreffend“ |
 | 5 | Angaben zur Berechtigung der Qualifikation |
 | 5.1 | Zugang zu weiterführenden Studien |
 | 5.2 | Zugang zu reglementierten Berufen (sofern zutreffend) | Zugang zu reglementierten Berufen nach Maßgabe der berufsrechtlichen Vorschriften; Diplom im Sinne des Art. 11 lit. c/d/e der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen |
@@ -525,7 +525,7 @@ Dieser Anhang zum Diplom wurde nach dem von der Europäischen Kommission, dem Eu
 | 7 | Zertifizierung des Anhanges |
 | 7.1 | Dieses Dokument wurde gemäß § 19 des EGovernment-Gesetzes, BGBl. I Nr. 10/2004, in der geltenden Fassung, amtssigniert und hat die Beweiskraft einer öffentlichen Urkunde. |
 | 8 | Angaben zum nationalen Hochschulsystem |
-| Aktuelle Informationen zum österreichischen Hochschulsystem sind auf folgenden Internetseiten abrufbar: – Bildungssystem.at [https://www.bildungssystem.at/hochschule] – Eurydice (Europäisches Bildungsinformationsnetz) [https://eacea.ec.europa.eu/national-policies/eurydice/content/higher-education-1_en] |
+| Aktuelle Informationen zum österreichischen Hochschulsystem sind auf der Internetseite von Eurydice (Europäisches Bildungsinformationsnetz) sowie auf folgender nationaler Internetseite abrufbar: Bildungssystem.at [https://www.bildungssystem.at/hochschule] |
 | Amtssignatur |
 - 2. Rahmenformular für die englischsprachige Version (Diploma Supplement):
 This Diploma Supplement follows the model developed by the European Commission, the Council of Europe and UNESCO. The purpose of the supplement is to provide sufficient independent data to improve the international „transparency“ and fair academic and professional recognition of qualifications (diplomas, degrees, certificates etc.). It is designed to provide a description of the nature, level, context, content and status of the studies that were pursued and successfully completed by the individual named on the original qualification to which this supplement is appended. It is free from any value judgements, equivalence statements or suggestions about recognition. Information in all eight sections should be provided. Where information is not provided in one of the sections, an explanation should give the reason why.
@@ -549,7 +549,7 @@ This Diploma Supplement follows the model developed by the European Commission, 
 | 4.2 | Programme learning outcomes |
 | 4.3 | Programme details, individual ECTS credits gained and grades/marks obtained |
 | 4.4 | Grading system and, if available, grade distribution table | Single grades: – „excellent“ (1) – „good“ (2) – „satisfactory“ (3) – „sufficient“ (4) – „insufficient“ (5) Positive achievement when a strict differentiation does not take place: – „successfully completed“ Negative achievement when a strict differentiation does not take place: – „unsuccessfully completed“ |
-| 4.5 | Overall classification of the qualification (in original language) | „Mit Auszeichnung/gutem Erfolg bestanden“ or, respectively, „Bestanden“, based on the overall grade, or, respectively, „not applicable“ |
+| 4.5 | Overall classification of the qualification (in original language) | Numerical overall grade (Gesamtnote) (weighted according to ECTS credits and rounded to two decimal places, whereby rounding up is required if the third decimal digit is at least 5), or, respectively, „not applicable“ |
 | 5 | Information on the function of the qualification |
 | 5.1 | Access to further study |
 | 5.2 | Access to a regulated profession (if applicable) | Access to regulated professions according to professional regulations; diploma in the sense of Art. 11 lit. (c)/(d)/(e) of directive 2005/36/EG |
@@ -559,7 +559,7 @@ This Diploma Supplement follows the model developed by the European Commission, 
 | 7 | Certification of the supplement |
 | 7.1 | This document has been officially signed according to art. 19 of the EGovernment Act, BGBl. I No. 10/2004, as amended, and has the legal proof of a public document. |
 | 8 | Information on the national higher education system |
-| Up-to-date information on the Austrian higher education system is available on the following websites: – Bildungssystem.at [https://www.bildungssystem.at/en/tertiary-education] – Eurydice (European education information network) [https://eacea.ec.europa.eu/national-policies/eurydice/content/higher-education-1_en] |
+| Up-to-date information on the Austrian higher education system is available on the Eurydice website (European education information network) and on the following national website: Bildungssystem.at [https://www.bildungssystem.at/en/tertiary-education] |
 | Amtssignatur |
 
 ## Anl. 2
