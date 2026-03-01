@@ -33,40 +33,41 @@ language_status: "official"
 - 4. die Finanzbehörden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40235214","since":"2021-07-01","amended_by":"BGBl. II Nr. 272/2021"} -->
+<!-- {"label":"§ 3","id":"NOR40276462","since":"2026-03-01","amended_by":"BGBl. II Nr. 37/2026"} -->
 
-§ 3. Bei folgenden Vorgängen sind die Genehmigungsdaten oder Typendaten der Kraftfahrzeuge der in § 1 Abs. 1 Z 1 bis 7 genannten Fahrzeugklassen durch die nach § 2 Z 1 Zuständigen in der Genehmigungsdatenbank mit einer Zulassungssperre zu versehen:
+§ 3. Bei folgenden Vorgängen sind die Genehmigungsdaten oder Typendaten der Kraftfahrzeuge der in § 1 Z 1 bis 6 genannten Fahrzeugklassen durch die nach § 2 Z 1 Zuständigen in der Genehmigungsdatenbank mit einer Zulassungssperre zu versehen:
 - 1. bei der Übertragung der Genehmigungsdaten oder der Typendaten im Falle des Eigenimportes oder Händler-Eigenimportes von Kraftfahrzeugen,
 - 2. bei der Übertragung der Genehmigungsdaten oder der Typendaten im Falle des Reimportes von Kraftfahrzeugen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40235220","since":"2021-07-01","amended_by":"BGBl. II Nr. 272/2021"} -->
+<!-- {"label":"§ 4","id":"NOR40276463","since":"2026-03-01","amended_by":"BGBl. II Nr. 37/2026"} -->
 
-§ 4. Bei folgenden Vorgängen sind die Genehmigungsdaten oder Typendaten der Kraftfahrzeuge der in § 1 Abs. 1 Z 1 bis 7 genannten Fahrzeugklassen durch die nach § 2 Z 2 Zuständigen in der Genehmigungsdatenbank mit einer Zulassungssperre zu versehen:
+§ 4. Bei folgenden Vorgängen sind die Genehmigungsdaten oder Typendaten der Kraftfahrzeuge der in § 1 Z 1 bis 6 genannten Fahrzeugklassen durch die nach § 2 Z 2 Zuständigen in der Genehmigungsdatenbank mit einer Zulassungssperre zu versehen:
 - 1. bei Ausfuhrlieferungen gemäß § 3 Abs. 2 Z 1 NoVAG 1991,
 - 2. nach erfolgter Zulassung von Kraftfahrzeugen, wenn die Befreiung gemäß § 3 Abs. 2 Z 2 lit. a NoVAG 1991 für Kraftfahrzeuge, die von Menschen mit Behinderung zur persönlichen Fortbewegung verwendet werden, in Anspruch genommen wurde,
 - 3. nach Ablauf der zweiwöchigen Frist gemäß § 3 Abs. 2 Z 2 lit. a NoVAG 1991, wenn die Bescheinigung, dass der Mensch mit Behinderung für das Kraftfahrzeug die Steuerbefreiung gemäß § 4 Abs. 3 Z 9 VersStG 1953, BGBl. Nr. 133/1953, in der jeweils geltenden Fassung, in Anspruch nimmt, nicht vorgelegt wurde,
-- 4. nach erfolgter Zulassung von Kraftfahrzeugen, wenn die Befreiung gemäß § 3 Abs. 2 Z 3 NoVAG 1991 für Kraftfahrzeuge, die für die Verwendung im Bereich des öffentlichen Sicherheitsdienstes oder der Justizwache sowie durch das Bundesheer bestimmt sind, in Anspruch genommen wurde,
+- 4. nach erfolgter Zulassung von Kraftfahrzeugen, wenn die Befreiung gemäß § 3 Abs. 2 Z 3 NoVAG 1991 für Kraftfahrzeuge, die für die Verwendung im Bereich des öffentlichen Sicherheitsdienstes, des Amtes für Betrugsbekämpfung oder der Justizwache sowie durch das Bundesheer bestimmt sind, in Anspruch genommen wurde,
 - 5. nach erfolgter Zulassung von Kraftfahrzeugen auf privilegierte Personen und Einrichtungen, welche nach § 6 Abs. 1 Z 6 lit. d UStG 1994 oder nach anderen vergleichbaren gesetzlichen Vorschriften zur Entlastung von der Umsatzsteuer berechtigt sind.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40235215","since":"2021-07-01","amended_by":"BGBl. II Nr. 272/2021"} -->
+<!-- {"label":"§ 5","id":"NOR40276464","since":"2026-03-01","amended_by":"BGBl. II Nr. 37/2026"} -->
 
-§ 5. Bei folgenden Vorgängen sind die Genehmigungsdaten oder Typendaten der Kraftfahrzeuge der in § 1 Abs. 1 Z 1 bis 7 genannten Fahrzeugklassen durch die nach § 2 Z 3 Zuständigen in der Genehmigungsdatenbank mit einer Zulassungssperre zu versehen:
+§ 5. Bei folgenden Vorgängen sind die Genehmigungsdaten oder Typendaten der Kraftfahrzeuge der in § 1 Z 1 bis 6 genannten Fahrzeugklassen durch die nach § 2 Z 3 Zuständigen in der Genehmigungsdatenbank mit einer Zulassungssperre zu versehen:
 - 1. bei der Übertragung der Genehmigungsdaten oder Typendaten im Falle des Eigenimportes oder Händler-Eigenimportes von Kraftfahrzeugen,
 - 2. bei der Übertragung der Genehmigungsdaten oder Typendaten im Falle des Reimportes von Kraftfahrzeugen,
-- 3. bei Änderungen der Type des Kraftfahrzeuges auf eine in § 1 Abs. 1 Z 1 bis 7 genannte Fahrzeugklasse, wenn für das Kraftfahrzeug nicht bereits die Normverbrauchsabgabe entrichtet wurde.
+- 3. bei Änderungen der Type des Kraftfahrzeuges auf eine in § 1 Z 1 bis 6 genannte Fahrzeugklasse, wenn für das Kraftfahrzeug nicht bereits die Normverbrauchsabgabe entrichtet wurde,
+- 4. bei einer Erhöhung der Sitzplatzanzahl bei einem Kraftfahrzeug der Klasse N1 auf mehr als drei Sitzplätze.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40235216","since":"2021-07-01","amended_by":"BGBl. II Nr. 272/2021"} -->
+<!-- {"label":"§ 6","id":"NOR40276465","since":"2026-03-01","amended_by":"BGBl. II Nr. 37/2026"} -->
 
-§ 6. (1) Bei folgenden Vorgängen sind die Genehmigungsdaten oder Typendaten der Kraftfahrzeuge der in § 1 Abs. 1 Z 1 bis 7 genannten Fahrzeugklassen durch die nach § 2 Z 4 Zuständigen in der Genehmigungsdatenbank mit einer Zulassungssperre zu versehen:
+§ 6. (1) Bei folgenden Vorgängen sind die Genehmigungsdaten oder Typendaten der Kraftfahrzeuge der in § 1 Z 1 bis 6 genannten Fahrzeugklassen durch die nach § 2 Z 4 Zuständigen in der Genehmigungsdatenbank mit einer Zulassungssperre zu versehen:
 - 1. bei Ausfuhrlieferungen gemäß § 3 Abs. 2 Z 1 NoVAG 1991, wenn die Zulassungssperre nicht bereits gemäß § 4 Z 1 erfolgt ist,
 - 2. nach erfolgter Zulassung von Kraftfahrzeugen, wenn die Befreiung gemäß § 3 Abs. 2 Z 2 lit. b NoVAG 1991 für Kraftfahrzeuge, die von Menschen mit Behinderung zur persönlichen Fortbewegung verwendet werden, in Anspruch genommen wurde,
-- 3. nach erfolgter Zulassung von Kraftfahrzeugen, die als Einsatzfahrzeuge zur Verwendung durch eine Gebietskörperschaft im Bereich des öffentlichen Sicherheitsdienstes oder der Justizwache sowie durch das Bundesheer zur Erfüllung seiner Aufgaben bestimmt sind, wenn die Zulassungssperre nicht bereits gemäß § 4 Z 4 erfolgt ist,
+- 3. nach erfolgter Zulassung von Kraftfahrzeugen, die als Einsatzfahrzeuge zur Verwendung durch eine Gebietskörperschaft im Bereich des öffentlichen Sicherheitsdienstes, des Amtes für Betrugsbekämpfung oder der Justizwache sowie durch das Bundesheer zur Erfüllung seiner Aufgaben bestimmt sind, wenn die Zulassungssperre nicht bereits gemäß § 4 Z 4 erfolgt ist,
 - 4. nach erfolgter Zulassung von Kraftfahrzeugen auf privilegierte Personen und Einrichtungen, welche nach dem Bundesgesetz BGBl. Nr. 257/1976 oder nach anderen vergleichbaren gesetzlichen Vorschriften zur Entlastung von der Umsatzsteuer berechtigt sind, oder auf Personen und Einrichtungen, für welche eine Steuerbefreiung von der Einfuhrumsatzsteuer besteht, wenn die Zulassungssperre nicht bereits gemäß § 4 Z 5 erfolgt ist,
 - 5. bei Vergütungen der Normverbrauchsabgabe gemäß § 12 Abs. 1 und § 12a NoVAG 1991.
-(2) Diese von den nach § 2 Z 4 Zuständigen zu setzende Zulassungssperre betrifft die in § 1 Abs. 1 Z 1 bis 7 genannten Kraftfahrzeuge unabhängig davon, ob sie in der Zulassungsevidenz oder Genehmigungsdatenbank erfasst sind.
+(2) Diese von den nach § 2 Z 4 Zuständigen zu setzende Zulassungssperre betrifft die in § 1 Z 1 bis 6 genannten Kraftfahrzeuge unabhängig davon, ob sie in der Zulassungsevidenz oder Genehmigungsdatenbank erfasst sind.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40235217","since":"2021-07-01","amended_by":"BGBl. II Nr. 272/2021"} -->
