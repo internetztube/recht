@@ -75,7 +75,7 @@ wenn er zu einer mehr als dreijährigen Freiheitsstrafe verurteilt oder seine st
 (2) Verurteilungen wegen einer im 10. Abschnitt des Besonderen Teils des StGB bezeichneten strafbaren Handlung zu einer Freiheitsstrafe von mehr als fünf Jahren werden nicht getilgt. Das erkennende Gericht hat auf Antrag des Verurteilten zu prüfen, ob unter Berücksichtigung der gesamten Umstände, insbesondere der Persönlichkeit des Täters und seiner Entwicklung die Tilgbarkeit auszusprechen ist. Ein solcher Antrag ist frühestens fünfzehn Jahre nach dem Beginn der Tilgungsfrist (§ 2) zulässig. Wird der Antrag abgewiesen, so ist eine erneute Antragstellung erst nach Ablauf von fünf Jahren ab Rechtskraft der Entscheidung zulässig.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40272232","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
+<!-- {"label":"§ 6","id":"NOR40272233","since":"2026-03-01","amended_by":"BGBl. I Nr. 65/2025"} -->
 
 **Beschränkung der Auskunft**
 § 6. (1) Schon vor der Tilgung darf über Verurteilungen aus dem Strafregister bei Vorliegen der in den Abs. 2 und 3 genannten Voraussetzungen lediglich Auskunft erteilt werden
@@ -84,7 +84,7 @@ wenn er zu einer mehr als dreijährigen Freiheitsstrafe verurteilt oder seine st
 - 1b. den Gerichten zum Zweck eines gerichtlichen Verfahrens, das dem Wohl von schutzberechtigten Personen dient, hinsichtlich der Parteien, ihrer gesetzlichen Vertreter und der Personen, die zum gesetzlichen Vertreter bestellt werden sollen, sowie jeweils deren engen familiären Umfelds,
 - 2. in einem Gnadenverfahren des Verurteilten, das ein gerichtliches Strafverfahren oder eine Verurteilung durch die Strafgerichte betrifft, den damit befaßten Behörden,
 - 2a. den zur Einleitung und Durchführung des Strafvollzuges zuständigen Anstalten zum Zweck der Vorbereitung der Klassifizierung (§§ 134, 161 des Strafvollzugsgesetzes),
-- 3. den Behörden nach § 18 Abs. 2 des Waffengesetzes 1996 zum Zwecke der Vollziehung dieser Bestimmung sowie den Sicherheitsbehörden zum Zwecke der Überprüfung der in den waffenrechtlichen und sprengmittelrechtlichen Vorschriften geforderten Verlässlichkeit oder der in den luftfahrtrechtlichen Vorschriften geforderten Zuverlässigkeit,
+- 3. den Behörden nach § 18 Abs. 2 des Waffengesetzes 1996 zum Zwecke der Vollziehung dieser Bestimmung sowie den Sicherheitsbehörden zum Zwecke der Überprüfung der in den waffenrechtlichen und sprengmittelrechtlichen Vorschriften geforderten Verlässlichkeit oder der in den luftfahrtrechtlichen Vorschriften und den Vorschriften über die Resilienz kritischer Einrichtungen geforderten Zuverlässigkeit,
 - 4. den Sicherheitsbehörden zum Zwecke der Mitwirkung an der Vollziehung der gewerberechtlichen Bestimmungen über Waffengewerbe, Erzeugung von pyrotechnischen Artikeln sowie von Zündmitteln und sonstigen Sprengmitteln, die nicht dem Schieß- und Sprengmittelgesetz unterliegen, und Handel mit diesen Erzeugnissen, Sprengungsunternehmen, Herstellung von Arzneimitteln und Großhandel mit Arzneimitteln, Pfandleiher, Berufsdetektive, Bewachungsgewerbe und Errichtung von Alarmanlagen,
 - 5. den Sicherheitsbehörden zur Durchführung einer Sicherheitsüberprüfung (§ 55 des Sicherheitspolizeigesetzes),
 - 6. den mit Aufgaben der nachrichtendienstlichen Abwehr betrauten militärischen Dienststellen zur Durchführung einer Verlässlichkeitsprüfung (§ 23 des Militärbefugnisgesetzes),
