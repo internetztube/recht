@@ -1,0 +1,30 @@
+---
+title: "Höhe der Beihilfen für Auslandsstudien"
+short: "Höhe der Beihilfen für Auslandsstudien"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 268/2025"
+source_id: "20013029"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Höhe der Beihilfen für Auslandsstudien
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40273043","since":"2026-03-01"} -->
+
+**Monatliche Beihilfe für ein Auslandsstudium**
+§ 1. (1) Die monatliche Beihilfe für ein Auslandsstudium wird für die im Folgenden aufgezählten Staaten in folgender Höhe festgelegt:
+| Belgien, Dänemark, Deutschland, Finnland, Frankreich, Irland, Island, Italien, Liechtenstein, Luxemburg, Niederlande, Norwegen, Schweden, Schweiz | 450 Euro |
+| Bulgarien, Estland, Griechenland, Kroatien, Lettland, Litauen, Malta, Polen, Portugal, Rumänien, Slowakei, Slowenien, Spanien, Tschechien, Ungarn, Zypern | 250 Euro |
+| andere Staaten | 450 Euro |
+(2) Für Studierende, die lediglich eine Studienbeihilfe gemäß § 26 Abs. 1 StudFG beziehen, erhöhen sich die Sätze gemäß Abs. 1 um einen Betrag in der Höhe von 180 Euro.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40273044","since":"2026-03-01"} -->
+
+**In- und Außerkrafttreten**
+§ 2. (1) Diese Verordnung tritt mit 1. März 2026 in Kraft.
+(2) Die Verordnung über die Höhe der Beihilfen für Auslandsstudien, BGBl. II Nr. 170/2001 tritt mit Ablauf des 28. Februar 2026 außer Kraft.
