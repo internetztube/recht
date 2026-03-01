@@ -26,7 +26,7 @@ language_status: "official"
 - 3. die Vorgangsweise im Zusammenhang mit der außerstaatlichen Kontrolle von Konzessionsvergabeverfahren sowie bestimmte zivilrechtliche Konsequenzen (3. Teil).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40206561","since":"2018-08-21"} -->
+<!-- {"label":"§ 2","id":"NOR40275969","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Geltungsbereich dieses Bundesgesetzes sind folgende Begriffsbestimmungen maßgebend:
@@ -42,15 +42,15 @@ language_status: "official"
 - 10. Elektronische Rechnung ist eine Rechnung, die in einem strukturierten elektronischen Format, das ihre automatische und elektronische Verarbeitung ermöglicht, ausgestellt, übermittelt und empfangen wird.
 - 11. Entscheidung ist jede Festlegung eines Auftraggebers im Konzessionsvergabeverfahren.
   - a) Gesondert anfechtbar sind folgende, nach außen in Erscheinung tretende Entscheidungen:
-    - aa) bei der Durchführung von Verfahren gemäß Art. 5 Abs. 2, 3a, 4, 4a, 4b, 5 und 6 der Verordnung (EG) Nr. 1370/2007 über öffentliche Personenverkehrsdienste auf Schiene und Straße und zur Aufhebung der Verordnungen (EWG) Nr. 1191/69 und EWG Nr. 1107/70, ABl. Nr. L 315 vom 03.12.2007 S. 1, in der Fassung der Verordnung (EU) 2016/2338 zur Änderung der Verordnung (EG) Nr. 1370/2007 hinsichtlich der Öffnung des Marktes für inländische Schienenpersonenverkehrsdienste, ABl. Nr. L 354 vom 23.12.2016 S. 22: die Wahl des Vergabeverfahrens;
-    - bb) bei allen übrigen Verfahren: die Ausschreibung; die Nicht-Zulassung zur Teilnahme; die Aufforderung zur Angebotsabgabe; sonstige Entscheidungen während der Verhandlungsphase bzw. der Angebotsfrist; das Ausscheiden eines Angebotes; die Widerrufsentscheidung; die Zuschlagsentscheidung.
+    - aa) bei der Durchführung von Verfahren gemäß Art. 5 Abs. 2, 3a, 4, 4a, 4b und 5 der Verordnung (EG) Nr. 1370/2007 über öffentliche Personenverkehrsdienste auf Schiene und Straße und zur Aufhebung der Verordnungen (EWG) Nr. 1191/69 und EWG Nr. 1107/70, ABl. Nr. L 315 vom 03.12.2007 S. 1, in der Fassung der Verordnung (EU) 2016/2338 zur Änderung der Verordnung (EG) Nr. 1370/2007 hinsichtlich der Öffnung des Marktes für inländische Schienenpersonenverkehrsdienste, ABl. Nr. L 354 vom 23.12.2016 S. 22: die Wahl des Vergabeverfahrens;
+    - bb) bei allen übrigen Verfahren: die Ausschreibung; die Nicht-Zulassung zur Teilnahme; die Aufforderung zur Angebotsabgabe; sonstige Entscheidungen während der Verhandlungsphase bzw. der Angebotsfrist; das Ausscheiden eines Angebotes; die Zuschlagsentscheidung.
   - b) Nicht gesondert anfechtbare Entscheidungen sind alle übrigen, den gesondert anfechtbaren Entscheidungen zeitlich vorhergehenden Entscheidungen. Diese können nur in dem gegen die ihnen nächst folgende gesondert anfechtbare Entscheidung gerichteten Nachprüfungsantrag angefochten werden.
 - 12. Innovation ist die Realisierung von neuen oder deutlich verbesserten Waren, Dienstleistungen oder Verfahren, insbesondere von Produktions-, Bau- oder Konstruktionsverfahren, neuen Vermarktungsmethoden oder neuen Organisationsverfahren betreffend Geschäftspraxis, Abläufe am Arbeitsplatz oder externe Beziehungen.
 - 13. Konzessionär ist ein Unternehmer, der eine Bau- oder Dienstleistungskonzession erhalten hat.
 - 14. Kriterien:
   - a) Auswahlkriterien sind die vom Auftraggeber in der Reihenfolge ihrer Bedeutung festgelegten, objektiven, nicht diskriminierenden, mit dem Gegenstand der Konzession in Verbindung stehenden und zu diesem verhältnismäßigen unternehmerbezogenen Kriterien, nach welchen die Qualität der Bewerber beurteilt wird und die Auswahl erfolgt.
   - b) Eignungskriterien sind die vom Auftraggeber festgelegten, nicht diskriminierenden, mit dem Gegenstand der Konzession in Verbindung stehenden und zu diesem verhältnismäßigen Mindestanforderungen betreffend die Befugnis, Zuverlässigkeit und Leistungsfähigkeit (Eignung) an den Bewerber oder Bieter, die gemäß den Bestimmungen dieses Bundesgesetzes nachzuweisen sind.
-  - c) Zuschlagskriterien bzw. Zuschlagskriterium sind die vom Auftraggeber in der Reihenfolge ihrer Bedeutung festgelegten, nicht diskriminierenden und mit dem Gegenstand der Konzession in Verbindung stehenden Kriterien, nach welchen das für den Auftraggeber technisch und wirtschaftlich günstigste Angebot ermittelt wird; die Zuschlagskriterien dürfen dem Auftraggeber keine uneingeschränkte Wahlfreiheit übertragen und müssen die Möglichkeit eines wirksamen Wettbewerbes gewährleisten und mit Spezifikationen einhergehen, die eine wirksame Überprüfung der von den Bietern übermittelten Informationen gestatten, damit bewertet werden kann, wie gut die Angebote die Zuschlagskriterien erfüllen. Zuschlagskriterien stehen mit dem Gegenstand der Konzession in Verbindung, wenn sie sich in irgendeiner Hinsicht und in irgendeinem Stadium des Lebenszyklus auf die gemäß der Konzession zu erbringenden Leistungen beziehen. Dies schließt Faktoren ein, die mit dem bestimmten Prozess der Herstellung oder der Bereitstellung der zu erbringenden Leistung oder des Handels damit oder einem bestimmten Prozess in Bezug auf ein anderes Stadium des Lebenszyklus zusammenhängen, auch wenn derartige Faktoren sich nicht auf die materiellen Eigenschaften des Gegenstandes der Konzession auswirken. Zuschlagskriterien können unter anderem ökologische, soziale oder innovationsbezogene Kriterien enthalten.
+  - c) Zuschlagskriterien bzw. Zuschlagskriterium sind die vom Auftraggeber in der Reihenfolge ihrer Bedeutung festgelegten, nicht diskriminierenden und mit dem Gegenstand der Konzession in Verbindung stehenden Kriterien, nach welchen jenes Angebot ermittelt wird, das für den Auftraggeber den besten wirtschaftlichen Gesamtvorteil bietet; die Zuschlagskriterien dürfen dem Auftraggeber keine uneingeschränkte Wahlfreiheit übertragen und müssen die Möglichkeit eines wirksamen Wettbewerbes gewährleisten und mit Spezifikationen einhergehen, die eine wirksame Überprüfung der von den Bietern übermittelten Informationen gestatten, damit bewertet werden kann, wie gut die Angebote die Zuschlagskriterien erfüllen. Zuschlagskriterien stehen mit dem Gegenstand der Konzession in Verbindung, wenn sie sich in irgendeiner Hinsicht und in irgendeinem Stadium des Lebenszyklus auf die gemäß der Konzession zu erbringenden Leistungen beziehen. Dies schließt Faktoren ein, die mit dem bestimmten Prozess der Herstellung oder der Bereitstellung der zu erbringenden Leistung oder des Handels damit oder einem bestimmten Prozess in Bezug auf ein anderes Stadium des Lebenszyklus zusammenhängen, auch wenn derartige Faktoren sich nicht auf die materiellen Eigenschaften des Gegenstandes der Konzession auswirken. Zuschlagskriterien können unter anderem ökologische, soziale oder innovationsbezogene Kriterien enthalten.
 - 15. Qualifizierte elektronische Signatur ist eine elektronische Signatur, die den Anforderungen von Art. 3 Z 12 der Verordnung (EU) Nr. 910/2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG, ABl. Nr. L 257 vom 28.08.2014 S. 73, entspricht.
 - 16. Qualifiziertes elektronisches Siegel ist ein elektronisches Siegel, das den Anforderungen von Art. 3 Z 27 der Verordnung (EU) Nr. 910/2014 entspricht.
 - 17. Schriftlich bedeutet jede aus Wörtern und Ziffern bestehende Darstellung, die gelesen, reproduziert und anschließend mitgeteilt werden kann, einschließlich elektronisch übermittelter, bereitgestellter bzw. zur Verfügung gestellter Informationen.
@@ -136,7 +136,7 @@ language_status: "official"
 (2) Konzessionen, die sowohl Dienstleistungen gemäß Anhang IV als auch andere Dienstleistungen umfassen, sind nur dann nach den Regelungen für die Vergabe von besonderen Dienstleistungskonzessionen zu vergeben, wenn der geschätzte Wert der Dienstleistungen gemäß Anhang IV höher ist als derjenige der anderen Dienstleistungen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40206567","since":"2018-08-21"} -->
+<!-- {"label":"§ 8","id":"NOR40275970","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **3. Abschnitt**
 **Ausnahmen vom Geltungsbereich**
@@ -174,7 +174,7 @@ language_status: "official"
   - a) deren Ergebnisse ausschließliches Eigentum des Auftraggebers für seinen Gebrauch bei der Ausübung seiner eigenen Tätigkeit sind und
   - b) die vollständig durch den Auftraggeber vergütet werden,
 - 16. Dienstleistungskonzessionen über Schiedsgerichts- und Schlichtungsdienstleistungen,
-- 17. Dienstleistungskonzessionen über Finanzdienstleistungen im Zusammenhang mit der Ausgabe, dem Verkauf, dem Ankauf oder der Übertragung von Wertpapieren oder anderen Finanzinstrumenten im Sinne des § 1 Z 4, 6 und 7 des Wertpapieraufsichtsgesetzes 2007 – WAG 2007, BGBl. I Nr. 60/2007, Dienstleistungen der Zentralbanken sowie mit der Europäischen Finanzstabilisierungsfazilität und dem Europäischen Stabilitätsmechanismus durchgeführte Transaktionen,
+- 17. Dienstleistungskonzessionen über Finanzdienstleistungen im Zusammenhang mit der Ausgabe, dem Verkauf, dem Ankauf oder der Übertragung von Wertpapieren oder anderen Finanzinstrumenten im Sinne des § 1 Z 5, 7 und 8 des Wertpapieraufsichtsgesetzes 2018 – WAG 2018, BGBl. I Nr. 107/2017, Dienstleistungen der Zentralbanken sowie mit der Europäischen Finanzstabilisierungsfazilität und dem Europäischen Stabilitätsmechanismus durchgeführte Transaktionen,
 - 18. Dienstleistungskonzessionen über Kredite und Darlehen, unabhängig davon, ob sie im Zusammenhang mit der Ausgabe, dem Verkauf, dem Kauf oder der Übertragung von Wertpapieren oder anderen Finanzinstrumenten stehen oder nicht,
 - 19. Dienstleistungskonzessionen im Bereich des Katastrophenschutzes, des Zivilschutzes und der Gefahrenabwehr, die von gemeinnützigen Organisationen oder Vereinigungen erbracht werden und die unter die folgenden CPV-Codes fallen: 75250000-3 (Dienstleistungen der Feuerwehr und von Rettungsdiensten), 75251000-0 (Dienstleistungen der Feuerwehr), 75251100-1 (Brandbekämpfung), 75251110-4 (Brandverhütung), 75251120-7 (Waldbrandbekämpfung), 75252000-7 (Rettungsdienste), 75222000-8 (Zivilverteidigung), 98113100-9 (Dienstleistungen im Bereich der nuklearen Sicherheit) und 85143000-3 (Einsatz von Krankenwagen) mit Ausnahme des Einsatzes von Krankenwagen zur Patientenbeförderung,
 - 20. Dienstleistungskonzessionen, die im Bereich der Luftverkehrsdienste auf der Grundlage der Erteilung einer Betriebsgenehmigung im Sinne der Verordnung (EG) Nr. 1008/2008 über gemeinsame Vorschriften für die Durchführung von Luftverkehrsdiensten in der Gemeinschaft, ABl. Nr. L 293 vom 31.10.2008 S. 3, vergeben werden,
@@ -188,7 +188,7 @@ language_status: "official"
   - c) Wasserbauvorhaben sowie Be- und Entwässerungsvorhaben, sofern diese mit einer Tätigkeit gemäß lit. a oder b in Verbindung stehen und die dabei erzeugte und zur Trinkwasserversorgung bestimmte Wassermenge mehr als 20% der mit den entsprechenden Vorhaben zur Verfügung gestellten Gesamtwassermenge ausmacht, oder
   - d) Abwasserbeseitigung oder -behandlung, sofern diese mit einer Tätigkeit gemäß lit. a oder b in Verbindung steht,
 - 26. Dienstleistungskonzessionen im Rahmen politischer Kampagnen, die unter die CPV-Codes 79341400-0, 92111230-3 und 92111240-6 fallen und von einer politischen Partei im Rahmen einer Wahlkampagne vergeben werden,
-- 27. Konzessionsvergabeverfahren, die hauptsächlich den Zweck haben, einem öffentlichen Auftraggeber die Bereitstellung oder den Betrieb öffentlicher Kommunikationsnetze gemäß § 3 Z 17 des Telekommunikationsgesetzes 2003 – TKG 2003, BGBl I Nr. 70/2003, oder die Bereitstellung eines oder mehrerer elektronischer Kommunikationsdienste gemäß § 3 Z 9 in Verbindung mit Z 11 TKG 2003 für die Öffentlichkeit zu ermöglichen,
+- 27. Konzessionsvergabeverfahren, die hauptsächlich den Zweck haben, einem öffentlichen Auftraggeber die Bereitstellung oder den Betrieb öffentlicher Kommunikationsnetze gemäß § 3 Z 17 des Telekommunikationsgesetzes 2003 – TKG 2003, BGBl I Nr. 70/2003, oder die Bereitstellung eines oder mehrerer elektronischer Kommunikationsdienste gemäß § 3 Z 9 in Verbindung mit Z 11 TKG 2003 für die Öffentlichkeit zu ermöglichen, (Anm. 1)
 - 28. Konzessionsvergabeverfahren, die von Sektorenauftraggebern durchgeführt werden und diese in die Lage versetzen sollen, in Österreich Strom zu erzeugen,
 - 29. Konzessionsvergabeverfahren, die von Sektorenauftraggebern durchgeführt werden und die die Ausführung folgender Dienste in Österreich ermöglichen sollen:
   - a) Geschäftskunden-Standardpaketdienste an Geschäftskunden, national und international, oder
@@ -204,6 +204,8 @@ language_status: "official"
 - 30. Konzessionsvergabeverfahren, die von Sektorenauftraggebern durchgeführt werden und die Bereitstellung von Flughafeninfrastruktur für den Frachtverkehr in Österreich ermöglichen sollen, und
 - 31. Konzessionsvergabeverfahren zur zulässigen Änderung von Konzessionen während ihrer Laufzeit gemäß § 108.
 (2) Der Auftraggeber hat die für die Ausnahme vom Geltungsbereich dieses Bundesgesetzes gemäß Abs. 1 maßgeblichen Gründe schriftlich festzuhalten und der Europäischen Kommission (Kommission) den Abschluss jeder Übereinkunft gemäß Abs. 1 Z 8 lit. a mitzuteilen. Sofern die in Anhang I genannten Vorschriften keine Bekanntgabepflichten für vergebene Konzessionsverträge enthalten, hat der Auftraggeber im Fall des Abs. 1 Z 14 vergebene Konzessionsverträge gemäß den §§ 34 und 35 bekanntzugeben.
+(____________
+Anm. 1: Art. 2 Z 11a des Vergaberechtsgesetzes 2026, BGBl. I Nr. 8/2026, lautet: „In § 8 Abs. 1 Z 27 wird der Ausdruck „§ 3 Z 17 des Telekommunikationsgesetzes 2003 – TKG 2003, BGBl. I Nr. 70/2003, oder die Bereitstellung eines oder mehrerer elektronischer Kommunikationsdienste gemäß § 3 Z 9 in Verbindung mit Z 11 TKG 2003“ durch den Ausdruck „§ 4 Z 9 des Telekommunikationsgesetzes 2021 – TKG 2021, BGBl. I Nr. 90/2021, oder die Bereitstellung eines oder mehrerer elektronischer Kommunikationsdienste gemäß § 4 Z 4 TKG 2021“ ersetzt.“. Diese Anweisung konnte nicht eingearbeitet werden.)
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40206568","since":"2018-08-21"} -->
@@ -257,18 +259,19 @@ sofern das gemeinsame Unternehmen errichtet wurde, um die betreffende Tätigkeit
 mitzuteilen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40206570","since":"2018-08-21"} -->
+<!-- {"label":"§ 11","id":"NOR40275971","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **4. Abschnitt**
 **Schwellenwert, Berechnung des geschätzten Wertes und Laufzeit einer Konzession**
 **Schwellenwert**
 § 11. (1) Konzessionsvergabeverfahren erfolgen im Oberschwellenbereich, wenn der geschätzte Wert der Konzession mindestens 5 548 000 Euro (Anm. 1) beträgt.
 (2) Konzessionsvergabeverfahren erfolgen im Unterschwellenbereich, wenn der geschätzte Wert der Konzession den in Abs. 1 genannten Betrag nicht erreicht.
-(3) Die Angleichung des Schwellenwertes gemäß Abs. 1 an den von der Kommission gemäß dem Verfahren des Art. 9 der Richtlinie 2014/23/EU neu festgesetzten Schwellenwert ist vom Bundesminister für Verfassung, Reformen, Deregulierung und Justiz im Bundesgesetzblatt kundzumachen.
+(3) Die Angleichung des Schwellenwertes gemäß Abs. 1 an den von der Kommission gemäß dem Verfahren des Art. 9 der Richtlinie 2014/23/EU neu festgesetzten Schwellenwert ist von der Bundesministerin für Justiz im Bundesgesetzblatt kundzumachen.
 (________________________
 Anm. 1: gemäß K, BGBl. II Nr. 358/2019, ab 1.1.2020: 5 350 000 Euro
 gemäß K, BGBl. II Nr. 560/2021, ab 1.1.2022: 5 382 000 Euro
-gemäß K, BGBl. II Nr. 374/2023, ab 1.1.2024: 5 538 000 Euro)
+gemäß K, BGBl. II Nr. 374/2023, ab 1.1.2024: 5 538 000 Euro
+gemäß K, BGBl. II Nr. 214/2026, ab 1.1.2026: 5 404 000 Euro)
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40206571","since":"2018-08-21"} -->
@@ -289,14 +292,14 @@ gemäß K, BGBl. II Nr. 374/2023, ab 1.1.2024: 5 538 000 Euro)
 (6) Die Wahl der angewandten Berechnungsmethode darf nicht den Zweck verfolgen, die Anwendung der Vorschriften dieses Bundesgesetzes zu umgehen. Sofern nicht sachliche Gründe vorliegen, darf eine Konzession nicht so unterteilt werden, dass sie nicht den Vorschriften dieses Bundesgesetzes für den Oberschwellenbereich unterliegt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40206572","since":"2018-08-21"} -->
+<!-- {"label":"§ 13","id":"NOR40275972","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Laufzeit einer Konzession**
 § 13. (1) Konzessionsverträge dürfen nur auf eine bestimmte Zeit abgeschlossen werden. Die Laufzeit einer Konzession ist vom Auftraggeber in Abhängigkeit der von der Konzession umfassten Bau- oder Dienstleistungen festzulegen.
-(2) Bei Konzessionen mit einer Laufzeit von mehr als fünf Jahren darf die Laufzeit der Konzession jenen Zeitraum nicht überschreiten, innerhalb dessen der Konzessionär nach vernünftigem Ermessen die Investitionsaufwendungen für den Betrieb des Bauwerkes oder die Erbringung der Dienstleistungen zuzüglich einer Rendite auf das investierte Kapital wieder erwirtschaften kann. Bei dieser Berechnung sind die zur Verwirklichung der konkreten Vertragsziele notwendigen Investitionen zu berücksichtigen.
+(2) Bei Konzessionen mit einer Laufzeit von mehr als fünf Jahren darf die Laufzeit der Konzession jenen Zeitraum nicht überschreiten, innerhalb dessen der Konzessionär nach vernünftigem Ermessen die Investitionsaufwendungen für den Betrieb des Bauwerkes oder die Erbringung der Dienstleistungen zuzüglich einer Rendite auf das investierte Kapital wieder erwirtschaften kann. Bei dieser Berechnung sind die zur Verwirklichung der konkreten Vertragsziele notwendigen Investitionen zu berücksichtigen. Die Laufzeit einer Dienstleistungskonzession von mehr als fünf Jahren ist auch dann zulässig, wenn und soweit dies im Hinblick auf die Verwirklichung der konkret verfolgten sozialen Vertragsziele erforderlich ist.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40206573","since":"2018-08-21"} -->
+<!-- {"label":"§ 14","id":"NOR40275973","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **5. Abschnitt**
 **Grundsätze des Konzessionsvergabeverfahrens und allgemeine Bestimmungen**
@@ -305,9 +308,9 @@ gemäß K, BGBl. II Nr. 374/2023, ab 1.1.2024: 5 538 000 Euro)
 (2) Die völkerrechtlich zulässige unterschiedliche Behandlung von Bewerbern und Bietern aus Gründen ihrer Staatsangehörigkeit oder des Warenursprunges bleibt von Abs. 1 unberührt.
 (3) Bei der Durchführung von Konzessionsvergabeverfahren ist eine gebietsmäßige Beschränkung des Teilnehmerkreises oder eine Beschränkung der Teilnahme auf einzelne Berufsstände, obwohl auch andere Unternehmer die Berechtigung zur Erbringung der Leistung besitzen, unzulässig.
 (4) Konzessionsvergabeverfahren sind nur dann durchzuführen, wenn die Absicht besteht, die Leistung auch tatsächlich zu vergeben. Der Auftraggeber ist jedoch nicht verpflichtet, ein Konzessionsvergabeverfahren durch Zuschlag zu beenden.
-(5) Im Konzessionsvergabeverfahren kann auf die Umweltgerechtheit der Leistung Bedacht genommen werden. Dies kann insbesondere durch die Berücksichtigung ökologischer Aspekte (wie etwa Energieeffizienz, Materialeffizienz, Abfall- und Emissionsvermeidung, Bodenschutz) bei der Beschreibung der Leistung, bei der Festlegung der technischen Spezifikationen, durch die Festlegung konkreter Zuschlagskriterien oder durch die Festlegung von Bedingungen im Leistungsvertrag erfolgen.
-(6) Im Konzessionsvergabeverfahren kann auf die Beschäftigung von Frauen, von Personen im Ausbildungsverhältnis, von Langzeitarbeitslosen, von Menschen mit Behinderung und älteren Arbeitnehmern sowie auf Maßnahmen zur Umsetzung sonstiger sozialpolitischer Belange Bedacht genommen werden. Dies kann insbesondere durch die Berücksichtigung derartiger Aspekte bei der Beschreibung der Leistung, bei der Festlegung der technischen Spezifikationen, durch die Festlegung konkreter Zuschlagskriterien oder durch die Festlegung von Bedingungen im Leistungsvertrag erfolgen.
-(7) Im Konzessionsvergabeverfahren kann auf innovative Aspekte Bedacht genommen werden. Dies kann insbesondere durch deren Berücksichtigung bei der Beschreibung der Leistung, bei der Festlegung der technischen Spezifikationen oder durch die Festlegung konkreter Zuschlagskriterien erfolgen.
+(5) Im Konzessionsvergabeverfahren ist auf die Umweltgerechtheit und Nachhaltigkeit der Leistung Bedacht zu nehmen. Dies kann insbesondere durch die Berücksichtigung ökologischer Aspekte (wie etwa Energieeffizienz, Materialeffizienz, Abfall- und Emissionsvermeidung, Bodenschutz, Reduktion der Flächeninanspruchnahme, Priorität der Lebenszykluskosten) oder des Tierschutzes bei der Beschreibung der Leistung, der Festlegung der technischen Spezifikationen, durch die Festlegung konkreter Eignungs- oder Zuschlagskriterien oder von Bedingungen im Leistungsvertrag erfolgen.
+(6) Im Konzessionsvergabeverfahren kann auf die Beschäftigung von Frauen, von Personen im Ausbildungsverhältnis, von Langzeitarbeitslosen, von Menschen mit Behinderung und älteren Arbeitnehmern sowie auf Maßnahmen zur Umsetzung sonstiger sozialpolitischer Belange Bedacht genommen werden. Dies kann insbesondere durch die Berücksichtigung derartiger Aspekte bei der Beschreibung der Leistung, bei der Festlegung der technischen Spezifikationen, durch die Festlegung konkreter Eignungs- oder Zuschlagskriterien oder durch die Festlegung von Bedingungen im Leistungsvertrag erfolgen.
+(7) Im Konzessionsvergabeverfahren kann auf innovative Aspekte Bedacht genommen werden. Dies kann insbesondere durch deren Berücksichtigung bei der Beschreibung der Leistung, bei der Festlegung der technischen Spezifikationen oder durch die Festlegung konkreter Eignungs- oder Zuschlagskriterien erfolgen.
 (8) Die Konzeption und Durchführung eines Konzessionsvergabeverfahrens soll nach Möglichkeit so erfolgen, dass kleine und mittlere Unternehmen am Konzessionsvergabeverfahren teilnehmen können.
 (9) Die Konzeption oder Durchführung eines Konzessionsvergabeverfahrens darf nicht den Zweck verfolgen, die Konzessionsvergabe vom Anwendungsbereich dieses Bundesgesetzes auszunehmen, die Anwendung der Vorschriften dieses Bundesgesetzes zu umgehen oder den Wettbewerb künstlich einzuschränken. Eine künstliche Einschränkung des Wettbewerbes liegt jedenfalls dann vor, wenn durch die Konzeption oder Durchführung des Verfahrens bestimmte Unternehmer auf unzulässige Weise bevorzugt oder benachteiligt werden.
 
@@ -414,13 +417,13 @@ Im Fall der Z 1 hat der Auftraggeber der Kommission auf Verlangen einen Bericht 
 (7) Der Auftraggeber hat allen zur Angebotsabgabe aufgeforderten Bewerbern eine Beschreibung des geplanten Ablaufes des Verfahrens sowie einen unverbindlichen Schlusstermin des Verfahrens mitzuteilen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40206584","since":"2018-08-21"} -->
+<!-- {"label":"§ 25","id":"NOR40275974","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **2. Abschnitt**
 **Besondere Dienstleistungskonzessionen und Dienstleistungskonzessionen über öffentliche Personenverkehrsdienste**
 **Verfahren**
-§ 25. (1) Für die Vergabe von besonderen Dienstleistungskonzessionen gemäß Anhang IV gelten ausschließlich die §§ 1 bis 4, 6 bis 11, 12 Abs. 1, 2, 5 und 6, 14 Abs. 1 bis 4 und 9, 15, 16, 21, 26, 27, 28 Abs. 1, 29 bis 39, 44 bis 52, 56, 57, 70 bis 75, der 2. Teil, der 3. Teil mit Ausnahme des § 110, der 4. Teil sowie die Abs. 3 bis 7.
-(2) Für die Vergabe von Dienstleistungskonzessionen über öffentliche Personenverkehrsdienste im Sinne der Verordnung (EG) Nr. 1370/2007 gelten ausschließlich die §§ 1 bis 4, 6, 7, 11, 12 Abs. 1, 2 und 6, 14 Abs. 1 bis 4 und 9, 15, 16, 21, 28 Abs. 1, 29, 31, 34 Abs. 1, 38, 39, 44 bis 52, 56, 70 bis 75, der 2. Teil, 102, 105, 107, 109, 112 bis 116, der 4. Teil sowie die Abs. 3 bis 7. Die Anwendbarkeit des Art. 5 Abs. 2, 3a, 4, 4a, 4b, 5 und 6 der Verordnung (EG) Nr. 1370/2007 bleibt unberührt; bei Durchführung eines Verfahrens gemäß den genannten Bestimmungen sind ausschließlich die §§ 1, 2 und 34 Abs. 1, der 2. Teil sowie die §§ 102 und 109 dieses Bundesgesetzes anwendbar.
+§ 25. (1) Für die Vergabe von besonderen Dienstleistungskonzessionen gemäß Anhang IV gelten ausschließlich die §§ 1 bis 4, 6 bis 11, 12 Abs. 1, 2, 5 und 6, 14 Abs. 1 bis 4 und 9, 15, 16, 20, 21, 26, 27, 28 Abs. 1, 29 bis 39, 44 bis 52, 56, 57, 70 bis 75, der 2. Teil, der 3. Teil mit Ausnahme des § 110, der 4. Teil sowie die Abs. 3 bis 7.
+(2) Für die Vergabe von Dienstleistungskonzessionen über öffentliche Personenverkehrsdienste im Sinne der Verordnung (EG) Nr. 1370/2007 gelten ausschließlich die §§ 1 bis 4, 6, 7, 11, 12 Abs. 1, 2 und 6, 14 Abs. 1 bis 4 und 9, 15, 16, 20, 21, 28 Abs. 1, 29, 31, 34, 35, 37 bis 39, 44 bis 52, 56, 70 bis 75, der 2. Teil, 102, 105, 107, 109, 112 bis 116, der 4. Teil sowie die Abs. 3 bis 7. Die Anwendbarkeit des Art. 5 Abs. 2, 3a, 4, 4a, 4b und 5 der Verordnung (EG) Nr. 1370/2007 bleibt unberührt; bei Durchführung eines Verfahrens gemäß den genannten Bestimmungen sind ausschließlich die §§ 1, 2, 34, 35 und 37, der 2. Teil sowie die §§ 102 und 109 dieses Bundesgesetzes anwendbar.
 (3) Der Auftraggeber kann das Verfahren zur Vergabe von besonderen Dienstleistungskonzessionen und von Dienstleistungskonzessionen über öffentliche Personenverkehrsdienste unter Einhaltung der in Abs. 1 und 2 genannten Bestimmungen frei gestalten.
 (4) Besondere Dienstleistungskonzessionen, sofern nicht eine der in § 22 Abs. 3 genannten Voraussetzungen erfüllt ist, und Dienstleistungskonzessionen über öffentliche Personenverkehrsdienste sind in einem Verfahren mit vorheriger Bekanntmachung zu vergeben.
 (5) Im Oberschwellenbereich hat der Auftraggeber besondere Dienstleistungskonzessionen, ausgenommen in den Fällen des § 22 Abs. 3 Z 2 und 3, und Dienstleistungskonzessionen über öffentliche Personenverkehrsdienste in einem Verfahren mit mehreren Unternehmern zu vergeben.
@@ -428,7 +431,7 @@ Im Fall der Z 1 hat der Auftraggeber der Kommission auf Verlangen einen Bericht 
 (7) Der Auftraggeber hat den Ablauf des Verfahrens in der Ausschreibung festzulegen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40206585","since":"2018-08-21"} -->
+<!-- {"label":"§ 26","id":"NOR40275975","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **3. Abschnitt**
 **Wege der Informationsübermittlung, Dokumentation**
@@ -439,7 +442,7 @@ Im Fall der Z 1 hat der Auftraggeber der Kommission auf Verlangen einen Bericht 
 (4) Der Auftraggeber hat bei der gesamten Kommunikation sicherzustellen, dass Dokumente so gekennzeichnet bzw. gespeichert werden, dass ein nachträgliches Verändern des Inhaltes bzw. des Zeitpunktes des Einlangens beim Auftraggeber feststellbar ist.
 (5) Sofern die Kommunikation im Konzessionsvergabeverfahren im Wege der elektronischen Kommunikation erfolgt, hat der Unternehmer Informationen elektronisch zu übermitteln. Der Auftraggeber kann Informationen elektronisch übermitteln oder elektronisch bereitstellen; der Unternehmer ist von der Bereitstellung unverzüglich zu verständigen. Informationen gelten als übermittelt, sobald die Daten in den elektronischen Verfügungsbereich des Empfängers gelangt sind. Informationen gelten als bereitgestellt, sobald die Daten für den Empfänger abrufbar sind.
 (6) Bei elektronischer Übermittlung von Konzessionsunterlagen, Teilnahmeanträgen, Angeboten sowie Auftragsbestätigungen sind diese mit einer qualifizierten elektronischen Signatur, einem qualifizierten elektronischen Siegel oder einer Amtssignatur gemäß § 19 Abs. 1 des EGovernment-Gesetzes – E-GovG, BGBl. I Nr. 10/2004, zu versehen bzw. hat die Übermittlung so zu erfolgen, dass die Vollständigkeit, Echtheit und Unverfälschtheit der Datensätze mit einer Qualität gewährleistet ist, die mit der Qualität einer qualifizierten elektronischen Signatur bzw. eines qualifizierten elektronischen Siegels vergleichbar ist.
-(7) Der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz im Einvernehmen mit dem Bundesminister für Finanzen und die Landesregierungen können, sofern dies einer homogeneren Abwicklung von Konzessionsvergabeverfahren dient, für den jeweiligen Vollziehungsbereich bzw. Teile des jeweiligen Vollziehungsbereiches durch Verordnung jeweils eine bestimmte elektronische Kommunikationsplattform festlegen, welche die öffentlichen Auftraggeber und öffentlichen Sektorenauftraggeber im jeweiligen Vollziehungsbereich bei der elektronischen Kommunikation zu nutzen haben. In dieser Verordnung sind nähere Festlegungen hinsichtlich des Umfanges der Verpflichtung zur Nutzung einschließlich einer etwaigen Verpflichtung, auch die Konzessionsunterlagen gemäß § 53 auf der Kommunikationsplattform zur Verfügung zu stellen, zu treffen sowie nähere Modalitäten zur Nutzung vorzuschreiben. Der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz im Einvernehmen mit dem Bundesminister für Finanzen und die Landesregierungen können, sofern dies einer homogeneren Abwicklung von Konzessionsvergabeverfahren dient, für den jeweiligen Vollziehungsbereich bzw. Teile des jeweiligen Vollziehungsbereiches durch Verordnung technische Anforderungen zur Sicherstellung des Datenaustausches zwischen elektronischen Kommunikationsplattformen festlegen.
+(7) Die Bundesministerin für Justiz im Einvernehmen mit dem Bundeskanzler und die Landesregierungen können, sofern dies einer homogeneren Abwicklung von Konzessionsvergabeverfahren dient, für den jeweiligen Vollziehungsbereich bzw. Teile des jeweiligen Vollziehungsbereiches durch Verordnung jeweils eine bestimmte elektronische Kommunikationsplattform festlegen, welche die öffentlichen Auftraggeber und öffentlichen Sektorenauftraggeber im jeweiligen Vollziehungsbereich bei der elektronischen Kommunikation zu nutzen haben. In dieser Verordnung sind nähere Festlegungen hinsichtlich des Umfanges der Verpflichtung zur Nutzung einschließlich einer etwaigen Verpflichtung, auch die Konzessionsunterlagen gemäß § 53 auf der Kommunikationsplattform zur Verfügung zu stellen, zu treffen sowie nähere Modalitäten zur Nutzung vorzuschreiben. Die Bundesministerin für Justiz im Einvernehmen mit dem Bundeskanzler und die Landesregierungen können, sofern dies einer homogeneren Abwicklung von Konzessionsvergabeverfahren dient, für den jeweiligen Vollziehungsbereich bzw. Teile des jeweiligen Vollziehungsbereiches durch Verordnung technische Anforderungen zur Sicherstellung des Datenaustausches zwischen elektronischen Kommunikationsplattformen festlegen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40206586","since":"2018-08-21"} -->
@@ -497,18 +500,20 @@ Im Fall der Z 1 hat der Auftraggeber der Kommission auf Verlangen einen Bericht 
 (5) Eine Bekanntmachung gemäß Abs. 1, 3 oder 4 darf nicht vor dem Tag der Veröffentlichung durch das Amt für Veröffentlichungen veröffentlicht werden. Die Veröffentlichung darf jedoch jedenfalls dann erfolgen, wenn der Auftraggeber nicht binnen 48 Stunden nach Bestätigung des Einganges der Bekanntmachung beim Amt für Veröffentlichungen über die Veröffentlichung unterrichtet wurde. Die Bekanntmachung darf ausschließlich jene Informationen enthalten, die in der an das Amt für Veröffentlichungen abgesendeten Bekanntmachung enthalten sind. Die Bekanntmachung hat das Datum der Absendung der Bekanntmachung an das Amt für Veröffentlichungen anzugeben.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40206593","since":"2018-08-21"} -->
+<!-- {"label":"§ 34","id":"NOR40275980","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Bekanntgaben auf Unionsebene**
 § 34. (1) Der Auftraggeber hat nach Durchführung eines Konzessionsvergabeverfahrens dem Amt für Veröffentlichungen jeden vergebenen Konzessionsvertrag gemäß § 31 bekannt zu geben. Die Bekanntgabe ist dem Amt für Veröffentlichungen unter Verwendung des einschlägigen Standardformulars spätestens 48 Tage nach Zuschlagserteilung zu übermitteln.
 (2) Abweichend zu Abs. 1 letzter Satz kann der Auftraggeber die Vergabe von besonderen Dienstleistungskonzessionen gebündelt spätestens 48 Tage nach Ende des jeweiligen Jahresquartals gemäß Abs. 1 bekannt geben.
+(3) Abweichend zu Abs. 1 dürfen bestimmte Angaben über die Konzessionsvergabe dann nicht veröffentlicht werden, wenn deren Bekanntgabe die Vollziehung von Gesetzen behindern, dem öffentlichen Interesse zuwiderlaufen, die berechtigten geschäftlichen Interessen eines Unternehmers schädigen oder den freien und lauteren Wettbewerb zwischen Unternehmern beeinträchtigen würde.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40206594","since":"2018-10-18"} -->
+<!-- {"label":"§ 35","id":"NOR40275981","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Bekanntgaben in Österreich**
 § 35. (1) Der Auftraggeber hat nach Durchführung eines Konzessionsvergabeverfahrens jeden vergebenen Konzessionsvertrag bekannt zu geben, indem er die Metadaten der Kerndaten von Konzessionsvergabeverfahren https://www.data.gv.at/ bereitstellt und darin auf die Informationen gemäß dem 2. Abschnitt des Anhanges VII (Kerndaten für Bekanntgaben) verweist. Der Auftraggeber hat die Metadaten der Kerndaten von Konzessionsvergabeverfahren für mindestens 5 Jahre bereitzustellen und die Kerndaten für Bekanntgaben in einem offenen und maschinenlesbaren standardisierten Format unter einer freien Lizenz vollständig für mindestens 5 Jahre zur Verfügung zu stellen. Die Bekanntgabe hat spätestens 48 Tage nach Zuschlagserteilung zu erfolgen.
 (2) Abweichend zu Abs. 1 letzter Satz kann der Auftraggeber die Vergabe von besonderen Dienstleistungskonzessionen gleichzeitig spätestens 48 Tage nach Ende des jeweiligen Jahresquartals gemäß Abs. 1 bekannt geben.
+(3) Abweichend zu Abs. 1 dürfen bestimmte Angaben über die Konzessionsvergabe dann nicht veröffentlicht werden, wenn deren Bekanntgabe die Vollziehung von Gesetzen behindern, dem öffentlichen Interesse zuwiderlaufen, die berechtigten geschäftlichen Interessen eines Unternehmers schädigen oder den freien und lauteren Wettbewerb zwischen Unternehmern beeinträchtigen würde.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40207108","since":"2019-03-01"} -->
@@ -521,11 +526,12 @@ Im Fall der Z 1 hat der Auftraggeber der Kommission auf Verlangen einen Bericht 
 (3) Sofern der Auftraggeber der Ansicht ist, dass die Durchführung eines Konzessionsvergabeverfahrens ohne vorherige Bekanntmachung im Unterschwellenbereich zulässig ist, kann der Auftraggeber die Entscheidung, welchem Bieter der Zuschlag erteilt werden soll, bekanntmachen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40206596","since":"2018-10-18"} -->
+<!-- {"label":"§ 37","id":"NOR40275983","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Bekanntgaben in Österreich**
 § 37. (1) Ein Auftraggeber im Vollziehungsbereich des Bundes hat nach Durchführung eines Konzessionsvergabeverfahrens, dessen Wert mindestens 50 000 Euro beträgt, jeden vergebenen Konzessionsvertrag bekannt zu geben, indem er die Metadaten der Kerndaten von Konzessionsvergabeverfahren https://www.data.gv.at/ bereitstellt und darin auf die Kerndaten für Bekanntgaben verweist. Der Auftraggeber hat die Metadaten der Kerndaten von Konzessionsvergabeverfahren für mindestens 5 Jahre bereitzustellen und die Kerndaten für Bekanntgaben in einem offenen und maschinenlesbaren standardisierten Format unter einer freien Lizenz vollständig für mindestens 5 Jahre zur Verfügung zu stellen. Die Bekanntgabe hat spätestens 48 Tage nach Zuschlagserteilung zu erfolgen.
 (2) Abweichend zu Abs. 1 letzter Satz kann der Auftraggeber die Vergabe von besonderen Dienstleistungskonzessionen gleichzeitig spätestens 48 Tage nach Ende des jeweiligen Jahresquartals gemäß Abs. 1 bekannt geben.
+(3) Abweichend zu Abs. 1 dürfen bestimmte Angaben über die Konzessionsvergabe dann nicht veröffentlicht werden, wenn deren Bekanntgabe die Vollziehung von Gesetzen behindern, dem öffentlichen Interesse zuwiderlaufen, die berechtigten geschäftlichen Interessen eines Unternehmers schädigen oder den freien und lauteren Wettbewerb zwischen Unternehmern beeinträchtigen würde.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40206597","since":"2018-08-21"} -->
@@ -574,14 +580,14 @@ Im Fall der Z 1 hat der Auftraggeber der Kommission auf Verlangen einen Bericht 
 (2) Die Angebotsfrist ist zu verlängern, wenn zusätzliche Auskünfte nicht innerhalb der Frist gemäß § 40 Abs. 1 erteilt worden sind, obwohl das Ersuchen zeitgerecht gestellt wurde. Die Verlängerung der Frist muss in einem angemessenen Verhältnis zur Bedeutung der geänderten Information stehen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40206603","since":"2018-08-21"} -->
+<!-- {"label":"§ 44","id":"NOR40275984","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **6. Abschnitt**
 **Eignung der Unternehmer**
 **Ausschlussgründe**
 § 44. (1) Der öffentliche Auftraggeber oder öffentliche Sektorenauftraggeber hat – unbeschadet der Abs. 3 bis 5 – einen Unternehmer jederzeit von der Teilnahme am Konzessionsvergabeverfahren auszuschließen, wenn
-- 1. der öffentliche Auftraggeber oder öffentliche Sektorenauftraggeber Kenntnis von einer rechtskräftigen Verurteilung des Unternehmers hat, die einen der folgenden Tatbestände betrifft: Mitgliedschaft bei einer kriminellen Vereinigung oder Organisation (§§ 278 und 278a des Strafgesetzbuches – StGB, BGBl. Nr. 60/1974), Terroristische Vereinigung, Terroristische Straftaten oder Terrorismusfinanzierung (§§ 278b bis 278d StGB), Bestechlichkeit, Vorteilsannahme, Bestechung, Vorteilszuwendung oder verbotene Intervention (§§ 304 bis 309 StGB und § 10 des Bundesgesetzes gegen den unlauteren Wettbewerb 1984 – UWG, BGBl. Nr. 448/1984), Betrug (§§ 146 bis 148 StGB), Untreue (§ 153 StGB), Geschenkannahme (§ 153a StGB), Förderungsmissbrauch (§ 153b StGB), Geldwäscherei (§ 165 StGB), Sklaverei, Menschenhandel oder Grenzüberschreitender Prostitutionshandel (§§ 104, 104a und 217 StGB) bzw. einen entsprechenden Straftatbestand gemäß den Vorschriften des Landes, in dem der Unternehmer seinen Sitz hat, oder
-- 2. über das Vermögen des Unternehmers ein Insolvenzverfahren eröffnet oder mangels kostendeckenden Vermögens kein Insolvenzverfahren eröffnet wurde, oder
+- 1. der öffentliche Auftraggeber oder öffentliche Sektorenauftraggeber Kenntnis von einer rechtskräftigen Verurteilung des Unternehmers hat, die einen der folgenden Tatbestände betrifft: Wettbewerbsbeschränkende Absprachen bei Vergabeverfahren (§ 168b des Strafgesetzbuches – StGB, BGBl. Nr. 60/1974), Mitgliedschaft bei einer kriminellen Vereinigung oder Organisation (§§ 278 und 278a StGB), Terroristische Vereinigung, Terroristische Straftaten, Terrorismusfinanzierung oder Ausbildung für terroristische Zwecke (§§ 278b bis 278e StGB), Missbrauch der Amtsgewalt, Bestechlichkeit, Vorteilsannahme, Vorteilsannahme zur Beeinflussung, Bestechung, Vorteilszuwendung, Vorteilszuwendung zur Beeinflussung, verbotene Intervention, Geschenkannahme und Bestechung von Bediensteten oder Beauftragten oder Verletzung des Amtsgeheimnisses (§§ 302, 304 bis 310 StGB und § 10 des Bundesgesetzes gegen den unlauteren Wettbewerb 1984 – UWG, BGBl. Nr. 448/1984), Betrug (§§ 146 bis 148 StGB), Untreue (§ 153 StGB), Geschenkannahme (§ 153a StGB), Förderungsmissbrauch (§ 153b StGB), Geldwäscherei (§ 165 StGB), Verrat von Staatsgeheimnissen (§ 252 StGB), Sklaverei, Menschenhandel oder Grenzüberschreitender Prostitutionshandel (§§ 104, 104a und 217 StGB), Aufforderung zu mit Strafe bedrohten Handlungen und Gutheißung mit Strafe bedrohter Handlungen (§ 282 StGB) bzw. einen entsprechenden Straftatbestand gemäß den Vorschriften des Landes, in dem der Unternehmer seinen Sitz hat, oder
+- 2. ein Restrukturierungsverfahren durchgeführt wird oder über das Vermögen des Unternehmers ein Insolvenzverfahren eröffnet oder mangels kostendeckenden Vermögens kein Insolvenzverfahren eröffnet wurde, oder
 - 3. der Unternehmer sich in Liquidation befindet oder seine gewerbliche Tätigkeit einstellt oder eingestellt hat, oder
 - 4. der öffentliche Auftraggeber oder öffentliche Sektorenauftraggeber über hinreichend plausible Anhaltspunkte dafür verfügt, dass der Unternehmer mit anderen Unternehmern für den öffentlichen Auftraggeber oder öffentlichen Sektorenauftraggeber nachteilige Abreden getroffen hat, die gegen die guten Sitten verstoßen oder darauf abzielen, den Wettbewerb zu verzerren, oder
 - 5. der Unternehmer im Rahmen seiner beruflichen Tätigkeit eine schwere Verfehlung, insbesondere gegen Bestimmungen des Arbeits-, Sozial- oder Umweltrechtes, begangen hat, die vom öffentlichen Auftraggeber oder öffentlichen Sektorenauftraggeber auf geeignete Weise nachgewiesen wurde, oder
@@ -596,7 +602,8 @@ Im Fall der Z 1 hat der Auftraggeber der Kommission auf Verlangen einen Bericht 
 - 12. der Unternehmer
   - a) versucht hat, die Entscheidungsfindung des öffentlichen Auftraggebers oder öffentlichen Sektorenauftraggebers in unzulässiger Weise zu beeinflussen oder
   - b) versucht hat, vertrauliche Informationen zu erhalten, durch die er unzulässige Vorteile beim Konzessionsvergabeverfahren erlangen könnte, oder
-  - c) fahrlässig irreführende Informationen an den öffentlichen Auftraggeber oder öffentlichen Sektorenauftraggeber übermittelt, die die Entscheidung des öffentlichen Auftraggebers oder öffentlichen Sektorenauftraggebers über den Ausschluss oder die Auswahl von Unternehmern oder die Zuschlagserteilung erheblich beeinflussen könnten, oder versucht hat, solche Informationen zu übermitteln.
+  - c) fahrlässig irreführende Informationen an den öffentlichen Auftraggeber oder öffentlichen Sektorenauftraggeber übermittelt, die die Entscheidung des öffentlichen Auftraggebers oder öffentlichen Sektorenauftraggebers über den Ausschluss oder die Auswahl von Unternehmern oder die Zuschlagserteilung erheblich beeinflussen könnten, oder versucht hat, solche Informationen zu übermitteln, oder
+- 13. der Auftraggeber Kenntnis von einer rechtskräftigen Entscheidung eines Gerichtes oder einer Verwaltungsbehörde in Österreich, in einem anderen Mitgliedstaat der EU oder in einer sonstigen Vertragspartei des EWR-Abkommens hat, durch die der Unternehmer von der Teilnahme an Vergabeverfahren ausgeschlossen wurde.
 (2) Der öffentliche Auftraggeber oder öffentliche Sektorenauftraggeber hat – unbeschadet des Abs. 5 – einen Unternehmer, der keine natürliche Person ist, von der Teilnahme am Konzessionsvergabeverfahren auszuschließen, wenn
 - 1. die Voraussetzung des Abs. 1 Z 1 in Bezug auf eine Person erfüllt ist, die Mitglied im Verwaltungs-, Leitungs- oder Aufsichtsorgan des Unternehmers ist oder die darin Vertretungs-, Entscheidungs- oder Kontrollbefugnisse hat, oder
 - 2. die Voraussetzungen des Abs. 1 Z 4, 5, 7, 8, 10 oder 11 in Bezug auf eine Person erfüllt sind, die Mitglied im Leitungs- oder Aufsichtsorgan des Unternehmers ist.
@@ -609,13 +616,18 @@ Im Fall der Z 1 hat der Auftraggeber der Kommission auf Verlangen einen Bericht 
 (6) Der Sektorenauftraggeber gemäß § 4 Abs. 3 Z 2 oder 3 hat einen Unternehmer bei Vorliegen eines Ausschlussgrundes gemäß Abs. 1 Z 1 jederzeit von der Teilnahme am Konzessionsvergabeverfahren auszuschließen. Bei Vorliegen eines Ausschlussgrundes gemäß Abs. 1 Z 2 bis 11 kann der Sektorenauftraggeber gemäß § 4 Abs. 3 Z 2 oder 3 einen Unternehmer jederzeit von der Teilnahme am Konzessionsvergabeverfahren ausschließen. Abs. 2 bis 5 gelten sinngemäß. Abs. 2 Z 2 und Abs. 4 gelten mit der Maßgabe, dass ein Ausschluss bzw. eine Abstandnahme von diesem erfolgen kann.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40206604","since":"2018-08-21"} -->
+<!-- {"label":"§ 45","id":"NOR40275985","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Zeitpunkt des Vorliegens der Eignung**
-§ 45. Unbeschadet des § 15 Abs. 1 muss die Eignung spätestens
+§ 45. (1) Unbeschadet des § 15 Abs. 1 muss die Eignung spätestens
 - 1. bei einstufigen Verfahren mit vorheriger Bekanntmachung zum Zeitpunkt der Angebotsöffnung,
 - 2. bei einstufigen Verfahren ohne vorherige Bekanntmachung grundsätzlich zum Zeitpunkt der Aufforderung zur Angebotsabgabe und
 - 3. bei zweistufigen Verfahren grundsätzlich zum Zeitpunkt des Ablaufes der Teilnahmeantragsfrist
+vorliegen.
+(2) Abweichend von Abs. 1 muss die Eignung hinsichtlich der Zuverlässigkeit und Leistungsfähigkeit gemäß § 46 Abs. 1 Z 2 bis 4
+- 1. spätestens zum Zeitpunkt des Ablaufes der für die Vorlage oder Vervollständigung von Nachweisen gemäß § 46 Abs. 3 gesetzten Frist,
+- 2. spätestens zum Zeitpunkt des Zugriffes des Auftraggebers auf eine Datenbank gemäß § 46 Abs. 5, oder
+- 3. spätestens zum Zeitpunkt des Ablaufes der für die Mängelbehebung betreffend die Eignung gesetzten Frist
 vorliegen.
 
 ## § 46
@@ -642,28 +654,29 @@ zu belegen hat. Nachweise dürfen nur so weit festgelegt werden, wie es durch de
 (2) Der Auftraggeber hat über für die Zuschlagserteilung in Betracht kommende Bewerber, Bieter und deren Subunternehmer eine Auskunft aus der Verwaltungsstrafevidenz der Österreichischen Gesundheitskasse als Kompetenzzentrum Lohn- und Sozialdumpingbekämpfung (Kompetenzzentrum LSDB) gemäß § 35 des Lohn- und Sozialdumping-Bekämpfungsgesetzes – LSD-BG, BGBl. I Nr. 44/2016, einzuholen, ob diesen eine rechtskräftige Entscheidung gemäß § 31 LSD-BG zuzurechnen ist. Diese Auskunft darf nicht älter als sechs Monate sein.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40206607","since":"2018-08-21"} -->
+<!-- {"label":"§ 48","id":"NOR40275986","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Nachweis der beruflichen Zuverlässigkeit**
 § 48. (1) Der Auftraggeber hat Nachweise für die Darlegung der beruflichen Zuverlässigkeit gemäß § 46 Abs. 1 Z 2 festzulegen, die belegen, dass in Bezug auf den Unternehmer kein Ausschlussgrund gemäß § 44 Abs. 1 vorliegt.
-(2) Der Auftraggeber hat über für die Zuschlagserteilung in Betracht kommende Bewerber, Bieter und deren Subunternehmer eine Auskunft aus der zentralen Verwaltungsstrafevidenz des Bundesministers für Finanzen gemäß § 28b des Ausländerbeschäftigungsgesetzes – AuslBG, BGBl. Nr. 218/1975, und eine Auskunft aus der Verwaltungsstrafevidenz des Kompetenzzentrums LSDB gemäß § 35 LSD-BG einzuholen, ob diesen eine rechtskräftige Bestrafung gemäß § 28 Abs. 1 Z 1 AuslBG oder gemäß den §§ 28 oder 29 LSD-BG zuzurechnen ist. Diese Auskünfte dürfen nicht älter als sechs Monate sein.
+(2) Der Auftraggeber hat über für die Zuschlagserteilung in Betracht kommende Bewerber, Bieter und deren Subunternehmer eine Auskunft aus der zentralen Verwaltungsstrafevidenz des Amtes für Betrugsbekämpfung gemäß § 28b des Ausländerbeschäftigungsgesetzes – AuslBG, BGBl. Nr. 218/1975, und eine Auskunft aus der Verwaltungsstrafevidenz des Kompetenzzentrums LSDB gemäß § 35 LSD-BG einzuholen, ob diesen eine rechtskräftige Bestrafung gemäß § 28 Abs. 1 Z 1 AuslBG oder gemäß den §§ 28 oder 29 LSD-BG zuzurechnen ist. Diese Auskünfte dürfen nicht älter als sechs Monate sein.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40206608","since":"2018-08-21"} -->
+<!-- {"label":"§ 49","id":"NOR40275987","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Beurteilung der beruflichen Zuverlässigkeit**
 § 49. (1) Der Auftraggeber hat der Beurteilung der beruflichen Zuverlässigkeit des Unternehmers insbesondere die gemäß § 48 Abs. 1 verlangten Nachweise bzw. die vorgelegte Eigenerklärung und die gemäß § 48 Abs. 2 eingeholten Auskünfte zugrunde zu legen. Ergibt sich aus diesen Bescheinigungen, dass eine rechtskräftige Gerichts- oder Verwaltungsentscheidung im Sinne des § 44 Abs. 1 Z 1 oder 6 lit. a vorliegt oder erlangt der Auftraggeber auf andere Weise von einem solchen Urteil, einer solchen Verfehlung oder vom Vorliegen eines Ausschlussgrundes gemäß § 44 Abs. 1 oder 2 nachweislich Kenntnis, so ist der Unternehmer mangels Zuverlässigkeit vom Konzessionsvergabeverfahren auszuschließen bzw. kann nach Maßgabe des § 44 Abs. 6 ausgeschlossen werden, es sei denn, die Voraussetzungen des § 44 Abs. 3 bis 5 liegen vor oder der Unternehmer macht glaubhaft, dass er trotz des Vorliegens eines Ausschlussgrundes zuverlässig ist.
 (2) Zur Glaubhaftmachung im Sinne des Abs. 1 letzter Satz hat der Unternehmer darzulegen, dass er konkrete technische, organisatorische, personelle oder sonstige Maßnahmen getroffen hat, die geeignet sind, das nochmalige Begehen der betreffenden strafbaren Handlungen bzw. Verfehlungen zu verhindern. Der Unternehmer hat nachzuweisen, dass er folgende Maßnahmen getroffen hat:
 - 1. er einen Ausgleich für jeglichen durch eine Straftat oder eine Verfehlung gegebenenfalls verursachten Schaden gezahlt oder sich zur Zahlung eines Ausgleiches verpflichtet hat,
-- 2. er umfassend durch eine aktive Zusammenarbeit mit den Ermittlungsbehörden an der Klärung aller Tatsachen und Umstände betreffend die Straftat oder Verfehlung mitgewirkt hat, und
+- 2. er umfassend durch eine aktive Zusammenarbeit mit den Ermittlungsbehörden und dem Auftraggeber an der Klärung aller Tatsachen und Umstände betreffend die Straftat oder Verfehlung und den dadurch verursachten Schaden mitgewirkt hat, und
 - 3. er effektive Maßnahmen wie
   - a) die Einführung eines qualitativ hochwertigen Berichts- und Kontrollwesens, oder
   - b) die Einschaltung eines Organes der inneren Revision zur regelmäßigen Überprüfung der Einhaltung der maßgeblichen Vorschriften, oder
   - c) die Einführung von internen Haftungs- und Schadenersatzregelungen zur Einhaltung der maßgeblichen Vorschriften
 gesetzt hat.
+(2a) Liegt bei einem Unternehmer der Ausschlussgrund gemäß § 44 Abs. 1 Z 4 vor, ohne dass bereits eine rechtskräftige Gerichts- oder Verwaltungsentscheidung vorliegt, gilt Abs. 2 Z 1 nicht und Abs. 2 Z 2 mit der Maßgabe, dass die aktive Zusammenarbeit laufend erfolgt. Weist der Unternehmer die Zuverlässigkeit gemäß dem ersten Satz nach, dürfen dieselben Anhaltspunkte für das Vorliegen des Ausschlussgrundes gemäß § 44 Abs. 1 Z 4 nicht für einen Ausschluss gemäß § 44 Abs. 1 Z 5 berücksichtigt werden.
 (3) Der Auftraggeber hat die vom Unternehmer ergriffenen Maßnahmen zu prüfen und bei der Beurteilung der Zuverlässigkeit insbesondere die vom Unternehmer gesetzten Maßnahmen in ein Verhältnis zur Anzahl und zur Schwere der begangenen strafbaren Handlungen bzw. Verfehlungen zu setzen. Bei der Beurteilung der Schwere der rechtskräftigen Bestrafung gemäß § 28 Abs. 1 Z 1 AuslBG ist insbesondere die Anzahl der betroffenen Arbeitnehmer und die Dauer der illegalen Beschäftigung und bei der Beurteilung der Schwere der rechtskräftigen Bestrafung gemäß den §§ 28 oder 29 LSD-BG ist insbesondere das Ausmaß der Unterentlohnung zu berücksichtigen. Liegen mehr als zwei rechtskräftige Bestrafungen gemäß § 28 Abs. 1 Z 1 AuslBG oder gemäß den §§ 28 oder 29 LSD-BG vor oder erfolgten zwei rechtskräftige Bestrafungen innerhalb der letzten zwölf Monate, ist ein strengerer Maßstab anzulegen. Erachtet der Auftraggeber die Maßnahmen des Unternehmers als unzureichend, so hat er diese Entscheidung gegenüber dem Unternehmer zu begründen.
-(4) Ein Unternehmer, der durch eine rechtskräftige Entscheidung eines Gerichtes einer anderen Vertragspartei des EWR-Abkommens von der Teilnahme an Konzessionsvergabeverfahren ausgeschlossen wurde, kann während des in dieser Entscheidung festgelegten Ausschlusszeitraumes seine Zuverlässigkeit nicht gemäß Abs. 2 und 3 glaubhaft machen.
-(5) Hat ein Unternehmer, bei dem ein Ausschlussgrund gemäß § 44 Abs. 1 oder 2 vorliegt, keine oder nur unzureichende Maßnahmen gemäß Abs. 2 und 3 ergriffen, so darf er – unbeschadet des Abs. 4 –
+(4) Ein Unternehmer, der durch eine rechtskräftige Entscheidung eines Gerichtes oder einer Verwaltungsbehörde in Österreich, in einem anderen Mitgliedstaat der EU oder in einer sonstigen Vertragspartei des EWR-Abkommens von der Teilnahme an Konzessionsvergabeverfahren ausgeschlossen wurde, kann während des in dieser Entscheidung festgelegten Ausschlusszeitraumes seine Zuverlässigkeit nicht gemäß Abs. 2, 2a und 3 glaubhaft machen.
+(5) Hat ein Unternehmer, bei dem ein Ausschlussgrund gemäß § 44 Abs. 1 oder 2 vorliegt, keine oder nur unzureichende Maßnahmen gemäß Abs. 2, 2a und 3 ergriffen, so darf er – unbeschadet des Abs. 4 –
 - 1. bei Vorliegen eines Ausschlussgrundes gemäß § 44 Abs. 1 Z 1 höchstens für den Zeitraum von fünf Jahren ab dem Tag der rechtskräftigen Verurteilung oder
 - 2. bei Vorliegen eines Ausschlussgrundes gemäß § 44 Abs. 1 Z 2 bis 5 und 7 bis 11 höchstens für den Zeitraum von drei Jahren ab dem betreffenden Ereignis
 von der Teilnahme am Konzessionsvergabeverfahren ausgeschlossen werden.
@@ -691,10 +704,10 @@ von der Teilnahme am Konzessionsvergabeverfahren ausgeschlossen werden.
 (3) Der Auftraggeber hat in der Ausschreibung anzugeben, welche Kommunikationswege bei der Abgabe von Angeboten zulässig sind, welche Form die Angebote aufweisen müssen und wie die Angebote zu übermitteln sind.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40206612","since":"2018-08-21"} -->
+<!-- {"label":"§ 53","id":"NOR40275988","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Zur-Verfügung-Stellen der Konzessionsunterlagen**
-§ 53. (1) Wird ein Vergabeverfahren mit vorheriger Bekanntmachung durchgeführt, sind die Konzessionsunterlagen ausschließlich auf elektronischem Weg kostenlos, direkt, uneingeschränkt und vollständig zur Verfügung zu stellen, sobald die jeweilige Bekanntmachung erstmalig verfügbar ist oder – sofern die Bekanntmachung keine Aufforderung zur Angebotsabgabe enthält – die Aufforderung zur Angebotsabgabe übermittelt bzw. bereitgestellt wurde. In der Bekanntmachung oder in der Aufforderung zur Angebotsabgabe ist die Internet-Adresse anzugeben, unter der diese Unterlagen abrufbar sind.
+§ 53. (1) Wird ein Konzessionsvergabeverfahren mit vorheriger Bekanntmachung durchgeführt, sind die Konzessionsunterlagen ausschließlich auf elektronischem Weg kostenlos, direkt, uneingeschränkt und vollständig zur Verfügung zu stellen, sobald die jeweilige Bekanntmachung erstmalig verfügbar ist oder – sofern die Bekanntmachung keine Aufforderung zur Angebotsabgabe enthält – die Aufforderung zur Angebotsabgabe übermittelt bzw. bereitgestellt wurde. In der Bekanntmachung oder in der Aufforderung zur Angebotsabgabe ist die Internet-Adresse anzugeben, unter der diese Unterlagen abrufbar sind.
 (2) Die Verfügbarkeit von elektronisch zur Verfügung gestellten Konzessionsunterlagen muss zumindest bis zum Ablauf der Teilnahmeantrags- bzw. Angebotsfrist gewährleistet sein.
 (3) Wenn aufgrund hinreichend begründeter Umstände aus außergewöhnlichen Sicherheitsgründen oder technischen Gründen oder aufgrund der besonderen Sensibilität von Geschäftsinformationen, die eines sehr hohen Datenschutzniveaus bedürfen, ein kostenloser, direkter, uneingeschränkter und vollständiger Zugang zu den Konzessionsunterlagen auf elektronischem Weg gemäß Abs. 1 nicht angeboten werden kann, gibt der Auftraggeber in der Bekanntmachung oder der Aufforderung zur Angebotsabgabe an, dass die Konzessionsunterlagen nicht elektronisch, sondern auf eine andere geeignete Weise übermittelt werden. Der Auftraggeber hat anzugeben, auf welche andere geeignete Weise die Konzessionsunterlagen übermittelt bzw. bereitgestellt werden.
 (4) Sofern nicht Abs. 3 zur Anwendung kommt, darf die Identität der Unternehmer, die die zur Verfügung gestellten Konzessionsunterlagen abgerufen haben, Mitarbeitern des Auftraggebers oder der vergebenden Stelle, die an der Durchführung des Konzessionsvergabeverfahrens beteiligt sind oder Einfluss auf den Ausgang des Verfahrens nehmen können, nicht preisgegeben werden.
@@ -711,12 +724,12 @@ von der Teilnahme am Konzessionsvergabeverfahren ausgeschlossen werden.
 Im Fall der Z 1 und 3 hat der Auftraggeber die Konzessionsunterlagen auf andere geeignete Weise zu übermitteln bzw. bereitzustellen. Im Fall der Z 2 hat der Auftraggeber anzugeben, welche Maßnahmen zum Schutz der Vertraulichkeit der Informationen er fordert und wie auf die betreffenden Dokumente zugegriffen werden kann.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40206614","since":"2018-08-21"} -->
+<!-- {"label":"§ 55","id":"NOR40275989","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Inhalt der Konzessionsunterlagen**
 § 55. Die Konzessionsunterlagen haben zu enthalten:
 - 1. die genaue Bezeichnung des Auftraggebers oder des Auftraggebers und der vergebenden Stelle,
-- 2. die Bezeichnung der für die Kontrolle dieses Konzessionsvergabeverfahrens zuständige Vergabekontrollbehörde,
+- 2. die Bezeichnung der für die Kontrolle dieses Konzessionsvergabeverfahrens zuständige Vergabekontrollbehörde sowie jene Informationen, die es einem Antragsteller ermöglichen, die Höhe der für einen Antrag zur Kontrolle des Konzessionsvergabeverfahrens zu entrichtenden Gebühr (gegebenenfalls je Los) zu berechnen,
 - 3. einen Hinweis auf das allfällige Erfordernis einer behördlichen Entscheidung für die Zulässigkeit der Ausübung einer Tätigkeit in Österreich sowie auf die Verpflichtung gemäß § 15 Abs. 1,
 - 4. die als erforderlich erachteten Nachweise gemäß den §§ 46 bis 48 und 50, soweit sie nicht bereits in der Bekanntmachung angeführt waren,
 - 5. den geplanten Ablauf des Konzessionsvergabeverfahrens,
@@ -731,6 +744,13 @@ Im Fall der Z 1 und 3 hat der Auftraggeber die Konzessionsunterlagen auf andere 
 **Einhaltung arbeits-, sozial- und umweltrechtlicher Bestimmungen**
 § 56. (1) Bei allen in Österreich durchzuführenden Konzessionsvergabeverfahren sind die sich aus den Übereinkommen Nr. 29, 87, 94, 95, 98, 100, 105, 111, 138, 182 und 183 der Internationalen Arbeitsorganisation, BGBl. Nr. 228/1950, Nr. 20/1952, Nr. 39/1954, Nr. 81/1958, Nr. 86/1961, Nr. 111/1973, BGBl. III Nr. 200/2001, Nr. 41/2002 und Nr. 105/2004 ergebenden Verpflichtungen einzuhalten.
 (2) Der Auftraggeber hat in der Ausschreibung vorzusehen, dass die Erstellung des Angebotes für in Österreich zu erbringende Leistungen unter Berücksichtigung der in Österreich geltenden arbeits- und sozialrechtlichen Rechtsvorschriften (insbesondere des ArbeitnehmerInnenschutzgesetzes – ASchG, BGBl. Nr. 450/1994, des Arbeitszeitgesetzes – AZG, BGBl. Nr. 461/1969, des Arbeitsruhegesetzes – ARG, BGBl. Nr. 144/1983, des Arbeitsvertragsrechts-Anpassungsgesetzes – AVRAG, BGBl. Nr. 459/1993, des Arbeitskräfteüberlassungsgesetzes – AÜG, BGBl. Nr. 196/1988, des LSD-BG, des Bundes-Behindertengleichstellungsgesetzes – BGStG, BGBl. I Nr. 82/2005, des Behinderteneinstellungsgesetzes – BEinstG, BGBl. Nr. 22/1970, und des Gleichbehandlungsgesetzes – GlBG, BGBl. I Nr. 66/2004), der einschlägigen Kollektivverträge sowie der in Österreich geltenden umweltrechtlichen Rechtsvorschriften zu erfolgen hat und dass sich der Bieter verpflichtet, bei der Durchführung der Konzession in Österreich diese Vorschriften einzuhalten. Diese Vorschriften sind bei der für die Ausführung der Konzession örtlich zuständigen Gliederung der gesetzlichen Interessenvertretung der Arbeitgeber und der Arbeitnehmer zur Einsichtnahme durch interessierte Bieter und Bewerber bereitzuhalten. Hierauf ist in den Konzessionsunterlagen ausdrücklich hinzuweisen.
+
+## § 56a
+<!-- {"label":"§ 56a","id":"NOR40276027","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
+
+**Besondere Bestimmungen betreffend die Energieeffizienz bei Dienstleistungskonzessionen im Oberschwellenbereich**
+§ 56a. (1) Der Auftraggeber hat bei der Vergabe von Dienstleistungskonzessionen im Oberschwellenbereich sicherzustellen, dass bei der Erbringung der betreffenden Dienstleistungskonzessionen ausschließlich Waren verwendet werden, die die in Anhang IX genannten Anforderungen an die Energieeffizienz erfüllen, außer dies ist technisch nicht durchführbar. Diese Anforderung gilt nur für neue Waren, die von Dienstleistern ausschließlich oder teilweise zur Erbringung der betreffenden Dienstleistungskonzessionen erworben werden.
+(2) Die Verpflichtung gemäß Abs. 1 gilt nicht, wenn sie die öffentliche Sicherheit untergraben oder die Reaktion auf Notlagen im Bereich der öffentlichen Gesundheit beeinträchtigt würden. Die Verpflichtung gemäß Abs. 1 gilt für Aufträge des Bundes nur insoweit, wie ihre Anwendung nicht im Gegensatz zu der Art und dem Hauptziel der Tätigkeiten des Bundesheeres steht.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR40206616","since":"2018-08-21"} -->
@@ -841,13 +861,13 @@ Im Fall der Z 1 und 3 hat der Auftraggeber die Konzessionsunterlagen auf andere 
 (4) Ändert der Auftraggeber gemäß Abs. 3 die Reihenfolge der Zuschlagskriterien, so hat er alle Bieter über die geänderte Reihenfolge zu unterrichten und veröffentlicht unter Einhaltung der Frist des § 42 Abs. 1 eine neue Bekanntmachung.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40206627","since":"2018-08-21"} -->
+<!-- {"label":"§ 68","id":"NOR40275991","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Vorgehen bei Mangelhaftigkeit der Angebote**
 § 68. (1) Ergeben sich bei der Prüfung der Angebote Unklarheiten über das Angebot oder über die geplante Art der Durchführung der Leistung oder werden Mängel festgestellt, so ist, sofern die Unklarheiten für die Beurteilung der Angebote von Bedeutung sind, vom Bieter eine verbindliche Aufklärung zu verlangen. Die vom Bieter übermittelten Auskünfte bzw. die vom Bieter allenfalls vorgelegten Nachweise sind der Dokumentation über die Prüfung der Angebote beizuschließen.
 (2) Die durch die erfolgte Aufklärung allenfalls veranlasste weitere Vorgangsweise darf die Grundsätze des § 14 Abs. 1 nicht verletzen.
-(3) Ergeben sich bei der Prüfung der Eignung von Subunternehmern, die für den Nachweis der Eignung des Bieters nicht erforderlich sind, Mängel, die nicht durch eine Aufklärung gemäß Abs. 1 und 2 behoben werden können, so hat der Auftraggeber den betreffenden Subunternehmer abzulehnen.
-(4) Weist ein Angebot solche Mängel auf, dass eine Bearbeitung nicht zumutbar ist, so ist es auszuscheiden.
+(3) Ergeben sich bei der Prüfung der Eignung von Subunternehmern Mängel, die nicht durch eine Aufklärung gemäß Abs. 1 und 2 behoben werden können, so hat der Auftraggeber den betreffenden Subunternehmer abzulehnen. Bei Ablehnung eines Subunternehmers kann der Bieter diesen ersetzen, sofern es dadurch nicht zu einer wesentlichen Änderung des Angebotes kommt.
+(4) Weist ein Angebot solche Mängel auf, dass eine Bearbeitung nicht zumutbar ist, so ist es auszuscheiden. Insbesondere kann der Auftraggeber das Angebot bei Fehlen jeglicher Bezugnahme auf die Eignung ausscheiden, ohne vorher vom Bieter eine Aufklärung verlangen zu müssen.
 (5) Der Auftraggeber hat das Angebot jedenfalls auszuscheiden, wenn die Prüfung ergibt, dass der Bieter die in § 56 genannten Bestimmungen nicht berücksichtigt hat.
 
 ## § 69
@@ -879,10 +899,10 @@ vorliegt.
 § 70. Das Konzessionsvergabeverfahren endet mit dem Zustandekommen des Leistungsvertrages oder mit dem Widerruf des Konzessionsvergabeverfahrens.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40206630","since":"2018-08-21"} -->
+<!-- {"label":"§ 71","id":"NOR40275992","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Wahl des Angebotes für den Zuschlag**
-§ 71. Von den Angeboten, die nach dem Ausscheiden übrig bleiben, ist der Zuschlag gemäß den Angaben in der Ausschreibung dem technisch und wirtschaftlich günstigsten Angebot zu erteilen, mit dem ein wirtschaftlicher Gesamtvorteil für den Auftraggeber erzielt wird.
+§ 71. Von den Angeboten, die nach dem Ausscheiden übrig bleiben, ist der Zuschlag gemäß den Angaben in der Ausschreibung jenem Angebot zu erteilen, mit dem der beste wirtschaftliche Gesamtvorteil für den Auftraggeber erzielt wird.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR40206631","since":"2018-08-21"} -->
@@ -936,7 +956,7 @@ vorliegt.
 § 77. Soweit in diesem Bundesgesetz und im Verwaltungsgerichtsverfahrensgesetz – VwGVG, BGBl. I Nr. 33/2013, nichts anderes bestimmt ist, sind die Bestimmungen des AVG mit Ausnahme der §§ 1 bis 5 sowie des IV. Teiles in den Verfahren vor dem Bundesverwaltungsgericht nach diesem Bundesgesetz sinngemäß anzuwenden.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40206637","since":"2018-08-21"} -->
+<!-- {"label":"§ 78","id":"NOR40275993","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Zuständigkeit**
 § 78. (1) Das Bundesverwaltungsgericht entscheidet nach Maßgabe der Bestimmungen dieses Abschnittes über Anträge zur Durchführung von Nachprüfungsverfahren (2. Abschnitt), zur Erlassung einstweiliger Verfügungen (3. Abschnitt) und zur Durchführung von Feststellungsverfahren (4. Abschnitt). Derartige Anträge sind unmittelbar beim Bundesverwaltungsgericht einzubringen.
@@ -946,7 +966,7 @@ vorliegt.
 (3) Nach Zuschlagserteilung ist das Bundesverwaltungsgericht zuständig
 - 1. im Rahmen der vom Antragsteller geltend gemachten Beschwerdepunkte zur Feststellung, ob wegen eines Verstoßes gegen dieses Bundesgesetz, die hierzu ergangenen Verordnungen oder unmittelbar anwendbares Unionsrecht der Zuschlag nicht gemäß den Angaben in der Ausschreibung dem technisch und wirtschaftlich günstigsten Angebot erteilt wurde;
 - 2. in einem Verfahren gemäß Z 1 und 4 auf Antrag des Auftraggebers zur Feststellung, ob der Antragsteller auch bei Einhaltung der entsprechenden Bestimmungen keine echte Chance auf Erteilung des Zuschlages gehabt hätte;
-- 3. zur Feststellung, ob ein Vergabeverfahren rechtswidrigerweise ohne vorherige Bekanntmachung durchgeführt wurde;
+- 3. zur Feststellung, ob ein Konzessionsvergabeverfahren rechtswidrigerweise ohne vorherige Bekanntmachung durchgeführt wurde;
 - 4. zur Feststellung, ob der Zuschlag rechtswidrigerweise ohne Mitteilung der Zuschlagsentscheidung erteilt wurde;
 - 5. in einem Verfahren gemäß den Z 3 und 4 zur Nichtigerklärung oder Aufhebung des Vertrages;
 - 6. in einem Verfahren gemäß den Z 3 und 4 zur Verhängung von Sanktionen gemäß § 100 Abs. 9.
@@ -957,20 +977,28 @@ vorliegt.
 (5) Bis zur Zuschlagserteilung bzw. bis zum Widerruf eines Konzessionsvergabeverfahrens ist das Bundesverwaltungsgericht zur Feststellung zuständig, ob der Auftraggeber nach erheblicher Überschreitung der Zuschlagsfrist und entgegen dem Ersuchen des Bieters um Fortführung des Verfahrens das Verfahren weder durch eine Widerrufserklärung oder Zuschlagserteilung beendet noch das Verfahren in angemessener Weise fortgeführt hat.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40206638","since":"2018-08-21"} -->
+<!-- {"label":"§ 79","id":"NOR40275994","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Verfahrenshilfe**
-§ 79. (1) Ein Antrag auf Bewilligung der Verfahrenshilfe ist nur für die Einbringung eines Feststellungsantrages zulässig. Der Antrag auf Bewilligung der Verfahrenshilfe ist unmittelbar beim Bundesverwaltungsgericht einzubringen. Dem Antrag sind jene Unterlagen beizulegen, aus denen hervorgeht, dass die beabsichtigte Rechtsverfolgung oder Rechtsverteidigung nicht offenbar mutwillig oder aussichtslos ist. Der Antrag kann ab Beginn der in § 98 Abs. 2 festgelegten Frist für die Geltendmachung der betreffenden Rechtswidrigkeit gestellt werden.
-(2) § 8a Abs. 7 erster Satz VwGVG gilt mit der Maßgabe, dass die Frist für die Einbringung des Feststellungsantrages mit dem Zeitpunkt zu laufen beginnt, in dem der Beschluss über die Bestellung des Rechtsanwaltes zum Vertreter und die für die Erfüllung seiner Aufgaben im gerichtlichen Verfahren erforderlichen Unterlagen diesem zugestellt sind.
-(3) § 98 Abs. 3 ist sinngemäß auf den Antrag auf Bewilligung der Verfahrenshilfe anzuwenden.
+§ 79. (1) Der Antrag auf Bewilligung der Verfahrenshilfe ist unmittelbar beim Bundesverwaltungsgericht einzubringen. Dem Antrag sind jene Unterlagen beizulegen, aus denen hervorgeht, dass die beabsichtigte Rechtsverfolgung oder Rechtsverteidigung nicht offenbar mutwillig oder aussichtslos ist. Der Antrag kann ab Beginn der in § 87 bzw. in § 98 Abs. 2 festgelegten Frist für die Geltendmachung der betreffenden Rechtswidrigkeit gestellt werden. Ein Antrag auf Bewilligung der Verfahrenshilfe zur Einbringung eines Nachprüfungsantrages gilt zugleich als Antrag auf Bewilligung der Verfahrenshilfe zur Einbringung eines Antrages auf Erlassung einer einstweiligen Verfügung.
+(2) § 8a Abs. 7 erster Satz VwGVG gilt mit der Maßgabe, dass die Frist für die Einbringung des Nachprüfungsantrages, des Antrages auf Erlassung einer einstweiligen Verfügung oder des Feststellungsantrages mit dem Zeitpunkt zu laufen beginnt, in dem der Beschluss über die Bestellung des Rechtsanwaltes zum Vertreter und die für die Erfüllung seiner Aufgaben im gerichtlichen Verfahren erforderlichen Unterlagen diesem zugestellt sind.
+(3) § 88 Abs. 3 und 4 bzw. § 98 Abs. 3 sind sinngemäß auf den Antrag auf Bewilligung der Verfahrenshilfe anzuwenden. Wurde die Verfahrenshilfe zur Einbringung eines Nachprüfungsantrages bewilligt, erstreckt sich die Verfahrenshilfe im Fall des § 88 Abs. 3 bzw. des § 97 Abs. 4 auch auf das Feststellungsverfahren.
 (4) Über einen Antrag auf Bewilligung der Verfahrenshilfe ist unverzüglich zu entscheiden.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40206639","since":"2018-08-21"} -->
+<!-- {"label":"§ 80","id":"NOR40275995","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Auskunftspflicht**
 § 80. (1) Die dem Anwendungsbereich dieses Bundesgesetzes unterliegenden Auftraggeber bzw. vergebenden Stellen haben dem Bundesverwaltungsgericht alle für die Erfüllung seiner Aufgaben notwendigen Auskünfte zu erteilen und alle hierfür erforderlichen Unterlagen in geordneter Weise vorzulegen. Gleiches gilt für die an einem Konzessionsvergabeverfahren beteiligten Unternehmer.
-(2) Hat ein Auftraggeber, eine vergebende Stelle oder ein Unternehmer Unterlagen nicht vorgelegt, Auskünfte nicht erteilt oder eine Auskunft zwar erteilt, die Unterlagen des Konzessionsvergabeverfahrens aber nicht vorgelegt, so kann das Bundesverwaltungsgericht, wenn der Auftraggeber oder der Unternehmer auf diese Säumnisfolge vorher ausdrücklich hingewiesen wurde, aufgrund der Behauptungen des nicht säumigen Beteiligten entscheiden.
+(2) Behauptet der Antragsteller in einem Antrag, dass er
+- 1. das betreffende Konzessionsvergabeverfahren oder
+- 2. die gesondert anfechtbare Entscheidung
+nicht bezeichnen kann, hat er die Gründe für diese Behauptung gesondert darzulegen. Der Antragsteller hat dazu insbesondere darzulegen, aufgrund welcher plausiblen Informationen er von der Durchführung eines Konzessionsvergabeverfahrens ohne vorherige Bekanntmachung oder der Existenz einer gesondert anfechtbaren Entscheidung ausgeht.
+(3) Ist die Begründung gemäß Abs. 2 nachvollziehbar und fehlen dem Antragsteller die Voraussetzungen gemäß den §§ 86 Abs. 1, 94 Abs. 1 oder 97 Abs. 1 im Hinblick auf seine Angaben gemäß § 88 Abs. 1 Z 1, § 94 Abs. 2 Z 1 bzw. § 98 Abs. 1 Z 1 nicht offensichtlich, hat das Bundesverwaltungsgericht den im Antrag bezeichneten Auftraggeber unverzüglich aufzufordern, binnen fünf Tagen eine Aufstellung über alle aufgrund der Angaben des Antragstellers gemäß § 88 Abs. 1 Z 1, § 94 Abs. 2 Z 1 bzw. § 98 Abs. 1 Z 1 in Betracht kommenden Konzessionsvergabeverfahren oder gesondert anfechtbaren Entscheidungen in geordneter Form vorzulegen oder bekanntzugeben, dass keine Konzessionsvergabeverfahren bzw. gesondert anfechtbaren Entscheidungen in Betracht kommen (Leermeldung).
+(4) In der Aufstellung gemäß Abs. 3 sind jedenfalls jeweils die Bezeichnung des Konzessionsvergabeverfahrens sowie die ergangenen gesondert anfechtbaren Entscheidungen samt Datum ihrer Mitteilung anzuführen. Weiters ist anzugeben, ob und gegebenenfalls wann der Zuschlag erteilt bzw. das Konzessionsvergabeverfahren widerrufen wurde. Nimmt bzw. nahm der Antragsteller an einem in die Aufstellung aufzunehmenden Konzessionsvergabeverfahren teil, hat der Auftraggeber dies in der Aufstellung nachvollziehbar darzulegen.
+(5) Das Bundesverwaltungsgericht hat die Aufstellung gemäß Abs. 3 bzw. die Leermeldung nach deren Einlangen unverzüglich an den Antragsteller zu übermitteln.
+(6) Die Abs. 2 bis 5 finden ausschließlich Anwendung auf Konzessionsvergabeverfahren im Oberschwellenbereich, für die zum Zeitpunkt der Antragstellung weder eine Bekanntmachung noch eine Bekanntgabe veröffentlicht war. Sonstige Konzessionsvergabeverfahren sind nicht Gegenstand eines Verfahrens nach den Abs. 2 bis 5 und diesbezügliche Informationen sind vom Auftraggeber in die Aufstellung gemäß Abs. 3 nicht aufzunehmen.
+(7) Hat ein Auftraggeber, eine vergebende Stelle oder ein Unternehmer Unterlagen nicht vorgelegt, Auskünfte nicht erteilt oder eine Auskunft zwar erteilt, die Unterlagen des Konzessionsvergabeverfahrens aber nicht vorgelegt, so kann das Bundesverwaltungsgericht, wenn der Auftraggeber oder der Unternehmer auf diese Säumnisfolge vorher ausdrücklich hingewiesen wurde, aufgrund der Behauptungen des nicht säumigen Beteiligten entscheiden.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40206640","since":"2018-08-21"} -->
@@ -995,19 +1023,38 @@ vorliegt.
 (2) Der Antragsteller hat die Durchführung einer Verhandlung im Nachprüfungs- oder Feststellungsantrag zu beantragen. Dem Auftraggeber sowie etwaigen Antragsgegnern ist Gelegenheit zu geben, binnen angemessener, eine Woche nicht übersteigender Frist einen Antrag auf Durchführung einer Verhandlung zu stellen. Ein Antrag auf Durchführung einer Verhandlung kann nur mit Zustimmung der anderen Parteien wirksam zurückgezogen werden.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40206643","since":"2018-08-21"} -->
+<!-- {"label":"§ 84","id":"NOR40275996","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Gebühren**
-§ 84. (1) Für Anträge gemäß den §§ 86 Abs. 1, 94 Abs. 1 und § 97 Abs. 1 und 2 hat der Antragsteller nach Maßgabe der folgenden Bestimmungen jeweils eine Pauschalgebühr zu entrichten:
-- 1. Die Pauschalgebühr ist gemäß den von der Bundesregierung durch Verordnung festzusetzenden Gebührensätzen bei Antragstellung zu entrichten. Bieter- und Arbeitsgemeinschaften haben die Pauschalgebühr nur einmal zu entrichten. Die Gebührensätze sind entsprechend dem Verhältnis des durch den Antrag bewirkten Verfahrensaufwandes zu dem für den Antragsteller zu erzielenden Nutzen festzusetzen. Die Gebührensätze sind nach objektiven Merkmalen abzustufen. Als objektives Merkmal ist insbesondere die Tatsache heranzuziehen, ob es sich um Anträge auf Nachprüfung der Ausschreibung oder sonstiger gesondert anfechtbarer Entscheidungen bzw. ob es sich um ein Konzessionsvergabeverfahren im Oberschwellenbereich oder im Unterschwellenbereich handelt.
-- 2. Die festgesetzten Gebührensätze vermindern oder erhöhen sich jährlich in dem Maß, das sich aus der Veränderung des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2015 oder des an seine Stelle tretenden Index gegenüber der der letzten Festsetzung zugrunde gelegten Indexzahl ergibt. Der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz hat nach Verlautbarung der für Juni des laufenden Jahres maßgeblichen Indexzahl die neu festgesetzten Gebührensätze im Bundesgesetzblatt kundzumachen. Die neu festgesetzten Gebührensätze gelten ab dem der Kundmachung folgenden Monatsersten.
-- 3. Die Pauschalgebühren sind durch Barzahlung, durch Einzahlung mit Erlagschein, mittels Bankomatkarte oder Kreditkarte zu entrichten. Die über die Barzahlung und Einzahlung mit Erlagschein hinausgehenden zulässigen Entrichtungsarten sind durch das Bundesverwaltungsgericht nach Maßgabe der vorhandenen technisch-organisatorischen Voraussetzungen festzulegen und entsprechend bekannt zu machen.
-- 4. Für Anträge gemäß § 94 Abs. 1 ist eine Gebühr in der Höhe von 50% der festgesetzten Gebühr zu entrichten.
-- 5. Hat ein Antragsteller zum selben Konzessionsvergabeverfahren bereits einen Antrag gemäß § 86 Abs. 1 oder gemäß § 97 Abs. 1 oder 2 eingebracht, so ist von diesem Antragsteller für jeden weiteren Antrag gemäß § 86 Abs. 1 oder gemäß § 97 Abs. 1 oder 2 eine Gebühr in der Höhe von 80% der festgesetzten Gebühr zu entrichten.
-- 6. Bezieht sich der Antrag lediglich auf die Vergabe eines Loses, dessen geschätzter Wert den Schwellenwert gemäß § 11 Abs. 1 nicht erreicht, so ist lediglich die Pauschalgebühr für das Konzessionsvergabeverfahren im Unterschwellenbereich zu entrichten.
-- 7. Wird ein Antrag vor Durchführung der mündlichen Verhandlung oder, wenn keine mündliche Verhandlung durchgeführt wird, vor Erlassung des Erkenntnisses oder Beschlusses zurückgezogen, so ist lediglich eine Gebühr in der Höhe von 75% der für den jeweiligen Antrag festgesetzten oder gemäß Z 5 reduzierten Gebühr zu entrichten. Bereits entrichtete Mehrbeträge sind zurückzuerstatten.
-- 8. Die Gebührensätze bzw. Gebühren gemäß Z 1 und 2 sowie 4 bis 7 sind kaufmännisch auf ganze Euro zu runden.
-(2) Für Anträge gemäß Abs. 1 und die Verfahren vor dem Bundesverwaltungsgericht fallen keine Gebühren nach dem Gebührengesetz 1957, BGBl. Nr. 267/1957, an.
+§ 84. (1) Für Anträge gemäß den §§ 86 Abs. 1, 94 Abs. 1 und 97 Abs. 1 und 2 hat der Antragsteller nach Maßgabe der folgenden Absätze jeweils eine Pauschalgebühr zu entrichten.
+(2) Die Pauschalgebühr für Anträge gemäß § 94 Abs. 1 beträgt 100 Euro.
+(3) Die Pauschalgebühr für Anträge gemäß § 86 Abs. 1 sowie § 97 Abs. 1 und 2 wird durch Gebührenkategorien abhängig vom geschätzten Auftragswert bzw. Auftragswert nach Maßgabe folgender Tabelle bestimmt:
+| Gebühren-kategorie | Geschätzter Auftragswert bzw. Auftragswert in Euro | Gebühr in Euro |
+| größer als | kleiner gleich |
+| 1 | 0 | 500 000 | 400 |
+| 2 | 500 000 | 1 500 000 | 2 000 |
+| 3 | 1 500 000 | Betrag gemäß § 11 Abs. 1*) | 5 500 |
+| 4 | Betrag gemäß § 11 Abs. 1*) | 15 000 000 | 15 000 |
+| 5 | 15 000 000 | 50 000 000 | 25 000 |
+| 6 | 50 000 000 | (keine Begrenzung) | 50 000 |
+*) Gegebenenfalls in der Fassung der Kundmachung gemäß § 11 Abs. 3; maßgeblich ist der Zeitpunkt der Einleitung des Konzessionsvergabeverfahrens.
+(4) Bezieht sich ein Antrag auf die Vergabe eines Loses, bestimmt sich die Gebührenkategorie gemäß Abs. 3 nach dem geschätzten Wert bzw. dem Wert des Loses.
+(5) Die Höhe der zu entrichtenden Pauschalgebühr gemäß Abs. 3 reduziert sich
+- 1. um 20% wenn derselbe Antragsteller zum selben Konzessionsvergabeverfahren bereits einen Antrag gemäß § 86 Abs. 1 oder gemäß § 97 Abs. 1 oder 2 eingebracht hat;
+- 2. um 50% wenn sich der Antrag gemäß § 86 Abs. 1 gegen eine der folgenden gesondert anfechtbaren Entscheidungen richtet: die Wahl des Vergabeverfahrens und die Ausschreibung;
+- 3. um 80% ab dem jeweils zweiten Antrag gemäß den §§ 86 Abs. 1 oder 97 Abs. 1 und 2, wenn sich eine Beschwerde auf die Vergabe mehrerer Lose eines Vorhabens bezieht, wobei zunächst das wertmäßig höchste Los zu vergebühren ist;
+- 4. um 80% ab dem zweiten Antrag gemäß § 97 Abs. 1, wenn in einer Beschwerde mehrere Anträge § 97 Abs. 1 betreffend dasselbe Konzessionsvergabeverfahren eingebracht werden.
+Kommen für einen Antrag mehrere Reduktionen in Betracht, ist einmalig die höchste Reduktion anzuwenden.
+(6) Sind für den Antragsteller aus vom Auftraggeber zur Verfügung stehenden Unterlagen die für die Gebührenberechnung notwendigen Informationen gemäß Abs. 3 nicht ersichtlich, hat der Antragsteller eine Pauschalgebühr in Höhe der Gebührenkategorie 1 gemäß Abs. 3 in Verbindung mit Abs. 5 zu entrichten. Für Anträge gemäß § 86 Abs. 1 sowie § 97 Abs. 1 und 2, die eine Behauptung gemäß § 80 Abs. 2 enthalten, und für allfällige Anträge, die infolge von gemäß § 80 Abs. 2 bis 5 erlangten Informationen in der Beschwerde gestellt werden, hat der Antragsteller einmalig eine Pauschalgebühr in Höhe der Gebührenkategorie 4 zu entrichten.
+(7) Enthält die Ausschreibung oder die Bekanntgabe eine unrichtige Gebührenkategorie gilt Folgendes:
+- 1. Ist die angegebene Gebührenkategorie höher als jene, die sich aus Abs. 3 ergibt, hat der Antragsteller nur Pauschalgebühren in jener Höhe zu entrichten, die sich aus der korrekten Gebührenkategorie gemäß Abs. 3 in Verbindung mit Abs. 5 ergeben; allenfalls bereits entrichtete Mehrbeträge sind zurückzuerstatten.
+- 2. Ist die angegebene Gebührenkategorie niedriger als jene, die sich aus Abs. 3 ergibt, hat der Antragsteller nur Pauschalgebühren in jener Höhe zu entrichten, die sich aus der angegebenen Gebührenkategorie unter Berücksichtigung von Abs. 5 ergeben.
+(8) Die Höhe der zu entrichtenden Pauschalgebühr gemäß Abs. 3 in Verbindung mit Abs. 5 bis 7 reduziert sich um 25% wenn der Antrag vor Durchführung der mündlichen Verhandlung oder, wenn keine mündliche Verhandlung durchgeführt wird, vor Erlassung des Erkenntnisses oder Beschlusses zurückgezogen wird. Bereits entrichtete Mehrbeträge sind zurückzuerstatten.
+(9) War dem Antragsteller die Entrichtung der Pauschalgebühr in ordnungsgemäßer Höhe aufgrund missbräuchlich unterbliebener oder missbräuchlich falscher Angaben durch den Auftraggeber nicht möglich, ist der Differenzbetrag zwischen der korrekt zu entrichtenden Pauschalgebühr gemäß Abs. 3 in Verbindung mit Abs. 5 und der aufgrund den Abs. 6 in Verbindung mit Abs. 5 bzw. Abs. 7 in Verbindung mit Abs. 5 tatsächlich entrichteten Pauschalgebühr dem Bundesverwaltungsgericht vom Auftraggeber zu erstatten.
+(10) Bieter- und Arbeitsgemeinschaften haben die Pauschalgebühr nur einmal zu entrichten.
+(11) Die Gebührenschuld entsteht im Zeitpunkt der Einbringung des Antrages; die Gebühr wird mit diesem Zeitpunkt fällig.
+(12) Die Pauschalgebühren sind durch Barzahlung, Einzahlung mit Erlagschein oder mittels Bankomatkarte oder Kreditkarte zu entrichten. Für die Entrichtung mittels Bankomatkarte oder Kreditkarte hat das Bundesverwaltungsgericht die technisch-organisatorischen Voraussetzungen festzulegen und entsprechend bekannt zu machen.
+(13) Für Anträge gemäß Abs. 1 und die Verfahren vor dem Bundesverwaltungsgericht fallen keine Gebühren nach dem Gebührengesetz 1957, BGBl. Nr. 267/1957, an.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR40206644","since":"2018-08-21"} -->
@@ -1040,11 +1087,11 @@ vorliegt.
 (2) Anträge auf Nachprüfung der Ausschreibung können über den in Abs. 1 genannten Zeitraum hinaus bis spätestens 7 Tage vor Ablauf der Angebotsfrist oder der Teilnahmeantragsfrist eingebracht werden, sofern diese Frist mehr als 17 Tage beträgt. Wenn die Ausschreibungsunterlagen nicht auf elektronischem Weg zur Verfügung gestellt, übermittelt bzw. bereitgestellt werden, tritt die Verlängerung der Nachprüfungsfrist erst ein, wenn die Angebotsfrist oder die Teilnahmeantragsfrist mehr als 22 Tage beträgt.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR40206647","since":"2018-08-21"} -->
+<!-- {"label":"§ 88","id":"NOR40275997","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Inhalt und Zulässigkeit des Nachprüfungsantrages**
 § 88. (1) Ein Antrag gemäß § 86 Abs. 1 hat jedenfalls zu enthalten:
-- 1. die Bezeichnung des betreffenden Konzessionsvergabeverfahrens sowie der angefochtenen gesondert anfechtbaren Entscheidung,
+- 1. die Darstellung der maßgeblichen Leistungsbeschaffung einschließlich – soweit sie dem Antragsteller bekannt ist bzw. bekannt sein kann – der Bezeichnung des betreffenden Konzessionsvergabeverfahrens sowie der angefochtenen gesondert anfechtbaren Entscheidung,
 - 2. die Bezeichnung des Auftraggebers, des Antragstellers und gegebenenfalls der vergebenden Stelle einschließlich deren elektronischer Adresse,
 - 3. eine Darstellung des maßgeblichen Sachverhaltes einschließlich des Interesses am Vertragsabschluss, insbesondere bei Bekämpfung der Zuschlagsentscheidung die Bezeichnung des für den Zuschlag in Aussicht genommenen Bieters,
 - 4. Angaben über den behaupteten drohenden oder bereits eingetretenen Schaden für den Antragsteller,
@@ -1053,32 +1100,34 @@ vorliegt.
 - 7. die Angaben, die erforderlich sind, um zu beurteilen, ob der Antrag rechtzeitig eingebracht wurde.
 (2) Der Antrag ist jedenfalls unzulässig, wenn
 - 1. er sich nicht gegen eine gesondert anfechtbare Entscheidung richtet, oder
-- 2. er nicht innerhalb der in § 87 genannten Fristen gestellt wird, oder
-- 3. er trotz Aufforderung zur Verbesserung nicht ordnungsgemäß vergebührt wurde.
+- 2. er nicht innerhalb der in § 87 genannten Fristen gestellt wird.
+(Anm.: Z 3 aufgehoben durch Art. 2 Z 47, BGBl. I Nr. 8/2026)
 (3) Wird ein Antrag gemäß § 86 Abs. 1 erst nach Zuschlagserteilung oder nach dem Widerruf des Konzessionsvergabeverfahrens gestellt, hat ihn das Bundesverwaltungsgericht als Antrag auf Feststellung gemäß § 97 Abs. 1 zu behandeln, wenn der Antragsteller von der Zuschlagserteilung oder vom Widerruf nicht wissen konnte und der Antrag innerhalb der in § 98 Abs. 2 genannten Frist eingebracht wurde. Der Antragsteller hat auf Aufforderung des Bundesverwaltungsgerichtes binnen einer von diesem angemessen gesetzten Frist näher zu bezeichnen, welche Feststellung gemäß § 97 Abs. 1 er beantragt. Wird bis zum Ablauf dieser Frist keine Feststellung gemäß § 97 Abs. 1 beantragt, ist der Antrag zurückzuweisen.
 (4) Enthält die Ausschreibung eine unrichtige Angabe über die zuständige Vergabekontrollbehörde, ist der Antrag auch dann innerhalb der in § 87 genannten Fristen gestellt, wenn er bei der in der Ausschreibung angegebenen Vergabekontrollbehörde eingebracht wurde. Enthält die Ausschreibung keine Angabe über die zuständige Vergabekontrollbehörde, ist der Antrag auch dann innerhalb der in § 87 genannten Fristen gestellt, wenn er bei einer nicht offenkundig unzuständigen Vergabekontrollbehörde eingebracht wurde.
+(5) Bei Vorlage einer Aufstellung des Auftraggebers gemäß § 80 Abs. 3 hat der Antragsteller binnen zehn Tagen nach Zustellung der Aufstellung die Beschwerde zu ergänzen und dabei insbesondere das Konzessionsvergabeverfahren zu bezeichnen sowie einen Antrag gegen eine gesondert anfechtbare Entscheidung in einem Konzessionsvergabeverfahren gemäß Abs. 1 Z 6 zu stellen. Die Beschwerde gilt als ursprünglich in dieser Form eingebracht.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40206648","since":"2018-08-21"} -->
+<!-- {"label":"§ 89","id":"NOR40275998","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Bekanntmachung der Verfahrenseinleitung und einer Verhandlung**
 § 89. (1) Der Eingang eines Nachprüfungsantrages ist vom Bundesverwaltungsgericht unverzüglich im Internet bekannt zu machen.
 (2) Die Bekanntmachung hat jedenfalls zu enthalten:
-- 1. die Bezeichnung des Auftraggebers und gegebenenfalls die Bezeichnung der vergebenden Stelle sowie die Bezeichnung des betroffenen Konzessionsvergabeverfahrens entsprechend den Angaben im Nachprüfungsantrag (§ 88 Abs. 1 Z 1 und 2),
+- 1. die Bezeichnung des Auftraggebers und gegebenenfalls die Bezeichnung der vergebenden Stelle sowie die Darstellung der maßgeblichen Leistungsbeschaffung und die Bezeichnung des betroffenen Konzessionsvergabeverfahrens entsprechend den Angaben im Nachprüfungsantrag (§ 88 Abs. 1 Z 1 und 2),
 - 2. die Bezeichnung der bekämpften gesondert anfechtbaren Entscheidung entsprechend den Angaben im Nachprüfungsantrag (§ 88 Abs. 1 Z 1) und
 - 3. den Hinweis auf die Präklusionsfolgen gemäß § 90 Abs. 3.
 (3) Der im Nachprüfungsantrag bezeichnete Auftraggeber und gegebenenfalls die vergebende Stelle ist vom Vorsitzenden des Senates unverzüglich vom Eingang des Nachprüfungsantrages zu verständigen; diese Verständigung hat die in Abs. 2 Z 1 und 2 genannten Angaben zu enthalten.
 (4) Im Falle der Bekämpfung einer Zuschlagsentscheidung ist jedenfalls der für den Zuschlag in Aussicht genommene Bieter vom Vorsitzenden des Senates unverzüglich vom Eingang des Nachprüfungsantrages zu verständigen; diese Verständigung hat die in Abs. 2 genannten Angaben zu enthalten.
 (5) Zudem ist auch die Anberaumung einer öffentlichen mündlichen Verhandlung im Internet kundzumachen; diese Kundmachung hat jedenfalls auch die in Abs. 2 vorgesehenen Angaben zu enthalten.
 (6) Im Falle der Bekämpfung einer Zuschlagsentscheidung ist der für den Zuschlag in Aussicht genommene Bieter von der Anberaumung einer öffentlichen mündlichen Verhandlung zu verständigen.
+(7) Im Fall einer Behauptung gemäß § 80 Abs. 2 ist die Bekanntmachung nach allfälliger Beschwerdeergänzung gemäß § 88 Abs. 5 zu aktualisieren.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40206649","since":"2018-08-21"} -->
+<!-- {"label":"§ 90","id":"NOR40275999","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Parteien des Nachprüfungsverfahrens**
 § 90. (1) Parteien des Nachprüfungsverfahrens vor dem Bundesverwaltungsgericht sind jedenfalls der Antragsteller und der Auftraggeber.
 (2) Parteien des Nachprüfungsverfahrens sind ferner jene Unternehmer, die durch die vom Antragsteller begehrte Entscheidung unmittelbar in ihren rechtlich geschützten Interessen nachteilig betroffen sein können (Antragsgegner); insbesondere ist im Falle der Bekämpfung der Zuschlagsentscheidung der für den Zuschlag in Aussicht genommene Bieter Partei des Nachprüfungsverfahrens.
-(3) Der in einer Zuschlagsentscheidung für den Zuschlag in Aussicht genommene Bieter verliert seine Parteistellung, wenn er seine begründeten Einwendungen gegen die vom Antragsteller begehrte Entscheidung nicht binnen zehn Tagen ab Zustellung der Verständigung über die Einleitung des Nachprüfungsverfahrens erhebt. Andere Parteien im Sinne des Abs. 2 verlieren ihre Parteistellung, wenn sie ihre begründeten Einwendungen gegen die vom Antragsteller begehrte Entscheidung nicht binnen zehn Tagen ab Bekanntmachung der Verfahrenseinleitung nach § 89 Abs. 1 erheben. Sofern eine mündliche Verhandlung vor Ablauf dieser Fristen stattfindet, können die Einwendungen spätestens in der mündlichen Verhandlung erhoben werden. § 42 Abs. 3 AVG gilt sinngemäß.
+(3) Der in einer Zuschlagsentscheidung für den Zuschlag in Aussicht genommene Bieter verliert seine Parteistellung, wenn er seine begründeten Einwendungen gegen die vom Antragsteller begehrte Entscheidung nicht binnen zehn Tagen ab Zustellung der Verständigung über die Einleitung des Nachprüfungsverfahrens erhebt. Andere Parteien im Sinne des Abs. 2 verlieren ihre Parteistellung, wenn sie ihre begründeten Einwendungen gegen die vom Antragsteller begehrte Entscheidung nicht binnen zehn Tagen ab Bekanntmachung der Verfahrenseinleitung nach § 89 Abs. 1 oder der Aktualisierung der Bekanntmachung gemäß § 89 Abs. 7 erheben. Sofern eine mündliche Verhandlung vor Ablauf dieser Fristen stattfindet, können die Einwendungen spätestens in der mündlichen Verhandlung erhoben werden. § 42 Abs. 3 AVG gilt sinngemäß.
 (4) Haben mehrere Unternehmer dieselbe gesondert anfechtbare Entscheidung des Auftraggebers angefochten, so kommt ihnen in allen Nachprüfungsverfahren betreffend diese Entscheidung Parteistellung zu.
 
 ## § 91
@@ -1092,10 +1141,10 @@ vorliegt.
 (3) Erklärt das Bundesverwaltungsgericht eine gesondert anfechtbare Entscheidung für nichtig, ist der Auftraggeber verpflichtet, in dem betreffenden Konzessionsvergabeverfahren mit den ihm zu Gebote stehenden Mitteln unverzüglich den der Rechtsanschauung des Bundesverwaltungsgerichtes entsprechenden Rechtszustand herzustellen.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR40206651","since":"2018-08-21"} -->
+<!-- {"label":"§ 92","id":"NOR40276000","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Entscheidungsfrist**
-§ 92. Über einen Antrag auf Nichtigerklärung von Entscheidungen eines Auftraggebers ist unverzüglich, längstens jedoch binnen sechs Wochen nach Einlangen des Antrages zu entscheiden.
+§ 92. Über einen Antrag auf Nichtigerklärung von Entscheidungen eines Auftraggebers ist unverzüglich, längstens jedoch binnen sechs Wochen nach Einlangen des Antrages zu entscheiden. Im Fall einer Aufforderung an den Auftraggeber gemäß § 80 Abs. 3 verlängert sich die Frist um zwei Wochen.
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR40206652","since":"2018-08-21"} -->
@@ -1104,48 +1153,51 @@ vorliegt.
 § 93. Im Nachprüfungsverfahren gilt § 35 AVG mit der Maßgabe, dass die Höchstgrenze für Mutwillensstrafen ein Prozent des geschätzten Wertes, höchstens jedoch 40 000 Euro, beträgt. Für die Bemessung der Mutwillensstrafe ist § 19 des Verwaltungsstrafgesetzes 1991 – VStG, BGBl. Nr. 52/1991, sinngemäß anzuwenden.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40206653","since":"2018-08-21"} -->
+<!-- {"label":"§ 94","id":"NOR40276001","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **3. Abschnitt**
 **Einstweilige Verfügungen**
 **Antragstellung**
 § 94. (1) Das Bundesverwaltungsgericht hat auf Antrag eines Unternehmers, dem die Antragsvoraussetzungen nach § 86 Abs. 1 nicht offensichtlich fehlen, durch einstweilige Verfügung unverzüglich vorläufige Maßnahmen anzuordnen, die nötig und geeignet erscheinen, um eine durch die behauptete Rechtswidrigkeit einer gesondert anfechtbaren Entscheidung entstandene oder unmittelbar drohende Schädigung von Interessen des Antragstellers zu beseitigen oder zu verhindern.
 (2) Der Antrag auf Erlassung einer einstweiligen Verfügung hat zu enthalten:
-- 1. die genaue Bezeichnung des betreffenden Konzessionsvergabeverfahrens, der gesondert anfechtbaren Entscheidung sowie des Auftraggebers, des Antragstellers und gegebenenfalls der vergebenden Stelle einschließlich deren elektronischer Adresse,
-- 2. eine Darstellung des maßgeblichen Sachverhaltes sowie des Vorliegens der in § 86 Abs. 1 genannten Voraussetzungen,
-- 3. die genaue Bezeichnung der behaupteten Rechtswidrigkeit,
-- 4. die genaue Darlegung der unmittelbar drohenden Schädigung der Interessen des Antragstellers und eine Glaubhaftmachung der maßgeblichen Tatsachen,
-- 5. die genaue Bezeichnung der begehrten vorläufigen Maßnahme und
-- 6. die Angaben, die erforderlich sind, um zu beurteilen, ob der Antrag rechtzeitig eingebracht wurde.
+- 1. die Darstellung der maßgeblichen Leistungsbeschaffung einschließlich – soweit sie dem Antragsteller bekannt ist bzw. bekannt sein kann – der Bezeichnung des betreffenden Konzessionsvergabeverfahrens sowie der gesondert anfechtbaren Entscheidung,
+- 2. die Bezeichnung des Auftraggebers, des Antragstellers und gegebenenfalls der vergebenden Stelle einschließlich deren elektronischer Adressen,
+- 3. eine Darstellung des maßgeblichen Sachverhaltes sowie des Vorliegens der in § 86 Abs. 1 genannten Voraussetzungen,
+- 4. die genaue Bezeichnung der behaupteten Rechtswidrigkeit,
+- 5. die genaue Darlegung der unmittelbar drohenden Schädigung der Interessen des Antragstellers und eine Glaubhaftmachung der maßgeblichen Tatsachen,
+- 6. die genaue Bezeichnung der begehrten vorläufigen Maßnahme und
+- 7. die Angaben, die erforderlich sind, um zu beurteilen, ob der Antrag rechtzeitig eingebracht wurde.
 (3) Wenn noch kein Nachprüfungsantrag zur Bekämpfung der geltend gemachten Rechtswidrigkeit gestellt wurde, ist der Antrag auf Erlassung einer einstweiligen Verfügung nur zulässig, wenn er vor Ablauf der in § 87 genannten Fristen für die Geltendmachung der betreffenden Rechtswidrigkeit eingebracht wird.
-(4) Wird ein Antrag auf Erlassung einer einstweiligen Verfügung zwar rechtzeitig gestellt, in weiterer Folge aber bis zum Ablauf der in § 87 genannten Fristen kein Nachprüfungsantrag zur Bekämpfung der im Antrag auf Erlassung einer einstweiligen Verfügung bezeichneten Rechtswidrigkeit gestellt oder ein bereits gestellter Nachprüfungsantrag nach Ablauf der Antragsfrist wieder zurückgezogen, ist das Verfahren zur Erlassung einer einstweiligen Verfügung formlos einzustellen. Eine allenfalls erlassene einstweilige Verfügung tritt in diesem Fall mit Ablauf der in § 87 genannten Fristen bzw. mit dem Zeitpunkt der Zurückziehung des Nachprüfungsantrages außer Kraft. Der Antragsteller und der Auftraggeber sind vom Außerkrafttreten der einstweiligen Verfügung zu verständigen.
-(5) Das Bundesverwaltungsgericht hat den Auftraggeber und gegebenenfalls die vergebende Stelle vom Einlangen eines Antrages auf Erlassung einer einstweiligen Verfügung, mit dem die Untersagung der Erteilung des Zuschlages, die Untersagung des Widerrufes oder die Unterlassung der Angebotsöffnung begehrt wird, unverzüglich zu verständigen. Anträgen auf Erlassung einer einstweiligen Verfügung, die die Untersagung der Erteilung des Zuschlages, die Untersagung des Widerrufes oder die Unterlassung der Angebotsöffnung begehren, kommt ab Zugang der Verständigung vom Einlangen des Antrages bis zur Entscheidung über den Antrag aufschiebende Wirkung zu. Der Auftraggeber bzw. die vergebende Stelle darf bis zur Entscheidung über den Antrag
-- 1. den Zuschlag nicht erteilen bzw.
-- 2. das Konzessionsvergabeverfahren nicht widerrufen, bzw.
+(4) Wird ein Antrag auf Erlassung einer einstweiligen Verfügung zwar rechtzeitig gestellt, in weiterer Folge aber bis zum Ablauf der in § 87 genannten Fristen kein Nachprüfungsantrag zur Bekämpfung der im Antrag auf Erlassung einer einstweiligen Verfügung bezeichneten Rechtswidrigkeit gestellt oder ein bereits gestellter Nachprüfungsantrag nach Ablauf der Antragsfrist wieder zurückgezogen, ist das Verfahren zur Erlassung einer einstweiligen Verfügung mit Beschluss einzustellen. Eine allenfalls erlassene einstweilige Verfügung tritt in diesem Fall mit Ablauf der in § 87 genannten Fristen bzw. mit dem Zeitpunkt der Zurückziehung des Nachprüfungsantrages außer Kraft. Der Antragsteller und der Auftraggeber sind vom Außerkrafttreten der einstweiligen Verfügung zu verständigen.
+(5) Das Bundesverwaltungsgericht hat den Auftraggeber und gegebenenfalls die vergebende Stelle vom Einlangen eines Antrages auf Erlassung einer einstweiligen Verfügung, mit dem die Untersagung der Erteilung des Zuschlages, die Untersagung des Widerrufes oder die Unterlassung der Angebotsöffnung begehrt wird, unverzüglich zu verständigen.
+(6) Anträgen auf Erlassung einer einstweiligen Verfügung, die die Untersagung der Erteilung des Zuschlages, die Untersagung der Erklärung des Widerrufes oder die Unterlassung der Angebotsöffnung begehren, kommt ab Zugang der Verständigung gemäß Abs. 5 vom Einlangen des Antrages bis zur Entscheidung über den Antrag aufschiebende Wirkung zu. Der Auftraggeber bzw. die vergebende Stelle darf bis zur Entscheidung über den Antrag
+- 1. bei sonstiger Nichtigkeit den Zuschlag nicht erteilen bzw.
+- 2. bei sonstiger Unwirksamkeit das Konzessionsvergabeverfahren nicht widerrufen, bzw.
 - 3. die Angebote nicht öffnen.
-(6) Das Bundesverwaltungsgericht hat in der Verständigung an den Auftraggeber und gegebenenfalls an die vergebende Stelle vom Einlangen eines Antrages auf Erlassung einer einstweiligen Verfügung auf die Rechtsfolgen der Antragstellung gemäß § 95 Abs. 2 hinzuweisen.
-(7) Ein Antrag auf Erlassung einer einstweiligen Verfügung ist unzulässig, wenn trotz Aufforderung zur Verbesserung der Antrag nicht ordnungsgemäß vergebührt wurde.
+(7) Enthält der Antrag eine Behauptung gemäß § 80 Abs. 3, erstrecken sich die Wirkungen gemäß Abs. 6 auf alle aufgrund der Angaben des Antragstellers gemäß § 94 Abs. 2 Z 1 in Betracht kommenden Konzessionsvergabeverfahren im Oberschwellenbereich. Für Konzessionsvergabeverfahren, für die im Zeitpunkt der Einbringung des Antrages auf Erlassung einer einstweiligen Verfügung eine Bekanntmachung veröffentlicht war, gelten die Wirkungen gemäß Abs. 6 jedenfalls nur, wenn im Antrag auf Erlassung der einstweiligen Verfügung das Konzessionsvergabeverfahren wie in der Bekanntmachung bezeichnet ist.
+(8) Das Bundesverwaltungsgericht hat in der Verständigung an den Auftraggeber und gegebenenfalls an die vergebende Stelle vom Einlangen eines Antrages auf Erlassung einer einstweiligen Verfügung auf die Rechtsfolgen der Antragstellung gemäß § 95 Abs. 2 hinzuweisen.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40206654","since":"2018-08-21"} -->
+<!-- {"label":"§ 95","id":"NOR40276002","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Erlassung der einstweiligen Verfügung**
 § 95. (1) Vor der Erlassung einer einstweiligen Verfügung hat das Bundesverwaltungsgericht die voraussehbaren Folgen der zu treffenden Maßnahme für alle möglicherweise geschädigten Interessen des Antragstellers, der sonstigen Bewerber oder Bieter und des Auftraggebers sowie ein allfälliges besonderes öffentliches Interesse an der Fortführung des Konzessionsvergabeverfahrens gegeneinander abzuwägen. Ergibt diese Abwägung ein Überwiegen der nachteiligen Folgen einer einstweiligen Verfügung, ist der Antrag auf Erlassung der einstweiligen Verfügung abzuweisen.
 (2) Ein entgegen einer Anordnung in einer einstweiligen Verfügung erteilter Zuschlag bzw. erfolgter Widerruf des Konzessionsvergabeverfahrens ist absolut nichtig bzw. unwirksam.
-(3) Mit einer einstweiligen Verfügung können das gesamte Konzessionsvergabeverfahren oder einzelne Entscheidungen des Auftraggebers bis zur Entscheidung des Bundesverwaltungsgerichtes über eine allfällige Nichtigerklärung vorübergehend ausgesetzt oder sonstige geeignete Maßnahmen angeordnet werden. Dabei ist die jeweils gelindeste noch zum Ziel führende vorläufige Maßnahme zu verfügen.
+(3) Mit einer einstweiligen Verfügung können das gesamte Konzessionsvergabeverfahren oder einzelne Entscheidungen des Auftraggebers bis zur Entscheidung des Bundesverwaltungsgerichtes über eine allfällige Nichtigerklärung vorübergehend ausgesetzt oder sonstige geeignete Maßnahmen angeordnet werden. Dabei ist die jeweils gelindeste noch zum Ziel führende vorläufige Maßnahme zu verfügen. Hat der Auftraggeber trotz Aufforderung gemäß § 80 Abs. 3 keine Aufstellung und auch keine Leermeldung rechtzeitig erstattet, kann in einer einstweiligen Verfügung das betroffene Konzessionsvergabeverfahren unter Bezugnahme auf die Leistungsbeschaffung umschrieben werden.
 (4) In einer einstweiligen Verfügung ist die Zeit, für welche diese Verfügung getroffen wird, zu bestimmen. Die einstweilige Verfügung tritt nach Ablauf der bestimmten Zeit, spätestens jedoch mit der Entscheidung des Bundesverwaltungsgerichtes über den Antrag auf Nichtigerklärung außer Kraft, in dem die betreffende Rechtswidrigkeit geltend gemacht wird. Das Bundesverwaltungsgericht hat die einstweilige Verfügung unverzüglich auf Antrag oder von Amts wegen aufzuheben, sobald die Voraussetzungen, die zu ihrer Erlassung geführt haben, weggefallen sind. Das Bundesverwaltungsgericht hat die einstweilige Verfügung unverzüglich auf Antrag oder von Amts wegen zu erstrecken, wenn die Voraussetzungen, die zu ihrer Erlassung geführt haben, nach Ablauf der bestimmten Zeit fortbestehen.
 (5) Einstweilige Verfügungen sind sofort vollstreckbar.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40206655","since":"2018-08-21"} -->
+<!-- {"label":"§ 96","id":"NOR40276003","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Verfahrensrechtliche Bestimmungen**
 § 96. (1) Parteien des Verfahrens zur Erlassung einer einstweiligen Verfügung sind der Antragsteller und der Auftraggeber.
-(2) Über einen Antrag auf Erlassung einer einstweiligen Verfügung ist unverzüglich, längstens jedoch binnen 10 Tagen nach Einlangen des Antrages zu entscheiden. Musste der Antrag zur Verbesserung zurückgestellt werden, ist über ihn längstens binnen 15 Tagen zu entscheiden. Die Frist ist gewahrt, wenn die Erledigung an alle Parteien nachweislich vor ihrem Ablauf abgesendet wurde.
-(3) In Verfahren betreffend die Erlassung einer einstweiligen Verfügung gilt § 35 AVG mit der Maßgabe, dass die Höchstgrenze für Mutwillensstrafen ein Prozent des geschätzten Wertes, höchstens jedoch 40 000 Euro, beträgt. Für die Bemessung der Mutwillensstrafe ist § 19 VStG sinngemäß anzuwenden.
+(2) Über einen Antrag auf Erlassung einer einstweiligen Verfügung ist unverzüglich, längstens jedoch binnen 10 Tagen nach Einlangen des Antrages zu entscheiden. Musste der Antrag zur Verbesserung zurückgestellt werden, ist über ihn längstens binnen 15 Tagen zu entscheiden. Im Fall einer Aufforderung an den Auftraggeber gemäß § 80 Abs. 3 verlängert sich die Frist um 14 Tage. Die Frist ist gewahrt, wenn die Erledigung an alle Parteien nachweislich vor ihrem Ablauf abgesendet wurde.
+(3) Bei Vorlage einer Aufstellung des Auftraggebers gemäß § 80 Abs. 3 hat der Antragsteller binnen zehn Tagen nach Zustellung der Aufstellung die Beschwerde zu ergänzen und dabei insbesondere das Konzessionsvergabeverfahren sowie die gesondert anfechtbare Entscheidung zu bezeichnen. Die Beschwerde gilt als ursprünglich in dieser Form eingebracht.
+(4) In Verfahren betreffend die Erlassung einer einstweiligen Verfügung gilt § 35 AVG mit der Maßgabe, dass die Höchstgrenze für Mutwillensstrafen ein Prozent des geschätzten Wertes, höchstens jedoch 40 000 Euro, beträgt. Für die Bemessung der Mutwillensstrafe ist § 19 VStG sinngemäß anzuwenden.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR40206656","since":"2018-08-21"} -->
+<!-- {"label":"§ 97","id":"NOR40276004","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **4. Abschnitt**
 **Feststellungsverfahren**
@@ -1155,20 +1207,20 @@ vorliegt.
 - 2. die Durchführung eines Konzessionsvergabeverfahrens ohne vorherige Bekanntmachung wegen eines Verstoßes gegen dieses Bundesgesetz, die hierzu ergangenen Verordnungen oder unmittelbar anwendbares Unionsrecht rechtswidrig war, oder
 - 3. die Zuschlagserteilung ohne Mitteilung der Zuschlagsentscheidung wegen eines Verstoßes gegen dieses Bundesgesetz, die hierzu ergangenen Verordnungen oder unmittelbar anwendbares Unionsrecht rechtswidrig war, oder
 - 4. der Widerruf eines Konzessionsvergabeverfahrens wegen eines Verstoßes gegen dieses Bundesgesetz, die hierzu ergangenen Verordnungen oder unmittelbar anwendbares Unionsrecht rechtswidrig war.
-Der Antragsteller kann in einem Antrag mehrere Feststellungen gemäß § 78 Abs. 3 Z 1, 3 und 4 beantragen. Bei einem Antrag auf Feststellung gemäß Z 1, 3 und 4 kann der Auftraggeber die Feststellung beantragen, dass der Antragsteller auch bei Einhaltung der entsprechenden Bestimmungen keine echte Chance auf Erteilung des Zuschlages gehabt hätte. Bei einem Antrag auf Feststellung gemäß Z 2 und 3 kann der Auftraggeber beantragen, von der Nichtigerklärung des Vertrages abzusehen oder den Vertrag frühestens mit dem Zeitpunkt der Entscheidung des Bundesverwaltungsgerichtes aufzuheben.
+Der Antragsteller kann in einem Antrag mehrere Feststellungen gemäß Z 1 bis 3 beantragen. Bei einem Antrag auf Feststellung gemäß Z 1, 3 und 4 kann der Auftraggeber die Feststellung beantragen, dass der Antragsteller auch bei Einhaltung der entsprechenden Bestimmungen keine echte Chance auf Erteilung des Zuschlages gehabt hätte. Bei einem Antrag auf Feststellung gemäß Z 2 und 3 kann der Auftraggeber beantragen, von der Nichtigerklärung des Vertrages abzusehen oder den Vertrag frühestens mit dem Zeitpunkt der Entscheidung des Bundesverwaltungsgerichtes aufzuheben.
 (2) Ein Bieter, der ein Interesse am Abschluss eines dem Anwendungsbereich dieses Bundesgesetzes unterliegenden Vertrages hatte und dem durch das Vorgehen des Auftraggebers ein Schaden entstanden ist oder zu entstehen droht, kann die Feststellung beantragen, dass der Auftraggeber nach erheblicher Überschreitung der Zuschlagsfrist und entgegen dem Ersuchen des Bieters um Fortführung des Verfahrens ein Verfahren weder durch einen Widerruf oder eine Zuschlagserteilung beendet noch das Verfahren in angemessener Weise fortgeführt hat.
 (3) Werden hinsichtlich desselben Konzessionsvergabeverfahrens Feststellungsanträge nach Abs. 1 von mehreren Unternehmern gestellt, hat das Bundesverwaltungsgericht die Verfahren nach Möglichkeit zur gemeinsamen Verhandlung und Entscheidung zu verbinden. Eine getrennte Verfahrensführung ist jedenfalls zulässig, wenn dies im Interesse der Zweckmäßigkeit, Einfachheit und Kostenersparnis gelegen ist.
 (4) Wird während eines anhängigen Nachprüfungsverfahrens der Zuschlag erteilt oder das Konzessionsvergabeverfahren widerrufen, ist das Verfahren vor dem Bundesverwaltungsgericht auf Antrag des Unternehmers, der den Nachprüfungsantrag gestellt hat, als Feststellungsverfahren weiterzuführen. Dies gilt auch, wenn
-- 1. ein Beschluss oder Erkenntnis des Bundesverwaltungsgerichtes über den Antrag auf Nichtigerklärung einer Auftraggeberentscheidung vom Verfassungsgerichtshof oder vom Verwaltungsgerichtshof aufgehoben wurde und vor der Entscheidung des Verfassungsgerichtshofes oder des Verwaltungsgerichtshofes der Zuschlag erteilt oder das Konzessionsvergabeverfahren widerrufen worden ist, oder
+- 1. ein Beschluss oder Erkenntnis des Bundesverwaltungsgerichtes über den Antrag auf Nichtigerklärung einer Auftraggeberentscheidung vom Verfassungsgerichtshof oder vom Verwaltungsgerichtshof aufgehoben wurde und vor der Entscheidung des Verfassungsgerichtshofes oder des Verwaltungsgerichtshofes der Zuschlag erteilt oder das Konzessionsvergabeverfahren widerrufen worden ist oder
 - 2. eine Wiederaufnahme des Verfahrens oder Wiedereinsetzung in den vorigen Stand in Bezug auf ein Nachprüfungsverfahren bewilligt oder verfügt wurde und vor der Entscheidung des Bundesverwaltungsgerichtes, des Verfassungsgerichtshofes oder des Verwaltungsgerichtshofes der Zuschlag erteilt oder das Konzessionsvergabeverfahren widerrufen worden ist.
-Bis zur Stellung eines Antrages gemäß dem ersten Satz ruht das Verfahren. Ein solcher Antrag ist binnen sechs Wochen ab dem Zeitpunkt einzubringen, in dem der Antragsteller vom Zuschlag bzw. vom Widerruf Kenntnis erlangt hat oder Kenntnis erlangen hätte können, längstens jedoch innerhalb eines Zeitraumes von sechs Monaten, nachdem der Zuschlag erteilt oder das Konzessionsvergabeverfahren widerrufen wurde. Die Zeit eines Verfahrens vor dem Verfassungsgerichtshof oder vor dem Verwaltungsgerichtshof ist in die Frist nicht einzurechnen. Wird bis zum Ablauf der Frist kein Antrag im Sinne dieses Absatzes gestellt, ist das Verfahren formlos einzustellen.
+Bis zur Stellung eines Antrages gemäß dem ersten Satz ruht das Verfahren. Ein solcher Antrag ist binnen sechs Wochen ab dem Zeitpunkt einzubringen, in dem der Antragsteller vom Zuschlag bzw. vom Widerruf Kenntnis erlangt hat oder Kenntnis erlangen hätte können, längstens jedoch innerhalb eines Zeitraumes von sechs Monaten, nachdem der Zuschlag erteilt oder das Konzessionsvergabeverfahren widerrufen wurde. Die Zeit eines Verfahrens vor dem Verfassungsgerichtshof oder vor dem Verwaltungsgerichtshof ist in die Frist nicht einzurechnen. Wird bis zum Ablauf der Frist kein Antrag im Sinne dieses Absatzes gestellt, ist das Verfahren mit Beschluss einzustellen.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40206657","since":"2018-08-21"} -->
+<!-- {"label":"§ 98","id":"NOR40276005","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Inhalt und Zulässigkeit des Feststellungsantrages**
 § 98. (1) Ein Antrag gemäß § 97 Abs. 1, 2 oder 4 hat jedenfalls zu enthalten:
-- 1. die Bezeichnung des betreffenden Konzessionsvergabeverfahrens,
+- 1. die Darstellung der maßgeblichen Leistungsbeschaffung einschließlich – soweit sie dem Antragsteller bekannt ist bzw. bekannt sein kann – der Bezeichnung des betreffenden Konzessionsvergabeverfahrens,
 - 2. die Bezeichnung des Auftraggebers oder der vergebenden Stelle und des Antragstellers einschließlich deren elektronischer Adresse,
 - 3. soweit dies zumutbar ist, die genaue Bezeichnung des allfälligen Zuschlagsempfängers,
 - 4. die Darstellung des maßgeblichen Sachverhaltes einschließlich des Interesses am Vertragsabschluss,
@@ -1179,17 +1231,17 @@ Bis zur Stellung eines Antrages gemäß dem ersten Satz ruht das Verfahren. Ein 
 (2) Anträge gemäß § 97 Abs. 1 sind binnen sechs Monaten ab dem Zeitpunkt einzubringen, in dem der Antragsteller vom Zuschlag bzw. vom Widerruf Kenntnis erlangt hat oder Kenntnis erlangen hätte können.
 (3) Enthält die Ausschreibung eine unrichtige Angabe über die zuständige Vergabekontrollbehörde, ist der Antrag auch dann innerhalb der in den Abs. 2 genannten Frist gestellt, wenn er bei der in der Ausschreibung angegebenen Vergabekontrollbehörde eingebracht wurde. Enthält die Ausschreibung keine Angabe über die zuständige Vergabekontrollbehörde, ist der Antrag auch dann innerhalb der in Abs. 2 genannten Frist gestellt, wenn er bei einer nicht offenkundig unzuständigen Vergabekontrollbehörde eingebracht wurde.
 (4) Ein Antrag auf Feststellung gemäß § 97 Abs. 1 ist unzulässig, sofern der behauptete Verstoß im Rahmen eines Nachprüfungsverfahrens hätte geltend gemacht werden können.
-(5) Ein Antrag auf Feststellung gemäß § 97 Abs. 1 oder 2 ist unzulässig, wenn trotz Aufforderung zur Verbesserung der Antrag nicht ordnungsgemäß vergebührt wurde.
+(5) Bei Vorlage einer Aufstellung des Auftraggebers gemäß § 80 Abs. 3 hat der Antragsteller binnen zehn Tagen nach Zustellung der Aufstellung die Beschwerde zu ergänzen und dabei insbesondere das Konzessionsvergabeverfahren zu bezeichnen sowie das Begehren gemäß Abs. 1 Z 7 zu stellen. Die Beschwerde gilt als ursprünglich in dieser Form eingebracht.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40206658","since":"2018-08-21"} -->
+<!-- {"label":"§ 99","id":"NOR40276006","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Verfahrensrechtliche Bestimmungen**
 § 99. (1) Parteien eines Feststellungsverfahrens nach § 78 Abs. 3 und 4 sind der Antragsteller, der Auftraggeber und ein allfälliger Zuschlagsempfänger. Parteien eines Feststellungsverfahrens nach § 78 Abs. 5 sind der Antragsteller, der Auftraggeber und alle im Konzessionsvergabeverfahren verbliebenen Bieter.
-(2) Über einen Antrag auf Feststellung gemäß § 97 Abs. 1 und 2 ist unverzüglich, längstens jedoch binnen sechs Wochen nach Einlangen des Antrages zu entscheiden.
+(2) Über einen Antrag auf Feststellung gemäß § 97 Abs. 1 und 2 ist unverzüglich, längstens jedoch binnen sechs Wochen nach Einlangen des Antrages zu entscheiden. Im Fall einer Aufforderung an den Auftraggeber gemäß § 80 Abs. 3 verlängert sich die Frist um 14 Tage.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40207123","since":"2019-03-01"} -->
+<!-- {"label":"§ 100","id":"NOR40276007","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Feststellung von Rechtsverstößen, Nichtigerklärung und Verhängung von Sanktionen**
 § 100. (1) Das Bundesverwaltungsgericht hat eine Feststellung gemäß § 78 Abs. 3 Z 1 und Abs. 4 Z 1 nur dann zu treffen, wenn die Rechtswidrigkeit für den Ausgang des Konzessionsvergabeverfahrens von wesentlichem Einfluss war.
@@ -1208,8 +1260,8 @@ eingebracht wurde.
 - 1. im Oberschwellenbereich gemäß § 32 und § 33 Abs. 4 bzw.
 - 2. im Unterschwellenbereich gemäß § 36 Abs. 3 (Anm. 1)
 bekannt gemacht hat und der Zuschlag nach Ablauf einer Frist von zehn Tagen nach der erstmaligen Verfügbarkeit der Bekanntmachung erteilt worden ist.
-(9) Wenn das Bundesverwaltungsgericht von der Nichtigerklärung oder Aufhebung des Vertrages abgesehen hat, oder den Vertrag nur teilweise, mit dem Zeitpunkt seiner Entscheidung oder zu einem späteren Zeitpunkt aufgehoben hat, dann ist eine Geldbuße über den Auftraggeber zu verhängen, die wirksam, angemessen und abschreckend sein muss. Dasselbe gilt für jene Fälle, in denen der Antrag gemäß § 97 Abs. 1 Z 2 bis 4 nach den in Abs. 7 genannten Fristen eingebracht wurde und das Bundesverwaltungsgericht eine Rechtswidrigkeit feststellt.
-(10) Die Höchstgrenze für eine Geldbuße beträgt 20%, im Unterschwellenbereich 10% des Wertes der Konzession. Wird ein Vertrag trotz festgestellter Rechtswidrigkeit nur teilweise, mit dem Zeitpunkt der Entscheidung des Bundesverwaltungsgerichtes oder zu einem späteren Zeitpunkt aufgehoben, ist die Höchstgrenze von jenem Teil der Auftragssumme des Vertrages zu berechnen, der dem Teil des Vertrages entspricht, der nicht aufgehoben wurde. Das Bundesverwaltungsgericht hat bei der Verhängung der Geldbuße die Schwere des Verstoßes, die Vorgangsweise des Auftraggebers sowie sinngemäß die Erschwerungs- und Milderungsgründe gemäß § 5 des Verbandsverantwortlichkeitsgesetzes – VbVG, BGBl. I Nr. 151/2005, heranzuziehen. Geldbußen fließen dem Fonds zur Förderung der wissenschaftlichen Forschung (§ 2 des Forschungs- und Technologieförderungsgesetzes – FTFG, BGBl. Nr. 434/1982) zu.
+(9) Wenn das Bundesverwaltungsgericht von der Nichtigerklärung oder Aufhebung des Vertrages abgesehen hat, oder den Vertrag nur teilweise mit dem Zeitpunkt seiner Entscheidung oder zu einem späteren Zeitpunkt aufgehoben hat, dann ist eine Geldbuße über den Auftraggeber zu verhängen, die wirksam, angemessen und abschreckend sein muss. Dasselbe gilt für jene Fälle, in denen der Antrag gemäß § 97 Abs. 1 Z 2 bis 4 nach den in Abs. 7 genannten Fristen eingebracht wurde und das Bundesverwaltungsgericht eine Rechtswidrigkeit feststellt.
+(10) Die Höchstgrenze für eine Geldbuße beträgt 20%, im Unterschwellenbereich 10% des Wertes der Konzession. Wird ein Vertrag trotz festgestellter Rechtswidrigkeit nur teilweise mit dem Zeitpunkt der Entscheidung des Bundesverwaltungsgerichtes oder zu einem späteren Zeitpunkt aufgehoben, ist die Höchstgrenze von jenem Teil der Auftragssumme des Vertrages zu berechnen, der dem Teil des Vertrages entspricht, der nicht aufgehoben wurde. Das Bundesverwaltungsgericht hat bei der Verhängung der Geldbuße die Schwere des Verstoßes, die Vorgangsweise des Auftraggebers sowie sinngemäß die Erschwerungs- und Milderungsgründe gemäß § 5 des Verbandsverantwortlichkeitsgesetzes – VbVG, BGBl. I Nr. 151/2005, heranzuziehen. Geldbußen fließen dem Fonds zur Förderung der wissenschaftlichen Forschung (§ 2 des Forschungs- und Technologieförderungsgesetzes – FTFG, BGBl. Nr. 434/1982) zu.
 (________________
 Anm. 1: Art. 5 Z 6 des BGBl. I Nr. 65/2018 lautet: „In § 100 Abs. 8 wird in der lit. b der Verweis „36 Abs. 4“durch den Verweis „36 Abs. 3“ ersetzt.“. Abs. 8 ist jedoch nicht in Litera gegliedert. Gemeint wird offensichtlich Z 2 sein.)
 
@@ -1222,7 +1274,7 @@ Anm. 1: Art. 5 Z 6 des BGBl. I Nr. 65/2018 lautet: „In § 100 Abs. 8 wird in d
 - 2. das Interesse der Bieter an der Fortführung des Konzessionsvergabeverfahrens das Interesse des Auftraggebers – auch unter der Berücksichtigung der allfälligen betroffenen öffentlichen Interessen – an der Beendigung des Konzessionsvergabeverfahrens überwiegt.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR40206661","since":"2018-08-21"} -->
+<!-- {"label":"§ 102","id":"NOR40276008","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **3. Teil**
 **Außerstaatliche Kontrolle, Statistik, Verpflichtungen nach Zuschlagserteilung und zivilrechtliche Bestimmungen**
@@ -1230,27 +1282,27 @@ Anm. 1: Art. 5 Z 6 des BGBl. I Nr. 65/2018 lautet: „In § 100 Abs. 8 wird in d
 **Außerstaatliche Kontrolle, statistische Verpflichtungen**
 **Korrekturmechanismus und Verfahren der Republik Österreich mit der Kommission**
 § 102. (1) Wenn die Kommission in Angelegenheiten des öffentlichen Auftragswesens die Republik Österreich zur Stellungnahme auffordert, oder die Republik Österreich auffordert, einen vermeintlichen Verstoß gegen die im Unionsrecht enthaltenen Vergabevorschriften zu beseitigen, so ist nach Maßgabe der folgenden Absätze vorzugehen.
-(2) Der Bundesminister für Europa, Integration und Äußeres hat für die rasche Weiterleitung von Informationen im Verkehr zwischen der Republik Österreich einerseits und der Kommission andererseits zu sorgen. Schreiben der Kommission in Angelegenheiten des öffentlichen Auftragswesens sind vom Bundesminister für Europa, Integration und Äußeres unverzüglich an den Bundeskanzler und den Bundesminister für Verfassung, Reformen, Deregulierung, und Justiz weiterzuleiten. Sofern es sich um Auftraggeber handelt, die in den Vollziehungsbereich eines Landes fallen, ist die jeweilige Landesregierung zu informieren. Österreichische Stellungnahmen gegenüber der Kommission sind auf der Grundlage der vom Auftraggeber und von allenfalls betroffenen Unternehmern vorzulegenden schriftlichen Unterlagen des Konzessionsvergabeverfahrens, gegebenenfalls nach Anhörung des Auftraggebers bzw. allfällig beteiligter Unternehmer, vom Bundesminister für Verfassung, Reformen, Deregulierung, und Justiz vorzubereiten und vom Bundeskanzler abzugeben.
-(3) Soweit der Republik Österreich nach den Vorschriften des Unionsrechtes Mitteilungspflichten gegenüber der Kommission obliegen, hat der betroffene Auftraggeber bzw. die vergebende Stelle oder der betroffene Unternehmer dem Bundesminister für Verfassung, Reformen, Deregulierung, und Justiz spätestens zehn Tage nach Eingang der genannten Aufforderung zwecks Weiterleitung an die Kommission folgende Unterlagen vorzulegen:
+(2) Die Bundesministerin für europäische und internationale Angelegenheiten hat für die rasche Weiterleitung von Informationen im Verkehr zwischen der Republik Österreich einerseits und der Kommission andererseits zu sorgen. Schreiben der Kommission in Angelegenheiten des öffentlichen Auftragswesens sind von der Bundesministerin für europäische und internationale Angelegenheiten unverzüglich an den Bundeskanzler und die Bundesministerin für Justiz weiterzuleiten. Sofern es sich um Auftraggeber handelt, die in den Vollziehungsbereich eines Landes fallen, ist die jeweilige Landesregierung zu informieren. Österreichische Stellungnahmen gegenüber der Kommission sind auf der Grundlage der vom Auftraggeber und von allenfalls betroffenen Unternehmern vorzulegenden schriftlichen Unterlagen des Konzessionsvergabeverfahrens, gegebenenfalls nach Anhörung des Auftraggebers bzw. allfällig beteiligter Unternehmer, von der Bundesministerin für Justiz vorzubereiten und vom Bundeskanzler abzugeben.
+(3) Soweit der Republik Österreich nach den Vorschriften des Unionsrechtes Mitteilungspflichten gegenüber der Kommission obliegen, hat der betroffene Auftraggeber bzw. die vergebende Stelle oder der betroffene Unternehmer der Bundesministerin für Justiz spätestens zehn Tage nach Eingang der genannten Aufforderung zwecks Weiterleitung an die Kommission folgende Unterlagen vorzulegen:
 - 1. vollständige Unterlagen betreffend das bemängelte Konzessionsvergabeverfahren und die von der Kommission gemäß Abs. 1 behauptete oder festgestellte Rechtswidrigkeit, allfällige sonstige zweckdienliche Unterlagen und
 - 2. entweder
   - a) einen Nachweis, dass die Rechtswidrigkeit beseitigt wurde, oder
   - b) eine ausführliche Begründung dafür, weshalb die Rechtswidrigkeit nicht beseitigt wurde, oder
   - c) die Mitteilung, dass das betreffende Konzessionsvergabeverfahren entweder auf Betreiben des Auftraggebers oder aber im Rahmen eines Nachprüfungsverfahrens ausgesetzt wurde.
-(4) In einer Begründung gemäß Abs. 3 Z 2 lit. b kann insbesondere geltend gemacht werden, dass die behauptete Rechtswidrigkeit bereits Gegenstand eines Nachprüfungsverfahrens ist. In diesem Fall hat der Auftraggeber den Bundesminister für Verfassung, Reformen, Deregulierung, und Justiz unverzüglich vom Ausgang dieses Verfahrens zu unterrichten.
-(5) Nach einer Mitteilung gemäß Abs. 3 Z 2 lit. c hat der Auftraggeber dem Bundesminister für Verfassung, Reformen, Deregulierung, und Justiz gegebenenfalls unverzüglich die Beendigung der Aussetzung oder die Eröffnung eines neuen Konzessionsvergabeverfahrens, das sich ganz oder teilweise auf das frühere Konzessionsvergabeverfahren bezieht, bekannt zu geben. In einer derartigen neuerlichen Mitteilung ist entweder zu bestätigen, dass die behauptete Rechtswidrigkeit beseitigt wurde oder eine ausführliche Begründung dafür zu geben, weshalb die Rechtswidrigkeit nicht beseitigt wurde.
+(4) In einer Begründung gemäß Abs. 3 Z 2 lit. b kann insbesondere geltend gemacht werden, dass die behauptete Rechtswidrigkeit bereits Gegenstand eines Nachprüfungsverfahrens ist. In diesem Fall hat der Auftraggeber die Bundesministerin für Justiz unverzüglich vom Ausgang dieses Verfahrens zu unterrichten.
+(5) Nach einer Mitteilung gemäß Abs. 3 Z 2 lit. c hat der Auftraggeber der Bundesministerin für Justiz gegebenenfalls unverzüglich die Beendigung der Aussetzung oder die Eröffnung eines neuen Konzessionsvergabeverfahrens, das sich ganz oder teilweise auf das frühere Konzessionsvergabeverfahren bezieht, bekannt zu geben. In einer derartigen neuerlichen Mitteilung ist entweder zu bestätigen, dass die behauptete Rechtswidrigkeit beseitigt wurde oder eine ausführliche Begründung dafür zu geben, weshalb die Rechtswidrigkeit nicht beseitigt wurde.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR40206662","since":"2018-08-21"} -->
+<!-- {"label":"§ 103","id":"NOR40276009","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Statistische Verpflichtungen**
-§ 103. (1) Der Verfassungsgerichtshof, der Verwaltungsgerichtshof und das Bundesverwaltungsgericht haben auf der Grundlage der von ihnen im vorangehenden Kalenderjahr entschiedenen Verfahren in den Angelegenheiten dieses Bundesgesetzes bis zum 1. März jeden Jahres dem Bundesminister für Verfassung, Reformen, Deregulierung und Justiz einen statistischen Bericht mit den nachfolgenden Angaben zu übermitteln:
+§ 103. (1) Der Verfassungsgerichtshof, der Verwaltungsgerichtshof und das Bundesverwaltungsgericht haben auf der Grundlage der von ihnen im vorangehenden Kalenderjahr entschiedenen Verfahren in den Angelegenheiten dieses Bundesgesetzes bis zum 1. März jeden Jahres der Bundesministerin für Justiz einen statistischen Bericht mit den nachfolgenden Angaben zu übermitteln:
 - 1. Informationen über die häufigsten Ursachen einer falschen Anwendung oder Rechtsunsicherheit,
 - 2. Informationen über Fälle von Betrug, Bestechung, Interessenkonflikten und sonstigen schwerwiegenden Unregelmäßigkeiten,
 - 3. durchschnittliche Verfahrensdauer und
 - 4. Anzahl und Art der Entscheidungen.
-(2) Die Verwaltungsgerichte der Länder haben bis zum 1. März jeden Jahres der jeweiligen Landesregierung einen statistischen Bericht gemäß Abs. 1 zu übermitteln. Dieser ist von der jeweiligen Landesregierung dem Bundesminister für Verfassung, Reformen, Deregulierung und Justiz unverzüglich zu übermitteln.
-(3) Der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz hat aufgrund der Berichte gemäß Abs. 1 und 2 den Überwachungsbericht gemäß Art. 45 Abs. 3 der Richtlinie 2014/23/EU zu erstellen.
+(2) Die Verwaltungsgerichte der Länder haben bis zum 1. März jeden Jahres der jeweiligen Landesregierung einen statistischen Bericht gemäß Abs. 1 zu übermitteln. Dieser ist von der jeweiligen Landesregierung der Bundesministerin für Justiz unverzüglich zu übermitteln.
+(3) Die Bundesministerin für Justiz hat aufgrund der Berichte gemäß Abs. 1 und 2 den Überwachungsbericht gemäß Art. 45 Abs. 3 der Richtlinie 2014/23/EU zu erstellen.
 
 ## § 104
 <!-- {"label":"§ 104","id":"NOR40206663","since":"2018-08-21"} -->
@@ -1259,10 +1311,10 @@ Anm. 1: Art. 5 Z 6 des BGBl. I Nr. 65/2018 lautet: „In § 100 Abs. 8 wird in d
 § 104. Ein Auftraggeber hat Angaben zu Bekanntmachungen bzw. zu statistischen Berichten gemäß § 103 auf Aufforderung unverzüglich zu vervollständigen.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40206664","since":"2018-08-21"} -->
+<!-- {"label":"§ 105","id":"NOR40276010","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Übermittlung von sonstigen Unterlagen**
-§ 105. Soweit dieses Bundesgesetz, mit Ausnahme des § 102, Mitteilungs- oder Berichtspflichten an die Kommission oder Vertragsparteien des EWR-Abkommens vorsieht, hat der Auftraggeber bei Konzessionsvergabeverfahren – bei jenen, die in den Vollziehungsbereich eines Landes fallen, im Wege der jeweiligen Landesregierung – dem Bundesminister für Verfassung, Reformen, Deregulierung und Justiz die erforderlichen Unterlagen zur Verfügung zu stellen. Dieser hat die Unterlagen an die Kommission und an die anderen Vertragsparteien des EWR-Abkommens weiterzuleiten.
+§ 105. Soweit dieses Bundesgesetz, mit Ausnahme des § 102, Mitteilungs- oder Berichtspflichten an die Kommission oder Vertragsparteien des EWR-Abkommens vorsieht, hat der Auftraggeber bei Konzessionsvergabeverfahren – bei jenen, die in den Vollziehungsbereich eines Landes fallen, im Wege der jeweiligen Landesregierung – der Bundesministerin für Justiz die erforderlichen Unterlagen zur Verfügung zu stellen. Diese hat die Unterlagen an die Kommission und an die anderen Vertragsparteien des EWR-Abkommens weiterzuleiten.
 
 ## § 106
 <!-- {"label":"§ 106","id":"NOR40206665","since":"2018-08-21"} -->
@@ -1280,7 +1332,7 @@ Anm. 1: Art. 5 Z 6 des BGBl. I Nr. 65/2018 lautet: „In § 100 Abs. 8 wird in d
 § 107. Der Auftraggeber hat den Konzessionsvertrag für die Dauer seiner Laufzeit aufzubewahren.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR40206667","since":"2018-08-21"} -->
+<!-- {"label":"§ 108","id":"NOR40276011","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Änderungen von Verträgen während ihrer Laufzeit**
 § 108. (1) Wesentliche Änderungen von Konzessionsverträgen während ihrer Laufzeit sind nur nach einer erneuten Durchführung eines Konzessionsvergabeverfahrens zulässig. Eine Änderung eines Konzessionsvertrages ist wesentlich, wenn sie dazu führt, dass sich der Konzessionsvertrag erheblich vom ursprünglichen Konzessionsvertrag unterscheidet.
@@ -1300,7 +1352,7 @@ nicht übersteigen. Der Gesamtcharakter des Konzessionsvertrages darf sich aufgr
 - 2. Änderungen, die unabhängig von ihrem Wert in den ursprünglichen Konzessionsunterlagen in klar, präzise und eindeutig formulierten Vertragsänderungsklauseln vorgesehen sind. Diese Klauseln müssen Angaben zu Umfang und Art der möglichen Änderungen oder Optionen sowie zu den Bedingungen enthalten, unter denen sie zur Anwendung gelangen können, und dürfen keine Änderungen oder Optionen vorsehen, die den Gesamtcharakter des Konzessionsvertrages verändern würden.
 - 3. Wenn ein neuer Vertragspartner den Konzessionär ersetzt, an den der Auftraggeber die Konzession ursprünglich vergeben hatte, aufgrund
   - a) einer eindeutig formulierten Vertragsänderungsklausel gemäß Abs. 3 Z 2 oder
-  - b) der Tatsache, dass ein anderer Unternehmer, der die ursprünglich festgelegten Eignungskriterien erfüllt, im Zuge einer Unternehmensumstrukturierung — einschließlich Übernahme, Fusion, Erwerb oder Insolvenz — ganz oder teilweise an die Stelle des ursprünglichen Konzessionärs tritt, sofern dies keine weiteren wesentlichen Änderungen des Konzessionsvertrages zur Folge hat und nicht dazu dient, die Anwendung der Vorschriften dieses Bundesgesetzes zu umgehen, oder
+  - b) der Tatsache, dass ein anderer Unternehmer, der die ursprünglich festgelegten Eignungskriterien erfüllt, im Zuge einer Unternehmensumstrukturierung – einschließlich Übernahme, Fusion, Erwerb, Insolvenz oder Restrukturierung – ganz oder teilweise an die Stelle des ursprünglichen Konzessionärs tritt, sofern dies keine weiteren wesentlichen Änderungen des Konzessionsvertrages zur Folge hat und nicht dazu dient, die Anwendung der Vorschriften dieses Bundesgesetzes zu umgehen, oder
   - c) der Tatsache, dass der Auftraggeber selbst die Verpflichtungen des Konzessionärs gegenüber dessen Subunternehmern übernimmt.
 - 4. Änderungen, die unabhängig von ihrem Wert nicht als wesentliche Änderung im Sinne der Abs. 1 und 2 anzusehen sind.
 - 5. Zusätzliche Bau- oder Dienstleistungen des ursprünglichen Konzessionärs, die erforderlich geworden sind und nicht im ursprünglichen Konzessionsvertrag vorgesehen waren, wenn ein Wechsel des Konzessionärs
@@ -1341,10 +1393,10 @@ Sofern es sich um Konzessionsverträge handelt, die von einem Auftraggeber, der 
 § 111. Der Auftraggeber hat bei Konzessionsvergabeverfahren im Oberschwellenbereich elektronische Rechnungen gemäß der Europäischen Norm EN 16931-1:2017 für die elektronische Rechnungsstellung, die entweder der Syntax „UN/CEFACT Cross Industry Invoice XML message gemäß XML Schemas 16B (SCRDM – CII)“ oder der Syntax „UBL für Rechnungen und Gutschriften gemäß ISO/IEC 19845:2015“ entsprechen, entgegenzunehmen und zu verarbeiten.
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR40206671","since":"2018-08-21"} -->
+<!-- {"label":"§ 112","id":"NOR40276012","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Schadenersatzansprüche**
-§ 112. (1) Bei hinreichend qualifiziertem Verstoß gegen dieses Bundesgesetz oder die aufgrund dieses Bundesgesetzes ergangenen Verordnungen durch Organe des Auftraggebers oder einer vergebenden Stelle hat ein übergangener Bewerber oder Bieter gegen den Auftraggeber, dem das Verhalten der Organe zuzurechnen ist, Anspruch auf Ersatz der Kosten der Angebotsstellung und der Kosten der Teilnahme am Konzessionsvergabeverfahren.
+§ 112. (1) Bei hinreichend qualifiziertem Verstoß gegen dieses Bundesgesetz, die aufgrund dieses Bundesgesetzes ergangenen Verordnungen oder unmittelbar anwendbares Unionsrecht durch Organe des Auftraggebers oder einer vergebenden Stelle hat ein übergangener Bewerber oder Bieter gegen den Auftraggeber, dem das Verhalten der Organe zuzurechnen ist, Anspruch auf Ersatz der Kosten der Angebotsstellung und der Kosten der Teilnahme am Konzessionsvergabeverfahren.
 (2) Kein Anspruch nach Abs. 1 besteht, wenn nach Zuschlagserteilung oder Widerruf eines Konzessionsvergabeverfahrens durch die jeweils zuständige Vergabekontrollbehörde festgestellt worden ist, dass der übergangene Bewerber oder Bieter auch bei Einhaltung der Bestimmungen dieses Bundesgesetzes und der hierzu ergangenen Verordnungen keine echte Chance auf Erteilung des Zuschlages gehabt hätte oder wenn der Geschädigte den Schaden durch Beantragung einer einstweiligen Verfügung sowie durch Stellen eines Nachprüfungsantrages hätte abwenden können.
 (3) Alternativ zu dem in Abs. 1 genannten Anspruch hat der übergangene Bieter, auf dessen Angebot der Zuschlag hätte erteilt werden müssen, bei hinreichend qualifiziertem Verstoß gegen dieses Bundesgesetz oder die aufgrund dieses Bundesgesetzes ergangenen Verordnungen durch Organe des Auftraggebers oder einer vergebenden Stelle gegen den Auftraggeber, dem das Verhalten der Organe zuzurechnen ist, Anspruch auf Ersatz des Erfüllungsinteresses.
 (4) Kein Anspruch nach Abs. 3 besteht, wenn nach Zuschlagserteilung oder Widerruf eines Konzessionsvergabeverfahrens durch die jeweils zuständige Vergabekontrollbehörde festgestellt worden ist, dass der übergangene Bieter auch bei Einhaltung der Bestimmungen dieses Bundesgesetzes und der hierzu ergangenen Verordnungen keine echte Chance auf Erteilung des Zuschlages gehabt hätte oder wenn der Geschädigte den Schaden durch Beantragung einer einstweiligen Verfügung sowie durch Stellen eines Nachprüfungsantrages hätte abwenden können.
@@ -1356,10 +1408,10 @@ Sofern es sich um Konzessionsverträge handelt, die von einem Auftraggeber, der 
 § 113. Der gemäß § 112 Ersatz leistende Auftraggeber kann gegen den begünstigten Bieter Rückgriff nehmen, wenn die Rechtsverletzung eine gerichtlich strafbare Handlung darstellt und sich der Begünstigte oder Personen, deren er sich bei der Teilnahme am Konzessionsvergabeverfahren bedient hat, daran im Sinne des § 12 StGB beteiligt haben. Diese Person haftet mit dem Schuld tragenden Organ des Auftraggebers bzw. der vergebenden Stelle solidarisch, soweit dieses nach dem Dienstnehmerhaftpflichtgesetz, BGBl. Nr. 80/1965, haftet.
 
 ## § 114
-<!-- {"label":"§ 114","id":"NOR40206673","since":"2018-08-21"} -->
+<!-- {"label":"§ 114","id":"NOR40276013","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Beendigungsrecht des Auftraggebers**
-§ 114. Ungeachtet der vertraglich vereinbarten Kündigungsfristen und –termine kann der Auftraggeber einen Konzessionsvertrag beenden, wenn der Konzessionsvertrag während seiner Laufzeit ohne Durchführung eines neuen Konzessionsvergabeverfahrens gemäß § 108 Abs. 1 wesentlich geändert wurde.
+§ 114. Ungeachtet der vertraglich vereinbarten Kündigungsfristen und –termine kann der Auftraggeber einen Konzessionsvertrag beenden, wenn der Konzessionsvertrag während seiner Laufzeit ohne Durchführung eines neuen Konzessionsvergabeverfahrens gemäß § 108 Abs. 1 wesentlich geändert wurde oder aufgrund unmittelbar anwendbarem Unionsrecht nicht weiter erfüllt werden darf.
 
 ## § 115
 <!-- {"label":"§ 115","id":"NOR40206674","since":"2018-08-21"} -->
@@ -1368,7 +1420,7 @@ Sofern es sich um Konzessionsverträge handelt, die von einem Auftraggeber, der 
 § 115. Im Übrigen bleiben die nach anderen Rechtsvorschriften bestehenden Ersatzansprüche, Unterlassungsansprüche sowie Kündigungs- und andere Gestaltungsrechte unberührt.
 
 ## § 116
-<!-- {"label":"§ 116","id":"NOR40206675","since":"2018-08-21"} -->
+<!-- {"label":"§ 116","id":"NOR40276014","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Zuständigkeit und Verfahren**
 § 116. (1) Zur Entscheidung über Ansprüche gemäß den §§ 112 bis 114 ist ohne Rücksicht auf den Streitwert in erster Instanz der mit der Ausübung der allgemeinen Gerichtsbarkeit in bürgerlichen Rechtssachen betraute Gerichtshof ausschließlich zuständig, in dessen Sprengel der Auftraggeber seinen Sitz hat. Fehlt im Inland ein solcher Gerichtsstand, so ist das Landesgericht für Zivilrechtssachen Wien zuständig.
@@ -1379,17 +1431,17 @@ Sofern es sich um Konzessionsverträge handelt, die von einem Auftraggeber, der 
 - 4. der Widerruf eines Konzessionsvergabeverfahrens wegen eines Verstoßes gegen dieses Bundesgesetz, die hierzu ergangenen Verordnungen oder unmittelbar anwendbares Unionsrecht rechtswidrig war, oder
 - 5. der Auftraggeber nach erheblicher Überschreitung der Zuschlagsfrist und entgegen dem Ersuchen des Bieters um Fortführung des Verfahrens das Verfahren weder durch einen Widerruf oder durch Zuschlagserteilung beendet noch das Verfahren in angemessener Weise fortgeführt hat.
 Dies gilt auch für die in § 112 Abs. 3 genannten Ansprüche. Unbeschadet des Abs. 5 sind das ordentliche Gericht und die Parteien des Verfahrens vor einer Vergabekontrollbehörde an eine solche Feststellung gebunden.
-(3) Abweichend von Abs. 2 ist eine Schadenersatzklage zulässig, wenn der Widerruf eines Konzessionsvergabeverfahrens zulässig war, aber vom Auftraggeber durch einen hinreichend qualifizierten Verstoß gegen andere Bestimmungen dieses Bundesgesetzes, die hierzu ergangenen Verordnungen oder gegen unmittelbar anwendbares Unionsrecht verursacht wurde. Eine derartige Schadenersatzklage ist unzulässig, sofern die behauptete Verursachung des Widerrufes in einem Verstoß besteht, der im Rahmen eines Nachprüfungsverfahrens geltend gemacht hätte werden können.
+(3) Abweichend von Abs. 2 ist eine Schadenersatzklage unzulässig, wenn die Erklärung des Widerrufes eines Konzessionsvergabeverfahrens zulässig war, aber die behauptete Verursachung der Erklärung des Widerrufes in einem Verstoß besteht, der im Rahmen eines Nachprüfungsverfahrens geltend gemacht hätte werden können.
 (4) Die Geltendmachung von Ansprüchen aus unlauterem Wettbewerb ist nur zulässig, wenn zuvor eine Feststellung der jeweils zuständigen Vergabekontrollbehörde gemäß Abs. 2 erfolgt ist, es sei denn, der Kläger ist oder war zu einer Einleitung eines Feststellungsverfahrens gemäß § 97 Abs. 1 nicht berechtigt. Unbeschadet des Abs. 5 sind das ordentliche Gericht und die Parteien des Verfahrens vor einer Vergabekontrollbehörde an eine solche Feststellung gebunden.
 (5) Ist die Entscheidung des Rechtsstreites von der Frage der Rechtswidrigkeit einer Entscheidung einer Vergabekontrollbehörde abhängig und hält das ordentliche Gericht die Entscheidung für rechtswidrig, so hat es das Verfahren zu unterbrechen und beim Verwaltungsgerichtshof mit Antrag gemäß Art. 133 Abs. 2 B-VG die Feststellung der Rechtswidrigkeit der Entscheidung zu begehren. Nach Einlangen des Erkenntnisses des Verwaltungsgerichtshofes hat das ordentliche Gericht das Verfahren fortzusetzen und den Rechtsstreit unter Bindung an die Rechtsanschauung des Verwaltungsgerichtshofes zu entscheiden.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40206676","since":"2018-08-21"} -->
+<!-- {"label":"§ 117","id":"NOR40276015","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **4. Teil**
 **Straf-, Schluss- und Übergangsbestimmungen**
 **Strafbestimmungen**
-§ 117. (1) Wer als Auftraggeber, dessen Organe nicht gemäß Art. 20 B-VG weisungsgebunden sind, seine Bekanntmachungs-, Bekanntgabe- Mitteilungs-, oder Auskunftspflichten gemäß den §§ 8 Abs. 2, 28, 29, 31, 33 bis 37, 103 bis 105 und 108 Abs. 4 verletzt oder als von einem Verfahren zwischen der Republik Österreich und der Kommission betroffener Auftraggeber, betroffene vergebende Stelle oder betroffener Unternehmer der Vorlagepflicht gemäß § 102 nicht unverzüglich nachkommt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 50 000 Euro zu bestrafen.
+§ 117. (1) Wer als Auftraggeber, dessen Organe nicht gemäß Art. 20 B-VG weisungsgebunden sind, seine Bekanntmachungs-, Bekanntgabe-, Zur-Verfügung-Stellungs-, Mitteilungs- oder Auskunftspflichten gemäß den §§ 8 Abs. 2, 28, 29, 31, 33 bis 37, 53, 103 bis 105 und 108 Abs. 4 verletzt oder als von einem Verfahren zwischen der Republik Österreich und der Kommission betroffener Auftraggeber, betroffene vergebende Stelle oder betroffener Unternehmer der Vorlagepflicht gemäß § 102 nicht nachkommt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 50 000 Euro zu bestrafen.
 (2) Wer als Auftraggeber seiner Verpflichtung zur Kündigung und Beendigung eines Konzessionsvertrages nicht unverzüglich nachkommt, begeht eine Verwaltungsübertretung und ist
 - 1. im Falle des § 109 Z 1 mit einer Geldstrafe bis zu 50 000 Euro und
 - 2. im Falle des § 109 Z 2 mit einer Geldstrafe bis zu 30% des Wertes der Konzession
@@ -1397,7 +1449,7 @@ zu bestrafen.
 (3) Verwaltungsstrafen gemäß Abs. 1 und 2 sind von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, zu verhängen.
 
 ## § 118
-<!-- {"label":"§ 118","id":"NOR40276016","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
+<!-- {"label":"§ 118","id":"NOR40276029","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Inkrafttretens-, Außerkrafttretens- und Übergangsvorschriften**
 § 118. (1) Dieses Bundesgesetz tritt mit Ausnahme der Einträge im Inhaltsverzeichnis zu den §§ 35 und 37 sowie der §§ 30 Abs. 2, 35 samt Überschrift, 37 samt Überschrift, 110 samt Überschrift, 111 samt Überschrift und des 2. Abschnittes von Anhang VII samt Überschrift mit dem der Kundmachung folgenden Tag in Kraft.
@@ -1430,49 +1482,59 @@ zu bestrafen.
 § 120. Das Übereinkommen über das öffentliche Beschaffungswesen, ABl. Nr. L 336 vom 23.12.1994 S. 273, bleibt unberührt.
 
 ## § 121
-<!-- {"label":"§ 121","id":"NOR40206680","since":"2018-08-21"} -->
+<!-- {"label":"§ 121","id":"NOR40276017","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Vollziehung**
 § 121. (1) Soweit die Vollziehung der in diesem Bundesgesetz geregelten Angelegenheiten nicht Landessache ist, ist mit der Vollziehung
-- 1. des § 102 Abs. 2 vierter Satz der Bundeskanzler und der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz,
-- 2. des § 102 Abs. 2 erster bis dritter Satz der Bundesminister für Europa, Integration und Äußeres,
-- 3. des § 26 Abs. 7 der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz im Einvernehmen mit dem Bundesminister für Finanzen,
-- 4. des § 30 Abs. 2 der Bundesminister für Finanzen,
-- 5. des Abs. 2 und der §§ 11 Abs. 3, 33 Abs. 1, 84 Abs. 1 Z 2, 103 Abs. 1 und 3, 104, 105 und 116 der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz,
-- 6. des § 30 Abs. 1 der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz im Einvernehmen mit dem Bundesminister für Digitalisierung und Wirtschaftsstandort,
-- 7. der übrigen Bestimmungen dieses Bundesgesetzes, soweit nur der Wirkungsbereich eines Bundesministers betroffen ist, dieser Bundesminister, und
+- 1. des § 102 Abs. 2 vierter Satz der Bundeskanzler und die Bundesministerin für Justiz,
+- 2. des § 102 Abs. 2 erster bis dritter Satz die Bundesministerin für europäische und internationale Angelegenheiten,
+- 3. des § 26 Abs. 7 die Bundesministerin für Justiz im Einvernehmen mit dem Bundeskanzler,
+- 4. des § 30 Abs. 2 erster bis dritter Satz der Bundeskanzler,
+- 5. der §§ 11 Abs. 3, 33 Abs. 1, 103 Abs. 1 und 3, 104, 105, 116 und 121 Abs. 3 die Bundesministerin für Justiz,
+- 6. des § 30 Abs. 1 und Abs. 2 letzter Satz die Bundesministerin für Justiz im Einvernehmen mit dem Bundeskanzler,
+- 7. der übrigen Bestimmungen dieses Bundesgesetzes, soweit nur der Wirkungsbereich eines Bundesministers oder einer Bundesministerin betroffen ist, dieser Bundesminister oder diese Bundesministerin und
 - 8. im Übrigen die Bundesregierung
 betraut.
-(2) Soweit völkerrechtliche Verpflichtungen Österreichs oder die Änderung unionsrechtlicher Vorschriften dies erfordern oder dies aufgrund unionsrechtlicher Vorschriften zulässig ist, kann der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz durch Verordnung bestimmen, dass anstelle der Anhänge I bis VIII andere Abgrenzungen des Geltungsbereiches maßgeblich oder andere Listen der Unionsvorschriften bzw. Angaben für Bekanntmachungen zu verwenden sind oder andere Merkmale für die Veröffentlichung zu beachten sind.
+(2) Soweit völkerrechtliche Verpflichtungen Österreichs oder die Änderung unionsrechtlicher Vorschriften dies erfordern oder dies aufgrund unionsrechtlicher Vorschriften zulässig ist, kann die Bundesministerin für Justiz durch Verordnung bestimmen, dass anstelle der Anhänge I bis VIII andere Abgrenzungen des Geltungsbereiches maßgeblich oder andere Listen der Unionsvorschriften bzw. Angaben für Bekanntmachungen zu verwenden sind oder andere Merkmale für die Veröffentlichung zu beachten sind.
+(3) Die in § 84 Abs. 2 und 3 genannten Pauschalgebühren vermindern oder erhöhen sich jährlich in dem Maß, das sich aus der Veränderung des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2020 oder des an seine Stelle tretenden Index gegenüber der der letzten Festsetzung zugrunde gelegten Indexzahl ergibt, wobei Änderungen solange nicht zu berücksichtigen sind, als sie 5% dieser Indexzahl und in der Folge 5% der zuletzt für die Valorisierung maßgebenden Indexzahl nicht übersteigen. Bei der Berechnung der neuen Pauschalgebühren ist kaufmännisch auf ganze Euro zu runden. Die Bundesministerin für Justiz hat die durch die Valorisierung geänderten Pauschalgebühren im Bundesgesetzblatt kundzumachen. Die neu festgesetzten Pauschalgebühren gelten ab dem der Kundmachung folgenden Monatsersten.
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR40206681","since":"2018-08-21"} -->
+<!-- {"label":"§ 122","id":"NOR40276018","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Verweisungen, personenbezogene Bezeichnungen**
 § 122. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, ist dies als Verweisung auf die jeweils geltende Fassung zu verstehen.
-(2) Alle in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
+(2) Alle in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für alle Geschlechter.
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR40206682","since":"2018-08-21"} -->
+<!-- {"label":"§ 123","id":"NOR40276019","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Bezugnahme auf Rechtsakte der Union**
 § 123. Durch dieses Bundesgesetz werden folgende Rechtsakte der Union umgesetzt bzw. berücksichtigt:
 - 1. Verordnung (EWG, EURATOM) Nr. 1182/71 zur Festlegung der Regeln für die Fristen, Daten und Termine, ABl. Nr. L 124 vom 08.06.1971 S. 1.
-- 2. Richtlinie 89/665/EWG zur Koordinierung der Rechts- und Verwaltungsvorschriften für die Anwendung der Nachprüfungsverfahren im Rahmen der Vergabe öffentlicher Liefer- und Bauaufträge (Rechtsmittelrichtlinie), ABl. Nr. L 395 vom 30.12.1989 S. 33, zuletzt geändert durch die Richtlinie 2014/23/EU über die Konzessionsvergabe, ABl. Nr. L 94 vom 28.03.2014 S. 1.
-- 3. Richtlinie 92/13/EWG zur Koordinierung der Rechts- und Verwaltungsvorschriften für die Anwendung der Gemeinschaftsvorschriften über die Auftragsvergabe durch Auftraggeber im Bereich der Wasser-, Energie- und Verkehrsversorgung sowie im Telekommunikationssektor (Sektorenrechtsmittelrichtlinie), ABl. Nr. L 76 vom 23.03.1992 S. 14, zuletzt geändert durch die Richtlinie 2014/23/EU über die Konzessionsvergabe, ABl. Nr. L 94 vom 28.03.2014 S. 1.
-- 4. Verordnung (EG) Nr. 2195/2002 über das Gemeinsame Vokabular für öffentliche Aufträge (CPV), ABl. Nr. L 340 vom 16.12.2002 S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 569/2009 zur Anpassung einiger Rechtsakte, für die das Verfahren des Artikels 251 des Vertrags gilt, an den Beschluss 1999/468/EG in Bezug auf das Regelungsverfahren mit Kontrolle; Anpassung an das Regelungsverfahren mit Kontrolle – Vierter Teil, ABl. Nr. L 188 vom 18.07.2009 S. 14.
+- 2. Richtlinie 89/665/EWG zur Koordinierung der Rechts- und Verwaltungsvorschriften für die Anwendung der Nachprüfungsverfahren im Rahmen der Vergabe öffentlicher Liefer- und Bauaufträge (Rechtsmittelrichtlinie), ABl. Nr. L 395 vom 30.12.1989 S. 33, zuletzt geändert durch die Richtlinie 2014/23/EU über die Konzessionsvergabe, ABl. Nr. L 94 vom 28.03.2014 S. 1, zuletzt geändert durch die Delegierte Verordnung (EU) 2023/2497, ABl. Nr. L 2023/2497 vom 16.11.2023, zuletzt berichtigt durch ABl. Nr. L 192 vom 21.07.2022 S. 37.
+- 3. Richtlinie 92/13/EWG zur Koordinierung der Rechts- und Verwaltungsvorschriften für die Anwendung der Gemeinschaftsvorschriften über die Auftragsvergabe durch Auftraggeber im Bereich der Wasser-, Energie- und Verkehrsversorgung sowie im Telekommunikationssektor (Sektorenrechtsmittelrichtlinie), ABl. Nr. L 76 vom 23.03.1992 S. 14, zuletzt geändert durch die Richtlinie 2014/23/EU über die Konzessionsvergabe, ABl. Nr. L 94 vom 28.03.2014 S. 1, zuletzt geändert durch die Delegierte Verordnung (EU) 2023/2497, ABl. Nr. L 2023/2497 vom 16.11.2023, zuletzt berichtigt durch ABl. Nr. L 192 vom 21.07.2022 S. 37.
+- 4. Verordnung (EG) Nr. 2195/2002 über das Gemeinsame Vokabular für öffentliche Aufträge (CPV), ABl. Nr. L 340 vom 16.12.2002 S. 1, zuletzt geändert durch die Verordnung (EU) 2022/943 zur Berichtigung bestimmter Sprachfassungen des Anhangs I der Verordnung (EG) Nr. 2195/2002 des Europäischen Parlaments und des Rates über das Gemeinsame Vokabular für öffentliche Aufträge (CPV), ABl. Nr. L 164 vom 20.06.2022 S. 6, in der Fassung der Berichtigung ABl. Nr. L 330 vom 18.12.2003 S. 34.
 - 5. Verordnung (EG) Nr. 1370/2007 über öffentliche Personenverkehrsdienste auf Schiene und Straße und zur Aufhebung der Verordnungen (EWG) Nr. 1191/69 und (EWG) Nr. 1107/70, ABl. Nr. L 315 vom 03.12.2007 S. 1, in der Fassung der Verordnung (EU) 2016/2338 zur Änderung der Verordnung (EG) Nr. 1370/2007 hinsichtlich der Öffnung des Marktes für inländische Schienenpersonenverkehrsdienste, ABl. Nr. L 354 vom 23.12.2016 S. 22.
 - 6. Entscheidung 2008/585/EG zur Freistellung der Erzeugung von Strom in Österreich von der Anwendung der Richtlinie 2004/17/EG zur Koordinierung der Zuschlagserteilung durch Auftraggeber im Bereich der Wasser-, Energie- und Verkehrsversorgung sowie der Postdienste, ABl. Nr. L 188 vom 16.07.2008 S. 28.
-- 7. Richtlinie 2009/81/EG über die Koordinierung der Verfahren zur Vergabe bestimmter Bau-, Liefer- und Dienstleistungsaufträge in den Bereichen Verteidigung und Sicherheit und zur Änderung der Richtlinien 2004/17/EG und 2004/18/EG, ABl. Nr. L 216 vom 20.08.2009 S. 76, zuletzt geändert durch die Verordnung (EU) 2017/2367 zur Änderung der Richtlinie 2009/81/EG im Hinblick auf die Schwellenwerte für Auftragsvergabeverfahren, ABl. Nr. L 337 vom 19.12.2017 S. 22.
+- 7. Richtlinie 2009/81/EG über die Koordinierung der Verfahren zur Vergabe bestimmter Bau-, Liefer- und Dienstleistungsaufträge in den Bereichen Verteidigung und Sicherheit und zur Änderung der Richtlinien 2004/17/EG und 2004/18/EG, ABl. Nr. L 216 vom 20.08.2009 S. 76, in der Fassung der Berichtigung ABl. Nr. L 192 vom 21.07.2022 S. 36, zuletzt geändert durch die Delegierte Verordnung (EU) 2023/2510 zur Änderung der Richtlinie 2009/81/EG im Hinblick auf die Schwellenwerte für die Vergabe öffentlicher Liefer-, Dienstleistungs- und Bauaufträge, ABl. Nr. L 2023/2510 vom 16.11.2023.
 - 8. Beschluss 2010/142/EU zur Ausnahme bestimmter Dienste des Postsektors in Österreich von der Anwendung der Richtlinie 2004/17/EG, ABl. Nr. L 56 vom 06.03.2010 S. 8.
-- 9. Richtlinie 2014/23/EU über die Konzessionsvergabe, ABl. Nr. L 94 vom 28.03.2014 S. 1, in der Fassung der Berichtigung ABl. Nr. L 114 vom 05.05.2015 S. 24, zuletzt geändert durch die Verordnung (EU) 2017/2366 zur Änderung der Richtlinie 2014/23/EU im Hinblick auf die Schwellenwerte für Auftragsvergabeverfahren, ABl. Nr. L 337 vom 19.12.2017 S. 21.
-- 10. Richtlinie 2014/24/EU über die öffentliche Auftragsvergabe und zur Aufhebung der Richtlinie 2004/18/EG, ABl. Nr. L 94 vom 28.03.2014 S. 65, zuletzt geändert durch die Verordnung (EU) 2017/2365 zur Änderung der Richtlinie 2014/24/EU im Hinblick auf die Schwellenwerte für Auftragsvergabeverfahren, ABl. Nr. L 337 vom 19.12.2017 S. 19.
-- 11. Richtlinie 2014/25/EU über Vergabe von Aufträgen durch Auftraggeber im Bereich der Wasser-, Energie- und Verkehrsversorgung sowie der Postdienste und zur Aufhebung der Richtlinie 2004/17/EG, ABl. Nr. L 94 vom 28.03.2014 S. 243, zuletzt geändert durch die Verordnung (EU) 2017/2364 zur Änderung der Richtlinie 2014/25/EU im Hinblick auf die Schwellenwerte für Auftragsvergabeverfahren, ABl. Nr. L 337 vom 19.12.2017 S. 17.
+- 9. Richtlinie 2014/23/EU über die Konzessionsvergabe, ABl. Nr. L 94 vom 28.03.2014 S. 1, in der Fassung der Berichtigung ABl. Nr. L 114 vom 05.05.2015 S. 24, zuletzt berichtigt durch ABl. Nr. L 192 vom 21.07.2022 S. 37, zuletzt geändert durch die Delegierte Verordnung (EU) 2023/2497 zur Änderung der Richtlinie 2014/23/EU im Hinblick auf die Schwellenwerte für Konzessionen, ABl. Nr. L 2023/2497 vom 16.11.2023.
+- 10. Richtlinie 2014/24/EU über die öffentliche Auftragsvergabe und zur Aufhebung der Richtlinie 2004/18/EG, ABl. Nr. L 94 vom 28.03.2014 S. 65, zuletzt berichtigt durch ABl. Nr. L 2023/90063 vom 03.11.2023, zuletzt geändert durch die Delegierte Verordnung (EU) 2023/2495 zur Änderung der Richtlinie 2014/24/EU im Hinblick auf die Schwellenwerte für öffentliche Liefer-, Dienstleistungs- und Bauaufträge sowie für Wettbewerbe, ABl. Nr. L 2023/2495 vom 16.11.2023.
+- 11. Richtlinie 2014/25/EU über Vergabe von Aufträgen durch Auftraggeber im Bereich der Wasser-, Energie- und Verkehrsversorgung sowie der Postdienste und zur Aufhebung der Richtlinie 2004/17/EG, ABl. Nr. L 94 vom 28.03.2014 S. 243, zuletzt berichtigt durch ABl. Nr. L 2023/90064 vom 03.11.2023, zuletzt geändert durch die Delegierte Verordnung (EU) 2023/2496 zur Änderung der Richtlinie 2014/25/EU im Hinblick auf die Schwellenwerte für Liefer-, Dienstleistungs- und Bauaufträge sowie für Wettbewerbe, ABl. Nr. L 2023/2496 vom 16.11.2023.
 - 12. Richtlinie 2014/55/EU über die elektronische Rechnungsstellung bei öffentlichen Aufträgen, ABl. Nr. L 133 vom 06.05.2014 S. 1.
-- 13. Durchführungsverordnung (EU) 2015/1986 zur Einführung von Standardformularen für die Veröffentlichung von Vergabebekanntmachungen für öffentliche Aufträge und zur Aufhebung der Durchführungsverordnung (EU) Nr. 842/2011, ABl. Nr. L 296 vom 12.11.2015 S. 1.
-- 14. Durchführungsbeschluss (EU) 2016/1804 über die Durchführungsmodalitäten für die Anwendung der Artikel 34 und 35 der Richtlinie 2014/25/EU über die Vergabe von Aufträgen durch Auftraggeber im Bereich der Wasser-, Energie- und Verkehrsversorgung sowie der Postdienste, ABl. Nr. L 275 vom 12.10.2016 S. 39.
-- 15. Durchführungsbeschluss (EU) 2017/132 zur Anwendbarkeit von Artikel 34 der Richtlinie 2014/25/EU des Europäischen Parlaments und des Rates auf Verträge zur Bereitstellung von Flughafeninfrastruktur für den Frachtverkehr in Österreich, ABl. Nr. L 21 vom 26.01.2017 S. 105.
-- 16. Durchführungsbeschluss (EU) 2017/1870 über die Veröffentlichung der Fundstelle der europäischen Norm für die elektronische Rechnungsstellung und die Liste von Syntaxen gemäß der Richtlinie 2014/55/EU, ABl. Nr. L 266 vom 17.10.2017 S. 19.
+- 13. Durchführungsbeschluss (EU) 2016/1804 über die Durchführungsmodalitäten für die Anwendung der Artikel 34 und 35 der Richtlinie 2014/25/EU über die Vergabe von Aufträgen durch Auftraggeber im Bereich der Wasser-, Energie- und Verkehrsversorgung sowie der Postdienste, ABl. Nr. L 275 vom 12.10.2016 S. 39.
+- 14. Durchführungsbeschluss (EU) 2017/132 zur Anwendbarkeit von Artikel 34 der Richtlinie 2014/25/EU des Europäischen Parlaments und des Rates auf Verträge zur Bereitstellung von Flughafeninfrastruktur für den Frachtverkehr in Österreich, ABl. Nr. L 21 vom 26.01.2017 S. 105.
+- 15. Durchführungsbeschluss (EU) 2017/1870 über die Veröffentlichung der Fundstelle der europäischen Norm für die elektronische Rechnungsstellung und die Liste von Syntaxen gemäß der Richtlinie 2014/55/EU, ABl. Nr. L 266 vom 17.10.2017 S. 19.
+- 16. Durchführungsverordnung (EU) 2019/1780 zur Einführung von Standardformularen für die Veröffentlichung von Bekanntmachungen für öffentliche Aufträge und zur Aufhebung der Durchführungsverordnung (EU) 2015/1986 („elektronische Formulare – eForms“), ABl. Nr. L 272 vom 25.10.2019 S. 7, zuletzt geändert durch die Durchführungsverordnung (EU) 2023/2884, ABl. Nr. L 2023/2884 vom 21.12.2023.
+- 17. Verordnung (EU) 2022/1031 über den Zugang von Wirtschaftsteilnehmern, Waren und Dienstleistungen aus Drittländern zum Unionsmarkt für öffentliche Aufträge und Konzessionen und über die Verfahren zur Unterstützung von Verhandlungen über den Zugang von Wirtschaftsteilnehmern, Waren und Dienstleistungen aus der Union zu den Märkten für öffentliche Aufträge und Konzessionen von Drittländern (Instrument betreffend das internationale Beschaffungswesen — IPI), ABl. Nr. L 173 vom 30.06.2022 S. 1.
+- 18. Richtlinie (EU) 2022/2041 über angemessene Mindestlöhne in der Europäischen Union, ABl. Nr. L 275 vom 25.10.2022 S. 33.
+- 19. Richtlinie (EU) 2022/2381 zur Gewährleistung einer ausgewogeneren Vertretung von Frauen und Männern unter den Direktoren börsennotierter Gesellschaften und über damit zusammenhängende Maßnahmen, ABl. Nr. L 315 vom 07.12.2022 S. 44.
+- 20. Verordnung (EU) 2022/2560 über den Binnenmarkt verzerrende drittstaatliche Subventionen, ABl. Nr. L 330 vom 23.12.2022 S. 1.
+- 21. Richtlinie (EU) 2023/970 zur Stärkung der Anwendung des Grundsatzes des gleichen Entgelts für Männer und Frauen bei gleicher oder gleichwertiger Arbeit durch Entgelttransparenz und Durchsetzungsmechanismen, ABl. Nr. L 132 vom 17.05.2023 S. 21.
+- 22. Richtlinie (EU) 2023/1791 zur Energieeffizienz und zur Änderung der Verordnung (EU) 2023/955, ABL. Nr. L 231 vom 20.09.2023 S. 1.
+- 23. Verordnung (EU) 2023/2675 über den Schutz der Union und ihrer Mitgliedstaaten vor wirtschaftlichem Zwang durch Drittländer, ABl. Nr. L 2023/2675 vom 07.12.2023, in der Fassung der Berichtigung ABl. Nr. L 2024/90409 vom 10.07.2024.
+- 24. Richtlinie (EU) 2024/1203 über den strafrechtlichen Schutz der Umwelt und zur Ersetzung der Richtlinien 2008/99/EG und 2009/123/EG, ABl. Nr. L 2024/1203 vom 30.04.2024.
+- 25. Richtlinie (EU) 2024/1760 über die Sorgfaltspflichten von Unternehmen im Hinblick auf Nachhaltigkeit und zur Änderung der Richtlinie (EU) 2019/1937 und der Verordnung (EU) 2023/2859, ABl. Nr. L 2024/1760 vom 05.07.2024.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40206683","since":"2018-08-21"} -->
@@ -1511,7 +1573,7 @@ VI. Förderung von Erdöl und Gas und Exploration oder Förderung von Kohle oder
 Sektorentätigkeiten sind Tätigkeiten zur Nutzung eines geographisch abgegrenzten Gebietes zum Zweck der Förderung von Erdöl oder Gas oder zum Zweck der Exploration oder Förderung von Kohle oder anderen festen Brennstoffen.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40206684","since":"2018-08-21"} -->
+<!-- {"label":"Anl. 2","id":"NOR40276020","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Anhang II**
 **Verzeichnis der Verfahren, in welchen keine besonderen oder ausschließlichen Rechte gemäß § 4 Abs. 4 zuerkannt werden**
@@ -1520,7 +1582,7 @@ Sektorentätigkeiten sind Tätigkeiten zur Nutzung eines geographisch abgegrenzt
 - 3. Erteilung von Genehmigungen in Bezug auf Postdienste, die nicht reserviert sind oder nicht reserviert werden dürfen, nach den in Artikel 9 der Richtlinie 97/67/EG über gemeinsame Vorschriften für die Entwicklung des Binnenmarktes der Postdienste der Gemeinschaft und die Verbesserung der Dienstequalität, ABl. Nr. L 15 vom 21.01.1998 S 14, zuletzt geändert durch Richtlinie 2008/6/EG, ABl. Nr. L 52 vom 27.02.2008 S. 3, festgelegten Verfahren bzw. gemäß den in den entsprechenden Umsetzungsakten festgelegten Verfahren;
 - 4. Verfahren zur Genehmigung von Tätigkeiten, die mit der Nutzung von Kohlenwasserstoffen verbunden sind, gemäß der Richtlinie 94/22/EG über die Erteilung und Nutzung von Genehmigungen zur Prospektion, Exploration und Gewinnung von Kohlenwasserstoffen, ABl. Nr. L 164 vom 30.06.1994 S. 3, bzw. gemäß den in den entsprechenden Umsetzungsakten festgelegten Verfahren;
 - 5. öffentliche Dienstleistungsaufträge im Sinne der Verordnung (EG) Nr. 1370/2007 für die Bereitstellung von Personenverkehrsdiensten mit Bussen, Straßenbahnen, Eisenbahnen oder Untergrundbahnen, die auf der Grundlage eines wettbewerblichen Konzessionsvergabeverfahrens gemäß Art. 5 Abs. 3 der Verordnung vergeben wurden und deren Laufzeit nicht den in Art. 4 Abs. 3 oder 4 der Verordnung genannten Zeitraum übersteigt;
-- 6. Erteilung von Rechten aufgrund eines Konzessionsvergabeverfahrens mit vorheriger Bekanntmachung gemäß den Richtlinien 2009/81/EG, 2014/23/EU, 2014/24/EU und 2014/25/EU bzw. gemäß den in den entsprechenden Umsetzungsakten festgelegten Vergabefahren mit vorheriger Bekanntmachung.
+- 6. Erteilung von Rechten aufgrund eines Konzessionsvergabeverfahrens mit vorheriger Bekanntmachung gemäß den Richtlinien 2009/81/EG, 2014/23/EU, 2014/24/EU und 2014/25/EU bzw. gemäß den in den entsprechenden Umsetzungsakten festgelegten Vergabeverfahren mit vorheriger Bekanntmachung.
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40206685","since":"2018-08-21"} -->
@@ -2181,23 +2243,34 @@ Sektorentätigkeiten sind Tätigkeiten zur Nutzung eines geographisch abgegrenzt
   - m) Angabe, ob der bzw. zumindest ein Konzessionär der zusätzlichen bzw. geänderten Leistung ein KMU ist
 
 ## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR40206690","since":"2018-08-21"} -->
+<!-- {"label":"Anl. 8","id":"NOR40276032","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Anhang VIII**
 **Liste der zentralen öffentlichen Auftraggeber*)**
 - 1. Bundeskanzleramt
-- 2. Bundesministerium für öffentlichen Dienst und Sport
-- 3. Bundesministerium für Europa, Integration und Äußeres
-- 4. Bundesministerium für Arbeit, Soziales, Gesundheit und Konsumentenschutz
-- 5. Bundesministerium für Bildung, Wissenschaft und Forschung
-- 6. Bundesministerium für Digitalisierung und Wirtschaftsstandort
-- 7. Bundesministerium für Finanzen
+- 2. Bundesministerium für Wohnen, Kunst, Kultur, Medien und Sport
+- 3. Bundesministerium für europäische und internationale Angelegenheiten
+- 4. Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz
+- 5. Bundesministerium für Bildung
+- 6. Bundesministerium für Finanzen
+- 7. Bundesministerium für Frauen, Wissenschaft und Forschung
 - 8. Bundesministerium für Inneres
-- 9. Bundesministerium für Landesverteidigung
-- 10. Bundesministerium für Nachhaltigkeit und Tourismus
-- 11. Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz
-- 12. Bundesministerium für Verkehr, Innovation und Technologie
-- 13. AIT Austrian Institute of Technology GmbH
-- 14. Bundesbeschaffung Ges. m. b. H.
-- 15. Bundesrechenzentrum Ges. m. b. H
+- 9. Bundesministerium für Innovation, Mobilität und Infrastruktur
+- 10. Bundesministerium für Justiz
+- 11. Bundesministerium für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft
+- 12. Bundesministerium für Landesverteidigung**)
+- 13. Bundesministerium für Wirtschaft, Energie und Tourismus
+- 14. AIT Austrian Institute of Technology GmbH
+- 15. Bundesbeschaffung GmbH
+- 16. Bundesrechenzentrum GmbH
 *) Sofern sich aufgrund einer Änderung des Bundesministeriengesetzes 1986 (BMG), BGBl Nr. 76/1986, Änderungen im Zusammenhang mit den nachfolgend aufgeführten Bundesministerien ergeben, so treten an Stelle der im Anhang genannten Bundesministerien deren Nachfolger. Sofern sich Änderungen im Zusammenhang mit anderen im Anhang genannten zentralen öffentlichen Auftraggebern ergeben, so treten an deren Stelle ihre Rechtsnachfolger.
+
+## Anl. 9
+<!-- {"label":"Anl. 9","id":"NOR40276033","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
+
+**Anhang IX**
+**Anforderungen an die Energieeffizienz gemäß § 56a**
+Bei der Vergabe von Dienstleistungskonzessionen sind folgende Anforderungen zu beachten:
+  - a) Soweit Waren von einer gemäß der Richtlinie Verordnung (EU) 2017/1369 zur Festlegung eines Rahmens für die Energieverbrauchskennzeichnung und zur Aufhebung der Richtlinie 2010/30/EU, ABl. Nr. L 198 vom 28.07.2017 S. 1, idF der Verordnung (EU) 2020/740 über die Kennzeichnung von Reifen in Bezug auf die Kraftstoffeffizienz und andere Parameter, zur Änderung der Verordnung (EU) 2017/1369 und zur Aufhebung der Verordnung (EG) Nr. 1222/2009, ABl. Nr. L 177 vom 05.06.2020 S. 1, erlassenen Delegierten Verordnung oder einer entsprechenden Durchführungsverordnung erfasst werden, sind Waren zu erwerben, die das Kriterium der Zugehörigkeit zur höchstmöglichen Energieeffizienzklasse erfüllen.
+  - b) Soweit Waren, die nicht unter lit. a fallen, von einer der Durchführungsverordnung gemäß der Richtlinie 2009/125/EG zur Schaffung eines Rahmens für die Festlegung von Anforderungen an die umweltgerechte Gestaltung energieverbrauchsrelevanter Produkte, ABl. Nr. L 285 vom 31.10.2009 S. 10, idF der Richtlinie 2012/27/EU zur Energieeffizienz, zur Änderung der Richtlinien 2009/125/EG und 2010/30/EU und zur Aufhebung der Richtlinien 2004/8/EG und 2006/32/EG, ABl. Nr. L 315 vom 14.11.2012 S. 1, erfasst werden, sind Waren zu erwerben, die die in der jeweiligen Durchführungsverordnung festgelegten Referenzwerte für die Energieeffizienz erfüllen.
+  - c) Es sind Reifen zu erwerben, die das Kriterium der Zugehörigkeit zur höchsten Energieeffizienzklasse gemäß der Festlegung durch die Verordnung (EU) 2020/740 über die Kennzeichnung von Reifen in Bezug auf die Kraftstoffeffizienz und andere Parameter, zur Änderung der Verordnung (EU) 2017/1369 und zur Aufhebung der Verordnung (EG) Nr. 1222/2009, ABl. Nr. L 177 vom 05.06.2020 S. 1, zuletzt berichtigt durch ABl. Nr. L 382 vom 28.10.2021 S. 52, erfüllen. Der Auftraggeber kann jedoch auch den Erwerb von Reifen mit den besten Nasshaftungseigenschaften oder dem geringsten Abrollgeräusch vorschreiben, sofern dies aus Gründen der Sicherheit oder der öffentlichen Gesundheit gerechtfertigt ist.
