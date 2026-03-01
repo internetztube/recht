@@ -106,6 +106,9 @@ zulässig.
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40272127","since":"2026-03-01"} -->
 
+**4. Abschnitt**
+**Maßnahmen zur Stärkung der Resilienz kritischer Einrichtungen**
+**Strategie für die Resilienz kritischer Einrichtungen**
 § 9. (1) Der Bundesminister für Inneres ist verpflichtet, für die Bundesregierung eine Strategie zur Verbesserung der Resilienz kritischer Einrichtungen (Strategie) vorzubereiten und diese anlassbezogen, längstens jedoch alle vier Jahre anzupassen, wobei den im jeweiligen Wirkungsbereich betroffenen Bundesministerien, den betroffenen Ländern sowie den in Betracht kommenden Interessenvertretungen Gelegenheit zur Äußerung zu geben ist. Die Strategie ist erstmalig spätestens bis zum 17. Jänner 2026 von der Bundesregierung zu beschließen.
 (2) Die Strategie hat jedenfalls folgende Inhalte zu umfassen:
 - 1. strategische Ziele zur Verbesserung der Resilienz, insbesondere unter Berücksichtigung grenzüberschreitender und sektorübergreifender Abhängigkeiten;
@@ -121,6 +124,7 @@ zulässig.
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40272128","since":"2026-03-01"} -->
 
+**Risikoanalyse durch den Bundesminister für Inneres**
 § 10. (1) Der Bundesminister für Inneres ist verpflichtet, auf Grundlage der gemäß § 3 Z 6 festgelegten wesentlichen Dienste erstmalig spätestens bis zum 17. Jänner 2026 und im Anschluss anlassbezogen, längstens jedoch alle vier Jahre eine Risikoanalyse (§ 3 Z 8) aufgeschlüsselt nach den im Anhang der RKERL gelisteten Sektoren und Teilsektoren durchzuführen, wobei den im jeweiligen Wirkungsbereich betroffenen Bundesministerien, den betroffenen Ländern sowie den in Betracht kommenden Interessenvertretungen Gelegenheit zur Äußerung zu geben ist.
 (2) Bei der Durchführung der Risikoanalyse hat der Bundesminister für Inneres insbesondere
 - 1. die nach Art. 6 Abs. 1 des Beschlusses Nr. 1313/2013/EU über ein Katastrophenschutzverfahren der Union, ABl. Nr. L 347 vom 20.12.2013 S. 924, vorgenommene allgemeine Risikoanalyse,
@@ -373,11 +377,13 @@ innehaben.
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40272147","since":"2026-03-01"} -->
 
+**Übergangsbestimmungen**
 § 29. (1) Von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an sind, soweit nicht bereits erfolgt, alle vorbereitenden organisatorischen und personellen Maßnahmen zu setzen, die für die Ermöglichung einer zeitgerechten Aufgabenwahrnehmung durch den Bundesminister für Inneres erforderlich sind.
 (2) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tag der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Inkrafttreten der jeweiligen Bestimmungen dieses Bundesgesetzes oder der betreffenden Novelle in Kraft.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40272148","since":"2026-03-01"} -->
 
+**Inkrafttreten**
 § 30. (1) (Verfassungsbestimmung) Die §§ 1, 4 Abs. 2 und § 24 dieses Bundesgesetzes treten nach Ablauf von vier Monaten nach der Kundmachung dieses Bundesgesetzes mit dem nächstfolgenden Monatsersten in Kraft.
 (2) Das Inhaltsverzeichnis, die Abschnittsbezeichnungen, die Abschnittsüberschriften, die Paragraphenüberschriften, die §§ 2 und 3, § 4 Abs. 1 und 3 bis 6, die §§ 5 bis 8, die §§ 11 bis 23 sowie die §§ 25 bis 28 dieses Bundesgesetzes treten nach Ablauf von vier Monaten nach der Kundmachung dieses Bundesgesetzes mit dem nächstfolgenden Monatsersten in Kraft.
