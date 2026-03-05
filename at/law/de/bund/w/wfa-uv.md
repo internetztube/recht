@@ -32,10 +32,11 @@ language_status: "official"
 § 3. Im Rahmen der vertiefenden Abschätzung sind die voraussichtlich wesentlichen Auswirkungen auf die Umwelt nach den Vorgaben der Anlage 2 zu prüfen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40146103","since":"2013-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40276498","since":"2026-03-05","amended_by":"BGBl. II Nr. 43/2026"} -->
 
 **Inkrafttreten**
-§ 4. Diese Verordnung tritt mit 1. Jänner 2013 in Kraft.
+§ 4. (1) Diese Verordnung tritt mit 1. Jänner 2013 in Kraft.
+(2) Der Titel, die Anlage 1 zu § 2 und die Anlage 2 zu § 3 in der Fassung der Verordnung BGBl. II Nr. 43/2026 treten mit 1. Jänner 2026 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40276499","since":"2026-01-01","amended_by":"BGBl. II Nr. 43/2026"} -->
