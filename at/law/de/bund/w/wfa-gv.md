@@ -111,7 +111,7 @@ language_status: "official"
 - 5. Verwaltungskosten für Bürgerinnen und Bürger und für Unternehmen,
 - 6. Soziales,
 - 7. Kinder und Jugend,
-- 8. Tatsächliche Gleichstellung von Frauen und Männern.
+- 8. Tatsächliche Gleichstellung von Frauen und Männern,
 - 9. Klima.
 (2) Die finanziellen Auswirkungen auf den Bundeshaushalt und andere öffentliche Haushalte sind gemäß § 17 Abs. 4 Z 3 BHG 2013 auf Grund der Verordnung der Bundesministerin für Finanzen über die Abschätzung der finanziellen Auswirkungen auf die öffentlichen Haushalte im Rahmen der wirkungsorientierten Folgenabschätzung bei Regelungsvorhaben und sonstigen Vorhaben (WFA-Finanzielle-Auswirkungen-Verordnung, WFA-FinAV), BGBl. II Nr. 490/2012, abzuschätzen.
 
