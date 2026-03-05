@@ -38,11 +38,11 @@ language_status: "official"
 (4) Die Berichte über die Ergebnisse des Wirkungscontrolling sind dem mit der Vorberatung von Bundesfinanzgesetzen befassten Ausschuss des Nationalrates jährlich bis spätestens 31. Mai (Bericht über die Ergebnisse der internen Evaluierung) und bis spätestens 31. Oktober (Bericht zur Wirkungsorientierung) zu übermitteln.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40131051","since":"2011-07-30"} -->
+<!-- {"label":"§ 4","id":"NOR40276486","since":"2026-03-05","amended_by":"BGBl. II Nr. 41/2026"} -->
 
 **Qualitätssicherung der Angaben zur Wirkungsorientierung im Bundesvoranschlagsentwurf**
 § 4. (1) Die Bundeskanzlerin oder der Bundeskanzler (ressortübergreifende Wirkungscontrollingstelle) hat die Angaben zur Wirkungsorientierung im Bundesvoranschlagsentwurf auf die Einhaltung der Verordnung gemäß § 41 Abs. 2 BHG 2013 sowie auf potenzielle Zielkonflikte zu überprüfen.
-(2) Hierfür haben die haushaltsleitenden Organe der Bundeskanzlerin oder dem Bundeskanzler (ressortübergreifende Wirkungscontrollingstelle) die Angaben zur Wirkungsorientierung noch vor der Übermittlung des Entwurfs zum Bundesvoranschlag an die Bundesministerin für Finanzen oder den Bundesminister für Finanzen zur Kenntnis zu bringen. Der Stichtag für die Übermittlung wird von der Bundeskanzlerin oder dem Bundeskanzler im Einvernehmen mit der Bundesministerin für Finanzen oder dem Bundesminister für Finanzen festgelegt. Die Bundeskanzlerin oder der Bundeskanzler (ressortübergreifende Wirkungscontrollingstelle) hat diese übermittelten Angaben zur Wirkungsorientierung unmittelbar nach Feststellung der Vollständigkeit dem Rechnungshof zur Kenntnis zu bringen.
+(2) Hierfür haben die haushaltsleitenden Organe der Bundeskanzlerin oder dem Bundeskanzler (ressortübergreifende Wirkungscontrollingstelle) die Angaben zur Wirkungsorientierung noch vor der Übermittlung des Entwurfs zum Bundesvoranschlag an die Bundesministerin für Finanzen oder den Bundesminister für Finanzen zur Kenntnis zu bringen. Der Stichtag für die Übermittlung wird von der Bundeskanzlerin oder dem Bundeskanzler im Einvernehmen mit der Bundesministerin für Finanzen oder dem Bundesminister für Finanzen festgelegt.
 (3) Die Prüfung von Wirkungszielen auf Untergliederungsebene im Bundesvoranschlagsentwurf umfasst insbesondere
 - 1. die Eignung des gewählten Wirkungsziels zur Darstellung eines angestrebten Ziel-Zustandes,
 - 2. die Einhaltung der Qualitätskriterien gemäß § 41 Abs. 1 BHG 2013,
@@ -99,20 +99,12 @@ verbundenen Angaben zur Wirkungsorientierung auf deren Einklang mit den im § 41
 (5) Die Bundeskanzlerin oder Bundeskanzler (ressortübergreifende Wirkungscontrollingstelle) hat die einzelnen Berichte der haushaltsleitenden Organe zusammenzufassen, im Bedarfsfall zu kommentieren sowie dem mit der Vorberatung von Bundesfinanzgesetzen befassten Ausschuss des Nationalrates und der Bundesministerin für Finanzen oder dem Bundesminister für Finanzen jährlich bis spätestens 31. Oktober einen Bericht zur Wirkungsorientierung zu übermitteln.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40169915","since":"2015-04-02","amended_by":"BGBl. II Nr. 68/2015"} -->
+<!-- {"label":"§ 8","id":"NOR40276487","since":"2026-03-05","amended_by":"BGBl. II Nr. 41/2026"} -->
 
 **Inkrafttreten**
 § 8. (1) Diese Verordnung ist erstmals bei Erstellung des Bundesfinanzgesetzes für das Finanzjahr 2013 anzuwenden.
 (2) § 2 Abs. 2 Z 3 und § 5 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 68/2015 treten mit 1. April 2015 in Kraft.
-
-## § 9
-<!-- {"label":"§ 9","id":"NOR40131056","since":"2011-07-30"} -->
-
-**Übergangsbestimmungen**
-§ 9. (1) Die Ergebnisse des Wirkungscontrolling sind erstmals an die Bundeskanzlerin oder den Bundeskanzler (ressortübergreifende Wirkungscontrollingstelle) bis 28./29. Februar 2014 (Bericht zur internen Evaluierung) sowie bis 31. Mai 2014 (Bericht zur Wirkungsorientierung) zu übermitteln.
-(2) Die Bundeskanzlerin oder der Bundeskanzler (ressortübergreifende Wirkungscontrollingstelle) hat in Abweichung zu § 6 dem mit der Vorberatung von Bundesfinanzgesetzen befassten Ausschuss des Nationalrates bis spätestens 31. Mai 2013 einen Bericht über die wirkungsorientierte Folgenabschätzung von Regelungsvorhaben gemäß § 17 Abs. 1 BHG 2013 und von Vorhaben von außerordentlicher finanzieller Bedeutung gemäß § 58 Abs. 2 BHG 2013 zu übermitteln.
-(3) Die Bundeskanzlerin oder der Bundeskanzler (ressortübergreifende Wirkungscontrollingstelle) hat in Abweichung zu § 7 dem mit der Vorberatung von Bundesfinanzgesetzen befassten Ausschuss des Nationalrates bis spätestens 31. Oktober 2013 einen Tätigkeitsbericht der ressortübergreifenden Wirkungscontrollingstelle zu übermitteln.
-(4) Die Durchführung der wirkungsorientierten Folgenabschätzung gem. § 17 BHG 2013 obliegt den haushaltsleitenden Organen und gilt für alle Regelungsvorhaben, die ab 1. Jänner 2013 einem Begutachtungsverfahren unterzogen werden sowie für rechtsetzenden Maßnahmen grundsätzlicher Art gemäß § 16 Abs. 2 BHG 2013 und Vorhaben von außerordentlicher finanzieller Bedeutung gemäß § 58 Abs. 2 BHG 2013 für die die Einvernehmensherstellung mit der Bundesministerin für Finanzen oder dem Bundesminister für Finanzen ab 1. Jänner 2013 begonnen wird.
+(3) § 4 Abs. 2 und der Entfall des § 9 in der Fassung der Verordnung BGBl. II Nr. 41/2026 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40131095","since":"2011-07-30"} -->
