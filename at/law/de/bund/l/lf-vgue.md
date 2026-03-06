@@ -90,7 +90,7 @@ language_status: "official"
 - 2. ppeak = 112 Pa (entspricht: LC,peak = 135 dB).
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40266725","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
+<!-- {"label":"§ 6","id":"NOR40276520","since":"2026-03-06","amended_by":"BGBl. II Nr. 45/2026"} -->
 
 **Sonstige besondere Untersuchungen gemäß § 240 Abs. 3 LAG**
 § 6. (1) Arbeitgeberinnen bzw. Arbeitgeber müssen dafür sorgen, dass Arbeitnehmerinnen und Arbeitnehmer, die eine Tätigkeit ausüben, bei der sie einer der nachstehenden Einwirkungen ausgesetzt sind, sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der Tätigkeit in regelmäßigen Zeitabständen einer ärztlichen Untersuchung unterziehen können:
@@ -99,7 +99,8 @@ language_status: "official"
 - 3. Vibrationen, die einen Auslösewert (Hand-Arm-Vibrationen: ahw,8h = 2,5 m/s2 und Ganzkörper-Vibrationen aw,8h = 0,5 m/s2) überschreiten;
 - 4. inkohärente künstliche optische Strahlung oder kohärente optische Strahlung (Laser), durch die Expositionsgrenzwerte nach § 3 der LF-VOPST, BGBl. II Nr. 52/2024, überschritten werden;
 - 5. elektromagnetische Felder, durch die Expositionsgrenzwerte nach § 3 LF-VEMF, BGBl. II Nr. 48/2024, überschritten werden, oder wenn die Arbeitnehmerin bzw. der Arbeitnehmer unerwünschte oder unerwartete gesundheitliche Auswirkungen meldet;
-- 6. fortpflanzungsgefährdende (reproduktionstoxische) Arbeitsstoffe im Sinne der GKV in Verbindung mit § 1 der LF-GKV.
+- 6. fortpflanzungsgefährdende (reproduktionstoxische) Arbeitsstoffe im Sinne der GKV in Verbindung mit § 1 der LF-GKV;
+- 7. natürliche UV-Strahlung, wenn Arbeiten im Freien durchgeführt werden, für die Schutzmaßnahmen gemäß der land- und forstwirtschaftlichen Hitzeschutzverordnung – LF-Hitze-V, BGBl. II Nr. 45/2026, festzulegen sind.
 (2) Im Falle des Abs. 1 Z 1 und 2 gilt § 2 Abs. 2 sinngemäß.
 (3) Arbeitgeberinnen und Arbeitgeber müssen dafür sorgen, dass Arbeitnehmerinnen und Arbeitnehmer
 - 1. die regelmäßige Nachtarbeit leisten oder
@@ -137,14 +138,14 @@ sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der T
 (2) Dies gilt nicht für Tätigkeiten unter Einwirkung gemäß § 2 Abs. 1.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40260518","since":"2024-06-01"} -->
+<!-- {"label":"§ 10","id":"NOR40276521","since":"2026-03-06","amended_by":"BGBl. II Nr. 45/2026"} -->
 
 **Information der Arbeitnehmerinnen und Arbeitnehmer**
 § 10. (1) Arbeitgeberinnen und Arbeitgeber sind verpflichtet, jede Arbeitnehmerin bzw. jeden Arbeitnehmer vor Aufnahme der Beschäftigung mit einer Tätigkeit, für die diese Verordnung Untersuchungen vorsieht, zu informieren,
 - 1. dass vor Aufnahme der Tätigkeit sowie bei Fortdauer der Tätigkeit Gesundheitsuntersuchungen auf Kosten der Arbeitgeberin bzw. des Arbeitgebers durchgeführt werden müssen, damit eine Beschäftigung erfolgen kann,
 - 2. ob es sich um sonstige besondere Untersuchungen handelt, denen sich Arbeitnehmerinnen und Arbeitnehmer auf eigenen Wunsch unterziehen können, und
 - 3. über die Zeitabstände der Folgeuntersuchungen bzw. der wiederkehrenden Untersuchungen.
-(2) Wenn bei einer Untersuchung gemäß § 5 Abs. 3 oder gemäß § 6 Abs. 1 Z 2 bis 5 bei einer Arbeitnehmerin bzw. einem Arbeitnehmer eine die Gesundheit schädigende Auswirkung festgestellt wurde, sind Arbeitgeberinnen und Arbeitgeber, die davon Kenntnis haben, verpflichtet, alle anderen in ähnlicher Weise exponierten Arbeitnehmerinnen und Arbeitnehmer verstärkt über die Möglichkeit solcher Untersuchungen zu informieren.
+(2) Wenn bei einer Untersuchung gemäß § 5 Abs. 3 oder gemäß § 6 Abs. 1 Z 2 bis 7 bei einer Arbeitnehmerin bzw. einem Arbeitnehmer eine die Gesundheit schädigende Auswirkung festgestellt wurde, sind Arbeitgeberinnen und Arbeitgeber, die davon Kenntnis haben, verpflichtet, alle anderen in ähnlicher Weise exponierten Arbeitnehmerinnen und Arbeitnehmer verstärkt über die Möglichkeit solcher Untersuchungen zu informieren.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40260519","since":"2024-06-01"} -->
@@ -153,7 +154,7 @@ sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der T
 § 11. Gemäß § 431 Abs. 1 LAG wird folgende Ausnahme von § 240 Abs. 2 LAG hinsichtlich gesundheitsgefährdender Lärmeinwirkung festgelegt: Arbeitnehmerinnen und Arbeitnehmer dürfen mit Tätigkeiten, die mit gesundheitsgefährdender Lärmeinwirkung verbunden sind, auch beschäftigt werden, wenn Tonschwellenaudiogramme im Rahmen der Untersuchungen gemäß § 240 Abs. 1 von qualifizierten Bediensteten der Träger der Unfallversicherung unter der Verantwortung einer Ärztin bzw. eines Arztes durchgeführt werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40266727","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
+<!-- {"label":"§ 12","id":"NOR40276522","since":"2026-03-06","amended_by":"BGBl. II Nr. 45/2026"} -->
 
 **Schlussbestimmungen**
 § 12. (1) Diese Verordnung tritt am 1. Juni 2024 in Kraft.
@@ -169,3 +170,4 @@ sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der T
 - 8. Vorarlberg: § 4 der Verordnung der Agrarbezirksbehörde über die Sicherheits- und Gesundheitsschutzkennzeichnung, die Sicherheits- und Gesundheitsdokumente und die Gesundheitsüberwachung in der Land- und Forstwirtschaft, ABl. Nr. 37/2000;
 - 9. Wien: Verordnung der Wiener Landesregierung über die Gesundheitsüberwachung in land- und forstwirtschaftlichen Betrieben (Wiener Verordnung Gesundheitsüberwachung in der Land- und Forstwirtschaft – Wr. VGÜ Land- und Forstwirtschaft), LGBl. Nr. 16/2002.
 (4) § 2 Abs. 3 Z 2, Abs. 4 Z 1 und Abs. 5 Z 2, § 6 Abs. 1 Z 1, 5 und 6 sowie § 7 Abs. 6 in der Fassung der Verordnung BGBl. II Nr. 330/2024 treten mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
+(5) Der Titel der Verordnung, § 6 Abs. 1 Z 6 und 7 und § 10 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 45/2026 treten mit dem der Kundmachung folgenden Tag in Kraft.
