@@ -70,7 +70,7 @@ wässriger Auszug von Früchten, der – abgesehen von technisch unvermeidbaren 
 (2) Zuckerarme Konfitüren, Gelees und Marmeladen enthalten weniger als 60%, mindestens aber 45% lösliche Trockenmasse (Refraktometerwert) und entsprechen hinsichtlich ihrem Fruchtgehalt mindestens den Anforderungen an Erzeugnisse der Kategorie extra.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40055820","since":"2004-09-23"} -->
+<!-- {"label":"§ 4","id":"NOR40276612","since":"2026-03-17","amended_by":"BGBl. II Nr. 52/2026"} -->
 
 **KENNZEICHNUNGSBESTIMMUNGEN**
 § 4. (1) Unbeschadet der Bestimmungen der Lebensmittelkennzeichnungsverordnung 1993 – LMKV, BGBl. Nr. 72, in der jeweils geltenden Fassung, sind die in § 1 Abs. 1 genannten Bezeichnungen den dort definierten Erzeugnissen vorbehalten und müssen als Sachbezeichnung verwendet werden.
@@ -81,7 +81,7 @@ wässriger Auszug von Früchten, der – abgesehen von technisch unvermeidbaren 
 (6) Auf dem Etikett muss der Gesamtzuckergehalt durch den Hinweis „Gesamtzuckergehalt ... g je 100 g“ angegeben werden, wobei die angegebene Zahl den bei 20°C ermittelten Refraktometerwert des Enderzeugnisses darstellt; eine Abweichung von +-3°C zwischen dem tatsächlichen Refraktometerwert und dem angegebenen Wert ist zulässig. Diese Angabe ist jedoch nicht erforderlich, wenn gemäß der Verordnung über die Nährwertkennzeichnung von Lebensmitteln (NWKV), BGBl. Nr. 896/1995, in der jeweils geltenden Fassung, eine nährwertbezogene Angabe für Zucker aufscheint.
 (7) Die Angaben gemäß Abs. 5 und 6 sind deutlich lesbar im selben Sichtfeld wie die Sachbezeichnung anzubringen.
 (8) Unbeschadet des Abs.1 können die in in § 1 Abs. 1 genannten Bezeichnungen gemäß den Gepflogenheiten auch für nicht unter diese Verordnung fallende Erzeugnisse verwendet werden, wenn das mit dem Schutz der Verbraucher vor Täuschung vereinbar ist.
-(9) Liegen die Schwefeldioxidrückstände über 10 mg/kg, so ist abweichend von der Lebensmittelkennzeichnungsverordnung 1993 – LMKV im Verzeichnis der Zutaten anzugeben, dass diese Rückstände im Erzeugnis enthalten sind.
+(Anm.: Abs. 9 aufgehoben durch Z 7 BGBl. II Nr. 52/2026)
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40055821","since":"2004-09-23"} -->
