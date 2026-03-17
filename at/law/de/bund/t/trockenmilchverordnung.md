@@ -89,12 +89,13 @@ Laktose ist ein natürlicher Bestandteil der Milch, der normalerweise aus Molke 
 (2) Für die Prüfung der Zusammensetzung von Erzeugnissen gemäß § 1, welche nach den Kriterien des Anhangs I der Richtlinie 79/1067/EWG der Kommission vom 13. November 1979 zur Festlegung gemeinschaftlicher Analysemethoden zur Prüfung bestimmter Sorten eingedickter Milch und Trockenmilch für die menschliche Ernährung, ABl. Nr. L 327 vom 24. Dezember 1979, zu erfolgen hat, sind jene Analysemethoden anzuwenden, die im Anhang II dieser Richtlinie beschrieben sind.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40049466","since":"2004-01-23"} -->
+<!-- {"label":"§ 6","id":"NOR40276615","since":"2026-03-17","amended_by":"BGBl. II Nr. 53/2026"} -->
 
 **Schlussbestimmungen**
 § 6. (1) Mit In-Kraft-Treten dieser Verordnung tritt die Verordnung über Kondensmilch- und Milchpulverarten, BGBl. II Nr. 129/1997, außer Kraft.
 (2) Erzeugnisse, die nicht den Bestimmungen dieser Verordnung, jedoch den Bestimmungen der Verordnung über Kondensmilch- und Milchpulverarten, BGBl. II Nr. 129/1997, entsprechen, dürfen bis zum 16. Juli 2004 in Verkehr gebracht werden.
 (3) Erzeugnisse, die nicht dieser Verordnung entsprechen, aber vor dem 17. Juli 2004 entsprechend den Bestimmungen der Verordnung über Kondensmilch- und Milchpulverarten, BGBl. II Nr. 129/1997, etikettiert wurden, dürfen bis zum vollständigen Abbau der Bestände in Verkehr belassen werden.
+(4) § 2 Abs. 4 und 5, § 3 Abs. 1, 2 und 6, § 6 Abs. 5 und § 7 in der Fassung der Verordnung BGBl. II Nr. 53/2026 treten mit 14. Juni 2026 in Kraft.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40096873","since":"2008-02-28","amended_by":"BGBl. II Nr. 76/2008"} -->
