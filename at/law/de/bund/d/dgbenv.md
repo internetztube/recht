@@ -19,10 +19,12 @@ language_status: "official"
 § 1. Diese Verordnung legt zuständige Stellen für den Zugang zur Weiterverwendung von geschützten Daten in bestimmten Datenkategorien gemäß § 5 Abs. 1 DZG fest.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40271542","since":"2025-08-27"} -->
+<!-- {"label":"§ 2","id":"NOR40276656","since":"2026-03-18","amended_by":"BGBl. II Nr. 56/2026"} -->
 
 **Zuständige Stellen**
-§ 2. Zuständige Stelle im Sinne des § 5 DZG für Forschungsmikrodaten und Ergebnisdatensätze der Amtlichen Statistik ist die Bundesanstalt Statistik Österreich.
+§ 2. Zuständige Stellen im Sinne des § 5 DZG sind
+- 1. die Bundesanstalt Statistik Österreich für Forschungsmikrodaten und Ergebnisdatensätze der Amtlichen Statistik und
+- 2. die Gesundheit Österreich GmbH für Gesundheitsdaten.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40271543","since":"2025-08-27"} -->
