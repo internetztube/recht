@@ -13,17 +13,17 @@ language_status: "official"
 # Klimabonus-Abwicklungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40253590","since":"2023-06-24","amended_by":"BGBl. II Nr. 189/2023"} -->
+<!-- {"label":"§ 1","id":"NOR40276668","since":"2026-03-19","amended_by":"BGBl. II Nr. 58/2026"} -->
 
 **I. Einleitung**
 **Gegenstand**
-§ 1. Gegenstand dieser Verordnung ist die Festlegung der Grundlagen für die Abwicklung der Auszahlung eines regional differenzierten Klimabonus (im Folgenden: „Klimabonus“) an natürliche Personen sowie die Einrichtung einer Schlichtungsstelle gemäß den Vorgaben des § 2 Abs. 6 KliBG.
+§ 1. Gegenstand dieser Verordnung ist die Festlegung der Grundlagen für die Abwicklung der Auszahlung eines regional differenzierten Klimabonus (im Folgenden: „Klimabonus“) an natürliche Personen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40253591","since":"2023-06-24","amended_by":"BGBl. II Nr. 189/2023"} -->
+<!-- {"label":"§ 2","id":"NOR40276669","since":"2026-03-19","amended_by":"BGBl. II Nr. 58/2026"} -->
 
 **Abwicklung der Auszahlung des Klimabonus**
-§ 2. Die Abwicklung der Auszahlung des Klimabonus erfolgt durch die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie (im Folgenden: „BMK“), die sich dabei der Schlichtungsstelle (§ 11) sowie privater Dienstleister bedienen kann.
+§ 2. Die Abwicklung der Auszahlung des Klimabonus erfolgt durch die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie (im Folgenden: „BMK“), die sich dabei privater Dienstleister bedienen kann.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40253592","since":"2023-06-24","amended_by":"BGBl. II Nr. 189/2023"} -->
@@ -60,6 +60,12 @@ language_status: "official"
 **Jährliche Auszahlung des Klimabonus und Fälligkeit**
 § 7. Der regionale Klimabonus wird gemäß § 2 Abs. 2 KliBG für jede natürliche Person einmal für jedes Kalenderjahr ausbezahlt. Der Klimabonus wird mit 1. Juni des auf das Anspruchsjahr folgenden Jahres fällig, frühestens jedoch dann, wenn alle für die Anspruchsfeststellung und die Auszahlung notwendigen Informationen (§ 5 KliBG) vorliegen oder vom Anspruchsberechtigten bereitgestellt worden sind.
 
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR40276671","since":"2026-03-19","amended_by":"BGBl. II Nr. 58/2026"} -->
+
+**Geltendmachung von Ansprüchen**
+§ 7a. Eingaben betreffend Beschwerdefälle sowie betreffend Anpassungen oder Ergänzungen von Daten sind bei sonstigem Verfall binnen 3 Jahren nach Ablauf des jeweiligen Kalenderjahres, für das der Klimabonus ausbezahlt wurde, von den anspruchsberechtigten Personen einzubringen.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40253596","since":"2023-06-24","amended_by":"BGBl. II Nr. 189/2023"} -->
 
@@ -85,21 +91,6 @@ language_status: "official"
 - 3. eine Person den Klimabonus gemäß § 3 Abs. 3 KliBG für ein Anspruchsjahr zu Unrecht bezogen hat.
 (2) In den Fällen des Abs. 1 hat eine Rückzahlung auf ein von der BMK zu benennendes Bankkonto oder eine Gegenrechnung mit Auszahlungen des Klimabonus in Folgejahren zu erfolgen.
 
-## § 11
-<!-- {"label":"§ 11","id":"NOR40253598","since":"2023-06-24"} -->
-
-**III. Schlichtungsstelle**
-**Schlichtungsstelle**
-§ 11. (1) Mit den Aufgaben der Schlichtungsstelle gemäß § 2 Abs. 6 KliBG wird die Austria Wirtschaftsservice GmbH betraut.
-(2) Aufgaben der Schlichtungsstelle sind
-- 1. die Behandlung von Beschwerdefällen betreffend die Anspruchsvoraussetzungen nach § 3,
-- 2. die Behandlung von Beschwerdefällen im Zusammenhang mit der Abwicklung bzw. Auszahlung des regionalen Klimabonus nach § 8 und § 9;
-- 3. die Rückforderung zu Unrecht bezogener Beträge gemäß § 5 Abs. 3 und § 10 im Namen und im Auftrag der BMK.
-(3) Eingaben gemäß Abs. 2 Z 1 und Z 2 sind vonseiten der BMK oder etwaigen beauftragten privaten Dienstleistern schriftlich an die Schlichtungsstelle zu richten. Eine direkte Kontaktaufnahme von betroffenen Personen mit der Schlichtungsstelle ist nicht vorgesehen.
-(4) Eingaben betreffend Beschwerdefälle sowie betreffend Anpassungen oder Ergänzungen von Daten sind bei sonstigem Verfall binnen 3 Jahren nach Ablauf des jeweiligen Kalenderjahres, für das der Klimabonus ausgezahlt wurde, von den anspruchsberechtigten Personen einzubringen.
-(5) Im Hinblick auf die Aufgaben der Schlichtungsstelle gemäß Abs. 2 Z 1 bis 3 werden die Schlichtungsstelle sowie etwaige beauftragte private Dienstleister als Auftragsverarbeiter der BMK im Sinne des Art. 4 Z 8 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (DSGVO), ABl. Nr. L 119 vom 04.05.2016 S. 1, zuletzt berichtigt durch ABl. Nr. L 74 vom 04.03.2021 S. 35 (Datenschutz-Grundverordnung) tätig. In dieser Funktion sind sie verpflichtet, die Datenschutzpflichten gemäß Art. 28 Abs. 3 lit. a bis h Datenschutz-Grundverordnung wahrzunehmen
-(6) Die Schlichtungsstelle hat der BMK jährlich einen schriftlichen Bericht über ihre Tätigkeit vorzulegen.
-
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40244824","since":"2022-06-18"} -->
 
@@ -108,8 +99,9 @@ language_status: "official"
 § 12. Die Auszahlung sowie die allfällige Rückforderung des Klimabonus erfolgt im Rahmen der Privatwirtschaftsverwaltung des Bundes (Art. 17 B-VG). Über Fragen der Auszahlung sowie der allfälligen Rückforderung entscheiden die ordentlichen Gerichte.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40253599","since":"2023-06-24","amended_by":"BGBl. II Nr. 189/2023"} -->
+<!-- {"label":"§ 13","id":"NOR40276670","since":"2026-03-19","amended_by":"BGBl. II Nr. 58/2026"} -->
 
 **Inkrafttreten**
 § 13. (1) Diese Verordnung tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (2) § 1, § 2 samt Überschrift, § 3, § 5 Abs. 1, 2 und 3 (neu), § 6 Abs. 2 und 3, § 7 samt Überschrift, § 8 Abs. 1 und 2, § 9 Abs. 1 und 3, § 11 Abs. 2 Z 2 und 3, Abs. 3 und 4 in der Fassung der Verordnung BGBl. II Nr. 189/2023 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig tritt § 5 Abs. 3 und 4 außer Kraft.
+(3) §§ 1 und 2 sowie § 7a samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 58/2026 treten mit xx.xx.2025 in Kraft; gleichzeitig tritt § 11 samt Überschrift außer Kraft.
