@@ -42,7 +42,7 @@ language_status: "official"
 § 5. Die Gebühr ist auch dann zu entrichten, wenn die bei der in Betracht kommenden Tarifpost angegebenen Rechtsvorschriften zwar geändert wurden, die gebührenpflichtige Tätigkeit jedoch ihrem Wesen und Inhalt nach unverändert geblieben ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40267873","since":"2025-01-24","amended_by":"BGBl. II Nr. 8/2025"} -->
+<!-- {"label":"§ 6","id":"NOR40276751","since":"2026-03-25","amended_by":"BGBl. II Nr. 65/2026"} -->
 
 **Schlußbestimmungen**
 § 6. (1) Diese Verordnung tritt am 1. Jänner 1994 in Kraft.
@@ -64,6 +64,7 @@ language_status: "official"
 (17) Der II. Abschnitt in der Fassung der Verordnung BGBl. II Nr. 414/2019 tritt mit dem 1. Jänner 2020 in Kraft. Für zu diesem Zeitpunkt anhängige Verwaltungsverfahren sind die Gebühren in der Fassung vor der Verordnung BGBl. II Nr. 414/2019 anzuwenden.
 (18) § 4 sowie der II. Abschnitt in der Fassung der Verordnung BGBl. II Nr. 236/2022 treten mit dem 1. Juli 2022 in Kraft. Für zu diesem Zeitpunkt anhängige Verwaltungsverfahren sind die Gebühren in der Fassung vor der Verordnung BGBl. II Nr. 236/2022 anzuwenden.
 (19) Der II. Abschnitt in der Fassung der Verordnung BGBl. II Nr. 8/2025 tritt mit 1. Februar 2025 in Kraft. Für zu diesem Zeitpunkt anhängige Verwaltungsverfahren sind die Gebühren in der Fassung vor der Verordnung BGBl. II Nr. 8/2025 anzuwenden.
+(20) Tarifpost 3a lit. a sublit. iv und lit. h sowie Tarifpost 59d in der Fassung der Verordnung BGBl. II Nr. 65/2026 treten mit 1. April 2026 in Kraft. Für zu diesem Zeitpunkt anhängige Verwaltungsverfahren sind die Gebühren in der Fassung vor der Verordnung BGBl. II Nr. 65/2026 anzuwenden.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40267874","since":"2025-02-01","amended_by":"BGBl. II Nr. 8/2025"} -->
