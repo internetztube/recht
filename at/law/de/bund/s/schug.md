@@ -2010,12 +2010,6 @@ Anwendung.
 § 82h. (1) Sofern in Bestimmungen gemäß dem Bundesgesetz BGBl. I Nr. 101/2018 auf die Mittelschule abgestellt wird, tritt bis zum Ablauf des 31. August 2020 die Neue Mittelschule an die Stelle der Mittelschule.
 (2) Für Aufnahmsbewerberinnen und Aufnahmsbewerber an allgemeinbildenden höheren und berufsbildenden mittleren und höheren Schulen, die die Hauptschule bis Ablauf des Schuljahres 2018/19 oder die Neue Mittelschule bis Ablauf des Schuljahres 2019/20 oder die Pflichtschulabschluss-Prüfung nach dem Pflichtschulabschluss-Prüfungs-Gesetz, BGBl. I Nr. 72/2012, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017 oder einer früheren Fassung, bis Ablauf des Schuljahres 2022/23 abgeschlossen haben, gelten die Bestimmungen über die Aufnahme in diese Schulen in der Fassung vor dem Bundesgesetz BGBl. I Nr. 101/2018.
 
-## § 82i
-<!-- {"label":"§ 82i","id":"NOR40269793","since":"2025-07-02","amended_by":"BGBl. I Nr. 29/2025"} -->
-
-**Sonderbestimmung zur Reifeprüfung im Jahr 2025**
-§ 82i. Prüfungskandidatinnen und -kandidaten der Reifeprüfung des Haupttermins oder Herbsttermins 2025, die im Schuljahr 2024/25 die letzte Schulstufe besucht haben oder zum Haupttermin angetreten sind oder gerechtfertigt verhindert waren, des Bundes-Oberstufenrealgymnasiums „Dreierschützengasse“ in 8020 Graz, Schulkennzahl 601086, haben das Recht, dass auf ihren Antrag hin die Beurteilung der Leistung von Prüfungen gemäß § 34 Abs. 3 Z 2 und Z 3 jeweils mit jener Beurteilung festgelegt wird, mit der die im entsprechenden Unterrichtsgegenstand erbrachte Leistung jener Schulstufe, auf welcher dieser zuletzt lehrplanmäßig unterrichtet wurde, beurteilt wurde. Ein solcher Antrag ist bis zum 31. Oktober 2025 zu stellen. In diesem Fall entfällt allenfalls die Durchführung der mündlichen Prüfung.
-
 ## § 82j
 <!-- {"label":"§ 82j","id":"NOR40273737","since":"2026-02-01","amended_by":"BGBl. I Nr. 117/2025"} -->
 
