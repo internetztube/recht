@@ -13,25 +13,29 @@ language_status: "official"
 # Tabaksteuergesetz 2022
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40240670","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
+<!-- {"label":"§ 1","id":"NOR40273468","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **1. Allgemeines**
 **Steuergebiet, Steuergegenstand, zuständige Behörde**
-§ 1. (1) Tabakwaren, die im Steuergebiet hergestellt oder in das Steuergebiet eingebracht werden, unterliegen einer Verbrauchsteuer (Tabaksteuer).
+§ 1. (1) Tabakwaren und tabakverwandte Produkte, die im Steuergebiet hergestellt oder in das Steuergebiet eingebracht werden, unterliegen einer Verbrauchsteuer (Tabaksteuer).
 (2) Steuergebiet im Sinne dieses Bundesgesetzes ist das Bundesgebiet, ausgenommen das Gebiet der Ortsgemeinden Jungholz (Tirol) und Mittelberg (Vorarlberg).
 (3) Für die Erhebung der Tabaksteuer ist das Zollamt Österreich zuständig.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40211334","since":"2019-04-01","amended_by":"BGBl. I Nr. 6/2019"} -->
+<!-- {"label":"§ 2","id":"NOR40273469","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
-§ 2. Tabakwaren im Sinne dieses Bundesgesetzes sind:
+§ 2. (1) Tabakwaren im Sinne dieses Bundesgesetzes sind:
 - 1. Zigaretten;
 - 2. Zigarren und Zigarillos;
 - 3. Rauchtabak (Feinschnitt für selbstgedrehte Zigaretten und anderer Rauchtabak);
 - 4. Tabak zum Erhitzen.
+(2) Tabakverwandte Produkte im Sinne dieses Bundesgesetzes sind:
+- 1. Liquids für elektronische Zigaretten (ELiquids);
+- 2. Nikotinbeutel.
+(3) Dieses Bundesgesetz findet keine Anwendung auf Hanfprodukte, die zu Ölen, Kosmetika oder Lebensmitteln verarbeitet werden sollen, wenn ihre Beschaffenheit eine Verwendung zum Rauchen oder zu einer ähnlichen Einnahme oder zur Herstellung von Tabakwaren oder tabakverwandten Produkten ausschließt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40211335","since":"2019-04-01","amended_by":"BGBl. I Nr. 6/2019"} -->
+<!-- {"label":"§ 3","id":"NOR40273470","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 § 3. (1) Falls sie sich als solche zum Rauchen eignen und aufgrund ihrer Eigenschaften und der normalen Verbrauchererwartungen ausschließlich dafür bestimmt sind, gelten als Zigarren oder Zigarillos:
 - 1. Tabakrollen, die ein äußeres Deckblatt aus natürlichem Tabak haben;
@@ -47,7 +51,11 @@ language_status: "official"
 (5) Als Zigarren oder Zigarillos gelten auch Erzeugnisse, die teilweise aus anderen Stoffen als Tabak bestehen, aber die sonstigen Voraussetzungen des Abs. 1 erfüllen.
 (6) Als Zigaretten oder Rauchtabak gelten auch Erzeugnisse, die ganz oder teilweise aus anderen Stoffen als Tabak bestehen und die sonstigen Voraussetzungen des Abs. 2 oder 3 erfüllen. Erzeugnisse, die keinen Tabak enthalten, gelten nicht als Tabakwaren, wenn sie ausschließlich medizinischen Zwecken dienen.
 (7) Tabak zum Erhitzen sind Tabakprodukte, die sich nicht unmittelbar zum Rauchen eignen, nicht Zigaretten oder Rauchtabak nach Abs. 2 oder 3 sind und dafür vorgesehen sind, in Teilen oder vollständig durch Erhitzen ohne einen Abbrand des Tabaks konsumiert zu werden, und hierbei einen inhalierbaren Dampf freisetzen.
-(8) Als Tabak zum Erhitzen gelten auch Erzeugnisse, die teilweise aus anderen Stoffen als Tabak bestehen, aber die sonstigen Voraussetzungen des Abs. 7 erfüllen.
+(8) Als Tabak zum Erhitzen gelten auch Erzeugnisse, die ganz oder teilweise aus anderen Stoffen als Tabak bestehen, aber die sonstigen Voraussetzungen des Abs. 7 erfüllen.
+(9) ELiquids sind Flüssigkeiten, die unabhängig davon, ob sie Nikotin enthalten oder nicht, bestimmt sind, in elektronischen Zigaretten oder ähnlichen Verdampfungsgeräten verwendet zu werden. Eine elektronische Zigarette ist ein Erzeugnis, das zum Konsum nikotinhaltigen oder nikotinfreien Dampfes mittels eines Mundstücks verwendet werden kann, oder jeder Bestandteil dieses Produkts, einschließlich einer Kartusche, eines Tanks, und des Gerätes ohne Kartusche oder Tank.
+(10) Nikotinbeutel sind Produkte zur oralen Einnahme, die keinen Tabak, aber Nikotin sowie Pflanzenfasern oder eine gleichwertige Substanz enthalten und dazu bestimmt sind, die Aufnahme von Nikotin durch den Körper ohne Verbrennung und ohne Inhalation, über eine für den Konsum geeignete Verpackung in porösen Beuteln oder Säckchen, zu ermöglichen.
+(11) Als Nikotinbeutel gelten auch nikotinfreie Produkte, die an Stelle von Nikotin andere Substanzen wie Koffein oder Taurin enthalten, und die sonstigen Voraussetzungen des Abs. 10 erfüllen.
+(12) Erzeugnisse nach Abs. 9 bis 11 gelten nicht als tabakverwandte Produkte, wenn sie ausschließlich medizinischen Zwecken dienen.
 
 ## § 3a
 <!-- {"label":"§ 3a","id":"NOR40240671","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
@@ -70,7 +78,7 @@ language_status: "official"
 - 10. Unrechtmäßiger Eingang: Der Eingang von Tabakwaren in das Zollgebiet der Union, welche nicht gemäß Art. 201 des Zollkodex in den zollrechtlich freien Verkehr überführt wurden und für die gemäß Art. 79 Abs. 1 des Zollkodex eine Einfuhrzollschuld entstanden ist oder entstanden wäre, wenn die Tabakwaren zollpflichtig gewesen wären.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40273471","since":"2026-02-01","amended_by":"BGBl. I Nr. 97/2025"} -->
+<!-- {"label":"§ 4","id":"NOR40273490","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Steuersätze**
 § 4. (1) Die Tabaksteuer beträgt:
@@ -122,19 +130,23 @@ jeweils aufgerundet auf vier Nachkommastellen, auf der elektronischen Verlautbar
 (Anm.: Abs. 9 aufgehoben durch Art. 17 Z 9, BGBl. I Nr. 97/2025)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40268830","since":"2025-04-01","amended_by":"BGBl. I Nr. 7/2025"} -->
+<!-- {"label":"§ 5","id":"NOR40273472","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Bemessungsgrundlage**
-§ 5. (1) Kleinverkaufspreis ist der Preis, zu dem Tabakwaren von befugten Tabakwarenhändlern im gewöhnlichen Geschäftsverkehr an Verbraucher abzugeben sind; Preise, zu denen Tabakwaren nur an einen bestimmten Verbraucherkreis abgegeben werden, sind nicht zu berücksichtigen. Abgaben, denen die Tabakwaren unterliegen, gehören zum Kleinverkaufspreis.
-(2) Für Tabakwaren, für die ein Verkaufspreis im Sinne des Abs. 1 nicht besteht, gilt als Kleinverkaufspreis der Preis, der für diese Tabakwaren von befugten Tabakwarenhändlern im gewöhnlichen Geschäftsverkehr bei Abgabe an den Verbraucher erzielbar wäre. Sind solche Tabakwaren üblicherweise nicht zur Abgabe an Verbraucher bestimmt, so gilt als Kleinverkaufspreis ihr gemeiner Wert (§ 10 Abs. 2 des Bewertungsgesetzes 1955, BGBl. Nr. 148) im Zeitpunkt des Entstehens der Steuerschuld.
-(3) Der Kleinverkaufspreis ist vom Hersteller oder Einführer als Einzelhandelspreis für Zigaretten, Zigarren und Zigarillos je Stück und für Rauchtabak und Tabak zum Erhitzen je Packung, wie sie üblicherweise an Verbraucher abgegeben wird, zu bestimmen. Für Tabakwaren derselben Sortenbezeichnung bzw. in mengengleichen Packungen ist derselbe Kleinverkaufspreis zu bestimmen.
+§ 5. (1) Kleinverkaufspreis ist der Preis, zu dem Tabakwaren und Nikotinbeutel von befugten Tabakwarenhändlern im gewöhnlichen Geschäftsverkehr an Verbraucher abzugeben sind; Preise, zu denen Tabakwaren und Nikotinbeutel nur an einen bestimmten Verbraucherkreis abgegeben werden, sind nicht zu berücksichtigen. Abgaben, denen die Tabakwaren und Nikotinbeutel unterliegen, gehören zum Kleinverkaufspreis.
+(2) Für Tabakwaren und Nikotinbeutel, für die ein Verkaufspreis im Sinne des Abs. 1 nicht besteht, gilt als Kleinverkaufspreis der Preis, der für diese Tabakwaren und Nikotinbeutel von befugten Tabakwarenhändlern im gewöhnlichen Geschäftsverkehr bei Abgabe an den Verbraucher erzielbar wäre. Dies gilt auch in Fällen eines unrechtmäßigen Eingangs der Tabakwaren. Sind solche Tabakwaren und Nikotinbeutel üblicherweise nicht zur Abgabe an Verbraucher bestimmt, so gilt als Kleinverkaufspreis ihr gemeiner Wert (§ 10 Abs. 2 des Bewertungsgesetzes 1955, BGBl. Nr. 148) im Zeitpunkt des Entstehens der Steuerschuld.
+(3) Der Kleinverkaufspreis ist vom Hersteller oder Einführer als Einzelhandelspreis für Zigaretten, Zigarren und Zigarillos je Stück und für Rauchtabak, Tabak zum Erhitzen und Nikotinbeutel je Packung, wie sie üblicherweise an Verbraucher abgegeben wird, zu bestimmen. Für Tabakwaren und Nikotinbeutel derselben Sortenbezeichnung bzw. in mengengleichen Packungen ist derselbe Kleinverkaufspreis zu bestimmen.
 (4) Hersteller mit Sitz in einem Mitgliedstaat können sich bei der Bestimmung des Kleinverkaufspreises durch eine im Steuergebiet ansässige Person, die zum Bezug von Tabakwaren unter Steueraussetzung berechtigt ist, vertreten lassen.
-(5) Der Kleinverkaufspreis (Abs. 1) ist auf Antrag des Herstellers oder Einführers von der Monopolverwaltung GmbH auf der elektronischen Verlautbarungs- und Informationsplattform des Bundes (EVI) zu veröffentlichen, es sei denn, es wurde bereits ein Kleinverkaufspreis gemäß § 9 des Tabakmonopolgesetzes 1996, BGBl. Nr. 830/1995, veröffentlicht. Der jeweils veröffentlichte Kleinverkaufspreis bildet so lange die Grundlage für die Bemessung der Tabaksteuer, als keine neuerliche Veröffentlichung erfolgt.
-(6) Befugte Tabakwarenhändler dürfen Tabakwaren nur zu den in der Wiener Zeitung veröffentlichten Preisen verkaufen. Die Gewährung eines Rabattes, eines Skontos, einer Provision oder einer sonstigen Begünstigung, insbesondere die Gewährung von Zugaben jeder Art, ist verboten.
+(5) Der Kleinverkaufspreis (Abs. 1) ist auf Antrag des Herstellers oder Einführers oder seines Vertreters (Abs. 4) von der Monopolverwaltung GmbH auf der elektronischen Verlautbarungs- und Informationsplattform des Bundes (EVI) zu veröffentlichen, es sei denn, es wurde bereits ein Kleinverkaufspreis gemäß § 9 des Tabakmonopolgesetzes 1996 (TabMG), BGBl. Nr. 830/1995, veröffentlicht. Der jeweils veröffentlichte Kleinverkaufspreis bildet so lange die Grundlage für die Bemessung der Tabaksteuer, als keine neuerliche Veröffentlichung erfolgt.
+(6) Befugte Tabakwarenhändler dürfen Tabakwaren und Nikotinbeutel nur zu den gemäß Abs. 5 veröffentlichten Preisen verkaufen. Die Gewährung eines Rabattes, eines Skontos, einer Provision oder einer sonstigen Begünstigung, insbesondere die Gewährung von Zugaben jeder Art, ist verboten.
 (7) Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung das Verfahren zur Veröffentlichung von Kleinverkaufspreisen abweichend von Abs. 5 und 6 näher zu regeln, insbesondere um dieses auf ein elektronisches Verfahren umzustellen und vorzusehen, dass die Monopolverwaltung GmbH eine elektronische Datenbank einrichtet und betreibt, über die Informationen im Zusammenhang mit Kleinverkaufspreisen erfasst und verarbeitet werden können. In der Verordnung ist insbesondere zu regeln, dass die technischen Anforderungen von der Monopolverwaltung GmbH zu definieren und den Betroffenen zur Verfügung zu stellen sind, welche technischen Anforderungen von diesen zu erfüllen sind und dass Änderungen an den Anforderungen den Betroffenen in einem angemessenen Zeitraum vor Umsetzung bekannt zu geben sind.
+(8) Bei ELiquids gilt als Menge, für welche die Steuerschuld entsteht, die Menge, welche dem auf den Flaschen oder sonstigen Behältnissen angegebenen Nenninhalt entspricht. Werden Basisstoffe für die Herstellung von ELiquids, die üblicherweise auch zu anderen Zwecken als als solche Basisstoffe eingesetzt werden (insbesondere Propylenglykol oder Glyzerin – Propan1,2,3triol), in eigenen Behältnissen unvermischt an Verbraucher abgegeben, zählen sie nicht zur Bemessungsgrundlage. Dies gilt auch für Mischungen verschiedener Basisstoffe.
+(9) Bei Nikotinbeuteln gilt als Menge, für welche die Steuerschuld entsteht, die Menge, welche dem auf den Dosen oder sonstigen Behältnissen angegebenen Nenninhalt entspricht.
+(10) Befinden sich ELiquids oder Nikotinbeutel in Behältnissen, auf denen kein Nenninhalt angegeben ist, entsteht die Steuerschuld für die im Zeitpunkt ihrer Entstehung tatsächlich vorhandene Menge.
+(11) Bei Tabak zum Erhitzen gemäß § 3 Abs. 8 zählen insbesondere für die Anwendung von § 4 Abs. 1 Z 5 und Abs. 7 lit. c die darin enthaltenen Mengen an Tabakersatzstoffen zu den Tabakmengen oder als Tabakmengen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40273473","since":"2026-02-01","amended_by":"BGBl. I Nr. 97/2025"} -->
+<!-- {"label":"§ 6","id":"NOR40273493","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Steuerbefreiungen**
 § 6. (1) Von der Tabaksteuer sind befreit:
@@ -154,7 +166,7 @@ außerhalb eines Steuerlagers verwendet werden, sofern diese Verwendung gemäß 
 - 5. die Tabaksteuer von der Eingangsabgabenfreiheit nach § 2 Abs. 1 des Zollrechts-Durchführungsgesetzes auszunehmen, soweit dies zur Umsetzung der von der Europäischen Union erlassenen Rechtsvorschriften oder zur Gewährleistung der Gleichmäßigkeit der Besteuerung erforderlich ist.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40273474","since":"2026-02-01","amended_by":"BGBl. I Nr. 97/2025"} -->
+<!-- {"label":"§ 7","id":"NOR40273494","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Steuererstattung oder Steuervergütung im Steuergebiet**
 § 7. (1) Die Steuer wird auf Antrag erstattet oder vergütet für nachweislich im Steuergebiet versteuerte Tabakwaren,
@@ -166,7 +178,7 @@ außerhalb eines Steuerlagers verwendet werden, sofern diese Verwendung gemäß 
 (4) Erstattungs- und Vergütungsanträge sind nur für volle Kalendermonate zulässig. Sie sind bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Aufnahme, Vernichtung oder Vergällung der Tabakwaren folgenden Kalenderjahres zu stellen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40014117","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 8","id":"NOR40273475","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **2. Verfahren der Steuerbefreiung**
 **Tabakwarenverwendungsbetriebe**
@@ -174,9 +186,10 @@ außerhalb eines Steuerlagers verwendet werden, sofern diese Verwendung gemäß 
 (2) Die Bewilligung zum unversteuerten Bezug und zur steuerfreien Verwendung ist für Tabakwaren zu erteilen, die für einen im § 6 Abs. 1 Z 1 angeführten Zweck verwendet werden sollen.
 (3) Als Betriebsinhaber gilt die Person oder Personenvereinigung, auf deren Namen oder Firma die Bewilligung lautet.
 (4) Für Tabakwarenverwendungsbetriebe gelten die Bestimmungen der §§ 14 und 15 sinngemäß. Die Betriebsbeschreibung muß nur jene Angaben enthalten, die im Zusammenhang mit der steuerfreien Verwendung der Tabakwaren stehen. Liegt im Zeitpunkt der Abgabe der Tabakwaren keine gültige Bewilligung nach Abs. 1 mehr vor, entsteht die Steuerschuld auch für den Betriebsinhaber.
+(5) Wer tabakverwandte Produkte für einen im § 6 Abs. 1 Z 1, 2 oder 5 und Abs. 2 angeführten Zweck steuerfrei verwenden will, hat dies dem Zollamt Österreich spätestens eine Woche vor der erstmaligen Verwendung schriftlich anzuzeigen und die Lage des Betriebes sowie, falls abweichend, den Ort der Verwendung, anzugeben (Betriebsanzeige).
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40240673","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
+<!-- {"label":"§ 9","id":"NOR40273476","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **3. Entstehung, Anmeldung und Fälligkeit der Steuer**
 **Steuerschuld**
@@ -192,27 +205,42 @@ außerhalb eines Steuerlagers verwendet werden, sofern diese Verwendung gemäß 
 (5) Die Steuerschuld entsteht nicht, wenn die Tabakwaren auf Grund ihrer Beschaffenheit oder in Folge unvorhersehbarer Ereignisse oder höherer Gewalt vollständig zerstört oder unwiederbringlich verloren gegangen sind. Tabakwaren gelten dann als vollständig zerstört oder unwiederbringlich verloren gegangen, wenn sie als solche nicht mehr genutzt werden können. Die vollständige Zerstörung sowie der unwiederbringliche Gesamt- oder Teilverlust der Tabakwaren sind dem Zollamt Österreich nachzuweisen. Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung für Tabakwaren, die aufgrund ihrer Beschaffenheit während der Beförderung verloren gehen, nähere Regelungen zu treffen.
 (6) Die Steuerschuld entsteht
 - 1. in den Fällen des Abs. 1 Z 1 im Zeitpunkt der Wegbringung oder Entnahme oder Abgabe zum Verbrauch;
-- 2. in den Fällen des Abs. 1 Z 2 im Zeitpunkt der Herstellung;
+- 2. in den Fällen des Abs. 1 Z 2 und des Abs. 7 Z 2 im Zeitpunkt der Herstellung;
 - 3. in den Fällen des Abs. 1 Z 3 im Zeitpunkt der Unregelmäßigkeit nach § 24;
 - 4. in den Fällen des Abs. 1 Z 4 im Zeitpunkt der Überführung in den zoll- und steuerrechtlich freien Verkehr;
 - 5. in den Fällen des Abs. 1 Z 5 im Zeitpunkt des unrechtmäßigen Eingangs;
-- 6. in den Fällen des Abs. 3 im Zeitpunkt der Verwendung, der Wegbringung oder der Feststellung von Fehlmengen.
+- 6. in den Fällen des Abs. 3 im Zeitpunkt der Verwendung, der Wegbringung oder der Feststellung von Fehlmengen;
+- 7. in den Fällen des Abs. 7 Z 1 im Zeitpunkt der Abgabe;
+- 8. in den Fällen des Abs. 7 Z 3
+  - a) für Einfuhrfälle im Zeitpunkt der Überführung in den zoll- und steuerrechtlich freien Verkehr, es sei denn, die tabakverwandten Produkte werden in ein Lager für tabakverwandte Produkte (§ 31a Abs. 1) eingebracht,
+  - b) für Fälle unrechtmäßigen Eingangs im Zeitpunkt des unrechtmäßigen Eingangs,
+  - c) für Einbringungen aus anderen Mitgliedstaaten im Zeitpunkt ihrer Einbringung ins Steuergebiet aus anderen Mitgliedstaaten, es sei denn, die tabakverwandten Produkte werden in ein Lager für tabakverwandte Produkte eingebracht;
+- 9. in den Fällen des Abs. 7 Z 4 im Zeitpunkt der Abgabe oder Verwendung.
+(7) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, entsteht die Steuerschuld für tabakverwandte Produkte
+- 1. dadurch, dass sie erstmals im Steuergebiet zur entgeltlichen Abgabe an Verbraucher abgegeben werden;
+- 2. durch ihre gewerbliche Herstellung ohne Registrierung (§ 31a Abs. 5);
+- 3. durch ihre Einfuhr oder ihren unrechtmäßigen Eingang aus Drittstaaten oder ihrer Einbringung aus anderen Mitgliedstaaten, es sei denn, die tabakverwandten Produkte werden in ein Lager für tabakverwandte Produkte (§ 31a Abs. 1) eingebracht;
+- 4. wenn für sie noch keine Steuerschuld entstanden ist, durch ihre entgeltliche Abgabe an Verbraucher, sonst durch ihre Verwendung gemäß § 3 Abs. 9 oder 10 im Steuergebiet, es sei denn, die Verwendung ist steuerfrei.
+Auf tabakverwandte Produkte finden Abs. 3 und 5 entsprechend Anwendung.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40240674","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
+<!-- {"label":"§ 10","id":"NOR40273477","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Steuerschuldner**
 § 10. (1) Steuerschuldner ist oder sind
 - 1. in den Fällen des § 9 Abs. 1 Z 1 der Inhaber des Steuerlagers, daneben bei einer unrechtmäßigen Wegbringung, Entnahme oder Abgabe die Person, die die Tabakwaren weggebracht, entnommen oder abgegeben hat oder in deren Namen die Tabakwaren weggebracht, entnommen oder abgegeben wurden, sowie jede Person, die an der unrechtmäßigen Wegbringung, Entnahme oder Abgabe beteiligt war;
-- 2. in den Fällen des § 9 Abs. 1 Z 2 der Inhaber des Herstellungsbetriebes sowie jede an der Herstellung beteiligte Person;
+- 2. in den Fällen des § 9 Abs. 1 Z 2 und Abs. 7 Z 2 der Inhaber des Herstellungsbetriebes sowie jede an der Herstellung beteiligte Person;
 - 3. in den Fällen des § 9 Abs. 1 Z 3 der Steuerlagerinhaber als Versender oder der registrierte Versender (§ 20) und daneben jede andere Person, die Sicherheit geleistet hat, die Person, die die Tabakwaren aus der Beförderung entnommen hat oder in deren Namen die Tabakwaren entnommen wurden, sowie jede Person, die an der unrechtmäßigen Entnahme beteiligt war und wusste oder hätte wissen müssen, dass die Entnahme unrechtmäßig war;
-- 4. in den Fällen des § 9 Abs. 1 Z 4 die Person, die nach den Zollvorschriften verpflichtet ist, die Tabakwaren anzumelden oder in deren Namen die Tabakwaren angemeldet werden, im Falle einer indirekten Vertretung auch die Person, in deren Auftrag die Zollanmeldung abgegeben wird;
-- 5. in den Fällen des § 9 Abs. 1 Z 5 jede Person, die an einem unrechtmäßigen Eingang beteiligt ist;
-- 6. in den Fällen des § 9 Abs. 3 der Inhaber des Betriebes, in dem die Tabakwaren bestimmungswidrig verwendet, aus dem die Tabakwaren weggebracht wurden oder in dem die Fehlmengen festgestellt wurden oder derjenige, der die steuerfrei bezogenen Tabakwaren zu einem nicht begünstigten Zweck abgibt oder verwendet.
+- 4. in den Fällen des § 9 Abs. 1 Z 4 und Abs. 7 Z 3 die Person, die nach den Zollvorschriften verpflichtet ist, die Tabakwaren und tabakverwandten Produkte anzumelden oder in deren Namen die Tabakwaren und tabakverwandten Produkte angemeldet werden, im Falle einer indirekten Vertretung auch die Person, in deren Auftrag die Zollanmeldung abgegeben wird;
+- 5. in den Fällen des § 9 Abs. 1 Z 5 und Abs. 7 Z 3 jede Person, die an einem unrechtmäßigen Eingang beteiligt ist;
+- 6. in den Fällen des § 9 Abs. 3 der Inhaber des Betriebes, in dem die Tabakwaren bestimmungswidrig verwendet, aus dem die Tabakwaren weggebracht wurden oder in dem die Fehlmengen festgestellt wurden oder derjenige, der die steuerfrei bezogenen Tabakwaren zu einem nicht begünstigten Zweck abgibt oder verwendet;
+- 7. in den Fällen des § 9 Abs. 7 Z 1 der Inhaber des Lagers für tabakverwandte Produkte, der solche Produkte zur entgeltlichen Abgabe an Verbraucher abgibt;
+- 8. in den Fällen des § 9 Abs. 7 Z 3 die Person, die die tabakverwandten Produkte in das Steuergebiet einbringt;
+- 9. in den Fällen des § 9 Abs. 7 Z 4 die Person, die die tabakverwandten Produkte entgeltlich abgibt, sonst der Verwender.
 (2) Schulden mehrere Personen die Steuer, so sind diese gesamtschuldnerisch zur Erfüllung dieser Schuld verpflichtet.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40211338","since":"2019-04-01","amended_by":"BGBl. I Nr. 6/2019"} -->
+<!-- {"label":"§ 11","id":"NOR40273478","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Verpackungszwang**
 § 11. (1) Tabakwaren, die zur Abgabe an Verbraucher im Steuergebiet bestimmt sind, dürfen in den freien Verkehr nur in verkaufsfertigen Packungen aus einem Steuerlager weggebracht, zum Verbrauch im Lager entnommen oder in das Steuergebiet eingeführt oder verbracht werden. Die Packungen müssen im Zeitpunkt der Wegbringung, Entnahme, Einfuhr oder Verbringung vollständig geschlossen und gemäß Abs. 2 beschriftet und gekennzeichnet sein. In derselben Packung dürfen Tabakwaren verschiedener Gattungen nicht vereinigt werden.
@@ -220,9 +248,10 @@ außerhalb eines Steuerlagers verwendet werden, sofern diese Verwendung gemäß 
 (3) Für die im Steuergebiet hergestellten Tabakwaren ist auf der Packung der Name oder die Firma des Herstellers anzugeben. Die Angabe des Namens oder der Firma des Herstellers kann entfallen, wenn auf der Packung ein Zeichen angebracht ist, das auf den Hersteller hinweist.
 (4) Für in das Steuergebiet eingeführte oder aus anderen Mitgliedstaaten verbrachte Tabakwaren ist auf der Packung der Name oder die Firma des Steuerschuldners oder ein Zeichen, das auf den Steuerschuldner hinweist, anzugeben.
 (5) Die Beschriftungen und die Hinweise sind an Stellen anzubringen, von denen sie ohne vorherige Öffnung einer Umschließung abgelesen werden können.
+(6) Abs. 1 bis 5 finden auf tabakverwandte Produkte entsprechend Anwendung.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40240675","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
+<!-- {"label":"§ 12","id":"NOR40273479","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Anmeldung, Selbstberechnung und Fälligkeit**
 § 12. (1) Der Steuerschuldner hat bis zum 25. eines jeden Kalendermonats die Tabakwarenmengen, die im vorangegangenen Monat aus dem Steuerlager weggebracht oder zum Verbrauch entnommen wurden (§ 9 Abs. 1 Z 1), nach Gattungen und bei Zigaretten auch nach Preisklassen in Stück sowie bei Feinschnitttabaken und Tabak zum Erhitzen auch nach Preisklassen in Gramm Tabak getrennt und unter Angabe der Kleinverkaufspreise (§ 5) schriftlich anzumelden. Für die jeweils im Kalendermonat November entstandene Steuerschuld ist die Anmeldung jedoch bis zum nachfolgenden 20. Dezember vorzunehmen. Tabakwaren, die bis zum Tag der Aufzeichnung (§ 41) aus dem steuerrechtlich freien Verkehr zurückgenommen worden sind, müssen nicht angemeldet werden.
@@ -234,9 +263,15 @@ außerhalb eines Steuerlagers verwendet werden, sofern diese Verwendung gemäß 
 (6) Auf Antrag des Steuerschuldners kann das Zollamt Österreich zulassen, dass für mehrere Steuerlager desselben Steuerschuldners eine gemeinsame Steueranmeldung abgegeben und die Tabaksteuer entrichtet wird.
 (7) Ein Bescheid nach § 201 der Bundesabgabenordnung, BGBl. Nr. 194/1961, ist nicht zu erlassen, wenn der Steuerschuldner vor Erlassung eines derartigen Bescheides von sich aus die Unrichtigkeit oder Unvollständigkeit durch eine neue Selbstberechnung beseitigt und diese Berichtigung oder Ergänzung spätestens bis zum Ablauf des dem im Abs. 1 genannten Zeitpunkt zweitfolgenden Kalendermonats vornimmt.
 (8) Die Anmeldung hat grundsätzlich elektronisch zu erfolgen. Fehlen die technischen Voraussetzungen zur Übermittlung im elektronischen Weg, hat die Anmeldung papiermäßig zu erfolgen. Sind amtliche Vordrucke oder Muster dafür vorgesehen, so sind diese zu verwenden. Der Bundesminister für Finanzen wird ermächtigt, den Inhalt und das Verfahren der elektronischen Übermittlung der Steueranmeldung mit Verordnung festzulegen.
+(9) Auf tabakverwandte Produkte finden Abs. 1 bis 3 Anwendung, wobei
+- 1. gemäß Abs. 1 die Mengen an tabakverwandten Produkten anzumelden sind, für die im vorangegangenen Monat die Steuerschuld gemäß § 9 Abs. 7 Z 1 entstanden ist;
+- 2. Abzüge auch für Erstattungen oder Vergütungen gemäß § 7 Abs. 5 zulässig sind;
+- 3. gemäß Abs. 4 die gemäß § 9 Abs. 7 Z 1 entstandene Tabaksteuer zu entrichten ist;
+- 4. gemäß Abs. 5 die gemäß § 9 Abs. 7 Z 2 bis 4 entstandene Tabaksteuer anzumelden und zu entrichten ist;
+- 5. auch für Lager für tabakverwandte Produkte eine gemeinsame Steueranmeldung gemäß Abs. 6 abgegeben werden kann.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40115313","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 13","id":"NOR40273480","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **4. Steueraussetzungsverfahren**
 **Begriff**
@@ -245,6 +280,7 @@ außerhalb eines Steuerlagers verwendet werden, sofern diese Verwendung gemäß 
 - 2. nach §§ 16a, 17, 18 und 23 befördert werden.
 (2) Steuerlager im Sinne dieses Bundesgesetzes sind Herstellungsbetriebe oder Tabakwarenlager, soweit für diese dem Steuerlagerinhaber eine Bewilligung nach § 14 oder § 16 für die Herstellung, die Bearbeitung oder Verarbeitung, die Lagerung, den Empfang oder den Versand von Tabakwaren erteilt worden ist, sowie in anderen Mitgliedstaaten gelegene Betriebe, die nach den Bestimmungen dieser Mitgliedstaaten als Steuerlager zugelassen sind.
 (3) Steuerlagerinhaber sind natürliche oder juristische Personen sowie Personenvereinigungen ohne eigene Rechtspersönlichkeit, die ein Steuerlager betreiben.
+(4) Sollen in einem Steuerlager auch tabakverwandte Produkte hergestellt, bearbeitet, verarbeitet, gelagert, empfangen oder versandt werden, ist dies dem Zollamt Österreich vorab anzuzeigen. §§ 31a bis 31c gelten sinngemäß.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40218587","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
@@ -423,9 +459,9 @@ Der Antrag ist bei sonstigem Verlust des Anspruchs binnen vier Monaten nach Ents
 (4) Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung die Besteuerung abweichend von Abs. 1 sowie das Verfahren näher zu regeln, soweit dies die besonderen Verhältnisse bei der Einfuhr im Steuergebiet erfordern.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40240686","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
+<!-- {"label":"§ 26","id":"NOR40273551","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
-**Verbringen außerhalb des Steueraussetzungsverfahrens**
+**8. Verbringen außerhalb des Steueraussetzungsverfahrens**
 **Verbringen zu gewerblichen Zwecken**
 § 26. (1) Tabakwaren befinden sich im steuerrechtlich freien Verkehr, sofern für die Tabakwaren weder die Steuer nach § 13 Abs. 1 ausgesetzt ist noch die Tabakwaren einem Zollverfahren unterliegen, durch das sie den Status einer NichtUnionsware nach Art. 5 Nr. 24 des Zollkodex erhalten.
 (2) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, erfolgen Beförderungen zu gewerblichen Zwecken außerhalb des Steueraussetzungsverfahrens von Tabakwaren, die sich im steuerrechtlich freien Verkehr eines Mitgliedstaates befinden, in einen anderen Mitgliedstaat dadurch, dass die Beförderung zwischen einem zertifizierten Versender und einem zertifizierten Empfänger erfolgt und mit einem vereinfachten elektronischen Verwaltungsdokument nach Art. 36 der Systemrichtlinie, das den in den dazu ergangenen Durchführungsrechtsakten genannten Anforderungen entspricht, durchgeführt wird. Diese Regelungen sind auch auf Fälle anwendbar, in denen zertifizierte Empfänger außerhalb des Steuergebiets in Empfang genommene Tabakwaren in das Steuergebiet verbringen oder verbringen lassen.
@@ -554,18 +590,47 @@ worden sind
 (5) Erstattungs- und Vergütungsanträge sind nur für volle Kalendermonate zulässig. Sie sind bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Verbringung oder die Ausfuhr der Tabakwaren folgenden Kalenderjahres zu stellen. Für die Anträge gilt § 12 Abs. 8 sinngemäß.
 (6) Wird im Fall des § 30b Abs. 1 zweiter Satz vor Ablauf einer Frist von drei Jahren ab dem Zeitpunkt des Erwerbs der Tabakwaren der Ort der Unregelmäßigkeit festgestellt und liegt dieser in einem anderen Mitgliedstaat, wird die nach § 30b Abs. 4 erhobene Steuer auf Antrag des Steuerschuldners erstattet, wenn er den Nachweis über die Entrichtung der Steuer in diesem Mitgliedstaat oder eine amtliche Bestätigung dieses Mitgliedstaates darüber vorlegt, dass die Tabakwaren dort ordnungsgemäß steuerlich erfasst worden sind.
 
+## § 31a
+<!-- {"label":"§ 31a","id":"NOR40273487","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
+
+**8a. Sonderbestimmungen für tabakverwandte Produkte**
+**Herstellung und Handel**
+§ 31a. (1) Lager für tabakverwandte Produkte sind Herstellungsbetriebe für tabakverwandte Produkte und Handelsbetriebe für tabakverwandte Produkte.
+(2) Herstellungsbetriebe für tabakverwandte Produkte im Sinne dieses Bundesgesetzes sind im Steuergebiet gelegene Betriebe, in welchen tabakverwandte Produkte gewerblich hergestellt werden.
+(3) Handelsbetriebe für tabakverwandte Produkte im Sinne dieses Bundesgesetzes sind im Steuergebiet gelegene Betriebe, ausgenommen Kleinhandelsbetriebe (§ 2 Z 4 TabMG),
+- 1. in denen tabakverwandte Produkte gewerblich bezogen und gelagert,
+- 2. aus denen tabakverwandte Produkte versandt oder an andere Handelsbetriebe oder an den Kleinhandel abgegeben werden.
+(4) Als Betriebsinhaber gilt die Person oder Personenvereinigung, für deren Rechnung der Betrieb geführt wird.
+(5) Wer einen Herstellungsbetrieb gemäß Abs. 2 oder Handelsbetrieb gemäß Abs. 3 eröffnet oder übernommen hat, hat dies dem Zollamt Österreich binnen einer Woche schriftlich anzuzeigen und die Lage des Betriebes anzugeben (Betriebsanzeige). Das Zollamt Österreich hat den Betrieb zu registrieren.
+(6) Für Lager für tabakverwandte Produkte gilt § 15 sinngemäß.
+
+## § 31b
+<!-- {"label":"§ 31b","id":"NOR40273488","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
+
+**Verbringungen, Einfuhr und Ausfuhr**
+§ 31b. (1) Der Bezug von tabakverwandten Produkten aus anderen Mitgliedstaaten, Drittländern oder Drittgebieten sowie der Versand in andere Mitgliedstaaten, Drittländer oder Drittgebiete ist Lagern für tabakverwandte Produkte und Steuerlagern vorbehalten.
+(2) Lager für tabakverwandte Produkte und Steuerlager haben bezogene tabakverwandte Produkte in ihren Betrieb aufzunehmen, Aufzeichnungen über Eingänge zu führen und gegebenenfalls dem Versender die Aufnahme der tabakverwandten Produkte in ihren Betrieb zu bestätigen.
+(3) Auf den Eingang von tabakverwandten Produkten aus Drittländern und Drittgebieten zu gewerblichen Zwecken findet § 25 Abs. 1 und 4 Anwendung.
+(4) Sollen tabakverwandte Produkte zu gewerblichen Zwecken in einen anderen Mitgliedstaat, ein Drittland oder Drittgebiet verbracht werden, sind Nachweise für die Verbringung oder die Ausfuhr zu sammeln und aufzubewahren und Aufzeichnungen über die Ausgänge zu führen.
+(5) § 29 findet auch auf tabakverwandte Produkte Anwendung.
+(6) Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung Verfahren zur Beförderung von tabakverwandten Produkten näher zu regeln, soweit dies die besonderen Verhältnisse und Eigenschaften von tabakverwandten Produkten oder Entwicklungen insbesondere im Hinblick auf Rechtsvorschriften der Europäischen Union erfordern.
+
+## § 31c
+<!-- {"label":"§ 31c","id":"NOR40273489","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
+
+**Verbot von gewerblicher Herstellung ohne Registrierung und von Versandhandel**
+§ 31c. (1) § 14 Abs. 1a findet auch auf tabakverwandte Produkte Anwendung, soweit für die Herstellung keine Registrierung nach § 31a Abs. 5 vorliegt.
+(2) § 30 findet auch auf tabakverwandte Produkte Anwendung.
+
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40218602","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 32","id":"NOR40273482","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **9. Amtliche Aufsicht**
-§ 32. (1) Die Herstellung, die Lagerung, die Beförderung, der Handel, die Bearbeitung, die Verarbeitung, die Verwendung, die Vernichtung und die Vergällung von Tabakwaren unterliegen im Steuergebiet der amtlichen Aufsicht.
-(2) Die amtliche Aufsicht umfasst alle Überwachungsmaßnahmen des Zollamtes (Anm. 1), die erforderlich sind, um zu verhindern, dass Tabakwaren der Besteuerung im Steuergebiet oder im übrigen Gebiet der Europäischen Union entzogen werden.
-(Anm.: Abs. 3 aufgehoben durch Art. 74 Z 17, BGBl. I Nr. 104/2019)
-(___________________
-Anm. 1: Art. 74 Z 3 der Novelle BGBl. I Nr. 104/2019 lautet: „In … § 32 Abs. 2 wird nach dem Wort „Zollamt“ jeweils das Wort „Österreich“ eingefügt.“. Diese Anweisung konnte nicht durchgeführt werden.)
+§ 32. (1) Die Herstellung, die Lagerung, die Beförderung, der Handel, die Bearbeitung, die Verarbeitung, die Verwendung, die Vernichtung und die Vergällung von Tabakwaren und tabakverwandten Produkten unterliegen im Steuergebiet der amtlichen Aufsicht.
+(2) Die amtliche Aufsicht umfasst alle Überwachungsmaßnahmen des Zollamtes Österreich, die erforderlich sind, um zu verhindern, dass Tabakwaren und tabakverwandte Produkte der Besteuerung im Steuergebiet oder im übrigen Gebiet der Europäischen Union entzogen werden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40014246","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 33","id":"NOR40273483","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 § 33. (1) In Ausübung der amtlichen Aufsicht sind die Zollorgane unbeschadet der Befugnisse, die ihnen nach der Bundesabgabenordnung zustehen, befugt,
 - 1. in Betrieben und Transportmitteln Nachschau zu halten;
@@ -576,6 +641,7 @@ Anm. 1: Art. 74 Z 3 der Novelle BGBl. I Nr. 104/2019 lautet: „In … § 32 Abs
 - 6. zu prüfen, ob den Bestimmungen über die Aufzeichnungspflichten (§§ 37 bis 41) entsprochen wurde und ob die Aufzeichnungen fortlaufend, vollständig und richtig geführt werden;
 - 7. Umschließungen, die zur Aufnahme von Tabakwaren bestimmt sind oder in denen sich Tabakwaren befinden, zu kennzeichnen oder diese Kennzeichnung anzuordnen;
 - 8. anzuordnen, dass in Z 7 angeführte Umschließungen so zu kennzeichnen sind, dass aus der Kennzeichnung der Abnehmer der Ware zu ersehen ist.
+(1a) Abs. 1 findet auch auf tabakverwandte Produkte Anwendung.
 (2) In Ausübung der amtlichen Aufsicht stehenden Zollorganen auch alle Befugnisse zu, die ihnen nach dem Zollrechts-Durchführungsgesetz eingeräumt sind.
 (3) Den Zollorganen sind Organe der mit der Erhebung der Verbrauchsteuern betrauten Verwaltungen anderer Mitgliedstaaten gleichgestellt, wenn sie im Rahmen gemeinschaftlicher Austausch- oder Ausbildungsprogramme Dienststellen der österreichischen Zollverwaltung zugeteilt sind. Eine solche Zuteilung ist nur zulässig, wenn gewährleistet ist, dass das ausländische Organ in der Lage ist, alle Rechte und Pflichten eines österreichischen Zollorganes wahrzunehmen.
 
@@ -646,10 +712,11 @@ Anm. 1: Art. 74 Z 3 der Novelle BGBl. I Nr. 104/2019 lautet: „In … § 32 Abs
 (2) Die Aufzeichnungen müssen den Bestimmungen des § 37 Abs. 2 Z 2 lit. a entsprechen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40240695","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
+<!-- {"label":"§ 40","id":"NOR40273485","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 § 40. (1) Registrierte Versender, zertifizierte Versender und Empfänger, Inhaber oder Verwender nach § 28 Abs. 2, haben Aufzeichnungen über jene Vorgänge zu führen, die für die Erhebung der Tabaksteuer von Bedeutung sind.
 (2) Die Aufzeichnungen müssen den Bestimmungen des § 37 Abs. 2 Z 2 bis 6 entsprechen.
+(3) Abs. 1 findet auch auf Lager für tabakverwandte Produkte Anwendung.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40268832","since":"2025-03-19","amended_by":"BGBl. I Nr. 7/2025"} -->
