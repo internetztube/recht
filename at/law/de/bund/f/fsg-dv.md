@@ -394,7 +394,7 @@ Die Perfektionsfahrt und das Gespräch sind nach Möglichkeit in Gruppen durchzu
 (5) Eine Unterrichtseinheit im Sinne der §§ 13a bis 13c hat 50 Minuten zu betragen.
 
 ## § 13b
-<!-- {"label":"§ 13b","id":"NOR40274493","since":"2026-01-01","amended_by":"BGBl. II Nr. 318/2025"} -->
+<!-- {"label":"§ 13b","id":"NOR40274496","since":"2026-04-01","amended_by":"BGBl. II Nr. 318/2025"} -->
 
 **Fahrsicherheitstraining**
 § 13b. (1) Im Rahmen des Fahrsicherheitstrainings ist den Teilnehmern die Bedeutung fahrphysikalischer Grenzen im Hinblick auf die daraus resultierenden Unfallgefahren zu demonstrieren. Dabei ist der Zusammenhang zwischen Geschwindigkeit und Bremsweg je nach Fahrzeugzustand und Fahrbahnbeschaffenheit praktisch vor Augen zu führen. Weiters hat eine individuelle Unterweisung in den wichtigsten Notreaktionen (insbesondere Notbremsung) zu erfolgen. Der Instruktor hat auf individuelle fahrsicherheitsrelevante Defizite einzelner Teilnehmer einzugehen. Im Rahmen des Fahrsicherheitstrainings sind Übungen, die zur Selbstüberschätzung des Teilnehmers führen können, zu vermeiden. Das Fahrsicherheitstraining ist in Gruppen von mindestens vier und höchstens zwölf Teilnehmern durchzuführen und hat sechs Unterrichtseinheiten zu umfassen.
@@ -475,6 +475,7 @@ Die Ausbildung gemäß Z 5 lit. b ist von Instruktoren, die zumindest 75 Fahrsic
   - c) die Rutschfläche muss sich mindestens über einen Sektor von 150 Grad erstrecken,
   - d) ab Beginn der Rutschfläche muss ein beidseitig befestigter (asphaltierter oder betonierter) Sturzraum von mindestens 2 Metern Breite vorhanden sein, der sich auf der Kurvenaußenseite nach höchstens 10 Metern auf mindestens 8 Meter verbreitert und sich in der gesamten Breite (Breite der Rutschfläche und des Sturzraumes zu beiden Seiten) entlang der Rutschfläche und bis 15 Meter nach Ende der Rutschfläche erstreckt,
 um mit einer Geschwindigkeit von mindestens 30 km/h am Beginn der Rutschfläche Kurvenfahrten und Kurvenbremsübungen durchführen zu können.
+- 3a. Die Rutschfläche gemäß Z 2 und Z 3 hat im nassen Zustand (mit durchgängigem Wasserfilm) bei einer Notbremsung (maximal technisch mögliche Verzögerung) mit einem handelsüblichen Kraftwagen der Führerscheinklasse B eine mittlere Bremsverzögerung von maximal 4,5 m/s² aufzuweisen;
 - 4. Für die Abhaltung von Fahrsicherheitstrainings der Klasse A ist innerhalb des Übungsplatzes ein rutschflächenfreier befestigter (asphaltierter oder betonierter) Bereich von mindestens 2 000 m² mit einer Mindestlänge von 150 Metern notwendig, der die gefahrlose Durchführung der in Abs. 3 Z 2 vorgeschriebenen Übungen ermöglicht, weiters muss eine Kurve mit einem Innenradius von zumindest 6 Metern und einem anschließenden Fahrstreifen mit einer Mindestbreite von 2,5 Metern, die sich in einem Sektor von mindestens 180 Grad erstreckt, zumindest mittels Pylonen darstellbar sein;
 - 5. Vorhandensein einer Bewässerungsanlage, mit der die ständige Bewässerung der Rutschfläche möglich ist, wobei die Verwendung von chemischen Gleitmitteln nicht gestattet ist;
 - 6. Vorhandensein einer Geschwindigkeitsmessanlage mit Großanzeige, die es dem Teilnehmer und dem Instruktor ermöglicht, die am Beginn der Rutschfläche gefahrene Geschwindigkeit abzulesen;
