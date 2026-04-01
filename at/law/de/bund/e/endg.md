@@ -73,34 +73,49 @@ language_status: "official"
 § 6. Die Bundesanstalt „Statistik Österreich“ hat unter Verwendung der gemäß § 5 festgelegten Indikatoren sowie vorhandener Statistiken und Erhebungen (insbesondere Energiestatistiken, Mikrozensus und EUSILC) nach Rücksprache mit dem Bundesminister für Wirtschaft, Energie und Tourismus sowie der Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz bis Dezember 2026 und danach alle zwei Jahre jeweils eine statistische Analyse über Energiearmut durchzuführen und zu veröffentlichen. Empfehlungen der Regulierungsbehörde sowie der Koordinierungsstelle für die Bekämpfung von Energiearmut sind zu berücksichtigen. Die Vergleichbarkeit der Analysen im Zeitverlauf ist sicherzustellen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40274129","since":"2026-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40274139","since":"2026-04-01"} -->
 
 **3. Abschnitt**
 **Zielgruppen für Maßnahmen zur Bekämpfung von Energiearmut und für Förderungen klimarelevanter Investitionen**
 **Unterstützungswürdige Haushalte**
-(Anm.: Abs. 1 und Abs. 1a treten mit 1.4.2026 in Kraft)
+§ 7. (1) Bei Vorhaben, die Maßnahmen zur Bekämpfung von Energiearmut oder zur Förderung klimarelevanter Investitionen regeln, können bei Festlegung der unterstützungswürdigen Haushalte folgende Begriffsbestimmungen herangezogen werden:
+- 1. „Schutzbedürftige Haushalte“ oder „einkommensschwache Haushalte“ bezeichnet Haushalte, deren Haushalts-Nettoeinkommen den für die Gewährung einer Ausgleichszulage für einen Ein- oder Mehrpersonenhaushalt festgesetzten Richtsatz um nicht mehr als 12% übersteigt.
+- 2. „Förderungswürdige Haushalte“ bezeichnet Haushalte, deren Haushalts-Nettoeinkommen den für die Gewährung einer Ausgleichszulage für einen Ein- oder Mehrpersonenhaushalt festgesetzten zweifachen Richtsatz um nicht mehr als 12% übersteigt.
+(1a) Für die Berechnung des Nettoeinkommens ist § 48 Abs. 3, 4 und 5 der Anlage zum Fernmeldegebührengesetz (Fernmeldegebührenordnung), BGBl. Nr. 170/1970, anzuwenden.
 (2) Für die Berechnung des Nettoeinkommens ist das über die Transparenzdatenbank ermittelbare Einkommen gemäß § 5 Abs. 2 Z 1 des Transparenzdatenbankgesetzes 2012 (TDBG 2012), BGBl. I Nr. 99/2012, maßgeblich.
-(Anm.: Abs. 3 tritt mit 1.4.2026 in Kraft)
+(3) Unterstützungsleistungen, die nach Feststellung der Unterstützungswürdigkeit nach diesem Bundesgesetz gewährt werden, gelten als nicht anrechenbare Leistungen gemäß § 7 Abs. 5a des Sozialhilfe-Grundsatzgesetzes (SH-GG), BGBl. I Nr. 41/2019.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40274146","since":"2025-12-24"} -->
+<!-- {"label":"§ 8","id":"NOR40274130","since":"2026-04-01"} -->
 
 **Nachweis der Unterstützungswürdigkeit**
-(Anm.: Abs. 1 bis 4 treten mit 1.4.2026 in Kraft)
+§ 8. (1) Das Vorliegen der Unterstützungswürdigkeit gemäß § 7 Abs. 1 Z 1 ist gegenüber Förderabwicklungsstellen durch eine der im Folgenden genannten Leistungen nachzuweisen:
+- 1. Zuschussleistung gemäß Fernsprechentgeltzuschussgesetz (FeZG), BGBl. I Nr. 142/2000;
+- 2. Befreiung von der Beitragspflicht gemäß ORFBeitrags-Gesetz 2024, BGBl. I Nr. 112/2023;
+- 3. Ausgleichszulage gemäß § 292 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955;
+- 4. Vorliegen eines Insolvenz- oder Schuldenregulierungsverfahrens gemäß den Bestimmungen der Insolvenzordnung (IO), RGBl. Nr. 337/1914, für die Dauer des Schuldenregulierungsverfahrens oder der Zahlungsfrist bei Sanierungs- oder Zahlungsplan oder des Abschöpfungsverfahrens;
+- 5. eine Befreiung gemäß Erneuerbaren-Ausbau-Gesetz (EAG), BGBl. I Nr. I 150/2021;
+- 6. Leistungen und Unterstützungen aus der Wohnbeihilfe, der Sozialhilfe oder der freien Wohlfahrtspflege oder aus sonstigen öffentlichen Mitteln wegen sozialer Hilfsbedürftigkeit.
+(2) Anstelle des Nachweises gemäß Abs. 1 sind die Förderabwicklungsstellen berechtigt, für die Ermittlung der Leistungen gemäß Abs. 1 Z 1 bis 3 und 6 eine Abfrage aus der Transparenzdatenbank gemäß TDBG 2012 vorzunehmen.
+(3) Bei Nichtvorliegen eines Nachweises gemäß Abs. 1 oder wenn die Leistung gemäß Abs. 2 nicht feststellbar ist und bei Haushalten gemäß § 7 Abs. 1 Z 2 ist der Nachweis des Haushaltseinkommens gemäß § 9 zu erbringen.
+(4) Die jeweilige Förderabwicklungsstelle kann auf Grundlage von Förderrichtlinien, Förderprogrammen oder ähnlichen Grundlagen genauere Vorgaben zur Aktualität der Leistungsbezüge oder -befreiungen festlegen und ungeachtet dessen von förderwerbenden Haushalten eine Einkommensprüfung durch die ORFBeitrags Service GmbH gemäß § 9 verlangen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40274145","since":"2025-12-24"} -->
+<!-- {"label":"§ 9","id":"NOR40274131","since":"2026-04-01"} -->
 
 **Prüfung der Einkommensverhältnisse**
-(Anm.: Abs. 1 bis 3 treten mit 1.4.2026 in Kraft)
+§ 9. (1) Die ORFBeitrags Service GmbH hat die Einkommensverhältnisse auf Antrag gemäß § 10 Abs. 1 zu prüfen und mittels Bescheid festzustellen.
+(2) Sofern in diesem Bundesgesetz nichts anders bestimmt, sind die die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 (AVG), BGBl. Nr. 51/1991 anzuwenden.
+(3) Gegen Bescheide der ORFBeitrags Service GmbH und wegen Verletzung ihrer Entscheidungspflicht in Verwaltungssachen kann Beschwerde an das Bundesverwaltungsgericht erhoben werden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40274132","since":"2026-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40274141","since":"2026-04-01"} -->
 
 **Verfahren**
-(Anm.: Abs. 1 und 1a treten mit 1.4.2026 in Kraft)
+§ 10. (1) Anträge auf Feststellung der Einkommensverhältnisse sind unter Verwendung des hiefür vorgesehenen Formulars vom Antragsteller oder von der Antragstellerin direkt oder über eine Förderabwicklungsstelle bei der ORFBeitrags Service GmbH einzubringen.
+(1a) Für das Verfahren, die Befristung, Auskunfts-, Vorlage- und Meldepflichten sowie die Datenübermittlung und Einmeldung in die Transparenzdatenbank sind § 13 des ORFBeitrags-Gesetzes 2024 sowie die §§ 50, 51 und 53 der Fernmeldegebührenordnung sinngemäß anzuwenden.
 (2) Für das Verfahren, die Befristung, Auskunfts-, Vorlage- und Meldepflichten sowie die Datenübermittlung und Einmeldung in die Transparenzdatenbank gelten die §§ 13, 15 und 16 des ORFBeitrags-Gesetzes 2024 sinngemäß.
-(Anm.: Abs. 3 tritt mit 1.4.2026 in Kraft)
+(3) Für die Zwecke der effizienteren Förderabwicklung darf die ORFBeitrags Service GmbH die Feststellung der Einkommensverhältnisse gemäß § 9 der Förderungsabwicklungsstelle, über die der Antrag auf Feststellung der Einkommensverhältnisse eingebracht wurde, übermitteln.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40274133","since":"2025-12-24"} -->
@@ -111,10 +126,13 @@ language_status: "official"
 § 11. Der Bundesminister für Wirtschaft, Energie und Tourismus hat der Bundesanstalt den mit der Erstellung der Analysen nach diesem Bundesgesetz verbundenen Aufwand gemäß § 32 des Bundesstatistikgesetzes 2000, BGBl. I Nr. 163/1999, abzugelten.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40274147","since":"2025-12-24"} -->
+<!-- {"label":"§ 12","id":"NOR40274134","since":"2026-04-01"} -->
 
 **Abgeltung der Leistungen der ORF-Beitrags Service GmbH**
-(Anm.: Abs. 1 bis 4 treten mit 1.4.2026 in Kraft)
+§ 12. (1) Der Bund hat der ORFBeitrags Service GmbH die für die Implementierung der für die Bearbeitung der Anträge nach diesem Bundesgesetz und der gemäß §§ 36 bis 40 Elektrizitätswirtschaftsgesetz (ElWG), BGBl. I Nr. 91/2025 übertragenen Aufgaben erforderlichen Ablaufprozesse entstandenen und nachgewiesenen Kosten zu ersetzen.
+(2) Für jeden bearbeiteten Antrag werden Kosten in Höhe von 15 Euro netto pro Erledigung ersetzt.
+(3) Die Rechnungslegung der ORFBeitrags Service GmbH an den Bundesminister für Wirtschaft, Energie und Tourismus über die erbrachten Leistungen erfolgt vierteljährlich.
+(4) Der Bundesminister für Wirtschaft, Energie und Tourismus kann den gemäß Abs. 2 bestimmten Betrag mit Verordnung valorisieren.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40274135","since":"2025-12-24"} -->
