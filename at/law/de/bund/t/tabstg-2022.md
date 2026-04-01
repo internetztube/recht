@@ -113,6 +113,14 @@ language_status: "official"
   - e) wenn die Tabaksteuerschuld nach dem 31. Jänner 2026 und vor dem 1. Februar 2027 entsteht, 355 Euro je Kilogramm Tabak;
   - f) wenn die Tabaksteuerschuld nach dem 31. Jänner 2027 und vor dem 1. Februar 2028 entsteht, 371 Euro je Kilogramm Tabak;
   - g) wenn die Tabaksteuerschuld nach dem 31. Jänner 2028 entsteht, 387 Euro je Kilogramm Tabak;
+- 6. für ELiquids
+  - a) wenn die Tabaksteuerschuld nach dem 31. März 2026 und vor dem 1. Februar 2027 entsteht, 200 Euro je Liter;
+  - b) wenn die Tabaksteuerschuld nach dem 31. Jänner 2027 und vor dem 1. Februar 2028 entsteht, 230 Euro je Liter;
+  - c) wenn die Tabaksteuerschuld nach dem 31. Jänner 2028 entsteht, 260 Euro je Liter;
+- 7. für Nikotinbeutel
+  - a) wenn die Tabaksteuerschuld nach dem 31. März 2026 und vor dem 1. Februar 2027 entsteht, 35 Euro je Kilogramm;
+  - b) wenn die Tabaksteuerschuld nach dem 31. Jänner 2027 und vor dem 1. Februar 2028 entsteht, 40 Euro je Kilogramm;
+  - c) wenn die Tabaksteuerschuld nach dem 31. Jänner 2028 entsteht, 45 Euro je Kilogramm.
 (2) Für Zigaretten wird der stückbezogene Steueranteil für zwei Zigaretten erhoben, wenn der Tabakstrang, Filter und Mundstück nicht inbegriffen, eine Länge von mehr als 8 cm, jedoch höchstens 11 cm hat. Wenn der Tabakstrang, Filter und Mundstück nicht inbegriffen, eine Länge von mehr als 11 cm hat, wird darüber hinaus der stückbezogene Steueranteil je weitere begonnene 3 cm Länge erhoben.
 (3) Liegt die Tabaksteuerbelastung je 1 000 Stück Zigaretten einer Preisklasse unter 98% der gesamten Tabaksteuerbelastung der Zigaretten des gewichteten Durchschnittspreises (Abs. 4) oder unter 180 Euro je 1 000 Stück Zigaretten, so beträgt die Tabaksteuer für diese Preisklasse 98% der gesamten Tabaksteuerbelastung der Zigaretten des gewichteten Durchschnittspreises, aufgerundet auf vier Nachkommastellen, mindestens jedoch 180 Euro je 1 000 Stück. Der Betrag der errechneten und aufgerundeten Mindesttabaksteuer je 1 000 Stück ist auf der elektronischen Verlautbarungs- und Informationsplattform des Bundes (EVI) gemäß Bundesgesetz über die Wiener Zeitung GmbH und Einrichtung einer elektronischen Verlautbarungs- und Informationsplattform des Bundes – WZEVI-Gesetz, BGBl. I Nr. 46/2023 kundzumachen, sofern er sich gegenüber dem zuletzt kundgemachten geändert hat. Abs. 7 letzter Satz ist anzuwenden.
 (3a) In Abs. 3 tritt
@@ -158,6 +166,7 @@ außerhalb eines Steuerlagers verwendet werden, sofern diese Verwendung gemäß 
 - 3. Tabakwaren, die für Zwecke der amtlichen Aufsicht oder sonstigen behördlichen Aufsicht entnommen werden;
 - 4. Tabakwaren, die unter amtlicher Aufsicht vernichtet oder vergällt werden;
 - 5. Reste von Tabakwaren, die für Untersuchungen außerhalb eines Steuerlagers entnommen werden und bei der Untersuchung nicht verbraucht wurden, wenn sie nach der Untersuchung vernichtet werden.
+(2) Die Befreiungen gemäß Abs. 1 können auch für tabakverwandte Produkte in Anspruch genommen werden, gegebenenfalls nach Erfüllung der Voraussetzungen gemäß § 8 Abs. 5. Die Verordnungsermächtigung gemäß Abs. 3 umfasst auch tabakverwandte Produkte.
 (3) Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung
 - 1. im Falle der Einfuhr von Tabakwaren (§ 25) deren Steuerfreiheit unter den Voraussetzungen anzuordnen, unter denen sie nach der Verordnung (EG) Nr. 1186/2009 über das gemeinschaftliche System der Zollbefreiungen, ABl. Nr. L 324 vom 10.12.2009 S. 23, und anderen von der Europäischen Union erlassenen Rechtsvorschriften vom Zoll oder den Verbrauchsteuern befreit werden können,
 - 2. die steuerfreie Verbringung von Tabakwaren aus anderen Mitgliedstaaten in das Steuergebiet unter den Voraussetzungen zu regeln, unter denen eine steuerfreie Einfuhr nach Z 1 erlaubt ist,
@@ -176,6 +185,12 @@ außerhalb eines Steuerlagers verwendet werden, sofern diese Verwendung gemäß 
 (2) Erstattungs- oder vergütungsberechtigt ist der Inhaber des Steuerlagers oder der registrierte Empfänger.
 (Anm.: Abs. 3 aufgehoben durch Art. 74 Z 2, BGBl. I Nr. 104/2019)
 (4) Erstattungs- und Vergütungsanträge sind nur für volle Kalendermonate zulässig. Sie sind bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Aufnahme, Vernichtung oder Vergällung der Tabakwaren folgenden Kalenderjahres zu stellen.
+(5) Die Steuer wird auf Antrag erstattet oder vergütet für nachweislich im Steuergebiet versteuerte tabakverwandte Produkte,
+- 1. die auf Antrag des Steuerschuldners unter amtlicher Aufsicht vernichtet oder vergällt worden sind oder
+- 2. die nachweislich in ein Drittland oder einen anderen Mitgliedstaat verbracht wurden.
+(6) Erstattungs- oder vergütungsberechtigt ist
+- 1. in den Fällen des Abs. 5 Z 1 der Antragsteller;
+- 2. in den Fällen des Abs. 5 Z 2 derjenige, auf dessen Rechnung die tabakverwandten Produkte in ein Drittland oder einen anderen Mitgliedstaat verbracht wurden.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40273475","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
