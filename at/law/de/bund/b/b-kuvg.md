@@ -13,7 +13,7 @@ language_status: "official"
 # Beamten-Kranken- und Unfallversicherungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40264443","since":"2023-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
+<!-- {"label":"§ 1","id":"NOR40276456","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
 
 **ERSTER TEIL**
 **Allgemeine Bestimmungen**
@@ -42,7 +42,7 @@ language_status: "official"
   - 14. a) die Arbeiter des Bundes, die der Österreichischen Salinen Aktiengesellschaft zur Dienstleistung zugewiesen sind und
   - b) Personen, die Anspruch auf eine Pensionsleistung nach der Salinenarbeiter-Pensionsordnung 1967, BGBl. Nr. 5/1968, haben;
 - 15. Mitglieder der Vollzugskommissionen nach § 18 des Strafvollzugsgesetzes, BGBl. Nr. 144/1969;
-- 16. der Amtsführende Präsident eines Landesschulrates oder des Stadtschulrates für Wien;
+(Anm.: Z 16 aufgehoben durch Art. 2 Z 1, BGBl. I Nr. 14/2026)
   - 17. a) Bedienstete des Bundes,
     - aa) deren Dienstverhältnis nach dem Vertragsbedienstetengesetz 1948, BGBl. Nr. 86, nach Ablauf des 31. Dezember 1998 begründet wird oder
     - bb) auf deren öffentlich-rechtliches Dienstverhältnis nach § 136b Abs. 4 BDG 1979 die für Vertragsbedienstete des Bundes geltenden besoldungs- und sozialversicherungsrechtlichen Vorschriften anzuwenden sind;
@@ -1055,7 +1055,7 @@ wenn ein/e im gemeinsamen Haushalt lebende/r arbeitsfähige/r Ehegatte/Ehegattin
 (6) Die Versicherungsanstalt hat die für eine Organtransplantation notwendigen Anmelde- und Registrierungskosten als Leistung der Krankenbehandlung zu übernehmen. Der entsprechende Betrag wird an den gezahlt, der diese Kosten getragen hat. Das Nähere wird unter Bedachtnahme auf die im Einzelfall vorliegenden besonderen Erfordernisse des Anmelde- und Registrierungsverfahrens in der Satzung geregelt; dabei kann die Versicherungsanstalt unter Bedachtnahme auf ihre finanzielle Leistungsfähigkeit auch eine Obergrenze für die Übernahme der Anmelde- und Registrierungskosten vorsehen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40257494","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
+<!-- {"label":"§ 63","id":"NOR40276457","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
 
 **Ärztliche Hilfe**
 § 63. (1) Die ärztliche Hilfe wird durch Vertragsärzte und Vertrags-Gruppenpraxen, durch Wahlärzte und Wahl-Gruppenpraxen (§ 59 Abs. 1) sowie durch Ärzte in eigenen Einrichtungen (oder Vertragseinrichtungen) der Versicherungsanstalt gewährt. Im Rahmen der Krankenbehandlung (§ 62 Abs. 2) ist der ärztlichen Hilfe gleichgestellt:
@@ -1068,7 +1068,7 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
   - a) auf Grund ärztlicher Verschreibung oder psychotherapeutischer Zuweisung erforderliche diagnostische Leistung oder
   - b) klinisch-psychologische Behandlung, wenn nachweislich vor oder nach der ersten, jedenfalls vor der zweiten klinisch-psychologischen Behandlung innerhalb desselben Abrechnungszeitraumes eine ärztliche Untersuchung (§ 2 Abs. 2 Z 1 des Ärztegesetzes 1998) stattgefunden hat,
 durch einen Klinischen Psychologen oder eine Klinische Psychologin nach § 25 Abs. 1 des Psychologengesetzes 2013, BGBl. Nr. 182/2013 (Anm.: richtig: BGBl. I Nr. 182/2013);
-- 3. eine psychotherapeutische Behandlung durch Personen, die gemäß § 11 des Psychotherapiegesetzes, BGBl. Nr. 361/1990, zur selbständigen Ausübung der Psychotherapie berechtigt sind, wenn nachweislich vor oder nach der ersten, jedenfalls vor der zweiten psychotherapeutischen Behandlung innerhalb desselben Abrechnungszeitraumes eine ärztliche Untersuchung (§ 2 Abs. 2 Z 1 des Ärztegesetzes 1998) stattgefunden hat;
+- 3. eine psychotherapeutische Behandlung durch Personen, die gemäß § 22 des Psychotheraphiegesetzes 2024 (PThG 2024), BGBl. I Nr. 49/2024, zur selbständigen Ausübung der Psychotherapie berechtigt sind, wenn nachweislich vor oder nach der ersten, jedenfalls vor der zweiten psychotherapeutischen Behandlung innerhalb desselben Abrechnungszeitraumes eine ärztliche Untersuchung (§ 2 Abs. 2 Z 1 des Ärztegesetzes 1998) stattgefunden hat;
 - 4. eine auf Grund ärztlicher Verschreibung erforderliche Leistung eines Heilmasseurs, der nach § 46 des Medizinischer Masseur- und Heilmasseurgesetzes, BGBl. I Nr. 169/2002, zur freiberuflichen Berufsausübung berechtigt ist.
 (2) In der Regel soll die Auswahl zwischen mindestens zwei zur Behandlung berufenen, für den Erkrankten in angemessener Zeit erreichbaren Ärzten oder Gruppenpraxen freigestellt sein. Bestehen bei der Versicherungsanstalt eigene Einrichtungen für die Gewährung der ärztlichen Hilfe oder wird diese durch Vertragseinrichtungen gewährt, muß die Wahl der Behandlung zwischen einer dieser Einrichtungen und einem oder mehreren Vertragsärzten (Wahlärzten) bzw. einer oder mehreren Vertrags-Gruppenpraxen (Wahl-Gruppenpraxen) unter gleichen Bedingungen freigestellt sein. Insoweit Zuzahlungen zu den Leistungen vorgesehen sind, müssen diese in den Ambulatorien, bei den freiberuflich tätigen Vertragsärzten und in den Vertrags-Gruppenpraxen gleich hoch sein.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 171/2004)
@@ -1999,10 +1999,13 @@ Vor der Enthebung des Versicherungsvertreters/der Versicherungsvertreterin nach 
 (8) Der Beschwerde gegen die Enthebung eines Versicherungsvertreters/einer Versicherungsvertreterin von seinem/ihrem Amt kommt keine aufschiebende Wirkung zu. Eine Aufhebung der Entscheidung über die Enthebung eines Versicherungsvertreters/einer Versicherungsvertreterin wirkt nicht zurück.
 
 ## § 136
-<!-- {"label":"§ 136","id":"NOR40271035","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 136","id":"NOR40276458","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
 
 **Pflichten und Haftung der Versicherungsvertreter/innen**
-§ 136. Die Mitglieder der Verwaltungskörper haben bei der Ausübung ihres Amtes die Rechtsvorschriften zu beachten. Sie sind zur Geheimhaltung, soweit und solange dies aus den in § 6 Abs. 1 des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024, genannten Gründen erforderlich und verhältnismäßig ist, sowie zur gewissenhaften und unparteiischen Ausübung ihres Amtes verpflichtet. Sie haften unbeschadet des Amtshaftungs- und des Organhaftpflichtgesetzes für jeden Schaden, der der Versicherungsanstalt aus der Vernachlässigung ihrer Pflichten erwächst. Die Versicherungsanstalt kann auf Ansprüche aus der Haftung nur mit Genehmigung der Aufsichtsbehörde verzichten. Macht die Versicherungsanstalt trotz mangelnder Genehmigung der Aufsichtsbehörde die Haftung nicht geltend, so kann diese die Haftung an Stelle und auf Kosten der Versicherungsanstalt geltend machen.
+§ 136. (1) Die Mitglieder der Verwaltungskörper haben bei der Ausübung ihres Amtes die Rechtsvorschriften zu beachten. Sie sind zur Geheimhaltung, soweit und solange dies aus den in § 6 Abs. 1 des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024, genannten Gründen erforderlich und verhältnismäßig ist, sowie zur gewissenhaften und unparteiischen Ausübung ihres Amtes verpflichtet. Sie haften unbeschadet des Amtshaftungs- und des Organhaftpflichtgesetzes für jeden Schaden, der der Versicherungsanstalt aus der Vernachlässigung ihrer Pflichten erwächst. Die Versicherungsanstalt kann auf Ansprüche aus der Haftung nur mit Genehmigung der Aufsichtsbehörde verzichten. Macht die Versicherungsanstalt trotz mangelnder Genehmigung der Aufsichtsbehörde die Haftung nicht geltend, so kann diese die Haftung an Stelle und auf Kosten der Versicherungsanstalt geltend machen.
+(2) Im Falle der Verhängung einer Geldstrafe auf Grund des Verstoßes gegen verwaltungsstrafrechtliche Bestimmungen in Ausübung des Amtes eines Mitglieds eines Verwaltungskörpers ist diese vom Versicherungsträger zu tragen. Ein Ersatzanspruch gegenüber Mitgliedern der Verwaltungskörper ist nach den Bestimmungen des Organhaftpflichtgesetzes zu beurteilen.
+(3) Bei der Beurteilung der beruflichen Zuverlässigkeit nach bundesgesetzlichen Bestimmungen, die im Rahmen der Zuständigkeit des Bundes gemäß den Artikeln 10 oder 11 des Bundes-Verfassungsgesetzes (BVG), BGBl. Nr. 1/1930, erlassen wurden, sind Verwaltungsübertretungen, die ausschließlich in Ausübung einer Funktion als Versichertenvertreter in Organen eines Sozialversicherungsträgers begangen wurden, nur insoweit zu berücksichtigen, als deren Art und Umstände Rückschlüsse auf die nicht ordnungsgemäße Ausübung der jeweiligen beruflichen Tätigkeit zulassen.
+(4) Abweichende Bestimmungen in anderen Bundesgesetzen, welche im Rahmen der genannten Kompetenzartikel beschlossen wurden, über die Berücksichtigung solcher Verwaltungsübertretungen bei der Beurteilung der Zuverlässigkeit treten, soweit sie denselben Sachverhalt betreffen, hinter Absatz 3 zurück.
 
 ## § 137
 <!-- {"label":"§ 137","id":"NOR40211606","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -3110,7 +3113,7 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 § 254. Die §§ 1 Abs. 1 Z 13, 2 Abs. 1 Z 6, 13 Abs. 2 Z 3, 26a Abs. 2 Z 4 und 48 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 treten mit 1. Juli 2018 in Kraft.
 
 ## § 255
-<!-- {"label":"§ 255","id":"NOR40244933","since":"2022-01-01","amended_by":"BGBl. I Nr. 92/2022"} -->
+<!-- {"label":"§ 255","id":"NOR40276459","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
 
 **Schlussbestimmungen zu Art. 4 des Bundesgesetzes BGBl. I Nr. 100/2018 (43. Novelle)**
 § 255. (1) Es treten in Kraft:
@@ -3122,7 +3125,7 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 (3) Die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau hat bis längstens 31. Dezember 2020 eine Satzung und eine Krankenordnung zu erlassen, die an die Stelle der von der Versicherungsanstalt öffentlich Bediensteter und der Versicherungsanstalt für Eisenbahnen und Bergbau erlassenen Satzungen bzw. Krankenordnungen treten. Bis zur Erlassung dieser Satzung (Krankenordnung) gelten die Satzungen (Krankenordnungen) der Versicherungsanstalt öffentlich Bediensteter bzw. der Versicherungsanstalt für Eisenbahnen und Bergbau weiter.
 (4) Die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau ist ab 1. Jänner 2020 für das Leistungsrecht der nach § 1 Z 31 und 32 in der Unfallversicherung Versicherten zuständig und übernimmt ab diesem Zeitpunkt den einschlägigen Rentenstock von der bislang zuständigen Allgemeinen Unfallversicherungsanstalt. Die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau und die Allgemeine Unfallversicherungsanstalt sind zwecks Zusammenführung beziehungsweise Überführung der Unfallversicherung zur wechselseitigen Verarbeitung von Versicherten- und Vertragspartnerstammdaten und der leistungs-, beitrags- und versicherungsrechtlichen Daten im Sinne des Art. 4 Z 2 DSGVO im automationsunterstützten Datenverkehr ermächtigt und verpflichtet. Soweit sich auf Grund der Übernahme dieses Rentenstockes abzüglich der für die genannten Versicherten erzielten Beitragseinnahmen ein Abgang im Rechnungskreis Unfallversicherung für die nach § 1 Abs. 1 Z 25 bis 28, 31 bis 33, 34 lit. a und b sowie 35 und 37 pflichtversicherten Personen ergibt, ist dieser aus dem Rechnungskreis Unfallversicherung der nach § 1 Abs. 1 Z 1 bis 6, 8 bis 11, 13, 14 lit. a, 15 bis 17, 19 sowie 21 bis 23 versicherten Personen auszugleichen.
 (4a) Zum 1. Jänner 2020 noch nicht rechtskräftig abgeschlossene Verfahren aus Anlass eines vermeintlichen Arbeitsunfalles oder einer vermeintlichen Berufskrankheit eines nunmehr nach § 1 Z 31 und 32 in der Unfallversicherung Versicherten fallen mit 1. Jänner 2020 ausnahmslos in die Zuständigkeit der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau.
-(5) Ziel ist es, das Beitrags- und Leistungsrecht innerhalb der Versicherungsanstalt zu vereinheitlichen. Die Versicherungsanstalt hat der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz und dem Bundesminister für Finanzen halbjährlich, beginnend ab 30. Juni 2020, über den Fortgang der Beitrags- und Leistungsvereinheitlichung zu berichten.
+(Anm.: Abs. 5 aufgehoben durch Art. 2 Z 4, BGBl. I Nr. 14/2026)
 (6) Für den Zeitraum vom 1. April 2019 bis 31. Dezember 2024 ist in den Überleitungsausschuss bzw. den Verwaltungsrat ein zusätzlicher Versicherungsvertreter/eine zusätzliche Versicherungsvertreterin aus der Gruppe der Dienstnehmer durch die Verkehrs- und Dienstleistungsgewerkschaft mit beratender Stimme zu entsenden. Diese/r Versicherungsvertreter/in ist zugleich Mitglied der Hauptversammlung.
 (7) In folgenden Angelegenheiten ist bis zum 31. Dezember 2024 die Zustimmung des von der Verkehrs- und Dienstleistungsgewerkschaft entsandten stimmberechtigten Mitgliedes erforderlich:
 - 1. Abschluss von Gesamtverträgen im Sinne des Sechsten Teiles des ASVG;
@@ -3400,11 +3403,19 @@ bei sonstigem Anspruchsverlust vorzulegen. In begründeten Fällen, insbesondere
 - 5. 2030 21,7 Mio. €.
 
 ## § 296
-<!-- {"label":"§ 296","id":"NOR40275119","since":"2025-12-30","amended_by":"BGBl. I Nr. 105/2025"} -->
+<!-- {"label":"§ 296","id":"NOR40276460","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
 
 **Schlussbestimmungen zu Art. 4 des Bundesgesetzes BGBl. I Nr. 105/2025**
-§ 296. (1) Die §§ 20b Abs. 3 Z 1, § 56 Abs. 6 und 6a sowie 144 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2025 treten mit xxx in Kraft.
+§ 296. (1) Die §§ 20b Abs. 3 Z 1, § 56 Abs. 6 und 6a sowie 144 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2025 treten mit 1. Jänner 2026 in Kraft.
 (2) § 56 Abs. 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2009 tritt mit Ablauf des 31. Dezember 2025 außer Kraft.
+
+## § 297
+<!-- {"label":"§ 297","id":"NOR40276461","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
+
+**Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 14/2026**
+§ 297. (1) Die §§ 63 Abs. 1 Z 3, 136 und 296 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2026 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(2) Die §§ 1 Abs. 1 Z 16 und 255 Abs. 5 treten mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 14/2026 außer Kraft.
+(3) § 136 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2026 ist auf Geldstrafen anzuwenden, die nach dem 1. Jänner 2026 mit rechtskräftiger Entscheidung im Verwaltungsstrafverfahren verhängt wurden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
