@@ -505,7 +505,7 @@ Die Regulierungsbehörde hat diesen Bescheid wieder aufzuheben, sobald vom Regel
 (5) Dem Lieferanten ist es untersagt, diskriminierende Anforderungen, Verfahren oder Entgelte aufgrund des Abschlusses der in Abs. 2 bis 4 genannten Verträge vorzusehen. Das Recht auf freie Preisgestaltung des Lieferanten bleibt hiervon unberührt.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40273935","since":"2025-12-24"} -->
+<!-- {"label":"§ 20","id":"NOR40274114","since":"2026-04-01"} -->
 
 **Allgemeine Lieferbedingungen**
 § 20. (1) Lieferanten haben Allgemeine Lieferbedingungen für die Belieferung von Endkundinnen und Endkunden mit Strom zu erstellen. Die Allgemeinen Lieferbedingungen betreffend Haushaltskundinnen und Haushaltskunden sowie Kleinunternehmen sowie ihre Änderungen sind der Regulierungsbehörde vor ihrem Inkrafttreten in elektronischer Form anzuzeigen und in geeigneter Form zu veröffentlichen.
@@ -524,6 +524,17 @@ Die Regulierungsbehörde hat diesen Bescheid wieder aufzuheben, sobald vom Regel
 (6) Ändern sich während eines laufenden Liefervertrages durch hoheitliche Anordnungen Steuern und Abgaben, die unmittelbar auf die Lieferung elektrischer Energie erhoben werden, können diese Änderungen an Endkundinnen und Endkunden weitergegeben werden. In diesem Fall bedarf es keiner Mitteilung nach Abs. 2 und es entsteht kein Widerspruchsrecht.
 (7) Die Abs. 2, 4 und 6 gelten auch bei vertraglich vereinbarten einseitigen Entgeltanpassungsrechten.
 (8) Lieferanten, die mehr als 50 000 Zählpunkte beliefern, haben der Regulierungsbehörde jährlich bis 31. Jänner zu berichten, inwiefern sie im Vorjahr bei jenem Standardprodukt, das von der größten Kundengruppe in Anspruch genommen wurde, Entgeltänderungen nach dieser Bestimmung vorgenommen haben. Neben der Anzahl und dem Ausmaß der Änderungen sind die Gründe für die Entgeltänderung insoweit darzulegen, als dass die Regulierungsbehörde die Preisentwicklung sowie die Vereinbarkeit mit dieser Bestimmung nachvollziehen kann. Eine zusammenfassende Analyse darüber hat die Regulierungsbehörde in ihren jährlichen Tätigkeitsbericht gemäß § 28 Abs. 1 EControlG aufzunehmen. Kommt ein Lieferant seiner Verpflichtung nach dieser Bestimmung nicht nach, hat die Regulierungsbehörde ihn binnen zwei Wochen mit einem Schreiben an seine Verpflichtung zu erinnern.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR40273937","since":"2026-04-01"} -->
+
+**Recht auf Lieferverträge mit dynamischen und festen Energiepreisen**
+§ 22. (1) Endkundinnen und Endkunden, deren Verbrauch mithilfe eines intelligenten Messgeräts gemessen wird, haben nach Maßgabe dieser Bestimmung ein Recht auf einen Liefervertrag mit dynamischen Energiepreisen. Lieferanten, die mehr als 25 000 Zählpunkte beliefern, haben Lieferverträge mit dynamischen Energiepreisen anzubieten.
+(2) Lieferanten, die Lieferverträge mit dynamischen Energiepreisen anbieten oder gemäß Abs. 1 anbieten müssen, sind verpflichtet, Endkundinnen und Endkunden nachweislich vor Abschluss des Vertrags über Chancen sowie Kosten und Risiken von Lieferverträgen mit dynamischen Energiepreisen zu informieren. Der Abschluss eines Liefervertrags mit dynamischen Energiepreisen ist nur mit ausdrücklicher Zustimmung der Endkundin oder des Endkunden zulässig. Während der Vertragslaufzeit hat der Lieferant Haushaltskundinnen und Haushaltskunden sowie Kleinunternehmen über die Preisentwicklungen und über auftretende Risiken rechtzeitig und auf verständliche Weise zu informieren. Verträge nach dieser Bestimmung dürfen von Haushaltskundinnen und Haushaltskunden sowie Kleinunternehmen jederzeit unter Einhaltung der Frist gemäß § 24 gekündigt werden.
+(3) Abs. 2 gilt auch für Lieferverträge, die den Preisschwankungen der Großhandelsmärkte für Terminmarktprodukte, wie etwa Monats- oder Quartalsprodukte, nicht jedoch für längerfristig gehandelte Produkte, unterliegen.
+(4) Die Regulierungsbehörde kann unter Berücksichtigung des Berichts gemäß Abs. 6 Vorgaben für Lieferanten zur Transparenz von Produkten mit dynamischen Energiepreisen festlegen. Um eine angemessene Exposition der Haushaltskundinnen und Haushaltskunden sowie Kleinunternehmen gegenüber dem Großhandelsrisiko sicherzustellen, kann die Regulierungsbehörde mit Verordnung Lieferanten besondere Informationspflichten auferlegen.
+(5) Lieferanten, die mehr als 25 000 Zählpunkte beliefern, müssen jedenfalls auch Lieferverträge mit festen Energiepreisen anbieten. Verträge mit festen Energiepreisen dürfen von den Lieferanten frühestens ein Jahr nach Abschluss des Vertrags einseitig zu Lasten der Endkundin bzw. des Endkunden geändert oder gekündigt werden. Lieferanten haben Endkundinnen und Endkunden vollständig über die Chancen, Kosten und Risiken eines Vertrages mit festen Energiepreisen zu informieren.
+(6) Die Regulierungsbehörde hat die Marktentwicklungen zu überwachen, mögliche Risiken neuer Produkte und Dienstleistungen zu bewerten und missbräuchliche Praktiken zu identifizieren. Die Regulierungsbehörde hat die Entwicklung des Marktangebotes sowie die Auswirkungen von Verträgen mit dynamischen Energiepreisen auf die Energiekosten der Haushaltskundinnen und Haushaltskunden und Kleinunternehmen sowie auf die Energiepreisvolatilität zu überwachen. Die Regulierungsbehörde hat darüber jährlich einen Bericht auf ihrer Website zu veröffentlichen.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40273938","since":"2025-12-24"} -->
@@ -555,7 +566,7 @@ Die Regulierungsbehörde hat diesen Bescheid wieder aufzuheben, sobald vom Regel
 (6) Sofern Lieferanten zum Zeitpunkt einer Information nach Abs. 4 oder 5 über ein Standardprodukt in der gleichen Produktkategorie verfügen, welches im Hinblick auf den Energieverbrauch der jeweiligen Haushaltskundinnen und Haushaltskunden sowie Kleinunternehmen während des letzten Vertragsjahres im Vergleichsinstrument der Regulierungsbehörde als günstiger als das aktuell vereinbarte Produkt ausgewiesen ist, haben sie dem jeweiligen Kunden in der Information nach Abs. 4 oder 5 einen Umstieg auf dieses anzubieten.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40273941","since":"2025-12-24"} -->
+<!-- {"label":"§ 26","id":"NOR40274115","since":"2026-04-01"} -->
 
 **Verfahrensbestimmungen für Lieferanten- und Aggregatorenwechsel**
 § 26. (1) Endkundinnen und Endkunden können für die Einleitung und Durchführung des Wechsels relevante Willenserklärungen gegenüber Lieferanten oder Aggregatoren elektronisch über von diesen anzubietende Websites zu jeder Zeit formfrei vornehmen.
@@ -566,7 +577,7 @@ Die Regulierungsbehörde hat diesen Bescheid wieder aufzuheben, sobald vom Regel
 (6) Die Regulierungsbehörde ist ermächtigt, sämtliche für den Wechsel sowie die für die Neuanmeldung und die Abmeldung von Endkundinnen und Endkunden maßgeblichen Verfahren durch Verordnung näher zu regeln. Die Regulierungsbehörde darf für Lieferanten- und Aggregatorenwechsel unterschiedliche Regelungen vorsehen. Die Regulierungsbehörde ist weiters ermächtigt, die Art und den Umfang der in Abs. 3 genannten Daten und die zur Erfüllung der genannten Zielsetzungen darüber hinausgehend erforderlichen weiteren Datenarten durch Verordnung zu regeln. Ebenso ist die Regulierungsbehörde ermächtigt, Mindestsicherheitsstandards für die Form der Datenübermittlung (Abs. 3 und 5) von Netzbetreibern, Lieferanten und Aggregatoren über die durch den Bilanzgruppenkoordinator betriebene Plattform sowie Einzelheiten der erforderlichen Datensicherheitsmaßnahmen, insbesondere der Protokollierung, durch Verordnung näher zu regeln. Die Regulierungsbehörde ist weiters ermächtigt, bestimmte Prozesse von der gemäß Abs. 3 erster und zweiter Satz vorgesehenen verpflichtenden, im Wege der vom Bilanzgruppenkoordinator zu betreibenden Plattform erfolgenden elektronischen Durchführung auszunehmen, wenn dies für eine einfachere und kosteneffizientere Abwicklung erforderlich ist.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40273942","since":"2025-12-24"} -->
+<!-- {"label":"§ 27","id":"NOR40274116","since":"2026-04-01"} -->
 
 **Instrument für den Vergleich von Angeboten für die Lieferung und Abnahme von Strom**
 § 27. (1) Die Regulierungsbehörde hat Haushaltskundinnen und Haushaltskunden sowie Kleinunternehmen den unentgeltlichen Vergleich von Angeboten der Lieferanten für die Liefer- und Abnahmeverträge, einschließlich der Angebote für Lieferverträge mit dynamischen Energiepreisen, zu ermöglichen.
@@ -595,6 +606,12 @@ zu melden und die dafür erforderlichen Daten über eine von der Regulierungsbeh
 (2) Durch die Geltendmachung des Rechts nach Abs. 1 wird die Fälligkeit der Nachzahlung aus der Rechnung für Haushaltskundinnen und Haushaltskunden aufgehoben. Die auch teilweise vorzeitige Rückzahlung des Nachzahlungsbetrags ist jederzeit möglich.
 (3) Die Regulierungsbehörde kann nähere Modalitäten der Ratenzahlung durch Verordnung festlegen.
 
+## § 29
+<!-- {"label":"§ 29","id":"NOR40273944","since":"2026-04-01"} -->
+
+**Recht auf Nutzung eines Vorauszahlungszählers**
+§ 29. Haushaltskundinnen und Haushaltskunden sowie Kleinunternehmen haben unbeschadet der §§ 30 und 34 das Recht auf Nutzung einer Vorauszahlungsfunktion (Prepaymentfunktion ). Durch die Nutzung einer Vorauszahlungszahlungsfunktion dürfen den Haushaltskundinnen und Haushaltskunden sowie Kleinunternehmen keine Nachteile entstehen. Schutzbedürftigen Haushalten im Sinne des § 7 Abs. 1 Z 1 EnDG dürfen für den Einbau, die Demontage oder den Austausch und die Nutzung eines Vorauszahlungszählers keine Kosten auferlegt werden.
+
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40273945","since":"2025-12-24"} -->
 
@@ -604,6 +621,24 @@ zu melden und die dafür erforderlichen Daten über eine von der Regulierungsbeh
 (3) Gerät die Haushaltskundin oder der Haushaltskunde während sechs Monaten nicht in erstmaligen oder weiteren Zahlungsverzug, so ist ihr oder ihm die Sicherheitsleistung rückzuerstatten und von einer Vorauszahlung abzusehen, solange nicht erneut ein Zahlungsverzug eintritt.
 (4) Bei Berufung von Haushaltskundinnen und Haushaltskunden oder Kleinunternehmen auf die Pflicht zur Grundversorgung sind Netzbetreiber, unbeschadet bis zu diesem Zeitpunkt vorhandener Zahlungsrückstände, zur Netzdienstleistung verpflichtet. Haushaltskundinnen und Haushaltskunden sowie Kleinunternehmen darf im Zusammenhang mit dieser Netzdienstleistung eine Sicherheitsleistung oder Vorauszahlung abverlangt werden. Diese darf die Höhe eines Teilzahlungs- oder Rechnungsbetrags für einen Monat nicht übersteigen. Abs. 3 gilt sinngemäß. Im Fall eines nach Berufung auf die Pflicht zur Grundversorgung erfolgenden erneuten Zahlungsverzuges sind Netzbetreiber bis zur Bezahlung dieser ausstehenden Beträge zur physischen Trennung der Netzverbindung berechtigt, es sei denn, die Haushaltskundin oder der Haushaltskunde oder das Kleinunternehmen verpflichtet sich zur Vorausverrechnung mittels Prepaymentzahlung für künftige Netznutzung und Lieferung. § 34 Abs. 1 gilt im Fall des erneuten Zahlungsverzugs sinngemäß.
 (5) Eine im Rahmen der Grundversorgung eingerichtete Prepaymentfunktion ist auf Wunsch der Haushaltskundinnen und Haushaltskunden oder Kleinunternehmen zu deaktivieren, wenn diese ihre im Rahmen der Grundversorgung angefallenen Zahlungsrückstände beim Lieferanten und Netzbetreiber beglichen haben oder wenn ein sonstiges schuldbefreiendes Ereignis eingetreten ist.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR40273946","since":"2026-04-01"} -->
+
+**Auffangversorgung**
+§ 31. (1) Lieferanten, die gemäß § 33 als Auffangversorger ernannt wurden, sind verpflichtet, nach Maßgabe der folgenden Bestimmungen Haushaltskundinnen und Haushaltskunden sowie Kleinunternehmen, mit Strom zu beliefern.
+(2) Haushaltskundinnen und Haushaltskunden sowie Kleinunternehmen, die bis zum Ende ihres bestehenden Liefervertragsverhältnisses keinen neuen Liefervertrag mit einem Lieferanten abgeschlossen haben, gelten mit dem auf das Ende des bisherigen Vertragsverhältnisses folgenden Tag als im Rahmen der Auffangversorgung beliefert, es sei denn, sie widersprechen der Belieferung im Rahmen der Auffangversorgung. Im Fall einer Eigenkündigung durch Haushaltskundinnen und Haushaltskunden sowie Kleinunternehmen ist eine Belieferung im Rahmen der Auffangversorgung ausgeschlossen. Der Netzbetreiber hat betroffene Haushaltskundinnen und Haushaltskunden sowie betroffene Kleinunternehmen, die dessen Netzgebiet zugeordnet sind, unverzüglich über die bevorstehende Belieferung nach den Regeln der Auffangversorgung sowie über die Möglichkeit des Widerspruchs und allfällige Konsequenzen des Widerspruchs bei Nicht-Abschluss eines neuen Liefervertrags zu informieren. Ein allfälliger Widerspruch kann bis zum letzten Tag des noch aufrechten Liefervertrages gegenüber dem Auffangversorger formlos erklärt werden.
+(3) Der Vertrag über die Auffangversorgung endet spätestens nach sechs Monaten. Die Bestimmungen des § 30 Abs. 2 bis 5 sind sinngemäß anzuwenden. Haushaltskundinnen und Haushaltskunden sowie Kleinunternehmen können den Vertrag jederzeit unter Einhaltung einer zweiwöchigen Frist kündigen. Der Auffangversorger ist berechtigt, den Auffangversorgungsvertrag aus wichtigem Grund unter sinngemäßer Einhaltung des § 34 Abs. 1 zu beenden und den Abschluss des Auffangversorgungsvertrags im Falle bereits bestehender Zahlungsrückstände aus einem vergangenen Auffangversorgungsverhältnis abzulehnen. Sofern nicht anders bestimmt, genießen Endkundinnen und Endkunden weiterhin alle in diesem Teil festgelegten Rechte.
+(4) Netzbetreiber, in deren Netzgebiet Haushaltskundinnen und Haushaltskunden sowie Kleinunternehmen zur Belieferung gemäß Abs. 2 dem Auffangversorger bzw. dessen Bilanzgruppe zum Zwecke der Belieferung im Rahmen der Auffangversorgung zuzuordnen sind, haben dem Auffangversorger alle Daten, die für die Zwecke der Belieferung notwendig sind, spätestens zum Zeitpunkt des Vertragsendes bzw. ohne Aufschub elektronisch zu übermitteln. Alle betroffenen Marktteilnehmer haben sich wechselseitig nach bestem Vermögen zu unterstützen, um die lückenlose Versorgung der betroffenen Haushaltskundinnen und Haushaltskunden sowie Kleinunternehmen sicherzustellen.
+(5) Der Auffangversorger hat die ihm gemäß Abs. 2 zugeordneten Haushaltskundinnen und Haushaltskunden sowie Kleinunternehmen unverzüglich über das Bestehen, die Dauer und die wesentlichen Inhalte des neuen Vertragsverhältnisses sowie darüber, dass die Haushaltskundin oder der Haushaltskunde jederzeit zu einem Lieferanten ihrer bzw. seiner Wahl wechseln kann, zu informieren. Für diese Information ist eine von der Regulierungsbehörde zur Verfügung gestellte Musterformulierung zu verwenden. Während der Vertragslaufzeit hat der Lieferant Haushaltskundinnen und Haushaltskunden sowie Kleinunternehmen in geeigneter Weise über die Preisentwicklungen und insbesondere über nachteilige Preiserwartungen rechtzeitig und auf verständliche Weise zu informieren.
+(6) Netzbetreiber sind dazu verpflichtet, Haushaltskundinnen und Haushaltskunden sowie Kleinunternehmen, die vier Wochen vor Beendigung der Auffangversorgung noch keinen neuen Lieferanten namhaft gemacht oder keinen neuen Liefervertrag abgeschlossen haben, schriftlich darüber zu informieren, dass im Fall eines fehlenden Liefervertrages die Abschaltung droht; auf den letzten Tag der Belieferung auf Grundlage des noch aufrechten Liefervertrages und die notwendigen Schritte für den Abschluss eines neuen Liefervertrages ist explizit hinzuweisen. Dieses Informationsschreiben hat abweichend von § 18 mittels eingeschriebenem Brief zu erfolgen.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR40273947","since":"2026-04-01"} -->
+
+**Besondere Bestimmungen für die Auffangversorgung nach Lieferantenausfall**
+§ 32. (1) Kündigt der Bilanzgruppenkoordinator den Vertrag mit dem Bilanzgruppenverantwortlichen oder löst das Vertragsverhältnis mit sofortiger Wirkung auf, hat der Bilanzgruppenkoordinator das Ende des Vertragsverhältnisses und den Zeitpunkt der Vertragsbeendigung der Regulierungsbehörde und den Netzbetreibern, in deren Netz sich betroffene Zählpunkte befinden, unverzüglich mitzuteilen. Das gilt sinngemäß auch für eine Beendigung des Vertragsverhältnisses zwischen dem Lieferanten und dem Bilanzgruppenverantwortlichen, wobei in diesem Fall der Bilanzgruppenverantwortliche die Verständigungen durchzuführen hat.
+(2) Mit Wirksamkeit der Beendigung des Vertrags gemäß Abs. 1 gelten die Zählpunkte der betroffenen Bilanzgruppe bzw. des betroffenen Lieferanten als der Bilanzgruppe des Auffangversorgers gemäß § 33 zugeordnet. Wird über einen Zählpunkt eingespeist, übernimmt der Auffangversorger die eingespeiste Energie zu Marktpreisen abzüglich der aliquoten Aufwendungen für Ausgleichsenergie für die eingespeiste Energie. Die Regulierungsbehörde hat den Eintritt der Auffangversorgung nach dieser Bestimmung, den Zeitpunkt des Eintritts und den betreffenden Auffangversorger auf ihrer Website zu veröffentlichen. Die Bestimmungen des § 31 Abs. 3, 4 und 5 sind sinngemäß anzuwenden.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40273948","since":"2025-12-24"} -->
@@ -645,6 +680,86 @@ zu melden und die dafür erforderlichen Daten über eine von der Regulierungsbeh
 - 3. Informationen für Haushaltskundinnen und Haushaltskunden sowie Kleinunternehmen zu den in Abs. 1 genannten Inhalten
 zu veröffentlichen. Für die Zwecke der Z 1 und 2 reicht die Angabe von Telefonnummer und EMailAdresse aus.
 (3) Endkundinnen und Endkunden haben ein Recht auf ein gutes Kundenservice und ein einfaches, faires sowie zügiges Beschwerdemanagement. Die Einhaltung dieser Bestimmung ist gemäß § 169 Abs. 1 Z 5 von der Regulierungsbehörde zu überwachen.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR40273951","since":"2026-04-01"} -->
+
+**Gestützter Preis für begünstigte Haushalte**
+§ 36. (1) Lieferanten, zu deren Tätigkeitsbereich die Belieferung von Haushaltskundinnen und Haushaltskunden zählt, sind verpflichtet, begünstigte Haushalte nach Maßgabe der nachfolgenden Bestimmungen mit Strom zu beliefern. Diese Verpflichtung bezieht sich auf jene Netzbereiche, in denen der Lieferant Haushaltskundinnen und Haushaltskunden beliefert.
+(2) Begünstigte Haushalte im Sinne des Abs. 1 sind Haushalte,
+- 1. die bis zum 31. Dezember 2025 gemäß § 4a ORF-Beitrags-Gesetz 2024, BGBl. I Nr. 112/2023, auf Grundlage des § 47 Abs. 1 Z 1 bis 5 sowie Z 7 bis 9 der Anlage zum Fernmeldegebührengesetz (Fernmeldegebührenordnung), BGBl. Nr. 170/1970, vom ORFBeitrag befreit sind,
+- 2. die ab dem 1. Jänner 2026 gemäß § 5 Abs. 1 Z 1 bis 5 sowie Z 7 bis 9 ORFBeitrags-Gesetz 2024, BGBl. I Nr. 112/2023, von der Beitragspflicht gemäß § 3 ORFBeitrags-Gesetz 2024 befreit sind.
+(3) Der Energiepreis für begünstigte Haushalte darf nicht höher sein als der in Abs. 4 Z 3 festgelegte obere Referenzwert. Übersteigt der gemäß Abs. 4 Z 3 bestimmte obere Referenzwert den unteren Referenzwert gemäß Abs. 4 Z 2 wird für Stromlieferverträge mit begünstigten Haushalten für einen Zählpunkt mit Entnahme, dem gemäß § 109 Abs. 4 ein in der Anlage VI genanntes standardisiertes Lastprofil zugeordnet ist, für ein jährliches Verbrauchskontingent gemäß Abs. 4 Z 1 ein gestützter Preis in Höhe des unteren Referenzwerts gemäß Abs. 4 Z 2 gewährt. Für über das Verbrauchskontingent gemäß Abs. 4 Z 1 hinaus bezogene Strommengen, darf der gestützte Preis nicht höher sein als der in Abs. 4 Z 3 festgelegte obere Referenzwert.
+(4) Zur Berechnung des gestützten Preises sind folgende Werte heranzuziehen:
+- 1. Das Verbrauchskontingent beträgt 2 900 kWh pro Jahr.
+- 2. Der untere Referenzwert beträgt 6 ct/kWh, der ab 1. Jänner 2027 jährlich mit dem Anpassungsfaktor des § 108f Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, zu vervielfachen ist.
+- 3. Der obere Referenzwert ermittelt sich als mengengewichteter Durchschnitt der von der European Energy Exchange (EEX) festgelegten Abrechnungspreise für den nächsten darauffolgenden Quartalsfuture für Grundlast- und Spitzenlastenergie in einem Verhältnis von 80 % (Baseload Quarter Future) zu 20 % (Peakload Quarter Future). Für die Ermittlung sind die entsprechenden Notierungen der letzten fünf Börsenhandelstage des unmittelbar vorangegangenen Quartals heranzuziehen. Sollten diese von der EEX nicht mehr veröffentlicht werden, oder sollte die Regulierungsbehörde feststellen, dass den Notierungen nicht ausreichend Liquidität zugrunde liegt, so hat sie vergleichbare Notierungen der EEX oder einer anderen relevanten Strombörse heranzuziehen. Der obere Referenzwert ist von der Regulierungsbehörde am Ende eines jeden Quartals zu berechnen und zu veröffentlichen.
+(5) Der gestützte Preis ist mit dem tatsächlichen Verbrauch begrenzt. Für Stromlieferverträge, im Rahmen derer die Verrechnung des gestützten Preises unterjährig erfolgt, ist das Verbrauchskontingent aliquot auf den Abrechnungszeitraum zu reduzieren. Eine Zwischenablesung darf keine Aliquotierung auslösen. Änderungen der Referenzwerte innerhalb eines Abrechnungszeitraums sind zu berücksichtigen.
+(6) Sofern sich im Monitoring der Abwicklungsstelle gemäß § 40 Abs. 1 ein Überschreiten des verfügbaren Betrages gemäß § 38 Abs. 3 abzeichnet, hat der Bundesministers für Wirtschaft, Energie und Tourismus im Einvernehmen mit dem Bundesminister für Finanzen die in Abs. 4 festgelegten Werte mit Verordnung so festzulegen, dass die Einhaltung des Betrages gemäß § 38 Abs. 3 sichergestellt wird. Für den Fall, dass die bundesweit durch den gestützten Preis entstandenen Kosten den genannten Betrag trotz allfälliger entgegenwirkender Festlegungen in der Verordnung übersteigen, können im unabdingbar erforderlichen Ausmaß nach Maßgabe der budgetären Bedeckung Bundesmittel bereitgestellt werden.
+(7) Begünstigten Haushalten, an deren Adresse vier Wochen nach der Befreiungsentscheidung mehr als drei Personen im Zentralen Melderegister (ZMR) gemäß § 16 Meldegesetz 1991 (MeldeG), BGBl. Nr. 9/1992, mit Hauptwohnsitz gemeldet sind, wird für die vierte und jede weitere Person, für die die Adresse im ZMR als Hauptwohnsitz ausgewiesen ist, ein Pauschalbetrag in Höhe von 52,50 Euro pro Jahr gewährt. Eine Änderung der Anzahl der im ZMR mit Hauptwohnsitz gemeldeten Personen ist der ORFBeitrags Service GmbH vom begünstigten Haushalt unverzüglich in einem von der ORF-Beitrags Service GmbH festgelegten Format zu melden. Zum Zwecke der Überprüfung der Anzahl der im ZMR gemeldeten Personen ist die ORF-Beitrags Service GmbH berechtigt, einzelfallbezogen und automationsunterstützt in das ZMR im Umfang des Gesamtdatensatzes im Sinne des § 16a Abs. 2 und 4 MeldeG, dies umfasst auch Verknüpfungsanfragen im Sinne des § 16a Abs. 3 MeldeG, Einsicht zu nehmen.
+(8) Der Bundesminister für Wirtschaft, Energie und Tourismus kann für Personen, die in einem begünstigten Haushalt hauptwohnsitzgemeldet und auf stromintensive medizinische Geräte angewiesen sind, mit Verordnung einen Pauschalbetrag festlegen. In der Verordnung sind die medizinischen Geräte (etwa Beatmungsgeräte oder Heimdialysegeräte) und das Verfahren zur Abwicklung näher zu regeln.
+(9) Bei Überschreitung des Verbrauchskontingents darf der Preis nicht höher sein als der obere Referenzwert gemäß Abs. 4 Z 3. Während der Vertragslaufzeit hat der Lieferant über die Preisentwicklungen und insbesondere über nachteilige Preiserwartungen rechtzeitig und auf verständliche Weise zu informieren.
+(10) Es gelten die Bestimmungen dieses Teils mit Ausnahme des § 22 und § 43 Abs. 2 und 3. § 21 ist mit der Maßgabe anzuwenden, dass Preisänderungen gemäß § 21 Abs. 1 und 2 nur im Einklang mit § 36 vorgenommen werden dürfen. Die Höhe des Teilzahlungsbetrags für begünstigte Haushalte ist spätestens bis zur nächsten Fälligkeit des Teilzahlungsbetrags unter Anwendung des § 42 Abs. 5 anzupassen.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR40273952","since":"2026-04-01"} -->
+
+**Besondere Bestimmungen für die ORF-Beitrags Service GmbH**
+§ 37. (1) Die ORFBeitrags Service GmbH hat den jeweiligen Lieferanten unverzüglich nach der Befreiung von der Beitragspflicht gemäß § 3 ORFBeitrags-Gesetz 2024 zu informieren. Die Information hat die Dauer der Befreiung, die Zählpunktbezeichnung, für welche der gestützte Preis gemäß § 36 Abs. 3 in Anspruch genommen wird, und allenfalls die Vertragspartnerin bzw. den Vertragspartner sowie zu berücksichtigende Pauschalbeträge gemäß § 36 Abs. 7 und 8 zu enthalten. Die ORFBeitrags Service GmbH darf die eben genannten für die Information an die Lieferanten erforderlichen Daten sowie Namen und Adresse der betroffenen Haushaltskundin bzw. des betroffenen Haushaltskunden abfragen. Die in dieser Bestimmung vorgesehene Datenübermittlung der ORFBeitrags Service GmbH an die Netzbetreiber und die Lieferanten sowie die Datenübermittlung der Netzbetreiber und Lieferanten an die ORFBeitrags Service GmbH unter Inanspruchnahme von bestehenden Datenverarbeitungsprozessen ist zulässig, wobei diese, soweit es für die Zwecke dieser Bestimmung erforderlich ist, auch weiterentwickelt werden bzw. gegebenenfalls umgestaltet werden können. Für die Abwicklung dieser Bestimmung erforderliche Abfragen beim Netzbetreiber sind zulässig. Lieferanten, Netzbetreiber und die ORFBeitrags Service GmbH haben sich wechselseitig nach bestem Vermögen zu unterstützen, um die rasche und lückenlose Versorgung der betroffenen Haushalte mit dem gestützten Preis sowie etwaigen zu gewährenden Pauschalbeträgen gemäß § 36 Abs. 7 und 8 sicherzustellen. Die ORFBeitrags Service GmbH hat auf Verlangen des Lieferanten die Richtigkeit der Angaben erneut zu prüfen und diesem zu bestätigen.
+(2) Im Falle eines Lieferantenwechsels hat die ORFBeitrags Service GmbH die Information gemäß Abs. 1 auf Verlangen der Haushaltskundin bzw. des Haushaltskunden an den neuen Lieferanten zu übermitteln. Sofern technisch möglich, ist eine automatisierte Bekanntgabe eines Wechsels durch den Netzbetreiber an die ORFBeitrags Service GmbH zulässig.
+(3) Die ORFBeitrags Service GmbH hat dem Bundesminister für Wirtschaft, Energie und Tourismus jährlich und auf Anfrage folgende Daten zu übermitteln:
+- 1. die Anzahl der positiv erledigten Fälle,
+- 2. die Anzahl der negativ erledigten Fälle,
+- 3. die Anzahl der Verlängerungen,
+- 4. die Anzahl der bearbeiteten Fälle.
+Die in Z 1 bis Z 4 genannten Daten sind nach Kategorie der Anspruchsberechtigten gemäß § 36 Abs. 2 sowie Bundesland und Versorgungsgebiet aufzuschlüsseln und auf der Website des Bundesministeriums für Wirtschaft, Energie und Tourismus zu veröffentlichen.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR40273953","since":"2026-04-01"} -->
+
+**Besondere Bestimmungen für Lieferverträge mit gestütztem Preis**
+§ 38. (1) Der gestützte Preis und der Pauschalbetrag gemäß § 36 Abs. 8 sind vom Lieferanten im Wege der Verrechnung mit der Zahlungsverpflichtung aus dem Liefervertrag ab dem der Übermittlung der Information gemäß § 37 Abs. 1 folgenden Monatsersten zu berücksichtigen und gesondert auf der Rechnung auszuweisen.
+(2) Wird der gestützte Preis in Anspruch genommen, ohne dass die Voraussetzungen nach diesem Bundesgesetz erfüllt sind, ist er im Wege der Verrechnung durch den Lieferanten rückabzuwickeln.
+(3) Die bundesweit durch den gestützten Preis entstehenden Kosten sind bis zu einem Betrag von 60 Mio. Euro jährlich von allen Lieferanten, die Endkundinnen und Endkunden im Inland beliefern, nach Maßgabe des Verteilungsschlüssels in Abs. 4 gemeinschaftlich aufzubringen. Der genannte Betrag ist ab 1. Jänner 2027 jährlich mit dem Anpassungsfaktor des § 108f ASVG zu vervielfachen. Die Kosten ergeben sich aus
+- 1. den Werten gemäß § 36 Abs. 4 Z 1, 2 und 3,
+- 2. dem Pauschalbetrag gemäß § 36 Abs. 7,
+- 3. sofern er festgelegt wird, dem Pauschalbetrag gemäß § 36 Abs. 8
+- 4. der pauschalen Abgeltung gemäß Abs. 5 sowie
+- 5. dem angemessenen Entgelt für die Abwicklungsstelle gemäß § 39 Abs. 2 Z 4.
+(4) Die Lieferanten haben sich an den durch den gestützten Preis entstehenden Kosten im Ausmaß ihres Anteils an der im letzten Kalenderjahr im Inland an Haushaltskundinnen und Haushaltkunden abgegebenen Gesamtstrommenge zu beteiligen.
+(5) Für die entstandenen operativen Aufwendungen gebührt den Lieferanten eine pauschale Abgeltung in der Höhe von 35 Euro pro beliefertem begünstigten Haushalt und Jahr. Der Pauschalbetrag kann durch Verordnung des Bundesministers für Wirtschaft, Energie und Tourismus angepasst werden.
+(6) Eine über Abs. 4 und 5 hinausgehende Abdeckung ist unzulässig. Die unzulässige Weiterverrechnung bereits abgegoltener Kosten an Haushaltskundinnen oder Haushaltskunden berechtigt den Bund, sofern Bundesmittel bereitgestellt wurden, zur Rückforderung der zur Verfügung gestellten Mittel.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR40273954","since":"2026-04-01"} -->
+
+**Betrauung einer Abwicklungsstelle für den gestützten Preis**
+§ 39. (1) Zur Abwicklung des gestützten Preises wird eine Abwicklungsstelle eingerichtet. Der Bundesminister für Wirtschaft, Energie und Tourismus hat zur Besorgung der Aufgaben der Abwicklungsstelle (§ 40) mittels Vertrags eine Abwicklungsstelle zu betrauen.
+(2) Der Vertrag mit der Abwicklungsstelle hat insbesondere folgende Regelungen zu enthalten:
+- 1. die Verpflichtung der Abwicklungsstelle, die ihr übertragenen Aufgaben nach den Bestimmungen dieses Bundesgesetzes und den auf Grundlage dieses Bundesgesetzes erlassenen Verordnungen durchzuführen;
+- 2. Detailregelungen zu den Einfluss-, Einsichts- und Aufsichtsrechten des Bundesministers für Wirtschaft, Energie und Tourismus;
+- 4. ein angemessenes Entgelt, wobei dieses unter Berücksichtigung des tatsächlichen Aufwandes festzusetzen ist;
+- 5. die Vertragsauflösungsgründe;
+- 6. den Gerichtsstand.
+(3) Der Vertrag gemäß Abs. 2 ist befristet auf eine Dauer von fünf Jahren abzuschließen. Eine einmalige Verlängerung des Vertrages durch den Bundesminister für Wirtschaft, Energie und Tourismus um bis zu fünf Jahre ist zulässig. Die Verlängerung ist dem Auftragnehmer spätestens sechs Monate vor Ablauf des Vertrages mitzuteilen.
+(4) Die Abwicklungsstelle hat ihre Aufgaben gemäß § 40 unter Berücksichtigung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit wahrzunehmen.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR40273955","since":"2026-04-01"} -->
+
+**Aufgaben und Kontrolle der Abwicklungsstelle für den gestützten Preis**
+§ 40. (1) Zu den Aufgaben der Abwicklungsstelle zählen insbesondere:
+- 1. die Prüfung der von den Lieferanten übermittelten Daten bezüglich der bei ihnen für den gestützten Preis angefallenen Kosten, der Verbrauchskontingente der Begünstigten sowie der im Inland je Kalenderjahr abgegebenen Strommenge;
+- 2. den Abgleich der gemäß Z 1 gemeldeten Verbrauchskontingente mit den einmal jährlich von den Netzbetreibern übermittelten Daten;
+- 3. die Berechnung der insgesamt für den gestützten Preis anfallenden Kosten, die anteilige Zuordnung der Kosten an die Lieferanten gemäß dem Verteilungsschlüssel gemäß § 38 Abs. 4 sowie die Ermittlung von Abweichungen zwischen dem jeweils aufzubringenden Kostenanteil und den tatsächlich anfallenden Kosten;
+- 4. die Verrechnung allfälliger Differenzbeträge, die sich aus der Gegenüberstellung gemäß Z 3 ergeben haben;
+- 5. die in Rechnungsstellung an den Bund, sofern gemäß § 38 Abs. 3 Bundesmittel bereitzustellen sind.
+Die Abwicklungsstelle ist verpflichtet, dem Bundesminister für Wirtschaft, Energie und Tourismus sowie dem Bundesminister für Finanzen quartalsweise sowie unverzüglich bei einer sich abzeichnenden Überschreitung des Betrages gemäß § 38 Abs. 3 eine Schätzung des jährlichen Finanzierungsbedarfes für den gestützten Preis für begünstigte Haushalte vorzulegen, die auf Grundlage der vorliegenden Daten sowie für die Beurteilung dieser Aufgabe allfällig ergänzend einzuholender Daten zu erstellen ist.
+(2) Lieferanten und Netzbetreiber haben der Abwicklungsstelle die zur Erfüllung der Aufgaben gemäß Abs. 1 erforderlichen Daten unaufgefordert, rechtzeitig und vollständig vorzulegen. Die ORFBeitrags Service GmbH und der Bundesminister für Inneres sind verpflichtet, der Abwicklungsstelle die zur Erfüllung ihrer Aufgaben gemäß Abs. 1 Z 1 erforderlichen Daten auf Anfrage zu übermitteln.
+(3) Für die Prüfung der Tätigkeit der Abwicklungsstelle nach diesem Bundesgesetz hat der Bundesminister für Wirtschaft, Energie und Tourismus einen Wirtschaftsprüfer zu bestellen, der nicht mit dem nach den unternehmensrechtlichen Bestimmungen zu bestellenden Abschlussprüfer identisch ist. Der Wirtschaftsprüfer hat auch die Angemessenheit des jährlich festzustellenden Entgelts und die Kosten zu prüfen. Der Wirtschaftsprüfer hat das Ergebnis der Prüfung dem Bundesminister für Wirtschaft, Energie und Tourismus umgehend vorzulegen.
+(4) Dem Bundesminister für Wirtschaft, Energie und Tourismus obliegt die Aufsicht über die Abwicklungsstelle. Er ist befugt, ihr Anordnungen zu erteilen. Dem Bundesminister für Wirtschaft, Energie und Tourismus ist jederzeit Einsicht in die Unterlagen zu gewähren und es sind von der Abwicklungsstelle Auskünfte über ihre Tätigkeiten zu erteilen sowie auf Verlangen entsprechende Berichte zu übermitteln.
+(5) Die Abwicklungsstelle hat dem Bundesminister für Wirtschaft, Energie und Tourismus jährlich einen Bericht über ihre Geschäftstätigkeit zu übermitteln und zu veröffentlichen.
+(6) Die Abwicklungsstelle unterliegt hinsichtlich ihrer Tätigkeit nach diesem Bundesgesetz der Kontrolle durch den Rechnungshof.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40273956","since":"2025-12-24"} -->
@@ -698,6 +813,53 @@ Der Rechnung ist außerdem einmal jährlich ein Informationsblatt gemäß § 46 
 § 44. (1) Jahresrechnungen und unterjährige Rechnungen sind spätestens sechs Wochen nach Vorliegen des Jahresverbrauchs bzw. nach Vorliegen der relevanten Verbrauchsdaten vom Netzbetreiber und vom Lieferanten zu legen. Die gleiche Frist gilt für Rechnungen nach einem Lieferantenwechsel ab Vollziehung des Lieferantenwechsels und nach Vertragsbeendigungen. Der Netzbetreiber hat die Rechnung für die Netznutzung innerhalb von drei Wochen an den bisherigen Lieferanten zu übermitteln, sofern der bisherige Lieferant auch die Rechnung für die Netznutzung legt.
 (2) Monatsrechnungen sind spätestens zwei Wochen nach Vorliegen des Monatsverbrauchs vom Netzbetreiber und vom Lieferanten zu legen. Die Rechnung für die Netznutzung ist innerhalb von einer Woche vom Netzbetreiber an den bisherigen Lieferanten zu übermitteln, sofern der Lieferant auch die Rechnung für die Netznutzung legt.
 (3) Netzbetreiber und Lieferanten haben Verbrauchs-, Einspeise- und Abrechnungsdaten für eine Dauer von drei Jahren ab Verfügbarkeit für Zwecke der nachträglichen Kontrolle der Richtigkeit, Rechtmäßigkeit und für Auskünfte gegenüber berechtigten Endkundinnen und Endkunden aufzubewahren und unentgeltlich an sie oder ihn und nur bei ausdrücklicher Anweisung durch die Endkundin bzw. den Endkunden an einen genannten Dritten zu übermitteln. Dies gilt unbeschadet der Befugnisse der Regulierungsbehörde nach § 169, sofern diese Daten unmittelbar nach deren Auslesung mit Daten von anderen Endkundinnen und Endkunden weitestmöglich aggregiert, anschließend anonymisiert und nur in dieser anonymisierten Form verwendet werden.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR40273960","since":"2026-04-01"} -->
+
+**Verbrauchs- und Abrechnungsinformation**
+§ 45. (1) Auf Verlangen von Endkundinnen und Endkunden, deren Verbrauch mithilfe eines intelligenten Messgeräts gemessen, jedoch nur jährlich abgerechnet wird, haben Lieferanten monatlich innerhalb von einer Woche nach Übermittlung der durch ein intelligentes Messgerät erfassten Messwerte gemäß § 54 eine aufgrund der gemessenen Energiewerte erstellte, detaillierte, klare und verständliche Verbrauchs- und Abrechnungsinformation kostenlos auf elektronischem Weg zu übermitteln. Die elektronische Übermittlung kann mittels EMail oder über eine Website bzw. ein kundenfreundliches WebPortal erfolgen. Erfolgt die Übermittlung über eine Website bzw. ein kundenfreundliches WebPortal so ist der Endkundin oder dem Endkunden eine EMail zu übermitteln, die auf die Verfügbarkeit einer neuen Verbrauchs- und Abrechnungsinformation hinweist. Diese Bestimmung gilt auch für den Netzbetreiber im Fall einer gesonderten Rechnungslegung.
+(2) Endkundinnen und Endkunden, deren Verbrauch nicht mithilfe eines intelligenten Messgeräts gemessen wird, ist vom Netzbetreiber die Möglichkeit einzuräumen, einmal vierteljährlich Zählerstände bekannt zu geben. Der Netzbetreiber ist im Fall der Zählerstandsbekanntgabe verpflichtet, dem Lieferanten unverzüglich, spätestens jedoch binnen zehn Tagen nach Übermittlung durch die Endkundin oder den Endkunden, die Verbrauchsdaten zu senden. Der Endkundin oder dem Endkunden ist innerhalb von zwei Wochen ab Übermittlung an den Lieferanten eine detaillierte, klare und verständliche Verbrauchs- und Abrechnungsinformation kostenlos auf elektronischem Weg zu übermitteln. Die elektronische Übermittlung kann mittels EMail oder über eine Website bzw. ein kundenfreundliches WebPortal erfolgen.
+(3) Der Endkundin oder dem Endkunden ist die Verbrauchs- und Abrechnungsinformation auf Wunsch kostenlos in Papierform zu übermitteln. Endkundinnen und Endkunden sind über ihre Rechte auf Zugang zu ihren Verbrauchsdaten nach Abs. 1 und 2 sowie ihr Recht auf Übermittlung der Verbrauchs- und Abrechnungsinformation in Papierform transparent, verständlich und kostenlos zu informieren.
+(4) Die Verbrauchs- und Abrechnungsinformation hat zumindest den monatlichen Verbrauch, den vereinbarten Preis für die Stromlieferung sowie die geschätzten monatlichen Kosten für die Stromlieferung und Netznutzung auszuweisen. Die Regulierungsbehörde hat mit Verordnung die Mindestanforderungen an den Detaillierungsgrad und die Form der Bereitstellung der Verbrauchs- und Abrechnungsinformation gemäß Abs. 1 und 2 festzulegen und eine Musterformulierung zur Verfügung zu stellen. Sie hat dabei die Verständlichkeit sowie die Eignung der Information zur Bewirkung von Effizienzsteigerungen zu berücksichtigen.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR40273961","since":"2026-04-01"} -->
+
+**Sonstige Informationen**
+§ 46. (1) Netzbetreiber haben Haushaltskundinnen und Haushaltskunden sowie Kleinunternehmen zumindest zu folgenden Themen Informationen einfach und unmittelbar zugänglich im Internet sowie im Rahmen eines einmal jährlich einer Rechnung beizulegenden Informationsblattes kostenlos zur Verfügung zu stellen:
+- 1. Leistungen, die erbracht werden, und angebotene Qualitätsstufen sowie Zeitpunkt für den Erstanschluss,
+- 2. die Zuordnung der Kundenanlagen zu den Netzebenen gemäß § 106 Abs. 1,
+- 3. das vereinbarte bzw. erworbene Ausmaß für die Inanspruchnahme des Netzes in kW,
+- 4. das Wahlrecht zwischen einer monatlichen Rechnung und einer Jahresrechnung samt einer Information über die damit verbundenen Auswirkungen auf die Verrechnung,
+- 5. die Möglichkeit der Selbstablesung durch die Endkundin oder den Endkunden,
+- 6. die Art der angebotenen Wartungsdienste,
+- 7. die Art und Weise, wie aktuelle Informationen über alle geltenden Systemnutzungs- und Wartungsentgelte erhältlich sind,
+- 8. Vertragsdauer, Bedingungen für eine Verlängerung und Beendigung der Leistungen und des Vertragsverhältnisses,
+- 9. etwaige Entschädigungs- und Erstattungsregelungen bei Nichteinhaltung der vertraglich vereinbarten Leistungsqualität, einschließlich fehlerhafter und verspäteter Abrechnung,
+- 10. das Recht auf Ratenzahlung gemäß § 28,
+- 11. das Recht auf Nutzung eines Vorauszahlungszählers gemäß § 29,
+- 12. das Recht auf Grundversorgung gemäß § 30,
+- 13. der gestützte Preis für begünstigte Haushalte gemäß § 36,
+- 14. die Rechte gemäß § 45 Abs. 2,
+- 15. die Erhebung und Verarbeitung von Daten von intelligenten Messgeräten gemäß den §§ 54 sowie 57 bis 60,
+- 16. etwaige Ausführungen der Europäischen Kommission über die Rechte der Endkundinnen und Endkunden.
+Bei den Informationen gemäß Z 10 bis 15 ist eine von der Regulierungsbehörde zur Verfügung gestellte Musterformulierung zu verwenden. Das Informationsblatt kann als Hyperlink auf der Rechnung zur Verfügung gestellt werden; auf die Möglichkeit, das Informationsblatt auf Verlangen der Endkundin oder des Endkunden kostenlos in Papierform erhalten zu können, ist hinzuweisen.
+(2) Endkundinnen und Endkunden, die Strom erzeugen und in das Netz einspeisen, sind vom Netzbetreiber nach Maßgabe des Abs. 1 die Informationen nach Abs. 1 Z 1 bis 9 sowie 13 bis 15 zur Verfügung zu stellen. Soweit die Rechnung für die Stromlieferung und Abnahme gemeinsam gelegt wird, können die Informationen gemäß Abs. 1 in einem Informationsblatt zusammengefasst werden, wobei auf allfällige Unterschiede zwischen Stromlieferung und Einspeisung explizit hinzuweisen ist.
+(3) Lieferanten haben Haushaltskundinnen und Haushaltskunden sowie Kleinunternehmen zumindest zu folgenden Themen Informationen einfach und unmittelbar zugänglich im Internet sowie im Rahmen eines einmal jährlich einer Rechnung beizulegenden Informationsblattes kostenlos zur Verfügung zu stellen:
+- 1. das Recht auf Ratenzahlung gemäß § 28,
+- 2. das Recht auf Nutzung eines Vorauszahlungszählers gemäß § 29,
+- 3. das Recht auf Grundversorgung gemäß § 30,
+- 4. der gestützte Preis für begünstigte Haushalte gemäß § 36,
+- 5. Kontaktdaten der Anlauf- und Beratungsstellen gemäß § 35,
+- 6. das Wahlrecht zwischen einer monatlichen Rechnung und einer Jahresrechnung gemäß § 43 Abs. 2,
+- 7. die Rechte gemäß § 45 Abs. 2,
+- 8. die Messdatenerhebung und die Verarbeitungszwecke gemäß den §§ 54 und 59,
+- 9. Ausweis des Lieferantenmix gemäß § 86;
+- 10. etwaige Ausführungen der Europäischen Kommission über die Rechte der Endkundinnen und Endkunden.
+Bei den Informationen gemäß Z 1 bis 9 ist eine von der Regulierungsbehörde zur Verfügung gestellte Musterformulierung zu verwenden. Das Informationsblatt kann als Hyperlink auf der Rechnung zur Verfügung gestellt werden; auf die Möglichkeit, das Informationsblatt auf Verlangen der Endkundin oder des Endkunden kostenlos in Papierform erhalten zu können, ist hinzuweisen.
+(4) Endkundinnen und Endkunden, die Strom erzeugen und in das Netz einspeisen, sind vom Lieferanten nach Maßgabe des Abs. 3 die Informationen gemäß Abs. 3 Z 7 und 9 sowie Informationen zu geltenden Einspeise-Angeboten zur Verfügung zu stellen.
+(5) An Endkundinnen und Endkunden gerichtetes Informations- und Werbematerial ist übersichtlich und verständlich zu gestalten und leicht auffindbar zu veröffentlichen. Soweit über das Systemnutzungsentgelt und den Strompreis gemeinsam informiert, diese gemeinsam beworben oder der Abschluss eines gemeinsamen Vertrages angeboten wird, sind die Komponenten des Systemnutzungsentgelts, die Zuschläge für Steuern und Abgaben sowie der Energiepreis getrennt auszuweisen.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40273962","since":"2025-12-24"} -->
