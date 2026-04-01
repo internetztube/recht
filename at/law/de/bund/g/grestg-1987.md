@@ -166,7 +166,7 @@ Der Bundesminister für Finanzen hat im Einvernehmen mit dem Bundeskanzler unter
 Weist ein Steuerschuldner nach, dass der gemeine Wert des Grundstückes im Zeitpunkt des Entstehens der Steuerschuld geringer ist als der nach der Verordnung ermittelte Grundstückswert, gilt der geringere gemeine Wert als Grundstückswert. Erfolgt dieser Nachweis durch Vorlage eines Schätzungsgutachtens, das von einem allgemein beeideten und gerichtlich zertifizierten Immobiliensachverständigen erstellt wurde, hat der von diesem festgestellte Wert die Vermutung der Richtigkeit für sich.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40273538","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
+<!-- {"label":"§ 7","id":"NOR40273540","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Tarif**
 § 7. (1) 1. a) Ein Erwerb gilt als
@@ -191,7 +191,7 @@ Folgende Erwerbsvorgänge eines Erwerbers innerhalb der letzten fünf Jahre sind
   - d) Die Steuer beträgt bei Erwerben, bei denen die Steuer gemäß § 4 Abs. 2 Z 1 und 2 vom Einheitswert zu berechnen ist, 2%.
 - 3. In allen übrigen Fällen beträgt die Steuer 3,5%.
 (2) Fällt bei unentgeltlichen oder teilentgeltlichen Erwerben durch eine privatrechtliche Stiftung oder durch eine damit vergleichbare Vermögensmasse eine Steuer gemäß Abs. 1 und keine Steuer gemäß § 1 Stiftungseingangssteuergesetz (StiftEG), BGBl. I Nr. 85/2008, in der jeweils geltenden Fassung, an, erhöht sich diese Steuer um 3,5% des Unterschiedsbetrages zwischen dem Grundstückswert und einer allfälligen Gegenleistung (Stiftungseingangssteueräquivalent).
-(3) Die Steuer ist über Antrag statt in einem Betrag in höchstens fünf Jahresbeträgen festzusetzen, soweit sie nach Abs. 1 Z 2 lit. a, lit. b erster Satz oder lit. c berechnet und der Erwerbsvorgang mit einer Abgabenerklärung (§ 10) angezeigt wird. Der einzelne Jahresbetrag ist in der Weise zu ermitteln, dass bei einer Verteilung auf zwei, drei, vier oder fünf Jahre der Gesamtbetrag um vier, sechs, acht oder zehn Prozent zu erhöhen und in zwei, drei, vier oder fünf gleiche Teile aufzuteilen ist. Der erste Teil wird mit Ablauf eines Monats nach Zustellung des Steuerbescheides fällig. Die Fälligkeit der Jahresbeträge für die auf die Zustellung des Steuerbescheides folgenden Kalenderjahre tritt jeweils am 31. März jedes folgenden Kalenderjahres ein.
+(Anm.: Abs. 3 aufgehoben durch Art. 5 Z 3, BGBl. I Nr. 97/2025)
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40162267","since":"2014-05-31","amended_by":"BGBl. I Nr. 36/2014"} -->

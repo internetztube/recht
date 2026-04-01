@@ -158,6 +158,8 @@ zu bestimmen. Der Großhändler hat diese Preise dem Bundesministerium für Fina
 (2) Die Meldungen nach Abs. 1 sind jeweils bis längstens zum Ende des darauffolgenden Kalendermonats zu erstatten. Abweichend davon ist die Meldung für Dezember bis zum nachfolgenden 10. Jänner zu erstatten.
 (3) Jeder Großhändler hat der Monopolverwaltung GmbH über die verkauften Tabakerzeugnisse eines Kalendermonats die wertmäßigen Monatsumsätze (Wert zu Kleinverkaufspreisen) und die mengenmäßigen Monatsabsätze in Stück und in Gramm, gegliedert nach Sorten, je belieferten Tabaktrafikanten bis zum 10. des darauffolgenden Monats zu melden und auf Anfrage alle Umsätze an Tabakerzeugnissen, die mit bestimmten Tabaktrafikanten innerhalb bestimmter Perioden getätigt worden sind.
 (4) Jeder Großhändler hat der Monopolverwaltung GmbH die Beträge der Nettohandelsspannen für Tabakerzeugnisse eines Kalenderjahres, gegliedert nach den belieferten Tabaktrafikanten, bis zum 10. Jänner des darauffolgenden Jahres zu melden und auf Anfrage die Beträge aller Nettohandelsspannen für Tabakerzeugnisse aus Umsätzen, die mit bestimmten Tabaktrafikanten innerhalb bestimmter Perioden getätigt worden sind.
+(5) Soweit zutreffend finden Abs. 1 bis 4 auch auf Umsätze von Großhändlern mit ELiquids Anwendung, mit der Maßgabe, dass auch die Lieferungen an Lizenznehmer zu melden sind und an die Stelle der Kleinverkaufspreise ihre Preisempfehlungen (§ 9 Abs. 3) an die Kleinhändler treten. Die Meldung von ELiquids hat in Millilitern zu erfolgen.
+(6) Soweit zutreffend finden Abs. 1 bis 4 auch auf Umsätze von Großhändlern mit Lizenznehmern und Inhabern einer Hanflizenz (§ 32) Anwendung.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40273428","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
@@ -530,6 +532,7 @@ Der Handel mit anderen Tabakerzeugnissen und ELiquids ist verboten. Der wissentl
 - 3. Feinschnitt 55%,
 - 4. Pfeifentabak 50%,
 - 4a. Tabak zum Erhitzen 30 %,
+- 4b. Nikotinbeutel 32%,
 - 5. andere Tabakerzeugnisse 37%
 des Nettopreises.
 (4) Die Handelsspanne für Inhaber von Tabakverkaufsstellen beträgt für
@@ -538,28 +541,34 @@ des Nettopreises.
 - 3. Feinschnitt 33%,
 - 4. Pfeifentabak 30%,
 - 4a. Tabak zum Erhitzen 16 %,
+- 4b. Nikotinbeutel 17%,
 - 5. andere Tabakerzeugnisse 22%
 des Nettopreises.
 (5) Die Handelsspanne bei Zigaretten darf nicht niedriger sein als 95% jener Spanne, die sich bei dem gewichteten Durchschnittspreis nach § 4 Abs. 4 des Tabaksteuergesetzes 2022 ergibt. Die Handelsspanne bei Feinschnitt darf nicht niedriger sein als 95% jener Spanne, die sich bei dem gewichteten Durchschnittspreis nach § 4 Abs. 5 des Tabaksteuergesetzes 2022 ergibt. Die Handelsspanne bei Tabak zum Erhitzen darf nicht niedriger sein als 95 % jener Spanne, die sich bei dem gewichteten Durchschnittspreis nach § 4 Abs. 6 des Tabaksteuergesetzes 2022 ergibt.
 (6) Folgt aus der erstmaligen Ermittlung oder einer Änderung des gewichteten Durchschnittspreises nach § 4 Abs. 7 des Tabaksteuergesetzes 2022 eine Änderung der Mindesthandelsspanne, so gilt die neue Mindesthandelsspanne jeweils ab dem 1. Februar des laufenden Kalenderjahres.
 (7) Abweichend von Abs. 5 darf
 - 1. für Zigaretten die Handelsspanne je Stück
-  - a) ab dem 1. April 2022 nicht niedriger sein als 0,0315 € für Inhaber von Tabakfachgeschäften und 0,0171 € für Inhaber von Tabakverkaufsstellen;
-  - b) ab dem 1. April 2023 nicht niedriger sein als 0,0328 € für Inhaber von Tabakfachgeschäften und 0,0178 € für Inhaber von Tabakverkaufsstellen;
+  - a) ab dem 1. April 2024 nicht niedriger sein als 0,0341 € für Inhaber von Tabakfachgeschäften und 0,0185 € für Inhaber von Tabakverkaufsstellen;
+  - b) ab dem 1. April 2025 nicht niedriger sein als 0,0355 € für Inhaber von Tabakfachgeschäften und 0,0192 € für Inhaber von Tabakverkaufsstellen;
   - c) ab dem 1. Februar 2026 nicht niedriger sein als 0,0369 € für Inhaber von Tabakfachgeschäften und 0,020 € für Inhaber von Tabakverkaufsstellen;
-  - d) ab dem 1. April 2025 nicht niedriger sein als 0,0355 € für Inhaber von Tabakfachgeschäften und 0,0192 € für Inhaber von Tabakverkaufsstellen;
-  - e) ab dem 1. April 2026 nicht niedriger sein als 0,0369 € für Inhaber von Tabakfachgeschäften und 0,020 € für Inhaber von Tabakverkaufsstellen;
+  - d) ab dem 1. Februar 2027 nicht niedriger sein als 0,0382 € für Inhaber von Tabakfachgeschäften und 0,0207 € für Inhaber von Tabakverkaufsstellen;
+  - e) ab dem 1. Februar 2028 nicht niedriger sein als 0,0395 € für Inhaber von Tabakfachgeschäften und 0,0214 € für Inhaber von Tabakverkaufsstellen;
 - 2. für Feinschnitt die Handelsspanne je Gramm
-  - a) ab dem 1. April 2022 nicht niedriger sein als 0,02316 € für Inhaber von Tabakfachgeschäften und 0,01391 € für Inhaber von Tabakverkaufsstellen;
-  - b) ab dem 1. April 2023 nicht niedriger sein als 0,02409 € für Inhaber von Tabakfachgeschäften und 0,01447 € für Inhaber von Tabakverkaufsstellen;
+  - a) ab dem 1. April 2024 nicht niedriger sein als 0,02505 € für Inhaber von Tabakfachgeschäften und 0,01505 € für Inhaber von Tabakverkaufsstellen;
+  - b) ab dem 1. April 2025 nicht niedriger sein als 0,02605 € für Inhaber von Tabakfachgeschäften und 0,01565 € für Inhaber von Tabakverkaufsstellen;
   - c) ab dem 1. Februar 2026 nicht niedriger sein als 0,02709 € für Inhaber von Tabakfachgeschäften und 0,01628 € für Inhaber von Tabakverkaufsstellen;
-  - d) ab dem 1. April 2025 nicht niedriger sein als 0,02605 € für Inhaber von Tabakfachgeschäften und 0,01565 € für Inhaber von Tabakverkaufsstellen;
-  - e) ab dem 1. April 2026 nicht niedriger sein als 0,02709 € für Inhaber von Tabakfachgeschäften und 0,01628 € für Inhaber von Tabakverkaufsstellen;
+  - d) ab dem 1. Februar 2027 nicht niedriger sein als 0,0282 € für Inhaber von Tabakfachgeschäften und 0,0169 € für Inhaber von Tabakverkaufsstellen;
+  - e) ab dem 1. Februar 2028 nicht niedriger sein als 0,0293 € für Inhaber von Tabakfachgeschäften und 0,0176 € für Inhaber von Tabakverkaufsstellen;
 - 3. für Tabak zum Erhitzen die Handelsspanne je Gramm
-  - a) ab dem 1. April 2023 nicht niedriger sein als 0,1550 € für Inhaber von Tabakfachgeschäften und 0,083 € für Inhaber von Tabakverkaufsstellen;
-  - b) ab dem 1. April 2024 nicht niedriger sein als 0,1612 € für Inhaber von Tabakfachgeschäften und 0,0863 € für Inhaber von Tabakverkaufsstellen;
+  - a) ab dem 1. April 2024 nicht niedriger sein als 0,1612 € für Inhaber von Tabakfachgeschäften und 0,0863 € für Inhaber von Tabakverkaufsstellen;
+  - b) ab dem 1. April 2025 nicht niedriger sein als 0,1676 € für Inhaber von Tabakfachgeschäften und 0,0898 € für Inhaber von Tabakverkaufsstellen;
   - c) ab dem 1. Februar 2026 nicht niedriger sein als 0,1743 € für Inhaber von Tabakfachgeschäften und 0,0934 € für Inhaber von Tabakverkaufsstellen;
-  - d) ab dem 1. April 2026 nicht niedriger sein als 0,1743 € für Inhaber von Tabakfachgeschäften und 0,0934 € für Inhaber von Tabakverkaufsstellen.
+  - d) ab dem 1. Februar 2027 nicht niedriger sein als 0,1807 € für Inhaber von Tabakfachgeschäften und 0,0968 € für Inhaber von Tabakverkaufsstellen;
+  - e) ab dem 1. Februar 2028 nicht niedriger sein als 0,1871 € für Inhaber von Tabakfachgeschäften und 0,1002 € für Inhaber von Tabakverkaufsstellen;
+- 4. für Nikotinbeutel die Handelsspanne je Gramm
+  - a) ab dem 1. April 2026 nicht niedriger sein als 0,0805 € für Inhaber von Tabakfachgeschäften und 0,0427 € für Inhaber von Tabakverkaufsstellen;
+  - b) ab dem 1. Februar 2027 nicht niedriger sein als 0,0835 € für Inhaber von Tabakfachgeschäften und 0,0442 € für Inhaber von Tabakverkaufsstellen;
+  - c) ab dem 1. Februar 2028 nicht niedriger sein als 0,0864 € für Inhaber von Tabakfachgeschäften und 0,0458 € für Inhaber von Tabakverkaufsstellen.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40273447","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
