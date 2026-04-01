@@ -13,10 +13,10 @@ language_status: "official"
 # Energie-Control-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40274256","since":"2025-12-24","amended_by":"BGBl. I Nr. 92/2025"} -->
+<!-- {"label":"§ 1","id":"NOR40276773","since":"2026-04-01","amended_by":"BGBl. I Nr. 13/2026"} -->
 
 **Kompetenzgrundlage und Vollziehung**
-§ 1. (Verfassungsbestimmung) Die Erlassung, Aufhebung sowie die Vollziehung von Vorschriften, wie sie in diesem Bundesgesetz enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich deren das B-VG etwas anderes bestimmt. Die in diesem Bundesgesetz geregelten Angelegenheiten können unmittelbar von den in diesen Vorschriften vorgesehenen Einrichtungen besorgt werden.
+§ 1. (Verfassungsbestimmung) Die Erlassung, Aufhebung sowie die Vollziehung von Vorschriften, wie sie in diesem Bundesgesetz enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich deren das BVG etwas anderes bestimmt. Die in diesem Bundesgesetz geregelten Angelegenheiten können unmittelbar von den in diesen Vorschriften vorgesehenen Einrichtungen besorgt werden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40274208","since":"2025-12-24","amended_by":"BGBl. I Nr. 91/2025"} -->
@@ -59,7 +59,7 @@ language_status: "official"
 - 9. Sicherstellung der Integrität und Transparenz des Energiegroßhandelsmarktes.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40274202","since":"2025-12-24","amended_by":"BGBl. I Nr. 91/2025"} -->
+<!-- {"label":"§ 5","id":"NOR40276774","since":"2026-04-01","amended_by":"BGBl. I Nr. 13/2026"} -->
 
 **Organe**
 § 5. (1) Organe der Regulierungsbehörde sind:
@@ -71,7 +71,7 @@ language_status: "official"
 (4) Die Aufgaben, die der Regulierungsbehörde durch
 - 1. das Ökostromgesetz 2012 (ÖSG 2012), BGBl. I Nr. 75/2011, mit Ausnahme des § 10,
 - 2. das EAG, mit Ausnahme des § 81 Abs. 1 und § 84,
-- 3. das Preistransparenzgesetz, BGBl. Nr. 761/1992,
+- 3. das Preistransparenzgesetz, BGBl. Nr. 761/1992, das Preisgesetz 1992, BGBl. Nr. 145/1992,
 - 4. das Bundes-Energieeffizienzgesetz (EEffG), BGBl. 1 Nr. 72/2014,
 - 5. das Energielenkungsgesetz 2012 (EnLG 2012), BGBl. I Nr. 41/2013, mit Ausnahme des § 15 Abs. 2 und § 27 Abs. 2,
 - 6. § 171 ElWG,
