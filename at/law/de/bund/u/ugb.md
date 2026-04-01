@@ -2355,7 +2355,7 @@ Die Bestimmungen dieses Titels gelten mit Ausnahme von § 270a und § 271a, von 
 § 276. Bei Meinungsverschiedenheiten zwischen dem Abschlußprüfer und der Gesellschaft über die Auslegung und Anwendung von gesetzlichen Vorschriften sowie von Bestimmungen des Gesellschaftsvertrags oder der Satzung über den Jahresabschluß, Lagebericht, Konzernabschluß oder Konzernlagebericht entscheidet auf Antrag des Abschlußprüfers oder der gesetzlichen Vertreter der Gesellschaft ausschließlich der für den Sitz des Unternehmens zuständige, zur Ausübung der Gerichtsbarkeit in Handelssachen berufene Gerichtshof erster Instanz im Verfahren außer Streitsachen.
 
 ## § 277
-<!-- {"label":"§ 277","id":"NOR40275580","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
+<!-- {"label":"§ 277","id":"NOR40275593","since":"2026-04-01","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **ZWEITER TITEL**
 **Offenlegung, Veröffentlichung und Vervielfältigung, Prüfung durch das Firmenbuchgericht**
@@ -2460,9 +2460,16 @@ Die Aufforderung ist zu begründen. Zur Abgabe einer Erklärung ist eine angemes
 (7) Die den gesetzlichen Vertretern in den § 277 Abs. 1 und 6 und § 280 Abs. 1 und 2 auferlegten Pflichten treffen auch die Gesellschaft. Kommt die Gesellschaft diesen Pflichten durch ihre Organe nicht nach, so ist gleichzeitig auch mit der Verhängung von Zwangsstrafen unter sinngemäßer Anwendung der Abs. 1 bis 6 auch gegen die Gesellschaft vorzugehen.
 
 ## § 284
-<!-- {"label":"§ 284","id":"NOR40167729","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
+<!-- {"label":"§ 284","id":"NOR40275585","since":"2026-04-01","amended_by":"BGBl. I Nr. 6/2026"} -->
 
-§ 284. Die gesetzlichen Vertreter der Gesellschaft und die Gesellschaft selbst sind, unbeschadet der allgemeinen unternehmensrechtlichen Vorschriften, zur Befolgung der §§ 222 Abs. 1, 244, 245, 247, 270, 272, 281 und 283, die Aufsichtsratsmitglieder zur Befolgung des § 270 und im Fall einer inländischen Zweigniederlassung einer ausländischen Kapitalgesellschaft die für diese im Inland vertretungsbefugten Personen zur Befolgung des § 280a vom Gericht durch Zwangsstrafen bis zu 3 600 Euro anzuhalten. § 24 Abs. 2 bis 5 FBG ist anzuwenden.
+**Zwangsstrafen wegen sonstiger Verstöße gegen Bestimmungen über die Unternehmensberichterstattung**
+§ 284. (1) Das Gericht hat folgende Personen zur Befolgung nachstehender Bestimmungen durch Zwangsstrafen bis zu 7 000 Euro, bei einer kleinen Kapitalgesellschaft bis zu 3 600 Euro anzuhalten:
+- 1. die gesetzlichen Vertreter der Gesellschaft und die Gesellschaft selbst zur Befolgung des § 222 Abs. 1, des § 243b, des § 244 Abs. 1 bis 3, des § 247 Abs. 3, des § 249 Abs. 3, des § 265 Abs. 2, des § 267a, des § 270 Abs. 1 sechster Satz in Verbindung mit dem siebenten Satz und Abs. 4 dritter Satz, des § 272 Abs. 1 bis 3, des § 277 Abs. 4, des § 280 Abs. 3 und des § 281 Abs. 1 bis 3;
+- 2. die Aufsichtsratsmitglieder zur Befolgung des § 270 Abs. 1 zweiter und sechster Satz;
+- 3. im Fall einer inländischen Zweigniederlassung einer ausländischen Kapitalgesellschaft die für diese im Inland vertretungsbefugten Personen zur Befolgung des § 280a.
+(2) § 24 Abs. 2 bis 5 FBG ist mit der Maßgabe anzuwenden, dass sich der Strafrahmen nach Abs. 1 richtet, und im Fall des § 24 Abs. 5 FBG bei einer mittelgroßen (§ 221 Abs. 2) Kapitalgesellschaft bis 20 000 Euro und bei einer großen (§ 221 Abs. 3) Kapitalgesellschaft bis 50 000 Euro reicht.
+(3) Die Strafbarkeit verjährt fünf Jahre nach dem Zeitpunkt, zu dem gegenüber dem Gericht die Einreichung nach dem Gesetz spätestens hätte vorgenommen oder eine Erklärung hätte abgegeben werden müssen. Die Verjährung wird durch die Einleitung eines Strafverfahrens gegen den mutmaßlichen Verletzer unterbrochen; die Unterbrechungswirkung erstreckt sich auch auf die Gesellschaft. Mit jeder Unterbrechung beginnt die Frist neu zu laufen; sie endet jedoch jedenfalls zehn Jahre nach Beendigung der Rechtsverletzung. Die Dauer des Gerichtsverfahrens wird in die Frist nicht eingerechnet.
+(4) Den bestraften Personen sind auch allenfalls angefallene Verfahrenskosten, die vorläufig aus Amtsgeldern getragen wurden, zur Zahlung aufzutragen. Gesellschaften mit Sitz im Inland haften für die über ihre Vertreter nach Abs. 1 verhängten Geldstrafen und allfällige Verfahrenskosten zur ungeteilten Hand.
 
 ## § 285
 <!-- {"label":"§ 285","id":"NOR40167730","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
