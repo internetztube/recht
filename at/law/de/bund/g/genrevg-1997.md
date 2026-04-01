@@ -111,11 +111,12 @@ language_status: "official"
 § 11. Bei Meinungsverschiedenheiten zwischen dem Revisor oder dem Revisionsverband und der Genossenschaft oder einem Unternehmen im Sinn des § 1 Abs. 2 über die Auslegung und Anwendung von gesetzlichen Vorschriften sowie von Bestimmungen des Verbandsstatuts oder des Genossenschaftsvertrags über die Revision entscheidet auf Antrag des Revisors, des Revisionsverbands, der gesetzlichen Vertreter der Genossenschaft oder der gesetzlichen Vertreter des Unternehmens im Sinn des § 1 Abs. 2 das Gericht.
 
 ## Art. 1 § 12
-<!-- {"label":"Art. 1 § 12","id":"NOR40014543","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2000"} -->
+<!-- {"label":"Art. 1 § 12","id":"NOR40275614","since":"2026-04-01","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Zwangsstrafen**
-§ 12. (1) Die Vorstandsmitglieder, die Aufsichtsratsmitglieder oder die Abwickler sind zur Befolgung der §§ 4 und 6 vom Gericht durch Zwangsstrafen bis zu 3 500 Euro anzuhalten.
-(2) Kommen die Vorstandsmitglieder, die Aufsichtsratsmitglieder oder die Abwickler ihrer im Abs. 1 erwähnten Pflicht nicht innerhalb von zwei Monaten nach Rechtskraft des Beschlusses über die Verhängung der Zwangsstrafe nach, so ist eine weitere Zwangsstrafe bis zu 3 500 Euro zu verhängen. Eine wiederholte Verhängung von Zwangsstrafen ist zulässig.
+§ 12. (1) Die Vorstandsmitglieder, die Aufsichtsratsmitglieder oder die Abwickler sind zur Befolgung der §§ 4 und 6 vom Gericht durch Zwangsstrafen anzuhalten.
+(2) Kommen die Vorstandsmitglieder, die Aufsichtsratsmitglieder oder die Abwickler ihrer im Abs. 1 erwähnten Pflicht nicht innerhalb von zwei Monaten nach Rechtskraft des Beschlusses über die Verhängung der Zwangsstrafe nach, so ist eine weitere Zwangsstrafe zu verhängen. Eine wiederholte Verhängung von Zwangsstrafen ist zulässig.
+(3) Für den Strafrahmen gilt § 24 des Firmenbuchgesetzes – FBG, BGBl. Nr. 10/1991, nach Maßgabe des § 284 Abs. 2 UGB.
 
 ## Art. 1 § 13
 <!-- {"label":"Art. 1 § 13","id":"NOR40227799","since":"2021-01-01","amended_by":"BGBl. I Nr. 26/2021"} -->
