@@ -13,33 +13,38 @@ language_status: "official"
 # Tabakmonopolgesetz 1996
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40254517","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 1","id":"NOR40273419","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **1. Allgemeines**
 **Gegenstände des Tabakmonopols**
 § 1. (1) Tabakerzeugnisse im Sinne des Abs. 2 sind im Monopolgebiet nach den Bestimmungen dieses Bundesgesetzes dem Bund als Monopolgegenstände vorbehalten.
 (2) Tabakerzeugnisse im Sinne dieses Bundesgesetzes sind:
-- 1. Tabakwaren im Sinne des § 2 des Tabaksteuergesetzes 2022, BGBl. Nr. 704/1994;
+- 1. Tabakwaren und Nikotinbeutel im Sinne des § 2 Abs. 1 und Abs. 2 Z 2 des Tabaksteuergesetzes 2022, BGBl. Nr. 704/1994 (TabStG 2022), einschließlich von als Tabakwaren geltenden Erzeugnissen (§ 3 Abs. 5, 6, 8 und 11 TabStG 2022);
 - 2. Schnupftabake, auch wenn sie nur zum Teil aus Tabak bestehen.
-(Anm.: Abs. 2a bis 2c aufgehoben durch VfGH, BGBl. I Nr. 111/2015,
-Abs. 3 und 4 aufgehoben durch BGBl. I Nr. 110/2023)
+(Anm.: Abs. 2a bis 2c aufgehoben durch VfGH, BGBl. I Nr. 111/2015)
+(3) Diesem Bundesgesetz unterliegen weiters Liquids für elektronische Zigaretten (ELiquids) im Sinne des § 2 Abs. 2 Z 1 TabStG 2022.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 110/2023)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40254548","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 2","id":"NOR40273420","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes ist oder sind
 - 1. Monopolgebiet: das Bundesgebiet, ausgenommen das Gebiet der Ortsgemeinden Jungholz (Tirol) und Mittelberg (Vorarlberg);
-- 2. Großhandel: der gewerbliche Vertrieb von Tabakerzeugnissen im Monopolgebiet, der nicht auf Grund eines Konzessionsvertrages (§ 28) betrieben wird oder nicht gemäß § 5 Abs. 5 oder § 40 Abs. 1 erlaubt ist;
+- 2. Großhandel: der gewerbliche Vertrieb von Tabakerzeugnissen und ELiquids im Monopolgebiet, der nicht auf Grund eines Konzessionsvertrages (§ 28) oder eines Lizenzvertrages (§ 30) betrieben wird oder nicht gemäß § 5 Abs. 5 oder § 40 Abs. 1 erlaubt ist;
 - 3. Großhändler: derjenige, dem die Bewilligung zum Großhandel (§ 6) erteilt wurde;
-- 4. Kleinhandel: die entgeltliche Abgabe von Tabakerzeugnissen an Verbraucher im Monopolgebiet, die auf Grund eines Konzessionsvertrages erfolgt;
-- 5. Tabaktrafiken: Geschäfte, in denen der Kleinhandel mit Tabakerzeugnissen betrieben wird, mit Ausnahme der in § 40 Abs. 1 genannten Fälle;
+- 4. Kleinhandel:
+  - a) die entgeltliche Abgabe von Tabakerzeugnissen und ELiquids an Verbraucher im Monopolgebiet, die auf Grund eines Konzessionsvertrages erfolgt;
+  - b) die entgeltliche Abgabe von ELiquids an Verbraucher im Monopolgebiet, die auf Grund eines Lizenzvertrages erfolgt;
+- 5. Tabaktrafiken: Geschäfte, in denen der Kleinhandel mit Tabakerzeugnissen und ELiquids gemäß Z 4 lit. a betrieben wird, mit Ausnahme der in § 40 Abs. 1 genannten Fälle;
 - 6. Tabaktrafikanten: die Inhaber von Tabaktrafiken;
 - 7. Menschen mit Behinderungen: begünstigte Behinderte im Sinne des § 2 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970; diesen gleichgestellt sind
   - a) Inhaber einer Amtsbescheinigung oder eines Opferausweises nach § 4 des Opferfürsorgegesetzes, BGBl. Nr. 183/1947;
   - b) Empfänger einer Beschädigtenrente nach dem Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152, oder einer Versehrtenrente nach dem Heeresentschädigungsgesetz (HEG), BGBl. I Nr. 162/2015, wenn ihre Erwerbsfähigkeit um mindestens 50 vH gemindert ist;
   - c) Empfänger einer Witwen- oder Witwerrente nach dem Opferfürsorgegesetz, dem Kriegsopferversorgungsgesetz 1957 oder dem Heeresentschädigungsgesetz;
-- 8. Gesetzliches Pensionsalter: jenes Alter, ab dem bei Erfüllen der allgemeinen Voraussetzungen Anspruch auf eine Alterspension (§ 253 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, in Verbindung mit dem Bundesverfassungsgesetz über unterschiedliche Altersgrenzen von männlichen und weiblichen Sozialversicherten, BGBl. Nr. 832/1992) besteht.
+- 8. Gesetzliches Pensionsalter: jenes Alter, ab dem bei Erfüllen der allgemeinen Voraussetzungen Anspruch auf eine Alterspension (§ 253 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, in Verbindung mit dem Bundesverfassungsgesetz über unterschiedliche Altersgrenzen von männlichen und weiblichen Sozialversicherten, BGBl. Nr. 832/1992) besteht;
+- 9. ELiquid-Lizenz: die Lizenz zum Kleinhandel mit ELiquids (§ 30);
+- 10. Lizenznehmer: der Inhaber einer ELiquid-Lizenz.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40034629","since":"2002-08-14","amended_by":"BGBl. I Nr. 132/2002"} -->
@@ -54,33 +59,33 @@ Abs. 3 und 4 aufgehoben durch BGBl. I Nr. 110/2023)
 § 4. Soweit Abgabenbehörden des Bundes aufgrund dieses Bundesgesetzes behördliche Aufgaben zu besorgen haben, findet die Bundesabgabenordnung, BGBl. Nr. 194/1961, Anwendung.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40254518","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 5","id":"NOR40273421","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
-**Handel mit Tabakerzeugnissen**
-§ 5. (1) Der Handel mit Tabakerzeugnissen ist verboten, soweit er nicht auf Grund einer Konzession als Tabaktrafikant (§ 24) oder einer Bewilligung als Großhändler (§ 6) betrieben wird oder nicht gemäß Abs. 5 oder § 40 Abs. 1 erlaubt ist.
-(2) Handel im Sinne des Abs. 1 ist das gewerbsmäßige Inverkehrbringen von Tabakerzeugnissen im Monopolgebiet.
-(3) Der Großhandel mit Tabakerzeugnissen ist den nach § 6 berechtigten Personen oder Personenvereinigungen vorbehalten.
-(4) Der Kleinhandel mit Tabakerzeugnissen ist, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, den Tabaktrafikanten vorbehalten.
-(5) Kann die Abgabe von Tabakerzeugnissen unter Freilassung von der Tabaksteuer erfolgen, dürfen solche Tabakerzeugnisse im Rahmen der diplomatischen und berufskonsularischen Beziehungen und zur Durchführung zwischenstaatlicher Verträge sowie auf Flughäfen, in Flugzeugen und auf Donauschiffen an Reisende und als Bordvorrat abgegeben werden.
-(Anm.: Abs. 6 aufgehoben durch VfGH, BGBl. I Nr. 111/2015)
+**Handel mit Tabakerzeugnissen und E-Liquids**
+§ 5. (1) Der Handel mit Tabakerzeugnissen und ELiquids ist verboten, soweit er nicht auf Grund einer Konzession als Tabaktrafikant (§ 24), einer ELiquid-Lizenz oder einer Bewilligung als Großhändler (§ 6) betrieben wird oder nicht gemäß Abs. 5 oder § 40 Abs. 1 erlaubt ist.
+(2) Handel im Sinne des Abs. 1 ist das gewerbsmäßige Inverkehrbringen von Tabakerzeugnissen und ELiquids im Monopolgebiet.
+(3) Der Großhandel mit Tabakerzeugnissen und ELiquids ist den nach § 6 berechtigten Personen oder Personenvereinigungen vorbehalten.
+(4) Der Kleinhandel mit Tabakerzeugnissen und ELiquids ist, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, den Tabaktrafikanten und Lizenznehmern vorbehalten.
+(5) Kann die Abgabe von Tabakerzeugnissen und ELiquids unter Freilassung von der Tabaksteuer erfolgen, dürfen solche Tabakerzeugnisse im Rahmen der diplomatischen und berufskonsularischen Beziehungen und zur Durchführung zwischenstaatlicher Verträge sowie auf Flughäfen, in Flugzeugen und auf Donauschiffen an Reisende und als Bordvorrat abgegeben werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40254519","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 6","id":"NOR40273422","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
-**2. Großhandel mit Tabakerzeugnissen**
+**2. Großhandel mit Tabakerzeugnissen und ELiquids**
 **Bewilligung zum Großhandel**
-§ 6. (1) Die Bewilligung zum Großhandel mit Tabakerzeugnissen ist nur Personen oder Personenvereinigungen zu erteilen, die
+§ 6. (1) Die Bewilligung zum Großhandel mit Tabakerzeugnissen und ELiquids ist nur Personen oder Personenvereinigungen zu erteilen, die
 - 1. ihren Sitz oder Hauptwohnsitz in einem EWR-Vertragsstaat haben,
-- 2. gemäß § 13 Abs. 2 oder § 19 des Tabaksteuergesetzes 2022 berechtigt sind, Tabakerzeugnisse unter Steueraussetzung zu lagern oder zu beziehen, es sei denn, es werden ausschließlich Schnupftabake gehandelt,
+- 2. gemäß § 13 Abs. 2 oder § 19 des Tabaksteuergesetzes 2022 berechtigt sind, Tabakerzeugnisse unter Steueraussetzung zu lagern oder zu beziehen, es sei denn, es werden ausschließlich Schnupftabake, Nikotinbeutel oder ELiquids gehandelt,
 - 3. eine Gewerbeberechtigung zur Ausübung des Handelsgewerbes gemäß § 5 der Gewerbeordnung 1994, besitzen,
 - 4. nicht Tabaktrafikanten sind und weder rechtlich noch faktisch kontrollierend an einem Unternehmen beteiligt sind, das eine Tabaktrafik führt,
 (Anm.: Z 5 aufgehoben durch BGBl. I Nr. 186/1998)
 - 6. Geschäfts- und Lieferbedingungen gemäß § 10 Abs. 1 und 2 festgelegt haben.
 (2) Die im Abs. 1 Z 1 und 4 angeführten Voraussetzungen müssen auch auf die zur Geschäftsführung befugten Personen zutreffen.
 (3) Werden ausschließlich Schnupftabake gehandelt, darf die Bewilligung zum Großhandel außerdem nur erteilt werden, wenn der Bewerber ordnungsgemäß kaufmännische Bücher führt, rechtzeitig Jahresabschlüsse aufstellt und gegen seine steuerliche Zuverlässigkeit keine Bedenken bestehen.
+(4) Werden ausschließlich Nikotinbeutel oder E-Liquids gehandelt, darf die Bewilligung zum Großhandel nur erteilt werden, wenn der Bewerber die Voraussetzungen gemäß Abs. 3 und gemäß § 31a Abs. 5 TabStG 2022 erfüllt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40166810","since":"2015-04-01","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"§ 7","id":"NOR40273423","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Erteilung und Erlöschen der Bewilligung zum Großhandel**
 § 7. (1) Die Erteilung der Bewilligung zum Großhandel mit Tabakerzeugnissen obliegt dem Bundesminister für Finanzen. Er kann notwendige Ermittlungen auch durch die ihm unterstellten Behörden vornehmen lassen.
@@ -95,9 +100,11 @@ Abs. 3 und 4 aufgehoben durch BGBl. I Nr. 110/2023)
 - 2. wenn nachträglich Tatsachen hervorkommen, bei deren Kenntnis vor der Erteilung der Bewilligung der Antrag abzuweisen gewesen wäre;
 - 3. wenn der Großhändler gegen Bestimmungen des Abs. 3 oder der §§ 8 bis 10 verstößt oder Verpflichtungen, die sich aus der Bewilligung ergeben, nicht einhält und der Verstoß geeignet ist, massive Wettbewerbsverzerrungen oder eine wesentliche Beeinträchtigung von Monopolinteressen zu bewirken.
 (6) Das Bundesministerium für Finanzen hat dem Bundesgremium der Tabaktrafikanten und der Monopolverwaltung GmbH über jede erteilte Bewilligung, ausgenommen jene, die nicht zur Belieferung von Tabaktrafikanten mit Tabakerzeugnissen berechtigen, Name und die für Zustellungen maßgebliche Geschäftsanschrift des Bewilligungsinhabers sowie jede diesbezügliche Änderung und das Erlöschen der Bewilligung bekanntzugeben.
+(7) Die Abs. 1 bis 6 sind auch in Fällen anwendbar, in denen eine Bewilligung zum Großhandel mit Tabakerzeugnissen und E-Liquids erteilt wird.
+(8) Soll die Bewilligung zum Großhandel auf Nikotinbeutel oder ELiquids oder Nikotinbeutel und ELiquids beschränkt sein, ist diese vom Zollamt Österreich zu erteilen und der Bundesminister für Finanzen über die Erteilung zu informieren. Abs. 2 bis 6 gelten sinngemäß.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40166811","since":"2015-04-01","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"§ 8","id":"NOR40273424","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Pflichten des Großhändlers**
 § 8. (1) Der Großhändler hat Tabakerzeugnisse, die er im Monopolgebiet an Tabaktrafikanten abgeben will, nach Maßgabe der vorhandenen Bestände auf Bestellung allen Tabaktrafikanten zu den gleichen Bedingungen zu liefern. Für alle Bestellungen in üblichen Gebindegrößen besteht eine Lieferverpflichtung. Die Lieferungen haben spätestens innerhalb von zwei Wochen ab Bestellungseingang zu erfolgen.
@@ -114,16 +121,22 @@ Abs. 3 und 4 aufgehoben durch BGBl. I Nr. 110/2023)
 - 5. Art, Menge und Lieferpreis der gelieferten Tabakerzeugnisse; die Umsatzsteuer ist gesondert auszuweisen.
 Der Empfänger hat den Beleg zu seinen Aufzeichnungen zu nehmen. Der Großhändler hat eine Durchschrift (Abschrift) zu seinen Aufzeichnungen zu nehmen. Auf die Durchschriften oder Abschriften ist § 132 Abs. 2 der Bundesabgabenordnung, BGBl. Nr. 194/1961, anwendbar.
 (8) Der Kaufpreis ist spätestens anlässlich der nächstfolgenden Lieferung (Zustellung) zu entrichten, jedoch nicht später als zehn Tage nach der Lieferung (Zustellung).
+(9) Abs. 2, 4, 7 und 8 finden auch auf Lieferungen von ELiquids durch Großhändler (einschließlich Großhändler gemäß § 7 Abs. 8) an Tabaktrafikanten und Lizenznehmer Anwendung.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40211328","since":"2019-04-01","amended_by":"BGBl. I Nr. 5/2019"} -->
+<!-- {"label":"§ 9","id":"NOR40273425","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Kleinverkaufspreise**
-§ 9. (1) Die Preise, zu denen Tabakerzeugnisse von Tabaktrafikanten im Monopolgebiet verkauft werden dürfen, sind vom Großhändler, der diese Tabakerzeugnisse im Monopolgebiet in den Verkehr bringen will, zu bestimmen. Die Preise sind als Einzelhandelspreise in Euro für Zigarren und Zigarillos je Stück mit höchstens zwei Nachkommastellen und für Rauchtabak und Tabak zum Erhitzen je Packung, wie sie üblicherweise an Verbraucher abgegeben wird, mit höchstens zwei Nachkommastellen zu bestimmen. Der Großhändler hat diese Preise dem Bundesministerium für Finanzen schriftlich bekanntzugeben. Sie sind von der Monopolverwaltung GmbH auf eigene Kosten im Amtsblatt zur Wiener Zeitung zu dem vom Großhändler mitgeteilten Termin zu veröffentlichen. Das Datum, ab welchem ein neuer Kleinverkaufspreis gelten soll, muss mindestens fünf Werktage nach der Veröffentlichung des Kleinverkaufspreises liegen. Vor Veröffentlichung des jeweiligen Preises ist ein Verkauf von Tabakerzeugnissen durch Großhändler an Tabaktrafikanten verboten.
+§ 9. (1) Die Preise, zu denen Tabakerzeugnisse von Tabaktrafikanten im Monopolgebiet verkauft werden dürfen, sind vom Großhändler, der diese Tabakerzeugnisse im Monopolgebiet in den Verkehr bringen will, zu bestimmen. Die Preise sind als Einzelhandelspreise in Euro
+  - 1. für Zigarren und Zigarillos je Stück mit höchstens zwei Nachkommastellen
+  - 2. für Rauchtabak und Tabak zum Erhitzen je Packung, wie sie üblicherweise an Verbraucher abgegeben wird, mit höchstens zwei Nachkommastellen
+  - 3. für Nikotinbeutel je Packung, wie sie üblicherweise an Verbraucher abgegeben wird, mit höchstens zwei Nachkommastellen
+zu bestimmen. Der Großhändler hat diese Preise dem Bundesministerium für Finanzen schriftlich bekanntzugeben. Sie sind von der Monopolverwaltung GmbH auf eigene Kosten auf der elektronischen Verlautbarungs- und Informationsplattform des Bundes (EVI) gemäß Bundesgesetz über die Wiener Zeitung GmbH und Einrichtung einer elektronischen Verlautbarungs- und Informationsplattform des Bundes – WZEVI-Gesetz, BGBl. I Nr. 46/2023, zu dem vom Großhändler mitgeteilten Termin zu veröffentlichen. Das Datum, ab welchem ein neuer Kleinverkaufspreis gelten soll, muss mindestens fünf Werktage nach der Veröffentlichung des Kleinverkaufspreises liegen. Vor Veröffentlichung des jeweiligen Preises ist ein Verkauf von Tabakerzeugnissen durch Großhändler an Tabaktrafikanten verboten.
 (2) Bei Preisänderungen gilt Abs. 1 sinngemäß. Ein Verkauf von Tabakerzeugnissen durch den Tabaktrafikanten zu den neuen Preisen ist vor dem veröffentlichten Termin, ab welchem der neue Preis jeweils gelten soll, verboten.
+(3) Großhändler haben für die Preise, zu denen ELiquids von Tabaktrafikanten und Lizenznehmern im Monopolgebiet verkauft werden sollen, Preisempfehlungen abzugeben.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40254520","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 10","id":"NOR40273426","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Geschäfts- und Lieferbedingungen**
 § 10. (1) Jeder Großhändler hat verbindlich allgemeine Geschäfts- und Lieferbedingungen festzulegen, die die Geschäftsbeziehungen zu den Tabaktrafikanten regeln. Diese Bestimmungen müssen insbesondere vorsehen
@@ -135,9 +148,10 @@ Der Empfänger hat den Beleg zu seinen Aufzeichnungen zu nehmen. Der Großhändl
 - 6. die Kosten der Zustellung, sofern solche nach § 8 Abs. 4 in Rechnung gestellt werden dürfen.
 (2) Die festgelegten Geschäfts- und Lieferbedingungen dürfen keine Regelung enthalten, die zu den Bestimmungen dieses Bundesgesetzes im Widerspruch steht. Der Rückkauf gelieferter Tabakerzeugnisse (Abs. 1 Z 5) hat zu dem zum Zeitpunkt der Lieferung geltenden Lieferpreis zu erfolgen. Der Großhändler ist im Falle einer Geschäftsauflösung zur Rücknahme von Tabakerzeugnissen verpflichtet, sofern die kleinste Verkaufseinheit der Tabakerzeugnisse verkehrsfähig ist.
 (3) Die festgelegten Geschäfts- und Lieferbedingungen sowie jede Änderung sind unverzüglich dem Bundesministerium für Finanzen, der Monopolverwaltung GmbH und dem Bundesgremium der Tabaktrafikanten vorzulegen. Sofern das Bundesministerium für Finanzen nach allfälliger Einbindung des Bundesgremiums der Tabaktrafikanten binnen vierzehn Tagen gegenüber dem Großhändler keinen Einspruch erhebt, erlangen die Änderungen ihre Gültigkeit.
+(4) Abs. 1 bis 3 finden auch auf Großhändler gemäß § 7 Abs. 8 Anwendung. Soweit Großhändler neben Tabaktrafikanten auch Lizenznehmer beliefern, sind in den Geschäfts- und Lieferbedingungen auch die Geschäftsbeziehungen mit Lizenznehmern zu regeln.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40273436","since":"2026-01-05","amended_by":"BGBl. I Nr. 97/2025"} -->
+<!-- {"label":"§ 11","id":"NOR40273427","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Meldepflichten**
 § 11. (1) Jeder Großhändler hat dem Bundesministerium für Finanzen die monatlichen Umsätze an Tabakerzeugnissen mit Tabaktrafikanten (Menge und Wert zu Kleinverkaufspreisen), gegliedert nach Gattungen, bei Zigaretten auch nach Preisklassen in Stück, bei Feinschnitttabaken und Tabak zum Erhitzen auch nach Preisklassen in Gramm Tabak, und nach der Art der belieferten Tabaktrafiken zu melden.
@@ -146,10 +160,10 @@ Der Empfänger hat den Beleg zu seinen Aufzeichnungen zu nehmen. Der Großhändl
 (4) Jeder Großhändler hat der Monopolverwaltung GmbH die Beträge der Nettohandelsspannen für Tabakerzeugnisse eines Kalenderjahres, gegliedert nach den belieferten Tabaktrafikanten, bis zum 10. Jänner des darauffolgenden Jahres zu melden und auf Anfrage die Beträge aller Nettohandelsspannen für Tabakerzeugnisse aus Umsätzen, die mit bestimmten Tabaktrafikanten innerhalb bestimmter Perioden getätigt worden sind.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12054693","since":"1996-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40273428","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
-**Exekutive Verwertung von Tabakerzeugnissen**
-§ 12. Tabakerzeugnisse, die im Zuge eines Exekutionsverfahrens verwertet werden sollen, dürfen nur durch freihändigen Verkauf an einen Großhändler verwertet werden. Dies gilt auch für verfallene oder an den Bund preisgegebene Tabakerzeugnisse.
+**Exekutive Verwertung von Tabakerzeugnissen und ELiquids**
+§ 12. Tabakerzeugnisse und E-Liquids, die im Zuge eines Exekutionsverfahrens verwertet werden sollen, dürfen nur durch freihändigen Verkauf an einen Großhändler verwertet werden. Dies gilt auch für verfallene oder an den Bund preisgegebene Tabakerzeugnisse und ELiquids.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12054694","since":"1996-01-01"} -->
@@ -160,69 +174,71 @@ Der Empfänger hat den Beleg zu seinen Aufzeichnungen zu nehmen. Der Großhändl
 (2) Die Gesellschaft führt die Firma „Monopolverwaltungsgesellschaft mit beschränkter Haftung“ (im folgenden Monopolverwaltung GmbH). Ihre Anteile sind zu 100% dem Bund vorbehalten. Die Verwaltung der Anteilsrechte für den Bund obliegt dem Bundesminister für Finanzen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40254521","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 14","id":"NOR40273429","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Aufgaben, Ziele und Befugnisse der Monopolverwaltung GmbH**
-§ 14. (1) Zu der Monopolverwaltung, die von der Monopolverwaltung GmbH zu besorgen ist, gehören die Angelegenheiten des Kleinhandels mit Tabakerzeugnissen unter Verfolgung von gesundheits-, sozial, struktur- und fiskalpolitischen Zielen. Dazu zählen insbesondere die Festlegung der Anzahl von Konzessionen als Tabaktrafikant, die zur Nahversorgung mit Tabakerzeugnissen erforderlich ist, die Vergabe dieser Konzessionen nach den Bestimmungen des Bundesvergabegesetzes Konzessionen 2018 – BVergGKonz 2018, BGBl. I Nr. 65/2018, unter Beachtung dieses Bundesgesetzes und die damit in Zusammenhang stehenden Angelegenheiten, wobei bei der Ausgestaltung und Vergabe solcher Konzessionen der Förderung von Menschen mit Behinderungen besondere Berücksichtigung zu geben ist. Die Monopolverwaltung GmbH hat insbesondere Interessenten für Tabaktrafiken über Möglichkeiten zur Erlangung einer Konzession zu informieren und Tabaktrafikanten durch Information, Beratung und Kontrolle während der Vertragslaufzeit zu begleiten.
-(2) Die Monopolverwaltung GmbH hat auf die Einhaltung der für den Kleinhandel geltenden Rechtsvorschriften und Konzessionsverträge zu achten und durch unterstützende Tätigkeiten zur Gewährleistung eines den gesetzlichen Vorschriften entsprechenden Handelsverkehrs mit Tabakerzeugnissen beizutragen. Die Gesellschaft ist Ausgabestelle nach Art. 3 der Durchführungsverordnung (EU) 2018/574 über technische Standards für die Errichtung und den Betrieb eines Rückverfolgbarkeitssystems für Tabakerzeugnisse, ABl. Nr. L 96 vom 16.04.2018 S. 7, zuletzt geändert durch ABl. Nr. L 252 vom 08.10.2018 S. 47. Sie hat alle organisatorischen Vorkehrungen zu treffen, um diese Aufgaben erfüllen zu können.
+§ 14. (1) Zu der Monopolverwaltung, die von der Monopolverwaltung GmbH zu besorgen ist, gehören die Angelegenheiten des Kleinhandels mit Tabakerzeugnissen und ELiquids unter Verfolgung von gesundheits-, sozial, struktur- und fiskalpolitischen Zielen. Dazu zählen insbesondere die Festlegung der Anzahl von Konzessionen als Tabaktrafikant, die zur Erreichung dieser Ziele erforderlich ist, die Vergabe dieser Konzessionen nach den Bestimmungen des Bundesvergabegesetzes Konzessionen 2018 – BVergGKonz 2018, BGBl. I Nr. 65/2018, unter Beachtung dieses Bundesgesetzes und die damit in Zusammenhang stehenden Angelegenheiten, wobei bei der Ausgestaltung und Vergabe solcher Konzessionen der Förderung von Menschen mit Behinderungen besondere Berücksichtigung zu geben ist. Konzessionen für Tabakverkaufsstellen (§ 23 Abs. 4) dürfen nur dann vergeben werden, wenn ein Tabakfachgeschäft (§ 23 Abs. 2) im betreffenden Einzugsgebiet wirtschaftlich nicht lebensfähig wäre. Die Monopolverwaltung GmbH hat insbesondere Interessenten für Tabaktrafiken über Möglichkeiten zur Erlangung einer Konzession zu informieren und Tabaktrafikanten durch Information, Beratung und Kontrolle während der Vertragslaufzeit zu begleiten. Die Monopolverwaltung GmbH hat weiters unter Berücksichtigung der im ersten Satz genannten Ziele ELiquid-Lizenzen auszustellen. Sie hat laufend die Markt- und Konsumentwicklungen zu analysieren, insbesondere auch für Zwecke von Bedarfsprüfungen (§§ 25 und 30 Abs. 3 Z 1).
+(2) Die Monopolverwaltung GmbH hat auf die Einhaltung der für den Kleinhandel geltenden Rechtsvorschriften, Konzessionsverträge und Lizenzverträge zu achten und durch unterstützende Tätigkeiten zur Gewährleistung eines den gesetzlichen Vorschriften entsprechenden Handelsverkehrs mit Tabakerzeugnissen und ELiquids beizutragen. Die Gesellschaft ist Ausgabestelle nach Art. 3 der Durchführungsverordnung (EU) 2018/574 über technische Standards für die Errichtung und den Betrieb eines Rückverfolgbarkeitssystems für Tabakerzeugnisse, ABl. Nr. L 96 vom 16.04.2018 S. 7, zuletzt geändert durch Durchführungsverordnung (EU) 2023/448 vom 1. März 2023, ABl. Nr. L 65 vom 2.3.2023, S. 28. Sie hat alle organisatorischen Vorkehrungen zu treffen, um diese Aufgaben erfüllen zu können.
 (3) Die Gesellschaft hat in der erforderlichen Anzahl Außenstellen einzurichten.
 (4) Die Gesellschaft hat ihre Geschäfte nach den Grundsätzen der Wirtschaftlichkeit, Sparsamkeit und Zweckmäßigkeit zu führen.
-(5) Die Gesellschaft darf weder rechtlich noch faktisch kontrollierend an einem Unternehmen beteiligt sein, das Tabakerzeugnisse herstellt oder mit Tabakerzeugnissen handelt.
+(5) Die Gesellschaft darf weder rechtlich noch faktisch kontrollierend an einem Unternehmen beteiligt sein, das Tabakerzeugnisse oder E-Liquids herstellt oder mit solchen Erzeugnissen handelt.
 (6) Die Gesellschaft kann sich von der Finanzprokuratur gemäß dem Prokuraturgesetz, StGBl. Nr. 172/1945, unbeschadet der Rechte und Pflichten der Gesellschaftsorgane rechtlich beraten und vertreten lassen.
-(7) Die Gesellschaft ist ermächtigt, die Einhaltung der Bestimmungen nach § 24 Abs. 4 durch Einsatz minderjähriger Überprüfungsorgane zu kontrollieren. Bei diesen Kontrollen vom Tabaktrafikanten verkaufte Waren werden ungeöffnet und unmittelbar an diesen Tabaktrafikanten zurückgestellt.
+(7) Die Gesellschaft ist ermächtigt, die Einhaltung der Bestimmungen nach § 24 Abs. 4 durch Einsatz minderjähriger Überprüfungsorgane zu kontrollieren. Bei diesen Kontrollen von Tabaktrafikanten oder Lizenznehmern verkaufte Waren werden ungeöffnet und unmittelbar an diese zurückgestellt.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR40254522","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 14a","id":"NOR40273430","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 § 14a. (1) Bei der Monopolverwaltung GmbH wird ein Solidaritäts- und Strukturfonds zur Erbringung von Geldleistungen mit einer der folgenden Zweckwidmungen eingerichtet:
-- 1. Unterstützung von in wirtschaftliche Schwierigkeiten geratenen Inhabern von Tabakfachgeschäften,
-- 2. Förderung von Menschen mit Behinderungen, an die erstmalig eine Konzession für ein Tabakfachgeschäft vergeben wurde;
-- 3. Neuanstellung von Menschen mit Behinderungen als Mitarbeiter von Tabakfachgeschäften in einem Dauerdienstverhältnis;
-- 4. Restrukturierung des Einzelhandels mit Tabakerzeugnissen.
+- 1. Unterstützung von in wirtschaftliche Schwierigkeiten geratenen Inhabern von Tabakfachgeschäften und Lizenznehmern;
+- 2. Förderung von Menschen mit Behinderungen, an die erstmalig eine Konzession für ein Tabakfachgeschäft oder eine ELiquid-Lizenz vergeben wurde;
+- 3. Neuanstellung von Menschen mit Behinderungen als Mitarbeiter von Tabakfachgeschäften oder Lizenznehmern in einem Dauerdienstverhältnis;
+- 4. Restrukturierung des Einzelhandels mit Tabakerzeugnissen und ELiquids.
 Zu den Menschen mit Behinderungen im Sinne der Z 3 zählen zusätzlich auch Inhaber eines Behindertenpasses nach dem Bundesbehindertengesetz, BGBl. Nr. 283/1990, mit einem Grad der Behinderung von mindestens 50%.
-(2) Der Solidaritäts- und Strukturfonds dient der Einhebung, Verwaltung und Ausschüttung der nach § 16 Abs. 5 und § 35 Abs. 6 sowie der Verwaltung und Ausschüttung der nach § 38a Abs. 1 in der vor dem Bundesgesetz BGBl. I Nr. 110/2023 geltenden Fassung abzuführenden Gelder. Er erlangt mit der Veröffentlichung der Solidaritäts- und Strukturfondsordnung (Abs. 6) im Amtsblatt zur Wiener Zeitung eigene Rechtspersönlichkeit. Nach der vollständigen Ausschüttung des Fondsvermögens erlischt der Fonds. Das Erlöschen wird von der Monopolverwaltung GmbH im Amtsblatt zur Wiener Zeitung veröffentlicht.
+(2) Der Solidaritäts- und Strukturfonds dient der Einhebung, Verwaltung und Ausschüttung der nach § 16 Abs. 5 und § 29 Abs. 2 sowie der Verwaltung und Ausschüttung der nach § 38a Abs. 1 in der vor dem Bundesgesetz BGBl. I Nr. 110/2023 geltenden Fassung abzuführenden Gelder. Er erlangt mit der Veröffentlichung der Solidaritäts- und Strukturfondsordnung (Abs. 6) im Amtsblatt zur Wiener Zeitung eigene Rechtspersönlichkeit. Nach der vollständigen Ausschüttung des Fondsvermögens erlischt der Fonds. Das Erlöschen wird von der Monopolverwaltung GmbH auf der elektronischen Verlautbarungs- und Informationsplattform des Bundes (EVI) veröffentlicht.
 (3) Die Monopolverwaltung GmbH hat für die Aufgaben des Solidaritäts- und Strukturfonds einen Beirat zu bilden. Diesem Beirat gehören je ein Vertreter
 - 1. des Bundesministeriums für Finanzen, der rechtskundig sein muss,
 - 2. der Monopolverwaltung GmbH und
 - 3. des Bundesgremiums der Tabaktrafikanten
 an.
 Den Vorsitz führt das vom Bundesministerium für Finanzen namhaft gemachte Mitglied.
-(4) Zu den Sitzungen des Beirats können nach entsprechender Beschlussfassung Experten des Bundesministeriums für Finanzen, der Monopolverwaltung GmbH, des Bundesgremiums der Tabaktrafikanten, des Tabakwarengroßhandels und der Tabakwarenindustrie beigezogen werden.
+(4) Zu den Sitzungen des Beirats können nach entsprechender Beschlussfassung Experten des Bundesministeriums für Finanzen, der Monopolverwaltung GmbH, des Bundesgremiums der Tabaktrafikanten, des Tabakwarengroßhandels und der Tabakwarenindustrie sowie des Groß- und Kleinhandels mit Nikotinbeuteln und ELiquids beigezogen werden.
 (5) Die Monopolverwaltung GmbH dient als Geschäftsstelle des Solidaritäts- und Strukturfonds. Sie hat für ihre Leistungen als Geschäftsstelle Entgelte zu erhalten. Die Bestimmungen des § 16 Abs. 1 und 2 sind sinngemäß anzuwenden.
-(6) Die Einhebung, Verwaltung und Ausschüttung der Gelder nach Abs. 2 sowie die Aufgaben des Beirats gemäß Abs. 3 sind in einer vom Solidaritäts- und Strukturfonds mit Zustimmung des Bundesministers für Finanzen zu erlassenden Solidaritäts- und Strukturfondsordnung so festzulegen, dass der Fonds seine gesetzlichen Aufgaben erfüllen kann. Die Solidaritäts- und Strukturfondsordnung und jede Änderung sind vom Solidaritäts- und Strukturfonds im Amtsblatt zur Wiener Zeitung zu veröffentlichen.
+(6) Die Einhebung, Verwaltung und Ausschüttung der Gelder nach Abs. 2 sowie die Aufgaben des Beirats gemäß Abs. 3 sind in einer vom Solidaritäts- und Strukturfonds mit Zustimmung des Bundesministers für Finanzen zu erlassenden Solidaritäts- und Strukturfondsordnung so festzulegen, dass der Fonds seine gesetzlichen Aufgaben erfüllen kann. Die Solidaritäts- und Strukturfondsordnung und jede Änderung sind vom Solidaritäts- und Strukturfonds auf der elektronischen Verlautbarungs- und Informationsplattform des Bundes (EVI) zu veröffentlichen.
 (7) Auf Zuwendungen aus dem Solidaritäts- und Strukturfonds besteht kein Rechtsanspruch.
 (8) Der Großhändler und der Tabaktrafikant sind verpflichtet, über Verlangen des Solidaritäts- und Strukturfonds die erforderlichen Auskünfte zu erteilen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40254523","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 15","id":"NOR40273431","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Meldepflichten**
-§ 15. (1) Die Monopolverwaltung GmbH hat über Anfrage dem Bundesministerium für Finanzen statistische Daten über die vergebenen Tabaktrafiken zu übermitteln.
-(2) Die Gesellschaft hat jedem Großhändler alle für seine Tätigkeit notwendigen Daten, insbesondere die Vergabe und das Erlöschen von Konzessionen ehestmöglich zu übermitteln.
+§ 15. (1) Die Monopolverwaltung GmbH hat über Anfrage dem Bundesministerium für Finanzen statistische Daten über die vergebenen Tabaktrafiken und ELiquid-Lizenzen zu übermitteln.
+(2) Die Gesellschaft hat jedem Großhändler alle für seine Tätigkeit notwendigen Daten, insbesondere die Vergabe und das Erlöschen von Konzessionen und ELiquid-Lizenzen ehestmöglich zu übermitteln.
+(3) Die Gesellschaft hat über Anfrage dem Zollamt Österreich Auskunft über die Ausstellung und Beendigung von ELiquid-Lizenzen zu erteilen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40254524","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 16","id":"NOR40273432","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Entgelte**
 § 16. (1) Die Monopolverwaltung GmbH hat für ihre Leistungen Entgelte zu verlangen. Solche Entgelte sind
-- 1. als Pauschalentgelte für bestimmte Leistungen und
-- 2. als laufende Entgelte in Höhe eines Bruchteiles des Nettopreises der an Tabaktrafikanten gelieferten Tabakerzeugnisse
+- 1. als Pauschalentgelte für bestimmte Leistungen,
+- 2. als laufende Entgelte in Höhe eines Bruchteiles des Nettopreises der an Tabaktrafikanten oder Lizenznehmer gelieferten Tabakerzeugnisse und
+- 3. als laufende Entgelte in Höhe eines Bruchteiles von Umsätzen auf Basis von Preisempfehlungen oder Absatzmengen der an Tabaktrafikanten oder Lizenznehmer gelieferten ELiquids
 zu leisten.
-(2) Die Höhe der Entgelte ist in einer von der Gesellschaft mit Zustimmung des Bundesministers für Finanzen zu erlassenden Entgeltordnung so festzulegen, daß die Gesellschaft voraussichtlich ihre Kosten decken kann. Die Entgeltordnung und jede Änderung sind von der Gesellschaft im Amtsblatt zur Wiener Zeitung zu veröffentlichen. Darin ist auch die Form der Abfuhr und der Verrechnung der Entgelte zu regeln.
-(3) Schuldner der nach Abs. 1 zu leistenden Entgelte ist der Tabaktrafikant. Die nach Abs. 1 Z 2 zu leistenden Entgelte sind durch den Großhändler dem Tabaktrafikanten anläßlich der Lieferung der Tabakerzeugnisse in Rechnung zu stellen und spätestens bis zum 25. des Kalendermonats, der dem Monat der Lieferung folgt, vom Großhändler an die Gesellschaft abzuführen. Das Risiko der Einbringlichkeit der vom Großhändler in Rechnung gestellten Entgelte trägt die Monopolverwaltung GmbH. Der Großhändler und der Tabaktrafikant sind verpflichtet, über Verlangen der Gesellschaft die erforderlichen Auskünfte zu erteilen.
+(2) Die Höhe der Entgelte ist in einer von der Gesellschaft mit Zustimmung des Bundesministers für Finanzen zu erlassenden Entgeltordnung so festzulegen, daß die Gesellschaft voraussichtlich ihre Kosten decken kann. Die Entgeltordnung und jede Änderung sind von der Gesellschaft auf der elektronischen Verlautbarungs- und Informationsplattform des Bundes (EVI) zu veröffentlichen. Darin ist auch die Form der Abfuhr und der Verrechnung der Entgelte zu regeln.
+(3) Schuldner der nach Abs. 1 zu leistenden Entgelte ist der Tabaktrafikant oder Lizenznehmer. Die nach Abs. 1 Z 2 und 3 zu leistenden Entgelte sind durch den Großhändler dem Tabaktrafikanten oder Lizenznehmer anlässlich der Lieferung in Rechnung zu stellen und spätestens bis zum 25. des Kalendermonats, der dem Monat der Lieferung folgt, vom Großhändler an die Gesellschaft abzuführen. Das Risiko der Einbringlichkeit der vom Großhändler in Rechnung gestellten Entgelte trägt die Monopolverwaltung GmbH. Der Großhändler und der Tabaktrafikant sowie der Lizenznehmer sind verpflichtet, über Verlangen der Gesellschaft die erforderlichen Auskünfte zu erteilen.
 (4) Die Monopolverwaltung GmbH hat für ihre Leistungen als für das Generieren und die Ausgabe von individuellen Erkennungsmerkmalen zuständige Ausgabestelle (§ 14 Abs. 2) Ausgabeentgelte zu verlangen. Schuldner der Ausgabeentgelte sind die im Art. 6 der Durchführungsverordnung (EU) 2018/574 angeführten Hersteller und Importeure. Die Entgelte sind in der nach Abs. 2 zu erlassenden Entgeltordnung festzulegen und müssen diskriminierungsfrei und im Verhältnis zur Anzahl der generierten und an die Wirtschaftsteilnehmer ausgegebenen individuellen Erkennungsmerkmale angemessen sein und der Art der Zustellung Rechnung tragen.
 (5) Übersteigen die nach Abs. 1 für ein Kalenderjahr geleisteten Entgelte den nach Abs. 2 erforderlichen Betrag, hat die Monopolverwaltung GmbH den übersteigenden Anteil jeweils bis zum Ende des zweiten Quartals des darauffolgenden Kalenderjahrs an den Solidaritäts- und Strukturfonds (§ 14a) abzuführen. Der anteilige Betrag wird von der Monopolverwaltung GmbH im Auftrag des Solidaritäts- und Strukturfonds für diesen eingehoben und im Einvernehmen mit dem Eigentümer festgelegt. Die Bestimmungen des § 14a Abs. 6 und 7 gelten sinngemäß.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40254525","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 17","id":"NOR40273433","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Datenverarbeitung**
-§ 17. (1) Die Monopolverwaltung GmbH ist zur Verarbeitung von personenbezogenen Daten im Sinne der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten und zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1 (DSGVO), und nach den Bestimmungen des Datenschutzgesetzes, BGBl. I Nr. 165/1999, in dem für die Erfüllung ihrer Aufgaben erforderlichen Umfang ermächtigt.
-(2) Die automationsunterstützte Übermittlung der von der Gesellschaft ermittelten und verarbeiteten Daten an das Bundesministerium für Finanzen, das Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz, die Österreichische Agentur für Gesundheit und Ernährungssicherheit GmbH, die gesetzlichen Interessenvertretungen der Tabaktrafikanten und der Großhändler, die in der Vergabekommission vertretene Organisation (§ 22 Abs. 2 Z 4) sowie an die Bundesanstalt „Statistik Österreich“ ist zulässig, soweit die Daten für die Erfüllung der ihnen gesetzlich übertragenen Aufgaben erforderlich sind.
+§ 17. (1) Die Monopolverwaltung GmbH ist zur Verarbeitung von personenbezogenen Daten im Sinne der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten und zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1 (DSGVO), und nach den Bestimmungen des Datenschutzgesetzes, BGBl. I Nr. 165/1999, in dem für die Erfüllung ihrer Aufgaben erforderlichen Umfang ermächtigt. Dies umfasst auch die Verarbeitung von Gesundheitsdaten, um Tabaktrafiken gemäß § 26 Abs. 2 zu vergeben und Tabaktrafikanten gemäß § 14 Abs. 1 während der Laufzeit der Konzession zielgerichtet informieren und beraten zu können.
+(2) Die automationsunterstützte Übermittlung der von der Gesellschaft ermittelten und verarbeiteten Daten an das Bundesministerium für Finanzen, das Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, die Österreichische Agentur für Gesundheit und Ernährungssicherheit GmbH, die gesetzlichen Interessenvertretungen der Tabaktrafikanten, die Großhändler, die in der Vergabekommission vertretene Organisation (§ 22 Abs. 2 Z 4) sowie an die Bundesanstalt „Statistik Österreich“ ist zulässig, soweit die Daten für die Erfüllung der ihnen gesetzlich übertragenen Aufgaben erforderlich sind.
 (3) Von der Monopolverwaltung GmbH gemäß Abs. 2 zur Verfügung gestellte Daten dürfen ohne Zustimmung der Gesellschaft nicht an Dritte weitergegeben werden, soweit dies nicht zur Erfüllung gesetzlich übertragener Aufgaben erforderlich ist.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40254526","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 18","id":"NOR40273434","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Beistandspflicht**
 § 18. (1) Alle Behörden und Ämter des Bundes, die Träger der Sozialversicherung und die auf Grund bundesgesetzlicher Vorschriften eingerichteten gesetzlichen Interessenvertretungen sind verpflichtet, die Monopolverwaltung GmbH in der Erfüllung ihrer Aufgaben durch Erteilung von Auskünften und Übermittlung von Daten zu unterstützen.
@@ -230,16 +246,17 @@ zu leisten.
 - 1. Auskunft über einen Status, der die Zugehörigkeit zum Kreis der Menschen mit Behinderungen gemäß § 2 Z 7 nachweist;
 - 2. Auskunft über Einkünfte, Steuerdaten und Bemessungsgrundlagen der Sozialversicherung zur Ermittlung der sozialen Bedürftigkeit gemäß § 26 Abs. 3 Z 2;
 - 3. Auskunft über Strafen oder andere behördliche Entscheidungen, die einen Ausschlussgrund nach § 44 BVergGKonz 2018 betreffen.
-(3) Werden durch einen Großhändler oder einen Tabaktrafikanten die nach § 16 Abs. 3 letzter Satz erforderlichen Auskünfte nicht erteilt, sind diese auf Antrag der Gesellschaft durch die im § 41 Abs. 1 genannten Behörden im Wege einer Nachschau zu ermitteln.
+Personenbezogene Daten gelten weiters als erforderlich, wenn sich die betreffende Person um eine ELiquid-Lizenz beworben hat oder über eine solche verfügt und die Daten zur Prüfung des Vorliegens oder Nichtvorliegens der Voraussetzungen gemäß § 30 oder der Einhaltung der Lizenzbestimmungen erforderlich sind.
+(3) Werden durch einen Großhändler, einen Tabaktrafikanten oder einen Lizenznehmer die nach § 16 Abs. 3 letzter Satz erforderlichen Auskünfte nicht erteilt, sind diese auf Antrag der Gesellschaft durch die im § 41 Abs. 1 genannten Behörden im Wege einer Nachschau zu ermitteln.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40254527","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 19","id":"NOR40273435","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Meldedatenbank**
 § 19. (1) Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung die Verfahren
 - 1. zur Festsetzung von Kleinverkaufspreisen abweichend von § 9
 - 2. zur Erfüllung der Meldepflichten abweichend von § 11
-näher zu regeln, insbesondere um diese auf elektronische Verfahren umzustellen und vorzusehen, dass die Monopolverwaltung GmbH eine elektronische Datenbank mit einem Artikelstamm für Tabakerzeugnisse nach § 1 Abs. 2 einrichtet und betreibt, über die meldepflichtige oder statistisch relevante Informationen gemäß diesem Bundesgesetz erfasst und verarbeitet werden können. Der Artikelstamm umfasst beschreibende Merkmale dieser Tabakerzeugnisse.
+näher zu regeln, insbesondere um diese auf elektronische Verfahren umzustellen und vorzusehen, dass die Monopolverwaltung GmbH eine elektronische Datenbank mit einem Artikelstamm für Tabakerzeugnisse und ELiquids nach § 1 Abs. 2 und 3 einrichtet und betreibt, über die meldepflichtige oder statistisch relevante Informationen gemäß diesem Bundesgesetz erfasst und verarbeitet werden können. Der Artikelstamm umfasst beschreibende Merkmale dieser Tabakerzeugnisse und ELiquids.
 (2) In der Verordnung ist insbesondere zu regeln,
 - 1. dass Personen oder Einrichtungen, die zur Meldung verpflichtet oder zur Einsicht berechtigt sind, von der Monopolverwaltung GmbH entsprechende Zugriffs- und Einsichtsmöglichkeiten bereitgestellt bekommen;
 - 2. dass die technischen Anforderungen von der Monopolverwaltung GmbH zu definieren und den Betroffenen zur Verfügung zu stellen und welche technischen Anforderungen von diesen zu erfüllen sind;
@@ -282,37 +299,37 @@ an.
 (3) Zur Namhaftmachung der im Abs. 2 Z 4 genannten Vertreter ist die gemäß § 10 Abs. 1 Z 6 des Bundesbehindertengesetzes, BGBl. Nr. 283/1990, vorschlagsberechtigte Dachorganisation berufen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40254531","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 23","id":"NOR40273438","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
-**4. Kleinhandel mit Tabakerzeugnissen**
+**4. Kleinhandel mit Tabakerzeugnissen und ELiquids**
 **Tabaktrafiken**
 § 23. (1) Tabaktrafiken sind Tabakfachgeschäfte (Abs. 2) oder Tabakverkaufsstellen (Abs. 4).
-(2) Ein Tabakfachgeschäft ist eine Tabaktrafik, die ausschließlich Tabakerzeugnisse oder neben Tabakerzeugnissen andere nach Abs. 3 zugelassene Waren und Dienstleistungen nur in einem solchen Umfang führt, dass der Charakter eines Tabakfachgeschäftes gewahrt bleibt.
-(3) Die Monopolverwaltung GmbH kann im Einvernehmen mit dem Bundesgremium der Tabaktrafikanten neben dem Vertrieb von Tabakerzeugnissen weitere Waren als Nebenartikel und bestimmte Dienstleistungen zulassen. Dies wird in einem für alle Tabakfachgeschäfte gültigen Nebenartikelkatalog festgelegt und bei Bedarf abgeändert. Abweichend von diesem Katalog kann die Monopolverwaltung GmbH im Einvernehmen mit dem jeweils zuständigen Landesgremium der Tabaktrafikanten für einzelne Tabaktrafiken oder Regionen befristete Erweiterungen vorsehen, soweit dies mit den Bestimmungen des BVergGKonz 2018, insbesondere dessen § 108, vereinbar ist.
+(2) Ein Tabakfachgeschäft ist eine Tabaktrafik, die ausschließlich Tabakerzeugnisse und ELiquids oder neben diesen andere nach Abs. 3 zugelassene Waren und Dienstleistungen nur in einem solchen Umfang führt, dass der Charakter eines Tabakfachgeschäftes gewahrt bleibt.
+(3) Die Monopolverwaltung GmbH kann im Einvernehmen mit dem Bundesgremium der Tabaktrafikanten neben dem Vertrieb von Tabakerzeugnissen und ELiquids weitere Waren als Nebenartikel und bestimmte Dienstleistungen zulassen. Dies wird in einem für alle Tabakfachgeschäfte gültigen Nebenartikelkatalog festgelegt und bei Bedarf abgeändert. Abweichend von diesem Katalog kann die Monopolverwaltung GmbH im Einvernehmen mit dem jeweils zuständigen Landesgremium der Tabaktrafikanten für einzelne Tabaktrafiken oder Regionen befristete Erweiterungen vorsehen, soweit dies mit den Bestimmungen des BVergGKonz 2018, insbesondere dessen § 108, vereinbar ist.
 (4) Andere Tabaktrafiken als Tabakfachgeschäfte gelten als Tabakverkaufsstellen.
 (5) Im Sinne dieses Bundesgesetzes ist
-- 1. ein „Standort“: ein spezifisches Geschäftslokal, an dem Kleinhandel mit Tabakerzeugnissen betrieben wird;
+- 1. ein „Standort“: ein spezifisches Geschäftslokal, an dem Kleinhandel mit Tabakerzeugnissen oder ELiquids betrieben wird;
 - 2. eine „Nachbesetzung“: die Vergabe einer Konzession zum Betrieb einer Tabaktrafik für einen Standort, an dem bereits bisher eine Tabaktrafik betrieben wurde;
 - 3. eine „Neuerrichtung“: die Vergabe einer Konzession zum Betrieb einer Tabaktrafik für einen Standort, an dem bisher keine Tabaktrafik betrieben wurde;
 - 4. eine „Schließung“: das Absehen von der Vergabe einer weiteren Konzession für einen Standort, für den die Konzession beendet ist;
 - 5. eine „Verlegung“: die Ersetzung eines Standorts zum Betrieb einer Tabaktrafik durch einen anderen Standort in der Umgebung, unabhängig davon, ob dies im Rahmen einer neuen Konzession oder Änderung einer bestehenden Konzession erfolgt. Die Beendigung oder Vergabe einer Konzession im Rahmen einer Verlegung gilt nicht als Neuerrichtung oder Schließung.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40254532","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 24","id":"NOR40273439","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Betrieb von Tabaktrafiken**
 § 24. (1) Tabaktrafiken dürfen nur auf Grund einer aufrechten Konzession der Monopolverwaltung GmbH betrieben werden.
 (2) In einem Tabakfachgeschäft dürfen andere Personen als der Tabaktrafikant keine gewerblichen Tätigkeiten ausüben. Die Monopolverwaltung GmbH kann im Einvernehmen mit dem Landesgremium der Tabaktrafikanten Abweichungen zulassen.
 (3) Pro Bundesland können jeweils ein, in Wien maximal zwei Tabakfachgeschäfte, die als Schulungstrafik vorgesehen sind, eingerichtet werden. Diese sind in der Ausschreibung als „Tabakfachgeschäft zu Schulungszwecken“ zu bezeichnen. Sie sind berechtigt und verpflichtet, im Auftrag der Monopolverwaltung GmbH Ausbildungsmaßnahmen anzubieten, die Kenntnisse für den Betrieb einer Tabaktrafik vermitteln.
-(4) Tabaktrafikanten sind bei der Abgabe von Tabakerzeugnissen und anderen Waren, für die ein gesetzliches Schutzalter vorgesehen ist, zur Altersverifikation verpflichtet, soweit das Erreichen des Schutzalters nicht offenkundig ist. Sofern der Zugang von Minderjährigen zu Automaten (§ 36 Abs. 8) nicht ausgeschlossen ist, sind Tabaktrafikanten dazu verpflichtet, diese mit einer technischen Vorrichtung zu versehen, die den Zugang von Minderjährigen verhindert.
+(4) Tabaktrafikanten sind bei der Abgabe von Tabakerzeugnissen, ELiquids und anderen Waren, für die ein gesetzliches Schutzalter vorgesehen ist, zur Altersverifikation verpflichtet, soweit das Erreichen des Schutzalters nicht offenkundig ist. Sofern der Zugang von Minderjährigen zu Automaten (§ 36 Abs. 8) nicht ausgeschlossen ist, sind Tabaktrafikanten dazu verpflichtet, diese mit einer technischen Vorrichtung zu versehen, die den Zugang von Minderjährigen verhindert.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40254533","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 25","id":"NOR40273440","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Gebietsschutz**
-§ 25. (1) Die Neuerrichtung einer Tabaktrafik ist nur zulässig, wenn hiefür ein dringender Bedarf besteht und eine nicht zumutbare Schmälerung des Ertrages benachbarter Tabaktrafiken ausgeschlossen erscheint.
-(2) Die Verlegung einer Tabaktrafik innerhalb ihres Einzugsgebietes ist nur zulässig, wenn eine nicht zumutbare Schmälerung des Ertrages benachbarter Tabaktrafiken ausgeschlossen erscheint.
-(3) Das Bereitstellen und Betreiben eines Automaten gemäß § 36 Abs. 8 an einem anderen Standort als der zugehörigen Trafik im Rahmen des Konzessionsvertrags (§ 28) ist nur mit Genehmigung der Monopolverwaltung GmbH zulässig, wenn ein dringender Bedarf besteht und eine nicht zumutbare Schmälerung des Ertrages benachbarter Tabaktrafiken ausgeschlossen erscheint.
+§ 25. (1) Die Neuerrichtung einer Tabaktrafik ist nur zulässig, wenn hiefür ein dringender Bedarf besteht und eine nicht zumutbare Schmälerung des Ertrages benachbarter Tabakfachgeschäfte ausgeschlossen erscheint.
+(2) Die Verlegung einer Tabaktrafik innerhalb ihres Einzugsgebietes ist nur zulässig, wenn eine nicht zumutbare Schmälerung des Ertrages benachbarter Tabakfachgeschäfte ausgeschlossen erscheint.
+(3) Das Bereitstellen und Betreiben eines Automaten gemäß § 36 Abs. 8 an einem anderen Standort als der zugehörigen Trafik im Rahmen des Konzessionsvertrags (§ 28) ist nur mit Genehmigung der Monopolverwaltung GmbH zulässig, wenn ein dringender Bedarf besteht und eine nicht zumutbare Schmälerung des Ertrages benachbarter Tabakfachgeschäfte ausgeschlossen erscheint.
 (4) Vor der Neuerrichtung oder Verlegung einer Tabaktrafik oder eines Automaten, der außerhalb des Standortes einer Tabaktrafik betrieben werden soll, hat die Monopolverwaltung GmbH das Landesgremium der Tabaktrafikanten anzuhören.
 (5) Vor der Entscheidung, ob
 - 1. eine erledigte Tabaktrafik nicht,
@@ -321,19 +338,20 @@ an.
 ausgeschrieben und nachbesetzt werden soll, hat die Monopolverwaltung GmbH das Landesgremium der Tabaktrafikanten anzuhören.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40254534","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 26","id":"NOR40273441","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Vergabe von Tabaktrafiken**
 § 26. (1) Die Auswahl von Tabaktrafikanten erfolgt nach den Bestimmungen des BVergGKonz 2018, wobei Auftraggeber im Sinne dieser Bestimmungen die Monopolverwaltung GmbH ist.
 (2) Zur Erfüllung der sozialpolitischen Zielsetzung dürfen Konzessionen für den Betrieb von Tabakfachgeschäften grundsätzlich nur an voll geschäftsfähige Menschen mit Behinderungen gemäß § 2 Z 7 vergeben werden, die in der Lage sind, das Tabakfachgeschäft während der gesamten Laufzeit persönlich, eigenverantwortlich und selbständig zu führen.
 (3) Bei der Auswahl der Personen für den Betrieb von Tabakfachgeschäften sind jedenfalls folgende Kriterien zu berücksichtigen:
 - 1. Die einschlägige Berufserfahrung;
-- 2. die soziale Bedürftigkeit unter angemessener Berücksichtigung der wirtschaftlichen Verhältnisse der Person, von Ehegatten und eingetragenen Partnern sowie von Unterhaltspflichten.
+- 2. die soziale Bedürftigkeit unter angemessener Berücksichtigung der Einkommensverhältnisse der Person, von Ehegatten und eingetragenen Partnern sowie von Unterhaltspflichten.
 (4) Konzessionen für den Betrieb eines ausdrücklich als Schulungstrafik zu führenden Tabakfachgeschäfts dürfen abweichend zu Abs. 2 und 3 unter Berücksichtigung der sozialpolitischen Zielsetzungen auch mit anderen Wirtschaftsteilnehmern nach anderen Kriterien abgeschlossen werden.
 (5) In sachlich begründeten Ausnahmefällen, insbesondere in Fällen, in denen eine Vergabe nur vorläufig oder für einen kurzen Zeitraum erfolgen soll, dürfen Konzessionsverträge abweichend von Abs. 2 und 3 abgeschlossen werden.
+(6) Die Monopolverwaltung GmbH darf aus gesundheits- oder sozialpolitischen Gründen (§§ 14 und 25) eine auf Tabakerzeugnisse beschränkte Konzession für den Betrieb eines Tabakfachgeschäftes vergeben.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40254535","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 27","id":"NOR40273442","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Ausschließliche persönliche Rechte von in Tabakfachgeschäften mitarbeitenden Angehörigen von Tabaktrafikanten aus dem Kreis der Menschen mit Behinderung**
 § 27. (1) Endet der Konzessionsvertrag eines Tabaktrafikanten, der zum Zeitpunkt des Vertragsabschlusses oder danach dem Kreis der Menschen mit Behinderungen gemäß § 2 Z 7 angehörte oder angehört, steht seinen Angehörigen bei Vorliegen der Voraussetzungen gemäß Abs. 2 ein persönliches, ausschließliches Recht zum Betrieb des Tabakfachgeschäfts dieses Tabaktrafikanten zu. In solchen Fällen darf die Monopolverwaltung GmbH den Standort weder schließen noch für diesen Standort eine Konzession an eine nicht anspruchsberechtigte Person vergeben, ausgenommen an betreffende Verlassenschaften.
@@ -352,17 +370,19 @@ ausgeschrieben und nachbesetzt werden soll, hat die Monopolverwaltung GmbH das L
 - 1. nicht innerhalb eines Monats nach Beendigung des Konzessionsvertrages gemäß Abs. 1 gegenüber der Monopolverwaltung GmbH schriftlich sein Interesse am Betrieb des Tabakfachgeschäfts erklärt – die Tage des Postlaufes werden in diese Frist nicht eingerechnet;
 - 2. sich trotz Einladung durch die Monopolverwaltung GmbH an einem auf den Abschluss des Konzessionsvertrages gerichteten Verfahren nicht beteiligt;
 - 3. schriftlich gegenüber der Gesellschaft erklärt, auf diesen Anspruch zu verzichten;
-- 4. bereits Tabaktrafikant geworden ist, sein Konzessionsvertrag jedoch aufgrund einer Kündigung durch ihn oder infolge seines Verschuldens aufgelöst wird; oder
-- 5. das gesetzliche Pensionsalter erreicht.
+- 4. bereits Tabaktrafikant geworden ist, sein Konzessionsvertrag jedoch aufgrund einer Kündigung durch ihn oder infolge seines Verschuldens aufgelöst wird;
+- 5. bei Vorliegen eines Ausschlussgrundes gemäß § 44 BvergGKonz 2018 seine Zuverlässigkeit nicht gemäß § 49 BVergGKonz glaubhaft machen kann; oder
+- 6. das gesetzliche Pensionsalter erreicht.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40254536","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 28","id":"NOR40273443","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Konzessionsvertrag**
-§ 28. (1) Die Monopolverwaltung GmbH hat der für den Betrieb einer Tabaktrafik ausgewählten Person eine von dieser gegenzuzeichnende Vertragsbestätigung auszustellen, in der die wesentlichen Vertragsinhalte des Konzessionsvertrages zusammengefasst werden.
+§ 28. (1) Die Monopolverwaltung GmbH hat der für den Betrieb einer Tabaktrafik ausgewählten Person eine Vertragsbestätigung auszustellen, in der die wesentlichen Vertragsinhalte des Konzessionsvertrages zusammengefasst werden.
 (2) Die Monopolverwaltung GmbH kann im Einvernehmen mit dem Bundesgremium der Tabaktrafikanten für Tabakfachgeschäfte Rahmenöffnungszeiten vorgeben. Vor einer von diesen Rahmenöffnungszeiten abweichenden Änderung der vorgegebenen Öffnungszeiten ist eine Stellungnahme des zuständigen Landesgremiums der Tabaktrafikanten einzuholen. Die Gesellschaft kann in sachlich begründeten Ausnahmefällen abweichende Regelungen für bestimmte Tabakfachgeschäfte festlegen. Die geltenden Öffnungszeiten sind jeweils im Konzessionsvertrag festzuhalten.
 (3) Die Monopolverwaltung GmbH kann unter Einhaltung der Vorgaben des § 108 BVergGKonz 2018 während der Laufzeit Änderungen an den Konzessionsverträgen vornehmen, soweit diese zur Verfolgung der in diesem Gesetz festgelegten Aufgaben und Ziele des Monopolwesens erforderlich sind. Soweit es sich nicht um geringfügige Änderungen oder Maßnahmen im Sinne dieses Bundesgesetzes handelt und soweit die Änderungen nicht bereits im Konzessionsvertrag vorgesehen waren, ist die Zustimmung des Bundesgremiums der Tabaktrafikanten erforderlich. Die betroffenen Betreiber von Tabaktrafiken sind mindestens drei Monate vor der Wirksamkeit der Änderung schriftlich zu verständigen.
 (4) Die Monopolverwaltung GmbH hat das Recht, den Konzessionsvertrag aufzulösen, sobald ein Tabakfachgeschäft nicht mehr persönlich, eigenverantwortlich oder selbständig geführt wird.
+(5) Die Monopolverwaltung GmbH hat das Recht, unbefristete, auf der Grundlage von § 34 TabMG in der vor dem Bundesgesetz BGBl. I Nr. 110/2023 geltenden Fassung abgeschlossene Bestellungsverträge mit Tabakverkaufsstellen zur Erfüllung der ihr gemäß § 14 übertragenen Aufgaben unter Einhaltung einer sechsmonatigen Kündigungsfrist zu kündigen. Die Kündigung ist frühestens nach einer Vertragslaufzeit von fünf Jahren zulässig.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40254537","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
@@ -377,6 +397,51 @@ ausgeschrieben und nachbesetzt werden soll, hat die Monopolverwaltung GmbH das L
 (3) Umfang und Inhalt der gemäß Abs. 1 Z 3 zu absolvierenden Nachschulung sind von der Monopolverwaltung GmbH so festzulegen, dass sie geeignet sind, das gesetzte Fehlverhalten zukünftig zu vermeiden. Dabei ist eine angemessene Frist für die Absolvierung der Nachschulung festzusetzen.
 (4) Kommt es zu wiederholten Verstößen, wird eine verhängte Geldbuße nicht bezahlt oder die angeordnete Nachschulung nicht innerhalb der festgesetzten Zeit erfolgreich absolviert, so hat die Monopolverwaltung GmbH das Recht, den Konzessionsvertrag aufzulösen.
 (5) Vor der Setzung einer Maßnahme gemäß Abs. 1 Z 2 oder 4 oder einer Auflösung gemäß Abs. 4 hat die Monopolverwaltung GmbH eine Stellungnahme des Landesgremiums der Trafikanten einzuholen.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR40273449","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
+
+**Lizenznehmer**
+§ 30. (1) Lizenznehmer sind Fachgeschäfte für ELiquids und elektronische Zigaretten (§ 3 Abs. 9 TabStG 2022), die andere Waren und Dienstleistungen nur in einem untergeordneten Umfang führen, sodass der Charakter eines Fachgeschäftes gewahrt bleibt.
+(2) Betriebe gemäß Abs. 1 dürfen nur auf Grund einer aufrechten ELiquid-Lizenz der Monopolverwaltung GmbH betrieben werden.
+(3) Die Monopolverwaltung GmbH hat auf Antrag für den beantragten Standort eine ELiquid-Lizenz gemäß Abs. 2 auszustellen, es sei denn, dass
+- 1. im Einzugsgebiet des geplanten Standorts bereits ein anderer oder andere befugte Kleinhändler ELiquids in einem Ausmaß anbieten, dass gesundheits- oder sozialpolitische Gründe (§§ 14 und 25) gegen eine weitere Verkaufsstelle sprechen;
+- 2. der Bewerber nicht voll geschäftsfähig ist oder begründete Zweifel an seiner Fähigkeit bestehen, den Betrieb ordnungsgemäß zu führen;
+- 3. der Bewerber über keine Gewerbeberechtigung für das Handelsgewerbe am betreffenden Standort verfügt;
+- 4. der Bewerber wegen Abgabenhinterziehung, Schmuggels, Hinterziehung von Eingangs- oder Ausgangsabgaben, vorsätzlicher Abgabenhehlerei nach § 37 Abs. 1 des Finanzstrafgesetzes, BGBl. Nr. 129/1958, vorsätzlichen Eingriffs in ein staatliches Monopolrecht oder vorsätzlicher Monopolhehlerei nach § 46 Abs. 1 des Finanzstrafgesetzes bestraft wurde, über ihn wegen eines solchen Finanzvergehens eine Geldstrafe von mehr als 5 000 Euro oder neben einer Geldstrafe eine Freiheitsstrafe verhängt wurde, die Bestrafung nicht getilgt ist und nach der Eigenart der strafbaren Handlung und nach der Persönlichkeit des Bestraften die Begehung der gleichen oder einer ähnlichen Straftat bei der Ausübung des Handels mit E-Liquids zu befürchten ist; dies gilt auch, wenn mit den angeführten Ausschließungsgründen vergleichbare Tatbestände im Ausland verwirklicht wurden;
+- 5. wenn der Bewerber von einem Gericht zu einer drei Monate übersteigenden Freiheitsstrafe oder zu einer Geldstrafe von mehr als 180 Tagessätzen verurteilt worden ist, wenn die Verurteilung weder getilgt ist noch der Beschränkung der Auskunft aus dem Strafregister (§ 6 des Tilgungsgesetzes 1972) unterliegt oder unterliegen würde und nach der Eigenart der strafbaren Handlung und nach der Persönlichkeit des Verurteilten die Begehung der gleichen Handlung oder einer ähnlichen Straftat bei Ausübung des Handels mit E-Liquids zu befürchten ist; dies gilt auch, wenn mit dem angeführten Ausschließungsgrund vergleichbare Tatbestände im Ausland verwirklicht wurden.
+Die in Z 2 bis 5 angeführten Gründe gelten auch für die zur Geschäftsführung befugten Personen.
+(4) ELiquid-Lizenzverträge werden auf eine Dauer von sieben Jahren abgeschlossen.
+(5) Die Bewerbung ist elektronisch bei der Monopolverwaltung GmbH einzubringen. Ihr sind anzuschließen:
+- 1. Urkunden, die dem Nachweis über Namen, Firma, Geschäftslokal, Gewerbeberechtigung und das Vorliegen der sonstigen gesetzlichen Voraussetzungen dienen;
+- 2. eine Strafregisterbescheinigung, die nicht älter als sechs Monate sein darf;
+- 3. falls eine juristische Person oder Personenvereinigung einen Antrag stellt, ein Auszug aus dem Firmenbuch, der nicht älter als sechs Monate sein darf.
+(6) Urkunden, die nicht in einer Amtssprache abgefasst sind, sind in beglaubigter Übersetzung vorzulegen.
+(7) Die Monopolverwaltung GmbH ist verpflichtet, binnen einer Frist von sechs Monaten ab Einlangen einer Bewerbung (einschließlich sämtlicher Unterlagen nach Abs. 5) über die Bewerbung zu entscheiden. Diese Frist kann um weitere drei Monate verlängert werden, sollte dies erforderlich sein, um die Ergebnisse eines zeitgleichen Konzessionsvergabeverfahrens berücksichtigen zu können. Wird die Bewerbung angenommen, ist dem Lizenznehmer ein Lizenzvertrag auszustellen, in dem dessen Rechte und Pflichten geregelt sind. Dieser Vertrag folgt einer Vertragsschablone, die von der Gesellschaft auf ihrer Homepage bereitzustellen ist. Er enthält auch eine mindestens einjährige Frist, innerhalb der der Vertrieb von ELiquids aufzunehmen ist.
+(8) § 14a Abs. 8, § 24 Abs. 4, § 29, § 36 Abs. 4, 7, 8 und 13, § 37 Abs. 3 sowie § 39 finden auf Lizenznehmer entsprechend Anwendung. Sollte sich eine Verlegung eines Geschäftslokals als erforderlich erweisen, findet § 25 Abs. 2 und 4 entsprechend Anwendung. Lizenznehmer dürfen ELiquids nur aus den folgenden Herkunftsquellen beziehen:
+- 1. von Großhändlern;
+- 2. von einem anderen Lizenznehmer oder Tabaktrafikanten, anlässlich und in unmittelbarem zeitlichem Zusammenhang mit der Aufgabe von dessen Betrieb.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR40273450","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
+
+**Beendigung von E-Liquid-Lizenzen**
+§ 31. (1) Die ELiquid-Lizenz erlischt:
+- 1. mit dem Tod des Lizenznehmers, gegebenenfalls mit der Beendigung und Löschung der juristischen Person oder Personenvereinigung, es sei denn, der Betrieb wird im Wege einer Gesamtrechtsnachfolge übertragen und fortgeführt;
+- 2. mit Wirksamkeit der Kündigung durch den Lizenznehmer oder einer Kündigung nach Abs. 2;
+- 3. durch Fristablauf.
+(2) Der Lizenzvertrag ist durch die Monopolverwaltung GmbH zu kündigen:
+- 1. wenn nachträglich Umstände bekannt werden oder eintreten, die im Zeitpunkt der Antragstellung oder Lizenzausstellung einen Ausschließungsgrund (§ 30 Abs. 3 Z 2 bis 5) dargestellt hätten;
+- 2. wenn das Geschäftslokal nachträglich seinen Charakter ändert und nicht mehr als Fachgeschäft für ELiquids und elektronische Zigaretten wahrgenommen wird;
+- 3. durch Verlust des Verfügungsrechts über das Geschäftslokal;
+- 4. mit dem Erlöschen der Gewerbeberechtigung oder einer Ruhendmeldung für eine solche Gewerbeberechtigung;
+- 5. wenn der Lizenznehmer den Vertrieb von ELiquids nicht innerhalb der im ELiquid-Lizenzvertrag genannten Frist aufnimmt und keine berücksichtigungswürdigen Gründe für die Verzögerung vorliegen;
+- 6. im Falle schwerwiegender, wiederholter Verstöße des Lizenznehmers gegen Bestimmungen dieses Bundesgesetzes oder des ELiquid-Lizenzvertrages sowie gegen mit der Ausübung der ELizenz verbundene Schutzinteressen;
+- 7. wenn der Lizenznehmer die vorgeschriebenen Entgelte oder eine verhängte Geldbuße (Abs. 4) nicht innerhalb angemessener Frist bezahlt;
+- 8. wenn über das Vermögen des Lizenznehmers der Konkurs eröffnet oder der Antrag auf Konkurseröffnung mangels eines zur Deckung der Kosten des Konkursverfahrens voraussichtlich hinreichenden Vermögens abgewiesen wird.
+Die in Z 1, 4 und 6 bis 8 angeführten Gründe gelten auch für die zur Geschäftsführung befugten Personen.
+(3) Der Kündigung hat eine schriftliche Verwarnung unter Androhung der Kündigung durch die Monopolverwaltung GmbH vorauszugehen. Die Monopolverwaltung GmbH kann gemeinsam mit dieser Verwarnung eine Geldbuße gemäß Abs. 4 verhängen. Die Monopolverwaltung GmbH kann weiters gemeinsam mit der Verwarnung eine verbindliche Nachschulung des Lizenznehmers auf dessen Kosten anordnen. Weist der Lizenznehmer nicht innerhalb angemessener Zeit die erfolgreiche Absolvierung dieser Nachschulung nach, ist die ELiquid-Lizenz zu kündigen. Inhalt und Umfang legt die Monopolverwaltung GmbH fest.
+(4) Bei Vorliegen besonders berücksichtigungswürdiger Gründe kann die Monopolverwaltung GmbH anstelle einer Kündigung eine Geldbuße in Höhe von höchstens zehn Prozent des durchschnittlichen Monatsumsatzes mit ELiquids der vorangehenden zwölf Monate verhängen. Die eingenommenen Bußgelder sind dem Solidaritäts- und Strukturfonds (§ 14a) zu überweisen.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40273451","since":"2026-02-01","amended_by":"BGBl. I Nr. 97/2025"} -->
@@ -399,42 +464,62 @@ ausgeschrieben und nachbesetzt werden soll, hat die Monopolverwaltung GmbH das L
 - 2. von einem anderen Fachgeschäft gemäß Abs. 1 oder Tabaktrafikanten, anlässlich und in unmittelbarem zeitlichem Zusammenhang mit der Aufgabe von dessen Betrieb.
 (7) Dieses Bundesgesetz findet keine Anwendung auf Hanfprodukte, die zu Ölen, Kosmetika oder Lebensmitteln verarbeitet werden sollen, wenn ihre Beschaffenheit eine Verwendung zum Rauchen oder zu einer ähnlichen Einnahme oder zur Herstellung von Tabakerzeugnissen ausschließt.
 
+## § 33
+<!-- {"label":"§ 33","id":"NOR40273452","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
+
+**Beschwerden**
+§ 33. (1) Bewerbern um eine ELiquid-Lizenz oder eine Hanf-Lizenz steht das Recht zu,
+- 1. gegen abschlägige Entscheidungen der Monopolverwaltung GmbH über die Vergabe von Lizenzen oder die Kündigung von Lizenzen durch die Gesellschaft binnen vier Wochen nach Zugang der Entscheidung Beschwerde bei dem Bundesverwaltungsgericht einzulegen;
+- 2. binnen vier Wochen nach Ablauf der Frist gemäß § 30 Abs. 7 einen Antrag auf Entscheidung über die Lizenzvergabe durch das Bundesverwaltungsgericht zu stellen.
+(2) Eine Beschwerde nach Abs. 1 Z 1 hat zu enthalten:
+- 1. die Entscheidung der Monopolverwaltung GmbH, gegen die sie sich richtet;
+- 2. die Erklärung, in welchen Punkten diese angefochten und welche Änderung beantragt wird;
+- 3. eine Begründung.
+(3) Ein Antrag nach Abs. 1 Z 2 hat zu enthalten:
+- 1. die Bewerbung um die Erteilung einer ELiquid-Lizenz oder Hanf-Lizenz und Ausführungen dazu, inwieweit dieser nicht entsprochen wurde;
+- 2. die Gründe, auf die sich die Behauptung der Rechtswidrigkeit der Nichterteilung der ELiquid Lizenz oder Hanf-Lizenz stützt;
+- 3. die Angaben, die erforderlich sind, um zu beurteilen, ob die Frist zur Lizenzerteilung durch die Monopolverwaltung GmbH abgelaufen und der Antrag rechtzeitig eingebracht ist.
+(4) Beschwerden und Anträge nach Abs. 1 wie sämtliche Äußerungen im Verfahren sind unmittelbar beim Bundesverwaltungsgericht einzubringen.
+(5) Parteien des Verfahrens sind der Antragsteller und die Monopolverwaltung GmbH.
+(6) Gegen die Versäumung einer Frist in Abs. 1 ist auf Antrag des Bewerbers die Wiedereinsetzung in den vorigen Stand zu bewilligen, wenn dieser glaubhaft macht, dass er durch ein unvorhergesehenes oder unabwendbares Ereignis verhindert war, die Frist einzuhalten und ihn kein Verschulden oder nur ein minderer Grad des Versehens trifft. § 71 Abs. 2 bis 7 und § 72 Abs. 1 AVG sind sinngemäß anzuwenden.
+(7) Das Bundesverwaltungsgericht entscheidet nach den Verfahrensbestimmungen des Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51/1991 (AVG). Die Entscheidungsfrist beträgt sechzehn Wochen ab Einlangen der Beschwerde oder des Antrags. §§ 2, 4 bis 6, 8a, 17, 21, 23 bis 26, 28 Abs. 1, 29 bis 34 und das 4. Hauptstück des Verwaltungsgerichtsverfahrensgesetz – VwGVG, BGBl. I Nr. 33/2013, sind sinngemäß anzuwenden. Im Fall der rechtswidrigen Nichtgewährung der E-Liquid Lizenzen oder Hanf-Lizenzen hat das Bundesverwaltungsgericht auszusprechen, dass und in welchem Umfang die Lizenz zu erteilen ist. Die Monopolverwaltung GmbH ist verpflichtet, in der betreffenden Rechtssache mit den ihr zu Gebote stehenden rechtlichen Mitteln unverzüglich den der Rechtsanschauung des Bundesverwaltungsgerichtes entsprechenden Rechtszustand herzustellen. Ein Antrag auf Entscheidung (Abs. 1 Z 2) ist abzuweisen, wenn die Verletzung der Pflicht zur Entscheidung über die Bewerbung nicht auf ein überwiegendes Verschulden der Monopolverwaltung GmbH zurückzuführen ist.
+
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40254538","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 36","id":"NOR40273444","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Rechte und Pflichten des Tabaktrafikanten**
-§ 36. (1) Tabaktrafikanten haben ihre Tätigkeit so auszuüben, dass der durch § 25 gewährte Gebietsschutz und das Monopolinteresse an der Nahversorgung gewahrt bleiben. Sie haben stets das Standesansehen zu wahren. Bei der Sortimentsgestaltung der Tabakerzeugnisse ist auf ein ausgewogenes und den jeweiligen Erfordernissen der Nahversorgung entsprechendes Angebot an verschiedenen Tabakerzeugnissen zu achten. Jede Einflussnahme Dritter, die auf eine Nichtanwendung der angeführten Grundsätze abzielt, ist verboten. Insbesondere ist dem Tabaktrafikanten die Annahme von Geld oder geldwerten Vorteilen in diesem Zusammenhang verboten.
+§ 36. (1) Tabaktrafikanten haben ihre Tätigkeit so auszuüben, dass der durch § 25 gewährte Gebietsschutz gewahrt bleibt und die Ziele des Tabakmonopols gemäß § 14 Abs. 1 verfolgt werden. Sie haben stets das Standesansehen zu wahren. Bei der Sortimentsgestaltung der Tabakerzeugnisse und ELiquids ist auf ein ausgewogenes und den jeweiligen regionalen Erfordernissen entsprechendes Angebot an verschiedenen Tabakerzeugnissen und E-Liquids zu achten. Jede Einflussnahme Dritter, die auf eine Nichtanwendung der angeführten Grundsätze abzielt, ist verboten. Insbesondere ist dem Tabaktrafikanten die Annahme von Geld oder geldwerten Vorteilen in diesem Zusammenhang verboten.
 (2) Tabaktrafikanten haben unter Beachtung der Bestimmungen dieses Bundesgesetzes und des Konzessionsvertrages die Nachfrage nach Tabakerzeugnissen an ihrem Geschäftsstandort jeweils bestmöglich zu befriedigen. Der Vorrat an Tabakerzeugnissen hat stets zumindest der durchschnittlichen Verkaufsmenge dreier Geschäftstage zu entsprechen.
-(3) Die Berechtigung zum Handel mit Tabakerzeugnissen ist ein persönliches Recht des Tabaktrafikanten. Inhaber von Tabakfachgeschäften haben ihre Tabaktrafik persönlich zu führen.
+(3) Die Berechtigung zum Handel mit Tabakerzeugnissen und ELiquids ist ein persönliches Recht des Tabaktrafikanten. Inhaber von Tabakfachgeschäften haben ihre Tabaktrafik persönlich zu führen.
 (4) Ist im Falle einer Tabakverkaufsstelle, einer Schulungstrafik, einer durch Verlassenschaften oder in Zusammenhang mit Insolvenzverfahren geführten Tabaktrafik eine juristische Person oder eine Personenvereinigung Tabaktrafikant, so ist die für den Standort verantwortliche natürliche Person für die Führung der Tabaktrafik verantwortlich. Diese verantwortliche Person hat die Einhaltung der beim Betrieb zu beachtenden Bestimmungen, insbesondere jener im Bereich des Jugendschutzes, sicherzustellen. Die verantwortliche Person ist der Monopolverwaltung GmbH schriftlich anzuzeigen. Änderungen dieser Person sind der Gesellschaft unverzüglich schriftlich anzuzeigen.
 (5) Dem Inhaber eines Tabakfachgeschäftes ist es verboten, eine andere selbständige Erwerbstätigkeit auszuüben oder ein Arbeitsverhältnis einzugehen. Die Monopolverwaltung GmbH kann im Einvernehmen mit dem Landesgremium der Tabaktrafikanten befristete Ausnahmen von diesem Verbot zulassen.
 (6) Jede Art von Abtretung oder Verpachtung eines Tabakfachgeschäftes und die Einräumung von Gewinnbeteiligungen an einem Tabakfachgeschäft sind verboten.
-(7) Tabaktrafikanten dürfen den Handel mit Tabakerzeugnissen nur in dem im Konzessionsvertrag angegebenen Geschäftslokal (Standort) ausüben. Das Aufsuchen zwecks Entgegennahme von Bestellungen außerhalb des Standortes, die Zustellung und der Versand von Tabakerzeugnissen sind verboten. Die Monopolverwaltung GmbH kann einen Verkauf von Tabakerzeugnissen außerhalb des Standorts bei Bedarf unter Einhaltung der Vorgaben des § 108 BVergGKonz 2018 genehmigen.
-(8) Tabaktrafikanten sind berechtigt, für den Verkauf von Tabakerzeugnissen auch Automaten zu verwenden, die im Geschäftslokal oder an dessen Außenfront angebracht sind. Inhaber von Tabakfachgeschäften dürfen in diesen Automaten neben Tabakerzeugnissen auch andere im § 23 Abs. 3 genannte Waren oder Dienstleistungen verkaufen, solange nach Art und Umfang dieses Angebots der Charakter eines Tabakfachgeschäftes gewahrt bleibt und insbesondere der Anteil der Tabakerzeugnisse im jeweiligen Automaten überwiegt. Für das Bereitstellen und Betreiben von Automaten gilt § 36 Abs. 1 sinngemäß.
-(9) Tabaktrafikanten dürfen Tabakerzeugnisse nur zu den Lieferpreisen gemäß § 8 Abs. 5 aus den folgenden Herkunftsquellen beziehen:
+(7) Tabaktrafikanten dürfen den Handel mit Tabakerzeugnissen und ELiquids nur in dem im Konzessionsvertrag angegebenen Geschäftslokal (Standort) ausüben. Das Aufsuchen zwecks Entgegennahme von Bestellungen außerhalb des Standortes, die Zustellung und der Versand von Tabakerzeugnissen und ELiquids sind verboten. Die Monopolverwaltung GmbH kann einen Verkauf von Tabakerzeugnissen und ELiquids außerhalb des Standorts bei Bedarf unter Einhaltung der Vorgaben des § 108 BVergGKonz 2018 genehmigen.
+(8) Tabaktrafikanten sind berechtigt, für den Verkauf von Tabakerzeugnissen und ELiquids auch Automaten zu verwenden, die im oder am Geschäftslokal angebracht sind. Inhaber von Tabakfachgeschäften dürfen in diesen Automaten neben Tabakerzeugnissen und ELiquids auch andere im § 23 Abs. 3 genannte Waren oder Dienstleistungen verkaufen, solange nach Art und Umfang dieses Angebots der Charakter eines Tabakfachgeschäftes gewahrt bleibt und insbesondere der Anteil der Tabakerzeugnisse und ELiquids im jeweiligen Automaten überwiegt. Für das Bereitstellen und Betreiben von Automaten gilt § 36 Abs. 1 sinngemäß.
+(9) Tabaktrafikanten dürfen Tabakerzeugnisse nur zu den Lieferpreisen gemäß § 8 Abs. 5 und ELiquids aus den folgenden Herkunftsquellen beziehen:
 - 1. von Großhändlern;
 - 2. im Fall einer Geschäftsnachfolge vom vorigen Geschäftsinhaber;
 - 3. von einem anderen Tabaktrafikanten mit gleicher Trafikart, anlässlich und in unmittelbarem zeitlichen Zusammenhang mit der Aufgabe von dessen Betrieb.
-Der Handel mit anderen Tabakerzeugnissen ist verboten. Der wissentliche Verkauf von Tabakerzeugnissen an Wiederverkäufer, ausgenommen in den Fällen des § 40, ist verboten.
-(10) Tabaktrafikanten dürfen von Großhändlern oder von Dritten die Gewährung von direkten oder indirekten Vorteilen, wie Rabatte, Skonti, unzulässige Zahlungsziele und Zugaben jeder Art, wenn diese im Zusammenhang mit der Lieferung von Tabakerzeugnissen stehen, weder fordern noch dürfen sie diesbezügliche Angebote annehmen.
+Der Handel mit anderen Tabakerzeugnissen und ELiquids ist verboten. Der wissentliche Verkauf von Tabakerzeugnissen und ELiquids an Wiederverkäufer, ausgenommen in den Fällen des § 40, ist verboten.
+(10) Tabaktrafikanten dürfen von Großhändlern oder von Dritten die Gewährung von direkten oder indirekten Vorteilen, wie Rabatte, Skonti, unzulässige Zahlungsziele und Zugaben jeder Art, wenn diese im Zusammenhang mit der Lieferung von Tabakerzeugnissen und ELiquids stehen, weder fordern noch dürfen sie diesbezügliche Angebote annehmen.
 (11) Tabakerzeugnisse dürfen von den Tabaktrafikanten nur zu den veröffentlichten Kleinverkaufspreisen (§ 9) verkauft werden.
-(12) Inhaber von Tabakverkaufsstellen dürfen ihren Kunden keine direkten oder indirekten Vorteile, wie Rabatte, Skonti, Zahlungsziele und Zugaben jeder Art, die mit dem Verkauf von Tabakerzeugnissen im Zusammenhang stehen, anbieten oder gewähren. Rauchrequisiten dürfen keinesfalls unentgeltlich abgegeben werden.
+(12) Inhaber von Tabakverkaufsstellen dürfen ihren Kunden keine direkten oder indirekten Vorteile, wie Rabatte, Skonti, Zahlungsziele und Zugaben jeder Art, die mit dem Verkauf von Tabakerzeugnissen und ELiquids im Zusammenhang stehen, anbieten oder gewähren. Rauchrequisiten dürfen keinesfalls unentgeltlich abgegeben werden.
 (13) Inhaber von Tabakfachgeschäften dürfen keine direkten oder indirekten Vorteile gewähren. Dies gilt nicht für den Verkauf von Nebenartikeln, wobei Rauchrequisiten keinesfalls unentgeltlich abgegeben werden dürfen.
-(14) Eine Veränderung der für den Verkauf bestimmten Tabakerzeugnisse durch den Tabaktrafikanten ist nicht zulässig.
-(15) Die Öffnungszeiten einer Tabakverkaufsstelle, die in Verbindung mit einem Gewerbe geführt wird, richten sich nach den Betriebszeiten für dieses Gewerbe. In einer solchen Verkaufsstelle sind die Tabakerzeugnisse tunlichst getrennt von den anderen Waren zu lagern.
+(14) Eine Veränderung der für den Verkauf bestimmten Tabakerzeugnisse und ELiquids durch den Tabaktrafikanten ist nicht zulässig.
+(15) Die Öffnungszeiten einer Tabakverkaufsstelle, die in Verbindung mit einem Gewerbe geführt wird, richten sich nach den Betriebszeiten für dieses Gewerbe. In einer solchen Verkaufsstelle sind die Tabakerzeugnisse und ELiquids tunlichst getrennt von den anderen Waren zu lagern.
 (16) Tabaktrafikanten haben auf Aufforderung der Monopolverwaltung GmbH dieser Jahresabschlüsse der vergangenen drei Jahre zur Verfügung zu stellen. Erstellt ein Tabaktrafikant keine Jahresabschlüsse, hat er der Monopolverwaltung GmbH auf Aufforderung entsprechende Informationen zu übermitteln. Die der Monopolverwaltung GmbH so übermittelten Jahresabschlüsse und Informationen unterliegen der abgabenrechtlichen Geheimhaltungspflicht und dürfen ausschließlich angefordert und verwendet werden, soweit dies für die Erfüllung der der Monopolverwaltung GmbH gesetzlich übertragenen Aufgaben erforderlich ist.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40254539","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 37","id":"NOR40273445","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Ausstattung des Trafiklokals**
-§ 37. (1) Das Geschäftslokal, in dem der Handel mit Tabakerzeugnissen ausgeübt wird, hat den Grundsätzen einer zeitgemäßen Kundenbedienung zu entsprechen.
+§ 37. (1) Das Geschäftslokal, in dem der Handel mit Tabakerzeugnissen und ELiquids ausgeübt wird, hat den Grundsätzen einer zeitgemäßen Kundenbedienung zu entsprechen.
 (2) Das Lokal ist von außen mit der Aufschrift „Tabak“, „Trafik“ oder „Tabaktrafik“ zu versehen; ferner sind die als Kennzeichnung für Tabaktrafiken allgemein verwendeten und vom Bundesgremium der Tabaktrafikanten und der Monopolverwaltung GmbH anerkannten Zeichen anzubringen.
 (3) Der Tabaktrafikant hat die von der Gesellschaft vorgegebene und von dieser zur Verfügung gestellte Plakette mit seinem Namen, seiner Firma und mit einer von der Gesellschaft vergebenen Identifikationsnummer für den Standort von außen ersichtlich am Lokal anzubringen. Auf Automaten außerhalb des Geschäftsstandortes sind der Name oder die Firma sowie die Geschäftsadresse und die Telefonnummer des Tabaktrafikanten ersichtlich zu machen.
 (4) Die Monopolverwaltung GmbH kann im Einvernehmen mit dem Landesgremium der Tabaktrafikanten Abweichungen von den Absätzen 1 bis 3 zulassen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40273459","since":"2026-02-01","amended_by":"BGBl. I Nr. 97/2025"} -->
+<!-- {"label":"§ 38","id":"NOR40273446","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Handelsspanne**
 § 38. (1) Den Tabaktrafikanten steht eine Handelsspanne zu, deren Höhe sich nach Abs. 2 bis 5 bestimmt.
@@ -477,20 +562,22 @@ des Nettopreises.
   - d) ab dem 1. April 2026 nicht niedriger sein als 0,1743 € für Inhaber von Tabakfachgeschäften und 0,0934 € für Inhaber von Tabakverkaufsstellen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40254541","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 39","id":"NOR40273447","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Werbung durch Tabaktrafikanten**
-§ 39. (1) Tabaktrafikanten ist die Werbung für Tabakerzeugnisse, soweit in anderen Bundesgesetzen nicht anderes bestimmt ist, ausschließlich an der Außenseite des Trafiklokals, im Trafiklokal und an Tabakwarenautomaten gestattet.
+§ 39. (1) Tabaktrafikanten ist die Werbung für Tabakerzeugnisse und ELiquids, soweit in anderen Bundesgesetzen nicht anderes bestimmt ist, ausschließlich an der Außenseite des Trafiklokals, im Trafiklokal und an Tabakwarenautomaten oder Automaten für den Verkauf von ELiquids oder Nikotinbeuteln gestattet.
 (2) Inhabern von Tabakfachgeschäften ist jede andere Form der Werbung für ihre Tabaktrafik, auch in Verbindung mit einer Werbung für andere Waren oder Dienstleistungen, untersagt.
 (3) Inhabern von Tabakverkaufsstellen ist jede andere Form der Werbung für ihr Unternehmen, soweit sie den Verkauf von Tabakerzeugnissen betrifft, untersagt.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40043960","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 40","id":"NOR40273448","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Verkauf von Tabakerzeugnissen in Gaststätten**
-§ 40. (1) Inhaber einer Gewerbeberechtigung zur Ausübung des Gastgewerbes gemäß § 111 Abs. 1 der Gewerbeordnung 1994 oder zur Ausübung der Tätigkeit gemäß § 111 Abs. 2 Z 2, 3, 4 oder 5 der Gewerbeordnung 1994, die keine mit diesen Gewerben in Verbindung stehende Tabaktrafik führen, sind berechtigt, Tabakerzeugnisse, die sie in einer Tabaktrafik zu den Kleinverkaufspreisen eingekauft haben, innerhalb ihrer Betriebsräume, einschließlich der Gastgärten, an ihre Gäste zu verkaufen; für den Verkauf können auch Automaten verwendet werden. Das gleiche gilt für die zur Ausübung des Buschenschankes im Sinne der Begriffsbestimmungen des § 2 Abs. 9 der Gewerbeordnung 1994 Berechtigten für die Dauer des Ausschankes.
+§ 40. (1) Inhaber einer Gewerbeberechtigung zur Ausübung des Gastgewerbes gemäß § 111 Abs. 1 der Gewerbeordnung 1994 oder zur Ausübung der Tätigkeit gemäß § 111 Abs. 2 Z 2, 3, 4 oder 5 der Gewerbeordnung 1994, die keine mit diesen Gewerben in Verbindung stehende Tabaktrafik führen, sind berechtigt, Tabakerzeugnisse, die sie in einer Tabaktrafik zu den Kleinverkaufspreisen eingekauft und ELiquids, die sie von befugten Kleinhändlern erworben haben, innerhalb ihrer Betriebsräume, einschließlich der Gastgärten, an ihre Gäste zu verkaufen; für den Verkauf können auch Automaten verwendet werden. Das gleiche gilt für die zur Ausübung des Buschenschankes im Sinne der Begriffsbestimmungen des § 2 Abs. 9 der Gewerbeordnung 1994 Berechtigten für die Dauer des Ausschankes.
 (2) Wird eine der im Abs. 1 angeführten gastgewerblichen Tätigkeiten am selben Standort neben anderen Gewerben ausgeübt, so gilt Abs. 1 nur, wenn die Betriebsräume, in denen die gastgewerblichen Dienstleistungen erbracht werden, den Charakter eines Gastgewerbebetriebes aufweisen.
-(3) Die im Abs. 1 bezeichneten Personen dürfen die Tabakerzeugnisse nur zu Preisen verkaufen, die um mindestens zehn Prozent über den Kleinverkaufspreisen liegen.
+(3) Die in Abs. 1 bezeichneten Personen dürfen die Tabakerzeugnisse und ELiquids nur zu Preisen verkaufen, die um mindestens zehn Prozent über den Kleinverkaufspreisen gemäß § 9 Abs. 1 und den Preisen gemäß § 9 Abs. 3 liegen.
+(4) § 14 Abs. 7, § 24 Abs. 4 und § 36 Abs. 4 sind entsprechend anzuwenden.
+(5) Die Monopolverwaltung GmbH ist von der Ausübung der Berechtigung nach Abs. 1 vorab in Kenntnis zu setzen.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40218570","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
