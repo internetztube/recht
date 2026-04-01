@@ -67,7 +67,7 @@ language_status: "official"
 (20) Tarifpost 3a lit. a sublit. iv und lit. h sowie Tarifpost 59d in der Fassung der Verordnung BGBl. II Nr. 65/2026 treten mit 1. April 2026 in Kraft. Für zu diesem Zeitpunkt anhängige Verwaltungsverfahren sind die Gebühren in der Fassung vor der Verordnung BGBl. II Nr. 65/2026 anzuwenden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40267874","since":"2025-02-01","amended_by":"BGBl. II Nr. 8/2025"} -->
+<!-- {"label":"Anl. 1","id":"NOR40276752","since":"2026-04-01","amended_by":"BGBl. II Nr. 65/2026"} -->
 
 | II. Abschnitt |
 | Gebühr in Euro |
@@ -132,7 +132,7 @@ language_status: "official"
 | i) PPL | 15 |
 | ii) IR | 35 |
 | iii) CPL und MPL | 35 |
-| iv) ATPL | 46 |
+| iv) ATPL | 58 |
 | v) LAPL | 15 |
 | b) Luftfahrzeugwarten |
 | i) für die theoretische Prüfung | 30 |
@@ -146,7 +146,7 @@ language_status: "official"
 | ii) für die praktische Prüfung pro Luftfahrzeugbaumuster | 79 |
 | f) Sonderpiloten nach Maßgabe der an den Bewerber zu stellenden Anforderungen und der erforderlichen Anzahl von Prüfern | 127 |
 | g) Flugdienstberatern | 161 |
-| h) Fernpiloten unbemannter Luftfahrzeuge der Klasse 1 gemäß § 24f des Luftfahrtgesetzes – LFG, BGBl. Nr. 253/1957, in der jeweils geltenden Fassung sowie unbemannter Luftfahrzeuge in der offenen Kategorie (A2) im Sinne der anzuwendenden unionsrechtlichen Regelungen | 44 |
+| h) Fernpiloten unbemannter Luftfahrzeuge der Klasse 1 gemäß § 24f des Luftfahrtgesetzes (LFG), BGBl. Nr. 253/1957, in der jeweils geltenden Fassung sowie unbemannter Luftfahrzeuge im Sinne der anzuwendenden unionsrechtlichen Regelungen mit Ausnahme der Kategorien A1 und A3 | 58 |
 | 4. Gebühr für die Teilnahme an folgenden Amtshandlungen zur Erlangung oder Erhaltung einer Prüferberechtigung: |
 | a) erstmaliges Standardisierungsseminar für Flugprüfer (inklusive Auswahlverfahren) | 1 075 |
 | b) Standardisierungsseminar für Flugprüfer | 573 |
@@ -478,7 +478,7 @@ language_status: "official"
 | 59a. Erteilung einer Bewilligung für den Betrieb unbemannter Luftfahrzeuge der Klasse 1 gemäß § 24f Abs. 2 LFG sowie für den Betrieb unbemannter Luftfahrzeuge im Sinne der anzuwendenden unionsrechtlichen Regelungen in der speziellen Kategorie gemäß Art. 12 der Durchführungsverordnung (EU) Nr. 2019/947 über die Vorschriften und Verfahren für den Betrieb unbemannter Luftfahrzeuge, ABl. Nr. L 152 vom 11.6.2019 S. 45 in der jeweils geltenden Fassung oder im Rahmen von Flugmodell-Vereinen und -Vereinigungen gemäß Art. 16 der Durchführungsverordnung (EU) Nr. 2019/947 zuzüglich des Aufwandes gemäß TP 92 | 331 |
 | 59b. Erteilung einer Bewilligung für den grenzüberschreitenden Einflug ausländischer unbemannter Luftfahrzeuge gemäß § 24k LFG zuzüglich des Aufwands gemäß TP 92 | 331 |
 | 59c. Erteilung einer Bewilligung für den Betrieb von unbemannten Freiballonen gemäß § 17 Abs. 1 und 2 der Luftverkehrsregeln 2014 – LVR 2014, BGBl. II Nr. 297/2014, in der jeweils geltenden Fassung, zuzüglich des Aufwands gemäß TP 92 | 331 |
-| 59d. Online-Registrierung eines Betreibers von UAS gemäß Art. 14 der Durchführungsverordnung (EU) Nr. 2019/947 | 33 |
+| 59d. Online-Registrierung eines Betreibers von UAS gemäß Art. 14 der Durchführungsverordnung (EU) Nr. 2019/947 | 39 |
 | 59e. Änderung einer Bewilligung gemäß TP 59a. zuzüglich des Aufwands gemäß TP 92 | 109 |
 | 59f. Überprüfung einer Betriebserklärung einschließlich Eingangsbestätigung für den Betrieb von UAS gemäß den anzuwendenden unionsrechtlichen Regelungen in der speziellen Kategorie auf Grund eines Standardszenarios gemäß Art. 5 Abs. 5 der Durchführungsverordnung (EU) Nr. 2019/947 | 109 |
 | 59g. Überprüfung der Änderung einer Betriebserklärung gemäß TP 59f | 79 |
