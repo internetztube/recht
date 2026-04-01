@@ -88,6 +88,11 @@ language_status: "official"
 
 § 4b. Studierenden mit ukrainischer Staatsangehörigkeit an Universitäten gemäß § 1 Z 1 ist der Studienbeitrag für das Sommersemester 2026 zu erlassen bzw. rückzuerstatten.
 
+## § 4c
+<!-- {"label":"§ 4c","id":"NOR40276874","since":"2026-04-01","amended_by":"BGBl. II Nr. 76/2026"} -->
+
+§ 4c. Studierenden mit ukrainischer Staatsangehörigkeit an Pädagogischen Hochschulen gemäß § 1 Z 2 ist der Studienbeitrag für das Sommersemester 2026 zu erlassen bzw. rückzuerstatten. § 4a letzter Satz findet Anwendung.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40246756","since":"2022-08-09","amended_by":"BGBl. II Nr. 301/2022"} -->
 
@@ -105,7 +110,7 @@ language_status: "official"
 § 6. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der geltenden Fassung anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40276197","since":"2026-02-19","amended_by":"BGBl. II Nr. 28/2026"} -->
+<!-- {"label":"§ 7","id":"NOR40276875","since":"2026-04-01","amended_by":"BGBl. II Nr. 76/2026"} -->
 
 **Inkrafttreten**
 § 7. (1) Diese Verordnung tritt mit 1. Juli 2019 in Kraft und ist erstmals für die Einhebung des Studienbeitrages für das Sommersemester 2020 anzuwenden.
@@ -116,6 +121,7 @@ language_status: "official"
 (6) § 4a samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 205/2024 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (7) § 4a erster Satz in der Fassung der Verordnung BGBl. II Nr. 23/2025 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (8) § 4b in der Fassung der Verordnung BGBl. II Nr. 28/2026 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(9) Der Titel sowie § 4c in der Fassung der Verordnung BGBl. II Nr. 76/2026 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40216323","since":"2019-07-01"} -->
