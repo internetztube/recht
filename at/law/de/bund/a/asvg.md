@@ -197,7 +197,7 @@ gemäß BGBl. II Nr. 417/2024 für 2025: 551,1 €)
 § 6. Die Gleichwertigkeit der Anwartschaft auf Ruhe- und Versorgungsgenüsse mit den Leistungen der Pensions- oder Unfallversicherung im Sinne des § 5 Abs. 1 Z. 3 ist als gegeben anzunehmen, wenn die Anwartschaft auf bundesgesetzlicher oder einer der bundesgesetzlichen Regelung gleichartigen landesgesetzlichen Regelung beruht. Andernfalls entscheidet das Bundesministerium für soziale Verwaltung über die Gleichwertigkeit, wobei die Gesamtansprüche mit Rücksicht auf den besonderen Personenkreis nach Billigkeit zu veranschlagen sind. Die Gleichwertigkeit ist jedenfalls nicht gegeben, wenn auf die vom Dienstgeber zugesicherten Ruhe- und Versorgungsgenüsse nach den hiefür maßgebenden dienstrechtlichen Bestimmungen Leistungen aus der Pensions- beziehungsweise Unfallversicherung anzurechnen sind.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40264325","since":"2023-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
+<!-- {"label":"§ 7","id":"NOR40276428","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
 
 **Teilversicherung von im § 4 genannten Personen.**
 § 7. Nur in den nachstehend angeführten Versicherungen sind von den im § 4 genannten Personen auf Grund dieses Bundesgesetzes versichert (teilversichert):
@@ -227,7 +227,7 @@ gemäß BGBl. II Nr. 417/2024 für 2025: 551,1 €)
     - cc) deren Dienstverhältnis auf dem Landesvertragslehrpersonengesetz 1966 (LVG), BGBl. Nr. 172/1966, mit Ausnahme der Lehrer/innen des Bundeslandes Wien, oder auf dem Land- und forstwirtschaftlichen Landesvertragslehrpersonengesetz (LLVG), BGBl. Nr. 244/1969, beruht und nach Ablauf des 31. Dezember 2000 begründet wird;
   - d) die Bediensteten der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau;
   - e) die ArbeitnehmerInnen der Universitäten nach dem Universitätsgesetz 2002;
-  - f. Dienstnehmer hinsichtlich einer Beschäftigung in einem Dienstverhältnis zu einer der im § 5 Abs. 1 Z 3 lit. a bezeichneten Gebietskörperschaften sowie von solchen Körperschaften verwalteten Betrieben, Anstalten, Stiftungen und Fonds oder zu einem anderen Dienstgeber – ausgenommen die unkündbaren Bediensteten der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau sowie die Mitglieder von unabhängigen Verwaltungssenaten gemäß § 5 Abs. 1 Z 12 –, wenn
+  - f. Dienstnehmer hinsichtlich einer Beschäftigung in einem Dienstverhältnis zu einer der im § 5 Abs. 1 Z 3 lit. a bezeichneten Gebietskörperschaften sowie von solchen Körperschaften verwalteten Betrieben, Anstalten, Stiftungen und Fonds oder zu einem anderen Dienstgeber – ausgenommen die unkündbaren Bediensteten der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau sowie die Mitglieder eines Landesverwaltungsgerichtes gemäß § 5 Abs. 1 Z 12 –, wenn
     - aa. sie in dieser Beschäftigung nach den Vorschriften über die Krankenversicherung öffentlich Bediensteter versichert sind oder wenn ihnen durch eine eigene Krankenfürsorgeeinrichtung des Dienstgebers mindestens die Leistungen der Krankenversicherung öffentlich Bediensteter gesichert sind und
     - bb. ihnen aus ihrem Dienstverhältnis keine Anwartschaft auf Ruhe- und Versorgungsgenüsse im Sinne des § 5 Abs. 1 Z 3 lit. b und des § 6 zusteht;
   - g. die bei Eisenbahnen im Sinne des 1. Teiles des Eisenbahngesetzes 1957, BGBl. Nr. 60, Beschäftigten, soweit diese Eisenbahnen – unabhängig von der Rechtsform des Betriebes bzw. Unternehmens – dem öffentlichen Verkehr dienen und Personen oder Sachgüter befördern;
@@ -243,18 +243,18 @@ gemäß BGBl. II Nr. 417/2024 für 2025: 551,1 €)
 - 5. in der Pensionsversicherung überdies Lehrlinge, sofern sie nach den Vorschriften über die Krankenversicherung öffentlich Bediensteter bei der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau versichert sind.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40264328","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
+<!-- {"label":"§ 8","id":"NOR40276429","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
 
 **Sonstige Teilversicherung.**
 § 8. (1) Nur in den nachstehend angeführten Versicherungen sind überdies auf Grund dieses Bundesgesetzes versichert (teilversichert):
 - 1. in der Krankenversicherung
   - a) die Bezieher einer Pension aus der Pensionsversicherung nach diesem Bundesgesetz und die Bezieher von Übergangsgeld gemäß § 306, wenn die Pension gemäß § 86 Abs. 3 Z 2 letzter Satz nicht angefallen ist und sie nicht gemäß § 4 Abs. 1 Z 8 versichert sind, mit Ausnahme
-    - aa) der im § 1 Abs. 1 Z 18 B-KUVG genannten Personen und
+    - aa) der im § 1 Abs. 1 Z 18, 29 und 30 B-KUVG genannten Personen und
     - bb) der nach § 4 B-KUVG versicherten Personen, soweit ihre Pension nach diesem Bundesgesetz einen Bestandteil des Ruhe(Versorgungs)bezuges bildet, der von einer im § 4 zweiter Satz B-KUVG genannten Einrichtung gewährt wird;
     - cc) der Personen, die einem Betrieb, für den zum 31. Dezember 2019 eine Betriebskrankenkasse errichtet war, zugehörig waren, wenn und solange sie im Erkrankungsfall gegenüber einer auf Betriebsvereinbarung beruhenden betrieblichen Gesundheitseinrichtung nach den §§ 5a und 5b Anspruch auf Leistungen haben, die den Leistungen nach diesem Bundesgesetz gleichartig oder zumindest annähernd gleichwertig sind;
-  - b) die Bezieher einer laufenden Geldleistung aus der zusätzlichen Pensionsversicherung bei den im § 479 genannten Instituten, sofern sie nicht bereits nach lit. a versichert sind,
+(Anm.: lit. b aufgehoben durch Art. 1 Z 3, BGBl. I Nr. 14/2026)
   - c) Personen, die aufgrund des Wehrgesetzes 2001 Präsenz- oder Ausbildungsdienst leisten – ausgenommen die in lit. e genannten Personen –, soweit sie nicht nach diesem oder einem anderen Bundesgesetz in der Krankenversicherung pflichtversichert sind,
-  - d) die BezieherInnen von Rehabilitationsgeld (§ 143a) mit Ausnahme der im § 1 Abs. 1 Z 17 bis 19 und 21 bis 23 BKUVG genannten Personen,
+  - d) die BezieherInnen von Rehabilitationsgeld (§ 143a) mit Ausnahme der im § 1 Abs. 1 Z 17 bis 19, 21 bis 23, 29 und 30 B-KUVG genannten Personen,
   - e) Ausbildungsdienst Leistende nach dem Wehrgesetz 2001 ab dem 13. Monat des Ausbildungsdienstes,
   - f) BezieherInnen von Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz (KBGG), BGBl. I Nr. 103/2001, wenn nach § 28 KBGG ein Krankenversicherungsträger nach diesem Bundesgesetz zuständig ist,
   - g) Bezieher von Familienzeitbonus nach dem Familienzeitbonusgesetz (FamZeitbG), BGBl. I Nr. 53/2016, wenn nach § 4 FamZeitbG ein Krankenversicherungsträger nach diesem Bundesgesetz zuständig ist,
@@ -909,13 +909,13 @@ Ebenso kann die Trägerkonferenz mit einer Mehrheit von drei Vierteln ihrer Mitg
 (4) Näheres über die Organisation und Technik des ELSY sowie über seine Verwendung ist durch Verordnung des Dachverbandes nach Maßgabe der technischen Entwicklung und der volkswirtschaftlichen Zweckmäßigkeit von Chipkartensystemen zu regeln. Diese Verordnung bedarf der Zustimmung des Bundesministers für Arbeit, Gesundheit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen. Sie ist im Internet zu verlautbaren (§ 30a Abs. 4).
 
 ## § 31c
-<!-- {"label":"§ 31c","id":"NOR40269754","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 31c","id":"NOR40276841","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
 
 **Service-Entgelt**
 § 31c. (1) Eine innerhalb des ELSY zu verwendende Chipkarte (insbesondere die ecard) hat alle Arten von Krankenscheinen (Krankenkassenschecks, Behandlungsscheine, Patientenscheine, Arzthilfescheine) zu ersetzen. Sie ist zu diesem Zweck ab dem Zeitpunkt ihrer Verfügbarkeit bei jeder Inanspruchnahme eines/einer mit der entsprechenden technischen Infrastruktur ausgestatteten Vertragspartners/Vertragspartnerin (§§ 338 ff.) vorzulegen. Die Bundesministerin für Gesundheit und Frauen ist ermächtigt, im Einführungszeitraum regional jeweils den Zeitpunkt festzulegen, ab dem von der Vorlage des Krankenscheines wegen der gesicherten Verfügbarkeit der technischen Infrastruktur der ecard abzusehen ist.
 (2) Für die ecard ist vom Versicherten/von der Versicherten ein Service-Entgelt von 25 Euro (Anm. 1) pro Kalenderjahr für Rechnung des Versicherungsträgers zu zahlen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals mit 1. Jänner 2026, der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag. Der vervielfachte Betrag ist auf fünf Cent zu runden. Das Service-Entgelt ist nicht zu zahlen von
 (Anm.: Z 1 aufgehoben durch Art. 28 Z 2, BGBl. I Nr. 25/2025)
-- 2. Versicherten nach § 479a Abs. 1 Z 2,
+(Anm.: Z 2 aufgehoben durch Art. 1 Z 5, BGBl. I Nr. 14/2026)
 - 3. Bezieherinnen und Beziehern von Sonderunterstützung nach § 1 Abs. 1 des Sonderunterstützungsgesetzes, BGBl. Nr. 642/1973,
 - 4. Personen, die eine einkommensabhängige Rentenleistung nach dem Kriegsopferversorgungsgesetz 1957, dem Heeresversorgungsgesetz oder dem Opferfürsorgegesetz beziehen,
 - 5. in der Krankenversicherung der Kriegshinterbliebenen sowie in der Krankenversicherung der Hinterbliebenen nach dem Heeresversorgungsgesetz versicherten Personen,
@@ -940,7 +940,7 @@ Ebenso kann die Trägerkonferenz mit einer Mehrheit von drei Vierteln ihrer Mitg
 (4) Auf das Service-Entgelt sind die Vorschriften über die allgemeinen Beiträge entsprechend anzuwenden. Der Dachverband kann für die Einhebung und Abfuhr der Service-Entgelte abweichende Bestimmungen in den Richtlinien nach § 31 Abs. 5 Z 34 vorsehen.
 (5) Das Service-Entgelt ist auf Antrag der/des Betroffenen vom Krankenversicherungsträger rückzuerstatten,
 - 1. wenn es für eine Person nach Abs. 2 Z 1 bis 7 eingehoben wurde;
-- 2. wenn es für eine am 15. November eines Jahres nach diesem Bundesgesetz krankenversicherte Person eingehoben wurde, deren Pensionsstichtag (§ 223 Abs. 2 ASVG oder § 113 Abs. 2 GSVG) vor dem 1. April des folgenden Kalenderjahres liegt;
+(Anm.: Z 2 aufgehoben durch Art. 28 Z 2b, BGBl. I Nr. 25/2025)
 - 3. wenn es in sonstigen Fällen für eine Person eingehoben wurde, die nicht zur Zahlung des Service-Entgelts verpflichtet ist;
 - 4. im Ausmaß des über Abs. 2 hinausgehenden Betrages, wenn es für eine Person für ein Kalenderjahr mehrfach eingehoben wurde.
 (____________________
@@ -2373,7 +2373,7 @@ zu entsenden. Bei der Entsendung ist das Verhältnis der Finanzierungsverantwort
 (3) Wurde in einem gerichtlichen Todeserklärungsverfahren als Zeitpunkt des Todes ein früherer Zeitpunkt als der nach Abs. 2 anzunehmende Zeitpunkt festgestellt, so gilt der im gerichtlichen Verfahren festgestellte Zeitpunkt als Todestag.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR40206224","since":"2018-07-01","amended_by":"BGBl. I Nr. 54/2018"} -->
+<!-- {"label":"§ 88","id":"NOR40276430","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
 
 **Verwirkung des Leistungsanspruches.**
 § 88. (1) Ein Anspruch auf Geldleistungen aus dem betreffenden Versicherungsfall steht nicht zu
@@ -2382,7 +2382,7 @@ zu entsenden. Bei der Entsendung ist das Verhältnis der Finanzierungsverantwort
 (1a) Ein Anspruch auf Wiedereingliederungsgeld nach § 143d Abs. 4 steht nicht zu, wenn der Versicherungsfall der Arbeitsunfähigkeit infolge Krankheit aus den im Abs. 1 Z 1 und 2 genannten Gründen eintritt.
 (2) In den Fällen des Abs. 1 und 1a gebühren den im Inland wohnenden bedürftigen Angehörigen des Versicherten, wenn ihr Unterhalt mangels anderweitiger Versorgung vorwiegend von diesem bestritten worden ist und nicht ihre Beteiligung an den im Abs. 1 bezeichneten Handlungen – im Falle der Z. 2 durch rechtskräftiges Strafurteil – festgestellt ist,
 - a) aus der Krankenversicherung die Hälfte des Krankengeldes oder des Rehabilitationsgeldes, das der versicherten Person gebührt hätte,
-- b) aus der Unfall- und Pensionsversicherung bei Zutreffen der übrigen Voraussetzungen die Hinterbliebenenrenten; in der Unfallversicherung ist hiebei anzunehmen, daß der Tod des Versehrten als Folge eines Arbeitsunfalles eingetreten sei, doch dürfen diese Hinterbliebenenrenten bei Lebzeiten des Versehrten zeitlich und der Höhe nach das Ausmaß der verwirkten Leistungen nicht übersteigen. Den Leistungsansprüchen der Hinterbliebenen nach dem Ableben des Versicherten (Versehrten) wird hiedurch nicht vorgegriffen.
+- b) aus der Unfall- und Pensionsversicherung bei Zutreffen der übrigen Voraussetzungen die Hinterbliebenenrenten(pensionen); in der Unfallversicherung ist hiebei anzunehmen, daß der Tod des Versehrten als Folge eines Arbeitsunfalles eingetreten sei, doch dürfen diese Hinterbliebenenrenten bei Lebzeiten des Versehrten zeitlich und der Höhe nach das Ausmaß der verwirkten Leistungen nicht übersteigen. Den Leistungsansprüchen der Hinterbliebenen nach dem Ableben des Versicherten (Versehrten) wird hiedurch nicht vorgegriffen.
 (3) Das Erfordernis eines rechtskräftigen Strafurteiles entfällt, wenn ein solches wegen des Todes, der Abwesenheit oder eines anderen in der betreffenden Person liegenden Grundes nicht gefällt werden kann.
 
 ## § 89
@@ -2459,11 +2459,11 @@ zu entsenden. Bei der Entsendung ist das Verhältnis der Finanzierungsverantwort
 § 96. Das Ruhen von Renten- und Pensionsansprüchen wird mit dem Tag des Eintritts des Ruhensgrundes wirksam. Die Renten bzw. Pensionen sind von dem Tag an wieder zu gewähren, mit dem der Ruhensgrund weggefallen ist.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR40178761","since":"2012-06-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 97","id":"NOR40276431","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
 
-**Wirksamkeitsbeginn von Änderungen in den Rentenansprüchen aus der Unfall- und Pensionsversicherung.**
+**Wirksamkeitsbeginn von Änderungen in den Renten (Pensions)ansprüchen aus der Unfall- und Pensionsversicherung**
 § 97. (1) Die Erhöhung einer Pension aus der Pensionsversicherung bzw. eine wiederzuerkannte oder neu festgestellte Versehrtenrente (§ 183) wird mit dem Zeitpunkt der Anmeldung des Anspruches bzw. der Einleitung des amtswegigen Verfahrens wirksam.
-(2) Die Erhöhung der Witwen(Witwer)rente aus der Unfallversicherung wegen Krankheit oder anderer Gebrechen ist auch für die Zeit der Minderung der Erwerbsfähigkeit vor der Anmeldung des Anspruches, längstens jedoch bis zu drei Monaten vor der Anmeldung zu gewähren. Das gleiche gilt in der Unfall- und in der Pensionsversicherung für die Erhöhung von Waisenrenten, für die Erhöhung von Renten infolge Zuerkennung von Kinderzuschüssen sowie für die Weitergewährung von Kinderzuschüssen oder Waisenrenten.
+(2) Die Erhöhung der Witwen(Witwer)rente aus der Unfallversicherung wegen Krankheit oder anderer Gebrechen ist auch für die Zeit der Minderung der Erwerbsfähigkeit vor der Anmeldung des Anspruches, längstens jedoch bis zu drei Monaten vor der Anmeldung zu gewähren. Das gleiche gilt in der Unfall- und in der Pensionsversicherung für die Erhöhung von Waisenrenten(pensionen), für die Erhöhung von Renten (Pensionen) infolge Zuerkennung von Kinderzuschüssen sowie für die Weitergewährung von Kinderzuschüssen oder Waisenrenten(pensionen).
 (3) Die Herabsetzung einer Rente (Pension) wird, wenn der Herabsetzungsgrund in der Wiederherstellung oder Besserung des körperlichen oder geistigen Zustandes des Rentners (Pensionisten) oder seines Kindes (§ 252 Abs. 2 Z 3) gelegen ist, mit dem Ablauf des Kalendermonates wirksam, der auf die Zustellung des Bescheides folgt, sonst mit dem Ende des Kalendermonates, in dem der Herabsetzungsgrund eingetreten ist.
 
 ## § 98
@@ -2544,14 +2544,14 @@ zu entsenden. Bei der Entsendung ist das Verhältnis der Finanzierungsverantwort
 (3) Ist im Zeitpunkt des Todes des Anspruchsberechtigten eine fällige Geldleistung noch nicht ausgezahlt, ist die Aufrechnung nach Abs. 1 Z. 1 und 2 ohne Begrenzung bis zur vollen Höhe der noch nicht ausgezahlten Geldleistung zulässig.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR40206226","since":"2018-07-01","amended_by":"BGBl. I Nr. 54/2018"} -->
+<!-- {"label":"§ 104","id":"NOR40276432","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
 
 **Auszahlung der Leistungen.**
 § 104. (1) Die laufenden Geldleistungen aus der Krankenversicherung, ferner das Familien- und Taggeld aus der Unfallversicherung sowie das Versehrtengeld gemäß § 212 Abs. 1 werden wöchentlich im nachhinein ausgezahlt. Die Satzung kann bestimmen, daß die Auszahlung auch für längere, längstens vier Wochen betragende Zeiträume im nachhinein vorgenommen wird. Sie kann weiters bestimmen, dass das Rehabilitationsgeld und das Wiedereingliederungsgeld monatlich im Nachhinein am Ersten des Folgemonats auszuzahlen ist. Die laufenden Geldleistungen aus der Krankenversicherung können, wenn die Leistungspflicht dem Grunde nach feststeht und dies im wirtschaftlichen Interesse des Versicherten liegt, vom Versicherungsträger bevorschußt werden.
 (2) Die Renten (Pensionen) und das Übergangsgeld aus der Unfall- und Pensionsversicherung werden monatlich im nachhinein am Ersten des Folgemonats ausgezahlt. Fällt der Auszahlungstermin der genannten Leistungen auf einen Samstag, Sonntag oder gesetzlichen Feiertag, so sind diese Leistungen so zeitgerecht anzuweisen, daß sie an dem diesen Tagen vorhergehenden Werktag dem Leistungsbezieher zur Verfügung stehen. Die Versicherungsträger können bei der baren Überweisung die Auszahlung auf einen anderen Tag als den Monatsersten vorverlegen.
 (3) Einmalige Geldleistungen sind binnen zwei Wochen nach der Feststellung der Anspruchsberechtigung auszuzahlen.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 67/2001)
-(5) Auf Verlangen des Versicherungsträgers haben die Anspruchsberechtigten Lebens- oder Witwen(Witwer)schafts- oder Hinterbliebenenbestätigungen beizubringen. Solange diese Bestätigungen nicht beigebracht sind, können die Renten zurückgehalten werden.
+(5) Auf Verlangen des Versicherungsträgers haben die Anspruchsberechtigten Lebens- oder Witwen(Witwer)schafts- oder Hinterbliebenenbestätigungen beizubringen. Solange diese Bestätigungen nicht beigebracht sind, können die Renten (Pensionen) zurückgehalten werden.
 (6) Die Geldleistungen sind bargeldlos zu erbringen, wenn und so lange der (die) Anspruchsberechtigte nicht ausdrücklich Barzahlung verlangt. Gebühren für die Auszahlung (Überweisung) von Geldleistungen aus der Unfall- und Pensionsversicherung sind vom Versicherungsträger zu tragen. Das gleiche gilt in der Krankenversicherung für die Auszahlung (Überweisung) der Geldleistungen sowie der anstelle von Sachleistungen gewährten Erstattungsbeträge. Bei Anspruch auf Ausgleichszulage kann die Leistung für die Dauer des Verfahrens nach § 292 Abs. 14 bar ausgezahlt werden.
 (7) Die Träger der Pensionsversicherung können sich verpflichten, Geldleistungen der Länder (zB Heizkostenzuschüsse) gegen entsprechende Abgeltung der vollen Kosten zusammen mit den Pensionen auszuzahlen.
 
@@ -2567,11 +2567,11 @@ zu entsenden. Bei der Entsendung ist das Verhältnis der Finanzierungsverantwort
 (5) Ein schriftlicher Bescheid ist nur im Falle der Ablehnung und auch dann nur auf Begehren des Pensions(Renten)berechtigten zu erteilen.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR40206235","since":"2018-08-15","amended_by":"BGBl. I Nr. 59/2018"} -->
+<!-- {"label":"§ 106","id":"NOR40276433","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
 
 **Zahlungsempfänger.**
 § 106. (1) Leistungen werden an den Anspruchsberechtigten ausgezahlt. Ist der Anspruchsberechtigte minderjährig, so ist die Leistung dem gesetzlichen Vertreter auszuzahlen. Mündige Minderjährige sind jedoch für Leistungen, die ihnen auf Grund ihrer eigenen Versicherung zustehen, selbst empfangsberechtigt. In den Fällen des § 361 Abs. 2 dritter Satz ist die Leistung unmittelbar an den Antragsteller auszuzahlen. Ist der/die volljährige Anspruchsberechtigte nicht geschäftsfähig, so ist seiner/ihrer gesetzlichen Vertretung (§ 1034 ABGB) die Leistung auszuzahlen, wenn die Angelegenheiten, mit deren Besorgung sie betraut worden ist, die Empfangnahme der Leistung umfassen.
-(2) Wird wahrgenommen, daß Waisenrenten oder Kinderzuschüsse vom Zahlungsempfänger nicht zugunsten des Kindes verwendet werden, so kann der Versicherungsträger mit Zustimmung des Pflegschaftsgerichtes einen anderen Zahlungsempfänger bestellen.
+(2) Wird wahrgenommen, dass Waisenrenten(pensionen) oder Kinderzuschüsse vom Zahlungsempfänger nicht zugunsten des Kindes verwendet werden, so kann der Versicherungsträger mit Zustimmung des Pflegschaftsgerichtes einen anderen Zahlungsempfänger bestellen.
 
 ## § 107
 <!-- {"label":"§ 107","id":"NOR40121008","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
@@ -3154,12 +3154,12 @@ Anm. 1: Art. 1 Z 17 der Novelle BGBl. I Nr. 100/2018 lautet: „In der jeweils g
 (5) Befindet sich ein Versicherter (Angehöriger) in Anstaltspflege, so besteht für diese Zeit kein Anspruch auf Leistungen der Krankenbehandlung, soweit die entsprechenden Leistungen nach dem Bundesgesetz über Krankenanstalten und Kuranstalten, im Rahmen der Anstaltspflege zu gewähren sind.
 
 ## § 134
-<!-- {"label":"§ 134","id":"NOR40110970","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
+<!-- {"label":"§ 134","id":"NOR40276434","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
 
 **Dauer der Krankenbehandlung.**
 § 134. (1) Die Krankenbehandlung wird während der Versicherung für die Dauer der Krankheit ohne zeitliche Begrenzung gewährt.
 (2) Besteht die Notwendigkeit der Krankenbehandlung für eine Erkrankung, die vor dem Ende der Versicherung oder vor dem Ende des Anspruches auf eine der im § 122 Abs. 2 Z. 1 genannten Leistungen eingetreten ist, über diesen Zeitpunkt hinaus, so wird für diese Erkrankung, solange es sich um ein und denselben Versicherungsfall handelt, die Krankenbehandlung ohne zeitliche Begrenzung gewährt.
-(3) Für Versicherungsfälle, die nach dem Ende der Versicherung eintreten, sind die Leistungen der Krankenbehandlung sowie der chirurgischen und konservierenden Zahnbehandlung an die im § 122 Abs. 2 Z 2 bis 4 und Abs. 3a bezeichneten Personen, auch für deren Familienangehörige, längstens durch 26 Wochen zu gewähren.
+(3) Für Versicherungsfälle, die nach dem Ende der Versicherung eintreten, sind die Leistungen der Krankenbehandlung sowie der chirurgischen und konservierenden Zahnbehandlung an die im § 122 Abs. 2 Z 2 und 3 und Abs. 3a bezeichneten Personen, auch für deren Familienangehörige, längstens durch 26 Wochen zu gewähren.
 
 ## § 135
 <!-- {"label":"§ 135","id":"NOR40265288","since":"2025-01-01","amended_by":"BGBl. I Nr. 145/2024"} -->
@@ -3224,7 +3224,7 @@ gemäß BGBl. II Nr. 417/2024 für 2025: 7,55 €)
 (9) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten, die im Zusammenhang mit der körpergerechten Anpassung von Heilbehelfen erwachsen, gilt § 135 Abs. 4 und 5 entsprechend.
 
 ## § 138
-<!-- {"label":"§ 138","id":"NOR40262581","since":"2022-09-01","amended_by":"BGBl. I Nr. 64/2024"} -->
+<!-- {"label":"§ 138","id":"NOR40276435","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
 
 **3. UNTERABSCHNITT.**
 **Krankengeld.**
@@ -3233,7 +3233,7 @@ gemäß BGBl. II Nr. 417/2024 für 2025: 7,55 €)
 (2) Vom Anspruch auf Krankengeld sind ausgeschlossen:
 - a) Lehrlinge ohne Entgelt,
 - b) die gemäß § 4 Abs. 1 Z. 3 pflichtversicherten, nicht als Dienstnehmer beschäftigten Personen sowie die gemäß § 4 Abs. 1 Z. 4 und 5 und gemäß § 7 Z. 1 lit. e pflichtversicherten, in Ausbildung stehenden Personen ohne Bezüge,
-- c) in der Krankenversicherung der Rentner Bezieher einer Rente aus der Pensionsversicherung gemäß § 8 Abs. 1 Z. 1,
+- c) in der Krankenversicherung der Pensionisten Bezieher einer Pension aus der Pensionsversicherung gemäß § 8 Abs. 1 Z 1,
 - d) gemäß § 9 in die Krankenversicherung einbezogene Personen;
 - e) die nach § 4 Abs. 1 Z 11 und § 8 Abs. 1 Z 4a pflichtversicherten Personen;
 - f) die nach § 8 Abs. 1 Z 1 lit. d Teilversicherten;
@@ -3244,7 +3244,7 @@ gemäß BGBl. II Nr. 417/2024 für 2025: 7,55 €)
 (3) Nach Abs. 1 Anspruchsberechtigte, die Pflichtmitglieder der Tierärztekammern und die der Österreichischen Zahnärztekammer angehörenden Dentisten/Dentistinnen haben den Beginn der Arbeitsunfähigkeit infolge Krankheit dem Versicherungsträger innerhalb einer Woche zu melden. Die Meldung der Arbeitsunfähigkeit durch den behandelnden Arzt oder durch eine Krankenanstalt ist der Meldung durch den Anspruchsberechtigten gleichzuhalten.
 
 ## § 139
-<!-- {"label":"§ 139","id":"NOR40178771","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 139","id":"NOR40276436","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
 
 **Dauer des Krankengeldanspruches.**
 § 139. (1) Krankengeldanspruch besteht für ein und denselben Versicherungsfall bis zur Dauer von 26 Wochen, auch wenn während dieser Zeit zu der Krankheit, die die Arbeitsunfähigkeit zuerst verursachte, eine neue Krankheit hinzugetreten ist. Wenn der (die) Anspruchsberechtigte innerhalb der letzten zwölf Monate vor dem Eintritt des Versicherungsfalles mindestens sechs Monate in der Krankenversicherung versichert war, verlängert sich für diese Personen, ausgenommen für die nach § 122 Abs. 2 Z 2 und 3 Anspruchsberechtigten, die Dauer auf bis zu 52 Wochen.
@@ -3253,7 +3253,7 @@ gemäß BGBl. II Nr. 417/2024 für 2025: 7,55 €)
 (2b) Durch die Satzung kann Personen, bei denen die Höchstdauer ihres Krankengeldanspruches abgelaufen und noch kein neuer Krankengeldanspruch entstanden ist, für die Dauer notwendiger, unaufschiebbarer stationärer Aufenthalte (Krankenhaus- sowie Rehabilitationsaufenthalte im Anschlussheilverfahren) ein Krankengeld in der zuletzt bezogenen Höhe gewährt werden.
 (3) Entsteht nach Wegfall des Krankengeldanspruches vor Ablauf der Höchstdauer neuerlich, und zwar innerhalb von 13 Wochen, infolge der Krankheit, für die der weggefallene Krankengeldanspruch bestanden hat, ein Anspruch auf Krankengeld, so werden die Anspruchszeiten für diese Krankheitsfälle zur Feststellung der Höchstdauer zusammengerechnet; die neuerliche mit Arbeitsunfähigkeit verbundene Erkrankung gilt als Fortsetzung der vorausgegangenen Erkrankung. Für Bezieher/innen einer Leistung nach dem AlVG, dem ÜHG und dem AMSG gebührt das Krankengeld auch diesfalls erst ab dem vierten Tag der Arbeitsunfähigkeit infolge Krankheit.
 (4) Ist mit dem Wegfall des Krankengeldanspruches die Höchstdauer abgelaufen, so kann ein neuer Anspruch auf Krankengeld infolge der Krankheit, für die der weggefallene Krankengeldanspruch bestanden hat, erst wieder entstehen, wenn der Erkrankte in der Zwischenzeit durch mindestens 13 Wochen in einer den Anspruch auf Krankengeld eröffnenden gesetzlichen Krankenversicherung oder durch mindestens 52 Wochen in einer sonstigen gesetzlichen Krankenversicherung versichert war. Liegen Zeiten einer den Anspruch auf Krankengeld eröffnenden gesetzlichen Krankenversicherung und einer sonstigen gesetzlichen Krankenversicherung vor, so entsteht ein neuer Anspruch, wenn die Zusammenrechnung dieser Zeiten 13 Wochen ergibt, wobei Zeiten einer sonstigen gesetzlichen Krankenversicherung mit einem Viertel der tatsächlich zurückgelegten Dauer zu berücksichtigen sind.
-(5) Die Dauer des Anspruches auf Krankengeld gemäß Abs. 1 erster Satz wird durch das Entstehen eines Anspruches auf Rente aus dem Versicherungsfall des Alters oder aus einem Versicherungsfall der geminderten Arbeitsfähigkeit oder eine Versehrtenrente aus der Unfallversicherung nicht berührt.
+(5) Die Dauer des Anspruches auf Krankengeld gemäß Abs. 1 erster Satz wird durch das Entstehen eines Anspruches auf Pension aus dem Versicherungsfall des Alters oder aus einem Versicherungsfall der geminderten Arbeitsfähigkeit oder eine Versehrtenrente aus der Unfallversicherung nicht berührt.
 (6) Der Krankenversicherungsträger ist verpflichtet, die versicherte Person sechs Wochen vor Ablauf der Höchstdauer des Krankengeldanspruches über den bevorstehenden Wegfall dieses Anspruches und die sozialversicherungsrechtlichen Möglichkeiten in der Folge zu informieren. Gleichzeitig hat er eine Abschrift dieser Information dem zuständigen Pensionsversicherungsträger zu übermitteln.
 
 ## § 140
@@ -4395,33 +4395,33 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 § 221. Die Pensionsversicherung trifft Vorsorge für die Versicherungsfälle des Alters, der geminderten Arbeitsfähigkeit (Invalidität, Berufsunfähigkeit, Dienstunfähigkeit) und des Todes sowie für die Rehabilitation und für Maßnahmen der Gesundheitsvorsorge.
 
 ## § 222
-<!-- {"label":"§ 222","id":"NOR40191771","since":"2017-01-01","amended_by":"BGBl. I Nr. 38/2017"} -->
+<!-- {"label":"§ 222","id":"NOR40276437","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
 
 **Leistungen der Pensionsversicherung.**
 § 222. (1) In der Pensionsversicherung der Arbeiter und in der Pensionsversicherung der Angestellten sind zu gewähren:
 - 1. aus dem Versicherungsfall des Alters die Alterspension;
 - 2. aus den Versicherungsfällen der geminderten Arbeitsfähigkeit
   - a) medizinische Maßnahmen der Rehabilitation (§§ 253f, 270b),
-  - b) bei Invalidität die Invaliditätsrente aus der Pensionsversicherung der Arbeiter (§ 254),
-  - c) bei Berufsunfähigkeit die Berufsunfähigkeitsrente aus der Pensionsversicherung der Angestellten (§ 271),
+  - b) bei Invalidität die Invaliditätspension aus der Pensionsversicherung der Arbeiter (§ 254),
+  - c) bei Berufsunfähigkeit die Berufsunfähigkeitspension aus der Pensionsversicherung der Angestellten (§ 271),
   - d) berufliche Maßnahmen der Rehabilitation (§§ 253e, 270a);
 - 3. aus dem Versicherungsfall des Todes
-  - a) die Hinterbliebenenrenten (§§ 257, 259, 270),
+  - a) die Hinterbliebenenpensionen (§§ 257, 259, 270),
   - b) die Abfindung (§§ 269, 270).
 (Anm.: Z 4 aufgehoben durch BGBl. Nr. 17/1969)
 (2) In der knappschaftlichen Pensionsversicherung sind zu gewähren:
 - 1. aus den Versicherungsfällen des Alters
   - a) der Knappschaftssold (§ 275),
-  - b) die Knappschaftsaltersrente (§ 276),
+  - b) die Knappschaftsalterspension (§ 276),
 (Anm.: lit. c bis e aufgehoben durch BGBl. I Nr. 71/2003)
 (Anm.: lit. f aufgehoben durch BGBl. I Nr. 43/2000)
 - 2. aus den Versicherungsfällen der geminderten Arbeitsfähigkeit
   - a) medizinische Maßnahmen der Rehabilitation (§ 276f),
-  - b) bei Dienstunfähigkeit die Knappschaftsrente (§ 277),
-  - c) bei Invalidität die Knappschaftsvollrente (§ 279),
+  - b) bei Dienstunfähigkeit die Knappschaftspension (§ 277),
+  - c) bei Invalidität die Knappschaftsvollpension (§ 279),
   - d) berufliche Maßnahmen der Rehabilitation (§ 276e);
 - 3. aus dem Versicherungsfall des Todes
-  - a) die Hinterbliebenenrenten (§ 282),
+  - a) die Hinterbliebenenpensionen (§ 282),
   - b) die Abfindung (§ 291);
 (Anm.: Z 4 aufgehoben durch BGBl. Nr. 17/1969)
 - 5. aus einem der Versicherungsfälle nach Z. 1 bis 3 auch das Bergmannstreuegeld (§ 281).
@@ -5158,10 +5158,10 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 § 259. Die Bestimmungen über die Witwen(Witwer)pension nach den §§ 258, 264 und 265 sind auf hinterbliebene eingetragene PartnerInnen und eingetragene Partnerschaften nach dem EPG sinngemäß anzuwenden.
 
 ## § 260
-<!-- {"label":"§ 260","id":"NOR12093773","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
+<!-- {"label":"§ 260","id":"NOR40276438","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
 
-**Waisenrente.**
-§ 260. Anspruch auf Waisenrente haben nach dem Tode des (der) Versicherten die Kinder im Sinne des § 252 Abs. 1 Z. 1 bis 4 und Abs. 2. Über das vollendete 18. Lebensjahr hinaus wird Waisenrente nur auf besonderen Antrag gewährt.
+**Waisenpension**
+§ 260. Anspruch auf Waisenpension haben nach dem Tode des (der) Versicherten die Kinder im Sinne des § 252 Abs. 1 Z 1 bis 4 und Abs. 2. Über das vollendete 18. Lebensjahr hinaus wird Waisenpension nur auf besonderen Antrag gewährt.
 
 ## § 261
 <!-- {"label":"§ 261","id":"NOR40218687","since":"2019-10-23","amended_by":"BGBl. I Nr. 98/2019"} -->
@@ -5319,9 +5319,9 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 2 616,70 €)
 (3) Werden die Maßnahmen nach Abs. 1 durch Unterbringung in Krankenanstalten, die vorwiegend der Rehabilitation dienen, erbracht, so ist § 302 Abs. 4 anzuwenden.
 
 ## § 271
-<!-- {"label":"§ 271","id":"NOR40190817","since":"2017-01-01","amended_by":"BGBl. I Nr. 29/2017"} -->
+<!-- {"label":"§ 271","id":"NOR40276439","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
 
-**Berufsunfähigkeitsrente.**
+**Berufsunfähigkeitspension**
 § 271. (1) Anspruch auf Berufsunfähigkeitspension hat der (die) Versicherte, wenn
 - 1. die Berufsunfähigkeit (§ 273) auf Grund des körperlichen oder geistigen Zustandes voraussichtlich dauerhaft vorliegt,
 - 2. kein Rechtsanspruch auf zumutbare und zweckmäßige Maßnahmen im Sinne des § 270a besteht,
@@ -5387,9 +5387,9 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 2 616,70 €)
 (3) Werden die Maßnahmen nach Abs. 1 durch Unterbringung in Krankenanstalten, die vorwiegend der Rehabilitation dienen, erbracht, so ist § 302 Abs. 4 anzuwenden.
 
 ## § 277
-<!-- {"label":"§ 277","id":"NOR40147021","since":"2014-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
+<!-- {"label":"§ 277","id":"NOR40276440","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
 
-**Knappschaftsrente.**
+**Knappschaftspension**
 § 277. (1) Anspruch auf Knappschaftspension hat der (die) Versicherte, wenn
 - 1. die Dienstunfähigkeit (§ 278) voraussichtlich sechs Monate andauert oder andauern würde und
 - 2. die Wartezeit erfüllt ist (§ 236).
@@ -5403,9 +5403,9 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 2 616,70 €)
 § 278. Als dienstunfähig gilt der Versicherte, der infolge seines körperlichen oder geistigen Zustandes weder imstande ist, die von ihm bisher verrichtete Tätigkeit noch andere im wesentlichen gleichartige und nicht erheblich geringer entlohnte Tätigkeiten von Personen mit ähnlicher Ausbildung sowie gleichwertigen Kenntnissen und Fähigkeiten auszuüben.
 
 ## § 279
-<!-- {"label":"§ 279","id":"NOR40190819","since":"2017-01-01","amended_by":"BGBl. I Nr. 29/2017"} -->
+<!-- {"label":"§ 279","id":"NOR40276441","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
 
-**Knappschaftsvollrente.**
+**Knappschaftsvollpension**
 § 279. (1) Anspruch auf Knappschaftsvollpension hat der (die) Versicherte, wenn
 - 1. die Invalidität (§ 280) auf Grund des körperlichen oder geistigen Zustandes voraussichtlich dauerhaft vorliegt,
 - 2. kein Rechtsanspruch auf zumutbare und zweckmäßige Maßnahmen im Sinne des § 276e besteht,
@@ -5433,20 +5433,20 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 2 616,70 €)
 § 280b. Anspruch auf Rehabilitationsgeld hat die versicherte Person, wenn vorübergehende Invalidität voraussichtlich im Ausmaß von zumindest sechs Monaten und die Voraussetzungen nach § 279 Abs. 1 Z 2 bis 4 vorliegen. Der Pensionsversicherungsträger hat über das Vorliegen dieser Voraussetzungen auf Grund eines Antrages nach § 361 Abs. 1 letzter Satz mit gesondertem Feststellungsbescheid zu entscheiden. § 223 Abs. 2 gilt entsprechend.
 
 ## § 281
-<!-- {"label":"§ 281","id":"NOR40114495","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 281","id":"NOR40276442","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
 
 **Bergmannstreuegeld.**
 § 281. (1) Fällt eine Leistung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit oder des Alters mit Ausnahme des Knappschaftssoldes an, so besteht auch Anspruch auf die einmalige Leistung des Bergmannstreuegeldes, wenn der Versicherte mindestens ein volles Jahr einer Gewinnungshauertätigkeit oder einer ihr gleichgestellten Tätigkeit (Abs. 3) aufweist und während dieses Jahres Knappschaftssold bezogen hat oder beziehen hätte können.
-(2) Sind im Zeitpunkte des Todes des Versicherten die Voraussetzungen für den Anspruch auf Bergmannstreuegeld gemäß Abs. 1, mit Ausnahme des Anfalles einer der dort bezeichneten Leistungen, gegeben, so steht dieser Anspruch den Angehörigen, die nach dem Versicherten Anspruch auf Hinterbliebenenrente aus der Pensionsversicherung haben, und zwar im Verhältnis der Höhe ihrer Renten zu. Sind solche Angehörige nicht vorhanden, gebührt das Bergmannstreuegeld der Reihe nach folgenden Angehörigen, wenn der Versicherte deren Unterhalt vorwiegend bestritten hat: dem Ehegatten/der Ehegattin oder dem/der eingetragenen PartnerIn, den übrigen Kindern, den Eltern, den Geschwistern; mehreren hienach anspruchsberechtigten Angehörigen gebührt das Bergmannstreuegeld zu gleichen Teilen.
+(2) Sind im Zeitpunkt des Todes des Versicherten die Voraussetzungen für den Anspruch auf Bergmannstreuegeld gemäß Abs. 1, mit Ausnahme des Anfalles einer der dort bezeichneten Leistungen, gegeben, so steht dieser Anspruch den Angehörigen, die nach dem Versicherten Anspruch auf Hinterbliebenenpension aus der Pensionsversicherung haben, und zwar im Verhältnis der Höhe ihrer Pension zu. Sind solche Angehörige nicht vorhanden, gebührt das Bergmannstreuegeld der Reihe nach folgenden Angehörigen, wenn der Versicherte deren Unterhalt vorwiegend bestritten hat: dem Ehegatten/der Ehegattin oder dem/der eingetragenen PartnerIn, den übrigen Kindern, den Eltern, den Geschwistern; mehreren hienach anspruchsberechtigten Angehörigen gebührt das Bergmannstreuegeld zu gleichen Teilen.
 (3) Als Gewinnungshauertätigkeit oder ihr gleichgestellte Tätigkeit gelten die in der Anlage 10 zu diesem Bundesgesetz bezeichneten Arbeiten unter den dort angeführten Voraussetzungen. Eine solche Arbeit gilt für einen nicht dienstunfähigen Versicherten nicht als unterbrochen,
 - a) wenn er aus betrieblichen Gründen eine sonstige Tätigkeit nicht länger als drei Monate im Kalenderjahr ausübt, oder
 - b) wenn er als Mitglied des Betriebsrates von diesen Arbeiten freigestellt worden ist.
 
 ## § 282
-<!-- {"label":"§ 282","id":"NOR12093804","since":"1956-01-01"} -->
+<!-- {"label":"§ 282","id":"NOR40276443","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
 
-**Hinterbliebenenrenten.**
-§ 282. Anspruch auf Hinterbliebenenrenten besteht nach Maßgabe der entsprechend anzuwendenden §§ 257 bis 260.
+**Hinterbliebenenpensionen**
+§ 282. Anspruch auf Hinterbliebenenpensionen besteht nach Maßgabe der entsprechend anzuwendenden §§ 257 bis 260.
 
 ## § 283
 <!-- {"label":"§ 283","id":"NOR40188795","since":"2017-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
@@ -5493,10 +5493,10 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 143,15 €)
 (5) Als monatlicher Leistungszuschlag gebühren für je zwölf Monate wesentlich bergmännischer Tätigkeit oder ihr gleichgestellter Tätigkeit (§ 236 Abs. 6) 0,15% der Bemessungsgrundlage. § 284 Z 1 zweiter Satz ist hiebei anzuwenden.
 
 ## § 286
-<!-- {"label":"§ 286","id":"NOR12093811","since":"1961-01-01","amended_by":"BGBl. Nr. 294/1960"} -->
+<!-- {"label":"§ 286","id":"NOR40276444","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
 
 **Kinderzuschüsse.**
-§ 286. Zu den Leistungen aus den Versicherungsfällen des Alters, ausgenommen den Knappschaftssold, und zur Knappschaftsvollrente werden Kinderzuschüsse gewährt. Für sie gilt § 262 entsprechend.
+§ 286. Zu den Leistungen aus den Versicherungsfällen des Alters, ausgenommen den Knappschaftssold, und zur Knappschaftsvollpension werden Kinderzuschüsse gewährt. Für sie gilt § 262 entsprechend.
 
 ## § 286a
 <!-- {"label":"§ 286a","id":"NOR40264357","since":"2025-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
@@ -6082,14 +6082,14 @@ gelten als Versicherungsmonate im Sinne dieses Bundesgesetzes, wenn sie im Über
 § 320b. Ersatzansprüche der Versicherungsträger untereinander sind, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, bei sonstigem Verlust des Anspruches binnen sechs Jahren von dem Tag an, an dem der Versicherungsträger die letzte Leistung erbracht hat, geltend zu machen.
 
 ## § 321
-<!-- {"label":"§ 321","id":"NOR40211088","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 321","id":"NOR40276445","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
 
 **4. UNTERABSCHNITT.**
 **Zusammenarbeit der Versicherungsträger (des Dachverbandes)**
 **Gegenseitige Verwaltungshilfe.**
 § 321. (1) Die Versicherungsträger und die Abgabenbehörden sind verpflichtet, bei der Erfüllung ihrer Aufgaben einander zu unterstützen; sie haben insbesondere Ersuchen, die zu diesem Zweck an sie ergehen, im Rahmen ihrer sachlichen und örtlichen Zuständigkeit zu entsprechen und auch unaufgefordert anderen Versicherungsträgern und Abgabenbehörden alle Mitteilungen zukommen zu lassen, die für deren Geschäftsbetrieb von Wichtigkeit sind. Die Versicherungsträger haben Anträge und Meldungen, die bei ihnen für andere Versicherungsträger einlangen, fristwahrend weiterzuleiten. Die Verpflichtung zur gegenseitigen Hilfe bezieht sich auch auf die Übermittlung von personenbezogenen Daten im automationsunterstützten Datenverkehr zwischen den Versicherungsträgern, die zur Durchführung des Melde- und Beitragsverfahrens, zur Erbringung von Leistungen sowie zur Durchsetzung von Ersatzansprüchen notwendig sind.
 (2) Die Bestimmungen des Abs. 1 sind entsprechend auf die Beziehungen der Versicherungsträger zum Dachverband und zur Sozialversicherungsanstalt der Selbständigen anzuwenden.
-(3) Gewährt ein Träger der Unfallversicherung einem Berechtigten, der eine Rente aus der Pensionsversicherung bezieht, Rente oder Anstaltspflege aus der Unfallversicherung oder treten Änderungen hierin ein, so ist der Träger der Pensionsversicherung unverzüglich zu benachrichtigen.
+(3) Gewährt ein Träger der Unfallversicherung einem Berechtigten, der eine Pension aus der Pensionsversicherung bezieht, Rente oder Anstaltspflege aus der Unfallversicherung oder treten Änderungen hierin ein, so ist der Träger der Pensionsversicherung unverzüglich zu benachrichtigen.
 
 ## § 322
 <!-- {"label":"§ 322","id":"NOR40211089","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -6152,10 +6152,10 @@ gelten als Versicherungsmonate im Sinne dieses Bundesgesetzes, wenn sie im Über
 - 2. Leistungen der Sozialhilfe, die wegen des Arbeitsunfalles (der Berufskrankheit) gewährt werden, aus den ihnen entsprechenden Leistungen der Unfallversicherung.
 
 ## § 327
-<!-- {"label":"§ 327","id":"NOR40264359","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
+<!-- {"label":"§ 327","id":"NOR40276446","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
 
 **Ersatzleistungen aus der Pensionsversicherung.**
-§ 327. Aus den Renten und dem Übergangsgeld nach § 306 der Pensionsversicherung gebührt dem Träger der Sozialhilfe Ersatz für jede Leistung der Sozialhilfe im Sinne des § 324, für die nicht schon ein Ersatzanspruch nach § 325 oder nach § 326 besteht. Andere Leistungen der Pensionsversicherung als die Renten und das Übergangsgeld nach § 306 dürfen zur Befriedigung des Ersatzanspruches nicht herangezogen werden.
+§ 327. Aus den Pensionen und dem Übergangsgeld nach § 306 der Pensionsversicherung gebührt dem Träger der Sozialhilfe Ersatz für jede Leistung der Sozialhilfe im Sinne des § 324, für die nicht schon ein Ersatzanspruch nach § 325 oder nach § 326 besteht. Andere Leistungen der Pensionsversicherung als die Pensionen und das Übergangsgeld nach § 306 dürfen zur Befriedigung des Ersatzanspruches nicht herangezogen werden.
 
 ## § 328
 <!-- {"label":"§ 328","id":"NOR12093866","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
@@ -6193,11 +6193,11 @@ gelten als Versicherungsmonate im Sinne dieses Bundesgesetzes, wenn sie im Über
 § 330b. Zur Abdeckung der Einnahmen, die den Ländern durch das Verbot des Pflegeregresses nach § 330a entgehen, sind vom Bundesminister für Finanzen aus dem allgemeinen Bundeshaushalt der Untergliederung 21 im Ausmaß von 100 Millionen Euro jährlich im jeweiligen Bundesfinanzgesetz und Bundesfinanzrahmengesetz zusätzlich zur Verfügung zu stellen und den Ländern nach dem gemäß dem Finanzausgleichsgesetz 2017, BGBl. I Nr. 116/2016, für das jeweilige Kalenderjahr ermittelten Schlüssel der Wohnbevölkerung aus dem Pflegefonds zuzuweisen.
 
 ## § 331
-<!-- {"label":"§ 331","id":"NOR12113227","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
+<!-- {"label":"§ 331","id":"NOR40276447","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
 
 **ABSCHNITT III.**
 **Bevorschussung von Pensionen aus der Pensionsversicherung und des Übergangsgeldes aus den Mitteln der Arbeitslosenversicherung**
-§ 331. Hinsichtlich der Bevorschussung der Renten aus der Pensionsversicherung bzw. des Übergangsgeldes aus der Pensions- oder Unfallversicherung aus den Mitteln der Arbeitslosenversicherung, der Rückerstattung solcher Leistungen an die regionale Geschäftsstelle des Arbeitsmarktservice und der Anrechnung auf die nachzuzahlenden Rentenbeträge gelten die einschlägigen Vorschriften des Arbeitslosenversicherungsgesetzes 1977, in der jeweils geltenden Fassung.
+§ 331. Hinsichtlich der Bevorschussung der Pensionen aus der Pensionsversicherung bzw. des Übergangsgeldes aus der Pensions- oder Unfallversicherung aus den Mitteln der Arbeitslosenversicherung, der Rückerstattung solcher Leistungen an die regionale Geschäftsstelle des Arbeitsmarktservice und der Anrechnung auf die nachzuzahlenden Pensionsbeträge gelten die einschlägigen Vorschriften des Arbeitslosenversicherungsgesetzes 1977, in der jeweils geltenden Fassung.
 
 ## § 332
 <!-- {"label":"§ 332","id":"NOR40167636","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
@@ -6464,14 +6464,14 @@ In den Fällen der Z 4 bis 7 kann eine Vertrags-Gruppenpraxis das Erlöschen des
 (2) Die gemäß Abs. 1 festgesetzten Richttarife sind für alle in einem Vertragsverhältnis stehenden freiberuflich tätigen Zahnärzte/Zahnärztinnen und Dentisten/Dentistinnen oder Vertrags-Gruppenpraxen verbindlich.
 
 ## § 343d
-<!-- {"label":"§ 343d","id":"NOR40211105","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 343d","id":"NOR40276448","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
 
 **Zahnärzte/Zahnärztinnen**
 § 343d. (1) Auf die Beziehungen zwischen den Trägern der Krankenversicherung und den Angehörigen des zahnärztlichen Berufs nach dem Zahnärztegesetz finden die Bestimmungen dieses Abschnittes mit der Maßgabe Anwendung, dass
 - 1. an die Stelle der Österreichischen Ärztekammer und der Ärztekammern die Österreichische Zahnärztekammer sowie
 - 2. an die Stelle des Wortes ärztlich das Wort zahnärztlich in der jeweils grammatikalisch anzuwendenden Form tritt,
 - 3. die Beziehungen zwischen den Krankenversicherungsträgern und den Zahnärzt/inn/en sowie den Gruppenpraxen durch jeweils einen bundesweit einheitlichen Gesamtvertrag, der vom Dachverband abzuschließen ist, zu regeln sind und
-- 4. §§ 342 Abs. 1 Z 1a, Abs. 2b und 2c sowie 342b nicht anzuwenden sind.
+- 4. §§ 342 Abs. 1 Z 1a und 342b nicht anzuwenden sind.
 (2) Die Bestimmungen des 3. Unterabschnittes des Abschnittes II des Sechsten Teiles sind mit der Maßgabe anzuwenden, dass
 - 1. in den Verfahren nach den §§ 344 Abs. 2 und 345 zwei Beisitzer/Beisitzerinnen durch die zuständige Landeszahnärztekammer bestellt werden,
 - 2. die Kanzleigeschäfte der in den §§ 344 und 345 vorgesehenen Kommissionen kalenderjährlich abwechselnd von der Österreichischen Gesundheitskasse und den Landeszahnärztekammern jener Länder zu führen sind, in denen die betreffende Kommission eingerichtet ist oder im Einzelfall einzurichten ist.
@@ -7286,10 +7286,13 @@ Vor der Enthebung des Versicherungsvertreters/der Versicherungsvertreterin nach 
 (8) Der Beschwerde gegen die Enthebung eines Versicherungsvertreters/einer Versicherungsvertreterin von seinem/ihrem Amt kommt keine aufschiebende Wirkung zu. Die Aufhebung der Entscheidung über die Enthebung eines Versicherungsvertreters/einer Versicherungsvertreterin wirkt nicht zurück.
 
 ## § 424
-<!-- {"label":"§ 424","id":"NOR40270831","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 424","id":"NOR40276449","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
 
 **Pflichten und Haftung der Versicherungsvertreter/innen**
-§ 424. Die Mitglieder der Verwaltungskörper der Versicherungsträger und des Dachverbandes haben bei der Ausübung ihres Amtes die Rechtsvorschriften zu beachten. Sie sind zur Geheimhaltung, soweit und solange dies aus den in § 6 Abs. 1 des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024, genannten Gründen erforderlich und verhältnismäßig ist, und zur gewissenhaften und unparteiischen Ausübung ihres Amtes verpflichtet. Sie haften unbeschadet des Amtshaftungs- und des Organhaftpflichtgesetzes für jeden Schaden, der dem Versicherungsträger (dem Dachverband) aus der Vernachlässigung ihrer Pflichten erwächst. Die Versicherungsträger (der Dachverband) können auf Ansprüche aus der Haftung nur mit Genehmigung der Aufsichtsbehörde verzichten. Macht ein Versicherungsträger (der Dachverband) trotz mangelnder Genehmigung der Aufsichtsbehörde die Haftung nicht geltend, so kann diese die Haftung anstelle und auf Kosten des Versicherungsträgers (des Dachverbandes) geltend machen.
+§ 424. (1) Die Mitglieder der Verwaltungskörper der Versicherungsträger und des Dachverbandes haben bei der Ausübung ihres Amtes die Rechtsvorschriften zu beachten. Sie sind zur Geheimhaltung, soweit und solange dies aus den in § 6 Abs. 1 des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024, genannten Gründen erforderlich und verhältnismäßig ist, und zur gewissenhaften und unparteiischen Ausübung ihres Amtes verpflichtet. Sie haften unbeschadet des Amtshaftungs- und des Organhaftpflichtgesetzes für jeden Schaden, der dem Versicherungsträger (dem Dachverband) aus der Vernachlässigung ihrer Pflichten erwächst. Die Versicherungsträger (der Dachverband) können auf Ansprüche aus der Haftung nur mit Genehmigung der Aufsichtsbehörde verzichten. Macht ein Versicherungsträger (der Dachverband) trotz mangelnder Genehmigung der Aufsichtsbehörde die Haftung nicht geltend, so kann diese die Haftung anstelle und auf Kosten des Versicherungsträgers (des Dachverbandes) geltend machen.
+(2) Im Falle der Verhängung einer Geldstrafe auf Grund des Verstoßes gegen verwaltungsstrafrechtliche Bestimmungen in Ausübung des Amtes eines Mitglieds eines Verwaltungskörpers ist diese vom Versicherungsträger (Dachverband) zu tragen. Ein Ersatzanspruch gegenüber Mitgliedern der Verwaltungskörper ist nach den Bestimmungen des Organhaftpflichtgesetzes zu beurteilen.
+(3) Bei der Beurteilung der beruflichen Zuverlässigkeit nach bundesgesetzlichen Bestimmungen, die im Rahmen der Zuständigkeit des Bundes gemäß den Artikeln 10 oder 11 des Bundes-Verfassungsgesetzes (BVG), BGBl. Nr. 1/1930, erlassen wurden, sind Verwaltungsübertretungen, die ausschließlich in Ausübung einer Funktion als Versichertenvertreter in Organen eines Sozialversicherungsträgers begangen wurden, nur insoweit zu berücksichtigen, als deren Art und Umstände Rückschlüsse auf die nicht ordnungsgemäße Ausübung der jeweiligen beruflichen Tätigkeit zulassen.
+(4) Abweichende Bestimmungen in anderen Bundesgesetzen, welche im Rahmen der genannten Kompetenzartikel beschlossen wurden, über die Berücksichtigung solcher Verwaltungsübertretungen bei der Beurteilung der Zuverlässigkeit treten, soweit sie denselben Sachverhalt betreffen, hinter Absatz 3 zurück.
 
 ## § 425
 <!-- {"label":"§ 425","id":"NOR40211150","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -7572,10 +7575,10 @@ Für die Beurteilung der Bonität können Mindest-Ratings der vom Markt anerkann
 (4) Der Versicherungsträger (der Dachverband) hat dafür zu sorgen, dass die Veranlagung durch Personen erfolgt, die dafür fachlich geeignet sind und eine entsprechende Berufserfahrung nachweisen können. Für jede Vermögensanlage ist begleitend ein Risikomanagement durchzuführen. Eine angemessene Funktionstrennung zwischen der Veranlagung und dem Risikomanagement ist zu gewährleisten.
 
 ## § 446a
-<!-- {"label":"§ 446a","id":"NOR40264368","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
+<!-- {"label":"§ 446a","id":"NOR40276450","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
 
 **Genehmigung der Beteiligung an fremden Einrichtungen**
-§ 446a. Beschlüsse der Verwaltungskörper über eine Beteiligung an fremden Einrichtungen gemäß den §§ 23 Abs. 6, 24 Abs. 2 und 25 Abs. 2 bedürfen zu ihrer Wirksamkeit der Genehmigung durch den Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz (§ 446 Abs. 3) im Einvernehmen mit dem Bundesminister für Finanzen. Das Gleiche gilt für Beschlüsse der Verwaltungskörper über Finanzierungs- und Betreibermodelle im Sinne des § 81 Abs. 2 sowie für die Gründung von Tochtergesellschaften bzw. die Beteiligung an weiteren Vereinen und Gesellschaften im Rahmen solcher Finanzierungs- und Betreibermodelle.
+§ 446a. Beschlüsse der Verwaltungskörper über eine Beteiligung an fremden Einrichtungen gemäß den §§ 23 Abs. 3, 24 Abs. 3 und 25 Abs. 3 bedürfen zu ihrer Wirksamkeit der Genehmigung durch die Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz (§ 446 Abs. 3) im Einvernehmen mit dem Bundesminister für Finanzen. Das Gleiche gilt für Beschlüsse der Verwaltungskörper über Finanzierungs- und Betreibermodelle im Sinne des § 81 Abs. 2 sowie für die Gründung von Tochtergesellschaften bzw. die Beteiligung an weiteren Vereinen und Gesellschaften im Rahmen solcher Finanzierungs- und Betreibermodelle.
 
 ## § 447
 <!-- {"label":"§ 447","id":"NOR40264369","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
@@ -8384,7 +8387,7 @@ gelten, sofern der Versicherte vor der Anhaltung Beitragszeiten oder Ersatzzeite
 § 512. Die ständigen Bediensteten des Zentraldienstes (Generaldirektion) der Donau-Save-Adria-Eisenbahn-Gesellschaft (vormals Südbahn-Gesellschaft) sind hinsichtlich ihrer Beschäftigung in diesem Dienste von der Pflichtversicherung nach diesem Bundesgesetz ausgenommen.
 
 ## § 512a
-<!-- {"label":"§ 512a","id":"NOR12094114","since":"1984-01-01","amended_by":"BGBl. Nr. 484/1984"} -->
+<!-- {"label":"§ 512a","id":"NOR40276451","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
 
 **Krankenversicherung von Beziehern einer Rente aus der Unfallversicherung, bei denen der Versicherungsfall vor dem 1. Jänner 1939 eingetreten ist.**
 § 512a. (1) Die Bezieher einer Rente aus der Unfallversicherung, die als Schwerversehrte gelten, und die Bezieher einer Witwenrente aus der Unfallversicherung sind in der Krankenversicherung der Rentner, solange sie sich ständig im Inland aufhalten, versichert,
@@ -8395,7 +8398,7 @@ gelten, sofern der Versicherte vor der Anhaltung Beitragszeiten oder Ersatzzeite
 - 2. die Versicherungsanstalt der österreichischen Eisenbahnen, wenn die Rente aus der Unfallversicherung durch diese Anstalt ausgezahlt wird.
 Die örtliche Zuständigkeit der Gebietskrankenkassen richtet sich nach dem Wohnsitz des Rentenempfängers.
 (3) Die Mittel für die Krankenversicherung der in Abs. 1 bezeichneten Personen werden durch jährliche Beiträge des für die Auszahlung der Rente zuständigen Trägers der Unfallversicherung aufgebracht. Der für ein Kalenderjahr zu entrichtende Beitrag beträgt 10,5 vH des für das jeweilige Kalenderjahr erwachsenen Aufwandes an Renten für die in Abs. 1 genannten Personen. Der Beitrag ist bis 31. März eines jeden Kalenderjahres für das vorangegangene Kalenderjahr an den Hauptverband zu überweisen. Der Hauptverband hat den Beitrag zusammen mit den Beiträgen zur Krankenversicherung der Pensionisten auf die zuständigen Träger der Krankenversicherung aufzuteilen; § 73 Abs. 4 gilt mit der Maßgabe, daß der jeweilige Jahresbeitrag den Beiträgen nach § 73 Abs. 3 und der jeweilige Rentenaufwand dem Pensionsaufwand zuzuschlagen ist.
-(4) Hinsichtlich des Anspruches auf die Leistungen der Krankenversicherung sind die im Abs. 1 bezeichneten Personen den krankenversicherten Beziehern einer Rente aus der Pensionsversicherung (§ 8 Abs. 1 Z. 1) gleichgestellt.
+(4) Hinsichtlich des Anspruches auf die Leistungen der Krankenversicherung sind die im Abs. 1 bezeichneten Personen den krankenversicherten Beziehern einer Pension aus der Pensionsversicherung (§ 8 Abs. 1 Z 1) gleichgestellt.
 (5) Die Allgemeine Unfallversicherungsanstalt und die Sozialversicherungsanstalt der Bauern (§ 13 des Bauern-Sozialversicherungsgesetzes) haben jede für den Bestand und das Ende der Krankenversicherung bedeutsame Änderung unverzüglich dem Krankenversicherungsträger bekanntzugeben.
 
 ## § 513
@@ -8466,7 +8469,7 @@ Die örtliche Zuständigkeit der Gebietskrankenkassen richtet sich nach dem Wohn
 § 521. Für Personen, die nach den bisherigen Bestimmungen in einer Rentenversicherung selbst- oder weiterversichert waren und gemäß § 515 Abs. 1 Z. 2 als Weiterversicherte gelten, ist die Beitragsgrundlage – unbeschadet des § 76 Abs. 2 – der Betrag, der der Höhe des im letzten Beitragszeitraum vor dem 1. Jänner 1956 entrichteten Beitrages unter Berücksichtigung der Beitragssätze nach § 77 entspricht.
 
 ## § 522
-<!-- {"label":"§ 522","id":"NOR12094125","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+<!-- {"label":"§ 522","id":"NOR40276452","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
 
 **2. UNTERABSCHNITT.**
 **Übergangsbestimmungen zum Abschnitt VI des Ersten Teiles, zum Zweiten bis Vierten und Neunten Teil (Leistungen).**
@@ -8475,7 +8478,7 @@ Die örtliche Zuständigkeit der Gebietskrankenkassen richtet sich nach dem Wohn
 - a) für Leistungen aus der Kranken- und Unfallversicherung, wenn der Versicherungsfall nach dem 31. Dezember 1955 eingetreten ist,
 - b) für Leistungen aus der Pensionsversicherung, wenn der Stichtag (§ 223 Abs. 2) nach dem 31. Dezember 1955 liegt.
 Wann der Versicherungsfall als eingetreten anzusehen ist, ist nach den Bestimmungen dieses Bundesgesetzes zu beurteilen.
-(2) Die Bestimmungen dieses Bundesgesetzes über die Leistungen aus der Pensionsversicherung gelten nicht für Renten aus dem Versicherungsfall des Todes, wenn der Stichtag (§ 223 Abs. 2) zwar nach dem 31. Dezember 1955 liegt, aber im Zeitpunkt des Todes ein Anspruch auf eine Rente aus dem Versicherungsfall der geminderten Arbeitsfähigkeit oder des Alters mit Ausnahme des Knappschaftssoldes und der Knappschaftspension aus der Zeit vor dem 1. Jänner 1956 bestand oder ein solcher Anspruch auf Grund eines vor dem 1. Jänner 1956 eingeleiteten Verfahrens nachträglich für die Zeit bis zum Tode anerkannt wurde.
+(2) Die Bestimmungen dieses Bundesgesetzes über die Leistungen aus der Pensionsversicherung gelten nicht für Pensionen aus dem Versicherungsfall des Todes, wenn der Stichtag (§ 223 Abs. 2) zwar nach dem 31. Dezember 1955 liegt, aber im Zeitpunkt des Todes ein Anspruch auf eine Pension aus dem Versicherungsfall der geminderten Arbeitsfähigkeit oder des Alters mit Ausnahme des Knappschaftssoldes und der Knappschaftspension aus der Zeit vor dem 1. Jänner 1956 bestand oder ein solcher Anspruch auf Grund eines vor dem 1. Jänner 1956 eingeleiteten Verfahrens nachträglich für die Zeit bis zum Tode anerkannt wurde.
 (3) Folgende Bestimmungen dieses Bundesgesetzes gelten ab 1. Jänner 1957 entsprechend auch für Leistungen, auf die im übrigen nach den Abs. 1 und 2 noch die bisherigen Vorschriften anzuwenden sind:
   - 1. a) im Bereich der Kranken-, Unfall- und Pensionsversicherung die Bestimmungen dieses Bundesgesetzes über das Ruhen von Leistungen,
   - b) im Bereich der in Betracht kommenden Versicherung die §§ 86 Abs. 4, 97 bis 101, 102 Abs. 3, 103 bis 107a, 110 Abs. 1 Z. 2 lit. a und Abs. 2, 112 Abs. 2;
@@ -8616,12 +8619,12 @@ Witwenprovisionen sind, wenn ihnen weniger als 25 Versicherungsjahre zugrunde li
 (6) Auf Grund der Neubemessung beziehungsweise Neuberechnung der Renten aus der Pensionsversicherung gemäß den §§ 522f und 522g sowie der Neubemessung von Renten aus der Unfallversicherung gemäß § 522h ist eine Neufeststellung der Ausgleichszulage im Sinne des § 296 nicht vorzunehmen. Die sich gemäß Abs. 2 und § 522h ergebenden Mehrbeträge vermindern jedoch eine zu der Rente aus der Pensionsversicherung gebührende Ausgleichszulage.
 
 ## § 522k
-<!-- {"label":"§ 522k","id":"NOR40188801","since":"2017-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 522k","id":"NOR40276453","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
 
-**Witwenrente aus der Pensionsversicherung bei Eintritt des Versicherungsfalles vor dem 1. Jänner 1939.**
-§ 522k. (1) Anspruch auf Witwenrente aus der Pensionsversicherung hat auch die Witwe, deren Ehegatte vor dem 1. Jänner 1939 verstorben ist und die nicht schon nach den bisher in Geltung gestandenen Bestimmungen Anspruch auf Witwenrente hat, wenn für den Verstorbenen Beitragszeiten im Sinne des § 226 Abs. 1 oder Ersatzzeiten im Sinne des § 229 in der Mindestdauer von 60 Monaten nachgewiesen werden; hiebei sind die vor dem 1. Juli 1927 liegenden Zeiten mit der vollen zurückgelegten Dauer zu zählen.
+**Witwenpension aus der Pensionsversicherung bei Eintritt des Versicherungsfalles vor dem 1. Jänner 1939**
+§ 522k. (1) Anspruch auf Witwenpension aus der Pensionsversicherung hat auch die Witwe, deren Ehegatte vor dem 1. Jänner 1939 verstorben ist, und die nicht schon nach den bisher in Geltung gestandenen Bestimmungen Anspruch auf Witwenpension hat, wenn für den Verstorbenen Beitragszeiten im Sinne des § 226 Abs. 1 oder Ersatzzeiten im Sinne des § 229 in der Mindestdauer von 60 Monaten nachgewiesen werden; hiebei sind die vor dem 1. Juli 1927 liegenden Zeiten mit der vollen zurückgelegten Dauer zu zählen.
 (2) Die Witwenpension nach Abs. 1 beträgt 157,85 € (Anm. 1) monatlich. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachte Betrag.
-(3) Die Leistungszugehörigkeit und Leistungszuständigkeit richten sich nach der Art der letzten Versicherungszeit. Der Aufwand gilt zur Gänze als Rentenaufwand des hienach leistungszuständigen Versicherungsträgers.
+(3) Die Leistungszugehörigkeit und Leistungszuständigkeit richten sich nach der Art der letzten Versicherungszeit. Der Aufwand gilt zur Gänze als Pensionsaufwand des hienach leistungszuständigen Versicherungsträgers.
 (_____________
 Anm. 1: gemäß BGBl. II Nr. 391/2016 für 2017: 208,07 €
 gemäß BGBl. II Nr. 339/2017 für 2018: 211,40 €
@@ -11590,7 +11593,7 @@ Beträgt das Gesamtpensionseinkommen mehr als 4 980 € monatlich, so findet kei
 § 717b. Die Versicherungsträger haben zum Zweck der zeitgerechten erstmaligen Bildung der Verwaltungskörper nach dem Sozialversicherungs-Organisationsgesetz auf Verlangen der Aufsichtsbehörde innerhalb einer Frist von 14 Tagen dieser die Zahl der pflichtversicherten Dienstnehmer/innen zu einem bestimmten Stichtag in der von der Aufsichtsbehörde geforderten Form zur Verfügung zu stellen.
 
 ## § 718
-<!-- {"label":"§ 718","id":"NOR40244919","since":"2022-01-01","amended_by":"BGBl. I Nr. 92/2022"} -->
+<!-- {"label":"§ 718","id":"NOR40276454","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
 
 **Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 100/2018 (89. Novelle)**
 § 718. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 in Kraft:
@@ -11630,7 +11633,7 @@ Unbeschadet der Wahrnehmung ihrer Aufgaben im Hauptverband sind die Bediensteten
 (13) Die bisher dem Hauptverband zukommende Kollektivvertragsfähigkeit verbleibt auch nach dem 1. Jänner 2020 beim Dachverband. Normen der kollektiven Rechtsgestaltung bleiben aufrecht.
 (14) Für Bedienstete, die am 31. Dezember 2019 mit einer Funktion nach § 460 Abs. 3a betraut sind, finden hinsichtlich der Entgeltbedingungen abweichend von § 460 Abs. 3b die Regelungen des § 36 Abs. 3 DO. A bzw. des § 36 Abs. 2 DO. B sinngemäß Anwendung. Diese Bediensteten dürfen jedoch auch vor Ablauf der Befristung im Rahmen der Organisationsreform mit einem Dienstposten des bereichsleitenden Dienstes oder eines anderen gehobenen Aufgabenfeldes betraut werden.
 (15) Sozialversicherungsbedienstete, die sich am 31. Dezember 2018 in einem aufrechten Dienstverhältnis befanden, dürfen dienstgeberseitig nicht aus dem Grund der Organisationsänderungen durch das Bundesgesetz BGBl. I Nr. 100/2018 gekündigt werden.
-(16) Der Überleitungsausschuss bzw. ab 1. Jänner 2020 die Österreichische Gesundheitskasse hat der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz und dem Dachverband ab 1. Juni 2019 monatlich über den Umsetzungsstand der Zusammenführung der Gebietskrankenkassen zu berichten. Näheres über die Art und den Umfang der Berichterstattung hat die Bundesministerin mit Verordnung festzusetzen.
+(Anm.: Abs. 16 aufgehoben durch Art. 1 Z 39, BGBl. I Nr. 14/2026)
 (17) Der Dachverband hat dafür Sorge zu tragen, dass für die Sozialversicherungsbediensteten die besondere Fach- und Führungskräfteausbildung einschließlich der Abschlussprüfungen (§§ 30a Abs. 1 Z 3 und 30b Abs. 1 Z 2) in Kooperation mit bestehenden Fachhochschulen ab 1. Jänner 2021 als Kolloquien erfolgen können.
 (18) Folgende Abteilungen des Hauptverbandes, basierend auf dem Anhang zur Geschäftsordnung und dem Dienstpostenplan in der am 24. Oktober 2018 geltenden Fassung, verbleiben im Dachverband:
 - 1. Finanz- und Rechnungswesen einschließlich Fondsverwaltung,
@@ -12619,6 +12622,14 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 
 **Schlussbestimmung zum Bundesgesetzes BGBl. I Nr. 107/2025**
 § 821. Die §§ 11 Abs. 7, 35a Abs. 1 und Abs. 2, 42c samt Überschrift, 65 Abs. 3 sowie 67a Abs. 1 und Abs. 3 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2025 treten mit 1. Jänner 2026 in Kraft.
+
+## § 822
+<!-- {"label":"§ 822","id":"NOR40276455","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
+
+**Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 14/2026**
+§ 822. (1) Die §§ 7 Z 4 lit. f, 8 Abs. 1 Z 1 lit. a sublit. aa und lit. d, 88 Abs. 2 lit. b erster Halbsatz, 97 Überschrift und Abs. 2 zweiter Satz, 104 Abs. 5 zweiter Satz, 106 Abs. 2, 134 Abs. 3, 138 Abs. 2 lit. c, 139 Abs. 5, 222 Abs. 1 Z 2 lit.b und c, Abs. 1 Z 3 lit. a, Abs. 2 Z 1 lit. b, Abs. 2 Z 2 lit. b und c, Abs. 2 Z 3 lit. a, 260 samt Überschrift, 271 Überschrift, 277 Überschrift, 279 Überschrift, 281 Abs. 2 erster Satz, 282 samt Überschrift, 286 erster Satz, 321 Abs. 3, 327, 331, 343d Abs. 1 Z 4, 424, 446a erster Satz, 512a Abs. 4, 522 Abs. 2 sowie 522k Überschrift, Abs. 1 und Abs. 3 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2026 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(2) Die §§ 8 Abs. 1 Z 1 lit. b, 31c Abs. 2 Z 2 und 718 Abs. 16 treten mit dem Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 14/2026 außer Kraft.
+(3) § 424 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2026 ist auf Geldstrafen anzuwenden, die nach dem 1. Jänner 2026 mit rechtskräftiger Entscheidung im Verwaltungsstrafverfahren verhängt wurden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
