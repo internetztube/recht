@@ -118,7 +118,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (4) Die Mittel des Unterstützungsfonds können in besonders berücksichtigungswürdigen Fällen, insbesondere in Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse der zu unterstützenden Person, für Unterstützungen nach Maßgabe der hiefür vom Verwaltungsrat zu erlassenden Richtlinien verwendet werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40210642","since":"2020-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40276476","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
 
 **ABSCHNITT II**
 **Befreiung von Abgaben**
@@ -126,7 +126,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 12. (1) Der Versicherungsträger genießt die persönliche Gebührenfreiheit von den Stempel- und Rechtsgebühren. Inwieweit er körperschaftsteuerpflichtig ist, wird durch das Körperschaftsteuergesetz 1988, BGBl. Nr. 401, bestimmt.
 (2) Von der Entrichtung der bundesrechtlich geregelten öffentlichen Abgaben und der Bundesverwaltungsabgaben sind – unbeschadet des § 6 des Umsatzsteuergesetzes 1994 – befreit:
 - 1. Rechtsgeschäfte, Rechtsurkunden, sonstige Schriften sowie die im Verfahren vor den Gerichtshöfen des öffentlichen Rechts und Verwaltungsbehörden durchgeführten Amtshandlungen, wenn sie die Übertragung von Liegenschaften, Räumen, Einrichtungsgegenständen und Gerätschaften betreffen, die zwischen dem Versicherungsträger und anderen Trägern der Sozialversicherung (dem Dachverband) vorgenommen wird, auch wenn diese Gegenstände nicht ganz oder überwiegend der Erfüllung der Aufgaben der Versicherungsträger dienen;
-- 2. Rechtsgeschäfte, Rechtsurkunden, sonstige Schriften und die im Verfahren vor den Gerichtshöfen des öffentlichen Rechts, Verwaltungsbehörden, Einigungskommissionen, nach sozialversicherungsrechtlichen Vorschriften errichteten Kommissionen, Ausschüssen und Schiedsgerichten durchgeführten Amtshandlungen, wenn sie Rechtsverhältnisse betreffen, die begründet oder abgewickelt werden
+- 2. Rechtsgeschäfte, Rechtsurkunden, sonstige Schriften und die im Verfahren vor den Gerichtshöfen des öffentlichen Rechts, Verwaltungsgerichten, Verwaltungsbehörden, Einigungskommissionen, nach sozialversicherungsrechtlichen Vorschriften errichteten Kommissionen, Ausschüssen und Schiedsgerichten durchgeführten Amtshandlungen, wenn sie Rechtsverhältnisse betreffen, die begründet oder abgewickelt werden
   - a) in Durchführung der im ASVG, GSVG, BSVG, FSVG geregelten Versicherungen zwischen dem Versicherungsträger einerseits und den Versicherten, den Anspruchswerbern und Anspruchsberechtigten auf Leistungen der Versicherung, den Vertragspartnern des Versicherungsträgers sowie den Trägern der Sozialhilfe andererseits,
   - b) vom Versicherungsträger zur Beschaffung, Sicherung, Instandhaltung oder Erneuerung von Liegenschaften, Räumen, Einrichtungsgegenständen und Gerätschaften, die der Erfüllung der Aufgaben der Versicherung dienen, soweit sie nicht ausschließlich oder überwiegend für die Anlage von Vermögensbeständen bestimmt sind;
 - 3. alle Amtshandlungen, Urkunden und sonstigen Schriften, die zur Bildung des Verwaltungskörpers des Versicherungsträgers notwendig sind;
@@ -247,10 +247,13 @@ Vor der Enthebung des Versicherungsvertreters/der Versicherungsvertreterin nach 
 (8) Der Beschwerde gegen die Enthebung eines Versicherungsvertreters/einer Versicherungsvertreterin von seinem/ihrem Amt kommt keine aufschiebende Wirkung zu. Eine Aufhebung der Entscheidung über die Enthebung eines Versicherungsvertreters/einer Versicherungsvertreterin wirkt nicht zurück.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40271038","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 21","id":"NOR40276477","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
 
 **Pflichten und Haftung der Versicherungsvertreter/innen**
-§ 21. Die Mitglieder der Verwaltungskörper des Versicherungsträgers haben bei der Ausübung ihres Amtes die Rechtsvorschriften zu beachten. Sie sind zur Geheimhaltung, soweit und solange dies aus den in § 6 Abs. 1 des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024, genannten Gründen erforderlich und verhältnismäßig ist, sowie zur gewissenhaften und unparteiischen Ausübung ihres Amtes verpflichtet. Sie haften unbeschadet der Bestimmungen des Amtshaftungs- und des Organhaftpflichtgesetzes für jeden Schaden, der dem Versicherungsträger aus der Vernachlässigung ihrer Pflichten erwächst. Der Versicherungsträger kann auf Ansprüche aus der Haftung nur mit Genehmigung der Aufsichtsbehörde verzichten. Macht der Versicherungsträger trotz mangelnder Genehmigung der Aufsichtsbehörde die Haftung nicht geltend, so kann diese die Haftung an Stelle und auf Kosten des Versicherungsträgers geltend machen.
+§ 21. (1) Die Mitglieder der Verwaltungskörper des Versicherungsträgers haben bei der Ausübung ihres Amtes die Rechtsvorschriften zu beachten. Sie sind zur Geheimhaltung, soweit und solange dies aus den in § 6 Abs. 1 des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024, genannten Gründen erforderlich und verhältnismäßig ist, sowie zur gewissenhaften und unparteiischen Ausübung ihres Amtes verpflichtet. Sie haften unbeschadet der Bestimmungen des Amtshaftungs- und des Organhaftpflichtgesetzes für jeden Schaden, der dem Versicherungsträger aus der Vernachlässigung ihrer Pflichten erwächst. Der Versicherungsträger kann auf Ansprüche aus der Haftung nur mit Genehmigung der Aufsichtsbehörde verzichten. Macht der Versicherungsträger trotz mangelnder Genehmigung der Aufsichtsbehörde die Haftung nicht geltend, so kann diese die Haftung an Stelle und auf Kosten des Versicherungsträgers geltend machen.
+(2) Im Falle der Verhängung einer Geldstrafe auf Grund des Verstoßes gegen verwaltungsstrafrechtliche Bestimmungen in Ausübung des Amtes eines Mitglieds eines Verwaltungskörpers ist diese vom Versicherungsträger zu tragen. Ein Ersatzanspruch gegenüber Mitgliedern der Verwaltungskörper ist nach den Bestimmungen des Organhaftpflichtgesetzes zu beurteilen.
+(3) Bei der Beurteilung der beruflichen Zuverlässigkeit nach bundesgesetzlichen Bestimmungen, die im Rahmen der Zuständigkeit des Bundes gemäß den Artikeln 10 oder 11 des Bundes-Verfassungsgesetzes (BVG), BGBl. Nr. 1/1930, erlassen wurden, sind Verwaltungsübertretungen, die ausschließlich in Ausübung einer Funktion als Versichertenvertreter in Organen eines Sozialversicherungsträgers begangen wurden, nur insoweit zu berücksichtigen, als deren Art und Umstände Rückschlüsse auf die nicht ordnungsgemäße Ausübung der jeweiligen beruflichen Tätigkeit zulassen.
+(4) Abweichende Bestimmungen in anderen Bundesgesetzen, welche im Rahmen der genannten Kompetenzartikel beschlossen wurden, über die Berücksichtigung solcher Verwaltungsübertretungen bei der Beurteilung der Zuverlässigkeit treten, soweit sie denselben Sachverhalt betreffen, hinter Absatz 3 zurück.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40210652","since":"2020-01-01"} -->
@@ -372,7 +375,7 @@ nur dann fassen, wenn ein Bedarf für das jeweilige Bauvorhaben besteht. Die Bed
 (2) Geschäftsjahr ist das Kalenderjahr. Der der Gebarungsvorschau zu Grunde zu legende Planungszeitraum sind die dem jeweiligen Geschäftsjahr nächstfolgenden vier Geschäftsjahre.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40261478","since":"2020-01-03","amended_by":"BGBl. I Nr. 46/2024"} -->
+<!-- {"label":"§ 31","id":"NOR40276478","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
 
 **Rechnungsabschluss und Nachweisungen**
 § 31. (1) Der Versicherungsträger hat für jedes Geschäftsjahr einen Rechnungsabschluss, der jedenfalls aus einer Erfolgsrechnung und einer Schlussbilanz zum Ende des Jahres bestehen muss und durch einen beeideten Wirtschaftsprüfer/eine beeidete Wirtschaftsprüferin geprüft wurde, und einen Geschäftsbericht zu verfassen und dem Bundesministerium für Arbeit, Soziales, Gesundheit und Konsumentenschutz vorzulegen.
@@ -380,7 +383,7 @@ nur dann fassen, wenn ein Bedarf für das jeweilige Bauvorhaben besteht. Die Bed
 (3) Der Versicherungsträger hat für die Kranken-, Unfall- und Pensionsversicherung die Erfolgsrechnung und die statistischen Nachweisungen getrennt zu erstellen. Gemeinsame Erträge und Aufwendungen sind auf die genannten Versicherungen nach den Bestimmungen der Rechnungsvorschriften aufzuteilen.
 (4) Der Versicherungsträger hat die nach § 441f ASVG festgelegten Ziele jährlich zu evaluieren.
 (5) Der Versicherungsträger hat über die in den Abs. 1, 2 und 4 angeführten Inhalte einen Jahresbericht zu erstellen.
-(6) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat nach Anhörung des Dachverbandes und nach Abstimmung mit dem Bundesminister für Finanzen Weisungen zu erlassen
+(6) Die Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz hat nach Anhörung des Dachverbandes und nach Abstimmung mit dem Bundesminister für Finanzen Weisungen zu erlassen
 - 1. für die Rechnungsführung inklusive Gebarungsvorschau, die Rechnungslegung sowie die Erstellung des Jahresvoranschlages und des Jahresberichtes (Abs. 1 und 5) sowie
 - 2. für die statistischen Nachweisungen (Abs. 2).
 (7) Der Versicherungsträger hat den Jahresbericht im Internet nach den Weisungen nach Abs. 6 zu veröffentlichen. Die vom Verwaltungsrat/von der Hauptversammlung beschlossene Erfolgsrechnung ist jedenfalls binnen vier Monaten nach der Beschlussfassung im Internet zu verlautbaren.
@@ -599,7 +602,7 @@ Für die Beurteilung der Bonität können Mindest-Ratings der vom Markt anerkann
 § 52. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz betraut.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40264511","since":"2022-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
+<!-- {"label":"§ 53","id":"NOR40276479","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
 
 **In-Kraft-Treten**
 § 53. (1) Dieses Bundesgesetz tritt, soweit im Folgenden nichts anderes bestimmt wird, mit 1. Jänner 2020 in Kraft.
@@ -617,7 +620,7 @@ unterliegen, zu führen.
 - 1. Versicherte nach dem GSVG und FSVG sowie
 - 2. Versicherte nach dem BSVG.
 Ein gemeinsamer Rechnungskreis ist von der Hauptversammlung der Sozialversicherungsanstalt der Selbständigen erst dann zu beschließen, wenn die beitrags- und leistungsrechtlichen Voraussetzungen dafür geschaffen wurden. In diesem Beschluss ist der Zeitpunkt der Zusammenführung der Rechnungskreise ausdrücklich festzulegen.
-(9) Ziel ist es, das Beitrags- und Leistungsrecht innerhalb der Versicherungsanstalt zu vereinheitlichen. Die Versicherungsanstalt hat der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz und dem Bundesminister für Finanzen halbjährlich, beginnend ab 30. Juni 2020, über den Fortgang der Beitrags- und Leistungsvereinheitlichung zu berichten.
+(Anm.: Abs. 9 aufgehoben durch Art. 3 Z 4, BGBl. I Nr. 14/2026)
 (10) Für Bedienstete der Sozialversicherungsanstalt der gewerblichen Wirtschaft und der Sozialversicherungsanstalt der Bauern, die am 31. Dezember 2019 mit einer Funktion nach § 230 Abs. 3a GSVG (§ 218 Abs. 3a BSVG) in der am 31. Dezember 2019 geltenden Fassung betraut sind, finden hinsichtlich der Entgeltbedingungen abweichend von § 230 Abs. 3b GSVG (§ 218 Abs. 3b BSVG) in der am 31. Dezember 2019 geltenden Fassung die Regelungen des § 36 Abs. 3 DO. A bzw. des § 36 Abs. 2 DO. B sinngemäß Anwendung. Diese Bediensteten dürfen jedoch auch vor Ablauf der Befristung im Rahmen der Organisationsreform mit einem Dienstposten des bereichsleitenden Dienstes oder eines anderen gehobenen Aufgabenfeldes betraut werden.
 (11) Sozialversicherungsbedienstete, die sich am 31. Dezember 2018 in einem aufrechten Dienstverhältnis befanden, dürfen dienstgeberseitig nicht aus dem Grund der Organisationsänderungen durch das Bundesgesetz BGBl. I Nr. 100/2018 gekündigt werden.“
 
@@ -664,10 +667,10 @@ Ein gemeinsamer Rechnungskreis ist von der Hauptversammlung der Sozialversicheru
 § 59. Das Inhaltsverzeichnis und die §§ 21, 45 Abs. 7 und 46 samt Überschrift in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40275078","since":"2025-12-30","amended_by":"BGBl. I Nr. 104/2025"} -->
+<!-- {"label":"§ 60","id":"NOR40276480","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
 
 **Überweisung zur Schaffung eines Gesundheitsreformfonds**
-§ 60. Die Sozialversicherungsanstalt der Selbstständigen als Träger der Pensionsversicherung überweist bis 28. Februar des jeweiligen Jahres folgende Beträge zur Schaffung von Gesundheitsreformfonds an den Bund:
+§ 60. Die Sozialversicherungsanstalt der Selbständigen als Träger der Pensionsversicherung überweist bis 28. Februar des jeweiligen Jahres folgende Beträge zur Schaffung von Gesundheitsreformfonds an den Bund:
 - 1. 2026 112,4 Mio. €;
 - 2. 2027 117,1 Mio. €;
 - 3. 2028 121,4 Mio. €;
@@ -679,3 +682,11 @@ Ein gemeinsamer Rechnungskreis ist von der Hauptversammlung der Sozialversicheru
 
 **Schlussbestimmung zu Art. 6 des Bundesgesetzes BGBl. I Nr. 105/2025**
 § 61. § 29 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2025 tritt mit 1. Jänner 2026 in Kraft.
+
+## § 62
+<!-- {"label":"§ 62","id":"NOR40276481","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
+
+**Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 14/2026**
+§ 62. (1) Die §§ 12 Abs. 2 Z 2, 21, 31 Abs. 6 und 60 in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2026 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(2) § 53 Abs. 9 tritt mit dem Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 14/2026 außer Kraft.
+(3) § 21 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2026 ist auf Geldstrafen anzuwenden, die nach dem 1. Jänner 2026 mit rechtskräftiger Entscheidung im Verwaltungsstrafverfahren verhängt wurden.
