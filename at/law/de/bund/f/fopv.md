@@ -144,7 +144,7 @@ language_status: "official"
 (2) Die FFG ist verpflichtet, im Zuge der Datenverarbeitung im Zusammenhang mit der Erstellung von Gutachten das Datengeheimnis zu wahren und sämtliche Mitarbeiter und Auftragnehmer vor Aufnahme ihrer Tätigkeit zur Wahrung dieses Datengeheimnisses gemäß § 6 Datenschutzgesetz (DSG), BGBl. I Nr. 165/1999, zu verpflichten.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40273603","since":"2025-12-19","amended_by":"BGBl. II Nr. 302/2025"} -->
+<!-- {"label":"§ 14","id":"NOR40276958","since":"2026-04-02","amended_by":"BGBl. II Nr. 82/2026"} -->
 
 **4. Abschnitt**
 **Inkrafttreten**
@@ -157,9 +157,10 @@ language_status: "official"
 - 4. Werden im gesamten abweichenden Wirtschaftsjahr 2023/2024 insgesamt mehr als 1.720 Tätigkeitsstunden geleistet, sind für die Ermittlung des zustehenden Betrages vorrangig die im Kalenderjahr 2024 geleisteten Tätigkeitsstunden zu berücksichtigen.
 (4) § 1 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 302/2025 ist auf alle offenen Fälle anzuwenden; davon abweichend ist bei Anträgen auf erstmalige Gutschrift oder Änderung einer Prämie, die nach dem 4. November 2025 und vor dem Tag der Kundmachung der Novelle gestellt werden, ein in § 20 Abs. 1 EStG 1988 oder § 12 Abs. 1 KStG 1988 vorgesehenes Abzugsverbot nicht maßgeblich.
 (5) § 1 Abs. 2 Z 2 und Abs. 2a, Anhang I, Teil B, Z 7a und Anhang III, Teil A, Punkt 3.1.6, 3.1.7 und 3.1.8, jeweils in der Fassung der Verordnung BGBl. II Nr. 302/2025, sind erstmalig auf Prämien für das Kalenderjahr 2026 anzuwenden.
+(6) Anhang I, Teil B, Z 7a ist auf Prämien für Kalenderjahre ab 2026 nicht anzuwenden. Anhang I, Teil B, Z 10a ist erstmalig auf Prämien anzuwenden, deren Bemessungsgrundlage aus Forschungsaufwendungen (-ausgaben) eines Wirtschaftsjahres ermittelt wurde, das nach dem 31. Dezember 2025 begonnen hat.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40273604","since":"2025-12-19","amended_by":"BGBl. II Nr. 302/2025"} -->
+<!-- {"label":"Anl. 1","id":"NOR40276959","since":"2026-04-02","amended_by":"BGBl. II Nr. 82/2026"} -->
 
 **Anhang I**
 **Begriffsbestimmungen und Abgrenzungen**
@@ -179,10 +180,14 @@ Als Grundsatz gilt, dass Forschung und experimentelle Entwicklung (Z 1) aus Tät
 - 5. Industrielles Engineering und Umrüsten von Anlagen für den Produktionsprozess: Unter industriellem Engineering sind jene technischen Arbeiten zu verstehen, die notwendig werden, um den Produktionsprozess in Gang zu setzen. Grundsätzlich sind industrielles Engineering und das Umrüsten von Maschinen und Anlagen, einschließlich der Erstausrüstung für die Serienproduktion, Teil des Produktionsprozesses und nicht der Forschung und experimentellen Entwicklung (Teil A, Z 1) zuzuordnen. Ergibt sich jedoch aus diesem Prozess die Notwendigkeit zu weiteren Forschungs- und Entwicklungsarbeiten, wie etwa Entwicklungen an Maschinen und Werkzeugen, Entwicklungen zum Up-Scaling von Labor- und Versuchsanordnungen für die Produktion oder die Fertigungsüberleitung, Veränderungen in der Produktions- und Qualitätskontrolle oder die Entwicklung neuer Methoden und Standards, sind solche Arbeiten als Aufwendungen für Forschung und experimentelle Entwicklung (Teil A, Z 1) zu klassifizieren.
 - 6. Lizenzarbeiten: Administrative und juristische Arbeiten, die im Zusammenhang mit Lizenzen stehen, fallen nur dann unter Forschung und experimentelle Entwicklung (Teil A, Z 1), wenn sie in unmittelbarem Zusammenhang mit konkreten Forschungs- und Entwicklungsprojekten (Teil A, Z 1) stehen.
 - 7. Marktforschung: Marktforschung fällt grundsätzlich nicht unter Forschung und experimentelle Entwicklung (Teil A, Z 1). Werden grundlegend neue Methoden zur Gewinnung von Informationen systematisch erprobt oder neue Stichproben-, Erhebungs- oder Auswertungsverfahren entwickelt und getestet, sind diese Tätigkeiten der Forschung und experimentellen Entwicklung (Teil A, Z 1) zuzuordnen.
-- 7a. Marktnahe Forschung und experimentelle Entwicklung (FuE): Werden Produkte oder Materialien nach Vornahme der FuE-Aktivitäten, für die sie verwendet werden, ohne vorherige Eigennutzung kommerziell verwertet, sind nur solche Aufwendungen als FuE-Aufwendungen iSd § 1 Abs. 2 zu berücksichtigen, die allein durch die FuE und nicht auch durch die Vermarktung veranlasst sind.
+(Anm.: Z 7a aufgehoben durch Z 2, BGBl. II Nr. 82/2026)
 - 8. Nachbetreuung und Fehlerbehebung (“trouble shooting”): Nachbetreuung und “trouble shooting” (Störungssuche, Fehlerbehebung) sind ab dem Stadium der Versuchsproduktion der Vertriebstätigkeit zuzuordnen und können daher generell nicht unter Forschung und experimentelle Entwicklung (Teil A, Z 1) fallen.
 - 9. Patentarbeiten: Administrative und juristische Arbeiten, die im Zusammenhang mit Patenten stehen, fallen nur dann unter Forschung und experimentelle Entwicklung (Teil A, Z 1), wenn sie in unmittelbarem Zusammenhang mit konkreten Forschungs- und Entwicklungsprojekten (Teil A, Z 1) stehen.
 - 10. Pilotanlagen (Bau und Betrieb von): Pilotanlagen sind Anlagen, deren Hauptzweck darin besteht, weitere Erfahrungen, technisches Wissen und Informationen zu erzielen, die insbesondere als Grundlage für weitere Produktbeschreibungen und -spezifikationen dienen. Pilotanlagen fallen zur Gänze unter Forschung und experimentelle Entwicklung (Teil A, Z 1), solange der Hauptzweck Forschung und experimentelle Entwicklung (Teil A, Z 1) ist. Wird nach Abschluss der experimentellen Phase eine Pilotanlage auf normalen kommerziellen Betrieb umgestellt, gilt die Aktivität nicht mehr als Forschung und experimentelle Entwicklung (Teil A, Z 1), selbst wenn die Einrichtung weiterhin als Pilotanlage bezeichnet wird.
+- 10a. Produktionsintegrierte Forschung und experimentelle Entwicklung (FuE): Wird FuE auf einer Anlage betrieben, die auch zu kommerziellen Zwecken eingesetzt wird, und werden im Rahmen der FuE vermarktungsfähige Produkte hergestellt bzw. erfolgt die FuE an durchlaufenden vermarktungsfähigen Produkten, gilt bei entsprechender Dokumentation Folgendes:
+  - a) Besteht das vorrangige Ziel dieser Produktion im FuE-Erkenntnisgewinn, ist der gesamte damit zusammenhängende Produktionsaufwand als FuE-Aufwand gemäß § 1 Abs. 2 zu berücksichtigen.
+  - b) Besteht das vorrangige Ziel dieser Produktion darin, vermarktungsfähige Produkte herzustellen und hat die FuE lediglich begleitenden Charakter, sind nur die durch den experimentellen Charakter zusätzlich anfallenden Aufwendungen im Sinne des § 1 Abs. 2 zu berücksichtigen.
+  - c) Der Bau und Betrieb von Pilotanlagen (Z 10) und die Konstruktion, Errichtung und Erprobung von Prototypen (Z 11) sind von dieser Bestimmung nicht erfasst.
 - 11. Prototypen (Konstruktion, Errichtung und Erprobung von): Ein Prototyp ist ein Modell, das alle technischen Eigenschaften und Ausführungen eines neuen Produkts aufweist. Die Konstruktion, Errichtung und Erprobung eines Prototyps fällt zur Gänze unter Forschung und experimentelle Entwicklung (Teil A, Z 1), jedoch nur so lange, bis der beabsichtigte Entwicklungsendstand (Produktionsreife) erreicht ist.
 - 12. Routine-Tests: Routinemäßige Qualitäts- und Produktionskontrollen im Rahmen des Produktionsvorganges fallen nicht unter Forschung und experimentelle Entwicklung (Teil A, Z 1), selbst wenn sie von im Rahmen von Forschung und experimenteller Entwicklung (Teil A, Z 1) eingesetztem Personal durchgeführt werden. Nur Qualitätskontrollen, die im Rahmen eines konkreten Forschungs- und Entwicklungsprojektes erfolgen, fallen unter Teil A, Z 1.
 - 13. Standardisierungsarbeiten: Standardisierungsarbeiten sind grundsätzlich keine Forschung und experimentelle Entwicklung (Teil A, Z 1). Dies gilt nicht in Fällen, in denen eine Forschungstätigkeit unter Einsatz wissenschaftlicher Methoden zum Zwecke der Standardisierung erfolgt.
@@ -206,13 +211,13 @@ Insbesondere sind folgende Software-Entwicklungen nicht der Forschung und experi
 - 16. Zugang zu wissenschaftlich-technischen Erkenntnissen: Aufwendungen für den Zugang zu wissenschaftlich-technischen Erkenntnissen fallen nur dann unter Forschung und experimentelle Entwicklung, wenn sie unmittelbar einem oder mehreren konkreten Forschungszielen zuzuordnen sind und nachhaltig der Forschung oder experimentellen Entwicklung dienen.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40246693","since":"2022-08-10","amended_by":"BGBl. II Nr. 302/2022"} -->
+<!-- {"label":"Anl. 2","id":"NOR40276960","since":"2026-04-02","amended_by":"BGBl. II Nr. 82/2026"} -->
 
 **Anhang II**
 **Verzeichnis der Aufwendungen (Ausgaben) für Forschung und experimentelle Entwicklung**
 | Forschungsaufwendungen (Art; vor allfälliger Kürzung um steuerfreie Zuschüsse aus öffentlichen Mitteln) | Betrag in Euro |
 | 1. Löhne und Gehälter für in Forschung und experimenteller Entwicklung Beschäftigte einschließlich Arbeitgeberbeiträge zur Sozialversicherung, Wohnbauförderungsbeiträge und sonstige Personalaufwendungen (z. B. freiwillige Sozialleistungen) sowie Vergütungen für in Forschung und experimenteller Entwicklung Beschäftigte, die außerhalb eines Dienstverhältnisses tätig werden. Für Beschäftigte, die nicht ausschließlich in Forschung und experimenteller Entwicklung tätig sind, sind nur die der Arbeitsleistung für Forschung und experimentelle Entwicklung entsprechenden Anteile an diesen Aufwendungen (Ausgaben) einzubeziehen. |
-| 2. Unmittelbare Aufwendungen (Ausgaben) und unmittelbare Investitionen (einschließlich der Anschaffung von Grundstücken), soweit sie nachhaltig Forschung und experimenteller Entwicklung dienen (Anhang I, Teil A, Z 1). |
+| 2 Unmittelbare Aufwendungen (Ausgaben), soweit sie Forschung und experimenteller Entwicklung dienen sowie unmittelbare Investitionen in aktivierungspflichtige Wirtschaftsgüter (einschließlich der Anschaffung von Grundstücken) nach Maßgabe des § 1 Abs. 2a (Anhang I, Teil A, Z 1). |
 | 3. Finanzierungsaufwendungen (-ausgaben), soweit sie der Forschung und experimentellen Entwicklung (Anhang I, Teil A, Z 1) zuzuordnen sind. |
 | 4. Gemeinkosten, soweit sie der Forschung und experimentellen Entwicklung (Anhang I, Teil A, Z 1) zuzuordnen sind. |
 | 5. Fiktiver Unternehmerlohn |
