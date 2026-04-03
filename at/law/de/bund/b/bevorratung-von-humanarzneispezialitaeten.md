@@ -64,16 +64,17 @@ zu melden. Der Meldung gemäß Z 2 sind alle Unterlagen anzuschließen, die eine
 § 5. Diese Verordnung wurde einem Informationsverfahren im Sinne der Richtlinie (EU) 2015/1535 des Europäischen Parlaments und des Rates vom 9. September 2015 über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.9.2015, S 1, unterzogen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40276963","since":"2026-04-01","amended_by":"BGBl. II Nr. 79/2026"} -->
+<!-- {"label":"§ 6","id":"NOR40277070","since":"2026-04-03","amended_by":"BGBl. II Nr. 85/2026"} -->
 
 **Inkrafttreten**
 § 6. (1) Diese Verordnung tritt zehn Monate nach Ablauf des Tages der Kundmachung in Kraft.
 (2) Die Anlage in der Fassung der Verordnung BGBl. II Nr. 38/2025 tritt mit Inkrafttreten der Verordnung BGBl. II Nr. 161/2024 in Kraft. Die Anlage der Verordnung BGBl. II Nr. 161/2024 tritt nicht in Kraft.
 (3) Die Anlage in der Fassung der Verordnung BGBl. II Nr. 79/2026 tritt mit dem der Kundmachung folgenden Tag in Kraft.
-(4) Diese Verordnung tritt drei Jahre nach ihrem Inkrafttreten außer Kraft.
+(4) Die Anlage in der Fassung der Verordnung BGBl. II Nr. 85/2026 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(5) Diese Verordnung tritt drei Jahre nach ihrem Inkrafttreten außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40276964","since":"2026-04-01","amended_by":"BGBl. II Nr. 79/2026"} -->
+<!-- {"label":"Anl. 1","id":"NOR40277071","since":"2026-04-03","amended_by":"BGBl. II Nr. 85/2026"} -->
 
 **Anlage**
 **4 Monate:**
