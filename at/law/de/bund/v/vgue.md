@@ -19,7 +19,7 @@ language_status: "official"
 § 1. Diese Verordnung gilt für die Beschäftigung von Arbeitnehmern/Arbeitnehmerinnen, für die Untersuchungen im Sinne des 5. Abschnitts des ArbeitnehmerInnenschutzgesetzes vorgesehen sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40266596","since":"2024-12-03","amended_by":"BGBl. II Nr. 330/2024"} -->
+<!-- {"label":"§ 2","id":"NOR40274800","since":"2026-04-09","amended_by":"BGBl. II Nr. 339/2025"} -->
 
 **Eignungs- und Folgeuntersuchungen gemäß § 49 Abs. 1 ASchG**
 § 2. (1) Arbeitnehmer/innen dürfen mit Tätigkeiten, bei denen sie einer der nachstehenden Einwirkungen ausgesetzt sind, nur beschäftigt werden, wenn vor Aufnahme der Tätigkeit Eignungsuntersuchungen durchgeführt wurden und bei Fortdauer der Tätigkeit in regelmäßigen Zeitabständen Folgeuntersuchungen durchgeführt werden:
@@ -50,7 +50,7 @@ language_status: "official"
 (2) Ergibt die Ermittlung und Beurteilung der Gefahren gemäß §§ 4 und 41 ASchG, daß diese Arbeitsstoffe in einer Apparatur so verwendet werden, daß während des normalen Arbeitsvorganges kein Entweichen in den Arbeitsraum möglich ist, so ist Abs. 1 nicht anzuwenden.
 (3) Abs. 1 ist nicht anzuwenden, wenn die Ermittlung und Beurteilung der Gefahren (§§ 4 und 41 ASchG) hinsichtlich des Arbeitsbereiches/des Arbeitsplatzes oder des Arbeitsvorganges, für den die Eignungs- und Folgeuntersuchungen durchzuführen sind, ergibt, dass
 - 1. Arbeitnehmer/innen mit Tätigkeiten, bei denen sie einer Einwirkung nach Abs. 1 ausgesetzt sind, im Durchschnitt einer Arbeitswoche nicht länger als eine Stunde pro Arbeitstag beschäftigt werden, ausgenommen die Einwirkung eindeutig krebserzeugender Arbeitsstoffe, oder
-- 2. das durchschnittliche tägliche Expositionsausmaß maximal der Hälfte des MAK-Werts (als Tagesmittelwert) entspricht, wobei dies durch eine repräsentative Messung im Sinne des 5. Abschnittes der Grenzwerteverordnung 2024 (GKV), BGBl. II 253/2001, in der jeweils geltenden Fassung, zu belegen ist. Dies gilt nicht für Arbeitsstoffe, die gemäß Anhang I (Stoffliste) der GKV in Spalte 12 mit „H“ gekennzeichnet sind.
+- 2. das durchschnittliche tägliche Expositionsausmaß maximal der Hälfte des MAK-Werts (als Tagesmittelwert) entspricht, wobei dies durch eine repräsentative Messung im Sinne des 5. Abschnittes der Grenzwerteverordnung 2025 (GKV), BGBl. II 253/2001, in der jeweils geltenden Fassung, zu belegen ist. Dies gilt nicht für Arbeitsstoffe, die gemäß Anhang I (Stoffliste) der GKV in Spalte 12 mit „H“ gekennzeichnet sind.
 (3a) Ungeachtet der Einstufung als eindeutig krebserzeugend gilt für Quarzfeinstaub Abs. 3 Z 1. Abs. 1 ist auf Quarzfeinstaub nicht anzuwenden, wenn
 - 1. die Einhaltung des MAK-Wertes durch eine repräsentative Messung im Sinne des 5. Abschnitts der GKV oder durch Vergleichsdaten im Sinne des Abs. 5 nachgewiesen wird und
 - 2. die Exposition der Arbeitnehmerinnen und Arbeitnehmer durch die zu setzenden Schutzmaßnahmen möglichst niedrig gehalten wird.
@@ -182,10 +182,16 @@ sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der T
 Arbeitnehmer/innen dürfen mit Tätigkeiten, die mit gesundheitsgefährlicher Lärmeinwirkung verbunden sind, auch beschäftigt werden, wenn Tonschwellenaudiogramme im Rahmen der Untersuchungen gemäß § 50 Abs. 2 ASchG von qualifizierten Bediensteten der Träger der Unfallversicherung unter der Verantwortung eines Arztes durchgeführt werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40274805","since":"2025-12-30","amended_by":"BGBl. II Nr. 325/2025"} -->
+<!-- {"label":"§ 11","id":"NOR40274854","since":"2026-04-09","amended_by":"BGBl. II Nr. 339/2025"} -->
+
+**Umsetzung von Rechtsakten der Europäischen Union**
+§ 11. Durch diese Verordnung wird die Richtlinie (EU) 2024/869 des Europäischen Parlaments und des Rates vom 13. März 2024 zur Änderung der Richtlinie 2004/37/EG und der Richtlinie 98/24/EG hinsichtlich der Grenzwerte für Blei und seine anorganischen Verbindungen sowie für Diisocyanate, ABl. Nr. L vom 19.03.2024, umgesetzt.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40274853","since":"2026-04-09","amended_by":"BGBl. II Nr. 339/2025"} -->
 
 **Schlußbestimmungen**
-§ 11. (1) § 5 Abs. 3 dieser Verordnung tritt mit 1. Februar 1997 in Kraft.
+§ 12. (1) § 5 Abs. 3 dieser Verordnung tritt mit 1. Februar 1997 in Kraft.
 (2) Die übrigen Bestimmungen dieser Verordnung treten mit 1. März 1997 in Kraft.
 (3) § 5 Abs. 1 Z 2 tritt mit Inkrafttreten einer Verordnung über die Verwendung biologischer Arbeitsstoffe in Kraft.
 (4) Gemäß § 125 Abs. 8 ASchG wird festgestellt, daß mit Inkrafttreten dieser Verordnung die gemäß § 112 Abs. 2 Z 1 ASchG als Bundesgesetz in Geltung stehenden § 2 Abs. 2 und 3, § 3 Abs. 1 bis 3, Abs. 4 erster Satz, Abs. 5 und 9, § 4 Abs. 1 letzter Satz, Abs. 2 erster bis dritter Satz und Abs. 3 erster Satz sowie die Anlage der Verordnung über die gesundheitliche Eignung von Arbeitnehmern für bestimmte Tätigkeiten, BGBl. Nr. 39/1974, außer Kraft treten.
@@ -203,13 +209,14 @@ Arbeitnehmer/innen dürfen mit Tätigkeiten, die mit gesundheitsgefährlicher L�
 (13) § 5 Abs. 1 Z 2 und die Überschrift in Anlage 2 Teil IV Z 2 in der Fassung BGBl. II Nr. 186/2015 treten mit dem ihrer Kundmachung folgenden Tag in Kraft.
 (14) Anlage 2 Teil II Punkt 1. in der Fassung der Verordnung BGBl. II Nr. 230/2015 tritt mit dem der Kundmachung folgenden Monatsersten in Kraft.
 (15) § 5 Abs. 1 Z 4 u. 5, § 8 Abs. 2 und § 11 Abs. 14 in der Fassung der Verordnung BGBl. II Nr. 179/2016, in Anlage 1 die Ergänzung der Tabelle III „Sonstige besondere Untersuchungen (§ 5)“ um elektromagnetische Felder, in Anlage 2 die Ergänzung des Inhaltsverzeichnisses zu Teil IV um „6. Elektromagnetische Felder“ sowie die Ergänzung in Teil IV um die Untersuchungsrichtlinien „6. Einwirkung durch elektromagnetische Felder“ treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
-(15) Der Titel der Verordnung und § 6 Abs. 7a bis 7c in der Fassung BGBl. II Nr. 253/2017 treten mit dem der Kundmachung folgenden Monatsersten in Kraft. Gleichzeitig tritt § 6 Abs. 9 außer Kraft.
-(16) Die Verordnung der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz, mit der die Grenzwerteverordnung 2011 (GKV 2011) und die Verordnung über die Gesundheitsüberwachung am Arbeitsplatz 2017 (VGÜ 2017) geändert werden, BGBl. II Nr. 238/2018, ist nicht in Kraft getreten.
-(17) § 2 Abs. 3 bis 4 und § 5 Abs. 1 Z 1 in der Fassung der Verordnung BGBl. II Nr. 382/2020 treten mit Ablauf des Tages der Kundmachung in Kraft.
-(18) Der Titel der Verordnung, § 2 Abs. 3a Z 1, § 3b, § 5 Abs. 1 Z 1 und § 6 Abs. 7 in der Fassung der Verordnung BGBl. II Nr. 550/2020 treten mit Ablauf des Tages der Kundmachung in Kraft. § 6 Abs. 2a und 2b sowie Anlage 1 und Anlage 2 Teil I in der Fassung der Verordnung BGBl. II Nr. 550/2020 treten rückwirkend am 15. März 2020 in Kraft.
-(19) § 6 Abs. 2a und 2b sowie Anlage 1 und Anlage 2 Teil I in der Fassung der Verordnung BGBl. II Nr. 550/2020 gelten auch für Arbeitnehmerinnen und Arbeitnehmer in der Land- und Forstwirtschaft für Untersuchungen, die in den als Bundesverordnungen in Geltung stehenden Ausführungsverordnungen über die Gesundheitsüberwachung in der Land- und Forstwirtschaft zu den Landarbeitsordnungen, in Vorarlberg zum Land- und Forstarbeitsgesetz vorgesehen sind.
-(20) Der Titel, die § 2 Abs. 3 Z 2, § 3b Abs. 2, § 5 Abs. 1 Z 6, § 6 Abs. 7 und in Anlage 2 Teil IV die Ziffer 7 samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 330/2024 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig treten § 6 Abs. 2a und 2b, in Anlage 1 der letzte Absatz und in Anlage 2 Teil I 1. Grundsätzliche Bestimmungen der letzte Absatz samt Überschrift außer Kraft.
-(21) Der Titel der Verordnung, § 5 Abs. 1 Z 6 und 7, § 8 Abs. 2, Anlage 1 Teil III und Anlage 2 Teil IV in der Fassung der Verordnung BGBl. II Nr. 325/2025 treten mit 1. Jänner 2026 in Kraft.
+(16) Der Titel der Verordnung und § 6 Abs. 7a bis 7c in der Fassung BGBl. II Nr. 253/2017 treten mit dem der Kundmachung folgenden Monatsersten in Kraft. Gleichzeitig tritt § 6 Abs. 9 außer Kraft.
+(17) Die Verordnung der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz, mit der die Grenzwerteverordnung 2011 (GKV 2011) und die Verordnung über die Gesundheitsüberwachung am Arbeitsplatz 2017 (VGÜ 2017) geändert werden, BGBl. II Nr. 238/2018, ist nicht in Kraft getreten.
+(18) § 2 Abs. 3 bis 4 und § 5 Abs. 1 Z 1 in der Fassung der Verordnung BGBl. II Nr. 382/2020 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(19) Der Titel der Verordnung, § 2 Abs. 3a Z 1, § 3b, § 5 Abs. 1 Z 1 und § 6 Abs. 7 in der Fassung der Verordnung BGBl. II Nr. 550/2020 treten mit Ablauf des Tages der Kundmachung in Kraft. § 6 Abs. 2a und 2b sowie Anlage 1 und Anlage 2 Teil I in der Fassung der Verordnung BGBl. II Nr. 550/2020 treten rückwirkend am 15. März 2020 in Kraft.
+(20) § 6 Abs. 2a und 2b sowie Anlage 1 und Anlage 2 Teil I in der Fassung der Verordnung BGBl. II Nr. 550/2020 gelten auch für Arbeitnehmerinnen und Arbeitnehmer in der Land- und Forstwirtschaft für Untersuchungen, die in den als Bundesverordnungen in Geltung stehenden Ausführungsverordnungen über die Gesundheitsüberwachung in der Land- und Forstwirtschaft zu den Landarbeitsordnungen, in Vorarlberg zum Land- und Forstarbeitsgesetz vorgesehen sind.
+(21) Der Titel, die § 2 Abs. 3 Z 2, § 3b Abs. 2, § 5 Abs. 1 Z 6, § 6 Abs. 7 und in Anlage 2 Teil IV die Ziffer 7 samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 330/2024 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig treten § 6 Abs. 2a und 2b, in Anlage 1 der letzte Absatz und in Anlage 2 Teil I 1. Grundsätzliche Bestimmungen der letzte Absatz samt Überschrift außer Kraft.
+(22) Der Titel der Verordnung, § 5 Abs. 1 Z 6 und 7, § 8 Abs. 2, Anlage 1 Teil III und Anlage 2 Teil IV in der Fassung der Verordnung BGBl. II Nr. 325/2025 treten mit 1. Jänner 2026 in Kraft.
+(22) Der Titel, § 2 Abs. 3 Z 2, § 11, § 12, § 12 Abs. 16 bis Abs. 23, in Anlage 2, Teil II die Ergänzungen zu Punkt 1. Einwirkungen durch Blei, seine Legierungen oder Verbindungen, in der Fassung der Verordnung BGBl. II Nr. 339/2025, treten mit 9. April 2026 in Kraft. In Anlage 2 Teil II treten die Ergänzungen zu Punkt 10. Einwirkungen durch Quarz- oder asbesthaltigen Staub oder Hartmetallstaub, in der Fassung der Verordnung BGBl. II Nr. 339/2025, mit 21. Dezember 2025 in Kraft
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40274799","since":"2026-01-01","amended_by":"BGBl. II Nr. 325/2025"} -->
@@ -267,7 +274,7 @@ ____________________________
 3 Bei zeitlich begrenzten Saisonarbeiten, die kürzer als 1 Jahr dauern.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40274819","since":"2026-01-01","amended_by":"BGBl. II Nr. 325/2025"} -->
+<!-- {"label":"Anl. 2","id":"NOR40274986","since":"2026-04-09","amended_by":"BGBl. II Nr. 339/2025"} -->
 
 **Anlage 2**
 **Richtlinien zur Durchführung der ärztlichen Untersuchungen**
@@ -383,15 +390,28 @@ Blut:
 | Hämatokrit: | 30% für Frauen |
 | 35% für Männer |
 | EPP: | 120 µg/100 ml RBC |
-| Blutblei: | 30 µg/100 ml |
+| Blutblei: | (gilt bis 31.12.2028) |
+| 15µg/100 ml (gilt ab 01.01.2029) |
 | Harn: ALA-U: 10 mg/l (Davis; Männer, Frauen 50 a) 6 mg/l (Davis; Frauen ≤ 50 a) |
+Von 09.04.2026 bis 31.12.2028 gilt:
+Bei Überschreitung des Grenzwertes von 30 µg Pb/ 100 ml Blut dürfen Arbeitnehmerinnen bzw. Arbeitnehmer weiterhin mit Tätigkeiten beschäftigt werden, bei denen sie einer Einwirkung von Blei ausgesetzt sind, wenn diese
+a. einen Grenzwert von 70 µg Pb/ 100 ml Blut nicht überschreiten und
+b. eine sinkende Tendenz des Blutbleiwertes im Beurteilungszeitraum (bis 31.12.2028) festgestellt wird.
+Für Arbeitnehmerinnen bzw. Arbeitnehmer, welche den Grenzwert von 30 µg Pb/ 100 ml Blut überschreiten, jedoch 70 µg Pb/ 100 ml Blut nicht überschreiten, sind die Zeitabstände bei Eignung mit vorzeitiger Folgeuntersuchung anzuwenden. Ist im Beurteilungszeitraum keine sinkende Tendenz des Blutbleiwertes feststellbar oder wird der Grenzwert von 70 µg Pb/ 100 ml Blut überschritten, tritt eine Nichteignung ein.
+Ab 01.01.2029 gilt:
+Bei Überschreitung des Grenzwertes von 15 µg Pb/100 ml Blut dürfen Arbeitnehmerinnen bzw. Arbeitnehmer weiterhin mit Tätigkeiten beschäftigt werden, bei denen einer Einwirkung von Blei ausgesetzt sind, wenn diese
+a. einen Grenzwert von 30 µg/100 ml Blut nicht überschreiten, und
+b. eine sinkende Tendenz des Blutbleiwertes in einem Beurteilungszeitraum von fünf Jahren festgestellt wird. Der Beurteilungszeitraum beginnt mit erstmalig festgestellter Überschreitung des Grenzwerts von 15 µg Pb/ 100 ml Blut.
+Für Arbeitnehmerinnen bzw. Arbeitnehmer, welche den Grenzwert von 15 µg Pb/100 ml Blut überschreiten, jedoch 30 µg Pb/100 ml Blut nicht überschreiten, sind die Zeitabstände bei Eignung mit vorzeitiger Folgeuntersuchung anzuwenden. Ist im Beurteilungszeitraum von fünf Jahren keine sinkende Tendenz des Blutbleiwertes feststellbar, oder wird der Grenzwert von 30 µg Pb/100 ml Blut überschritten, tritt eine Nichteignung ein. Ist eine sinkende Tendenz feststellbar, aber der Blutbleiwert am Ende des fünfjährigen Beurteilungszeitraumes nicht unter 15 µg Pb/ 100 ml Blut gesunken, beginnt ein neuerlicher fünfjähriger Beurteilungszeitraum zu laufen.
 Eignung mit vorzeitiger Folgeuntersuchung:
 Bei Überschreiten bzw. Unterschreiten der Grenzwerte im Blut oder im Harn.
 Nichteignung:
 Bei Überschreitung folgender Grenzwerte (Expositionskarenz bis zur Normalisierung der Werte für Blutblei und ALA-U):
 | Blut: |
-| Blutblei | 70 µg/100 ml (Männer, Frauen 50 a) |
-| 45 µg/100 ml (Frauen ≤ 50 a) |
+| Blutblei | 70 µg/100 ml (Männer, Frauen 50 a) (gilt bis 31.12.2028) |
+| 45 µg/100 ml (Frauen ≤ 50 a) (gilt bis 31.12.2028) |
+| 30µg/100 ml (Männer, Frauen 50 a) (gilt ab 01.01.2029) |
+| 20µg/100 ml (Frauen ≤ 50 a) (gilt ab 01.01.2029) |
 | Harn: |
 | ALA-U: | 20 mg/l Harn (Männer, Frauen 50 a) |
 | 10 mg/l Harn (Frauen ≤ 50 a) |
@@ -2106,10 +2126,10 @@ Männer: n = 4.928, 18 – 90 Jahre, 1,44 – 2,00 m
 | r2 | se |
 | FVC | = 11.606 + 8172H – 0.0339 A x H + 1.2869 In(A) | 0.594 | 0.628 |
 | FEV1 | = 8.125 + 6.212H – 0.0300 A x H + 0.9770 In(A) | 0.611 | 0.533 |
-| /Dokumente/Bundesnormen/NOR40274819/hauptdokument.img1is.png | = 1.798 + 2.311 In(H) + 0.0159A – 0,000248A2 | 0.312 | 0.269 |
-| /Dokumente/Bundesnormen/NOR40274819/hauptdokument.img2is.png | = 1.581 + 1.854 In(H) + 0.0213A – 0.000283A2 | 0.193 | 0.300 |
-| /Dokumente/Bundesnormen/NOR40274819/hauptdokument.img3is.png | = 1.490 + 1.290 In(H) + 0.0125A – 0.000218A2 | 0.206 | 0.314 |
-| /Dokumente/Bundesnormen/NOR40274819/hauptdokument.img4is.png | = 1.314 + 0.898In(H) – 0.0083A – 0.000026A2 | 0.396 | 0.231 |
+| /Dokumente/Bundesnormen/NOR40274986/hauptdokument.img1is.png | = 1.798 + 2.311 In(H) + 0.0159A – 0,000248A2 | 0.312 | 0.269 |
+| /Dokumente/Bundesnormen/NOR40274986/hauptdokument.img2is.png | = 1.581 + 1.854 In(H) + 0.0213A – 0.000283A2 | 0.193 | 0.300 |
+| /Dokumente/Bundesnormen/NOR40274986/hauptdokument.img3is.png | = 1.490 + 1.290 In(H) + 0.0125A – 0.000218A2 | 0.206 | 0.314 |
+| /Dokumente/Bundesnormen/NOR40274986/hauptdokument.img4is.png | = 1.314 + 0.898In(H) – 0.0083A – 0.000026A2 | 0.396 | 0.231 |
 | FEV1%FVC | = 101.99 – 1.191H2 – 3.962 In(A) | 0.257 | 5.45 |
 | TLC = (1.134 + 0.0053A)VC | se = 1.36se(VC) |
 **TABELLE 2**
@@ -2118,10 +2138,10 @@ Frauen: n= 6.633, 16 – 90 Jahre, 1,40 – 1,90 m
 | r2 | se |
 | FVC | = 10. 815 + 6.640H – 0.0408 A x H + 1.7293 In(A) | 0.658 | 0.450 |
 | FEV1 | = 6.995 +5.174H – 0.0314A x H + 1.0251 In (A) | 0.711 | 0.384 |
-| /Dokumente/Bundesnormen/NOR40274819/hauptdokument.img5is.png | = 1.832 + 1.838 In(H) + 0.0078A – 0.000172A2 | 0.391 | 0.236 |
-| /Dokumente/Bundesnormen/NOR40274819/hauptdokument.img6is.png | = 1.779 + 1.421 In(H) + 0.0096A – 0.000179A2 | 0.295 | 0.247 |
-| /Dokumente/Bundesnormen/NOR40274819/hauptdokument.img7is.png | = 1.561 + 1.177 In(H) + 0.0045A – 0.000140A2 | 0.304 | 0.268 |
-| /Dokumente/Bundesnormen/NOR40274819/hauptdokument.img8is.png | = 1.372 + 0.938 In(H) – 0.0152A – 0.000036A2 | 0.545 | 0.212 |
+| /Dokumente/Bundesnormen/NOR40274986/hauptdokument.img5is.png | = 1.832 + 1.838 In(H) + 0.0078A – 0.000172A2 | 0.391 | 0.236 |
+| /Dokumente/Bundesnormen/NOR40274986/hauptdokument.img6is.png | = 1.779 + 1.421 In(H) + 0.0096A – 0.000179A2 | 0.295 | 0.247 |
+| /Dokumente/Bundesnormen/NOR40274986/hauptdokument.img7is.png | = 1.561 + 1.177 In(H) + 0.0045A – 0.000140A2 | 0.304 | 0.268 |
+| /Dokumente/Bundesnormen/NOR40274986/hauptdokument.img8is.png | = 1.372 + 0.938 In(H) – 0.0152A – 0.000036A2 | 0.545 | 0.212 |
 | FEV1%FVC | = 118.993 – 3.0320H2 – 6.9053 In(A) | 0.249 | 5.318 |
 | TLC = (1.2413 + 0.0036A)VC | se 136se (VC) |
 | H = Größe [m], A = Alter[J] |
