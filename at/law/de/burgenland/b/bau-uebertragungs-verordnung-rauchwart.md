@@ -1,0 +1,19 @@
+---
+title: "Bau-Übertragungs-Verordnung Rauchwart"
+short: "BAU-UEBERTRAGUNGS-VERORDNUNG-RAUCHWART"
+type: "landesrecht"
+first_published: "LGBl. Nr. 32/2026"
+source_id: "20001572"
+country: "at"
+level: "burgenland"
+language: "de"
+language_status: "official"
+---
+
+# Bau-Übertragungs-Verordnung Rauchwart
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"LBG40029258","since":"2026-04-10"} -->
+
+- 1. Für Bauten in Grünflächen (§ 40 des Burgenländischen Raumplanungsgesetzes 2019 - Bgld. RPG 2019, LGBl. Nr. 49/2019, in der Fassung des Gesetzes LGBl. Nr. 106/2025): Feststellung in Zweifelsfällen, ob ein geringfügiges Bauvorhaben vorliegt oder ein Bauverfahren durchzuführen ist, Erteilung von Baubewilligungen und Mitteilung eines beabsichtigten Abbruchs eines Gebäudes sowie Abbruchbewilligung;
+- 2. Durchführung aller baubehördlichen Verfahren und aller im Burgenländischen Baugesetz 1997 - Bgld. BauG, LGBl. Nr. 10/1998, in der Fassung des Gesetzes LGBl. Nr. 106/2025, normierten Maßnahmen bei mangelhafter und nicht bewilligter Bauführung sowie bei Baugebrechen in den Angelegenheiten nach Z 1.
