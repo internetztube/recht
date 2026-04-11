@@ -13,9 +13,9 @@ language_status: "official"
 # Section Control-Messstreckenverordnung A 13 Luegbrücke 2025
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40272874","since":"2025-11-27"} -->
+<!-- {"label":"§ 1","id":"NOR40277203","since":"2026-04-11","amended_by":"BGBl. II Nr. 87/2026"} -->
 
-§ 1. Als Wegstrecke, auf der die Einhaltung der erlaubten Höchstgeschwindigkeit mit einer bildgebenden technischen Einrichtung, mit der die durchschnittliche Fahrgeschwindigkeit eines Fahrzeugs auf dieser Wegstrecke gemessen wird, zu überwachen ist (Messstrecke), wird auf beiden Richtungsfahrbahnen der A 13 Brenner Autobahn jeweils der Abschnitt zwischen km 30,25 und km 32,75 festgelegt.
+§ 1. Als Wegstrecke, auf der die Einhaltung der erlaubten Höchstgeschwindigkeit mit einer bildgebenden technischen Einrichtung, mit der die durchschnittliche Fahrgeschwindigkeit eines Fahrzeugs auf dieser Wegstrecke gemessen wird, zu überwachen ist (Messstrecke), wird auf beiden Richtungsfahrbahnen der A 13 Brenner Autobahn jeweils der Abschnitt zwischen km 30,23 und km 32,75 festgelegt.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40272875","since":"2025-11-27"} -->
