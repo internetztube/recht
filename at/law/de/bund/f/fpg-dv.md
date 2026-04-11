@@ -118,7 +118,7 @@ language_status: "official"
 § 8. Staatsangehörige von Syrien benötigen auf Grundlage des Art. 3 Abs. 2 Visakodex (§ 2 Abs. 4 Z 22 FPG) zur Durchreise durch die internationalen Transitzonen der im Hoheitsgebiet von Österreich gelegenen Flughäfen ein Visum für den Flughafentransit.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40234333","since":"2021-05-26","amended_by":"BGBl. II Nr. 233/2021"} -->
+<!-- {"label":"§ 9","id":"NOR40277207","since":"2026-04-11","amended_by":"BGBl. II Nr. 88/2026"} -->
 
 **Ausnahmen von der Visumspflicht im öffentlichen Interesse**
 § 9. (1) Von der Visumspflicht sind Drittstaatsangehörige, die Inhaber eines Diplomaten-, Dienst-, Amts- oder Sonderpasses im Sinne des Art. 4 Abs. 1 lit. a Visumpflichtverordnung (§ 2 Abs. 4 Z 20 FPG 2005) für die Dauer einer Reise ausgenommen,
@@ -127,15 +127,20 @@ language_status: "official"
 (2) Von der Visumspflicht sind Drittstaatsangehörige für die Dauer der Durchreise ausgenommen, die
 - 1. als Flug- und Begleitpersonal eines Hilfs- oder Rettungsflugs mitwirken sowie sonstige Helfer bei Katastrophen- und Unglücksfällen oder
 - 2. als Schiffspersonal auf Schiffen, wenn sie im Besitz eines Donauschifferausweises und in die Besatzungsliste eingetragen sind und das Schiff oder den Hafen (§ 2 Z 20 des Schifffahrtsgesetzes, BGBl. I Nr. 62/1997 idF BGBl. I Nr. 123/2005) nicht verlassen.
-(3) Teilnehmer an Schulreisen mit Wohnsitz in einem anderen Mitgliedstaat der Europäischen Union benötigen für einen Kurzaufenthalt im oder für die Durchreise durch das Hoheitsgebiet keinen Visum, wenn
+(3) Teilnehmer an Schulreisen mit Wohnsitz in einem anderen Mitgliedstaat der Europäischen Union benötigen für einen Kurzaufenthalt im oder für die Durchreise durch das Hoheitsgebiet kein Visum, wenn
 - 1. die Voraussetzungen nach § 2 vorliegen oder
 - 2. die Voraussetzungen nach § 2 Z 1 und 2 vorliegen und der Betreffende ein Reisedokument vorweisen kann.
-(4) Von der Visumspflicht sind weiters ausgenommen:
+(4) Von der Visumspflicht sind weiters auf Grundlage des Art. 6 der Visumpflichtverordnung (§ 2 Abs. 4 Z 20 FPG) ausgenommen:
 - 1. Inhaber von Diplomaten- oder Dienstpässen des Heiligen Stuhls;
 - 2. Inhaber eines Laissez-passer der Vereinten Nationen;
 - 3. Inhaber von Ausweisen der Europäischen Gemeinschaften;
-- 4. Inhaber von türkischen Spezialpässen und
-- 5. Inhaber von Diplomatenpässen des Souveränen Malteser Ritterordens.
+- 4. Inhaber von türkischen Spezialpässen;
+- 5. Inhaber von Diplomatenpässen des Souveränen Malteser Ritterordens;
+- 6. Staatsangehörige von Indonesien, Jamaika und den Philippinen, die Inhaber eines gültigen Diplomaten- oder Dienstpasses sind, und
+- 7. Ziviles Flugpersonal in Ausübung seiner Aufgaben, das im Besitz eines Flugbesatzungsausweises und eines gültigen Reisedokuments ist, sofern es
+  - a) in einem im Hoheitsgebiet gelegenen Zwischenlande- oder Zielflughafen an Bord und von Bord ihres Flugzeugs geht;
+  - b) sich in das Hoheitsgebiet der Gemeinde begibt, zu der der im Hoheitsgebiet gelegene Zwischenlande- oder Zielflughafen gehört, oder einer angrenzenden Gemeinde;
+  - c) sich mit jedem Beförderungsmittel zu einem im Hoheitsgebiet gelegenen Flughafen begibt, um an Bord eines von diesem Flughafen abfliegenden Flugzeugs zu gehen.
 (5) Personen, die während ihres Aufenthalts in Österreich unter die in § 2 Abs. 1 Z 1, 2, 4 und 5 der Verordnung des Bundesministers für europäische und internationale Angelegenheiten über die Lichtbildausweise für Personen, die in Österreich Vorrechte und Befreiungen genießen (Legitimationskartenverordnung –LKVO), BGBl. II Nr. 208/2021, genannten Kategorien fallen, und deren Familienangehörige gemäß § 3 LKVO sind in Verfahren zur Erteilung eines Visums D nach § 11 Abs. 1 FPG von der Erfassung biometrischer Daten ausgenommen, sofern diese Inhaber eines biometrischen Dienst- oder Diplomatenpasses, der im Einklang mit den Normen der Internationalen Zivilluftfahrt-Organisation (ICAO) ausgestellt wurde, und im Sinne der Visumpflichtverordnung (§ 2 Abs. 4 Z 20 FPG) für die Einreise nach Österreich von der Visumpflicht ausgenommen sind.
 
 ## § 9a
@@ -233,7 +238,7 @@ language_status: "official"
 § 20. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf alle Geschlechter in gleicher Weise.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40253453","since":"2023-06-16","amended_by":"BGBl. II Nr. 184/2023"} -->
+<!-- {"label":"§ 21","id":"NOR40277209","since":"2026-04-11","amended_by":"BGBl. II Nr. 88/2026"} -->
 
 **Schlussbestimmung**
 § 21. (1) Diese Verordnung tritt mit 1. Jänner 2006 in Kraft.
@@ -254,6 +259,8 @@ außer Kraft.
 (12) § 9 Abs. 5 in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 227/2018, tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (13) § 9 Abs. 5 in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 233/2021, tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (14) Die §§ 14 und 20 in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 340/2021, treten mit 1. Juli 2023 in Kraft. Bis zum Verbrauch der bestehenden Vorräte, längstens jedoch bis 30. Juni 2024, dürfen Fremdenpässe nach den Vorgaben des § 14 in der Fassung vor der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 340/2021, ausgestellt werden.
+(15) Die Promulgationsklausel sowie § 9 Abs. 3 und 4 in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 88/2026, treten mit Ablauf des Tages der Kundmachung, frühestens mit 10. April 2026, in Kraft. Die §§ 7 Z 4 lit. c, 18 Abs. 1 und 3 und 18a samt Überschrift sowie die Anlagen A, B und C in der Fassung der genannten Verordnung treten am 12. Juni 2026 in Kraft. Gleichzeitig tritt § 18 Abs. 1 in der Fassung vor Inkrafttreten jener Verordnung außer Kraft.
+(16) § 18 Abs. 1 tritt zwei Jahre nach dem im Durchführungsrechtsakt der Europäischen Kommission gemäß Art. 34 der Verordnung (EU) 2025/12 über die Erhebung und Übermittlung vorab übermittelter Fluggastdaten zur Verbesserung und Erleichterung der Kontrollen an den Außengrenzen, zur Änderung der Verordnungen (EU) 2018/1726 und (EU) 2019/817 sowie zur Aufhebung der Richtlinie 2004/82/EG des Rates, ABl. Nr. L 2025/12 vom 08.01.2025, festgelegten Tag außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40129669","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
