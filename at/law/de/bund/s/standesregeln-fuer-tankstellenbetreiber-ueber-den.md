@@ -17,11 +17,6 @@ language_status: "official"
 
 § 1. Betreiber von Tankstellen haben Preise für Treibstoffe gemäß §§ 5 und 6 der Verordnung betreffend Preisauszeichnung für bestimmte Leistungen und für Treibstoffe, BGBl. Nr. 813/1992 in der jeweils geltenden Fassung, auszuzeichnen. Eine Preiserhöhung ist an jedem Tag nur um 12.00 Uhr zulässig. Diese Preisauszeichnung ist nach Maßgabe der verfügbaren technischen Einrichtungen für die Preisumstellung unverzüglich vorzunehmen. Preissenkungen und damit verbundene Preisauszeichnungen dürfen jederzeit vorgenommen werden.
 
-## § 1a
-<!-- {"label":"§ 1a","id":"NOR40276567","since":"2026-03-16","amended_by":"BGBl. II Nr. 48/2026"} -->
-
-§ 1a. Abweichend von § 1 zweiter Satz gilt, dass im Zeitraum zwischen 16. März 2026 und 12. April 2026 Preiserhöhungen nur an jedem Montag, Mittwoch und Freitag jeweils um 12.00 Uhr zulässig sind.
-
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40276566","since":"2026-03-14","amended_by":"BGBl. II Nr. 48/2026"} -->
 
