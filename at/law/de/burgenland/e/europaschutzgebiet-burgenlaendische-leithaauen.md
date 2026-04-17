@@ -13,11 +13,11 @@ language_status: "official"
 # Europaschutzgebiet Burgenländische Leithaauen
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40027921","since":"2025-05-13"} -->
+<!-- {"label":"§ 1","id":"LBG40029267","since":"2026-04-17","amended_by":"LGBl. Nr. 35/2026"} -->
 
 **§ 1**
 **Schutzgebietsgrenzen**
-(1) Teile des Gebietes der Katastralgemeinden Gattendorf, Parndorf und Potzneusiedl werden zum „Europaschutzgebiet Burgenländische Leithaauen“ erklärt.
+(1) Teile des Gebietes der Katastralgemeinden Gattendorf, Nickelsdorf, Parndorf, Potzneusiedl und Zurndorf werden zum „Europaschutzgebiet Burgenländische Leithaauen“ erklärt.
 (2) Die Fläche des „Europaschutzgebietes Burgenländische Leithaauen“ wurde über Koordinaten im Gauß-Krüger-System BMN M34 erstellt und ist im Koordinatenverzeichnis (Anlage 1) im pdf-Format ausgewiesen. Diese Aufzählung ist konstitutiv. Bestehen Zweifel über den Grenzverlauf, ist die koordinatenbezogene Darstellung der Anlage 1 maßgeblich.
 (3) In Anlage 2 erfolgt in einem Übersichtsplan im Maßstab 1 : 55 000 die deklarative Darstellung der Ausdehnungsfläche des „Europaschutzgebietes Burgenländische Leithaauen“.
 (4) In Anlage 3, bestehend aus zwei Übersichtsplänen als Blattschnitt (3a und 3b) und 22 Detailplänen (3.1 bis 3.22) im Maßstab 1 : 5 000, erfolgt die deklarative planliche Darstellung des „Europaschutzgebietes Burgenländische Leithaauen“.
@@ -79,11 +79,12 @@ Die Behörde hat entsprechende Maßnahmen zu setzen, um einen günstigen Erhaltu
 Durch diese Verordnung wird die Richtlinie 92/43/EWG zur Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen, ABl. Nr. L 206 vom 22.07.1992 S. 7, in der Fassung der Richtlinie 2013/17/EU, ABl. Nr. L 158 vom 10.06.2013 S. 193, und der Berichtigung ABl. Nr. L 95 vom 29.03.2014 S. 70, umgesetzt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40027928","since":"2025-05-13"} -->
+<!-- {"label":"§ 8","id":"LBG40029268","since":"2026-04-17","amended_by":"LGBl. Nr. 35/2026"} -->
 
 **§ 8**
 **Inkrafttreten**
 Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(2) Der Titel der Verordnung sowie § 1 Abs. 1 in der Fassung der Verordnung LGBl. Nr. 35/2026 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40027929","since":"2025-05-13"} -->
