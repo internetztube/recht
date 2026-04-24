@@ -353,29 +353,29 @@ Ein Indiz für eine wesentliche Unterscheidung liegt vor, wenn der aus der Neusc
 (4) Der Österreichische Rundfunk hat das Angebotskonzept (§ 5a) samt Genehmigung durch die Regulierungsbehörde auf seiner Website leicht auffindbar und für die Dauer seiner Gültigkeit ständig zugänglich zu machen.
 
 ## § 6c
-<!-- {"label":"§ 6c","id":"NOR40119494","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 6c","id":"NOR40277099","since":"2026-04-24","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **Beirat**
 § 6c. (1) Bei der Regulierungsbehörde ist ein Beirat eingerichtet, der die Stellungnahme gemäß § 6a Abs. 4 Z 1 abzugeben hat. Diesem Beirat gehören fünf von der Bundesregierung für die Dauer von fünf Jahren bestellte Mitglieder an. Die Beiratsmitglieder haben über die Lehrbefugnis an einer in- oder ausländischen Universität oder eine sonstige hervorragende fachliche Qualifikation zu verfügen und sollen sich aufgrund ihrer bisherigen wissenschaftlichen Tätigkeit durch besondere Kenntnisse im Bereich des Medienrechts, der Medienwissenschaften oder der Wirtschaftswissenschaften auszeichnen.
-(2) Der Bundeskanzler hat mit Verordnung nähere Bestimmungen über die Vergütung der Mitglieder sowie die Organisation des Beirats zu treffen.
+(2) Der Bundesminister für Wohnen, Kunst, Kultur, Medien und Sport hat mit Verordnung nähere Bestimmungen über die Vergütung der Mitglieder sowie die Organisation des Beirats zu treffen.
 (3) Dem Beirat ist weiters in jenen Verfahren Gelegenheit zur Stellungnahme zu geben, in denen durch die Regulierungsbehörde von Amts wegen oder aufgrund einer Beschwerde oder eines Antrags festzustellen ist, ob ein gemäß § 3 Abs. 5 Z 2 bereitgestelltes Angebot oder ein gemäß § 3 Abs. 8 veranstaltetes Programm dem durch die §§ 4b bis 4f und die Angebotskonzepte (§ 5a), einschließlich allfälliger nach § 6b Abs. 2 erteilter Auflagen, gezogenen Rahmen entsprechen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40136837","since":"2012-03-28","amended_by":"BGBl. I Nr. 15/2012"} -->
+<!-- {"label":"§ 7","id":"NOR40277100","since":"2026-04-24","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **1b. Abschnitt**
 **Berichtspflichten**
 **Jahresbericht**
-§ 7. (1) Der Österreichische Rundfunk hat bis zum 31. März eines jeden Jahres dem Bundeskanzler und der Regulierungsbehörde einen Bericht über die Erfüllung der Aufträge nach den §§ 3 bis 5 und über die Durchführung der §§ 11 und 12 im vorangegangenen Kalenderjahr zu erstellen. Der Bericht ist entsprechend den Aufträgen nach §§ 3 bis 5 sowie den Anforderungen der §§ 11 und 12 aufzugliedern und hat eine detaillierte Darstellung der entsprechend den Aufträgen unternommenen Maßnahmen und Tätigkeiten insbesondere im Vergleich zum jeweiligen Vorjahr zu enthalten. Der Bericht hat auch Darstellungen zu den erzielten Reichweiten, die nach anerkannten wissenschaftlichen Methoden zu erheben sind, zu enthalten und das Ausmaß der aus kommerzieller Kommunikation erzielten Einnahmen auszuweisen. In einem eigenen Teil sind darüber hinaus Art und Umfang der kommerziellen Tätigkeiten des Österreichischen Rundfunks und seiner Tochtergesellschaften darzustellen. Dem Bericht ist schließlich eine Darstellung über die Anwendung und Einhaltung der durch das Qualitätssicherungssystem (§ 4a) vorgegebenen Kriterien und Verfahren bei der Gestaltung des Inhaltsangebots anzuschließen.
-(2) Der Bericht ist vom Bundeskanzler dem Nationalrat und dem Bundesrat vorzulegen.
+§ 7. (1) Der Österreichische Rundfunk hat bis zum 31. März eines jeden Jahres dem Bundesminister für Wohnen, Kunst, Kultur, Medien und Sport und der Regulierungsbehörde einen Bericht über die Erfüllung der Aufträge nach den §§ 3 bis 5 und über die Durchführung der §§ 11 und 12 im vorangegangenen Kalenderjahr zu erstellen. Der Bericht ist entsprechend den Aufträgen nach §§ 3 bis 5 sowie den Anforderungen der §§ 11 und 12 aufzugliedern und hat eine detaillierte Darstellung der entsprechend den Aufträgen unternommenen Maßnahmen und Tätigkeiten insbesondere im Vergleich zum jeweiligen Vorjahr zu enthalten. Der Bericht hat auch Darstellungen zu den erzielten Reichweiten, die nach anerkannten wissenschaftlichen Methoden zu erheben sind, zu enthalten und das Ausmaß der aus kommerzieller Kommunikation erzielten Einnahmen auszuweisen. In einem eigenen Teil sind darüber hinaus Art und Umfang der kommerziellen Tätigkeiten des Österreichischen Rundfunks und seiner Tochtergesellschaften darzustellen. Dem Bericht ist schließlich eine Darstellung über die Anwendung und Einhaltung der durch das Qualitätssicherungssystem (§ 4a) vorgegebenen Kriterien und Verfahren bei der Gestaltung des Inhaltsangebots anzuschließen.
+(2) Der Bericht ist vom Bundesminister für Wohnen, Kunst, Kultur, Medien und Sport dem Nationalrat und dem Bundesrat vorzulegen.
 (3) Der Bericht ist weiters vom Österreichischen Rundfunk auf seiner Website für die Öffentlichkeit leicht, unmittelbar und ständig zugänglich zu machen.
 (4) Der Jahresabschluss und der Konzernabschluss sind nach ihrer Offenlegung (§§ 277 und 280 UGB) vom Österreichischen Rundfunk auf seiner Website jeweils bis zur Veröffentlichung des Jahresabschlusses des Folgejahres leicht, ständig und unmittelbar zugänglich zu machen.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40254104","since":"2024-01-01","amended_by":"BGBl. I Nr. 112/2023"} -->
+<!-- {"label":"§ 7a","id":"NOR40277101","since":"2026-04-24","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **Transparenzpflicht**
-§ 7a. (1) Der Österreichische Rundfunk hat dem Bundeskanzler gleichzeitig mit dem Jahresbericht (§ 7) einen Bericht vorzulegen, der der besonderen Information der Allgemeinheit zur Erhöhung der Transparenz über die Verwendung der Mittel aus dem ORFBeitrag dient.
+§ 7a. (1) Der Österreichische Rundfunk hat dem Bundesminister für Wohnen, Kunst, Kultur, Medien und Sport gleichzeitig mit dem Jahresbericht (§ 7) einen Bericht vorzulegen, der der besonderen Information der Allgemeinheit zur Erhöhung der Transparenz über die Verwendung der Mittel aus dem ORFBeitrag dient.
 (2) In diesem Bericht sind nach Maßgabe der nachfolgenden Absätze für den Generaldirektor, die Direktoren und Landesdirektoren sowie sowohl für die beim Österreichischen Rundfunk als auch bei seinen Tochtergesellschaften beschäftigten Personen die Höhe der jeweils bezogenen Bruttogehälter darzustellen. Die nachfolgend geregelte Darstellungsweise hat sinngemäß auch für die für den ORF und seine Tochtergesellschaften tätigen freien Dienstnehmerinnen und Dienstnehmer zu erfolgen.
 (3) Auszuweisen ist, jeweils aufgegliedert nach Arbeitgeber, Altersgruppen und Geschlecht, die Anzahl der Personen, die ein Jahresgehalt einschließlich Zulagen und Zuschlägen in der Höhe von
 - 1. bis zu 50 000 Euro,
@@ -400,7 +400,7 @@ beziehen.
 (10) In einer Anlage zum Bericht sind die Einnahmen aus kommerzieller Kommunikation gesondert für jedes der gemäß § 3 Abs. 1 und 8 veranstalteten Programme sowie für jedes Online-Angebot (§ 4e und § 4f) aufgeschlüsselt nach den Einnahmen aus Werbung, Sponsoring, Produktplatzierung und sonstiger kommerzieller Kommunikation darzustellen.
 (11) In einer weiteren Anlage sind nach Art, Umfang und Aufwand jene kommerziellen Aktivitäten darzustellen, die der Österreichische Rundfunk und seine Tochtergesellschaften mit dem Ziel unternehmen, den Namen, die Marke, das Erscheinungsbild, die Tätigkeit oder die Leistungen des Österreichischen Rundfunks oder seiner Tochtergesellschaften zu fördern oder zu bewerben.
 (12) In einer zusätzlichen Anlage sind die Kosten sämtlicher Eigen- und Auftragsproduktionen verbunden mit der Darstellung des jeweils vom Österreichischen Rundfunk getragenen Eigenanteils sowie – getrennt nach den Bereichen Produktion, Unternehmensberatung, Studien, Umfragen sowie sonstige Beratung und ohne dabei personenbezogene Daten zu veröffentlichen – der Gegenstand, die Höhe des Entgelts und die Laufzeit von Beraterverträgen und Beschaffungs-Rahmenverträgen des Österreichischen Rundfunks und seiner Tochtergesellschaften auszuweisen. Gleiches gilt für Werkverträge, in denen ein den Betrag von 50 000 Euro übersteigendes Entgelt vereinbart ist.
-(13) Der Bericht ist vom Bundeskanzler zunächst der Bundesregierung und anschließend dem Nationalrat und dem Bundesrat vorzulegen. Er ist weiters vom Österreichischen Rundfunk auf seiner Website für die Öffentlichkeit leicht, unmittelbar und ständig zugänglich zu machen.
+(13) Der Bericht ist vom Bundesminister für Wohnen, Kunst, Kultur, Medien und Sport zunächst der Bundesregierung und anschließend dem Nationalrat und dem Bundesrat vorzulegen. Er ist weiters vom Österreichischen Rundfunk auf seiner Website für die Öffentlichkeit leicht, unmittelbar und ständig zugänglich zu machen.
 (14) Tarifwerke zur kommerziellen Kommunikation sind auf der Website des Österreichischen Rundfunks leicht, unmittelbar und ständig zugänglich zu machen. Die Tarifwerke haben Bestimmungen über Preis, Leistung, Form, Skonti und absatzmengenbezogene sowie zeitlich befristete aktionsbezogene Rabatte für die kommerzielle Kommunikation zu enthalten. Die Vergabe anderer als der im Tarifwerk geregelten kommerziellen Kommunikation ist unzulässig. Entgeltliche oder tauschähnliche Gegengeschäfte sind nur unter genauen Bedingungen zulässig und gesondert auszuweisen. Die Tarifwerke sind der Regulierungsbehörde anzuzeigen.
 
 ## § 8
@@ -780,12 +780,29 @@ Mit den Funktionen des Generaldirektors, eines Direktors oder eines Landesdirekt
 nicht betraut werden.
 (3) Für die im Abs. 1 genannten Personen gilt § 79 AktG sinngemäß. Ferner dürfen sie ohne Genehmigung des Stiftungsrates keinen Nebenerwerb und kein Aufsichtsratsmandat ausüben.
 
-## § 27
-<!-- {"label":"§ 27","id":"NOR40254112","since":"2024-01-01","amended_by":"BGBl. I Nr. 112/2023"} -->
+## § 26a
+<!-- {"label":"§ 26a","id":"NOR40277108","since":"2026-04-24","amended_by":"BGBl. I Nr. 20/2026"} -->
 
-**Stellenausschreibung**
-§ 27. (1) Sämtliche Stellen im Österreichischen Rundfunk – einschließlich der im § 26 Abs. 1 genannten Funktionen – sind neben der internen Ausschreibung durch Verlautbarung auf der elektronischen Verlautbarungs- und Informationsplattform des Bundes öffentlich auszuschreiben, soweit es sich nicht um untergeordnete Dienstleistungen handelt. Die Funktion des Generaldirektors ist vom Vorsitzenden des Stiftungsrates sechs Monate vor Ende der Funktionsperiode des Generaldirektors, bei vorzeitiger Beendigung der Funktionsperiode unverzüglich auszuschreiben; die Bewerbungsfrist beträgt vier Wochen.
-(2) Bei der Auswahl von Bewerbern um eine ausgeschriebene Stelle sowie bei der Beförderung von Dienstnehmern ist in erster Linie die fachliche Eignung zu berücksichtigen.
+**Vorzeitige Abberufung**
+§ 26a. (1) Die Generaldirektorin bzw. der Generaldirektor, die Direktorinnen bzw. Direktoren und die Landesdirektorinnen bzw. Landesdirektoren können durch Beschluss des Stiftungsrates von ihrer Funktion nur dann vorzeitig abberufen werden, wenn die betreffende Person die für die Wahrnehmung ihrer Aufgaben erforderlichen Voraussetzungen nicht mehr erfüllt, weil
+- 1. nachträglich hervorkommt, dass eine Bestellungsvoraussetzung nicht gegeben war oder weggefallen ist,
+- 2. dauernde Unfähigkeit zur Ausübung der Funktion eintritt oder die betreffende Person infolge Krankheit, Unfalls oder eines Gebrechens länger als ein halbes Jahr vom Dienst abwesend ist,
+- 3. eine Verurteilung durch ein inländisches Gericht wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer Freiheitsstrafe vorliegt, sofern die verhängte Freiheitsstrafe ein Jahr übersteigt oder die nicht bedingt nachgesehene Freiheitsstrafe sechs Monate übersteigt oder
+- 4. eine grobe Pflichtverletzung vorliegt.
+(2) Die Gründe für die vorzeitige Abberufung sind der betroffenen Person rechtzeitig vor der Beschlussfassung des Stiftungsrates mitzuteilen, um ihr die Gelegenheit zur Stellungnahme einzuräumen und bei der Beschlussfassung des Stiftungsrates auf diese Stellungnahme Bedacht nehmen zu können.
+(3) Im Fall von Streitigkeiten über die vorzeitige Abberufung durch den Stiftungsrat und daraus entstehende Ansprüche entscheiden die ordentlichen Gerichte.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR40277102","since":"2026-04-24","amended_by":"BGBl. I Nr. 20/2026"} -->
+
+**Stellenausschreibung, Auswahlkriterien und -verfahren**
+§ 27. (1) Sämtliche Stellen im Österreichischen Rundfunk – einschließlich der im § 26 Abs. 1 genannten Funktionen – sind neben der internen Ausschreibung durch Verlautbarung auf der elektronischen Verlautbarungs- und Informationsplattform des Bundes öffentlich auszuschreiben, soweit es sich nicht um untergeordnete Dienstleistungen handelt. Die Funktion der Generaldirektorin bzw. des Generaldirektors ist von der bzw. von dem Vorsitzenden des Stiftungsrates neun Monate vor Ende der Funktionsperiode, bei vorzeitiger Beendigung der Funktionsperiode unverzüglich auszuschreiben; die Bewerbungsfrist beträgt vier Wochen.
+(2) Die Ausschreibung hat jedenfalls folgende Informationen zu enthalten:
+- 1. die mit der ausgeschriebenen Funktion oder dem ausgeschriebenen Arbeitsplatz verbundenen Aufgaben;
+- 2. die zu erfüllenden allgemeinen Voraussetzungen und
+- 3. jene besonderen Kenntnisse und Fähigkeiten, die für die Erfüllung der mit der ausgeschriebenen Funktion oder dem ausgeschriebenen Arbeitsplatz verbundenen Anforderungen von den Bewerberinnen und Bewerbern erwartet werden.
+(3) Bei der Auswahl von Bewerberinnen und Bewerbern um eine ausgeschriebene Stelle sowie bei der Beförderung von Dienstnehmerinnen und Dienstnehmern ist in erster Linie die fachliche Eignung zu berücksichtigen. Diese fachliche Eignung ist insbesondere auf Grund der facheinschlägigen Ausbildung, Dauer und Art der Berufserfahrung sowie der besonderen Kenntnisse und Fähigkeiten der Bewerberinnen und Bewerber im Zusammenhang mit der ausgeschriebenen Stelle zu beurteilen.
+(4) Der Stiftungsrat hat in seiner Geschäftsordnung näher festzulegen, mit welchen organisatorischen Maßnahmen und Vorkehrungen auch zur Information der Öffentlichkeit ein transparentes, offenes, wirksames und nichtdiskriminierendes Verfahren zur Bestellung der Generaldirektorin bzw. des Generaldirektors, der Direktorinnen bzw. Direktoren sowie der Landesdirektorinnen bzw. Landesdirektoren sichergestellt wird.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40269097","since":"2025-04-19","amended_by":"BGBl. I Nr. 16/2025"} -->
@@ -997,7 +1014,7 @@ der Stiftung 45 vH beträgt.
 § 30p. Die Stiftung hat jährlich jeweils zum Stichtag 31. Oktober eine statistische Auswertung ihrer Personalstruktur zu erstellen und der Gleichstellungskommission sowie der Arbeitsgruppe für Gleichstellungsfragen zu übermitteln. Dabei sind insbesondere die Anteile der Geschlechter in Bezug auf Funktionen, Verwendungen, Entlohnung, Teilzeit, Verwendungsdauer und Bewerbungen darzustellen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40269682","since":"2025-08-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 31","id":"NOR40277103","since":"2026-04-24","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **6. Abschnitt**
 **Nettokosten, ORFBeitrag und Gebarungskontrolle**
@@ -1040,7 +1057,7 @@ zur Verfügung zu stellen.
 Diese Strukturmaßnahmen sind vom Generaldirektor so festzulegen, dass mittelfristig ein ausgeglichenes Ergebnis vor Steuern sichergestellt werden kann. Der Generaldirektor hat die Strukturmaßnahmen unverzüglich der Prüfungskommission (§ 40) zu übermitteln, die binnen sechs Wochen eine Stellungnahme abzugeben hat, ob sie den Voraussetzungen dieses Absatzes entsprechen. Gibt die Prüfungskommission innerhalb der Frist keine Stellungnahme ab, ist davon auszugehen, dass aus ihrer Sicht keine Einwände bestehen. Der Generaldirektor hat die Strukturmaßnahmen und die etwaige Stellungnahme der Prüfungskommission dem Stiftungsrat vorzulegen, der die Maßnahmen, Indikatoren und Zielwerte nach den Vorgaben dieses Absatzes bis zum 31. Dezember jeden Jahres zu beschließen hat. Der Beschluss ist unverzüglich der Prüfungskommission (§ 40) und der Regulierungsbehörde zu übermitteln.
 (13) Die Höhe der Kompensation bemisst sich nach den Vorsteuern im Sinne des § 12 und des Art. 12 des Umsatzsteuergesetzes 1994, BGBl. Nr. 663/1994, die in Abzug gebracht hätten werden können, wären die Leistungen zur Erfüllung des öffentlich-rechtlichen Auftrags gemäß Abs. 1 gegen Entgelt ausgeführt worden. Hinsichtlich jener Leistungen, für die dem Österreichischen Rundfunk Vorsteuern zustehen, ist jedenfalls keine Kompensation zu gewähren.
 (Anm.: Abs. 13a aufgehoben durch Art. 13 Z 1, BGBl. I Nr. 25/2025)
-(14) Die Kompensation ist eine Abgabe im Sinne der Bestimmungen der Bundesabgabenordnung BGBl. Nr. 194/1961. Der Bundeskanzler ist in Angelegenheiten der Kompensation (Abs. 11 bis 16) Abgabenbehörde. Mit der Abwicklung der Gewährung der Kompensation ist das Finanzamt für Großbetriebe betraut. Der Österreichische Rundfunk hat spätestens am 15. Tag des auf einen Kalendermonat zweitfolgenden Kalendermonats eine elektronische Erklärung beim Finanzamt für Großbetriebe einzureichen, in der er die auf den jeweiligen Kalendermonat entfallende Kompensation (Abs. 13) selbst zu berechnen hat. Bis zum Ablauf des 30. Juni eines jeden Kalenderjahres ist eine elektronische Jahreserklärung für das vorangegangene Kalenderjahr dem Finanzamt für Großbetriebe zu übermitteln. Die Kompensation ist nach Ablauf des Kalenderjahres mit Bescheid festzusetzen; auf diesen Bescheid ist § 295 Abs. 3 der Bundesabgabenordnung mit der Maßgabe anzuwenden, dass an die Stelle des anderen Bescheides der Umsatzsteuerjahresbescheid tritt. Die Bestimmungen der §§ 16, 20 und 21 Abs. 1 und 3 UStG 1994 sind sinngemäß anzuwenden. Der Bundeskanzler kann im Einvernehmen mit dem Bundesminister für Finanzen den technischen und organisatorischen Ablauf des auf die Kompensation anzuwendenden Verfahrens durch Verordnung bestimmen.
+(14) Die Kompensation ist eine Abgabe im Sinne der Bestimmungen der Bundesabgabenordnung BGBl. Nr. 194/1961. Der Bundesminister für Wohnen, Kunst, Kultur, Medien und Sport ist in Angelegenheiten der Kompensation (Abs. 11 bis 16) Abgabenbehörde. Mit der Abwicklung der Gewährung der Kompensation ist das Finanzamt für Großbetriebe betraut. Der Österreichische Rundfunk hat spätestens am 15. Tag des auf einen Kalendermonat zweitfolgenden Kalendermonats eine elektronische Erklärung beim Finanzamt für Großbetriebe einzureichen, in der er die auf den jeweiligen Kalendermonat entfallende Kompensation (Abs. 13) selbst zu berechnen hat. Bis zum Ablauf des 30. Juni eines jeden Kalenderjahres ist eine elektronische Jahreserklärung für das vorangegangene Kalenderjahr dem Finanzamt für Großbetriebe zu übermitteln. Die Kompensation ist nach Ablauf des Kalenderjahres mit Bescheid festzusetzen; auf diesen Bescheid ist § 295 Abs. 3 der Bundesabgabenordnung mit der Maßgabe anzuwenden, dass an die Stelle des anderen Bescheides der Umsatzsteuerjahresbescheid tritt. Die Bestimmungen der §§ 16, 20 und 21 Abs. 1 und 3 UStG 1994 sind sinngemäß anzuwenden. Der Bundesminister für Wohnen, Kunst, Kultur, Medien und Sport kann im Einvernehmen mit dem Bundesminister für Finanzen den technischen und organisatorischen Ablauf des auf die Kompensation anzuwendenden Verfahrens durch Verordnung bestimmen.
 (15) Die Regulierungsbehörde hat beginnend mit dem Jahr 2025 in jedem Jahr die Erfüllung der Voraussetzungen in Abs. 11 im vorangegangenen Kalenderjahr zu überprüfen. Ab dem Jahr 2026 ist auch die Durchführung und Erreichung der Maßnahmen, Indikatoren und Zielwerte nach Abs. 12 im vorangegangenen Kalenderjahr zu überprüfen. Die Erfüllung ist vom Generaldirektor der Regulierungsbehörde bis zum Ablauf des 31. März nachzuweisen. Für die Überprüfung der Durchführung und Erreichung der Maßnahmen, Indikatoren und Zielwerte gemäß Abs. 12 im vorangegangenen Jahr ist der Prüfungskommission ab dem Jahr 2025 bis zum Ablauf des 28. Februar vom Generaldirektor ein Bericht einschließlich der erforderlichen Unterlagen zu übermitteln. Die Prüfungskommission hat die Maßnahmen, Indikatoren und Zielwerte bis zum Ablauf des 31. März zu überprüfen und ihr Prüfungsergebnis samt einem Prüfbericht der Regulierungsbehörde mitzuteilen. Der Österreichische Rundfunk hat überdies anhand der Kennzahlen zu Werbeerlösen, Einnahmen durch den ORFBetrag, sonstige Umsatzerlöse und Personalaufwand quartalsweise über den Fortschritt bei der Umsetzung der gemäß Abs. 12 festgelegten Maßnahmen, Indikatoren und Zielwerte zu berichten.
 (16) Die Regulierungsbehörde hat jährlich im Nachhinein bescheidmäßig festzustellen, ob im vorangegangenen Kalenderjahr alle Voraussetzungen für die Gewährung der Kompensation erfüllt wurden. Dieser Bescheid gilt für Zwecke der Gewährung der Kompensation als Beurteilung einer Vorfrage im Sinne des § 116 BAO und ist daher, sobald er in Rechtskraft erwachsen ist, von der Regulierungsbehörde dem Bundesminister für Finanzen mitzuteilen. Der Bundesminister für Finanzen hat eine Abschrift des Bescheides dem Finanzamt zu übermitteln. Bis zu dieser Übermittlung hat das Finanzamt davon auszugehen, dass die Voraussetzungen für die Gewährung der Kompensation (Abs. 11 und 12) im betroffenen Kalenderjahr erfüllt sind.
 (17) Der ORFBeitrag ist nach dem ORFBeitrags-Gesetz 2024, BGBl. I Nr. 112/2023, einzuheben, wobei sich auch die Befreiung von der Beitragspflicht nach dessen Bestimmungen richtet.
@@ -1149,13 +1166,13 @@ nicht übersteigen.
 (3) Regulierungsbehörde im Sinne dieses Bundesgesetzes ist, soweit nicht Abweichendes bestimmt wird, die KommAustria.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40254121","since":"2024-01-01","amended_by":"BGBl. I Nr. 112/2023"} -->
+<!-- {"label":"§ 36","id":"NOR40277104","since":"2026-04-24","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **Rechtsaufsicht**
 § 36. (1) Die Regulierungsbehörde entscheidet neben den anderen in diesem Bundesgesetz und im KommAustria-Gesetz genannten Fällen – soweit dafür nicht eine andere Verwaltungsbehörde oder ein Gericht zuständig ist – über die Verletzung von Bestimmungen dieses Bundesgesetzes mit Ausnahme der Bestimmungen des 5a. Abschnittes oder über die Verletzung des Umfangs eines Angebotskonzepts einschließlich allfälliger nach § 6b Abs. 2 erteilten Auflagen
 - 1. auf Grund von Beschwerden
   - a. einer Person, die durch eine Rechtsverletzung unmittelbar geschädigt zu sein behauptet;
-  - b. einer Person, die für ihren Hauptwohnsitz den ORFBeitrag entrichtet oder vom ORFBeitrag befreit ist, sofern die Beschwerde von mindestens 120 solchen Personen oder Personen, die mit einer zur Entrichtung des ORFBeitrags verpflichteten oder davon befreiten Person an derselben Adresse im gemeinsamen Haushalt leben, unterstützt wird sowie
+  - b. einer Person, die als Beitragsschuldner zur Entrichtung des ORFBeitrags verpflichtet ist (§ 3 Abs. 2 ORFBeitrags-Gesetz 2024) oder vom ORFBeitrag befreit ist (§ 5 Abs. 1 und 6 ORFBeitrags-Gesetz 2024), sofern die Beschwerde von mindestens 120 solchen Personen unterstützt wird, sowie
   - c. eines Unternehmens, dessen rechtliche oder wirtschaftliche Interessen durch die behauptete Verletzung berührt werden.
 - 2. auf Antrag
   - a. des Bundes oder eines Landes;
@@ -1336,11 +1353,11 @@ Alle Vorhaben müssen solche sein, die sich deutlich von Vorhaben im Rahmen des 
 (12) Die Mitglieder des Publikumsrates und des Stiftungsrates, deren Funktionsperiode mit 17. Juni 2025 beginnt, sind rechtzeitig vor Beginn dieser Funktionsperiode zu bestellen. In der konstituierenden Sitzung des für die neue Funktionsperiode eingerichteten Publikumsrates ist der Beschluss über die vom Publikumsrat zu bestellenden Mitglieder des Stiftungsrates zu fassen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40019638","since":"2002-01-01","amended_by":"BGBl. I Nr. 83/2001"} -->
+<!-- {"label":"§ 46","id":"NOR40277105","since":"2026-04-24","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **Vollziehung**
-§ 46. (1) Mit der Vollziehung dieses Bundesgesetzes sind, soweit sie nicht der Bundesregierung obliegt, nach Maßgabe des Bundesministeriengesetzes 1986, BGBl. Nr. 76, der Bundeskanzler, der Bundesminister für Finanzen, der Bundesminister für Justiz, der Bundesminister für Verkehr, Innovation und Technologie und der Bundesminister für soziale Sicherheit und Generationen betraut.
-(2) Für die Vorbereitung und Durchführung der Beschlüsse der Bundesregierung ist der Bundeskanzler zuständig.
+§ 46. (1) Mit der Vollziehung dieses Bundesgesetzes sind, soweit sie nicht der Bundesregierung obliegt, nach Maßgabe des Bundesministeriengesetzes 1986, BGBl. Nr. 76, der Bundesminister für Wohnen, Kunst, Kultur, Medien und Sport, der Bundesminister für Finanzen, der Bundesminister für Justiz, der Bundesminister für Verkehr, Innovation und Technologie und der Bundesminister für soziale Sicherheit und Generationen betraut.
+(2) Für die Vorbereitung und Durchführung der Beschlüsse der Bundesregierung ist der Bundesminister für Wohnen, Kunst, Kultur, Medien und Sport zuständig.
 (3) Zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 32/2001 bei der Kommission zur Wahrung des Rundfunkgesetzes anhängige Verfahren sind von dieser nach den Bestimmungen des Rundfunkgesetzes, BGBl. Nr. 379/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2000 fortzuführen und zu erledigen.
 
 ## § 47
@@ -1364,7 +1381,7 @@ Alle Vorhaben müssen solche sein, die sich deutlich von Vorhaben im Rahmen des 
 (7) § 54a und § 54b sind auf vom Österreichischen Rundfunk angebotene audiovisuelle Mediendienste anzuwenden. Eine Verwaltungsübertretung begeht und ist von der Regulierungsbehörde mit Geldstrafe bis zu 50 000 Euro zu bestrafen, wer entgegen § 54a Abs. 1 in Verbindung mit Abs. 2 und 3 ohne Zustimmung des Österreichischen Rundfunks Inhalte in einem vom Österreichischen Rundfunk angebotenen audiovisuellem Mediendienst zu kommerziellen Zwecken verändert oder überblendet.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40271866","since":"2025-10-17","amended_by":"BGBl. I Nr. 58/2025"} -->
+<!-- {"label":"§ 49","id":"NOR40277106","since":"2026-04-24","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **In-Kraft-Treten**
 § 49. (1) Der Titel und die Bestimmungen des § 20a, § 21 Abs. 1 Z 2, 3 und 5, § 22 Abs. 1 erster Satz und Abs. 2, § 23 Abs. 2 Z 2, 3 und 10, § 24, § 26, § 28, § 29b, § 30 Abs. 1 Z 2, § 44 und § 45 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2001 treten mit 1. August 2001 in Kraft.
@@ -1383,7 +1400,7 @@ Alle Vorhaben müssen solche sein, die sich deutlich von Vorhaben im Rahmen des 
 (14) § 50 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 tritt am 1. Jänner 2015 in Kraft.
 (15) § 31 Abs. 17a, § 36 Abs. 1 Z 3 lit. b und § 39c in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2014 treten mit 1. August 2014 in Kraft und sind erstmals auf das Kalenderjahr 2014 anzuwenden.
 (16) § 17 Abs. 1 und 5 und § 40 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2015 treten mit 1. August 2015 in Kraft. § 2 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2015 tritt mit 1. Jänner 2016 in Kraft.
-(16) § 43 tritt mit Ablauf des 31. Dezember 2015 außer Kraft.
+(16a) § 43 tritt mit Ablauf des 31. Dezember 2015 außer Kraft.
 (17) § 28 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2017 tritt am 1. August 2017 in Kraft und findet erstmals auf die diesem Inkrafttreten folgende neue Funktionsperiode des Publikumsrates Anwendung.
 (18) § 4f Abs. 2 Z 23 und § 18 Abs. 4 zweiter Satz in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 (19) § 20 Abs. 6a und § 29 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
@@ -1397,9 +1414,10 @@ Alle Vorhaben müssen solche sein, die sich deutlich von Vorhaben im Rahmen des 
 (24) § 31 Abs. 14 und 20a in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, tritt mit 1. August 2025 in Kraft. Gleichzeitig treten § 31 Abs. 13a und § 50 Abs. 17 außer Kraft.
 (25) § 6a Abs. 2 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
 (26) § 14 Abs. 5a Z 4 und § 23 Abs. 2 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2025 treten mit 1. Jänner 2026 in Kraft.
+(27) § 6c Abs. 2, § 7 Abs. 1 und 2, § 7a Abs. 1 und 13, § 26a samt Überschrift, § 27 samt Überschrift, § 31 Abs. 14, § 46 Abs. 1 und 2, die Absatzbezeichnung des § 49 Abs. 16a sowie § 50 Abs. 13 und Abs. 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2026 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40269684","since":"2025-08-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 50","id":"NOR40277107","since":"2026-04-24","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **Übergangsbestimmungen**
 § 50. (1) Für das Sport-Spartenprogramm gemäß § 4b hat der Österreichische Rundfunk der Regulierungsbehörde ein Angebotskonzept (§ 5a) erstmals bis spätestens sechs Monate nach Inkrafttreten des Bundesgesetzes BGBl. I Nr. 50/2010 zu übermitteln. Bis zu diesem Zeitpunkt sowie bis zum Ablauf der in § 5a Abs. 2 genannten Frist nach Übermittlung des Angebotskonzeptes darf das Sport-Spartenprogramm jedenfalls bereitgestellt werden. Das Sport-Spartenprogramm ist im Rahmen von § 4b keiner Auftragsvorprüfung zu unterziehen.
@@ -1423,13 +1441,13 @@ Alle Vorhaben müssen solche sein, die sich deutlich von Vorhaben im Rahmen des 
 des gemäß § 23 Abs. 1 des Angestelltengesetzes, BGBl. Nr. 292/1921, zustehenden Betrages ausmachen. Für Beschäftigte, deren Pensionsantrittsalter vor dem 1. Jänner 2029 erreicht wird oder in das Jahr 2029 (Z 1) oder in das Jahr 2030 (Z 2) fällt, die jedoch über den Zeitpunkt der Erreichung des gesetzlichen Pensionsantrittsalters hinaus in einem Arbeitsverhältnis zum Österreichischen Rundfunk stehen, bleibt der zu diesem Zeitpunkt bestehende Anspruch auf Abfertigung aufrecht. Bestimmungen in Einzelvereinbarungen oder Normen der kollektiven Rechtsgestaltung, die von den Anordnungen in diesem Absatz abweichende Sonderregelungen für den Anspruch auf Abfertigung vorsehen, sind unwirksam. Die Ansprüche der journalistischen und programmgestaltenden Mitarbeiter des Österreichischen Rundfunks auf eine Abfertigung gemäß § 32 Abs. 6 bleiben von den Anordnungen in diesem Absatz unberührt.
 (11) Bei Personen, die in einem Arbeitsverhältnis zum Österreichischen Rundfunk stehen, dessen vertraglich vereinbarter Beginn vor dem 1. Jänner 2004 liegt, gebühren ab 1. Jänner 2024 Ansprüche auf eine Wohnungs-, Familien- sowie Kinderzulage, unabhängig davon, ob diese auf Einzelvereinbarungen oder Normen der kollektiven Rechtsgestaltung beruhen, in der Höhe von 50 vH jenes Betrages, der in dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 112/2023 vorangehenden Kalendermonat gebührt. Ab 1. Jänner 2026 entfallen derartige Ansprüche zur Gänze. Durch den Wegfall oder die Beschränkung der Wohnungs-, Familien- sowie Kinderzulage darf sich das monatliche Gesamtentgelt, wie es ohne Wegfall oder Beschränkung der Wohnungs-, Familien- sowie Kinderzulage zustehen würde, jedoch nicht um mehr als 10 vH reduzieren. Bestimmungen in Einzelvereinbarungen oder Normen der kollektiven Rechtsgestaltung, die von den Anordnungen in diesem Absatz abweichende Sonderregelungen für Ansprüche auf eine Wohnungs-, Familien- oder Kinderzulage vorsehen, sind unwirksam.
 (12) Die Funktionsperiode der auch für die Prüfung des Jahresabschlusses 2023 von der Regulierungsbehörde gemäß § 40 bestellten Prüfungskommission läuft unberührt weiter.
-(13) Bis zum Ablauf des 30. Juni 2028 hat der Bundesminister für Finanzen im Einvernehmen mit dem Bundeskanzler
+(13) Bis zum Ablauf des 30. Juni 2028 hat der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Wohnen, Kunst, Kultur, Medien und Sport
 - 1. auf der Grundlage eines von der ORFBeitrags Service GmbH vorgelegten Berichts über die Anwendung und Eignung der Regelungen zur Erhebung des ORFBeitrags eine Evaluierung des ORFBeitragssystems vorzunehmen, welche insbesondere das Fortlaufen der Bestimmungen gemäß § 31 Abs. 11 und 12 berücksichtigt und
 - 2. auf der Grundlage eines von der Regulierungsbehörde erstellten Berichts über die Anwendung der Verfahrensbestimmungen gemäß § 31 Abs. 11 bis 16 und der bei der Entscheidung über die Erfüllung der in diesen Bestimmungen genannten Voraussetzungen heranzuziehenden Kriterien eine Evaluierung der Sachgerechtigkeit der gesetzlich geregelten Vorgaben vorzunehmen und gegebenenfalls Vorschläge für eine Anpassung der gesetzlichen Bestimmungen zu erstatten.
 (14) Die beiden in Abs. 13 angeführten Evaluierungen sind der Bundesregierung zur Kenntnis zu bringen und dem Nationalrat und dem Bundesrat vorzulegen.
 (15) Der Österreichische Rundfunk hat der Regulierungsbehörde für jene Online-Angebote, die er auf der Grundlage von § 4e Abs. 2 bis 4, 7 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2023 neu oder verändert bereitstellt, unverzüglich, spätestens aber bis zum 15. Oktober 2023 die neuen oder ergänzten Angebotskonzepte (§ 5a Abs. 1) zu übermitteln. Die Regulierungsbehörde hat diese Angebotskonzepte nach Maßgabe des § 5a Abs. 2 bis zum 31. Dezember 2023 auf der Grundlage der im ersten Satz genannten Bestimmungen zu beurteilen. Die betreffenden Angebote sind keiner Auftragsvorprüfung zu unterziehen.
 (16) Am 1. Jänner 2024 aufgrund eines genehmigten oder nicht untersagten Angebotskonzepts angebotene lineare Radioprogramme dürfen auch nach diesem Zeitpunkt weiter angeboten werden.
-(Anm.: Abs. 17 aufgehoben durch Art. 13 Z 5, BGBl. I Nr. 25/2025)
+(17) Abweichend von § 27 Abs. 1 letzter Satz ist die Funktion der Generaldirektorin bzw. des Generaldirektors für die mit dem Jahr 2027 beginnende Funktionsperiode vom Vorsitzenden des Stiftungsrates acht Monate vor Ende der bis 31. Dezember 2026 laufenden Funktionsperiode auszuschreiben.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160104","since":"1999-01-06"} -->
