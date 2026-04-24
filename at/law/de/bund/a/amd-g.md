@@ -1059,7 +1059,7 @@ nicht nachkommt.
 § 68. Mit der Vollziehung dieses Bundesgesetzes ist der Bundeskanzler betraut.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40256413","since":"2023-11-16","amended_by":"BGBl. I Nr. 135/2023"} -->
+<!-- {"label":"§ 69","id":"NOR40277117","since":"2026-04-24","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **In-Kraft-Treten**
 § 69. (1) Dieses Bundesgesetz tritt mit 1. August 2001 in Kraft.
@@ -1078,3 +1078,4 @@ nicht nachkommt.
 (14) § 64 Abs. 3a tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (15) § 11 Abs. 1a und 4 sowie § 25 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2023 treten mit 1. August 2023 in Kraft
 (16) § 54d Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2023, tritt mit 1. Dezember 2023 in Kraft.
+(17) § 12 Abs. 3, § 21 Abs. 5 und 7, § 40 Abs. 4, § 54f Abs. 3, § 56 Abs. 1, § 60 Abs. 1, § 64 Abs. 5 sowie § 68 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2026 tritt mit 1. Mai 2026 in Kraft.
