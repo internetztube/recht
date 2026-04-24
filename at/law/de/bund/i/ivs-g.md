@@ -13,39 +13,52 @@ language_status: "official"
 # IVS-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40148368","since":"2013-03-31"} -->
+<!-- {"label":"§ 1","id":"NOR40276929","since":"2026-04-24","amended_by":"BGBl. I Nr. 24/2026"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
 **Zweck und Geltungsbereich**
 § 1. (1) Mit diesem Bundesgesetz wird ein Rahmen zur Unterstützung einer koordinierten und kohärenten Einführung und Nutzung intelligenter Verkehrssysteme (IVS) geschaffen, und es werden die dafür erforderlichen allgemeinen Bedingungen festgelegt.
 (2) Dieses Bundesgesetz gilt für den Einsatz intelligenter Verkehrssysteme (IVS) im Straßenverkehr und für deren Schnittstellen zu anderen Verkehrsträgern. Maßnahmen zur militärischen Landesverteidigung, zum Schutz der verfassungsmäßigen Einrichtungen und ihrer Handlungsfähigkeit sowie der demokratischen Freiheiten der Einwohner und zur Aufrechterhaltung der Ordnung und Sicherheit im Inneren überhaupt bleiben von ihm unberührt.
-(3) Durch dieses Bundesgesetz wird die Richtlinie 2010/40/EU zum Rahmen für die Einführung intelligenter Verkehrssysteme im Straßenverkehr und für deren Schnittstellen zu anderen Verkehrsträgern, ABl. Nr. L 207 vom 06.08.2010 S. 1, umgesetzt.
+(3) Dieses Bundesgesetz sieht die Verfügbarkeit von Daten und die Einführung von IVSDiensten in den vorrangigen Bereichen nach § 4 vor.
+(4) Durch dieses Bundesgesetz wird die Richtlinie 2010/40/EU zum Rahmen für die Einführung intelligenter Verkehrssysteme im Straßenverkehr und für deren Schnittstellen zu anderen Verkehrsträgern, ABl. Nr. L 207 vom 06.08.2010 S. 1, zuletzt geändert durch die Richtlinie (EU) 2023/2661, ABl. L vom 30.11.2023, umgesetzt.
+(5) Dieses Bundesgesetz dient zugleich der Durchführung
+- 1. der Delegierten Verordnung (EU) Nr. 305/2013 zur Ergänzung der Richtlinie 2010/40/EU in Bezug auf die harmonisierte Bereitstellung eines interoperablen EUweiten eCallDienstes, ABl. Nr. L 91 vom 03.04.2013 S. 1, zuletzt geändert durch die Delegierte Verordnung (EU) 2024/1084, ABl. L vom 14.02.2024;
+- 2. der Delegierten Verordnung (EU) Nr. 885/2013 zur Ergänzung der Richtlinie 2010/40/EU in Bezug auf die Bereitstellung von Informationsdiensten für sichere Parkplätze für Lastkraftwagen und andere gewerbliche Fahrzeuge, ABl. Nr. L 247 vom 18.09.2013 S. 1;
+- 3. der Delegierten Verordnung (EU) Nr. 886/2013 zur Ergänzung der Richtlinie 2010/40/EU in Bezug auf Daten und Verfahren für die möglichst unentgeltliche Bereitstellung eines Mindestniveaus allgemeiner für die Straßenverkehrssicherheit relevanter Verkehrsinformationen für die Nutzer, ABl. Nr. L 247 vom 18.09.2013 S. 6;
+- 4. der Delegierten Verordnung (EU) 2017/1926 zur Ergänzung der Richtlinie 2010/40/EU hinsichtlich der Bereitstellung EU-weiter multimodaler Reiseinformationsdienste, ABl. Nr. L 272 vom 21.10.2017 S. 1, zuletzt geändert durch die Delegierte Verordnung (EU) 2024/490, ABl. L vom 13.02.2024;
+- 5. der Delegierten Verordnung (EU) 2022/670 zur Ergänzung der Richtlinie 2010/40/EU hinsichtlich der Bereitstellung EU-weiter Echtzeit-Verkehrsinformationsdienste, ABl. Nr. L 122 vom 25.04.2022 S. 1.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40148369","since":"2013-03-31"} -->
+<!-- {"label":"§ 2","id":"NOR40276930","since":"2026-04-24","amended_by":"BGBl. I Nr. 24/2026"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes bedeutet der Begriff
 - 1. „intelligente Verkehrssysteme“ oder „IVS“ Systeme, bei denen Informations- und Kommunikationstechnologien im Straßenverkehr, einschließlich seiner Infrastrukturen, Fahrzeuge und Nutzer, sowie beim Verkehrs- und Mobilitätsmanagement und für Schnittstellen zu anderen Verkehrsträgern eingesetzt werden;
-- 2. „Interoperabilität“ die Fähigkeit von Systemen und der ihnen zugrunde liegenden Geschäftsabläufe, Daten auszutauschen und Informationen und Wissen weiterzugeben;
+- 2. „Interoperabilität“ die Fähigkeit von Systemen und der ihnen zugrunde liegenden Geschäftsabläufe, Daten auszutauschen und Informationen und Wissen weiterzugeben, um die Kontinuität von IVSDiensten zu ermöglichen;
 - 3. „IVS-Anwendung“ ein operationelles Instrument für die Anwendung von IVS;
-- 4. „IVS-Dienst“ die Bereitstellung einer IVS-Anwendung innerhalb eines genau definierten organisatorischen und operationellen Rahmens mit dem Ziel, zur Erhöhung der Nutzersicherheit, der Effizienz und des Komforts und/oder zur Erleichterung oder Unterstützung von Abläufen im Verkehr und bei Reisen beizutragen;
+- 4. „IVS-Dienst“ die Bereitstellung einer IVS-Anwendung innerhalb eines genau definierten organisatorischen und operationellen Rahmens mit dem Ziel, zur Erhöhung der Nutzersicherheit, der Effizienz und des Komforts und/oder zur Erleichterung oder Unterstützung von Abläufen im Verkehr und bei Reisen beizutragen oder Abläufe im Verkehr und bei Reisen zu erleichtern oder zu unterstützen;
 - 5. „IVS-Diensteanbieter“ einen Anbieter eines öffentlichen oder privaten IVS-Dienstes;
 - 6. „IVS-Nutzer“ Nutzer von IVS-Anwendungen oder -Diensten, einschließlich Reisende, besonders gefährdete Verkehrsteilnehmer, Nutzer und Betreiber der Straßenverkehrsinfrastruktur, Flottenmanager und Betreiber von Notdiensten;
 - 7. „besonders gefährdete Verkehrsteilnehmer“ nicht motorisierte Verkehrsteilnehmer wie z. B. Fußgänger und Fahrradfahrer sowie Motorradfahrer und Personen mit Behinderungen oder eingeschränkter Mobilität und eingeschränktem Orientierungssinn;
 - 8. „Schnittstelle“ eine Einrichtung zwischen Systemen, die der Verbindung und der Kommunikation zwischen den Systemen dient;
 - 9. „Kompatibilität“ die allgemeine Eignung eines Geräts oder Systems, zusammen mit anderen Geräten oder Systemen zu arbeiten, ohne dass dies Veränderungen erforderlich machen würde;
 - 10. „Kontinuität der Dienste“ die Fähigkeit zur unionsweiten nahtlosen Bereitstellung von Diensten in Verkehrsnetzen;
-- 11. „Straßendaten“ die Daten über Merkmale der Straßeninfrastruktur einschließlich fest installierter Verkehrszeichen oder ihrer geregelten Sicherheitsmerkmale;
+- 11. „Straßendaten“ die Daten über Merkmale der Straßeninfrastruktur, einschließlich fest installierte Verkehrszeichen und ihre geregelten Sicherheitsmerkmale sowie die Ladeinfrastruktur bzw. die Infrastruktur für die Betankung mit alternativen Kraftstoffen;
 - 12. „Verkehrsdaten“ vergangenheitsbezogene Daten und Echtzeitdaten zum Straßenverkehrszustand;
 - 13. „Reisedaten“ Basisdaten wie Fahrpläne und Tarife öffentlicher Verkehrsmittel als erforderliche Grundlage für die Bereitstellung multimodaler Reiseinformationen vor und während der Reise zur Erleichterung der Planung, Buchung und Anpassung der Reise;
 - 14. „Spezifikation“ die verbindliche Festlegung von Bestimmungen mit Anforderungen, Verfahren oder sonstigen relevanten Regeln;
-- 15. „Graphenintegrationsplattform“ den intermodalen Verkehrsgraphen für Österreich GIP;
-- 16. „AustriaTech“ die AustriaTech – Gesellschaft des Bundes für technologiepolitische Maßnahmen mbH.
+- 15. „CITS“ intelligente Verkehrssysteme, die es IVSNutzern ermöglichen, durch den Austausch gesicherter und vertrauenswürdiger Nachrichten zu interagieren und zu kooperieren, ohne einander bereits zu kennen sowie auf diskriminierungsfreie Weise;
+- 16. „Verfügbarkeit von Daten“ das Vorhandensein von Daten in digitalem maschinenlesbarem Format;
+- 17. „Nationaler Zugangspunkt“ bzw. „NAP“ eine digitale Schnittstelle, die eine zentrale Stelle für den Zugang zu Daten im Sinne der Spezifikationen, die in Art. 6 der Richtlinie 2010/40/EU genannt werden, darstellt;
+- 18. „Dateninhaber“ eine Person oder Einrichtung gemäß Art. 2 Z 11 der Delegierten Verordnung (EU) 2017/1926 und Art. 2 Z 14 der Delegierten Verordnung (EU) 2022/670;
+- 19. „Datennutzer“ eine Person oder Einrichtung gemäß Art. 2 Z 7 der Delegierten Verordnung (EU) 2017/1926 und Art. 2 Z 15 der Delegierten Verordnung (EU) 2022/670;
+- 20. „Datenlieferant“ eine öffentliche oder private Stelle, die Straßen-, Verkehrs- oder Reisedaten über den Nationalen Zugangspunkt bereitstellt;
+- 21. „Nationale Stelle“ eine unabhängige und unparteiische Stelle, die die Einhaltung der Anforderungen der Spezifikationen bewertet;
+- 22. „AustriaTech“ die AustriaTech – Gesellschaft des Bundes für technologiepolitische Maßnahmen mbH.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40148370","since":"2013-03-31"} -->
+<!-- {"label":"§ 3","id":"NOR40276931","since":"2026-04-24","amended_by":"BGBl. I Nr. 24/2026"} -->
 
 **Grundsätze für die Einführung intelligenter Verkehrssysteme**
 § 3. (1) Maßnahmen betreffend die Einführung intelligenter Verkehrssysteme müssen
@@ -53,137 +66,214 @@ language_status: "official"
 - 2. kostengünstig sein, d. h. das Kosten-Nutzen-Verhältnis im Sinne der Verwirklichung der angestrebten Ziele optimieren;
 - 3. verhältnismäßig sein, d. h. bei Bedarf einen unterschiedlichen Grad der erreichbaren Dienstqualität und Einführung vorsehen, wobei die Besonderheiten auf lokaler, regionaler, nationaler und europäischer Ebene zu berücksichtigen sind;
 - 4. die Kontinuität der Dienste fördern, d. h. eine unionsweite nahtlose Bereitstellung der Dienste –insbesondere innerhalb des transeuropäischen Netzes und soweit möglich an den Außengrenzen der Union – gewährleisten, wenn die IVS-Dienste eingeführt werden. Die Kontinuität der Dienste sollte auf einem Niveau gewährleistet werden, das den Merkmalen der Verkehrsnetze anzupassen ist, die Länder mit Ländern und, soweit angemessen, Regionen mit Regionen und Städte mit ländlichen Räumen verbinden;
-- 5. Interoperabilität schaffen, d. h. sicherstellen, dass die Systeme und die ihnen zugrunde liegenden Geschäftsabläufe für den Austausch von Daten und die Weitergabe von Informationen und Wissen ausgelegt werden, damit IVS-Dienste effektiv bereitgestellt werden können;
-- 6. die Rückwärtskompatibilität wahren, d. h. sicherstellen, dass IVS, soweit angemessen, zusammen mit bestehenden Systemen betrieben werden können, die einem gemeinsamen Zweck dienen, ohne dass die Entwicklung neuer Technologien dadurch behindert wird;
-- 7. die bestehenden nationalen Infrastruktur- und Netzmerkmale berücksichtigen, d. h. den inhärenten Unterschieden zwischen den Verkehrsnetzmerkmalen – insbesondere hinsichtlich des Verkehrsaufkommens und des Straßenwetters – Rechnung tragen
-- 8. den gleichberechtigten Zugang fördern, d. h. sie dürfen den Zugang besonders gefährdeter Verkehrsteilnehmer zu IVS-Anwendungen und -Diensten nicht behindern oder sich diesbezüglich diskriminierend auswirken;
-- 9. die technische Reife belegen, d. h. nach einer angemessenen Risikobewertung die Zuverlässigkeit innovativer IVS anhand ausreichender technischer Entwicklung und betrieblicher Nutzung nachweisen;
-- 10. für eine qualitativ hochwertige Zeitgebung und Ortung sorgen; dies erfordert die Nutzung satellitengestützter Infrastrukturen oder sonstiger Technologien, die einen vergleichbaren Präzisionsgrad für IVS-Anwendungen und -Dienste, die eine umfassende, kontinuierliche, genaue und garantierte Zeitgebung und Ortung erfordern, gewährleisten;
+- 5. Interoperabilität schaffen, d. h. sicherstellen, dass die Systeme und die ihnen zugrunde liegenden Geschäftsabläufe für den Austausch von Daten und die Weitergabe von Informationen und Wissen in einem standardisierten Format ausgelegt werden, damit IVS-Dienste effektiv bereitgestellt werden können;
+- 6. die Rückwärtskompatibilität wahren, d. h. sicherstellen, dass IVS, soweit dies gerechtfertigt ist, zusammen mit bestehenden Systemen betrieben werden können, die einem gemeinsamen Zweck dienen, ohne dass die Entwicklung neuer Technologien dadurch behindert wird, und dabei erforderlichenfalls die Komplementarität mit neuen Technologien oder den Übergang zu neuen Technologien unterstützen;
+- 7. die bestehenden nationalen Infrastruktur- und Netzmerkmale berücksichtigen, d. h. den inhärenten Unterschieden zwischen den Verkehrsnetzmerkmalen – insbesondere hinsichtlich des Verkehrsaufkommens und des Straßenwetters sowie der Besonderheiten der Infrastruktur – Rechnung tragen
+- 8. den gleichberechtigten Zugang fördern, d. h. sie dürfen den Zugang besonders gefährdeter Verkehrsteilnehmer zu IVSAnwendungen und Diensten nicht behindern oder sich diesbezüglich diskriminierend auswirken. Gegebenenfalls müssen sie im Einklang mit den Barrierefreiheitsanforderungen nach Anhang I der Richtlinie (EU) 2019/882 über die Barrierefreiheitsanforderungen für Produkte und Dienstleistungen, ABl. Nr. L 151 vom 07.06.2019 S. 70, für Menschen mit Behinderungen barrierefrei sein, wenn die IVSAnwendungen und -Dienste dazu bestimmt sind, IVS-Nutzern mit Behinderungen eine Schnittstelle zu bieten oder ihnen Informationen zur Verfügung zu stellen; sie müssen für Personen mit begrenztem digitalen Wissen benutzerfreundlich sein;
+- 9. die technische Reife belegen, d. h. nach einer angemessenen Risikobewertung, einschließlich gegebenenfalls Tests unter realen Bedingungen, bei allen Fahrzeugherstellern und Infrastrukturanbietern die Zuverlässigkeit innovativer IVS anhand ausreichender technischer Entwicklung und betrieblicher Nutzung nachweisen;
+- 10. für eine qualitativ hochwertige Zeitgebung und Ortung sorgen; d. h. die Kompatibilität von IVSAnwendungen und -Diensten, die auf Zeitgebung oder Ortung beruhen, zumindest mit den von Galileo bereitgestellten Navigationsdiensten — einschließlich der Authentisierung von Navigationsnachrichten im Offenen Dienst und anderer Galileo-Dienste wie etwa der Hochpräzisionsdienst (High Accuracy Service, HAS) —, sobald ein solcher Dienst verfügbar wird, und mit den Systemen der Europäischen Erweiterung des geostationären Navigationssystems (EGNOS) gewährleisten; ferner, soweit angemessen, sicherstellen, dass IVSAnwendungen und Dienste, die auf Erdbeobachtungsdaten beruhen, Copernicus-Daten, Informationen oder -Dienste nutzen. Zusätzlich zu Copernicus-Daten können weitere Daten und Dienste genutzt werden;
 - 11. die Intermodalität erleichtern, d. h. soweit angemessen die Koordinierung verschiedener Verkehrsträger berücksichtigen, wenn IVS eingeführt werden;
-- 12. die Kohärenz wahren, d. h. den derzeitigen Vorschriften, Strategien und Maßnahmen der Union, die für IVS relevant sind, Rechnung tragen, was insbesondere für den Bereich der Normung gilt.
-(2) Bei Wahrung der Rückwärtskompatibilität ist insbesondere auf folgende IVS-Anwendungen Bedacht zu nehmen:
-- 1. die Graphenintegrationsplattform,
-- 2. intermodale Routenplaner der öffentlichen Hand,
-- 3. das LKW-Stellplatz-Informationssystem der ASFINAG.
+- 12. die Kohärenz wahren, d. h. den derzeitigen Vorschriften, Strategien und Maßnahmen der Union, die für IVS relevant sind, Rechnung tragen – was insbesondere für den Bereich der Normung gilt – und im Falle der Spezifikationen dem Grundsatz der Technologieneutralität gemäß der Richtlinie (EU) 2018/1972 Rechnung tragen;
+- 13. Transparenz und Vertrauen schaffen, d. h. Transparenz schaffen, insbesondere durch die Gewährleistung der Transparenz des Rankings, auch in Bezug auf die Umweltauswirkungen, wenn den Kunden Mobilitätsoptionen angeboten werden.
+(2) Bei Wahrung der Rückwärtskompatibilität ist insbesondere auf die IVSAnwendungen der öffentlichen Hand (§ 14) Bedacht zu nehmen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40148371","since":"2013-03-31"} -->
+<!-- {"label":"§ 4","id":"NOR40276932","since":"2026-04-24","amended_by":"BGBl. I Nr. 24/2026"} -->
 
 **Vorrangige Bereiche**
-§ 4. Intelligente Verkehrssysteme werden vorrangig in folgenden Bereichen eingeführt:
-- 1. Optimale Nutzung von Straßen-, Verkehrs- und Reisedaten;
-- 2. Kontinuität der IVS-Dienste in den Bereichen Verkehrs- und Frachtmanagement;
-- 3. IVS-Anwendungen für die Straßenverkehrssicherheit;
-- 4. Verbindung zwischen Fahrzeug und Verkehrsinfrastruktur.
+§ 4. (1) Intelligente Verkehrssysteme werden vorrangig in folgenden Bereichen eingeführt:
+- 1. Vorrangiger Bereich I: IVSInformations- und Mobilitätsdienste;
+- 2. Vorrangiger Bereich II: IVSDienste in den Bereichen Reise-, Transport- und Verkehrsmanagement;
+- 3. Vorrangiger Bereich III: IVSDienste für die Straßenverkehrssicherheit;
+- 4. Vorrangiger Bereich IV: IVSDienste für kooperative, vernetzte und automatisierte Mobilität.
+(2) Der Umfang der vorrangigen Bereiche ist in Anhang I der Richtlinie 2010/40/EU präzisiert.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40148372","since":"2013-03-31"} -->
+<!-- {"label":"§ 5","id":"NOR40276936","since":"2026-04-24","amended_by":"BGBl. I Nr. 24/2026"} -->
+
+**Vorrangige Maßnahmen**
+§ 5. In den vorrangigen Bereichen werden folgende Maßnahmen vorrangig verfolgt:
+- 1. die Bereitstellung EUweiter multimodaler Reise-Informationsdienste;
+- 2. die Bereitstellung EUweiter Echtzeit-Verkehrsinformationsdienste;
+- 3. Daten und Verfahren, um Straßennutzern, soweit möglich, ein Mindestniveau allgemeiner für die Straßenverkehrssicherheit relevanter Verkehrsmeldungen unentgeltlich anzubieten;
+- 4. harmonisierte Bereitstellung einer interoperablen EUweiten eCallAnwendung;
+- 5. Bereitstellung von Informationsdiensten für sichere Parkplätze für Lastkraftwagen und andere gewerbliche Fahrzeuge;
+- 6. Bereitstellung von Reservierungsdiensten für sichere Parkplätze für Lastkraftwagen und andere gewerbliche Fahrzeuge.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40276937","since":"2026-04-24","amended_by":"BGBl. I Nr. 24/2026"} -->
+
+**Europäische Zusammenarbeit**
+§ 6. (1) Die Republik Österreich arbeitet gegebenenfalls mit den anderen Mitgliedstaaten der Europäischen Union und den einschlägigen Akteuren in Bezug auf die vorrangigen Bereiche (§ 4) zusammen, sofern für diese vorrangigen Bereiche keine Spezifikationen festgelegt wurden.
+(2) Die Republik Österreich arbeitet mit den Mitgliedstaaten der Europäischen Union – beispielsweise im Rahmen unionsfinanzierter Koordinierungsprojekte sowie bei Bedarf mit den einschlägigen Akteuren – auch in Bezug auf operative Aspekte der Umsetzung der von der Kommission angenommenen Spezifikationen zusammen, wie zum Beispiel Normen und unionsweit harmonisierte Profile, gemeinsame Definitionen, gemeinsame Metadaten, gemeinsame Qualitätsanforderungen und Aspekte im Zusammenhang mit der Interoperabilität der Architekturen der NAP, gemeinsame Bedingungen für den Datenaustausch, den sicheren Zugang und gemeinsame Schulungsaktivitäten und Öffentlichkeitsarbeit. In Bezug auf die in den Spezifikationen festgelegten, für Datenanbieter, Datennutzer und IVSDiensteanbieter geltenden Anforderungen arbeitet die Republik Österreich mit den Mitgliedstaaten der Europäischen Union auch bei den Verfahren zur Bewertung der Einhaltung dieser Anforderungen, bei der Entwicklung von Mechanismen zur Durchsetzung von deren Einhaltung und bei Fragen der grenzüberschreitenden Zusammenarbeit zusammen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40276933","since":"2026-04-24","amended_by":"BGBl. I Nr. 24/2026"} -->
 
 **2. Abschnitt**
 **Einführung intelligenter Verkehrssysteme**
-**Spezifikationen und Maßnahmen**
-§ 5. Die Bundesministerin für Verkehr, Innovation und Technologie kann unter Bedachtnahme auf die Grundsätze des § 3 nach Anhörung des IVS-Beirats (§ 13) mit Verordnung
-- 1. Spezifikationen, die von der Kommission gemäß Artikel 6 der Richtlinie 2010/40/EU angenommen wurden, für verbindlich erklären;
-- 2. in den vorrangigen Bereichen des § 4 Maßnahmen einführen, soweit diese zur Umsetzung der nach Artikel 6 Absatz 2 Unterabsatz 2 der Richtlinie 2010/40/EU angenommenen Gesetzgebungsakte erforderlich sind, insbesondere Maßnahmen betreffend
-  - a) verkehrssicherheitsrelevante Informationen und IVS-Anwendungen,
-  - b) Informationen zu Routen- und Parkplatzmanagement.
-
-## § 6
-<!-- {"label":"§ 6","id":"NOR40148373","since":"2013-03-31"} -->
-
-**Graphenintegrationsplattform**
-§ 6. Die Bundesministerin für Verkehr, Innovation und Technologie kann unter Bedachtnahme auf die Grundsätze des § 3 nach Anhörung des IVS-Beirats (§ 13) durch Verordnung
-- 1. verbindliche Anforderungen an die Graphenintegrationsplattform festlegen, insbesondere Lastenhefte für Erarbeitung, Bestandteile und Attributierung von Graphen sowie andere technische Standards erlassen,
-- 2. Bedingungen für die Verwendung von Daten aus der Graphenintegrationsplattform durch IVS-Diensteanbieter festlegen, insbesondere diese verpflichten,
-  - a) bei Erteilung von Routenempfehlungen das in der Graphenintegrationsplattform vorgegebene Durchfahrtsnetz zu verwenden,
-  - b) bei der Prognose von Wegzeiten das voraussichtliche Verkehrsaufkommen zur Reisezeit zu berücksichtigen,
-  - c) die von ihnen angebotenen Dienste den öffentlichen Betreibern der Graphenintegrationsplattform unentgeltlich zur Verfügung zu stellen.
-
-## § 7
-<!-- {"label":"§ 7","id":"NOR40148374","since":"2013-03-31"} -->
-
-**Pflichten der IVS-Diensteanbieter**
-§ 7. IVS-Diensteanbieter sind verpflichtet, beim Einsatz von IVS-Anwendungen gemäß § 5 Z 1 für verbindlich erklärte Spezifikationen anzuwenden, gemäß § 5 Z 2 eingeführte Maßnahmen durchzuführen und gemäß § 6 Z 2 erlassene Verordnungen einzuhalten.
+**Spezifikationen**
+§ 7. (1) Bei der Einführung von IVSAnwendungen und IVSDiensten sind die von der Kommission gemäß Art. 6 der Richtlinie 2010/40/EU angenommenen Spezifikationen im Einklang mit den in § 3 Abs. 1 festgelegten Grundsätzen anzuwenden.
+(2) Datenlieferanten haben auf Verlangen der Nationalen Stelle Nachweise über die Einhaltung der Spezifikationen zu erbringen.
+(3) Der Bundesminister für Innovation, Mobilität und Infrastruktur kann unter Bedachtnahme auf die Grundsätze des § 3 Abs. 1 nach Anhörung des IVSBeirats (§ 20) mit Verordnung Regelungen erlassen, soweit dies zur Durchführung der von der Kommission gemäß Art. 6 der Richtlinie 2010/40/EU angenommenen Spezifikationen erforderlich ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40148375","since":"2013-03-31"} -->
+<!-- {"label":"§ 8","id":"NOR40276934","since":"2026-04-24","amended_by":"BGBl. I Nr. 24/2026"} -->
 
-**Datenschutz**
-§ 8. (1) IVS-Diensteanbieter haben die Bestimmungen des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, zu beachten.
-(2) Sie haben insbesondere sicherzustellen,
-- 1. dass die Bestimmungen über die Zustimmung zur Verwendung personenbezogener Daten eingehalten werden;
-- 2. dass jeder Datenmissbrauch vermieden wird;
-- 3. dass, soweit angemessen, der Verwendung anonymer Daten gefördert wird;
-- 4. dass personenbezogene Daten nur verarbeitet werden, soweit dies für den Betrieb von IVS-Anwendungen und -Diensten erforderlich ist.
+**Verfügbarkeit von Daten und Einführung von Diensten**
+§ 8. (1) Die Republik Österreich stellt sicher, dass Daten für die in Anhang III der Richtlinie 2010/40/EU angegebenen Datenarten mit der dort angegebenen geographischen Abdeckung rechtzeitig über den Nationalen Zugangspunkt verfügbar sind. Die Bereitstellung obliegt
+- 1. für die Daten der Kategorie 1.1. dem Bund, den Ländern und den Gemeinden hinsichtlich ihrer Straßenverkehrsbehörden;
+- 2. für die Daten der Kategorien 1.2, 2 und 3 dem Bund (Bundesstraßenverwaltung);
+- 3. für die Daten der Kategorie 4 den Eisenbahninfrastrukturunternehmen, den Inhabern von Straßenbahnkonzessionen, den Inhabern von Zivilflugplatz-Bewilligungen, den Inhabern von Schifffahrtsanlagenbewilligungen, den betreibenden Gesellschaften öffentlicher Seilbahnen, den Personenkraftverkehrsunternehmern und den Gemeinden.
+(2) Die Republik Österreich stellt sicher, dass der in Anhang IV der Richtlinie 2010/40/EU angeführte Dienst zur Bereitstellung eines Mindestniveaus allgemeiner für die Straßenverkehrssicherheit relevanter Verkehrsmeldungen spätestens ab 31. Dezember 2026 über www.evis.gv.at verfügbar ist.
+(3) Der Bundesminister für Innovation, Mobilität und Infrastruktur kann unter Bedachtnahme auf die Grundsätze des § 3 Abs. 1 nach Anhörung des IVSBeirats (§ 20) mit Verordnung
+- 1. nach Maßgabe des Anhangs III der Richtlinie 2010/40/EU die Abdeckung in Städten im Zentrum von städtischen Knoten auf Straßen mit einem durchschnittlichen Tagesverkehrsaufkommen im Jahr von mehr als 7 000 Fahrzeugen beschränken;
+- 2. in den vorrangigen Bereichen des § 4 Abs. 1 Maßnahmen anordnen, soweit dies zur Erfüllung der Sicherstellungspflichten nach Abs. 1 und 2 erforderlich ist.
+(4) Der Bund (Bundesstraßenverwaltung) stellt für das Bundesstraßennetz einen Informationsdienst für sichere Parkplätze für Lastkraftwagen und andere gewerbliche Fahrzeuge nach der Delegierten Verordnung (EU) Nr. 885/2013 bereit.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40148376","since":"2013-03-31"} -->
+<!-- {"label":"§ 9","id":"NOR40276935","since":"2026-04-24","amended_by":"BGBl. I Nr. 24/2026"} -->
 
-**Haftung**
-§ 9. IVS-Diensteanbieter haften nach den Bestimmungen des bürgerlichen Rechts, insbesondere des Produkthaftungsgesetzes, BGBl. Nr. 99/1988.
+**Bereitstellung von Daten über den Nationalen Zugangspunkt**
+§ 9. (1) Parkplatzbetreiber, Diensteanbieter, Straßenbetreiber und Dienstleister sind nach Maßgabe der Delegierten Verordnung (EU) Nr. 885/2013 sowie der Delegierten Verordnung (EU) Nr. 886/2013 verpflichtet, Daten samt zugehöriger Metadaten über den Nationalen Zugangspunkt unentgeltlich bereitzustellen.
+(2) Dateninhaber sind nach Maßgabe der Delegierten Verordnung (EU) 2017/1926 sowie der Delegierten Verordnung (EU) 2022/670 verpflichtet, Daten, die in den dortigen Anhängen angeführt sind, samt zugehöriger Metadaten über den Nationalen Zugangspunkt unentgeltlich bereitzustellen. Dabei haben sie die Vorgaben dieser Delegierten Verordnungen an Zugänglichkeit, Austausch, Weiterverwendung und Aktualisierung der Daten einzuhalten.
+(3) Datenlieferanten sind verpflichtet, im Zuge der Bereitstellung von Daten über den Nationalen Zugangspunkt als Metadaten die geographische Abdeckung bekanntzugeben und eine EMail-Adresse verfügbar zu machen, damit Datennutzer sie zum Zweck der Korrektur etwaiger Ungenauigkeiten ihrer Daten kontaktieren können.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40148377","since":"2013-03-31"} -->
+<!-- {"label":"§ 10","id":"NOR40276938","since":"2026-04-24","amended_by":"BGBl. I Nr. 24/2026"} -->
 
-**Strafbestimmung**
-§ 10. Wer gegen § 7 verstößt, ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 4 000 Euro zu bestrafen.
+**Datennutzung**
+§ 10. (1) Die über den Nationalen Zugangspunkt unentgeltlich bereitgestellten Daten dürfen für private, öffentliche, kommerzielle und nichtkommerzielle Zwecke genutzt werden. Die Bedingungen der Datennutzung müssen diskriminierungsfrei sein.
+(2) IVSDiensteanbieter sind verpflichtet, Daten, die von Dateninhabern gemäß Art. 5 Abs. 4 und Art. 6 Abs. 4 der Delegierten Verordnung (EU) 2022/670 über den Nationalen Zugangspunkt in einem digitalen maschinenlesbaren Format bereitgestellt wurden, unverzüglich in die von ihnen bereitgestellten Dienste einzubeziehen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40148378","since":"2013-03-31"} -->
+<!-- {"label":"§ 11","id":"NOR40276939","since":"2026-04-24","amended_by":"BGBl. I Nr. 24/2026"} -->
+
+**Verbesserung der Datengenauigkeit**
+§ 11. (1) Datennutzer, die an den von Dateninhabern über den Nationalen Zugangspunkt bereitgestellten Daten Ungenauigkeiten feststellen, diese Ungenauigkeiten korrigieren und die korrigierten Daten weiterverwenden, haben die vorgenommenen Korrekturen den Dateninhabern über die nach § 9 Abs. 3 verfügbar gemachte EMail-Adresse zu melden.
+(2) Dateninhaber haben die gemeldeten Korrekturen sowie sonstige Meldungen von Ungenauigkeiten unverzüglich zu überprüfen und gegebenenfalls die von ihnen über den Nationalen Zugangspunkt bereitgestellten Daten unverzüglich zu berichtigen.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40276946","since":"2026-04-24","amended_by":"BGBl. I Nr. 24/2026"} -->
+
+**Nationaler Zugangspunkt**
+§ 12. (1) Nationaler Zugangspunkt ist die digitale Schnittstelle www.mobilitaetsdaten.gv.at.
+(2) Über den Nationalen Zugangspunkt werden Daten oder deren Quellen samt entsprechender Metadaten den Datennutzern zur Weiterverwendung zugänglich gemacht. Der Nationale Zugangspunkt muss die Daten nicht selbst vorhalten, sondern kann auf andere Speicherorte verweisen.
+(3) Der Nationale Zugangspunkt muss über Suchdienste verfügen. Inhalt und Struktur der Daten müssen mithilfe geeigneter Metadaten in angemessener Weise beschrieben sein.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40276948","since":"2026-04-24","amended_by":"BGBl. I Nr. 24/2026"} -->
+
+**Nationale Stellen**
+§ 13. (1) Nationale Stelle ist
+- 1. im Hinblick auf die Delegierte Verordnung (EU) Nr. 305/2013 der Bundesminister für Inneres;
+- 2. im Übrigen die AustriaTech.
+(2) Die Nationale Stelle hat die Aufgabe, die Einhaltung der Spezifikationen, insbesondere im Hinblick auf Ermittlung, Zugänglichkeit, Verfügbarkeit, Austausch, Weiterverwendung, Aktualisierung, Format, Qualitätsmanagement und Inhalt der Daten, zu überprüfen.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40276947","since":"2026-04-24","amended_by":"BGBl. I Nr. 24/2026"} -->
+
+**IVSAnwendungen der öffentlichen Hand**
+§ 14. (1) Die öffentliche Hand stellt folgende IVSAnwendungen bereit:
+- 1. den intermodalen Verkehrsgraphen Graphenintegrationsplattform (GIP);
+- 2. den intermodalen Routenplaner Verkehrsauskunft Österreich (VAO);
+- 3. die Echtzeitverkehrsinformation Straße Österreich (EVIS);
+- 4. das LKWStellplatz-Informationssystem der ASFINAG;
+- 5. CITS-Dienste der österreichischen Infrastrukturbetreiber und Verkehrsunternehmen.
+(2) Der Bundesminister für Innovation, Mobilität und Infrastruktur kann unter Bedachtnahme auf die Grundsätze des § 3 Abs. 1 nach Anhörung des IVSBeirats (§ 20) durch Verordnung
+- 1. verbindliche Anforderungen an die IVSAnwendungen der öffentlichen Hand festlegen, insbesondere Profile einschlägiger Standards, Bestandteile und Attributierung von Graphen sowie andere technische Standards erlassen;
+- 2. verbindliche Anforderungen an IVSAnwendungen im Rahmen der vorrangigen Bereiche nach § 4 Abs. 1 erlassen, sofern für diese keine Spezifikationen festgelegt wurden. Darunter fallen insbesondere
+  - a) Profile einschlägiger Standards sowie andere technische Standards zur Sicherstellung der harmonisierten Umsetzung von IVSDiensten,
+  - b) die Zuteilung von Rollen und Verantwortlichkeiten in der Zusammenarbeit von Akteuren bei der Umsetzung von IVSDiensten
+  - c) Lastenhefte für die Umsetzung von IVSDiensten.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40276949","since":"2026-04-24","amended_by":"BGBl. I Nr. 24/2026"} -->
+
+**Datenschutz**
+§ 15. (1) IVSDiensteanbieter und Datenlieferanten haben die Bestimmungen des Datenschutzgesetzes – DSG, BGBl. I Nr. 165/1999, und der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, zuletzt berichtigt durch ABl. Nr. L 74 vom 04.03.2021 S. 35, zu beachten.
+(2) Sie haben insbesondere sicherzustellen,
+- 1. dass personenbezogene Daten nur verarbeitet werden, soweit dies die Voraussetzung dafür ist, dass IVSAnwendungen, IVSDienste und IVSMaßnahmen im Hinblick auf die Gewährleistung der Straßenverkehrssicherheit und eines erweiterten Verkehrs-, Mobilitäts- oder Störungsmanagements funktionieren;
+- 2. dass anonymisierte Daten verwendet werden, sofern eine Anonymisierung technisch möglich ist und die Zwecke der Datenverarbeitung mit anonymisierten Daten erreicht werden können;
+- 3. dass pseudonymisierte Daten verwendet werden, soweit eine Anonymisierung technisch nicht machbar ist oder die Zwecke der Datenverarbeitung mit anonymisierten Daten nicht erreicht werden können, sofern die Pseudonymisierung technisch machbar ist und die Zwecke der Datenverarbeitung mit der Nutzung pseudonymisierter Daten erreicht werden können.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40276950","since":"2026-04-24","amended_by":"BGBl. I Nr. 24/2026"} -->
+
+**Haftung**
+§ 16. IVS-Diensteanbieter haften nach den Bestimmungen des bürgerlichen Rechts, insbesondere des Produkthaftungsgesetzes, BGBl. Nr. 99/1988.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40276951","since":"2026-04-24","amended_by":"BGBl. I Nr. 24/2026"} -->
+
+**Strafbestimmung**
+§ 17. Wer gegen § 7 Abs. 1 und 2, § 9, § 10 Abs. 2, § 11 oder gegen eine auf Grund des § 7 Abs. 3, des § 8 Abs. 3 Z 2 oder des § 14 Abs. 2 erlassene Verordnung verstößt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 6 000 Euro zu bestrafen.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40276952","since":"2026-04-24","amended_by":"BGBl. I Nr. 24/2026"} -->
 
 **3. Abschnitt**
 **Fortentwicklung intelligenter Verkehrssysteme**
-**Monitoring**
-§ 11. (1) Die AustriaTech wird mit folgenden Aufgaben betraut:
-- 1. Beobachtung und Dokumentation der Forschung und Entwicklung von IVS-Anwendungen auf nationaler und internationaler Ebene,
-- 2. Beobachtung und Dokumentation des Marktes für IVS-Anwendungen auf nationaler und internationaler Ebene,
-- 3. Erfüllung der Funktionen eines vertrauenswürdigen Dritten und einer Schlichtungsstelle im Bereich IVS-Dienste und IVS-Anwendungen.
-(2) Die AustriaTech erstattet der Bundesministerin für Verkehr, Innovation und Technologie zum 31. März jeden Jahres Bericht über die Ergebnisse des Monitoring gemäß Abs. 1.
+**Aufgaben der AustriaTech**
+§ 18. Die AustriaTech wird mit folgenden Aufgaben betraut:
+- 1. Betrieb des Nationalen Zugangspunkts (§ 12);
+- 2. Erfüllung der Funktionen einer Nationalen Stelle gemäß § 13 Abs. 1 Z 2;
+- 3. Analyse der über den Nationalen Zugangspunkt bereitgestellten Daten hinsichtlich ihrer geographischen Abdeckung und anderer signifikanter Kriterien;
+- 4. Information über die Spezifikationen und Beratung hinsichtlich ihrer Einhaltung;
+- 5. Unterstützung von Datenlieferanten bei der Datenerfassung am Nationalen Zugangspunkt;
+- 6. Unterstützung von IVSDiensteanbietern bei der Entwicklung von IVSAnwendungen in den vorrangigen Bereichen sowie bei der Berichterstattung nach europäischen Vorgaben.
 
-## § 12
-<!-- {"label":"§ 12","id":"NOR40148379","since":"2013-03-31"} -->
+## § 19
+<!-- {"label":"§ 19","id":"NOR40276953","since":"2026-04-24","amended_by":"BGBl. I Nr. 24/2026"} -->
 
 **Verkehrstelematikbericht**
-§ 12. (1) Die Bundesministerin für Verkehr, Innovation und Technologie erstattet dem Nationalrat zum 30. Juni jeden Jahres einen Verkehrstelematikbericht.
+§ 19. (1) Der Bundesminister für Innovation, Mobilität und Infrastruktur erstattet dem Nationalrat zum 30. Juni jeden Jahres einen Verkehrstelematikbericht.
 (2) Der Bericht hat zu enthalten:
 - 1. Statusberichte in nationaler, internationaler und grenzüberschreitender Hinsicht über aktuelle Entwicklungen und Forschungsergebnisse über intelligente Verkehrssysteme;
-- 2. Übersichten über Erfolg und Durchdringungsraten von IVS-Anwendungen;
-- 3. Marktübersichten über einsatzbereite IVS-Dienste;
-- 4. eine Beschreibung aktueller Problemstellungen und Konfliktfelder;
-- 5. eine Kurzübersicht über aktuelle Fragen des Datenschutzes und der Haftung;
-- 6. eine Beschreibung und Evaluierung jener Maßnahmen und Projekte, die im vergangenen Jahr in den vorrangigen Bereichen durchgeführt wurden;
-- 7. eine Aufstellung des daraus abgeleiteten Handlungsbedarfs;
-- 8. Empfehlungen für künftige Aktivitäten des Bundesministeriums für Verkehr, Innovation und Technologie;
-- 9. eine Vorschau über jene Maßnahmen und Projekte, die für das Berichtsjahr und für die vier nächstfolgenden Jahre in Aussicht genommen sind;
-- 10. eine allgemeinverständliche Zusammenfassung.
-(3) Der Verkehrstelematikbericht ist auf der Internetseite des Bundesministeriums für Verkehr, Innovation und Technologie zu veröffentlichen.
+- 2. eine Beschreibung neuer einsatzbereiter bzw. in Vorbereitung befindlicher IVSDienste;
+- 3. eine Beschreibung aktueller Problemstellungen und Konfliktfelder;
+- 4. eine Übersicht über den IVSrelevanten nationalen und europäischen Rechtsrahmen;
+- 5. eine Beschreibung der Maßnahmen, Projekte und Initiativen, die im vergangenen Jahr in den vorrangigen Bereichen sowie darüber hinaus durchgeführt wurden;
+- 6. eine Aufstellung der daraus abgeleiteten Handlungsempfehlungen;
+- 7. eine Vorschau über jene Maßnahmen und Projekte, die für das Berichtsjahr und für die nächstfolgenden Jahre in Aussicht genommen sind;
+- 8. eine allgemeinverständliche Zusammenfassung.
+(3) Der Verkehrstelematikbericht ist auf der Internetseite des Bundesministeriums für Innovation, Mobilität und Infrastruktur zu veröffentlichen.
 
-## § 13
-<!-- {"label":"§ 13","id":"NOR40148380","since":"2013-03-31"} -->
+## § 20
+<!-- {"label":"§ 20","id":"NOR40276954","since":"2026-04-24","amended_by":"BGBl. I Nr. 24/2026"} -->
 
-**IVS-Beirat**
-§ 13. (1) Die Bundesministerin für Verkehr, Innovation und Technologie richtet einen Beirat für intelligente Verkehrssysteme ein.
-(2) Die Mitglieder des Beirats werden von der Bundesministerin für Verkehr, Innovation und Technologie aus dem Kreis der Wissenschaft, der Verwaltung in Bund und Ländern, der IVS-Diensteanbieter und der IVS-Nutzer ernannt.
+**Beirat für intelligente Verkehrssysteme**
+§ 20. (1) Der Bundesminister für Innovation, Mobilität und Infrastruktur richtet einen Beirat für intelligente Verkehrssysteme ein.
+(2) Die Mitglieder des Beirats werden vom Bundesminister für Innovation, Mobilität und Infrastruktur aus dem Kreis der Wissenschaft, der Verwaltung in Bund, Ländern und Gemeinden, der IVSDiensteanbieter und der IVSNutzer ernannt.
 (3) Aufgaben des Beirats sind:
-- 1. die Beratung der Bundesministerin für Verkehr, Innovation und Technologie;
+- 1. die Beratung des Bundesministers für Innovation, Mobilität und Infrastruktur;
 - 2. die wissenschaftliche Begleitung der in den vorrangigen Bereichen durchgeführten Projekte.
 
-## § 14
-<!-- {"label":"§ 14","id":"NOR40148381","since":"2013-03-31"} -->
+## § 21
+<!-- {"label":"§ 21","id":"NOR40276961","since":"2026-04-24","amended_by":"BGBl. I Nr. 24/2026"} -->
 
 **4. Abschnitt**
 **Schlussbestimmungen**
-**Verweisungen**
-§ 14. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+**Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft**
+§ 21. Hinsichtlich jener Bundesstraßen, über die sie mit dem Bund den Fruchtgenussvertrag gemäß § 2 des ASFINAG-Ermächtigungsgesetzes 1997, BGBl. I Nr. 113/1997, abgeschlossen hat, kommen der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft alle Rechte und Pflichten des Bundes (Bundesstraßenverwaltung) nach diesem Bundesgesetz zu.
 
-## § 15
-<!-- {"label":"§ 15","id":"NOR40148382","since":"2013-03-31"} -->
+## § 22
+<!-- {"label":"§ 22","id":"NOR40276955","since":"2026-04-24","amended_by":"BGBl. I Nr. 24/2026"} -->
+
+**Verweisungen**
+§ 22. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR40276956","since":"2026-04-24","amended_by":"BGBl. I Nr. 24/2026"} -->
 
 **Inkrafttreten**
-§ 15. Dieses Bundesgesetz tritt am 31. März 2013 in Kraft.
+§ 23. (1) Dieses Bundesgesetz tritt am 31. März 2013 in Kraft.
+(2) Das Inhaltsverzeichnis, § 1 Abs. 3 bis 5, § 2 Z 2, 4, 11, 15 bis 22, § 3 Abs. 1 Z 5 bis 10, 12 und 13, § 3 Abs. 2 sowie §§ 4 bis 24 samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2026 treten mit Ablauf des Tages ihrer Kundmachung in Kraft. Davon abweichend tritt § 9 Abs. 2 dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2026 am 1. Dezember 2030 in Kraft.
 
-## § 16
-<!-- {"label":"§ 16","id":"NOR40148383","since":"2013-03-31"} -->
+## § 24
+<!-- {"label":"§ 24","id":"NOR40276957","since":"2026-04-24","amended_by":"BGBl. I Nr. 24/2026"} -->
 
 **Vollziehung**
-§ 16. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Verkehr, Innovation und Technologie betraut.
+§ 24. Mit der Vollziehung dieses Bundesgesetzes ist
+- 1. hinsichtlich des § 13 Abs. 1 Z 1 der Bundesminister für Inneres,
+- 2. im Übrigen der Bundesminister für Innovation, Mobilität und Infrastruktur betraut.
