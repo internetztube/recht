@@ -49,10 +49,10 @@ Die Verbraucher sind auch dann angemessen beteiligt, wenn der Gewinn, der aus de
 sofern sie keine Preisbindung enthalten und den Wettbewerb nicht ausschließen. Als landwirtschaftliche Erzeugerbetriebe gelten auch Pflanzen- und Tierzuchtbetriebe und die auf der Stufe dieser Betriebe tätigen Unternehmen. Landwirtschaftliche Erzeugnisse sind die in Anhang II des Vertrages zur Gründung der Europäischen Gemeinschaft angeführten Erzeugnisse sowie die durch Be- oder Verarbeitung dieser Erzeugnisse gewonnenen Waren, deren Be- oder Verarbeitung durch landwirtschaftliche Erzeugerbetriebe oder ihre Vereinigungen üblicherweise durchgeführt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40146400","since":"2013-03-01","amended_by":"BGBl. I Nr. 13/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40277130","since":"2026-04-24","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **Freistellungsverordnungen**
-§ 3. (1) Der Bundesminister für Justiz kann im Einvernehmen mit dem Bundesminister für Wirtschaft, Familie und Jugend durch Verordnung feststellen, dass bestimmte Gruppen von Kartellen nach § 2 Abs. 1 vom Kartellverbot ausgenommen sind. In solchen Verordnungen kann auf die jeweils geltende Fassung einer Verordnung nach Art. 101 Abs. 3 AEUV verwiesen werden.
+§ 3. (1) Der Bundesminister für Justiz kann im Einvernehmen mit dem Bundesminister für Wirtschaft, Energie und Tourismus durch Verordnung feststellen, dass bestimmte Gruppen von Kartellen nach § 2 Abs. 1 vom Kartellverbot ausgenommen sind. In solchen Verordnungen kann auf die jeweils geltende Fassung einer Verordnung nach Art. 101 Abs. 3 AEUV verwiesen werden.
 (2) Soweit eine Verordnung nach Abs. 1 besondere Bestimmungen für Kreditinstitute, Unternehmen der Vertragsversicherung oder Pensionskassen enthält, ist sie auch im Einvernehmen mit dem Bundesminister für Finanzen zu erlassen.
 
 ## § 4
@@ -116,7 +116,7 @@ dann trifft die beteiligten Unternehmer die Beweislast, dass die Voraussetzungen
 (4) Gehören alle beteiligten Unternehmen einem Konzern (§ 15 Aktiengesetz 1965, BGBl. Nr. 98, § 115 des Gesetzes über Gesellschaften mit beschränkter Haftung, RGBl. Nr. 58/1906) an, so liegt kein Zusammenschluss vor.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40065793","since":"2006-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40277131","since":"2026-04-24","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **Medienzusammenschlüsse**
 § 8. (1) Ein Zusammenschluss ist ein Medienzusammenschluss, wenn mindestens zwei der beteiligten Unternehmer beziehungsweise Unternehmen zu einer der folgenden Gruppen gehören:
@@ -128,11 +128,13 @@ dann trifft die beteiligten Unternehmer die Beweislast, dass die Voraussetzungen
 - 2. Druckereien und Unternehmen der Druckvorstufe (Repro- und Satzanstalten),
 - 3. Unternehmen, die Werbeaufträge beschaffen oder vermitteln,
 - 4. Unternehmen, die den Vertrieb von Medienstücken im großen besorgen,
-- 5. Filmverleihunternehmen.
+- 5. Filmverleihunternehmen und
+- 6. Anbieter einer Online-Plattform gemäß Art. 2 Z 9 der Verordnung (EU) Nr. 2024/1083 zur Schaffung eines gemeinsamen Rahmens für Mediendienste im Binnenmarkt und zur Änderung der Richtlinie 2010/13/EU (Europäisches Medienfreiheitsgesetz), ABl. Nr. L vom 17. April 2024, S. 1, die Zugang zu Medieninhalten bietet, sofern sie nicht Medienunternehmen sind.
 (3) Ein Zusammenschluss ist ein Medienzusammenschluss auch dann, wenn nur eines der beteiligten Unternehmen zu den im Abs. 1 Z 1 bis 3 aufgezählten Unternehmen gehört und an mindestens einem weiteren am Zusammenschluss beteiligten Unternehmen ein oder mehrere Medienunternehmen, Mediendienste oder Medienhilfsunternehmen mittelbar oder unmittelbar insgesamt zu mindestens 25% beteiligt sind.
+(4) Ein Zusammenschluss ist ein Medienzusammenschluss überdies, wenn nur eines der beteiligten Unternehmen ein Mediendiensteanbieter gemäß Art. 2 Z 2 des Europäischen Medienfreiheitsgesetzes oder ein Anbieter einer Online-Plattform gemäß Art. 2 Z 9 des Europäischen Medienfreiheitsgesetzes, die Zugang zu Medieninhalten bietet, ist (einseitiger Medienzusammenschluss).
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40236031","since":"2021-09-10","amended_by":"BGBl. I Nr. 176/2021"} -->
+<!-- {"label":"§ 9","id":"NOR40277132","since":"2026-04-24","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **Anmeldebedürftige Zusammenschlüsse**
 § 9. (1) Zusammenschlüsse bedürfen der Anmeldung bei der Bundeswettbewerbsbehörde, wenn die beteiligten Unternehmen im letzten Geschäftsjahr vor dem Zusammenschluss die folgenden Umsatzerlöse erzielten:
@@ -142,7 +144,7 @@ dann trifft die beteiligten Unternehmer die Beweislast, dass die Voraussetzungen
 (2) Ausgenommen von Abs. 1 sind Zusammenschlüsse, wenn die beteiligten Unternehmen im letzten Geschäftsjahr vor dem Zusammenschluss die folgenden Umsatzerlöse erzielten:
 - 1. nur eines der beteiligten Unternehmen im Inland mehr als fünf Millionen Euro und
 - 2. die übrigen beteiligten Unternehmen weltweit insgesamt nicht mehr als 30 Millionen Euro.
-(3) Bei der Anwendung der Abs. 1 Z 1 und 2 und des Abs. 2 Z 2 auf Medienzusammenschlüsse (§ 8) sind die Umsatzerlöse von Medienunternehmen und Mediendiensten mit 200, die Umsatzerlöse von Medienhilfsunternehmen mit 20 zu multiplizieren.
+(3) Bei der Anwendung der Abs. 1 Z 1 und 2 sowie des Abs. 2 Z 2 auf Medienzusammenschlüsse nach § 8 Abs. 1 bis 3 sind die Umsatzerlöse von Medienunternehmen und Mediendiensten mit 200, die Umsatzerlöse von Medienhilfsunternehmen mit 20 zu multiplizieren. Bei einseitigen Medienzusammenschlüssen gemäß § 8 Abs. 4 sind die Umsatzerlöse des beteiligten Mediendiensteanbieters oder Anbieters einer beteiligten Online-Plattform, die Zugang zu Medieninhalten bietet, nicht zu multiplizieren.
 (4) Zusammenschlüsse, auf die Abs. 1 nicht anwendbar ist, bedürfen auch der Anmeldung bei der Bundeswettbewerbsbehörde, wenn
 - 1. die beteiligten Unternehmen im letzten Geschäftsjahr vor dem Zusammenschluss Umsatzerlöse von weltweit insgesamt mehr als 300 Millionen Euro erzielten,
 - 2. die beteiligten Unternehmen im letzten Geschäftsjahr vor dem Zusammenschluss im Inland Umsatzerlöse von insgesamt mehr als 15 Millionen Euro erzielten,
@@ -150,7 +152,7 @@ dann trifft die beteiligten Unternehmer die Beweislast, dass die Voraussetzungen
 - 4. das zu erwerbende Unternehmen in erheblichem Umfang im Inland tätig ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40236032","since":"2021-09-10","amended_by":"BGBl. I Nr. 176/2021"} -->
+<!-- {"label":"§ 10","id":"NOR40277133","since":"2026-04-24","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **Anmeldung**
 § 10. (1) Zur Anmeldung ist jeder am Zusammenschluss beteiligte Unternehmer berechtigt. Sofern die Anmeldung nicht elektronisch eingebracht wird, ist sie mit den Beilagen in vier Gleichschriften einzubringen. Die Anmeldung hat zu enthalten:
@@ -160,20 +162,21 @@ dann trifft die beteiligten Unternehmer die Beweislast, dass die Voraussetzungen
     - – der im letzten Geschäftsjahr vor dem Zusammenschluss erzielten Umsätze (Menge und Erlöse) getrennt nach bestimmten Waren und Dienstleistungen im Sinn des § 23,
   - b) für jedes beteiligte Unternehmen die Angabe der Marktanteile bei den in lit. a angeführten Waren und Dienstleistungen,
   - c) zur allgemeinen Marktstruktur;
-- 2. wenn es sich um einen Medienzusammenschluss handelt, auch genaue und erschöpfende Angaben zu den Umständen, durch die die Medienvielfalt überdies beeinträchtigt werden kann.
-(2) Der Bundesminister für Justiz kann im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit durch Verordnung nähere Bestimmungen über Form und Inhalt von Anmeldungen erlassen.
+- 2. wenn es sich um einen Medienzusammenschluss handelt, auch genaue und erschöpfende Angaben zu den Umständen, durch die die Medienvielfalt oder die redaktionelle Unabhängigkeit überdies beeinträchtigt werden kann.
+(2) Der Bundesminister für Justiz kann im Einvernehmen mit dem Bundesminister für Wirtschaft, Energie und Tourismus durch Verordnung nähere Bestimmungen über Form und Inhalt von Anmeldungen erlassen.
 (3) Unverzüglich nach dem Einlangen der Anmeldung hat die Bundeswettbewerbsbehörde
-- 1. die Anmeldung und ihre Beilagen an den Bundeskartellanwalt weiterzuleiten;
+- 1. die Anmeldung und ihre Beilagen an den Bundeskartellanwalt und bei Medienzusammenschlüssen auch an die KommAustria weiterzuleiten;
 - 2. die Anmeldung öffentlich bekanntzumachen. Die Bekanntmachung hat den Namen der Beteiligten und in kurzer Form die Art des Zusammenschlusses, die betroffenen Geschäftszweige sowie alle sonstigen für die rechtmäßige Durchführung des Zusammenschlusses maßgeblichen Umstände anzugeben. Ebenso ist jede Änderung der Anmeldung, die bekannt zu machende Tatsachen betrifft, bekannt zu machen.
 (4) Jeder Unternehmer, dessen rechtliche oder wirtschaftliche Interessen durch den Zusammenschluss berührt werden, kann binnen 14 Tagen ab der Bekanntmachung nach Abs. 3 gegenüber der Bundeswettbewerbsbehörde und dem Bundeskartellanwalt eine schriftliche Äußerung abgeben; darauf ist in der Bekanntmachung hinzuweisen. Der Einschreiter hat kein Recht auf eine bestimmte Behandlung der Äußerung. Die Amtspartei (§ 40), bei der eine solche Äußerung einlangt, hat die andere Amtspartei hievon unverzüglich zu verständigen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40146404","since":"2013-03-01","amended_by":"BGBl. I Nr. 13/2013"} -->
+<!-- {"label":"§ 11","id":"NOR40277134","since":"2026-04-24","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **Prüfungsantrag**
 § 11. (1) Binnen vier Wochen nach dem Einlangen der dem § 10a WettbG entsprechenden Anmeldung bei der Bundeswettbewerbsbehörde können die Amtsparteien (§ 40) beim Kartellgericht die Prüfung des Zusammenschlusses beantragen.
 (1a) Die Frist nach Abs. 1 verlängert sich auf sechs Wochen, wenn dies der Anmelder innerhalb der vierwöchigen Frist gegenüber der Bundeswettbewerbsbehörde begehrt. Die Bundeswettbewerbsbehörde hat das Begehren unverzüglich an den Bundeskartellanwalt weiterzuleiten. In einem Prüfungsantrag ist auf die Fristverlängerung unter Anschluss des Begehrens hinzuweisen.
-(2) Wenn ein Prüfungsantrag gestellt worden ist, hat die Bundeswettbewerbsbehörde dies unverzüglich öffentlich bekannt zu machen.
+(1b) Bei Medienzusammenschlüssen, bei denen innerhalb der Frist nach Abs. 1 eine begründete schriftliche Empfehlung der KommAustria (§ 10 Abs. 4a WettbG) bei der Bundeswettbewerbsbehörde einlangt, verlängert sich die Frist nach Abs. 1 auf sechs Wochen. Langt innerhalb der Frist nach Abs. 1 die Mitteilung der KommAustria über die Befassung des europäischen Gremiums für Mediendienste gemäß der Verordnung (EU) Nr. 2024/1083 bei der Bundeswettbewerbsbehörde ein, so verlängert sich die Frist nach Abs. 1 auf acht Wochen. In einem Prüfungsantrag ist auf die Fristverlängerung unter Anschluss der schriftlichen Empfehlung oder Mitteilung hinzuweisen.
+(2) Wenn ein Prüfungsantrag gestellt worden ist, hat die Bundeswettbewerbsbehörde dies unverzüglich öffentlich bekannt zu machen. Prüfungsanträge bei Medienzusammenschlüssen sind vom Kartellgericht an die KommAustria weiterzuleiten.
 (3) Jeder Unternehmer, dessen rechtliche oder wirtschaftliche Interessen durch den Zusammenschluss berührt werden, kann im Prüfungsverfahren gegenüber dem Kartellgericht schriftliche Äußerungen abgeben; darauf ist in der Bekanntmachung hinzuweisen. Der Einschreiter erlangt hiedurch keine Parteistellung.
 (4) Vor Ablauf der Frist können die Amtsparteien gegenüber dem Anmelder auf die Stellung eines Prüfungsantrags verzichten. Haben sie auf die Stellung eines Prüfungsantrags zwar nicht verzichtet, innerhalb der Antragsfrist aber keinen Prüfungsantrag gestellt, dann haben sie dies dem Anmelder unverzüglich mitzuteilen.
 
@@ -195,17 +198,17 @@ oder, wenn dies nicht der Fall ist,
 (3) Wenn die Voraussetzungen sonst nicht gegeben sind, kann das Kartellgericht den Ausspruch, dass der Zusammenschluss nicht untersagt wird, mit entsprechenden Beschränkungen oder Auflagen verbinden. Wenn sich nach diesem Ausspruch die maßgeblichen Umstände ändern, kann das Kartellgericht auf Antrag eines am Zusammenschluss beteiligten Unternehmers erteilte Beschränkungen oder Auflagen ändern oder aufheben.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40065798","since":"2006-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40277135","since":"2026-04-24","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **Prüfung von Medienzusammenschlüssen**
-§ 13. (1) Ein Medienzusammenschluss ist nach § 12 auch dann zu untersagen, wenn zu erwarten ist, dass durch den Zusammenschluss die Medienvielfalt beeinträchtigt wird. § 12 Abs. 2 Z 2 gilt auch für diesen Fall.
-(2) Unter Medienvielfalt ist eine Vielfalt von selbständigen Medienunternehmen zu verstehen, die nicht im Sinne des § 7 miteinander verbunden sind und durch die eine Berichterstattung unter Berücksichtigung unterschiedlicher Meinungen gewährleistet wird.
+§ 13. (1) Ein Medienzusammenschluss ist nach § 12 auch dann zu untersagen, wenn zu erwarten ist, dass durch den Zusammenschluss die Medienvielfalt oder die redaktionelle Unabhängigkeit beeinträchtigt wird, wobei insbesondere die Kriterien gemäß Art. 22 Abs. 2 der Verordnung (EU) Nr. 2024/1083 zu berücksichtigen sind. § 12 Abs. 2 Z 2 gilt auch für diesen Fall.
+(2) Unter Medienvielfalt ist unter anderem eine Vielfalt von selbständigen Medienunternehmen zu verstehen, die nicht im Sinne des § 7 miteinander verbunden sind und durch die eine Berichterstattung unter Berücksichtigung unterschiedlicher Meinungen gewährleistet wird.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40146405","since":"2013-03-01","amended_by":"BGBl. I Nr. 13/2013"} -->
+<!-- {"label":"§ 14","id":"NOR40277136","since":"2026-04-24","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **Entscheidungsfristen**
-§ 14. (1) Das Kartellgericht darf den Zusammenschluss nur binnen fünf Monaten nach dem Einlangen des Prüfungsantrags bzw. des ersten von zwei Prüfungsanträgen untersagen. Diese Frist verlängert sich auf sechs Monate, wenn dies der Anmelder innerhalb der fünfmonatigen Frist gegenüber dem Kartellgericht begehrt. Nach Ablauf dieser Fristen und nach Zurückziehung des oder der Prüfungsanträge hat das Kartellgericht das Prüfungsverfahren einzustellen.
+§ 14. (1) Das Kartellgericht darf den Zusammenschluss nur binnen fünf Monaten nach dem Einlangen des Prüfungsantrags bzw. des ersten von zwei Prüfungsanträgen untersagen. Diese Frist verlängert sich auf sechs Monate, wenn dies der Anmelder innerhalb der fünfmonatigen Frist gegenüber dem Kartellgericht begehrt oder wenn innerhalb der fünfmonatigen Frist die Mitteilung der KommAustria über die Befassung des europäischen Gremiums für Mediendienste gemäß der Verordnung (EU) Nr. 2024/1083 beim Kartellgericht einlangt. Nach Ablauf dieser Fristen und nach Zurückziehung des oder der Prüfungsanträge hat das Kartellgericht das Prüfungsverfahren einzustellen.
 (2) Über Rekurse gegen die Entscheidung des Kartellgerichts hat das Kartellobergericht binnen zwei Monaten nach dem Einlangen der Akten zu entscheiden.
 
 ## § 15
@@ -231,10 +234,10 @@ oder, wenn dies nicht der Fall ist,
 (3) Verträge sind unwirksam, soweit sie dem Durchführungsverbot widersprechen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40146406","since":"2013-03-01","amended_by":"BGBl. I Nr. 13/2013"} -->
+<!-- {"label":"§ 18","id":"NOR40277137","since":"2026-04-24","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **Verordnungsermächtigung**
-§ 18. (1) Die Bundesministerin für Justiz kann nach Anhörung der Wettbewerbskommission im Einvernehmen mit dem Bundesminister für Wirtschaft, Familie und Jugend durch Verordnung anordnen, dass bei der Anwendung des § 9 Abs. 1 und 2 die Umsatzerlöse, die auf einem bestimmten Markt (§ 23) erzielt werden, mit einem bestimmten Faktor zu multiplizieren sind.
+§ 18. (1) Die Bundesministerin für Justiz kann nach Anhörung der Wettbewerbskommission im Einvernehmen mit dem Bundesminister für Wirtschaft, Energie und Tourismus durch Verordnung anordnen, dass bei der Anwendung des § 9 Abs. 1 und 2 die Umsatzerlöse, die auf einem bestimmten Markt (§ 23) erzielt werden, mit einem bestimmten Faktor zu multiplizieren sind.
 (2) Eine Verordnung nach Abs. 1 kann erlassen werden, wenn wegen der Besonderheiten des betroffenen Marktes auch Zusammenschlüsse umsatzschwächerer Unternehmen zu schwerwiegenden Beeinträchtigungen des Wettbewerbs auf diesem Markt führen können und diese Beeinträchtigungen nicht durch andere wettbewerbs- oder handelspolitische Maßnahmen verhindert werden können. Hiebei sind insbesondere die folgenden Umstände zu berücksichtigen:
 - 1. der Umfang der auf dem betroffenen Markt insgesamt erzielten Umsatzerlöse,
 - 2. Umstände, die den Marktzutritt für andere Unternehmer beschränken,
@@ -291,13 +294,13 @@ oder, wenn dies nicht der Fall ist,
 § 23. Als bestimmte Ware (Leistung) im Sinn dieses Bundesgesetzes gelten alle Waren (Leistungen), die unter den gegebenen Marktverhältnissen der Deckung desselben Bedarfes dienen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40139422","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
+<!-- {"label":"§ 24","id":"NOR40277138","since":"2026-04-24","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **Anwendungsbereich**
 § 24. (Anm.: Abs. 1 aufgehoben durch BGBl. I Nr. 51/2012)
 (2) Dieses Bundesgesetz ist nur anzuwenden, soweit sich ein Sachverhalt auf den inländischen Markt auswirkt, unabhängig davon, ob er im Inland oder im Ausland verwirklicht worden ist.
 (3) Dieses Bundesgesetz ist nicht anzuwenden
-- 1. auf einen Sachverhalt der auf Grund gesetzlicher Bestimmungen der Aufsicht der Finanzmarktaufsichtsbehörde über Kreditinstitute, Bausparkassen oder private Versicherungsunternehmungen oder des Bundesministers für Verkehr, Innovation und Technologie über Verkehrsunternehmen unterliegt; dies gilt jedoch nicht für Prämienbeträge des Unternehmenstarifs in der Kraftfahrzeug-Haftpflichtversicherung,
+- 1. auf einen Sachverhalt der auf Grund gesetzlicher Bestimmungen der Aufsicht der Finanzmarktaufsichtsbehörde über Kreditinstitute, Bausparkassen oder private Versicherungsunternehmungen oder des Bundesministers für Innovation, Mobilität und Infrastruktur über Verkehrsunternehmen unterliegt; dies gilt jedoch nicht für Prämienbeträge des Unternehmenstarifs in der Kraftfahrzeug-Haftpflichtversicherung,
 - 2. auf staatliche Monopolunternehmen, soweit sie in Ausübung der ihnen gesetzlich übertragenen Monopolbefugnisse tätig werden.
 
 ## § 25
@@ -858,10 +861,10 @@ Die Hemmung endet im Fall der Z 1 und 2 ein Jahr nach der rechtskräftigen Entsc
 (5) Die fachkundigen Laienrichter haben Anspruch auf Ersatz der Reise- und Aufenthaltskosten sowie auf Entschädigung für Zeitversäumnis entsprechend den für Zeugen geltenden Bestimmungen des GebAG 1975, BGBl. Nr. 136, mit der Maßgabe, dass für die Dauer der Sitzungen und Verhandlungen keine Entschädigung für Zeitversäumnis zusteht und sich der in § 18 Abs. 1 Z 1 des genannten Bundesgesetzes jeweils genannte Betrag um die Hälfte erhöht.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40065850","since":"2006-01-01"} -->
+<!-- {"label":"§ 65","id":"NOR40277139","since":"2026-04-24","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **Ernennung**
-§ 65. Die fachkundigen Laienrichter des Kartellgerichts und des Kartellobergerichts werden vom Bundespräsidenten auf Vorschlag des Bundesministers für Justiz im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit ernannt.
+§ 65. Die fachkundigen Laienrichter des Kartellgerichts und des Kartellobergerichts werden vom Bundespräsidenten auf Vorschlag des Bundesministers für Justiz im Einvernehmen mit dem Bundesminister für Wirtschaft, Energie und Tourismus ernannt.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40065851","since":"2006-01-01"} -->
@@ -1047,7 +1050,7 @@ Die Hemmung endet im Fall der Z 1 und 2 ein Jahr nach der rechtskräftigen Entsc
 § 85. Soweit die Mitgliedstaaten nach Art. 15 Abs. 2 der Verordnung 1/2003 zur Übermittlung einer Kopie schriftlicher Urteile verpflichtet sind, hat das entscheidende Gericht gleichzeitig mit der Zustellung an die Parteien eine Urteilsausfertigung der Bundeswettbewerbsbehörde zwecks Weiterleitung an die Kommission zuzustellen.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40236052","since":"2021-09-10","amended_by":"BGBl. I Nr. 176/2021"} -->
+<!-- {"label":"§ 86","id":"NOR40277140","since":"2026-04-24","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **VII. Hauptstück**
 **Schlussbestimmungen**
@@ -1064,6 +1067,10 @@ Die Hemmung endet im Fall der Z 1 und 2 ein Jahr nach der rechtskräftigen Entsc
 (10) § 32 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2019 tritt am 1. Jänner 2020 in Kraft.
 (11) Die Einfügung der Einträge für §§ 4a und 28a, des 3a. Abschnitts und der §§ 35a bis 35e, die Änderung des Eintrags für § 39, die Änderung des Eintrags für das VI. Hauptstück und die Einfügung des Eintrags für § 83a des Inhaltsverzeichnisses sowie § 2 Abs. 1, §§ 4 und 4a samt Überschrift, § 9 Abs. 1 Z 2, § 10 Abs. 1 und 3, § 12 Abs. 1 und 2, § 26, § 27 Abs. 1, § 28 Abs. 1, § 28a samt Überschrift, §§ 29, 31, 33, 34 Abs. 3, § 35, die Überschrift des 3a. Abschnitts, §§ 35a bis 35e samt Überschriften, § 36 Abs. 2a und 3, § 37 Abs. 1, § 37a Abs. 3, § 39 samt Überschrift, § 49 Abs. 2 und 2a, § 52, § 60 Abs. 1, § 61 samt Überschrift, die Überschrift des VI. Hauptstücks und § 83a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2021 treten mit dem der Kundmachung folgenden Tag in Kraft. § 4 Abs. 3 tritt mit Ablauf des Tages der Kundmachung außer Kraft.
 (12) § 9 Abs. 1 Z 2, § 10 Abs. 1 und 3, § 12 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2021 sind auf Zusammenschlüsse anzuwenden, die nach dem 31. Dezember 2021 angemeldet werden. §§ 29 und 31 in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2021 sind auf Zuwiderhandlungen anzuwenden, die nach dem Inkrafttreten dieses Bundesgesetzes begangen werden. § 33 in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2021 ist auf Rechtsverletzungen anzuwenden, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes noch nicht verjährt sind.
+(13) Für das Inkrafttreten des Art. 6 des Bundesgesetzes BGBl. I Nr. 20/2026 und den Übergang zur neuen Rechtslage gilt Folgendes:
+- 1. § 3 Abs. 1, § 18 Abs. 1, § 10 Abs. 2, § 65, § 95 Z 1 und 2 und § 24 Abs. 3 Z 1 sowie
+- 2. § 8 Abs. 2 Z 5 und 6 und Abs. 4, § 9 Abs. 3, § 10 Abs. 1 Z 2 und Abs. 3 Z 1, § 11 Abs. 1b und Abs. 2, § 13 Abs. 1 und Abs. 2 sowie § 14 Abs. 1
+treten mit dem der Kundmachung folgenden Tag in Kraft. Die in Z 2 genannten Bestimmungen sind auf Zusammenschlüsse anzuwenden, die nach dem Inkrafttreten dieses Bundesgesetzes angemeldet werden.
 
 ## § 87
 <!-- {"label":"§ 87","id":"NOR40093916","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
@@ -1136,12 +1143,12 @@ Die Hemmung endet im Fall der Z 1 und 2 ein Jahr nach der rechtskräftigen Entsc
 § 94. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nichts Abweichendes bestimmt ist, beziehen sich diese Verweisungen auf die jeweils geltende Fassung.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40065880","since":"2006-01-01"} -->
+<!-- {"label":"§ 95","id":"NOR40277141","since":"2026-04-24","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **Vollziehung**
 § 95. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut, und zwar
-- 1. hinsichtlich des § 3 Abs. 1, des § 10 Abs. 2, des § 18 Abs. 1 und des § 65 im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit,
-- 2. hinsichtlich des § 3 Abs. 2 im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit und dem Bundesminister für Finanzen und
+- 1. hinsichtlich des § 3 Abs. 1, des § 10 Abs. 2, des § 18 Abs. 1 und des § 65 im Einvernehmen mit dem Bundesminister für Wirtschaft, Energie und Tourismus,
+- 2. hinsichtlich des § 3 Abs. 2 im Einvernehmen mit dem Bundesminister für Wirtschaft, Energie und Tourismus und dem Bundesminister für Finanzen und
 - 3. hinsichtlich des IV. Hauptstücks im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 96
