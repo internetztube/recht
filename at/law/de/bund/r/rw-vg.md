@@ -13,7 +13,7 @@ language_status: "official"
 # Referenzwerte-Vollzugsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40275795","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
+<!-- {"label":"§ 1","id":"NOR40276863","since":"2026-04-24","amended_by":"BGBl. I Nr. 27/2026"} -->
 
 **Zweck dieses Gesetzes**
 § 1. (1) Dieses Bundesgesetz dient dem Wirksamwerden der Verordnung (EU) 2016/1011 über Indizes, die bei Finanzinstrumenten und Finanzkontrakten als Referenzwert oder zur Messung der Wertentwicklung eines Investmentfonds verwendet werden, und zur Änderung der Richtlinien 2008/48/EG und 2014/17/EU sowie der Verordnung (EU) Nr. 596/2014, ABl. Nr. L 171 vom 29.06.2016 S. 1., in der Fassung der Berichtigung ABl. Nr. L 306 vom 15.11.2016, S. 43.
@@ -21,23 +21,24 @@ language_status: "official"
 - 1. der Verordnung (EU) 2019/2089 zur Änderung der Verordnung (EU) 2016/1011 hinsichtlich EU-Referenzwerte für den klimabedingten Wandel, hinsichtlich auf das Übereinkommen von Paris abgestimmter EU-Referenzwerte sowie hinsichtlich nachhaltigkeitsbezogener Offenlegungen für Referenzwerte, ABl. Nr. L 317 vom 09.12.2019 S. 17 und
 - 2. der Verordnung (EU) 2021/168 zur Änderung der Verordnung (EU) 2016/1011 im Hinblick auf die Ausnahme bestimmter Devisenkassakurs-Referenzwerte aus Drittstaaten und die Bestimmung von Ersatz-Referenzwerten für bestimmte eingestellte Referenzwerte und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 49 vom 12.02.2021, S. 6.
 (3) Das Bundesgesetz BGBl. I Nr. 5/2026 dient dem wirksamen Vollzug der Verordnung (EU) 2023/2859 zur Einrichtung eines zentralen europäischen Zugangsportals für den zentralisierten Zugriff auf öffentlich verfügbare, für Finanzdienstleistungen, Kapitalmärkte und Nachhaltigkeit relevante Informationen, ABl. Nr. L 2023/2859 vom 20.12.2023, in der Fassung der Richtlinie (EU) 2024/1760, ABl. Nr. L 2024/1760 vom 05.07.2024, sowie der Verordnung (EU) 2023/2869 zur Änderung bestimmter Verordnungen in Bezug auf die Einrichtung und die Funktionsweise des zentralen europäischen Zugangsportals, ABl. Nr. L 2023/2869 vom 20.12.2023.
+(4) Das Bundesgesetz BGBl. I Nr. 27/2026 dient dem Wirksamwerden der Verordnung (EU) 2025/914 zur Änderung der Verordnung (EU) 2016/1011 bezüglich des Geltungsbereichs der Vorschriften für Referenzwerte, der Verwendung in der Union von Referenzwerten, die von einem in einem Drittstaat angesiedelten Administrator bereitgestellt werden, und bestimmter Meldepflichten, ABl. Nr. L 2025/914 vom 19.05.2025.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40275796","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
+<!-- {"label":"§ 2","id":"NOR40276864","since":"2026-04-24","amended_by":"BGBl. I Nr. 27/2026"} -->
 
 **Zuständige Behörde**
-§ 2. (1) Die Finanzmarktaufsichtsbehörde (FMA) ist die für Österreich zuständige Behörde gemäß Art. 40 Abs. 1 der Verordnung (EU) 2016/1011. Sie nimmt unbeschadet der ihr in anderen Bundesgesetzen zugewiesenen Aufgaben die den zuständigen Behörden gemäß Art. 40 Abs. 1 der Verordnung (EU) 2016/1011 zukommenden Aufgaben und Befugnisse wahr und hat die Einhaltung der Vorschriften dieses Bundesgesetzes und der Verordnung (EU) 2016/1011 zu überwachen.
+§ 2. (1) Die Finanzmarktaufsichtsbehörde (FMA) ist die für Österreich zuständige Behörde gemäß Art. 40 Abs. 2 der Verordnung (EU) 2016/1011. Sie nimmt unbeschadet der ihr in anderen Bundesgesetzen zugewiesenen Aufgaben die den zuständigen Behörden gemäß Art. 41 Abs. 1 der Verordnung (EU) 2016/1011 zukommenden Aufgaben und Befugnisse wahr und hat die Einhaltung der Vorschriften dieses Bundesgesetzes und der Verordnung (EU) 2016/1011 zu überwachen.
 (2) Die FMA hat bei der Vollziehung dieses Bundesgesetzes und der Verordnung (EU) 2016/1011 der europäischen Konvergenz der Aufsichtsinstrumente und Aufsichtsverfahren Rechnung zu tragen. Zu diesem Zweck hat die FMA die Leitlinien, Empfehlungen und anderen von der Europäischen Wertpapier- und Marktaufsichtsbehörde – ESMA (Verordnung (EU) Nr. 1095/2010) beschlossenen Maßnahmen im Anwendungsbereich der Verordnung (EU) 2016/1011 anzuwenden. Die FMA kann von diesen Leitlinien und Empfehlungen abweichen, sofern dafür ein berechtigter Grund, insbesondere Widerspruch zu bundesgesetzlichen Vorschriften, vorliegt.
-(3) Die Finanzmarktaufsichtsbehörde (FMA) ist die für Österreich einschlägige Behörde gemäß Art. 23b Abs. 7 der Verordnung (EU) 2016/1011. Sie nimmt unbeschadet der ihr in anderen Bundesgesetzen zugewiesenen Aufgaben die den betreffenden nationalen Behörden gemäß Art. 23b Abs. 5a und 6 der Verordnung (EU) 2016/1011 zukommenden Aufgaben und Befugnisse wahr.
+(3) Die Finanzmarktaufsichtsbehörde (FMA) ist die für Österreich einschlägige Behörde gemäß Art. 23b Abs. 7 der Verordnung (EU) 2016/1011. Sie nimmt unbeschadet der ihr in anderen Bundesgesetzen zugewiesenen Aufgaben die den betreffenden nationalen Behörden gemäß Art. 23b Abs. 5 Buchstabe a und Abs. 6 der Verordnung (EU) 2016/1011 zukommenden Aufgaben und Befugnisse wahr.
 (4) Die FMA ist für die Informationen gemäß Art. 4 Abs. 5, Art. 11 Abs. 1 Buchstabe c, Art. 12 Abs. 3, Art. 13 Abs. 1, Art. 25 Abs. 7, Art. 26 Abs. 3, Art. 27 Abs. 1 und Art. 28 Abs. 1 der Verordnung (EU) 2016/1011 die ESAP-Sammelstelle im Sinne des Art. 2 Nr. 2 der Verordnung (EU) 2023/2859 gemäß Art. 28a Abs. 3 der Verordnung (EU) 2016/1011 und hat diese Informationen im ESAP zugänglich zu machen.
 (5) Die FMA ist Sammelstelle im Sinne des Art. 2 Nr. 2 der Verordnung (EU) 2023/2859 gemäß Art. 3 Abs. 2 der Verordnung (EU) 2023/2859 für die Erhebung freiwillig übermittelter Informationen, die in der Verordnung (EU) 2016/1011 angeführt sind.
 (6) Die FMA kann für die Übermittlung der Daten gemäß Abs. 4 und 5 durch Verordnung ein bestimmtes Format, zusätzlich beizufügende Metadaten und die Übermittlungsmodalitäten festlegen, wenn dies unter Berücksichtigung der unionsrechtlichen Vorgaben zweckmäßig erscheint. Die FMA ist als datenschutzrechtliche Verantwortliche gemäß Art. 4 Nr. 7 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 74 vom 04.03.2021 S. 35, im Zusammenhang mit den Aufgaben gemäß Abs. 4 und 5 zur Verarbeitung von personenbezogenen Daten im Sinne der Verordnung (EU) 2016/679 ermächtigt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40194858","since":"2018-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40276865","since":"2026-04-24","amended_by":"BGBl. I Nr. 27/2026"} -->
 
 **Aufsicht**
-§ 3. Die FMA ist im Rahmen der Überwachung der Einhaltung der Vorschriften dieses Bundesgesetzes und der Verordnung (EU) 2016/1011 durch beaufsichtigte Unternehmen gemäß Art. 3 Nr. 17 der Verordnung (EU) 2016/1011 jederzeit berechtigt:
+§ 3. Die FMA ist im Rahmen der Überwachung der Einhaltung der Vorschriften dieses Bundesgesetzes und der Verordnung (EU) 2016/1011 durch beaufsichtigte Unternehmen gemäß Art. 3 Abs. 1 Nr. 17 der Verordnung (EU) 2016/1011 jederzeit berechtigt:
 - 1. Zugang zu sämtlichen Unterlagen und Daten in jeder Form zu haben und Kopien von ihnen zu erhalten oder anzufertigen;
 - 2. von jeder Person, die an der Bereitstellung eines Referenzwertes beteiligt ist und dazu beiträgt, einschließlich der Dienstleister, an die Aufgaben, Dienstleistungen oder Tätigkeiten gemäß Art. 10 der Verordnung (EU) 2016/1011 ausgelagert wurden, sowie von deren Auftraggebern Auskünfte zu verlangen oder anzufordern und erforderlichenfalls zum Erhalt von Informationen eine solche Person vorzuladen und zu befragen;
 - 3. in Bezug auf Rohstoff-Referenzwerte von Kontributoren Informationen über verbundene Spotmärkte und Transaktionsmeldungen in genormten Formdaten anzufordern und direkt auf die Systeme der Händler zuzugreifen;
@@ -47,10 +48,15 @@ language_status: "official"
 - 7. Vermögenswerte einzufrieren oder zu beschlagnahmen, sofern dies zur Sicherung des Verfalls erforderlich scheint, wobei § 5 Abs. 2 anzuwenden ist;
 - 8. die Einstellung von Handlungen zu verlangen, die gemäß der Auffassung der FMA gegen die Verordnung (EU) 2016/1011 verstoßen;
 - 9. ein vorübergehendes Berufsverbot zu verhängen;
-- 10. alle erforderlichen Maßnahmen zu ergreifen, damit die Öffentlichkeit ordnungsgemäß über die Bereitstellung eines Referenzwertes informiert wird, unter anderem durch die Richtigstellung vergangener Beiträge zum Referenzwert oder zu den Referenzwert-Werten, einschließlich der Verpflichtung des jeweiligen Administrators oder einer Person, die den Referenzwert veröffentlicht oder verbreitet hat, oder beiden, eine Berichtigung zu veröffentlichen.
+- 10. alle erforderlichen Maßnahmen zu ergreifen, damit die Öffentlichkeit ordnungsgemäß über die Bereitstellung eines Referenzwertes informiert wird, unter anderem durch die Richtigstellung vergangener Beiträge zum Referenzwert oder zu den Referenzwert-Werten, einschließlich der Verpflichtung des jeweiligen Administrators oder einer Person, die den Referenzwert veröffentlicht oder verbreitet hat, oder beiden, eine Berichtigung zu veröffentlichen;
+- 11. einen Referenzwert nach Art. 24 Abs. 3 der Verordnung (EU) 2016/1011 als signifikant einzustufen;
+- 12. bei hinreichendem Grund für die Annahme, dass eine der in Titel III Kapitel 3A der Verordnung (EU) 2016/1011 festgelegten Anforderungen nicht eingehalten wird, zu verlangen, dass ein Administrator höchstens zwölf Monate lang
+  - a) keine EU-Referenzwerte für den klimabedingten Wandel oder Paris-abgestimmte EU-Referenzwerte mehr bereitstellt;
+  - b) im Namen der Referenzwerte, die er für die Verwendung in der Union bereitstellt, oder in den Rechts- oder Marketingunterlagen für diese Referenzwerte nicht mehr die Begriffe „EU-Referenzwerte für den klimabedingten Wandel“ oder „Paris-abgestimmte EU-Referenzwerte“ verwendet;
+  - c) im Namen der Referenzwerte, die er für die Verwendung in der Union bereitstellt, oder in den Rechts- oder Marketingunterlagen für diese Referenzwerte nicht mehr den Eindruck erweckt, dass die für diese Bereitstellung geltenden Anforderungen erfüllt sind.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40275797","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
+<!-- {"label":"§ 4","id":"NOR40276866","since":"2026-04-24","amended_by":"BGBl. I Nr. 27/2026"} -->
 
 **Strafbestimmungen**
 § 4. (1) Wer ohne die nach Art. 34 der Verordnung (EU) 2016/1011 erforderliche Zulassung oder Registrierung als Administrator tätig ist, begeht eine Verwaltungsübertretung und ist von der FMA
@@ -67,13 +73,14 @@ in beiden Fällen bis zu dem Dreifachen des aus dem Verstoß erzielten Gewinns o
 - 6a. gegen die Anforderungen in Bezug auf einen EU-Referenzwert für den klimabedingten Wandel oder einen Paris-abgestimmten EU-Referenzwert gemäß Art. 19a Abs. 1 und Art. 19c der Verordnung (EU) 2016/1011 verstößt,
 - 6b. gegen die Anforderungen in Bezug auf einen EU-Referenzwert für den klimabedingten Wandel gemäß Art. 19b der Verordnung (EU) 2016/1011 verstößt,
 - 7. gegen die Anforderungen in Bezug auf einen kritischen Referenzwert gemäß Art. 21 und 23 der Verordnung (EU) 2016/1011,
-- 8. gegen die Anforderungen in Bezug auf einen signifikanten Referenzwert gemäß Art. 24 und 25 der Verordnung (EU) 2016/1011,
+- 8. gegen die Anforderungen in Bezug auf einen signifikanten Referenzwert gemäß Art. 24, 24a und 25 der Verordnung (EU) 2016/1011,
 - 9. gegen die Anforderungen in Bezug auf einen nicht signifikanten Referenzwert gemäß Art. 26 der Verordnung (EU) 2016/1011,
-- 10. gegen die Anforderungen in Bezug auf die Transparenz und den Verbraucherschutz gemäß Art. 27 und 28 der Verordnung (EU) 2016/1011 oder
-- 11. gegen die Anforderungen und die Meldepflicht gemäß Art. 34 Abs. 2 der Verordnung (EU) 2016/1011
+- 10. gegen die Anforderungen in Bezug auf die Transparenz und den Verbraucherschutz gemäß Art. 27 und 28 der Verordnung (EU) 2016/1011,
+- 11. gegen die Anforderungen und die Meldepflicht gemäß Art. 34 Abs. 2 der Verordnung (EU) 2016/1011,
 - 12. gegen die Verpflichtung zur Übermittlung der in Art. 4 Abs. 5, Art. 11 Buchstabe c, Art. 12 Abs. 3, Art. 13 Abs. 1, Art. 25 Abs. 7, Art. 26 Abs. 3, Art. 27 Abs. 1 und Art. 28 Abs. 1 der Verordnung (EU) 2016/2011 genannten Informationen gleichzeitig mit deren Veröffentlichung an die FMA gemäß Art. 28a der Verordnung (EU) 2016/1011 oder
 - 13. gegen die Verpflichtung, sich eine Rechtsträgerkennung ausstellen zu lassen, gemäß Art. 28a Abs. 2 der Verordnung (EU) 2016/1011
-verstößt, begeht eine Verwaltungsübertretung und ist von der FMA hinsichtlich der Z 13 und 14 mit Geldstrafe bis zu 60 000 Euro, hinsichtlich der Z 3 mit Geldstrafe bis zu 100 000 Euro und hinsichtlich der Z 1, 2 und 4 bis 11 mit Geldstrafe bis zu 500 000 Euro oder in beiden Fällen bis zu dem Dreifachen des aus dem Verstoß erzielten Gewinns oder vermiedenen Verlustes, soweit sich dieser beziffern lässt, zu bestrafen.
+- 14. gegen die Anforderung in Bezug auf die Zusammenarbeit bei einer Untersuchung oder Prüfung oder in Bezug auf ein unter Art. 41 der Verordnung (EU) 2016/2011 fallendes Ersuchen
+verstößt, begeht eine Verwaltungsübertretung und ist von der FMA hinsichtlich der Z 12 und 13 mit Geldstrafe bis zu 60 000 Euro, hinsichtlich der Z 3 und 14 mit Geldstrafe bis zu 100 000 Euro und hinsichtlich der Z 1, 2 und 4 bis 11 mit Geldstrafe bis zu 500 000 Euro oder in beiden Fällen bis zu dem Dreifachen des aus dem Verstoß erzielten Gewinns oder vermiedenen Verlustes, soweit sich dieser beziffern lässt, zu bestrafen.
 (3) Wer als Verantwortlicher (§ 9 VStG) eines beaufsichtigten Kontributors gemäß Art. 3 Abs. 1 Nr. 10 der Verordnung (EU) 2016/1011
 - 1. gegen die Verpflichtungen in Bezug auf die Unternehmensführung und Kontrolle gemäß Art. 16 der Verordnung (EU) 2016/1011,
 - 1a. gegen die Anforderungen in Bezug auf einen EU-Referenzwert für den klimabedingten Wandel oder einen Paris-abgestimmten EU-Referenzwert gemäß Art. 19a Abs. 1 der Verordnung (EU) 2016/1011 verstößt oder
@@ -97,7 +104,7 @@ verstößt, begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstra
 (3) Die nach Abs. 1 Z 2 verfallenen Vermögenswerte fließen dem Bund zu.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40239671","since":"2022-12-31","amended_by":"BGBl. I Nr. 198/2021"} -->
+<!-- {"label":"§ 6","id":"NOR40276867","since":"2026-04-24","amended_by":"BGBl. I Nr. 27/2026"} -->
 
 **Strafbestimmungen betreffend juristische Personen**
 § 6. (1) Die FMA kann Geldstrafen gegen juristische Personen verhängen, wenn natürliche Personen, die entweder allein oder als Teil eines Organs der juristischen Person gehandelt haben und eine Führungsposition innerhalb der juristischen Person aufgrund der Befugnis zur Vertretung der juristischen Person oder der Befugnis, Entscheidungen im Namen der juristischen Person zu treffen, oder eine Kontrollbefugnis innerhalb der juristischen Person innehaben,
@@ -111,7 +118,7 @@ verstößt, begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstra
 - 7a. gegen die Anforderungen in Bezug auf einen EU-Referenzwert für den klimabedingten Wandel oder einen Paris-abgestimmten EU-Referenzwert gemäß Art. 19a Abs. 1 und Art. 19c der Verordnung (EU) 2016/1011,
 - 7b. gegen die Anforderungen in Bezug auf einen EU-Referenzwert für den klimabedingten Wandel gemäß Art. 19b der Verordnung (EU) 2016/1011,
 - 8. gegen die Anforderungen in Bezug auf einen kritischen Referenzwert gemäß Art. 21 und 23 der Verordnung (EU) 2016/1011,
-- 9. gegen die Anforderungen in Bezug auf einen signifikanten Referenzwert gemäß Art. 24 und 25 der Verordnung (EU) 2016/1011,
+- 9. gegen die Anforderungen in Bezug auf einen signifikanten Referenzwert gemäß Art. 24, 24a und 25 der Verordnung (EU) 2016/1011,
 - 10. gegen die Anforderungen in Bezug auf einen nicht signifikanten Referenzwert gemäß Art. 26 der Verordnung (EU) 2016/1011,
 - 11. gegen die Anforderungen in Bezug auf die Transparenz und den Verbraucherschutz gemäß Art. 27 und 28 der Verordnung (EU) 2016/1011,
 - 12. gegen die Anforderungen in Bezug auf die Verwendung eines Referenzwertes gemäß Art. 29 der Verordnung (EU) 2016/1011 oder
@@ -140,12 +147,12 @@ in beiden Fällen bis zu dem Dreifachen des aus dem Verstoß erzielten Gewinns o
 - 8. nach dem Verstoß getroffene Maßnahmen der für den Verstoß verantwortlichen natürlichen oder juristischen Person zur Verhinderung einer Wiederholung des Verstoßes.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40194863","since":"2018-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40276868","since":"2026-04-24","amended_by":"BGBl. I Nr. 27/2026"} -->
 
 **Veröffentlichung von Entscheidungen**
 § 8. (1) Vorbehaltlich des Abs. 3 hat die FMA jede Geldstrafe oder verwaltungsrechtliche Maßnahme in Bezug auf einen Verstoß gegen die Verordnung (EU) 2016/1011 einschließlich der Identität der sanktionierten beziehungsweise von der Aufsichtsmaßnahme betroffenen natürlichen oder juristischen Person und den Informationen zu Art und Charakter des zu Grunde liegenden Verstoßes unverzüglich, nachdem die betroffene Person von der Geldstrafe oder Aufsichtsmaßnahme informiert wurde, auf ihrer offiziellen Website zu veröffentlichen.
 (2) Abs. 1 gilt nicht für Entscheidungen, mit denen Maßnahmen mit Ermittlungscharakter verhängt werden.
-(3) Ist die FMA der Ansicht, dass die Bekanntmachung der Identität einer von der Entscheidung betroffenen juristischen Personen oder der personenbezogenen Daten einer natürlichen Personen einer einzelfallbezogenen Bewertung der Verhältnismäßigkeit dieser Daten zufolge unverhältnismäßig wäre, oder würde die Bekanntmachung laufende Ermittlungen oder die Stabilität der Finanzmärkte gefährden, so handelt sie wie folgt:
+(3) Ist die FMA der Ansicht, dass die Bekanntmachung der Identität einer von der Entscheidung betroffenen juristischen Person oder der personenbezogenen Daten einer natürlichen Person einer einzelfallbezogenen Bewertung der Verhältnismäßigkeit dieser Daten zufolge unverhältnismäßig wäre, oder würde die Bekanntmachung laufende Ermittlungen oder die Stabilität der Finanzmärkte gefährden, so handelt sie wie folgt:
 - 1. Sie hat die Entscheidung, mit der eine verwaltungsrechtliche Sanktion oder verwaltungsrechtliche Maßnahme verhängt wird, erst bekannt zu machen, wenn die Gründe für die Nichtbekanntmachung weggefallen sind;
 - 2. sie hat die Entscheidung in anonymer Fassung zu veröffentlichen, wenn diese anonyme Fassung einen wirksamen Schutz der betreffenden personenbezogenen Daten gewährleistet;
 - 3. sie hat die Entscheidung nicht bekannt zu machen, wenn sie der Auffassung ist, dass eine Veröffentlichung gemäß Z 1 oder 2 nicht ausreichend ist, um sicherzustellen, dass
@@ -207,9 +214,10 @@ Bei der Erlassung der Verordnung ist auf Art und Anzahl der von einem Kostenpfli
 § 15. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40275798","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
+<!-- {"label":"§ 16","id":"NOR40276869","since":"2026-04-24","amended_by":"BGBl. I Nr. 27/2026"} -->
 
 **Inkrafttreten**
 § 16. (1) § 2 dieses Bundesgesetzes tritt mit dem auf die Kundmachung folgenden Tag in Kraft, die übrigen Bestimmungen dieses Bundesgesetzes treten mit 1. Jänner 2018 in Kraft.
 (2) § 1, § 2 Abs. 3, § 4 Abs. 2 Z 6a, § 4 Abs. 3, und § 6 Abs. 1 Z 7a in der Fassung des Bundesgesetzes BGBl. I Nr. 198/2021 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 4 Abs. 2 Z 6b und § 6 Abs. 1 Z 7b in der Fassung des Bundesgesetzes BGBl. I Nr. 198/2021 treten mit 31. Dezember 2022 in Kraft.
 (3) § 1 Abs. 3 und § 2 Abs. 4 bis 6 sowie § 4 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 2 Abs. 4 und § 4 Abs. 2 Z 12 und 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 sind ab dem 10. Jänner 2028 anzuwenden. § 2 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 ist ab dem 10. Jänner 2030 anzuwenden. Die FMA hat der ESMA bis zum 9. Jänner 2030 mitzuteilen, dass sie Sammelstelle gemäß Art. 3 Abs. 2 der Verordnung (EU) 2023/2859 für die Erhebung freiwillig übermittelter Informationen ist, die in der Verordnung (EU) 2016/1011 angeführt sind.
+(4) § 1 Abs. 4, § 2 Abs. 1 und 3, § 3 Einleitungsteil, § 3 Z 10 bis 12, § 4 Abs. 2 Z 8 und 10, 11 und 14, § 4 Abs. 2 Schlussteil, § 6 Abs. 1 Z 9 und § 8 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 27/2026 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
