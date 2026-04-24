@@ -711,7 +711,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 § 27. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40275746","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
+<!-- {"label":"§ 28","id":"NOR40277201","since":"2026-04-24","amended_by":"BGBl. I Nr. 28/2026"} -->
 
 **In-Kraft-Treten und Vollziehung**
 § 28. (1) Die Bestimmungen der § 2, § 12, § 13, § 15 Abs. 1 Z 1 und Abs. 2 bis 9, § 18, § 19, § 20, § 21, § 22 und § 23 dieses Bundesgesetzes samt Überschriften treten mit 1. April 2002 in Kraft.
@@ -770,6 +770,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 (55) § 2 Abs. 1 Z 25 (neu) und 26, § 22b Abs. 1 und § 22d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2025 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (56) § 13 Abs. 8, § 14 Abs. 2, § 17 Abs. 7 zweiter Satz und § 23a Abs. 3 Schlussteil in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
 (57) § 2 Abs 3 Z 26, § 8 Abs. 1, § 17a samt Überschrift, § 18 Abs. 1, § 19 Abs. 5f, § 26f und § 26g in der Fassung des Bundesgesetzes BGBl. Nr. 5/2026 (Anm.: BGBl. I Nr. 5/2026) treten mit Ablauf des Tages der Kundmachung in Kraft.
+(58) § 2 Abs. 3 Z 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2026 tritt mit 2. Juli 2026 in Kraft.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40020515","since":"2001-08-08"} -->
