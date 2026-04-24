@@ -2936,7 +2936,7 @@ zu erfolgen hat.
 § 271. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 272
-<!-- {"label":"§ 272","id":"NOR40275624","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
+<!-- {"label":"§ 272","id":"NOR40277168","since":"2026-04-24","amended_by":"BGBl. I Nr. 25/2026"} -->
 
 **IX. Teil**
 **Wirksamkeitsbeginn und Vollziehung**
@@ -2994,6 +2994,7 @@ zu erfolgen hat.
 (39) § 97 Abs. 1 Z 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2024 tritt mit 1. Jänner 2025 in Kraft.
 (40) § 1 Abs. 1 und Abs. 2 Z 1 sowie § 18 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2025 treten mit 1. Jänner 2026 in Kraft. Die zum 1. Jänner 2026 bestehende Kollektivvertragsfähigkeit von gesetzlichen Interessenvertretungen und freiwilligen Berufsvereinigungen der Arbeitnehmer erstreckt sich in ihrem fachlichen und räumlichen Wirkungsbereich auch auf freie Dienstnehmer gemäß § 4 Abs. 4 ASVG. Die zum 1. Jänner 2026 bestehende Kollektivvertragsfähigkeit von gesetzlichen Interessenvertretungen und freiwilligen Berufsvereinigungen der Arbeitgeber erstreckt sich in ihrem fachlichen und räumlichen Wirkungsbereich auch auf Dienstgeber freier Dienstnehmer gemäß § 4 Abs. 4 ASVG. Die zum 1. Jänner 2026 bestehende Kollektivvertragsfähigkeit von juristischen Personen öffentlichen Rechts gemäß § 7, von Vereinen gemäß § 4 Abs. 3 sowie von Arbeitgebern, denen die Kollektivvertragsfähigkeit durch Gesetz verliehen wurde, erstreckt sich auch auf die zu ihnen bestehenden freien Dienstverhältnisse gemäß § 4 Abs. 4 ASVG. Der Geltungsbereich der zum Zeitpunkt des Inkrafttretens geltenden Kollektivverträge bleibt unberührt, solange er nicht durch die Kollektivvertragsparteien abgeändert wird.
 (41) § 108 Abs. 5 in der Fassung des Nachhaltigkeitsberichtsgesetzes, BGBl. I Nr. 6/2026, tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(42) § 110 Abs. 2a bis 2e, 6, 6b sowie § 247 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2026 treten mit 30. Juni 2026 in Kraft und sind auf Entsendungen in den Aufsichtsrat anzuwenden, die nach dem 31. Dezember 2026 erfolgen.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40062844","since":"2005-02-16"} -->
@@ -3017,6 +3018,15 @@ In den §§ 46, 66, 67, 68, 71, 74, 76, 77, 78, 128, 131a und 131e des Arbeitsve
 **Umsetzungshinweis**
 (Anm.: aus BGBl. I Nr. 60/2023 zu den §§ 113, 218, 258, 259 und 261 – 271, BGBl. Nr. 22/1974)
 Mit diesem Bundesgesetz wird die Richtlinie (EU) 2019/2121 zur Änderung der Richtlinie (EU) 2017/1132 in Bezug auf grenzüberschreitende Umwandlungen, Verschmelzungen und Spaltungen, ABl. Nr. L 321 vom 12.12.2019 S. 1, umgesetzt.
+
+## Art. 4
+<!-- {"label":"Art. 4","id":"NOR40277169","since":"2026-04-24"} -->
+
+**Artikel 4**
+**Stelle zur Förderung einer ausgewogenen Vertretung der Geschlechter und Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 25/2026, zu den §§ 110 und 247, BGBl. Nr. 22/1974)**
+(1) Die Stelle zur Förderung, Analyse, Beobachtung und Unterstützung einer ausgewogenen Vertretung der Geschlechter in den Leitungsorganen börsenotierter Aktiengesellschaften ist das Bundesministerium für Frauen, Wissenschaft und Forschung.
+(2) Mit diesem Bundesgesetz wird die Richtlinie (EU) 2022/2381 zur Gewährleistung einer ausgewogeneren Vertretung von Frauen und Männern unter den Direktoren börsenotierter Gesellschaften und über damit zusammenhängende Maßnahmen, ABl. Nr. L 315 vom 7.12.2022 S. 44, umgesetzt.
 
 ## Art. 79
 <!-- {"label":"Art. 79","id":"NOR40113050","since":"2009-12-31"} -->

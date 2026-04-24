@@ -2551,7 +2551,7 @@ Die Prüfung der Angemessenheit der Barabfindung ist nicht erforderlich, wenn si
 § 260. Für Aktiengesellschaften, die auf Grund der hiefür geltenden gesetzlichen Bestimmungen als gemeinnützige Bauvereinigungen anerkannt sind, gelten die §§ 201 bis 211, 260, 274 und 275 UGB sinngemäß, die §§ 268 bis 273 und 276 UGB gelten nicht.
 
 ## § 262
-<!-- {"label":"§ 262","id":"NOR40275542","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
+<!-- {"label":"§ 262","id":"NOR40277161","since":"2026-04-24","amended_by":"BGBl. I Nr. 25/2026"} -->
 
 **FÜNFZEHNTER TEIL**
 **Übergangs- und Schlußbestimmungen**
@@ -2604,6 +2604,7 @@ Die Prüfung der Angemessenheit der Barabfindung ist nicht erforderlich, wenn si
 (45) § 95a Abs. 7 in der Fassung des Gesellschaftsrechtlichen Mobilitätsgesetzes, BGBl. I Nr. 78/2023, tritt mit 1. August 2023 in Kraft.
 (46) § 75 Abs. 2a, 2b und 2c tritt mit 1. Jänner 2024 in Kraft und ist auf Verurteilungen anzuwenden, deren Rechtskraft nach dem 31. Dezember 2023 eingetreten ist.
 (47) § 92 Abs. 4a, § 93 Abs. 1, § 96, § 104 Abs. 1 und § 108 Abs. 3 in der Fassung des Nachhaltigkeitsberichtsgesetzes, BGBl. I Nr. 6/2026, treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(48) § 10a Abs. 1, § 86 Abs. 6a bis 8, § 108 Abs. 1 und 2 sowie § 110 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2026 treten mit 30. Juni 2026 in Kraft. § 86 Abs. 6a, 7 und 8 ist auf Wahlen und Entsendungen in den Aufsichtsrat anzuwenden, die nach dem 31. Dezember 2026 erfolgen; bestehende Mandate bleiben davon unberührt. Das Mindestanteilsgebot für den Aufsichtsrat ist bei einem Nachrücken von vor dem 1. Jänner 2027 gewählten oder entsandten Ersatzmitgliedern zu beachten, sofern deren Nachrücken nicht an das Ausscheiden eines bestimmten Mitglieds geknüpft ist. § 108 Abs. 1 und 2 sowie § 110 Abs. 2 sind auf Hauptversammlungen anzuwenden, die nach dem 31. Dezember 2026 stattfinden.
 
 ## § 266
 <!-- {"label":"§ 266","id":"NOR40109421","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
@@ -2645,6 +2646,15 @@ Weiters dient dieses Bundesgesetz dem wirksamen Vollzug folgender Rechtsakte der
 - 1. der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84, zuletzt geändert durch die Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 23.06.2016 S. 1,
 - 2. der delegierten Verordnung (EU) 2017/565 zur Ergänzung der Richtlinie 2014/65/EU in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie, ABl. Nr. L 87 S. 1, und
 - 3. der delegierten Verordnung (EU) 2017/567 zur Ergänzung der Verordnung (EU) Nr. 600/2014 im Hinblick auf Begriffsbestimmungen, Transparenz, Portfoliokomprimierung und Aufsichtsmaßnahmen zur Produktintervention und zu den Positionen, ABl. Nr. L 87 S. 90.
+
+## Art. 4
+<!-- {"label":"Art. 4","id":"NOR40277162","since":"2026-04-24"} -->
+
+**Artikel 4**
+**Stelle zur Förderung einer ausgewogenen Vertretung der Geschlechter und Umsetzungshinweis**
+(Anm.: aus BGBl. I Nr. 25/2026, zu den §§ 10a, 86, 108 und 110, BGBl. Nr. 98/1965)
+(1) Die Stelle zur Förderung, Analyse, Beobachtung und Unterstützung einer ausgewogenen Vertretung der Geschlechter in den Leitungsorganen börsenotierter Aktiengesellschaften ist das Bundesministerium für Frauen, Wissenschaft und Forschung.
+(2) Mit diesem Bundesgesetz wird die Richtlinie (EU) 2022/2381 zur Gewährleistung einer ausgewogeneren Vertretung von Frauen und Männern unter den Direktoren börsenotierter Gesellschaften und über damit zusammenhängende Maßnahmen, ABl. Nr. L 315 vom 7.12.2022 S. 44, umgesetzt.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR40216749","since":"2019-06-10"} -->
