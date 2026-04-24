@@ -603,7 +603,7 @@ Kann die Erklärung nicht vorgelegt werden, so hat das Gericht gemäß § 19 FBG
 § 66. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40275609","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
+<!-- {"label":"§ 67","id":"NOR40277164","since":"2026-04-24","amended_by":"BGBl. I Nr. 25/2026"} -->
 
 **In-Kraft-Treten**
 § 67. (1) Dieses Bundesgesetz tritt am 8. Oktober 2004 in Kraft.
@@ -621,6 +621,7 @@ Kann die Erklärung nicht vorgelegt werden, so hat das Gericht gemäß § 19 FBG
 (13) Die §§ 40a und 54 in der Fassung des Aktienrechts-Änderungsgesetzes 2019, BGBl. I Nr. 63/2019, treten mit 10. Juni 2019 in Kraft.
 (14) § 59 Abs. 4 tritt mit 1. Jänner 2024 in Kraft und ist auf Verurteilungen anzuwenden, deren Rechtskraft nach dem 31. Dezember 2023 eingetreten ist.
 (15) § 41 Abs. 1 und 3, § 51 Abs. 3a und § 52 Abs. 1 in der Fassung des Nachhaltigkeitsberichtsgesetzes, BGBl. I Nr. 6/2026, treten nach Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(16) § 45 Abs. 3, 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2026 tritt mit 30. Juni 2026 in Kraft. § 45 Abs. 4 ist auf Wahlen und Entsendungen in den Verwaltungsrat anzuwenden, die nach dem 31. Dezember 2026 erfolgen; bestehende Mandate bleiben davon unberührt. Das Mindestanteilsgebot für den Verwaltungsrat ist bei einem Nachrücken von vor dem 1. Jänner 2027 gewählten oder entsandten Ersatzmitgliedern zu beachten, sofern deren Nachrücken nicht an das Ausscheiden eines bestimmten Mitglieds geknüpft ist.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40053108","since":"2004-10-08"} -->
@@ -641,6 +642,15 @@ Weiters dient dieses Bundesgesetz dem wirksamen Vollzug folgender Rechtsakte der
 - 1. der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84, zuletzt geändert durch die Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 23.06.2016 S. 1,
 - 2. der delegierten Verordnung (EU) 2017/565 zur Ergänzung der Richtlinie 2014/65/EU in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie, ABl. Nr. L 87 S. 1, und
 - 3. der delegierten Verordnung (EU) 2017/567 zur Ergänzung der Verordnung (EU) Nr. 600/2014 im Hinblick auf Begriffsbestimmungen, Transparenz, Portfoliokomprimierung und Aufsichtsmaßnahmen zur Produktintervention und zu den Positionen, ABl. Nr. L 87 S. 90.
+
+## Art. 4
+<!-- {"label":"Art. 4","id":"NOR40277165","since":"2026-04-24"} -->
+
+**Artikel 4**
+**Stelle zur Förderung einer ausgewogenen Vertretung der Geschlechter und Umsetzungshinweis**
+(Anm.: aus BGBl. I Nr. 25/2026, zu § 45, BGBl. I Nr. 67/2004)
+(1) Die Stelle zur Förderung, Analyse, Beobachtung und Unterstützung einer ausgewogenen Vertretung der Geschlechter in den Leitungsorganen börsenotierter Aktiengesellschaften ist das Bundesministerium für Frauen, Wissenschaft und Forschung.
+(2) Mit diesem Bundesgesetz wird die Richtlinie (EU) 2022/2381 zur Gewährleistung einer ausgewogeneren Vertretung von Frauen und Männern unter den Direktoren börsenotierter Gesellschaften und über damit zusammenhängende Maßnahmen, ABl. Nr. L 315 vom 7.12.2022 S. 44, umgesetzt.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR40216769","since":"2019-06-10"} -->
