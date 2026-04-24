@@ -702,7 +702,7 @@ Anm. 1: Art. 9 Z 39 der Novelle BGBl. I Nr. 148/2020 lautet: „In § 50 Z 1 wir
 (8) Mit Inkrafttreten dieses Bundesgesetzes sind Strafverfahren, die nach dem § 19 Abs. 2 oder § 22 (im Hinblick auf eine Verletzung des § 20) des Bundesgesetzes vom 7. April 1922, BGBl. Nr. 218, über die Presse geführt werden, ohne Rücksicht auf den Stand des Verfahrens einzustellen.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40258279","since":"2023-12-31","amended_by":"BGBl. I Nr. 182/2023"} -->
+<!-- {"label":"§ 55","id":"NOR40277423","since":"2026-04-24","amended_by":"BGBl. I Nr. 21/2026"} -->
 
 **Inkrafttretensbestimmungen zu Novellen ab der Novelle BGBl. I Nr. 75/2000**
 § 55. (1) Art. I §§ 43a, 44 und 45 sowie Art. VII in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2000 treten mit 1. September 2000 in Kraft.
@@ -720,6 +720,8 @@ Anm. 1: Art. 9 Z 39 der Novelle BGBl. I Nr. 148/2020 lautet: „In § 50 Z 1 wir
 (11) Die Bezeichnungen und Überschriften des Ersten, Zweiten, Dritten und Vierten Unterabschnitts des Dritten Abschnitts, § 6 Abs. 1, § 7 Abs. 1, § 7a Abs. 1, 1a und 2, § 7b Abs. 1, § 7c Abs. 1, § 8 Abs. 1, 2 und 4, § 8a Abs. 2 und 4, § 10 Abs. 1 Z 3, § 11 Abs. 1 Z 10, § 13 Abs. 7, § 14 Abs. 2 und 3, § 15 Abs. 1 und 3, § 16 Abs. 1, § 20 Abs. 2, § 30, § 32, § 33 Abs. 2, § 33a, § 34 Abs. 3, § 36 Abs. 1 und 2, § 36b, § 41 Abs. 1, 5, 7, 8 und 9, § 42 und § 50 Z 1 in der Fassung der Novelle BGBl. I Nr. 148/2020 treten mit 1. Jänner 2021 in Kraft; zum selben Zeitpunkt tritt § 33 Abs. 3 außer Kraft.
 (Anm.: (12)) (2) Die §§ 26 und 27 samt Überschriften in der Fassung der Novelle BGBl. I Nr. 125/2022 treten mit 1. Jänner 2023 in Kraft.
 (13) § 36b in der Fassung des Bundesgesetzes BGBl. I Nr. 182/2023 tritt mit 17. Februar 2024 in Kraft; § 7a Abs. 1 Z 1 und 2, § 7a Abs. 1a Z 1, § 13 Abs. 1 Z 2, § 13 Abs. 4, § 16 Abs. 3, § 17 Abs. 5, § 34 Abs. 3 und § 38a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 182/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(14) § 25a samt Überschrift, § 43a Abs. 2 und 3, § 43b Abs. 6 und 7 sowie § 58 Z 2, 4 bis 6 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2026 treten mit 1. Mai 2026 in Kraft.
+(15) § 26 samt Überschrift und § 27 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2026 treten mit 1. Mai 2026 in Kraft.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR40229365","since":"2020-12-24","amended_by":"BGBl. I Nr. 148/2020"} -->
