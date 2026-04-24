@@ -4432,7 +4432,7 @@ ist mit Zustimmung der Bundeskanzlerin oder des Bundeskanzlers auf Antrag das Be
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40274575","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
+<!-- {"label":"§ 100","id":"NOR40277177","since":"2026-04-24","amended_by":"BGBl. I Nr. 22/2026"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 100. (1) Es treten in Kraft:
@@ -4854,6 +4854,7 @@ Die im Bundesgesetz BGBl. I Nr. 32/2015 und im Bundesgesetz BGBl. I Nr. 65/2015 
 - 3. Das Inhaltsverzeichnis, § 5 Abs. 1, § 5d Abs. 3, § 20d samt Überschrift, § 37 Abs. 13 und 14, § 84 Abs. 3f und 4c sowie § 90 Abs. 7 und 8 mit 1. Jänner 2026,
 - 4. § 11 Abs. 1, § 14 Abs. 1, § 22 Abs. 2, § 46 Abs. 1, § 46a Abs. 8 bis 11a, § 46b Abs. 3, § 46c Abs. 2, § 46e Abs. 2, § 46f, § 47 Abs. 4, § 47a, § 47b Abs. 2, § 47c Abs. 4 und 6, § 47d Abs. 4, § 48o Abs. 3 und 5, § 48p Abs. 2, § 48v Abs. 1, § 48w Abs. 1, § 49q Abs. 1 und 1a, § 49v Abs. 1, § 54a Abs. 4 und 4a, § 54e Abs. 1, § 56, § 56e Abs. 1, § 61, § 63d Abs. 1, § 63e in der Fassung der Z 42, § 71 Abs. 1 und 2, § 73 Abs. 2, § 74 Abs. 2, § 84c Abs. 2, § 90e Abs. 1, § 90o Abs. 2, § 90p Abs. 2 bis 9, § 90q, § 90r Abs. 1 sowie § 95 Abs. 1 und 2 mit 1. Juli 2026.
 - 5. § 22 Abs. 1, § 24a Abs. 2 und 3, § 38 Abs. 2d, § 63e in der Fassung der Z 43 und § 94c Abs. 1 und 2 mit dem der Kundmachung folgenden Tag.
+(121) Das Inhaltsverzeichnis, § 40a Abs. 18a und 18d, § 40b samt Überschrift sowie § 46a Abs. 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2026 treten mit 1. September 2026 in Kraft; gleichzeitig tritt § 40a Abs. 18 außer Kraft.
 (________________
 Anm. 1: Endtermin verlängert:
 gemäß BGBl. II Nr. 136/2021 bis zum Ablauf des 31.5.2021);
