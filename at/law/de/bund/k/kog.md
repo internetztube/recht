@@ -984,7 +984,7 @@ haben abweichend von § 13 VwGVG keine aufschiebende Wirkung. Dies gilt auch fü
 § 43. Sämtliche in diesem Bundesgesetz verwendeten Funktionsbezeichnungen und personenbezogene Ausdrücke sind geschlechtsneutral zu verstehen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40271022","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 44","id":"NOR40277445","since":"2026-04-24","amended_by":"BGBl. I Nr. 21/2026"} -->
 
 **In-Kraft-Treten**
 § 44. (1) Dieses Bundesgesetz tritt mit 1. April 2001 in Kraft.
@@ -1039,6 +1039,8 @@ Die für die Aufnahme der Tätigkeit der KommAustria und der RTRGmbH in den durc
 (36) § 17 Abs. 8, § 18 Abs. 3a, § 19 Abs. 3 Z 5a, § 20c samt Überschrift und § 46 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2024 treten mit 1. Jänner 2024 in Kraft.
 (37) § 1 Abs. 3 und 4, § 2 Abs. 1 und Abs. 3 Z 10 und 11, § 13 Abs. 3, § 17 Abs. 1 und 6, § 18 Abs. 3 Z 1, § 19 Abs. 5, § 25a samt Paragrafenüberschrift, § 29 Abs. 1, § 30 Abs. 1 und § 35 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2024 treten mit 1. Juli 2024 in Kraft.
 (38) § 6 Abs. 2 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
+(39) § 1 Abs. 5, § 2 Abs. 1, § 13 Abs. 4 Z 5, § 18 Abs. 3 Z 1, § 19 Abs. 4, § 35 Abs. 1, 1a, 1c, 1d und 1h, § 35a sowie § 39a in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2026 treten mit 1. Mai 2026 in Kraft. Für das Jahr 2026 ist § 35 Abs. 1h letzter Satz mit der Maßgabe anzuwenden, dass der erste Teilbetrag per 15. Mai zu überweisen ist. Die für die Aufnahme der Tätigkeit der KommAustria und der RTRGmbH in Angelegenheiten des Europäischen Medienfreiheitsgesetzes notwendigen organisatorischen und personellen Maßnahmen können bereits von dem auf die Kundmachung folgenden Tag an getroffen werden.
+(40) § 2 Abs. 1 Z 20 sowie Abs. 3 Z 10 bis 12, § 9 Abs. 1, § 13 Abs. 4 Z 1 lit. b und Z 6, § 19 Abs. 3 Z 7 und 8, § 35 Abs. 1 und 1g sowie § 39 Abs. 1 Z 4 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2026 treten mit 1. Mai 2026 in Kraft. Für das Jahr 2026 ist § 35 Abs. 1g letzter Satz mit der Maßgabe anzuwenden, dass der erste Teilbetrag per 15. Mai zu überweisen ist.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40263239","since":"2024-07-19","amended_by":"BGBl. I Nr. 90/2024"} -->
