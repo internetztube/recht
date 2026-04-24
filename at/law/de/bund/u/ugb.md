@@ -5844,7 +5844,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (2) Die Verjährung beginnt mit dem Ablaufe des Jahres, in welchem die versicherte Reise beendigt ist, und bei der Versicherung auf Zeit mit dem Ablaufe des Tages, an welchem die Versicherungszeit endet. Sie beginnt, wenn das Schiff verschollen ist, mit dem Ablaufe des Tages, an welchem die Verschollenheitsfrist endet.
 
 ## § 906
-<!-- {"label":"§ 906","id":"NOR40263727","since":"2024-07-23","amended_by":"BGBl. I Nr. 133/2024"} -->
+<!-- {"label":"§ 906","id":"NOR40276909","since":"2026-04-24","amended_by":"BGBl. I Nr. 26/2026"} -->
 
 **6. Buch**
 **Schlussbestimmungen**
@@ -5904,6 +5904,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (53) § 10 Abs. 1, 1a und 1b, § 11 Abs. 3, § 15 Abs. 1 und 2, § 243d Abs. 8, § 245 Abs. 3, die Überschrift zu § 267b, § 267c Abs. 2, § 277 Abs. 2a und 4, § 280 Abs. 1 sowie § 280a in der Fassung des Gesellschaftsrechtlichen Digitalisierungsgesetzes 2022, BGBl. I Nr. 186/2022, treten mit 1. Dezember 2022 in Kraft. § 277 Abs. 7 tritt mit Ablauf des 30. November 2022 außer Kraft. § 277, § 280 Abs. 1 und § 280a in der Fassung des Gesellschaftsrechtlichen Digitalisierungsgesetzes 2022 sind erstmalig auf Unterlagen der Rechnungslegung für Geschäftsjahre anzuwenden, die nach dem 30. November 2022 beginnen.
 (54) § 198 Abs. 10 Satz 3 Z 4 und § 238 Abs. 1 Z 3a treten mit 31. Dezember 2023 in Kraft und sind auf Geschäftsjahre anzuwenden, die am oder nach dem 30. November 2023 enden.
 (55) § 32 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 133/2024 tritt mit 1. Jänner 2025 in Kraft. § 14 Abs. 1 vierter Satz tritt mit Ablauf des 31. Dezember 2024 außer Kraft.
+(56) § 243c Abs. 2 sowie § 284 Abs. 1 und 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2026 treten mit 30. Juni 2026 in Kraft. § 243c Abs. 2 in der geänderten Fassung ist auf Corporate Governance-Berichte für Geschäftsjahre anzuwenden, die nach dem 29. Juni 2026 beginnen.
 
 ## § 907
 <!-- {"label":"§ 907","id":"NOR40098026","since":"2008-05-08","amended_by":"BGBl. I Nr. 70/2008"} -->
@@ -5979,12 +5980,12 @@ eine konsolidierte Nachhaltigkeitsberichterstattung nach den Anforderungen des A
 Mit diesem Bundesgesetz wird die Richtlinie (EU) 2015/2366 über Zahlungsdienste im Binnenmarkt, zur Änderung der Richtlinien 2002/65/EG, 2009/110/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010 sowie zur Aufhebung der Richtlinie 2007/64/EG, ABl. Nr. L 337 vom 23.12.2015 S. 35, umgesetzt.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR40114069","since":"2009-12-31"} -->
+<!-- {"label":"Art. 2","id":"NOR40276910","since":"2026-04-24"} -->
 
-**Artikel II**
-**Umsetzung von Gemeinschaftsrecht**
-**(Anm.: aus BGBl. I Nr. 140/2009, zu den §§ 189, 198, 203, 207, 210, 226, 231, 249 und 261, dRGBl. S 219/1897)**
-Durch dieses Bundesgesetz (Art. I Z 10 [§ 249 Abs. 2 UGB]) wird die Richtlinie 2009/49/EG zur Änderung der Richtlinien 78/660/EWG und 83/349/EWG im Hinblick auf bestimmte Angabepflichten mittlerer Gesellschaften sowie die Pflicht zur Erstellung eines konsolidierten Abschlusses, ABl. Nr. L 164 vom 26.06.2009 S. 42-44, in Ansehung von Art. 2 dieser Richtlinie umgesetzt.
+**Artikel 2**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 26/2026, zu den §§ 243c und 284, dRGBl. S 219/1897)**
+Mit diesem Bundesgesetz wird die Richtlinie (EU) 2022/2381 zur Gewährleistung einer ausgewogeneren Vertretung von Frauen und Männern unter den Direktoren börsenotierter Gesellschaften und über damit zusammenhängende Maßnahmen, ABl. Nr. L 315 vom 7.12.2022 S. 44, umgesetzt.
 
 ## Art. 2 § 1
 <!-- {"label":"Art. 2 § 1","id":"NOR40046953","since":"2003-12-17"} -->
