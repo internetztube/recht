@@ -25,7 +25,7 @@ language_status: "official"
 § 2. Diese Verordnung samt Anhang 1 und Anhang 2 tritt mit dem auf die Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40256915","since":"2024-04-16","amended_by":"BGBl. II Nr. 324/2023"} -->
+<!-- {"label":"Anl. 1","id":"NOR40277321","since":"2026-04-24","amended_by":"BGBl. II Nr. 103/2026"} -->
 
 **Anhang 1**
 **zur Verordnung des Bundesministers für Finanzen gemäß § 3b Abs. 3 des ABBAG-Gesetzes betreffend Richtlinien über die Gewährung eines Lockdown-Umsatzersatzes durch die COVID-19 Finanzierungsagentur des Bundes GmbH (COFAG) (VO Lockdown-Umsatzersatz)**
@@ -118,7 +118,7 @@ Ist der Antragseinbringer nicht der Antragsteller, so bestätigt der Antragstell
 - 7.1 Die COFAG entscheidet über die eingereichten Anträge auf Auszahlung des LockdownUmsatzersatzes jeweils nach abgeschlossener Antragsprüfung gemäß Punkt 5.
 - 7.2 Die COFAG entscheidet über den Antrag gemäß den internen Zuständigkeitsregeln, die in den Aufträgen des Bundesministers für Finanzen, dem Gesellschaftsvertrag der COFAG und den Geschäftsordnungen der Organe der COFAG festgelegt sind.
 - 7.3 Eine ablehnende Entscheidung der COFAG ist gegenüber dem Antragsteller zu begründen.
-- 7.4 Der Lockdown-Umsatzersatz wird auf Grundlage einer privatrechtlichen Vereinbarung (Fördervertrag zwischen der COFAG und dem Antragsteller) gewährt. Stellt ein Antragsteller, der bereits als durch die Schutzmaßnahmen gemäß der COVID-19-SchuMaV direkt betroffenes Unternehmen einen Fördervertrag mit der COFAG abgeschlossen hat, einen neuen Antrag aufgrund dieser Richtlinien, dann ersetzt ein allenfalls aufgrund dieses neuen Antrags abgeschlossener Fördervertrag mit der COFAG den bis dahin geltenden Fördervertrag. Auf die Gewährung eines Lockdown-Umsatzersatzes besteht kein Rechtsanspruch.
+- 7.4 Der Lockdown-Umsatzersatz wird auf Grundlage einer privatrechtlichen Vereinbarung (Fördervertrag zwischen der COFAG und dem Antragsteller) gewährt. Stellt ein Antragsteller, der bereits als durch die Schutzmaßnahmen gemäß der COVID-19-SchuMaV direkt betroffenes Unternehmen einen Fördervertrag mit der COFAG abgeschlossen hat, einen neuen Antrag aufgrund dieser Richtlinien, dann ersetzt ein allenfalls aufgrund dieses neuen Antrags abgeschlossener Fördervertrag mit der COFAG den bis dahin geltenden Fördervertrag.
 - 8 Prüfung und Rückzahlung des beantragten Lockdown-Umsatzersatzes
 - 8.1 Die nachträgliche Überprüfung des Lockdown-Umsatzersatzes erfolgt nach den Bestimmungen des COVID-19-Förderungsprüfungsgesetzes (CFPG), BGBl. I Nr. 44/2020 auf Basis von Stichproben.
 - 8.2 Im Zuge der nachträglichen Überprüfung wird insbesondere ermittelt, ob die im Antrag getätigten Angaben den tatsächlichen Verhältnissen entsprechen.
