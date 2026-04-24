@@ -645,7 +645,7 @@ gebührt für jeden Tag der Vertretung eine Vergütung in Höhe des verhältnism
 § 31. Auf Berufsschullehrpersonen, welche im Studienjahr 2017/18 die Ausbildung für das Bachelor-Studium „Lehramt an Berufsschulen“ im Rahmen des 180 ECTS-Lehramtsstudiums absolvieren, ist § 30 in der bis 31. August 2017 geltenden Fassung weiterhin anzuwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40274484","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
+<!-- {"label":"§ 32","id":"NOR40277196","since":"2026-04-24","amended_by":"BGBl. I Nr. 22/2026"} -->
 
 § 32. (1) Dieses Bundesgesetz tritt am 1. September 1966 in Kraft.
 (2) Der Titel sowie § 1, § 2 Abs. 2 lit. d bis i und § 4 in der Fassung des Bundesgesetzes BGBl. Nr. 644/1994 treten mit 1. September 1994 in Kraft.
@@ -764,6 +764,10 @@ Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältn
 - 2. § 2 Abs. 15 und 16 mit 1. Jänner 2026,
 - 3. § 18 Abs. 1, § 19 Abs. 8 bis 10, § 20 Abs. 2, § 21 Abs. 2, § 21b, § 22 Abs. 2, § 23 Abs. 4, § 24, § 24a Abs. 4 und 6 und § 24b Abs. 4 mit 1. Juli 2026,
 - 4. § 19 Abs. 11 und § 26 Abs. 2 lit. a mit dem der Kundmachung folgenden Tag.
+(47) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2026 treten wie folgt in bzw. außer Kraft:
+- 1. § 8 Abs. 17a in der Fassung der Z 1, § 16a Abs. 1 bis 3 und Abs. 5 bis 11 samt Überschrift in der Fassung der Z 3, § 17 Abs. 1 und 2, § 17a Abs. 3, und § 26 Abs. 2 treten mit 1. September 2026 in Kraft.
+- 2. § 16a Abs. 4 in der Fassung der Z 3 sowie § 16a Abs. 5 in der Fassung der Z 4 tritt mit 1. September 2027 in Kraft; gleichzeitig tritt § 8 Abs. 17a außer Kraft.
+(48) Verordnungen auf Grund des Bundesgesetzes BGBl. I Nr. 22/2026 können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen jedoch frühestens mit 1. September 2026 in Kraft gesetzt werden.
 (______________
 Anm. 1: In Art. 7 der Novelle BGBl. I Nr. 205/2022 findet sich keine spezielle Anweisung zu § 15 Abs. 2 und 3, sondern nur der Entfall des gesamten § 15 (siehe Art. 7 Z 10). Diese Außerkrafttretensanordnung scheint ein redaktionelles Versehen zu sein.)
 
