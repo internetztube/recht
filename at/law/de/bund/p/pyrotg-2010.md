@@ -25,7 +25,7 @@ language_status: "official"
 - 2. das Böllerschießen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40167823","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40271934","since":"2026-04-28","amended_by":"BGBl. I Nr. 57/2025"} -->
 
 **Ausnahmen vom sachlichen Geltungsbereich**
 § 2. (1) Dieses Bundesgesetz gilt nicht für
@@ -39,6 +39,7 @@ language_status: "official"
 - 1. pyrotechnische Gegenstände im Sinne der Richtlinie 96/98/EG über Schiffsausrüstung, ABl. Nr. L 46 vom 17.02.1997 S. 25, zuletzt geändert durch die Verordnung (EG) Nr. 596/2009, ABl. Nr. L 188 vom 18.07.2009 S. 14, und
 - 2. pyrotechnische Gegenstände, die ausschließlich bei Messen, Ausstellungen und Vorführungen zum Verkauf von pyrotechnischen Gegenständen ausgestellt und verwendet oder die für Forschung, Entwicklung und Prüfung hergestellt und verwendet werden.
 (3) Das 3. Hauptstück sowie §§ 38 und 39 finden keine Anwendung auf pyrotechnische Gegenstände der Kategorie P2, die integraler und verarbeiteter Bestandteil eines anderen Gegenstandes sind, im Wesen dieses Gegenstandes aufgehen und dazu bestimmt sind, Sicherheitsvorrichtungen auszulösen.
+(4) Für Gegenstände mit einem Patronenlager, die zum ausschließlichen Abfeuern von pyrotechnischen Signalpatronen erzeugt wurden, kommen die für Schreckschusswaffen gemäß § 3b Abs. 1 des Waffengesetzes 1996 (WaffG), BGBl. I Nr. 12/1997, geltenden Regelungen des WaffG und der darauf beruhenden Verordnungen sowie § 47 Abs. 16 zur Anwendung.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40113758","since":"2010-01-04"} -->
@@ -553,17 +554,17 @@ Bis zur Herstellung des gesetzmäßigen Zustands darf der pyrotechnische Gegenst
 (4) Im Rahmen einer bewilligten Verwendung nach Abs. 1 dürfen pyrotechnische Gegenstände der Kategorien F1, F2, T1 und P1, Anzündmittel der Kategorie P2 und Sätze der Kategorie S1 mitverwendet werden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40113784","since":"2010-01-04"} -->
+<!-- {"label":"§ 29","id":"NOR40271935","since":"2026-04-28","amended_by":"BGBl. I Nr. 57/2025"} -->
 
 **Böllerschießen**
 § 29. (1) Das Böllerschießen ist nur
-- 1. unter Verwendung von Böller- (Salut-) Kanonen mit Böllerpatronen und
+- 1. unter Verwendung von Böller-(Salut-)Kanonen und
 - 2. aufgrund einer besonderen Bewilligung
 gestattet.
-(2) Eine Bewilligung nach Abs. 1 ist zu feierlichen oder festlichen Anlässen, bei denen das Böllerschießen Brauchtum darstellt, auf Antrag Personen zu erteilen, die
+(2) Eine Bewilligung nach Abs. 1 ist bei historischen Aufzügen oder historischen Veranstaltungen, bei denen das Böllerschießen üblich ist, oder zu feierlichen oder festlichen Anlässen, bei denen das Böllerschießen Brauchtum darstellt, auf Antrag Personen zu erteilen, die
 - 1. das 18. Lebensjahr vollendet haben,
 - 2. verlässlich sind und
-- 3. über die erforderlichen schießtechnischen Kenntnisse in Bezug auf die Böllerkanone und die zu verwenden beabsichtigten Böllerpatronen verfügen,
+- 3. über die erforderlichen schießtechnischen Kenntnisse in Bezug auf die Böller-(Salut-)Kanone verfügen,
 sofern unter Bedachtnahme auf Ort und Zeit des beabsichtigten Böllerschießens gewährleistet ist, dass Gefährdungen von Leben, Gesundheit und Eigentum von Menschen oder der öffentlichen Sicherheit sowie unzumutbare Lärmbelästigungen vermieden werden.
 (3) Schießtechnische Kenntnisse im Sinne des Abs. 2 Z 3 liegen vor, wenn der Antragsteller über Fachwissen hinsichtlich der Funktionsweise und Wirkung der verfahrensgegenständlichen Böllergeräte gemäß Abs. 1 Z 1 verfügt.
 (4) Die Behörde hat Ort und Zeit des Böllerschießens im Bewilligungsbescheid anzuführen und mit diesem die zur Vermeidung von Gefährdungen von Leben, Gesundheit und Eigentum von Menschen oder der öffentlichen Sicherheit sowie von unzumutbaren Lärmbelästigungen erforderlichen Auflagen, Bedingungen und Befristungen vorzuschreiben.
@@ -691,10 +692,10 @@ zu bestrafen.
 (2) Der Versuch ist strafbar.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40167845","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
+<!-- {"label":"§ 41","id":"NOR40271936","since":"2026-04-28","amended_by":"BGBl. I Nr. 57/2025"} -->
 
 **Verfall**
-§ 41. (1) Pyrotechnische Gegenstände und Sätze, für das Böllerschießen bestimmter Schießbedarf und Vorrichtungen sowie für die Verwendung von pyrotechnischen Gegenständen und Sätzen bestimmte Abschuss- oder Abbrennvorrichtungen und Geräte, die den Gegenstand einer nach § 40 strafbaren Handlung bilden, sind von der Behörde für verfallen zu erklären, wenn
+§ 41. (1) Pyrotechnische Gegenstände und Sätze, Böller-(Salut-)Kanonen sowie für die Verwendung von pyrotechnischen Gegenständen und Sätzen bestimmte Abschuss- oder Abbrennvorrichtungen und Geräte, die den Gegenstand einer nach § 40 strafbaren Handlung bilden, sind von der Behörde für verfallen zu erklären, wenn
 - 1. sie dem Täter oder einem Mitschuldigen gehören und die Verfallserklärung zur Abwehr von Gefahren, die mit missbräuchlichem oder leichtfertigem Gebrauch oder unsicherer Verwahrung verbunden sind, geboten erscheint, oder
 - 2. sie einem Menschen auszufolgen wären, der zu ihrem Besitz nicht berechtigt ist, oder
 - 3. ihre Herkunft nicht feststellbar ist.
@@ -746,7 +747,7 @@ Anm. 1: gemäß BGBl. II Nr. 96/2026: 28.4.2026)
 (2) Der § 30 Abs. 2 in der Fassung des Bundesgesetzblattes BGBl. I Nr. 131/2009 tritt mit Ablauf des 30. Juni 2015 außer Kraft.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40167865","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
+<!-- {"label":"§ 47","id":"NOR40271938","since":"2026-04-28","amended_by":"BGBl. I Nr. 57/2025"} -->
 
 **Übergangsbestimmungen**
 § 47. (1) Bis zum 4. Juli 2010 gelten
@@ -780,3 +781,4 @@ Auf Antrag ist diesen Personen von der Behörde ein entsprechender Pyrotechnik-A
 (13) Auf Grundlage des § 4 Abs. 4 des Pyrotechnikgesetzes 1974, BGBl. Nr. 282, in der Fassung BGBl. I Nr. 98/2001, erlassene Verordnungen, die bei Inkrafttreten dieses Bundesgesetzes in Geltung stehen, gelten als entsprechende Verordnungen im Sinne des § 38 Abs. 1 dieses Bundesgesetzes.
 (14) Ungeachtet der zeitlichen Regelungen nach Abs. 1 bis 13 gelten die Verbote nach §§ 33 und 35 bis 39 ab Inkrafttreten dieses Bundesgesetzes.
 (15) Sonstige pyrotechnische Gegenstände der Kategorie P1 für Fahrzeuge, einschließlich Airbags und Vorspannsysteme für Sicherheitsgurte, dürfen bis 4. Juli 2017 besessen, jedoch, ausgenommen an die in § 3 Abs. 2 Z 5 genannten Personen, nicht mehr überlassen werden.
+(16) Personen, die zum Zeitpunkt des Inkrafttretens gemäß § 45 Abs. 8 das 18. Lebensjahr noch nicht vollendet haben oder gegen die ein Waffenverbot besteht, haben Gegenstände gemäß § 2 Abs. 4 innerhalb von sechs Monaten einem Berechtigten zu überlassen.
