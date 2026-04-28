@@ -113,7 +113,7 @@ language_status: "official"
 (4) Der Gebührenschuldner hat die Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 an die Urkundsperson (§ 3 Abs. 5), bei den übrigen Schriften und Amtshandlungen an die Behörde, bei der die gebührenpflichtige Schrift anfällt oder von der die gebührenpflichtige Amtshandlung vorgenommen wird, zu entrichten. Die Urkundsperson oder die Behörde haben auf der gebührenpflichtigen Schrift einen Vermerk über die Höhe der entrichteten oder zu entrichtenden Gebühr anzubringen. Ist die Anbringung des Vermerkes auf der Schrift selbst nicht möglich, muss die Gebührenentrichtung aus dem Verwaltungsakt nachvollziehbar sein. Verbleibt die gebührenpflichtige Schrift nicht im Verwaltungsakt, hat der Vermerk außerdem die Bezeichnung der Behörde oder der Urkundsperson sowie das Datum, an dem diese den Vermerk angebracht hat, zu enthalten. Für die Urkundsperson sind hinsichtlich der Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 die Vorschriften des § 34 Abs. 1 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40273679","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
+<!-- {"label":"§ 14","id":"NOR40273683","since":"2026-04-28","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -348,18 +348,19 @@ Tarifpost
 Tarifpost
 **11 Waffendokumente**
 (1) Waffenbesitzkarte
-| 1. | Ausstellung einer Waffenbesitzkarte | 110 Euro |
-| a) | sofern der Besitz von mehr als zwei Schusswaffen erlaubt wird, zusätzlich | 64 Euro |
+| 1. | Ausstellung einer Waffenbesitzkarte für Waffen der Kategorie A oder B | 110 Euro |
+| a) | sofern der Besitz von mehr als zwei Schusswaffen der Kategorie A oder B erlaubt wird, zusätzlich | 64 Euro |
 | b) | sofern dadurch eine Ausnahme vom Verbot des § 17 Abs. 1 oder 2 bewilligt wird, zusätzlich | 64 Euro |
+| 2. | Ausstellung einer Waffenbesitzkarte für Schusswaffen der Kategorie C | 110 Euro |
 (2) Waffenpass
-| 1. | Ausstellung eines Waffenpasses | 175 Euro |
-| a) | sofern der Besitz von mehr als zwei Schusswaffen erlaubt wird, zusätzlich | 129 Euro |
+| 1. | Ausstellung eines Waffenpasses für Waffen der Kategorie A oder B | 175 Euro |
+| a) | sofern der Besitz von mehr als zwei Schusswaffen der Kategorie A oder B erlaubt wird, zusätzlich | 129 Euro |
 | b) | sofern dadurch eine Ausnahme vom Verbot des § 17 Abs. 1 oder 2 WaffG bewilligt wird, zusätzlich | 129 Euro |
-| 2. | Ausstellung eines Waffenpasses für Schusswaffen der Kategorie C oder D | 175 Euro |
+| 2. | Ausstellung eines Waffenpasses für Schusswaffen der Kategorie C | 175 Euro |
 (3) Der Antrag auf Ausstellung eines Waffendokumentes ist von der Gebührenpflicht des § 14 Tarifpost 6 befreit. Die Ausstellung der in Abs. 1 und 2 genannten Waffendokumente und die Vornahme der darin angeführten Amtshandlungen sind von den Verwaltungsabgaben des Bundes befreit.
 (4) Die Gebührenschuld entsteht mit der Hinausgabe (Aushändigung) des Waffendokuments durch die Behörde. Gebührenschuldner ist derjenige, für den das Waffendokument ausgestellt wird. Der Gebührenschuldner hat bei Stellung des Antrags auf Ausstellung eines Waffendokuments eine Vorauszahlung in Höhe der voraussichtlichen Gebühr zu entrichten. Die Vorauszahlung ist auf Antrag zu erstatten, wenn keine Gebührenschuld entsteht. § 241 Abs. 2 und 3 BAO gelten sinngemäß. Die Behörde darf das Waffendokument nur nach erfolgter Entrichtung der Gebühr aushändigen.
 (5) Erfolgt die Ausstellung eines Waffendokuments durch eine Behörde eines Landes oder einer Gemeinde, steht dieser Gebietskörperschaft je Waffendokument ein Pauschalbetrag zu. Dieser beträgt in den Fällen
-  - – des Abs. 1 Z 1 83 Euro
+  - – des Abs. 1 Z 1 und 2 83 Euro
   - – des Abs. 1 Z 1 lit. a und b 147 Euro
   - – des Abs. 2 Z 1 und 2 148 Euro
   - – des Abs. 2 Z 1 lit. a und b 277 Euro.
