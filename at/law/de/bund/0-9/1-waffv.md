@@ -13,45 +13,81 @@ language_status: "official"
 # 1. Waffengesetz-Durchführungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40142185","since":"2012-09-01","amended_by":"BGBl. II Nr. 287/2012"} -->
+<!-- {"label":"§ 1","id":"NOR40277260","since":"2026-04-28","amended_by":"BGBl. II Nr. 95/2026"} -->
 
-**Begutachtungsstellen**
-§ 1. (1) Gutachten darüber, ob ein Mensch dazu neigt, insbesondere unter psychischer Belastung mit Waffen unvorsichtig umzugehen oder sie leichtfertig zu verwenden, werden vom Kuratorium für Verkehrssicherheit erstellt. Voraussetzung hiefür ist, daß es sich dem Bundesminister für Inneres gegenüber zur Einhaltung der Bestimmungen der §§ 3 und 4 verpflichtet.
-(2) Der Bundesminister für Inneres führt ein Register jener Einrichtungen, die darüber hinaus geeignet sind, Gutachten gemäß Abs. 1 zu erstellen. Als Einrichtung gilt auch die vertraglich gesicherte Kooperation mehrerer Sachverständiger.
-(3) Eine Liste der vom Kuratorium für Verkehrssicherheit herangezogenen Begutachtungsstellen sowie der im Register geführten Begutachtungsstellen ist bei den Waffenbehörden I. Instanz zur Einsicht bereitzuhalten.
-(4) Neueintragungen und sonstige Änderungen der Liste sind der Landespolizeidirektion des Landes mitzuteilen, in der die Einrichtung ihren Sitz hat. Die Landespolizeidirektion hat sie den ihr nachgeordneten Waffenbehörden I. Instanz bekanntzugeben; diese haben die bei ihnen aufliegenden Listen entsprechend zu korrigieren.
+**Anforderungen an die Gutachter und Eintragung in die Liste**
+§ 1. (1) Der Bundesminister für Inneres führt eine Liste jener Gutachter, die geeignet sind, Gutachten gemäß § 41 Abs. 1 des Waffengesetzes 1996 (WaffG), BGBl. I Nr. 12/1997, zu erstellen. Der Bundesminister für Inneres hat auf Antrag nur jene Personen in der Liste der Gutachter gemäß § 41 Abs. 4 WaffG einzutragen, die nachweislich
+- 1. in der Liste der Klinischen Psychologinnen und Klinischen Psychologen gemäß § 26 des Psychologengesetzes 2013 (PlG 2013), BGBl. I Nr. 182/2013, eingetragen sind und deren Berufsberechtigung gemäß § 30a PlG 2013 nicht ruht,
+- 2. eine mindestens fünfjährige einschlägige Berufsausübung als klinische Psychologen, insbesondere im Bereich der klinisch-psychologischen Diagnostik im Erwachsenenbereich, aufweisen und
+- 3. die fachspezifische Ausbildung für Gutachter erfolgreich absolviert haben.
+(2) Die fachspezifische Ausbildung für Gutachter im Ausmaß von zumindest 30 Einheiten ist an einer Ausbildungseinrichtung gemäß § 9 PlG 2013 oder einer Universität gemäß § 6 Abs. 1 des Universitätsgesetzes 2002 (UG), BGBl. I Nr. 120/2002, zu absolvieren; diese hat zumindest folgende Inhalte zu umfassen:
+- 1. Rechtliche Grundlagen, insbesondere auf dem Gebiet des Waffenrechts,
+- 2. Fachspezifische klinisch-psychologische Aspekte,
+- 3. Rahmenbedingungen der klinisch-psychologischen Gutachtenserstellung,
+- 4. Vertiefung der Inhalte durch konkrete Fallstudien.
+Die Erfüllung der in Abs. 1 Z 1 und Z 2 festgelegten Voraussetzungen ist vor Absolvierung der fachspezifischen Ausbildung bei der jeweiligen Ausbildungseinrichtung gemäß § 9 PlG 2013 oder Universität gemäß § 6 Abs. 1 UG nachzuweisen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12066101","since":"1997-06-21"} -->
+<!-- {"label":"§ 2","id":"NOR40277261","since":"2026-04-28","amended_by":"BGBl. II Nr. 95/2026"} -->
 
-**Anforderungen an die Begutachtungsstelle und Eintragung in die Liste**
-§ 2. (1) Das Kuratorium für Verkehrssicherheit hat nur Sachverständige heranzuziehen, die über eine für die Erstellung solcher Gutachten erforderliche Ausbildung und über mindestens fünf Jahre einschlägige Berufserfahrung verfügen, und die
-- 1. über Aufforderung der Behörde oder des Bundesministers für Inneres an einer Evaluation der Untersuchungsergebnisse mitwirken;
-- 2. jährlich an einer mindestens achtstündigen, fachspezifischen Fortbildung, die entweder von einer österreichischen Universität, vom Berufsverband österreichischer Psychologinnen und Psychologen oder vom Kuratorium für Verkehrssicherheit abgehalten wird, teilnehmen;
-- 3. einmal jährlich an einer entweder vom Kuratorium für Verkehrssicherheit, vom Berufsverband Österreichischer Psychologen oder einer österreichischen Universität abgehaltenen Supervisionsveranstaltung teilnehmen.
-(2) Auf Antrag werden Einrichtungen in das Register der Begutachtungsstellen eingetragen, wenn sich diese dem Bundesminister für Inneres gegenüber verpflichten, die Gutachten gemäß den Bestimmungen der §§ 3 und 4 das ganze Jahr über zu erstellen und für Begutachtungen nur Sachverständige gemäß Abs. 1 heranzuziehen. Im Falle eines Kooperationsvertrages gemäß § 1 Abs. 1 ist der Antrag von allen beteiligten Sachverständigen zu stellen; der Vertrag ist vorzulegen. Sämtliche Begutachtungsstellen haben einmal jährlich dem Bundesminister für Inneres Daten über Anzahl und Ergebnis der von ihnen vorgenommenen Untersuchungen anonymisiert zu übermitteln.
-(3) Die Einhaltung der in Abs. 1 und 2 festgelegten Bedingungen ist auf Verlangen nachzuweisen. Ist das Kuratorium für Verkehrssicherheit oder eine Einrichtung nicht mehr willens oder in der Lage, die erforderlichen Bedingungen zu erfüllen oder deren Erfüllung nachzuweisen, ist diese Einrichtung von der Liste zu streichen und verliert damit die Eignung, Gutachten zu erstellen.
+**Fortbildungspflicht und Streichung von der Liste**
+§ 2. (1) Der Gutachter hat alle fünf Jahre dem Bundesminister für Inneres die Absolvierung von
+- 1. für seine Tätigkeit relevanten Fort- und Weiterbildungen über aktuelle Entwicklungen und Erkenntnisse der psychologischen sowie anderer berufsrelevanter Wissenschaften bei einer Ausbildungseinrichtung gemäß § 9 PlG 2013 oder einer Universität gemäß § 6 Abs. 1 UG im Ausmaß von 40 Einheiten sowie
+- 2. Supervision im Ausmaß von 20 Einheiten
+nachzuweisen.
+(2) Verstößt der Gutachter gegen die im WaffG oder in dieser Verordnung festgelegten Pflichten, hat der Bundesminister für Inneres den jeweiligen Gutachter von der Liste zu streichen. Im Falle einer Streichung verliert der Gutachter die Eignung, klinisch-psychologische Gutachten gemäß § 41 Abs. 1 WaffG zu erstellen.
+(3) Der Gutachter hat dem Bundesminister für Inneres unverzüglich mitzuteilen, sofern er die in § 1 Abs. 1 Z 1 festgelegte Voraussetzung nicht mehr erfüllt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40142331","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
+<!-- {"label":"§ 3","id":"NOR40277262","since":"2026-04-28","amended_by":"BGBl. II Nr. 95/2026"} -->
+
+**Begutachtung**
+§ 3. (1) Die Begutachtung hat folgende Teile zu umfassen, wobei während sämtlicher Schritte eine kontinuierliche Verhaltensbeobachtung zu erfolgen hat:
+- 1. Vorgespräch,
+- 2. Psychologische Tests und Fragebögen sowie
+- 3. Explorationsgespräch.
+(2) Die Begutachtung hat unabhängig, einzeln, persönlich, unmittelbar und in der in Abs. 1 Z 1 bis 3 genannten Reihenfolge durch den Gutachter zu erfolgen. § 32a PlG 2013 gilt nicht. Der Betroffene hat die Waffenbehörde unverzüglich zu verständigen, wenn ein anderer als der gemäß § 41 Abs. 1 WaffG bekanntgegebene Gutachter das klinisch-psychologische Gutachten erstellen wird.
+(3) Die Behörde hat den Gutachter über die Ergebnisse und die Zeitpunkte der bisher erstellten Gutachten zu informieren. Der Betroffene hat dem jeweiligen Gutachter ein zuletzt erstelltes Gutachten beizubringen, sofern dieses nicht vor mehr als zehn Jahren erstellt wurde. Ein solches beigebrachtes Gutachten sowie die von der Behörde gemäß § 56a Abs. 6 WaffG übermittelten Daten sind jedenfalls im Rahmen der Begutachtung zu berücksichtigen.
+(4) Die Begutachtung hat mindestens folgende psychologische Bereiche abzudecken:
+- 1. Kognitive Leistung/Intelligenz,
+- 2. Emotionale Stabilität und psychische Belastbarkeit (Emotionsregulation, Copingstrategien, Resilienzfaktoren, Attribuierung, Frustrationstoleranz, Neurotizismus und Kränkung),
+- 3. Selbstregulation, Impulskontrolle und Risikoverhalten (Risikobereitschaft, Sensation Seeking und Selbstkontrolle),
+- 4. Selbstkonzept und Selbstwirksamkeit (Selbstreflexion, Soziale Eigenständigkeit, Kompetenz- und Kontrollüberzeugung und Integrität),
+- 5. Gewissenhaftes Verhalten (Verantwortungsbewusstsein, Zuverlässigkeit, Gewissenhaftigkeit, Orientierung an Normen und Moral),
+- 6. Soziale Verträglichkeit und prosoziales Verhalten (Verträglichkeit, Empathie und soziale Anpassung),
+- 7. Dissoziales und normabweichendes Verhalten (Misstrauen, Aggressivitäts-, Extremismus- und Radikalisierungstendenzen und Feindseligkeit) sowie
+- 8. Psychopathologie (inklusive Selbst- und Fremdgefährdung).
+(5) Im Rahmen des Vorgespräches (Abs. 1 Z 1) sind insbesondere die Fragestellung (§ 3a Abs. 1) zu erläutern und der Rahmen und Umfang der klinisch-psychologischen Begutachtung darzulegen.
+(6) Im Rahmen der psychologischen Tests und Fragebögen (Abs. 1 Z 2) sind mindestens drei unterschiedliche – dem aktuellen Stand der psychologischen Wissenschaft entsprechende – Verfahren durchzuführen, wovon mindestens ein Verfahren aus dem Bereich kognitive Leistung/Intelligenz und zwei Verfahren aus den weiteren Bereichen gemäß Abs. 4 auszuwählen sind.
+(7) Im Explorationsgespräch (Abs. 1 Z 3) haben die Ergebnisse der psychologischen Tests und Fragebögen einzufließen. Zudem ist die Anamnese der zu begutachtenden Person aufzunehmen und sind weitergehende Fragen in Hinblick auf die Fragestellung gemäß § 3a Abs. 1, insbesondere die Motive für den Erwerb einer Schusswaffe, zu klären.
+
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40277269","since":"2026-04-28","amended_by":"BGBl. II Nr. 95/2026"} -->
 
 **Gutachten**
-§ 3. (1) Das Gutachten muß unter Bezeichnung des angewendeten Tests Aufschluß darüber geben, ob der Betroffene dazu neigt, insbesondere unter psychischer Belastung mit Waffen unvorsichtig umzugehen oder sie leichtfertig zu verwenden.
-(2) Das Gutachten ist auf Grund eines Mehrfachwahltests, und zwar des „Minnesota Multiphasic Personality Inventory 2, Basisskalen (MMPI-2, Basisskalen)“ samt Streßverarbeitungsfragebogens (S-V-F) oder des „Verläßlichkeitsbezogenen Persönlichkeitstests – Version 3 (VPT.3)“ samt Fragebogen für Risikobereitschaftsfaktoren (F-R-F) und einer allenfalls erforderlichen weitergehenderen Untersuchung des Betroffenen zu erstellen.
-(2a) An Stelle des „MMPI-2, Basisskalen“ kann auch das „Eppendorfer Schizophrenie-Inventar (ESI)“ gemeinsam mit dem „Kurzfragebogen zur Erfassung von Aggressivitätsfaktoren (K-FAF)“, dem „Fragebogen zu Kontrollüberzeugungen (IPC)“ und dem S-V-F verbunden mit
-- 1. „Persönlichkeits-Stil- und Störungs- Inventar (PSSI)“ oder
-- 2. „Inventar Klinischer Persönlichkeitsakzentuierungen (IKP)“ oder
-- 3. „NEO-Fünf-Faktoren-Inventar (NEO-FFI)“ oder
-- 4. „Big Five Plus One Persönlichkeitsinventar (B5PO)“
-Verwendung finden. Im Falle der Anwendung des NEO-FFI oder des B5PO sind diese jeweils mit einer „Allgemeinen Depressionsskala (ADS)“ oder „Beck-Depressions-Inventar Revision (BDI-II)“ zu verbinden. An Stelle des S-V-F kann auch der Mehrfachwahltest „Coping Inventory for Stressful Situations (CISS)“ oder „Differentielles Stressinventar (DSIHR)“ eingesetzt werden.
-(3) Gelangt die Begutachtungsstelle bereits auf der Grundlage eines Tests gemäß Abs. 2 oder 2a zum Ergebnis, daß keine Anzeichen dafür bestehen, daß der Betroffene dazu neigt, insbesondere unter psychischer Belastung mit Waffen unvorsichtig umzugehen oder sie leichtfertig zu verwenden, ist das Gutachten auf Grund dieses Tests zu erstellen.
-(4) Kann auf Grund des Tests eine Neigung des Betroffenen nicht ausgeschlossen werden, unter psychischer Belastung mit Waffen unvorsichtig oder leichtfertig umzugehen, ist auf Verlangen des Betroffenen mit einer weitergehenderen Untersuchung nach den allgemein anerkannten Regeln und dem jeweiligen Stand der Wissenschaft vorzugehen.
+§ 3a. (1) Auf Basis der Begutachtung hat der Gutachter ein klinisch-psychologisches Gutachten und eine Mitteilung für die Behörde (Ergebnis eines klinisch-psychologischen Gutachtens gemäß § 41 Abs. 1 WaffG) zu erstellen, die Aufschluss über die Fragestellung geben, ob der Betroffene dazu neigt, insbesondere unter psychischer Belastung mit Waffen unvorsichtig umzugehen oder sie leichtfertig zu verwenden. Das erstellte Gutachten und die Mitteilung sind dem Betroffenen zu übermitteln. Dieser hat das Gutachten zehn Jahre ab Erstellung aufzubewahren.
+(2) Die Mitteilung für die Vorlage bei der Behörde hat folgende Inhalte aufzuweisen:
+- 1. Fragestellung,
+- 2. Namen, Geburtsdatum und Wohnanschrift der zu begutachtenden Person,
+- 3. Datum der Begutachtung,
+- 4. verwendete psychologische Tests und Fragebögen und
+- 5. Ergebnis des Gutachtens.
+(3) Die Gutachter haben bis 31. Jänner des Folgejahres dem Bundesminister für Inneres Daten über Anzahl und Ergebnis der von ihnen im abgelaufenen Kalenderjahr vorgenommenen Begutachtungen anonymisiert – getrennt nach Geschlechtern – zu übermitteln
+
+## § 3b
+<!-- {"label":"§ 3b","id":"NOR40277270","since":"2026-04-28","amended_by":"BGBl. II Nr. 95/2026"} -->
+
+**Monitoring**
+§ 3b. (1) Auf Verlangen der Behörde oder des Bundesministers für Inneres haben die Gutachter an einer Evaluation der Begutachtung oder der Erstellung des Gutachtens mitzuwirken.
+(2) Der Bundesminister für Inneres ist ermächtigt, klinisch-psychologische Gutachten durch Stichproben fachlich zu überprüfen. Die zu überprüfenden Gutachter haben auf Verlangen die Gutachten anonymisiert zu übermitteln.
+(3) Ergibt das Monitoring gemäß Abs. 1 und 2, dass der Gutachter nicht mehr geeignet ist, klinisch-psychologische Gutachten gemäß § 41 Abs. 1 WaffG zu erstellen, gilt § 2 Abs. 2 sinngemäß.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40142332","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
+<!-- {"label":"§ 4","id":"NOR40277263","since":"2026-04-28","amended_by":"BGBl. II Nr. 95/2026"} -->
 
 **Kosten**
-§ 4. Für die Durchführung des Tests samt Erstellung des Gutachtens gemäß § 3 Abs. 3 gebührt ein im Vorhinein zu entrichtendes Entgelt in der Höhe von 236 € exkl. USt.
+§ 4. (1) Für die Durchführung der Begutachtung und die Erstellung des Gutachtens samt Mitteilung für die Behörde (§ 3 und § 3a) gebührt ein im Vorhinein zu entrichtendes Entgelt in der Höhe von 678 Euro exkl. USt.
+(2) Das Entgelt gemäß Abs. 1 ist auf der Basis des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2020 oder des an seine Stelle tretenden Index wertgesichert, wobei die Indexzahl für den Monat Jänner 2026 die Ausgangsbasis bildet. Diese Wertsicherungsklausel wird angewendet, sofern diese eine Erhöhung oder Verminderung des Entgelts um mindestens fünf Prozent bewirkt. Die ermittelten Beträge sind auf volle Euro aufzurunden. Die Anpassung erfolgt jeweils zum 1. März eines jeden Jahres in jenem Ausmaß, in dem sich der Index im Vergleich zur letzten Anpassung verändert hat. Der bei einer solchen Anwendung der Wertsicherungsklausel zugrundeliegende Indexwert gilt dann für die nächste Berechnung als Basiszahl.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12066104","since":"1997-06-21"} -->
@@ -74,17 +110,21 @@ Verwendung finden. Im Falle der Anwendung des NEO-FFI oder des B5PO sind diese j
 § 6a. Schreckschusswaffen gemäß § 3b Abs. 1 WaffG haben den im Anhang der Durchführungsrichtlinie (EU) 2019/69 zur Festlegung technischer Spezifikationen für Schreckschuss- und Signalwaffen gemäß der Richtlinie 91/477/EWG über die Kontrolle des Erwerbs und des Besitzes von Waffen, ABl. Nr. L 15 vom 17.01.2019 S. 22, angeführten technischen Spezifikationen zu entsprechen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40218360","since":"2019-12-14","amended_by":"BGBl. II Nr. 294/2019"} -->
+<!-- {"label":"§ 7","id":"NOR40277264","since":"2026-04-28","amended_by":"BGBl. II Nr. 95/2026"} -->
 
 **Ausnahmen von der vorherigen Einwilligung**
-§ 7. Für das Verbringen von Schußwaffen (§ 37 WaffG) der Kategorie B und C sowie von Munition für diese Schußwaffen aus einem Mitgliedstaat der Europäischen Union in das Bundesgebiet benötigen Gewerbetreibende, die zum Handel mit nichtmilitärischen Schußwaffen berechtigt sind, keine vorherige Einwilligungserklärung der zuständigen Behörde; für andere Menschen gilt dies nur hinsichtlich des Verbringens der in § 45 genannten Schußwaffen sowie der Munition für diese Schußwaffen.
+§ 7. Für das Verbringen (§ 37 WaffG) von
+- 1. Schusswaffen der Kategorie B und C,
+- 2. Schusswaffen gemäß § 45 WaffG sowie
+- 3. Munition für diese Schusswaffen
+aus einem Mitgliedstaat der Europäischen Union in das Bundesgebiet benötigen Gewerbetreibende, die zum Handel mit nichtmilitärischen Schusswaffen berechtigt sind, keine vorherige Einwilligungserklärung der zuständigen Behörde.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40142333","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
+<!-- {"label":"§ 8","id":"NOR40277265","since":"2026-04-28","amended_by":"BGBl. II Nr. 95/2026"} -->
 
 **Dienstwaffen**
 § 8. (1) Faustfeuerwaffen, die Staatsoberhäuptern oder Regierungsmitgliedern eines Mitgliedstaates der Europäischen Union als Dienstwaffen zur Verfügung stehen, oder die vergleichbaren Persönlichkeiten oder den Begleitpersonen all dieser Menschen auf Grund ihres Amtes oder Dienstes für einen Mitgliedstaat der Europäischen Union zur Verfügung stehen, dürfen, soweit es sich dabei nicht um Kriegsmaterial handelt, vom Berechtigten im Rahmen seines Amtes oder Dienstes ohne weiteres nach Österreich mitgebracht und hier geführt werden.
-(2) Auf Fremde mit einem Mittelpunkt der Lebensbeziehungen im Bundesgebiet, die nachweisen, daß ihnen im Rahmen eines Dienstverhältnisses zu einem anderen Staat eine Schusswaffe der Kategorie B als Dienstwaffe zugeteilt worden ist, haben – sofern Gegenseitigkeit besteht – ein Gutachten gemäß § 8 Abs. 7 WaffG nur beizubringen, wenn Anhaltspunkte dafür vorliegen, der Betroffene könnte aus einem der in § 8 Abs. 2 genannten Gründe nicht mehr verläßlich sein, insbesondere unter psychischer Belastung dazu neigen, mit Waffen unvorsichtig umzugehen oder sie leichtfertig zu verwenden.
+(2) Auf Fremde mit einem Mittelpunkt der Lebensbeziehungen im Bundesgebiet, die nachweisen, daß ihnen im Rahmen eines Dienstverhältnisses zu einem anderen Staat eine Schusswaffe der Kategorie B als Dienstwaffe zugeteilt worden ist, haben – sofern Gegenseitigkeit besteht – ein Gutachten gemäß § 41 Abs. 1 WaffG nur beizubringen, wenn Anhaltspunkte dafür vorliegen, der Betroffene könnte aus einem der in § 8 Abs. 2 genannten Gründe nicht mehr verläßlich sein, insbesondere unter psychischer Belastung dazu neigen, mit Waffen unvorsichtig umzugehen oder sie leichtfertig zu verwenden.
 
 ## § 8a
 <!-- {"label":"§ 8a","id":"NOR40142186","since":"2012-09-01","amended_by":"BGBl. II Nr. 287/2012"} -->
@@ -111,17 +151,23 @@ gestattet, wenn der Waffenbehörde durch die ausländische Sicherheitsbehörde g
 (3) Der ausländischen Sicherheitsbehörde ist von der nach Abs. 2 zuständigen Waffenbehörde die Glaubhaftmachung der Voraussetzungen nach Abs. 1 Z 1 bis 15 zu bestätigen. Die Organe der ausländischen Sicherheitsbehörde haben diese Bestätigung bei Einfuhr, Besitz und Führen der Schusswaffen bei sich zu führen und den Organen des öffentlichen Sicherheitsdienstes auf Verlangen auszuhändigen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12066108","since":"1997-06-21"} -->
+<!-- {"label":"§ 9","id":"NOR40277266","since":"2026-04-28","amended_by":"BGBl. II Nr. 95/2026"} -->
 
 **Erweiterung bestehender Berechtigungen**
-§ 9. Sollen Berechtigungen, die durch Ausstellung von Waffenpässen und Waffenbesitzkarten nach dem Waffengesetz 1986 erteilt wurden, erweitert werden, so erfolgt dies durch Ausstellung entsprechender Dokumente nach diesem Bundesgesetz.
+§ 9. Sollen Berechtigungen, die durch Ausstellung von Waffenpässen und Waffenbesitzkarten nach dem Waffengesetz 1986 erteilt wurden, erweitert werden, so erfolgt dies durch Ausstellung entsprechender Dokumente nach dem Waffengesetz 1996.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR40142335","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
+<!-- {"label":"§ 9a","id":"NOR40277267","since":"2026-04-28","amended_by":"BGBl. II Nr. 95/2026"} -->
 
 **Übergangsbestimmungen**
-§ 9a. (1) Mehrfachwahltests gemäß § 3 Abs. 2 in der Fassung vor Inkrafttreten der Verordnung BGBl. II Nr. 301/2012, dürfen bis zum Ablauf des 31. März 2013 zur Erstellung des Gutachtens gemäß § 3 in der Fassung dieser Verordnung verwendet werden.
-(2) Gutachten, die aufgrund eines Mehrfachwahltests gemäß § 3 Abs. 2 in der Fassung vor Inkrafttreten der Verordnung BGBl. II Nr. 301/2012 erstellt wurden, gelten als Gutachten in der Fassung dieser Verordnung.
+§ 9a. (1) Personen, die zum gemäß § 62 Abs. 23 WaffG kundzumachenden Zeitpunkt bereits im vom Bundesminister für Inneres geführten Register gemäß § 1 Abs. 2 in der Fassung vor Inkrafttreten der Verordnung BGBl. II Nr. 95/2026, eingetragen sind, sind von der Pflicht zur erfolgreichen Absolvierung der fachspezifischen Ausbildung gemäß § 1 Abs. 1 Z 3 ausgenommen.
+(2) Gutachten, die aufgrund eines Mehrfachwahltests gemäß § 3 Abs. 2 in der Fassung vor Inkrafttreten der Verordnung BGBl. II Nr. 95/2026 erstellt wurden, gelten als Ergebnis eines klinisch-psychologischen Gutachtens gemäß § 41 Abs. 1 WaffG, wenn der Zeitpunkt der Erstellung nicht länger als drei Monate vor dem gemäß § 62 Abs. 23 WaffG kundzumachenden Zeitpunkt liegt und es sich nicht um eine Beibringung gemäß § 58 Abs. 30a WaffG handelt.
+
+## § 9b
+<!-- {"label":"§ 9b","id":"NOR40277271","since":"2026-04-28","amended_by":"BGBl. II Nr. 95/2026"} -->
+
+**Verweise**
+§ 9b. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, ist die zum Zeitpunkt des Inkrafttretens der Verordnung geltende Fassung maßgeblich.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12066109","since":"1997-06-21"} -->
