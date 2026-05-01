@@ -500,10 +500,10 @@ werden.
 (2) Bei Beschwerden an die Regulierungsbehörde werden die Tage des Postenlaufs in die Frist nicht eingerechnet.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40054420","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
+<!-- {"label":"§ 31","id":"NOR40277118","since":"2026-05-01","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **Vollziehung**
-§ 31. (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit die Vollziehung nicht der Bundesregierung obliegt, der Bundeskanzler betraut.
+§ 31. (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit die Vollziehung nicht der Bundesregierung obliegt, der Bundesminister für Wohnen, Kunst, Kultur, Medien und Sport betraut.
 (2) Die Aufgaben der Regulierungsbehörde nach diesem Bundesgesetz werden von der Kommunikationsbehörde Austria (KommAustria) wahrgenommen.
 
 ## § 32
