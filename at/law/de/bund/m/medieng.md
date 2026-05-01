@@ -346,15 +346,23 @@ nach dem Tag des Einlangens zu veröffentlichen. Die Gegendarstellung oder nacht
 (4) Zu veröffentlichen ist ferner eine Erklärung über die grundlegende Richtung eines periodischen Druckwerks (Blattlinie) oder sonst eines periodischen Mediums. Im Sinne des § 2 werden Änderungen und Ergänzungen der grundlegenden Richtung erst wirksam, sobald sie veröffentlicht sind.
 (5) Für ein Medium im Sinne von § 1 Abs. 1 Z 5a lit. b und c, das keinen über die Darstellung des persönlichen Lebensbereichs oder die Präsentation des Medieninhabers hinausgehenden Informationsgehalt aufweist, der geeignet ist, die öffentliche Meinungsbildung zu beeinflussen, sind nur der Name oder die Firma, gegebenenfalls der Unternehmensgegenstand, sowie der Wohnort oder der Sitz des Medieninhabers anzugeben. Abs. 3 und 4 finden auf solche Medien keine Anwendung.
 
+## § 25a
+<!-- {"label":"§ 25a","id":"NOR40277091","since":"2026-05-01","amended_by":"BGBl. I Nr. 20/2026"} -->
+
+**Informationspflichten für Mediendiensteanbieter**
+§ 25a. (1) Die Verpflichtungen von Mediendiensteanbietern im Sinne des Art. 2 Z 2 der Verordnung (EU) Nr. 2024/1083 zur Schaffung eines gemeinsamen Rahmens für Mediendienste im Binnenmarkt und zur Änderung der Richtlinie 2010/13/EU (Europäisches Medienfreiheitsgesetz), ABl. L vom 17. April 2024, im Hinblick auf die Zugänglichmachung von Informationen über den Namen, die Kontaktdaten, die direkten, indirekten sowie wirtschaftlichen Eigentümer, die ihnen zugekommenen staatlichen Mittel für staatliche Werbung und den jährlichen Gesamtbetrag ihrer von Behörden oder öffentlichen Stellen von Drittländern stammenden Werbeeinnahmen bestimmen sich nach Art. 6 Abs. 1 Europäisches Medienfreiheitsgesetz.
+(2) Für die in Abs. 1 bezeichneten Mediendiensteanbieter bleiben im Hinblick auf die Regelungen über ein Impressum in § 24 Abs. 2 die Verpflichtungen hinsichtlich der zu den Informationen nach Abs. 1 hinzutretenden Angabe der Redaktion, des Herausgebers und des Inhaltsverzeichnisses unberührt.
+(3) Weiters bleiben für die in Abs. 1 bezeichneten Mediendiensteanbieter im Hinblick auf die Regelungen über die Offenlegung in § 25 Abs. 2 die Verpflichtungen zur Angabe des Unternehmensgegenstandes, der vertretungsbefugten Organe, der Aufsichtsratsmitglieder, der Offenlegung von Treuhandverhältnissen, der Stifter und Begünstigten einer Stiftung, des Vereinsvorstands und des Vereinszwecks und die in § 25 Abs. 3 geregelte Verpflichtung sowie die Pflicht zur Veröffentlichung der Blattlinie gemäß § 25 Abs. 4 unberührt.
+
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40245699","since":"2023-01-01","amended_by":"BGBl. I Nr. 125/2022"} -->
+<!-- {"label":"§ 26","id":"NOR40277086","since":"2026-05-01","amended_by":"BGBl. I Nr. 21/2026"} -->
 
 **Kennzeichnung entgeltlicher Veröffentlichungen und politischer Werbung**
 § 26. (1) Ankündigungen, Empfehlungen sowie sonstige Beiträge und Berichte, für deren Veröffentlichung ein Entgelt geleistet wird, müssen in periodischen Medien als „Anzeige“, „entgeltliche Einschaltung“ oder „Werbung“ gekennzeichnet sein, es sei denn, dass Zweifel über die Entgeltlichkeit durch Gestaltung oder Anordnung ausgeschlossen werden können.
 (2) Bei allen entgeltlichen Veröffentlichungen (Abs. 1) mit Bezugnahme auf eine Wahl zum Nationalrat, zum Europäischen Parlament und zum Bundespräsidenten, mit Bezugnahme auf eine politische Partei gemäß § 2 Z 1 PartG, BGBl. I Nr. 56/2012, eine wahlwerbende Partei gemäß § 2 Z 2 PartG, eine nahestehende Organisation gemäß § 2 Z. 3 PartG oder ein Personenkomitee gem. § 2 Z. 3a PartG, auf Wahlwerber oder den Wahltag, ist im Zeitraum zwischen Stichtag der Wahl und Wahltag neben der Kennzeichnung gemäß Abs. 1 auch der Name des Auftraggebers der entgeltlichen Veröffentlichung zu nennen. Dies gilt auch für Veröffentlichungen, bei denen gemäß Abs. 1 kein Zweifel über die Entgeltlichkeit besteht.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40245700","since":"2023-01-01","amended_by":"BGBl. I Nr. 125/2022"} -->
+<!-- {"label":"§ 27","id":"NOR40277087","since":"2026-05-01","amended_by":"BGBl. I Nr. 21/2026"} -->
 
 **Verwaltungsübertretung**
 § 27. (1) Eine Verwaltungsübertretung begeht und ist hiefür von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit Geldstrafe bis zu 20 000 Euro zu bestrafen, wer
@@ -527,16 +535,16 @@ nach dem Tag des Einlangens zu veröffentlichen. Die Gegendarstellung oder nacht
 (4) Bei Bestimmung der Bibliotheken und der Stückzahl ist auf die Aufgaben der Archivierung und Information und die Interessen von Wissenschaft, Forschung, Lehre und Unterricht sowie auf die bundesstaatliche Gliederung der Republik Österreich Bedacht zu nehmen. Unter diesen Gesichtspunkten kann auch die Ablieferung bestimmter Arten von Druckwerken der im § 50 Z 4 bezeichneten Beschaffenheit wegen ihres über den unmittelbaren Tageszweck hinausgehenden Informationsgehalts an die Österreichische Nationalbibliothek angeordnet, und es können Druckwerke aus bestimmten Fachgebieten oder bestimmter Art von der Ablieferung an bestimmte Bibliotheken ausgenommen werden, wenn diese solche Druckwerke zur Erfüllung ihrer Aufgaben nicht benötigen. Die Stückzahl darf insgesamt bei periodischen Druckwerken nicht mehr als zwölf, sonst nicht mehr als sieben betragen.
 
 ## § 43a
-<!-- {"label":"§ 43a","id":"NOR40010123","since":"2000-09-01","amended_by":"BGBl. I Nr. 75/2000"} -->
+<!-- {"label":"§ 43a","id":"NOR40277088","since":"2026-05-01","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **Anbietungs- und Ablieferungspflicht bei sonstigen Medienwerken**
 § 43a. (1) Der Anbietungs- und Ablieferungspflicht gemäß § 43 unterliegen auch sonstige Medienwerke mit Ausnahme von Schallträgern und Trägern von Laufbildern (Filmwerken oder kinematographischen Erzeugnissen). Medienwerke, die als elektronische Datenträger in technischer Weiterentwicklung von Druckwerken neben schriftlichen Mitteilungen oder Standbildern auch Darbietungen in Wort, Ton oder Laufbildern enthalten, unterliegen der Anbietungs- und Ablieferungspflicht.
-(2) Durch Verordnung können die Kategorien von Medienwerken, die der Anbietungs- und Ablieferungspflicht unterliegen, vom Bundeskanzler im Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur näher festgelegt werden.
-(3) Ist ein Medienwerk seiner Art nach nicht von der Verordnung im Sinne des vorhergehenden Absatzes erfasst, so hat auf Antrag des möglichen Verpflichteten oder der möglichen empfangsberechtigten Stelle der Bundeskanzler nach Anhörung des Bundesministers für Bildung, Wissenschaft und Kultur festzustellen, ob die Verpflichtung zur Ablieferung oder Anbietung gemäß Abs. 1 besteht, weil das Medienwerk nach seiner Aufmachung und nach der Art der Verwendung als eine technische Weiterentwicklung eines Druckwerkes angesehen werden kann.
+(2) Durch Verordnung können die Kategorien von Medienwerken, die der Anbietungs- und Ablieferungspflicht unterliegen, vom Bundesminister für Wohnen, Kunst, Kultur, Medien und Sport im Einvernehmen mit der Bundesministerin für Frauen, Wissenschaft und Forschung näher festgelegt werden.
+(3) Ist ein Medienwerk seiner Art nach nicht von der Verordnung im Sinne des vorhergehenden Absatzes erfasst, so hat auf Antrag des möglichen Verpflichteten oder der möglichen empfangsberechtigten Stelle der Bundesminister für Wohnen, Kunst, Kultur, Medien und Sport nach Anhörung der Bundesministerin für Frauen, Wissenschaft und Forschung festzustellen, ob die Verpflichtung zur Ablieferung oder Anbietung gemäß Abs. 1 besteht, weil das Medienwerk nach seiner Aufmachung und nach der Art der Verwendung als eine technische Weiterentwicklung eines Druckwerkes angesehen werden kann.
 (4) § 43 Abs. 4 ist mit der Maßgabe anzuwenden, dass insgesamt die Anzahl der abzuliefernden Stücke nicht mehr als fünf betragen darf.
 
 ## § 43b
-<!-- {"label":"§ 43b","id":"NOR40201904","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 43b","id":"NOR40277089","since":"2026-05-01","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **Sammlung und Ablieferung periodischer elektronischer Medien**
 § 43b. (1) Die Österreichische Nationalbibliothek ist höchstens viermal jährlich zur generellen automatisierten Sammlung von Medieninhalten periodischer elektronischer Medien gemäß § 1 Abs. 1 Z 5a lit. b oder c berechtigt, die öffentlich zugänglich und
@@ -555,13 +563,13 @@ nach dem Tag des Einlangens zu veröffentlichen. Die Gegendarstellung oder nacht
 (5) Die Ablieferungspflicht gemäß Abs. 3 entsteht mit der schriftlichen Aufforderung durch die Österreichische Nationalbibliothek. Die Österreichische Nationalbibliothek hat von einer Aufforderung zur Ablieferung abzusehen, wenn
 - 1. die Ablieferung, Speicherung oder Bewahrung der Medieninhalte mit den verfügbaren technischen Mitteln nicht mit angemessenem Aufwand durchgeführt werden könnten, oder
 - 2. die ihr aufgrund der Ablieferung, Sammlung oder Bewahrung entstehenden Kosten in keinem angemessenen Verhältnis zum bibliothekarischen Wert des betroffenen Medieninhalts stehen.
-(6) Medieninhaber haben der Ablieferungspflicht durch Ablieferung der Medieninhalte frei von technischen Schutzmaßnahmen oder unter gleichzeitiger Übermittlung der Mittel zur Aufhebung dieser Schutzmaßnahmen nachzukommen. Sie können der Ablieferungspflicht in jeder technischen Form nachkommen, die zwischen ihnen und der Österreichischen Nationalbibliothek vereinbart ist, insbesondere auch durch Anbieten der abzuliefernden Medieninhalte zur Abholung im elektronischen Weg. Der Bundeskanzler hat nach Anhörung der Bundesministerin für Unterricht, Kunst und Kultur mit Verordnung bestimmte nach dem Stand der Technik mögliche, einfache und kostengünstige Ablieferungs- oder Anbietungsverfahren zu benennen, deren sich die Medieninhaber nach vorheriger Mitteilung an die Österreichischen Nationalbibliothek jedenfalls bedienen können. Vor Erlassung einer solchen Verordnung sind die Österreichische Nationalbibliothek sowie die Interessensvertretungen der Medieninhaber zu hören.
+(6) Medieninhaber haben der Ablieferungspflicht durch Ablieferung der Medieninhalte frei von technischen Schutzmaßnahmen oder unter gleichzeitiger Übermittlung der Mittel zur Aufhebung dieser Schutzmaßnahmen nachzukommen. Sie können der Ablieferungspflicht in jeder technischen Form nachkommen, die zwischen ihnen und der Österreichischen Nationalbibliothek vereinbart ist, insbesondere auch durch Anbieten der abzuliefernden Medieninhalte zur Abholung im elektronischen Weg. Der Bundesminister für Wohnen, Kunst, Kultur, Medien und Sport hat nach Anhörung der Bundesministerin für Frauen, Wissenschaft und Forschung mit Verordnung bestimmte nach dem Stand der Technik mögliche, einfache und kostengünstige Ablieferungs- oder Anbietungsverfahren zu benennen, deren sich die Medieninhaber nach vorheriger Mitteilung an die Österreichischen Nationalbibliothek jedenfalls bedienen können. Vor Erlassung einer solchen Verordnung sind die Österreichische Nationalbibliothek sowie die Interessensvertretungen der Medieninhaber zu hören.
 (7) Die Österreichische Nationalbibliothek hat gesammelte oder abgelieferte Medieninhalte anderen Bibliotheken und Institutionen auf deren Verlangen wie folgt zur Verfügung zu stellen:
 - 1. Medieninhalte, die gemäß Abs. 1 oder 2 gesammelt oder gemäß Abs. 3 abgeliefert wurden der Administrativen Bibliothek des Bundeskanzleramtes und der Parlamentsbibliothek;
 - 2. Medieninhalte, die gemäß Abs. 1 gesammelt wurden dem Österreichischen Staatsarchiv und den durch Verordnung zu bestimmenden Universitäts-, Studien- und Landesbibliotheken;
 - 3. Medieninhalte, die gemäß Abs. 2 gesammelt oder gemäß Abs. 3 abgeliefert wurden den durch Verordnung zu bestimmenden Universitäts-, Studien- und Landesbibliotheken, wenn der Medieninhaber des betroffenen Mediums seinen Sitz im regionalen Wirkungsbereich der betreffenden Bibliothek hat;
 - 4. Medieninhalte, die gemäß Abs. 2 gesammelt oder gemäß Abs. 3 abgeliefert wurden dem Österreichischen Staatsarchiv, wenn diese Medieninhalte unter einer „.gv.at“-Domain abrufbar sind oder der Bund Medieninhaber des betroffenen Mediums ist.
-Die Verordnung gemäß Z 2 und 3 ist vom Bundeskanzler im Einvernehmen mit der Bundesministerin für Unterricht, Kunst und Kultur zu erlassen.
+Die Verordnung gemäß Z 2 und 3 ist vom Bundesminister für Wohnen, Kunst, Kultur, Medien und Sport im Einvernehmen mit der Bundesministerin für Frauen, Wissenschaft und Forschung zu erlassen.
 (8) Die Österreichische Nationalbibliothek kann mit Medieninhabern abweichende Vereinbarungen über die Modalitäten der Ablieferung von Medieninhalten und deren Benützung treffen. Soweit die in Abs. 7 genannten Bibliotheken nicht Vertragspartei einer solchen Vereinbarung sind, findet für sie § 43d Anwendung.
 (9) Gesetzliche Verschwiegenheitspflichten bleiben durch diese Bestimmung unberührt.
 
@@ -740,18 +748,18 @@ Anm. 1: Art. 9 Z 39 der Novelle BGBl. I Nr. 148/2020 lautet: „In § 50 Z 1 wir
 - 2. von Art. 25 der Richtlinie 2011/93/EU zur Bekämpfung des sexuellen Missbrauchs und der sexuellen Ausbeutung von Kindern sowie der Kinderpornografie sowie zur Ersetzung des Rahmenbeschlusses 2004/68/JI des Rates, ABl. Nr. L 335 vom 17.12.2011, S. 1.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40229366","since":"2020-12-24","amended_by":"BGBl. I Nr. 148/2020"} -->
+<!-- {"label":"§ 58","id":"NOR40277090","since":"2026-05-01","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **Vollziehung**
 § 58. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich der § 1 Abs. 1 Z 12, §§ 6 bis 23, §§ 28 bis 42, § 43c, § 46 Abs. 1 bis 3 und § 51, des § 54 Abs. 2 bis 8 sowie des § 56 Abs. 1 die Bundesministerin für Justiz;
-- 2. hinsichtlich der §§ 2 bis 5 und des § 54 Abs. 1 die Bundesministerin für Justiz und der Bundesminister für Wirtschaft und Arbeit;
+- 2. hinsichtlich der §§ 2 bis 5 und des § 54 Abs. 1 die Bundesministerin für Justiz und die Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz;
 - 3. hinsichtlich der §§ 27, 45, 46 Abs. 4 und 49 der Bundesminister für Inneres;
-- 4. hinsichtlich der §§ 43a und 43b der Bundeskanzler im Einvernehmen mit der Bundesministerin für Unterricht, Kunst und Kultur;
-- 5. hinsichtlich der §§ 47 und 48 der Bundesminister für Inneres und der Bundeskanzler;
-- 6. hinsichtlich des § 50 der Bundeskanzler und die Bundesministerin für Justiz;
+- 4. hinsichtlich der §§ 43a und 43b der Bundesminister für Wohnen, Kunst, Kultur, Medien und Sport im Einvernehmen mit der Bundesministerin für Frauen, Wissenschaft und Forschung;
+- 5. hinsichtlich der §§ 47 und 48 der Bundesminister für Inneres und der Bundesminister für Wohnen, Kunst, Kultur, Medien und Sport;
+- 6. hinsichtlich des § 50 der Bundesminister für Wohnen, Kunst, Kultur, Medien und Sport und die Bundesministerin für Justiz;
 - 7. hinsichtlich des § 52 der jeweils zuständige Bundesminister;
-- 8. im Übrigen der Bundeskanzler.
+- 8. im Übrigen der Bundesminister für Wohnen, Kunst, Kultur, Medien und Sport.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160080","since":"1993-07-01"} -->
