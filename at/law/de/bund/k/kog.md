@@ -13,7 +13,7 @@ language_status: "official"
 # KommAustria-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40263229","since":"2024-07-01","amended_by":"BGBl. I Nr. 90/2024"} -->
+<!-- {"label":"§ 1","id":"NOR40277095","since":"2026-05-01","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **1. Abschnitt**
 **Regulierungsbehörde**
@@ -22,9 +22,10 @@ language_status: "official"
 (2) Der KommAustria obliegt weiters die Förderungsverwaltung für Medien nach Maßgabe bundesgesetzlicher Vorschriften.
 (3) Der KommAustria obliegt die Kontrolle der Bekanntgabepflicht von Medienkooperationen, Werbeaufträgen und Förderungen sowie die Besorgung weiterer Aufgaben im Medienbereich nach Maßgabe bundesgesetzlicher Vorschriften.
 (4) Die KommAustria ist zuständige Behörde für die Wahrnehmung der Aufgaben gemäß § 2 Abs. 1 des Koordinator-für-digitale-Dienste-Gesetzes (KDDG), BGBl. I Nr. 182/2023.
+(5) Die KommAustria nimmt die Aufgaben der Regulierungsbehörde nach der Verordnung (EU) Nr. 2024/1083 zur Schaffung eines gemeinsamen Rahmens für Mediendienste im Binnenmarkt und zur Änderung der Richtlinie 2010/13/EU (Europäisches Medienfreiheitsgesetz), ABl. L vom 17. April 2024, wahr.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40263230","since":"2024-07-01","amended_by":"BGBl. I Nr. 90/2024"} -->
+<!-- {"label":"§ 2","id":"NOR40277441","since":"2026-05-01","amended_by":"BGBl. I Nr. 21/2026"} -->
 
 **Aufgaben und Ziele der KommAustria**
 § 2. (1) Die Verwaltungsführung und Besorgung der Regulierungsaufgaben im Sinne des § 1 Abs. 1 und 3 umfasst die der KommAustria durch gesonderte bundesgesetzliche Vorschriften zugewiesenen Aufgaben, insbesondere:
@@ -126,7 +127,7 @@ language_status: "official"
 § 8. Die KommAustria wird in der Vollversammlung, in Senaten oder durch einzelne Mitglieder tätig.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40229951","since":"2023-01-01","amended_by":"BGBl. I Nr. 10/2021"} -->
+<!-- {"label":"§ 9","id":"NOR40277093","since":"2026-05-01","amended_by":"BGBl. I Nr. 21/2026"} -->
 
 **Vollversammlung**
 § 9. (1) Die Vollversammlung besteht aus allen Mitgliedern. Die Vollversammlung ist bei Anwesenheit von mindestens drei Mitgliedern beschlussfähig und entscheidet mit einfacher Mehrheit der anwesenden Mitglieder. Eine Stimmenthaltung ist unzulässig.(Anm. 1)
@@ -167,7 +168,7 @@ Anm. 1: Art. 2 Z 5 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 9 Abs. 1 Z 
 (3) Die Geschäftsordnung und die Geschäftsverteilung sind in geeigneter Weise zu veröffentlichen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40263231","since":"2024-07-01","amended_by":"BGBl. I Nr. 90/2024"} -->
+<!-- {"label":"§ 13","id":"NOR40277442","since":"2026-05-01","amended_by":"BGBl. I Nr. 21/2026"} -->
 
 **Zuständigkeit**
 § 13. (1) Die KommAustria besorgt jene Aufgaben, die ihr in § 2 dieses Bundesgesetzes sowie auf Grund gesonderter bundesgesetzlicher Regelungen zugewiesen sind.
@@ -313,13 +314,13 @@ Die Finanzierung des bei den Tätigkeiten nach Z 1 bis 5 entstehenden Sach- und 
 (8) Erlischt die Funktion des Geschäftsführers gemäß Abs. 6 Z 2 bis 10, ist der Geschäftsführer für den Fachbereich Medien der RTR-GmbH interimistisch mit der Geschäftsführung des Fachbereiches Telekommunikation und Post betraut, bis ein neuer Geschäftsführer in Anwendung von Abs. 1 bestellt worden ist.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40263233","since":"2024-07-01","amended_by":"BGBl. I Nr. 90/2024"} -->
+<!-- {"label":"§ 18","id":"NOR40277096","since":"2026-05-01","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **Aufträge und Aufsicht**
 § 18. (1) Im Rahmen ihrer Tätigkeit für die KommAustria ist die RTR-GmbH ausschließlich an die Aufträge und fachlichen Weisungen des Vorsitzenden und der Mitglieder gebunden.
 (2) Im Rahmen ihrer Tätigkeit für die Telekom-Control-Kommission sowie die Post-Control-Kommission ist die RTR-GmbH ausschließlich an die Aufträge und fachlichen Weisungen des Vorsitzenden oder des in der Geschäftsordnung der Telekom-Control-Kommission sowie der Post-Control-Kommission bezeichneten Mitglieds gebunden.
 (3) Unbeschadet der Rechte der Generalversammlung und des Aufsichtsrates gemäß dem GmbH-Gesetz, RGBl. Nr. 58/1906, obliegt die Aufsicht über die Tätigkeit der RTR-GmbH
-- 1. soweit es sich um fachliche und unmittelbar zusammenhängende organisatorische Angelegenheiten im Bereich der elektronischen Audiomedien und der elektronischen audiovisuellen Medien sowie der Förderungsverwaltung der KommAustria im Bereich der Medien und im Bereich der Wahrnehmung der Aufgaben nach dem MedKFTG, dem TIBG oder dem KDDG handelt, dem Vorsitzenden der KommAustria;
+- 1. soweit es sich um fachliche und unmittelbar zusammenhängende organisatorische Angelegenheiten im Bereich der elektronischen Audiomedien und der elektronischen audiovisuellen Medien sowie der Förderungsverwaltung der KommAustria im Bereich der Medien und im Bereich der Wahrnehmung der der KommAustria bundesgesetzlich oder durch Rechtsvorschriften der Europäischen Union zugewiesenen Aufgaben handelt, dem Vorsitzenden der KommAustria;
 - 2. soweit es sich um fachliche und unmittelbar zusammenhängende organisatorische Angelegenheiten im Bereich der von der RTR-GmbH im Fachbereich Medien eigenständig wahrzunehmenden Aufgaben handelt, dem Bundeskanzler;
 - 3. soweit es sich um fachliche und unmittelbar zusammenhängende organisatorische Angelegenheiten im Telekommunikations- und Postbereich handelt, dem Bundesminister für Verkehr, Innovation und Technologie.
 Das jeweilige Organ kann in Erfüllung seines Aufsichtsrechtes der RTR-GmbH begründete Weisungen erteilen; dies gilt jedoch nicht im Fall der Z 3, soweit die RTR-GmbH Aufgaben nach § 17 Abs. 2 und 3 wahrnimmt. Im Fall der Z 2 und 3 sind diese Weisungen schriftlich zu erteilen und zu veröffentlichen.
@@ -333,7 +334,7 @@ Das jeweilige Organ kann in Erfüllung seines Aufsichtsrechtes der RTRGmbH begr�
 (6) Der Bundesminister für Verkehr, Innovation und Technologie ist befugt, sich über alle Gegenstände der Geschäftsführung der Telekom-Control-Kommission, des Postsenats der Telekom-Control-Kommission sowie der Post-Control-Kommission zu unterrichten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40263234","since":"2024-07-19","amended_by":"BGBl. I Nr. 90/2024"} -->
+<!-- {"label":"§ 19","id":"NOR40277443","since":"2026-05-01","amended_by":"BGBl. I Nr. 21/2026"} -->
 
 **Transparenz und Berichterstattung**
 § 19. (1) Entscheidungen der KommAustria und der RTR-GmbH sind unter Berücksichtigung datenschutzrechtlicher Bestimmungen und gesetzlicher Offenlegungspflichten in geeigneter Weise zu veröffentlichen.
@@ -878,7 +879,7 @@ wurden (Beitragspflichtige).
 (3) § 34 Abs. 3 bis 15 gilt sinngemäß, wobei an die Stelle der Telekom-Control-Kommission die Post-Control-Kommission tritt.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40263237","since":"2024-07-01","amended_by":"BGBl. I Nr. 90/2024"} -->
+<!-- {"label":"§ 35","id":"NOR40277444","since":"2026-05-01","amended_by":"BGBl. I Nr. 21/2026"} -->
 
 **Finanzierung und Verwaltung der Finanzmittel für den Fachbereich Medien**
 § 35. (1) Zur Finanzierung des in Erfüllung der Aufgaben nach § 2 Abs. 1 Z 1 und 2, Z 4 bis 11, Z 13 und Abs. 2 und § 13 Abs. 4 Z 1 lit. d sowie des gemäß § 39a entstehenden Aufwandes der KommAustria (Abs. 14) sowie des in Erfüllung der Aufgaben nach § 17 Abs. 1 Z 1, 2, 4 und 5 sowie Abs. 6a Z 1 und 2 und Abs. 7 entstehenden Aufwandes der RTRGmbH im Fachbereich Medien dienen einerseits Finanzierungsbeiträge und andererseits Mittel aus dem Bundeshaushalt. Der Zuschuss aus dem Bundeshaushalt in Höhe von 3 450 000 Euro jährlich ist der RTRGmbH in zwei gleich hohen Teilbeträgen per 30. Jänner und 30. Juni zu überweisen. Über die Verwendung dieser Mittel ist von der KommAustria und der RTRGmbH jährlich bis 30. April des Folgejahres dem Bundeskanzler zu berichten und ein Rechnungsabschluss vorzulegen. Die Gesamtsumme des durch Finanzierungsbeiträge zu leistenden übrigen Aufwandes der RTRGmbH darf jährlich höchstens 3 450 000 Euro betragen. Die genannten Beträge vermindern oder erhöhen sich ab dem Jahr 2025 in jenem Maße, in dem sich der von der Bundesanstalt Statistik Österreich verlautbarte Verbraucherpreisindex 2020 oder der an seine Stelle tretende Index des Vorjahres verändert hat.
@@ -903,10 +904,10 @@ wurden (Beitragspflichtige).
 (14) Für die in der KommAustria tätigen Mitglieder hat die RTR-GmbH dem Bund den gesamten Aktivitätsaufwand samt Nebenkosten zu ersetzen. Diese Kosten sind bei Festlegung der Finanzierungsbeiträge für die Branche Medien zu berücksichtigen.
 
 ## § 35a
-<!-- {"label":"§ 35a","id":"NOR40258347","since":"2024-01-02","amended_by":"BGBl. I Nr. 182/2023"} -->
+<!-- {"label":"§ 35a","id":"NOR40277097","since":"2026-05-01","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **Beitragspflicht für Video-Sharing-Plattform-Anbieter**
-§ 35a. Zur Finanzierung des in Erfüllung der Aufgabe nach § 2 Abs. 1 Z 14 entstehenden Aufwandes einschließlich des damit in Zusammenhang stehenden Aufwands gemäß § 39a der KommAustria sowie des in Erfüllung der Aufgaben nach § 17 Abs. 6a Z 3 entstehenden Aufwandes der RTRGmbH im Fachbereich Medien wird der RTRGmbH ab dem Jahr 2024 jährlich per 31. Jänner ein Betrag in der Höhe von 234 000 Euro aus dem Bundeshaushalt überwiesen. § 35 Abs. 1 dritter und letzter Satz ist anzuwenden.
+§ 35a. Zur Finanzierung des in Erfüllung der Aufgabe nach § 2 Abs. 1 Z 14 entstehenden Aufwandes einschließlich des damit in Zusammenhang stehenden Aufwands gemäß § 39a der KommAustria sowie des in Erfüllung der Aufgaben nach § 17 Abs. 6a Z 3 entstehenden Aufwandes der RTRGmbH im Fachbereich Medien wird der RTRGmbH ab dem Jahr 2024 jährlich per 31. Jänner ein Betrag in der Höhe von 234 000 Euro aus dem Bundeshaushalt überwiesen. § 35 Abs. 1 vierter Satz ist anzuwenden.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40150513","since":"2014-01-01","amended_by":"BGBl. I Nr. 84/2013"} -->
@@ -923,7 +924,7 @@ wurden (Beitragspflichtige).
 § 37. Soweit in Bundesgesetzen der KommAustria in erster Instanz Aufgaben und Befugnisse als Regulierungsbehörde zugewiesen sind, stehen diese auch dem Bundesverwaltungsgericht im Rahmen der Wahrnehmung seiner Aufgaben zu.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40258348","since":"2024-02-17","amended_by":"BGBl. I Nr. 182/2023"} -->
+<!-- {"label":"§ 39","id":"NOR40277094","since":"2026-05-01","amended_by":"BGBl. I Nr. 21/2026"} -->
 
 **6. Abschnitt**
 **Verfahrensvorschriften, Schluss- und Übergangsbestimmungen**
@@ -940,10 +941,10 @@ haben abweichend von § 13 VwGVG keine aufschiebende Wirkung. Dies gilt auch fü
 (4) Bei der Beurteilung von behaupteten Verletzungen der werberechtlichen Bestimmungen der §§ 34, 37 bis 42 und 46 AMD-G sowie des 3. Abschnitts des ORF-Gesetzes ist auf die Spruchpraxis allgemein anerkannter unabhängiger Selbstregulierungseinrichtungen Bedacht zu nehmen. Als allgemein anerkannte Selbstregulierungseinrichtungen gelten insbesondere solche, die eine breite Repräsentanz der betroffenen Berufsgruppen und hinreichende Transparenz im Hinblick auf Entscheidungsgrundlage, Verfahren und Durchsetzung von Entscheidungen gewährleisten.
 
 ## § 39a
-<!-- {"label":"§ 39a","id":"NOR40229177","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
+<!-- {"label":"§ 39a","id":"NOR40277098","since":"2026-05-01","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **Zusammenarbeit mit Regulierungsbehörden und Teilnahme in europäischen Gremien**
-§ 39a. Die KommAustria hat, sobald ihre Zuständigkeiten im Bereich der Aufsicht und Regulierung elektronischer Medien berührt sind, in den von ihr zu besorgenden Angelegenheiten an Sitzungen von Vereinigungen europäischer Regulierungsbehörden oder deren Arbeitsgruppen teilzunehmen oder einen von ihr zur Abgabe von Erklärungen ermächtigten Vertreter zu entsenden. Sie hat der Europäischen Kommission und anderen unabhängigen nationalen Regulierungsbehörden auf deren Anfrage Informationen über einen audiovisuellen Mediendiensteanbieter zu übermitteln, soweit diese erforderlich sind, um die Rechtshoheit über einen Anbieter oder eine Umgehung der Regelungen für die Zuständigkeit zur Rechtsaufsicht (§ 3 AMDG) festzustellen. Dies gilt nur insoweit, als die Informationen nicht schon aus dem gemäß § 3 AMDG geführten Verzeichnis ersichtlich sind.
+§ 39a. Die KommAustria hat, sobald ihre Zuständigkeiten im Bereich der Aufsicht und Regulierung elektronischer Medien oder ihre in § 1 Abs. 5 und § 2 Abs. 1 Z 19 genannten Aufgaben nach dem Europäischen Medienfreiheitsgesetz berührt sind, in den von ihr zu besorgenden Angelegenheiten an Sitzungen von Vereinigungen europäischer Regulierungsbehörden oder deren Arbeitsgruppen teilzunehmen oder einen von ihr zur Abgabe von Erklärungen ermächtigten Vertreter zu entsenden. Sie hat der Europäischen Kommission und anderen unabhängigen nationalen Regulierungsbehörden auf deren Anfrage Informationen über einen audiovisuellen Mediendiensteanbieter zu übermitteln, soweit diese erforderlich sind, um die Rechtshoheit über einen Anbieter oder eine Umgehung der Regelungen für die Zuständigkeit zur Rechtsaufsicht (§ 3 AMDG) festzustellen. Dies gilt nur insoweit, als die Informationen nicht schon aus dem gemäß § 3 AMDG geführten Verzeichnis ersichtlich sind.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40238316","since":"2021-11-01","amended_by":"BGBl. I Nr. 190/2021"} -->
