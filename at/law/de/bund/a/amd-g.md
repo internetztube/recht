@@ -260,14 +260,14 @@ Für die Zwecke dieses Absatzes ist es einer direkten Kapitalbeteiligung von meh
 (6) Die Vorschriften des Kartellgesetzes 2005, BGBl. I Nr. 61/2005, bleiben unberührt.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40238361","since":"2021-11-01","amended_by":"BGBl. I Nr. 190/2021"} -->
+<!-- {"label":"§ 12","id":"NOR40277109","since":"2026-05-01","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **5. Abschnitt**
 **Frequenzen und Verbreitungsauftrag**
 **Terrestrische Frequenzzuordnung**
 § 12. (1) Die Regulierungsbehörde hat die nicht zugeteilten und verfügbaren drahtlosen Übertragungskapazitäten nach Frequenz und Standort unter Berücksichtigung der topografischen Verhältnisse, der technischen Gegebenheiten und der internationalen fernmelderechtlichen Verpflichtungen Österreichs sowie nach Maßgabe des Digitalisierungskonzepts (§ 21), soweit sie sich nach Überprüfung durch die Regulierungsbehörde als geeignet erweisen, zur Einführung und zum Ausbau von digitalem terrestrischem Fernsehen zu reservieren und zur Planung von Multiplex-Plattformen heranzuziehen (§§ 23 und 25a).
 (2) Übertragungskapazitäten, deren Nutzungsberechtigung zurückgegeben oder entzogen wurde (§ 14 und § 26), sind von der Regulierungsbehörde nach Maßgabe des Digitalisierungskonzeptes (§ 21) auf ihre Eignung zur Einführung und zum Ausbau von digitalem terrestrischem Fernsehen zu überprüfen, gegebenenfalls dafür zu reservieren und zur Planung von Multiplex-Plattformen heranzuziehen (§§ 23 und 25a).
-(3) Sonstige verfügbare Übertragungskapazitäten kann die Regulierungsbehörde nach Maßgabe des Digitalisierungskonzepts und nach Anhörung des Bundeskanzlers auch für andere Dienste nach den Bestimmungen des TKG 2021 heranziehen.
+(3) Sonstige verfügbare Übertragungskapazitäten kann die Regulierungsbehörde nach Maßgabe des Digitalisierungskonzepts und nach Anhörung des Bundesministers für Wohnen, Kunst, Kultur, Medien und Sport auch für andere Dienste nach den Bestimmungen des TKG 2021 heranziehen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40119533","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
@@ -298,7 +298,7 @@ Für die Zwecke dieses Absatzes ist es einer direkten Kapitalbeteiligung von meh
 (8) Kabelrundfunkveranstalter im Sinne der vorstehenden Bestimmungen ist auch ein zukünftiger Anbieter von Fernsehprogrammen, wenn er glaubhaft macht, dass er über die fachlichen, finanziellen und organisatorischen Voraussetzungen verfügt, das geplante Programm spätestens innerhalb von sechs Monaten nach Erlassung eines Verbreitungsauftrages zu veranstalten. Wird die Verbreitung aus vom Kabelrundfunkveranstalter zu vertretenden Gründen nicht innerhalb dieses Zeitraums aufgenommen, ist der Verbreitungsauftrag auf Antrag des Kabelnetzbetreibers von der Regulierungsbehörde aufzuheben.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40172767","since":"2015-08-01","amended_by":"BGBl. I Nr. 86/2015"} -->
+<!-- {"label":"§ 21","id":"NOR40277110","since":"2026-05-01","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **6. Abschnitt**
 **Digitalisierung**
@@ -307,9 +307,9 @@ Für die Zwecke dieses Absatzes ist es einer direkten Kapitalbeteiligung von meh
 (2) Aufgabe der „Digitalen Plattform Austria“ ist es, unter Beteiligung von Rundfunkveranstaltern, Diensteanbietern, Netzbetreibern, Industrie, Handel, Wissenschaft, Ländern und Verbrauchern die Regulierungsbehörde bei der Erarbeitung von Szenarien für die Einführung, den Ausbau und die Weiterentwicklung von digitalem Rundfunk (Hörfunk und Fernsehen) sowie künftiger multimedialer Dienste zu unterstützen.
 (3) Personen aus den in Abs. 2 genannten Kreisen oder aus für diese repräsentativen Organisationen können jederzeit ihr Interesse an einer Teilnahme an der „Digitalen Plattform Austria“ gegenüber der Regulierungsbehörde bekannt geben.
 (4) Die Teilnahme an der „Digitalen Plattform Austria“ erfolgt auf Einladung der Regulierungsbehörde. Die Geschäftsführung der Arbeitsgemeinschaft besorgt die Regulierungsbehörde.
-(5) Die Regulierungsbehörde hat mit Unterstützung der „Digitalen Plattform Austria“ und in Zusammenarbeit mit dem Bundeskanzler durch Verordnung ein Digitalisierungskonzept zur Einführung, zum Ausbau und zur Weiterentwicklung von digitalem Rundfunk (Fernsehen und Hörfunk) und anderer Mediendienste in Österreich zu erstellen. Dabei sind insbesondere ein zeitlicher und technischer Rahmenplan für die Planung und Ausschreibung von Multiplex-Plattformen und Versorgungsgebieten unter Berücksichtigung der verfügbaren Übertragungskapazitäten und unter Bedachtnahme auf europäische Entwicklungen festzulegen. Zu berücksichtigen sind weiters die nutzer- und veranstalterseitige Nachfrage nach digitalen Rundfunk- und Mediendiensten, die Zielsetzungen größtmöglicher Meinungsvielfalt, Wirtschaftlichkeit und Frequenzökonomie sowie die technische Weiterentwicklung von Übertragungstechnologien, einschließlich nutzerfreundlicher Umstellungsszenarien.
+(5) Die Regulierungsbehörde hat mit Unterstützung der „Digitalen Plattform Austria“ und in Zusammenarbeit mit dem Bundesminister für Wohnen, Kunst, Kultur, Medien und Sport durch Verordnung ein Digitalisierungskonzept zur Einführung, zum Ausbau und zur Weiterentwicklung von digitalem Rundfunk (Fernsehen und Hörfunk) und anderer Mediendienste in Österreich zu erstellen. Dabei sind insbesondere ein zeitlicher und technischer Rahmenplan für die Planung und Ausschreibung von Multiplex-Plattformen und Versorgungsgebieten unter Berücksichtigung der verfügbaren Übertragungskapazitäten und unter Bedachtnahme auf europäische Entwicklungen festzulegen. Zu berücksichtigen sind weiters die nutzer- und veranstalterseitige Nachfrage nach digitalen Rundfunk- und Mediendiensten, die Zielsetzungen größtmöglicher Meinungsvielfalt, Wirtschaftlichkeit und Frequenzökonomie sowie die technische Weiterentwicklung von Übertragungstechnologien, einschließlich nutzerfreundlicher Umstellungsszenarien.
 (6) Das Digitalisierungskonzept hat eine Vorausschau auf einen Zeitraum von zumindest zwei Jahren zu beinhalten; soweit dies erforderlich ist, kann die Regulierungsbehörde das Digitalisierungskonzept unter Berücksichtigung der Marktentwicklung und der Entwicklung auf europäischer Ebene ergänzen oder abändern. Der Entwurf des Digitalisierungskonzepts ist den Mitgliedern der „Digitalen Plattform Austria“ zur Stellungnahme binnen einer Frist von vier Wochen zu übermitteln. Die Regulierungsbehörde hat die eingelangten Stellungnahmen soweit wie möglich und wie mit den Zielsetzungen des vorstehenden Absatzes im Einklang stehend zu berücksichtigen. Das Digitalisierungskonzept ist auf der Website der Regulierungsbehörde zu veröffentlichen. Auf Basis des Digitalisierungskonzepts hat die Regulierungsbehörde die weiteren zur Planung und Ausschreibung von Multiplex-Plattformen notwendigen Frequenzplanungs- und Koordinierungsarbeiten durchzuführen.
-(7) Die Regulierungsbehörde erstellt mit Unterstützung der „Digitalen Plattform Austria“ und in Zusammenarbeit mit dem Bundeskanzler regelmäßig, jedenfalls aber alle zwei Jahre einen Bericht über Stand und Entwicklung des digitalen Rundfunks. Im Bericht kann die „Digitale Plattform Austria“ Empfehlungen zur weiteren Vorgangsweise zur Einführung, zum Ausbau und zur Weiterentwicklung von digitalem Rundfunk aussprechen. In diesen Empfehlungen ist auf eine technologieneutrale Einführung, Ausbau und Weiterentwicklung von digitalem Rundfunk auf allen Übertragungsplattformen besonders Bedacht zu nehmen.
+(7) Die Regulierungsbehörde erstellt mit Unterstützung der „Digitalen Plattform Austria“ und in Zusammenarbeit mit dem Bundesminister für Wohnen, Kunst, Kultur, Medien und Sport regelmäßig, jedenfalls aber alle zwei Jahre einen Bericht über Stand und Entwicklung des digitalen Rundfunks. Im Bericht kann die „Digitale Plattform Austria“ Empfehlungen zur weiteren Vorgangsweise zur Einführung, zum Ausbau und zur Weiterentwicklung von digitalem Rundfunk aussprechen. In diesen Empfehlungen ist auf eine technologieneutrale Einführung, Ausbau und Weiterentwicklung von digitalem Rundfunk auf allen Übertragungsplattformen besonders Bedacht zu nehmen.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40119537","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
@@ -607,7 +607,7 @@ Die Mediendiensteanbieter haben zur Sicherstellung bundesweit einheitlicher Verh
 (8) Die Anforderungen nach Abs. 1 gelten nicht für Nachrichten und Sendungen zur politischen Information. Sonstige gesetzliche Verbote bleiben unberührt.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40229208","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
+<!-- {"label":"§ 40","id":"NOR40277111","since":"2026-05-01","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **8. Abschnitt**
 **Europäische Werke in Abrufdiensten**
@@ -619,7 +619,7 @@ Die Mediendiensteanbieter haben zur Sicherstellung bundesweit einheitlicher Verh
 - 1. wie die Ermittlung des auf die Anzahl der Titel bezogenen Mindestanteils insbesondere auch im Fall von Serien und deren Staffeln sowie im Fall von finanziell aufwändigeren Produktionen zu erfolgen hat sowie welche Daten zu übermitteln sind und
 - 2. welche Umsätze, Beschäftigtenzahl und Zuschauerzahlen als gering anzusehen sind, sodass Mediendiensteanbieter eines Abrufdienstes, die mit ihren Diensten diese Kennzahlen nicht erreichen, von den Verpflichtungen nach Abs.1 entbunden sind.
 (3) Von der Anforderung nach Abs. 1 Z 1 können Abrufdienste ausgenommen werden, soweit die Erfüllung der Anforderung wegen der Art oder des Themas des Abrufdienstes undurchführbar oder ungerechtfertigt wäre. Die nach Abs. 2 zu erlassende Verordnung hat diesfalls näher auszuführen, in welchen Fällen die Anforderung als undurchführbar oder nicht rechtfertigbar zu qualifizieren ist.
-(4) Mediendiensteanbieter eines Abrufdienstes haben der Regulierungsbehörde für jedes Kalenderjahr bis zum 31. März des Folgejahres die Aufstellung der Daten über die Erreichung des Mindestanteils und eine beschreibende Darstellung der nach Abs. 1 Z 2 getroffenen Maßnahmen zur Kennzeichnung zu übermitteln. Die Regulierungsbehörde hat die so erhobenen Daten dem Bundeskanzler bis spätestens 30. Juni eines jeden Jahres für die Berichterstattung an die Europäische Kommission zu übermitteln.
+(4) Mediendiensteanbieter eines Abrufdienstes haben der Regulierungsbehörde für jedes Kalenderjahr bis zum 31. März des Folgejahres die Aufstellung der Daten über die Erreichung des Mindestanteils und eine beschreibende Darstellung der nach Abs. 1 Z 2 getroffenen Maßnahmen zur Kennzeichnung zu übermitteln. Die Regulierungsbehörde hat die so erhobenen Daten dem Bundesminister für Wohnen, Kunst, Kultur, Medien und Sport bis spätestens 30. Juni eines jeden Jahres für die Berichterstattung an die Europäische Kommission zu übermitteln.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40119555","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
@@ -832,7 +832,7 @@ solange nur die technische Darstellungsweise, keinesfalls aber der verbreitete I
 von den Verpflichtungen nach Abs. 1 Z 1 lit. a und c, Abs. 3 Z 1, 3 und 4 und Abs. 4 Z 3 und Z 4 oder auch Abs. 4 Z 1 und 2 ausgenommen sind, weil die Auferlegung dieser Maßnahmen nicht gerechtfertigt oder unverhältnismäßig wäre.
 
 ## § 54f
-<!-- {"label":"§ 54f","id":"NOR40229230","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
+<!-- {"label":"§ 54f","id":"NOR40277112","since":"2026-05-01","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **Schlichtung**
 § 54f. (1) Ein Nutzer kann einen Beschwerdefall über
@@ -845,7 +845,7 @@ von den Verpflichtungen nach Abs. 1 Z 1 lit. a und c, Abs. 3 Z 1, 3 und 4 und Ab
 der Schlichtungsstelle zur Beurteilung vorlegen.
 In den in Z 1 und Z 2 genannten Fällen ist für die Anrufung der Schlichtungsstelle Voraussetzung, dass sich der Nutzer zuvor (§ 54e Abs. 3 Z 4) an den Plattform-Anbieter gewandt hat und die Streitteile keine Beilegung der Streitigkeit erreichen konnten. Die Schlichtungsstelle hat eine einvernehmliche Lösung durch Erarbeitung eines Lösungsvorschlags herbeizuführen oder dem Nutzer ihre Ansicht zum herangetragenen Fall mitzuteilen.
 (2) Die Schlichtungsstelle hat nach Anhörung der Regulierungsbehörde Richtlinien für die Durchführung dieses Schlichtungsverfahrens festzulegen, wobei insbesondere der jeweiligen Sachlage angepasste Fristen für die Beendigung des Verfahrens zu bestimmen sind. Die Richtlinien haben sich an den Grundsätzen des § 6 Abs. 2 und Abs. 6 Z 1, § 7 Abs. 1, § 8 Abs. 1 Z 1 und 2 und Abs. 2 des Alternative Streitbeilegung-Gesetzes (AStG), BGBl. I Nr. 105/2015, zu orientieren und sind in geeigneter Form zu veröffentlichen.
-(3) Die Schlichtungsstelle hat über die anhängig gemachten Fälle jährlich einen Bericht zu erstellen, der im Rahmen des Tätigkeitsberichts nach § 19 Abs. 2 KOG zu veröffentlichen ist. Darüber hinaus hat die Schlichtungsstelle der Regulierungsbehörde monatlich eine Zusammenfassung über Anzahl, Art und Inhalt der von ihr erledigten und der neuen Beschwerdefälle zu übermitteln und darin auf Auffälligkeiten hinzuweisen.
+(3) Die Schlichtungsstelle hat über die anhängig gemachten Fälle jährlich einen Bericht zu erstellen, der im Rahmen des Tätigkeitsberichts nach § 19 Abs. 2 KOG zu veröffentlichen ist. Darüber hinaus hat die Schlichtungsstelle der Regulierungsbehörde quartalsweise eine Zusammenfassung über Anzahl, Art und Inhalt der von ihr erledigten und der neuen Beschwerdefälle zu übermitteln und darin auf Auffälligkeiten hinzuweisen.
 
 ## § 54g
 <!-- {"label":"§ 54g","id":"NOR40229231","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
@@ -884,7 +884,7 @@ von Amts wegen ein Verfahren zur Überprüfung der Angemessenheit der vom Plattf
 (3) Die nach dieser Bestimmung verhängten Geldstrafen fließen dem Bund zu. Rechtskräftige Bescheide sind Exekutionstitel.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40229214","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
+<!-- {"label":"§ 56","id":"NOR40277113","since":"2026-05-01","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **10. Abschnitt**
 **Rechtsaufsicht**
@@ -895,7 +895,7 @@ von Amts wegen ein Verfahren zur Überprüfung der Angemessenheit der vom Plattf
 - 3. sie dem Mediendiensteanbieter, der Regulierungsbehörde des Mitgliedstaates, dessen Rechtshoheit dieser unterworfen ist, der für die Verbreitungsplattform verantwortlichen Person (Inhaber des Kabelnetzes oder Satelliten, Betreiber des elektronischen Kommunikationsdienstes, dem Multiplex-Betreiber oder Programmaggregator im Falle der Verbreitung des Programms im Rahmen seines Programmpakets) und der Europäischen Kommission (Kommission) schriftlich mitgeteilt hat, dass sie von der Verwirklichung der Tatbestände der Z 1 und 2 ausgeht und sie bei erneutem Auftreten beabsichtigt, die vorläufige Untersagung zu verordnen,
 - 4. dem Mediendiensteanbieter rechtliches Gehör und hierbei insbesondere die Möglichkeit einer Stellungnahme zu den ihm zur Last gelegten Verstößen eingeräumt wurde und
 - 5. die Konsultationen mit dem Staat, dessen Rechtshoheit der betreffende Mediendiensteanbieter unterworfen ist, und der Kommission innerhalb eines Monats nach Eingang der in Z 3 genannten Mitteilung bei der Kommission zu keiner gütlichen Regelung geführt haben und der Tatbestand nach Z 1 erneut verwirklicht wird.
-Von der Mitteilung an die Kommission gemäß Abs. 1 Z 3 ist der Bundeskanzler zu informieren. Die Verordnung ist von der Regulierungsbehörde unverzüglich aufzuheben, wenn die Kommission entscheidet, dass die Maßnahmen mit dem Unionsrecht unvereinbar sind, und dazu auffordert, die Maßnahme unverzüglich zu beenden.
+Von der Mitteilung an die Kommission gemäß Abs. 1 Z 3 ist der Bundesminister für Wohnen, Kunst, Kultur, Medien und Sport zu informieren. Die Verordnung ist von der Regulierungsbehörde unverzüglich aufzuheben, wenn die Kommission entscheidet, dass die Maßnahmen mit dem Unionsrecht unvereinbar sind, und dazu auffordert, die Maßnahme unverzüglich zu beenden.
 (2) Für den Fall, dass ein audiovisueller Mediendienst aus einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum in offensichtlicher, ernster und schwerwiegender Weise gegen § 30 Abs. 2 Z 2 verstößt oder eine Beeinträchtigung oder eine ernsthafte und schwerwiegende Gefahr einer Beeinträchtigung für die öffentliche Sicherheit einschließlich der Wahrung innerstaatlicher Sicherheits- und Verteidigungsinteressen darstellt, kann die Weiterverbreitung durch Verordnung untersagt werden. Abs. 1 ist mit der Maßgabe anzuwenden, dass
 - 1. es ausreicht, wenn in den vorangegangenen zwölf Monaten bereits einmal ein wie im vorstehenden Satz beschriebener Tatbestand verwirklicht wurde und
 - 2. das Erfordernis der Konsultation (Abs. 1 Z 5) entfällt.
@@ -927,10 +927,10 @@ Von der Mitteilung an die Kommission gemäß Abs. 1 Z 3 ist der Bundeskanzler zu
 § 59. Verordnungen gemäß §§ 56 und 57 sind im „Amtsblatt zur Wiener Zeitung“ und auf der Website der Regulierungsbehörde kundzumachen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40229215","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
+<!-- {"label":"§ 60","id":"NOR40277114","since":"2026-05-01","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **Umgehung strengerer Vorschriften**
-§ 60. (1) Gelangt die Regulierungsbehörde zum Schluss, dass ein Mediendiensteanbieter, dessen audiovisueller Mediendienst ganz oder vorwiegend auf das österreichische Publikum ausgerichtet ist, sich in einem anderen Mitgliedstaat niedergelassen hat, um im öffentlichen Interesse liegende, gegenüber den Regelungen der Richtlinie 2010/13/EU zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Bereitstellung audiovisueller Mediendienste (Richtlinie über audiovisuelle Mediendienste), ABl. Nr. L 95 vom 15.4.2010, S. 1, in der Fassung der Richtlinie (EU) 2018/1808, ABl. Nr. L 303 vom 28.11.2018, ausführlichere oder strengere Bestimmungen dieses Bundesgesetzes zu umgehen, kann sie die zuständige Regulierungsbehörde des anderen Mitgliedstaates kontaktieren, um darum zu ersuchen, sich der festgestellten Schwierigkeiten anzunehmen, und hat diesfalls gemeinsam ernsthaft und zügig zu einer beiderseits zufriedenstellenden Lösung zusammenzuarbeiten. Die Regulierungsbehörde kann dazu auch das die österreichische Vertretung in den Kontaktausschuss nach Art. 29 der zitierten Richtlinie entsendende Bundeskanzleramt kontaktieren und um Prüfung des Falles im Kontaktausschuss ersuchen.
+§ 60. (1) Gelangt die Regulierungsbehörde zum Schluss, dass ein Mediendiensteanbieter, dessen audiovisueller Mediendienst ganz oder vorwiegend auf das österreichische Publikum ausgerichtet ist, sich in einem anderen Mitgliedstaat niedergelassen hat, um im öffentlichen Interesse liegende, gegenüber den Regelungen der Richtlinie 2010/13/EU zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Bereitstellung audiovisueller Mediendienste (Richtlinie über audiovisuelle Mediendienste), ABl. Nr. L 95 vom 15.4.2010, S. 1, in der Fassung der Richtlinie (EU) 2018/1808, ABl. Nr. L 303 vom 28.11.2018, ausführlichere oder strengere Bestimmungen dieses Bundesgesetzes zu umgehen, kann sie die zuständige Regulierungsbehörde des anderen Mitgliedstaates kontaktieren, um darum zu ersuchen, sich der festgestellten Schwierigkeiten anzunehmen, und hat diesfalls gemeinsam ernsthaft und zügig zu einer beiderseits zufriedenstellenden Lösung zusammenzuarbeiten. Die Regulierungsbehörde kann dazu auch das die österreichische Vertretung in den Kontaktausschuss nach Art. 29 der zitierten Richtlinie entsendende Bundesministerium für Wohnen, Kunst, Kultur, Medien und Sport kontaktieren und um Prüfung des Falles im Kontaktausschuss ersuchen.
 (2) Die Regulierungsbörde kann gegen den betreffenden Mediendiensteanbieter angemessene Maßnahmen ergreifen, wenn sie
 - 1. zu dem Schluss gelangt, dass die nach Abs. 1 unternommenen Schritte keine zufriedenstellenden Ergebnisse erbracht haben,
 - 2. es anhand von Belegen oder Indizien als hinreichend glaubhaft gemacht ansieht (der Nachweis der Umgehungsabsicht ist nicht erforderlich), dass der betreffende Mediendiensteanbieter sich in dem anderen Mitgliedstaat niedergelassen hat, um strengere oder ausführlichere Bestimmungen dieses Bundesgesetzes zu umgehen,
@@ -986,7 +986,7 @@ Die Maßnahmen müssen objektiv notwendig sein, auf nichtdiskriminierende Weise 
 (5) Die Regulierungsbehörde hat einen audiovisuellen Mediendienst gemäß § 9 Abs. 1 jedenfalls bis zu einer Dauer von fünf Jahren zu untersagen, wenn bei der Anzeige bewusst unrichtige Angaben gemacht wurden.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40243181","since":"2022-04-14"} -->
+<!-- {"label":"§ 64","id":"NOR40277115","since":"2026-05-01","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **Verwaltungsstrafbestimmungen**
 § 64. (1) Eine Verwaltungsübertretung begeht und ist mit Geldstrafe bis zu 6 000 Euro zu bestrafen, wer
@@ -1019,7 +1019,7 @@ nicht nachkommt.
 - 3. als Video-Sharing-Plattformanbieter Inhalte (Sendungen, Sendungsteile oder nutzergenerierte Videos) ausländischer Mediendiensteanbieter oder Radioveranstalter bereitstellt oder dies ermöglicht, erleichtert oder auf andere Weise dazu beiträgt, oder
 - 4. in sonstiger Weise wissentlich dazu beiträgt, die Umgehung dieser Sanktionsmaßnahmen zu bezwecken oder zu bewirken.
 (4) Eine Verwaltungsübertretung begeht und ist mit Geldstrafe bis zu 50 000 Euro zu bestrafen, wer entgegen § 54a Abs. 1 in Verbindung mit Abs. 2 und 3 ohne Zustimmung eines Mediendiensteanbieters Inhalte in einem von diesem angebotenen audiovisuellen Mediendienst zu kommerziellen Zwecken verändert oder überblendet.
-(5) Verwaltungsstrafen gemäß Abs. 1 bis 4 sind durch die Regulierungsbehörde zu verhängen. Die Strafgelder fließen dem Bund zu.
+(5) Verwaltungsstrafen gemäß Abs. 1 bis 4 sind durch die Regulierungsbehörde zu verhängen. Die Strafgelder fließen dem Bund zu. Der Täter ist gemäß Abs. 1 bis 4 nicht zu bestrafen, wenn die Tat den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder sonst nach einer anderen Bestimmung mit strengerer Strafe bedroht ist.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40229218","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
@@ -1053,10 +1053,10 @@ nicht nachkommt.
 (11) Die zum Zeitpunkt des Inkrafttretens des 9b. Abschnitts tätigen Anbieter müssen, soweit sie nicht gemäß § 54c Abs. 2 und 3 gänzlich oder gemäß § 54e Abs. 5 teilweise vom Anwendungsbereich ausgenommen sind, die in § 54e umschriebenen Maßnahmen bis zum 31. März 2021, später hinzutretende Anbieter, soweit sie nicht gemäß § 54c Abs. 2 und 3 gänzlich oder gemäß § 54e Abs. 5 teilweise vom Anwendungsbereich ausgenommen sind, innerhalb von drei Monaten ab der Aufnahme der Tätigkeit umgesetzt haben.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40019542","since":"2001-08-01"} -->
+<!-- {"label":"§ 68","id":"NOR40277116","since":"2026-05-01","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **Vollziehung**
-§ 68. Mit der Vollziehung dieses Bundesgesetzes ist der Bundeskanzler betraut.
+§ 68. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wohnen, Kunst, Kultur, Medien und Sport betraut.
 
 ## § 69
 <!-- {"label":"§ 69","id":"NOR40277117","since":"2026-04-24","amended_by":"BGBl. I Nr. 20/2026"} -->
