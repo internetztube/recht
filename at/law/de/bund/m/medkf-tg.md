@@ -13,13 +13,13 @@ language_status: "official"
 # Medienkooperations- und -förderungs-Transparenzgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40252821","since":"2024-01-01","amended_by":"BGBl. I Nr. 50/2023"} -->
+<!-- {"label":"§ 1","id":"NOR40277120","since":"2026-05-01","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **Zielbestimmung**
-§ 1. Dieses Bundesgesetz dient der Förderung der Transparenz und der Verbesserung des Zugangs zu Informationen bei Medienkooperationen und bei der Erteilung von Aufträgen über entgeltliche Werbeleistungen sowie über die Vergabe von Förderungen an Medieninhaber durch die öffentliche Hand und die nachfolgend aufgezählten Rechtsträger.
+§ 1. Dieses Bundesgesetz dient der Förderung der Transparenz und der Verbesserung des Zugangs zu Informationen einerseits bei Medienkooperationen und bei der Erteilung von Aufträgen über entgeltliche Werbeleistungen sowie über die Vergabe von Förderungen an Medieninhaber durch die öffentliche Hand und die nachfolgend aufgezählten Rechtsträger und andererseits bei den Eigentumsverhältnissen von Mediendiensteanbietern im Sinne von Art. 2 Z 2 der Verordnung (EU) Nr. 2024/1083 zur Schaffung eines gemeinsamen Rahmens für Mediendienste im Binnenmarkt und zur Änderung der Richtlinie 2010/13/EU (Europäisches Medienfreiheitsgesetz), ABl. L vom 17. April 2024.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40263587","since":"2024-01-01","amended_by":"BGBl. I Nr. 129/2024"} -->
+<!-- {"label":"§ 2","id":"NOR40277121","since":"2026-05-01","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **Bekanntgabepflicht bei Aufträgen**
 § 2. (1) Zu dem in § 1 genannten Zweck haben die in den Art. 126b Abs. 1, 2 und 3, Art. 126c, Art. 127 Abs. 1, 3 und 4, Art. 127a Abs. 1, 3, 4 und 9 sowie Art. 127b Abs. 1 des Bundes-Verfassungsgesetzes –BVG, BGBl. Nr. 1/1930, angeführten sowie sonstige durch Gesetz der Rechnungshofkontrolle unterworfene Rechtsträger für sämtliche entweder direkt oder unter Vermittlung über Dritte erteilten Aufträge über entgeltliche Werbeleistungen in Form von
@@ -47,14 +47,16 @@ die nachfolgend in den Abs. 1a und 1b näher beschriebenen Informationen zur Ver
   - b) Instrumente zur Messung der Zielerreichung,
   - c) Ergebnisse der Messung(en) und
   - d) Schlussfolgerungen und Erkenntnisgewinn im Hinblick auf Effizienz und Ressourceneinsatz für allfällige zukünftige Werbekampagnen.
-(2) Abs. 1 bis 1b gelten nicht für Werbeleistungen, deren Zweck
-- 1. die Erfüllung einer bundes- oder landesgesetzlich geregelten oder sonst verwaltungsbehördlich oder gerichtlich angeordneten Veröffentlichungsverpflichtung oder deren Zweck die Veröffentlichung von Stellenangeboten, Ausschreibungen oder von mit diesen vergleichbaren Bekanntmachungen von eingeschränktem öffentlichen Interesse ist oder
-- 2. in der Veröffentlichung von ausschließlich an ein ausländisches Zielpublikum gerichteten Tourismuswerbebotschaften im Ausland besteht oder
-- 3. soweit nicht schon nach Z 2 erfasst, in der Veranlassung von ausschließlich an ein ausländisches Zielpublikum gerichteten entgeltlichen Veröffentlichungen in einem von einem ausländischen Medieninhaber verbreiteten periodischen Druckwerk oder von einem solchen Medieninhaber ausgestrahlten oder verbreiteten oder zum Abruf bereitgehaltenen perdiodischen elektronischen Medium besteht.
+(2) Die Abs. 1 bis 1b gelten nicht für Werbeleistungen, deren Zweck die Erfüllung einer bundes- oder landesgesetzlich geregelten oder sonst verwaltungsbehördlich oder gerichtlich angeordneten Veröffentlichungsverpflichtung oder deren Zweck die Veröffentlichung von Stellenangeboten, Ausschreibungen oder von mit diesen vergleichbaren Bekanntmachungen von eingeschränktem öffentlichen Interesse ist.
 (3) Die Bekanntgabe der in Abs. 1a angeführten Informationen (einschließlich des Sujets in den Fällen des Abs. 1a zweiter Satz) hat halbjährlich jeweils spätestens nach vier Wochen gerechnet ab dem Ende eines Halbjahres durch die dazu Verpflichteten elektronisch im Wege einer Webschnittstelle (WebInterface) an die KommAustria zu erfolgen. Die Veröffentlichung dieser personenbezogenen und nicht personenbezogenen Daten durch die KommAustria bestimmt sich nach § 3 Abs. 3.
 (4) Zur Vereinfachung und Vereinheitlichung der Bekanntgabepflicht sowie zur Erleichterung der Lesbarkeit und Vergleichbarkeit des bereitgestellten Datenmaterials bei gleichzeitiger strukturierter und ressourcensparender Datenverwaltung hat die KommAustria durch Verordnung unter Berücksichtigung der Verfügbarkeit der technischen Möglichkeiten und der möglichst vereinheitlichten Zugänglichkeit festzulegen,
 - 1. wie und allenfalls unter Verwendung welcher vorgegebener Eingabekategorien die nach Abs. 1a bekanntzugebenden Informationen über die Webschnittstelle bereitzustellen sind und
 - 2. welche einheitlichen Datenformate für die Veröffentlichung der Dateien der jeweiligen Sujets zu verwenden sind.
+(4a) Die Verpflichtung von Gemeinden mit weniger als 10 000 Einwohnern und der von ihnen kontrollierten Rechtsträger, Informationen über die von ihnen erteilten Aufträge für staatliche Werbung bereitzustellen, bestimmt sich nach Art. 25 Abs. 2 in Verbindung mit Art. 2 Z 19 des Europäischen Medienfreiheitsgesetzes. Es besteht keine Verpflichtung zur Veröffentlichung der in Art. 25 Abs. 2 lit. b des Europäischen Medienfreiheitsgesetzes genannten Informationen.
+(4b) Auch die Verpflichtung von in Abs. 1 angeführten Rechtsträgern, soweit sie entgeltliche Werbeleistungen in Auftrag geben, deren Zweck
+- 1. in der Veröffentlichung von ausschließlich an ein ausländisches Zielpublikum gerichteten Tourismuswerbebotschaften im Ausland besteht oder,
+- 2. soweit nicht schon nach Z 1 erfasst, in der Veranlassung von ausschließlich an ein ausländisches Zielpublikum gerichteten entgeltlichen Veröffentlichungen in einem von einem ausländischen Medieninhaber verbreiteten periodischen Druckwerk oder von einem solchen Medieninhaber ausgestrahlten oder verbreiteten oder zum Abruf bereitgehaltenen periodischen elektronischen Medium besteht,
+Informationen über die von ihnen erteilten Aufträge für staatliche Werbung bereitzustellen, bestimmt sich ausschließlich nach Art. 25 Abs. 2 in Verbindung mit Art. 2 Z 19 des Europäischen Medienfreiheitsgesetzes.
 (5) Das geleistete Entgelt ist jeweils als Nettoentgelt anzugeben. Bei Tausch- oder tauschähnlichen Geschäften ist der gemeine Wert anzugeben. Für die Bekanntgabepflicht maßgeblich ist jeweils der Zeitpunkt der Leistungserbringung.
 
 ## § 3
@@ -70,10 +72,10 @@ die nachfolgend in den Abs. 1a und 1b näher beschriebenen Informationen zur Ver
 (7) Wenn Sujets (§ 2 Abs. 1a) durch das Urheberrecht oder ein verwandtes Schutzrecht geschützt sind, darf die KommAustria diese für die Zwecke der Veröffentlichung (Abs. 3) vervielfältigen, verbreiten und öffentlich wiedergeben. Dies gilt auch, falls an den Sujets Persönlichkeitsrechte bestehen.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40263588","since":"2024-01-01","amended_by":"BGBl. I Nr. 129/2024"} -->
+<!-- {"label":"§ 3a","id":"NOR40277122","since":"2026-05-01","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **Inhaltliche Anforderungen**
-§ 3a. (1) Werbeleistungen im Sinne von § 2 Abs. 1 Z 1 bis 4 von in Art. 126b Abs. 1 und 3, Art. 126c, Art. 127 Abs. 1 und 4 sowie Art. 127a Abs. 1, 4 und 9 des Bundes-Verfassungsgesetzes – B-VG, BGBl. Nr. 1/1930, angeführten Rechtsträgern haben ausschließlich der Deckung eines konkreten Informationsbedürfnisses der Allgemeinheit zu dienen, das in einem inhaltlichen Zusammenhang mit dem Wirkungsbereich des jeweiligen Rechtsträgers steht. Darunter fallen insbesondere Informationen zur Rechtslage sowie Handlungs- oder Verhaltensempfehlungen und Sachinformationen. Werbeleistungen, die keinen konkreten Bezug zur Deckung eines Informationsbedürfnisses aufweisen und ausschließlich oder teilweise lediglich der Vermarktung der Tätigkeit des Rechtsträgers dienen, sind unzulässig.
+§ 3a. (1) Werbeleistungen im Sinne von § 2 Abs. 1 Z 1 bis 4 von in Art. 126b Abs. 1 und 3, Art. 126c, Art. 127 Abs. 1 und 4 sowie Art. 127a Abs. 1, 4 und 9 des Bundes-Verfassungsgesetzes – B-VG, BGBl. Nr. 1/1930, angeführten Rechtsträgern haben ausschließlich der Deckung eines konkreten Informationsbedürfnisses der Allgemeinheit zu dienen, das in einem inhaltlichen Zusammenhang mit dem Wirkungsbereich des jeweiligen Rechtsträgers steht. Darunter fallen insbesondere Informationen zur Rechtslage sowie Handlungs- oder Verhaltensempfehlungen und Sachinformationen. Werbeleistungen, die ausschließlich der Vermarktung der Tätigkeit des Rechtsträgers dienen, sind unzulässig.
 (2) Zur näheren Festlegung der in Abs. 1 genannten Grundsätze hat die Bundesregierung im Einvernehmen mit dem Hauptausschuss des Nationalrates sowie die jeweilige Landesregierung Richtlinien über die inhaltliche Gestaltung von Werbeleistungen im Sinne von § 2 Abs. 1 Z 1 bis 4 zu erlassen. Die Bundesregierung sowie die jeweilige Landesregierung haben vor Erlassung eine anerkannte Einrichtung zur Selbstkontrolle im Bereich der kommerziellen Kommunikation in Medien anzuhören. Die jeweiligen Richtlinien haben nähere Bestimmungen zu enthalten über:
 - 1. die Sicherstellung der eindeutigen Unterscheidbarkeit von redaktionellen Beiträgen,
 - 2. die formalen und inhaltlichen Kriterien für die Feststellung eines Bezugs zur Tätigkeit eines Rechtsträgers wie insbesondere auch Anforderungen bei der Bezugnahme auf vergangene, gegenwärtige oder aktuell zukünftige Tätigkeit,
@@ -86,9 +88,9 @@ die nachfolgend in den Abs. 1a und 1b näher beschriebenen Informationen zur Ver
 abgelehnt wurde, in dem auf die Veröffentlichung der Ablehnung folgenden Zeitraum von einem Jahr untersagt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40263589","since":"2024-01-01","amended_by":"BGBl. I Nr. 129/2024"} -->
+<!-- {"label":"§ 4","id":"NOR40277123","since":"2026-05-01","amended_by":"BGBl. I Nr. 20/2026"} -->
 
-**Bekanntgabepflicht und Veröffentlichung von Förderungen und Programmentgelt**
+**Bekanntgabepflicht und Veröffentlichung von Förderungen und Einnahmen aus ORFBeiträgen**
 § 4. (1) Zusätzlich zu den Bekanntgabepflichten nach § 2 Abs. 1a haben die dort angeführten Rechtsträger für an Medieninhaber eines periodischen Mediums gewährte Förderungen
 - 1. aus den Fonds gemäß § 29, § 30 und § 33a des KommAustria-Gesetzes – KOG, BGBl. I Nr. 32/2001,
 - 2. nach dem Presseförderungsgesetz 2004 – PresseFG 2004, BGBl. I Nr. 136/2003,
@@ -100,17 +102,30 @@ den Namen des Förderungsempfängers und die Gesamtsumme der jeweils innerhalb e
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 129/2024)
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR40134527","since":"2012-07-01"} -->
+<!-- {"label":"§ 4a","id":"NOR40277124","since":"2026-05-01","amended_by":"BGBl. I Nr. 20/2026"} -->
+
+**Transparenz bei Mediendiensteanbietern**
+§ 4a. (1) Mediendiensteanbieter im Sinne des Art. 2 Z 2 des Europäischen Medienfreiheitsgesetzes haben der KommAustria die in Art. 6 Abs. 1 lit. a bis c des Europäischen Medienfreiheitsgesetzes genannten Informationen elektronisch im Wege einer Webschnittstelle bekannt zu geben. Nimmt ein Mediendiensteanbieter seine Tätigkeit erstmals auf oder treten bei einem Mediendiensteanbieter Änderungen ein, so hat der betreffende Mediendiensteanbieter die neuen Informationen bis 31. Dezember des Jahres, in dem die Tätigkeit aufgenommen oder die Änderung rechtswirksam wurde, elektronisch bekannt zu geben.
+(2) Mediendiensteanbieter gemäß Abs. 1 haben weiters ebenfalls elektronisch im Wege einer Webschnittstelle den jährlichen Netto-Gesamtbetrag der ihnen zugekommenen Mittel aus staatlicher Werbung und ihrer von Behörden oder öffentlichen Stellen von Drittländern stammenden Werbeeinnahmen im Sinne des Art. 6 Abs. 1 lit. d des Europäischen Medienfreiheitsgesetzes bis 30. Juni jeden Jahres bezogen auf das vorangegangene Kalenderjahr bekannt zu geben.
+(3) Die KommAustria veröffentlicht die nach Abs. 1 bekannt gegebenen Informationen auf ihrer Website in einem eigenen Abschnitt als Datenbank über die Eigentumsverhältnisse bei Mediendiensten. Die nach Abs. 2 bekannt gegebenen Informationen veröffentlicht die KommAustria in einem eigenen Abschnitt im Zusammenhang und zum Vergleich mit den nach § 3 bekannt gegebenen Daten bis zum 1. Juli jeden Jahres bezogen auf das vorangegangene Kalenderjahr. Die KommAustria kann durch Verordnung unter sinngemäßer Anwendung des § 2 Abs. 4 Z 1 nähere Regelungen zur Webschnittstelle treffen. Hinsichtlich der Benutzerfreundlichkeit der Web-Anwendung ist § 3 Abs. 4 erster Satz zu berücksichtigen. Für die Löschung der nach Abs. 2 bekannt gegebenen Daten gilt § 3 Abs. 6 erster Satz.
+
+## § 4b
+<!-- {"label":"§ 4b","id":"NOR40277129","since":"2026-05-01","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **Bericht über die Anwendung der Bestimmungen zur Bekanntgabepflicht**
-§ 4a. Die KommAustria hat über die Anwendung der §§ 2, 3 und 4 in dem in § 19 Abs. 2 KOG vorgesehenen Tätigkeitsbericht zu berichten.
+§ 4b. (1) Die KommAustria hat über die Anwendung der §§ 2, 3 und 4 in dem in § 19 Abs. 2 KOG vorgesehenen Tätigkeitsbericht, dessen Inhalt sich zudem nach Art. 25 Abs. 3 des Europäischen Medienfreiheitsgesetzes bestimmt, zu berichten.
+(2) In dem Bericht hat die KommAustria auch das Ergebnis ihrer Beobachtungen über die Veröffentlichung von Informationen durch die in § 2 Abs. 4a und 4b bezeichneten Rechtsträger darzustellen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40252826","since":"2024-01-01","amended_by":"BGBl. I Nr. 50/2023"} -->
+<!-- {"label":"§ 5","id":"NOR40277125","since":"2026-05-01","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **Verwaltungsstrafe**
-§ 5. (1) Wer seiner Bekanntgabepflicht gemäß § 2 Abs. 1a iVm Abs. 2 bis 5 oder § 4 bis zu dem in § 2 Abs. 3 genannten Zeitpunkt nicht nachkommt und auch die Nachfrist gemäß § 3 Abs. 2 ungenutzt verstreichen lässt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 50 000 Euro, im Wiederholungsfall mit einer Geldstrafe bis zu 100 000 Euro zu bestrafen.
-(2) Weiters begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 50 000 Euro, im Wiederholungsfall mit einer Geldstrafe bis zu 100 000 Euro, zu bestrafen, wer eine Bekanntgabe veranlasst, deren Unvollständigkeit oder Unrichtigkeit offensichtlich ist oder von der KommAustria aus Anlass einer Mitteilung des Rechnungshofes im Zuge der Gebarungskontrolle eines Rechtsträgers festgestellt wurde.
+§ 5. (1) Wer seiner Bekanntgabepflicht gemäß § 2 Abs. 1a iVm Abs. 2 bis 4 und 5 oder § 4 bis zu dem in § 2 Abs. 3 genannten Zeitpunkt nicht nachkommt und auch die Nachfrist gemäß § 3 Abs. 2 ungenutzt verstreichen lässt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 50 000 Euro, im Wiederholungsfall mit einer Geldstrafe bis zu 100 000 Euro zu bestrafen.
+(2) Weiters begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 50 000 Euro, im Wiederholungsfall mit einer Geldstrafe bis zu 100 000 Euro, zu bestrafen, wer eine Bekanntgabe gemäß § 2 Abs. 1a in Verbindung mit Abs. 2 bis 4 und 5 oder § 4 veranlasst, deren Unvollständigkeit oder Unrichtigkeit offensichtlich ist oder von der KommAustria aus Anlass einer Mitteilung des Rechnungshofes im Zuge der Gebarungskontrolle eines Rechtsträgers festgestellt wurde.
+(3) Wer der ihn nach § 4a Abs. 1 treffenden Bekanntgabepflicht nicht nachkommt oder eine hinsichtlich der bereitzustellenden Informationen offensichtlich unvollständige oder unrichtige Bekanntgabe veranlasst, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 20 000 Euro zu bestrafen.
+(4) Weiters begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 10 000 Euro zu bestrafen, wer der ihn nach § 4a Abs. 2 treffenden Bekanntgabepflicht nicht nachkommt oder eine hinsichtlich der bereitzustellenden Informationen offensichtlich unvollständige oder unrichtige Bekanntgabe veranlasst.
+(5) § 19 Verwaltungsstrafgesetz 1991 – VStG, BGBl. Nr. 52/1991, wonach insbesondere auf das Ausmaß des Verschuldens Bedacht zu nehmen ist und die Einkommens- und Vermögensverhältnisse zu berücksichtigen sind, ist bei der Verhängung von Verwaltungsstrafen ebenso anzuwenden wie § 33a und § 45 VStG.
+(6) Die nach diesem Bundesgesetz verhängten Geldstrafen fließen dem Bund zu. Insgesamt ist der RTRGmbH jährlich ein Drittel der Summe der verhängten Geldstrafen als finanzieller Beitrag zur Erfüllung der in diesem Bundesgesetz vorgesehenen Aufgaben zu überweisen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40134529","since":"2012-07-01"} -->
@@ -137,7 +152,7 @@ den Namen des Förderungsempfängers und die Gesamtsumme der jeweils innerhalb e
 (7) § 1, § 2 Abs. 2, 4a und 4b, § 3a Abs. 1, die Überschrift zu § 4, §§ 4a und 4b samt Überschriften sowie §§ 5 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2026 treten mit 1. Mai 2026 in Kraft. Die in § 4a bezeichneten Mediendiensteanbieter haben die von ihnen gemäß § 4a Abs. 1 und 2 bereitzustellenden Informationen erstmals bis zum 31. Mai 2026 bekannt zu geben. Die KommAustria hat dafür Vorsorge zu treffen, dass diese von Mediendiensteanbietern bekannt gegebenen Informationen spätestens ab 1. August 2026 zugänglich sind.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40134531","since":"2012-07-01"} -->
+<!-- {"label":"§ 8","id":"NOR40277127","since":"2026-05-01","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **Vollziehung**
-§ 8. Mit der Vollziehung dieses Bundesgesetzes ist der Bundeskanzler betraut.
+§ 8. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wohnen, Kunst, Kultur, Medien und Sport betraut.
