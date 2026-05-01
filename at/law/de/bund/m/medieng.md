@@ -357,9 +357,8 @@ nach dem Tag des Einlangens zu veröffentlichen. Die Gegendarstellung oder nacht
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40277086","since":"2026-05-01","amended_by":"BGBl. I Nr. 21/2026"} -->
 
-**Kennzeichnung entgeltlicher Veröffentlichungen und politischer Werbung**
-§ 26. (1) Ankündigungen, Empfehlungen sowie sonstige Beiträge und Berichte, für deren Veröffentlichung ein Entgelt geleistet wird, müssen in periodischen Medien als „Anzeige“, „entgeltliche Einschaltung“ oder „Werbung“ gekennzeichnet sein, es sei denn, dass Zweifel über die Entgeltlichkeit durch Gestaltung oder Anordnung ausgeschlossen werden können.
-(2) Bei allen entgeltlichen Veröffentlichungen (Abs. 1) mit Bezugnahme auf eine Wahl zum Nationalrat, zum Europäischen Parlament und zum Bundespräsidenten, mit Bezugnahme auf eine politische Partei gemäß § 2 Z 1 PartG, BGBl. I Nr. 56/2012, eine wahlwerbende Partei gemäß § 2 Z 2 PartG, eine nahestehende Organisation gemäß § 2 Z. 3 PartG oder ein Personenkomitee gem. § 2 Z. 3a PartG, auf Wahlwerber oder den Wahltag, ist im Zeitraum zwischen Stichtag der Wahl und Wahltag neben der Kennzeichnung gemäß Abs. 1 auch der Name des Auftraggebers der entgeltlichen Veröffentlichung zu nennen. Dies gilt auch für Veröffentlichungen, bei denen gemäß Abs. 1 kein Zweifel über die Entgeltlichkeit besteht.
+**Kennzeichnung entgeltlicher Veröffentlichungen**
+§ 26. Ankündigungen, Empfehlungen sowie sonstige Beiträge und Berichte, für deren Veröffentlichung ein Entgelt geleistet wird, müssen in periodischen Medien als „Anzeige“, „entgeltliche Einschaltung“ oder „Werbung“ gekennzeichnet sein, es sei denn, dass Zweifel über die Entgeltlichkeit durch Gestaltung oder Anordnung ausgeschlossen werden können.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40277087","since":"2026-05-01","amended_by":"BGBl. I Nr. 21/2026"} -->
@@ -367,8 +366,8 @@ nach dem Tag des Einlangens zu veröffentlichen. Die Gegendarstellung oder nacht
 **Verwaltungsübertretung**
 § 27. (1) Eine Verwaltungsübertretung begeht und ist hiefür von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit Geldstrafe bis zu 20 000 Euro zu bestrafen, wer
 - 1. der ihm obliegenden Pflicht zur Veröffentlichung eines Impressums oder der im § 25 Abs. 2 und 3 bezeichneten Angaben nicht oder nicht rechtzeitig nachkommt oder bei Veröffentlichung unrichtige oder unvollständige Angaben macht oder seine Auskunftspflicht verletzt;
-- 2. als Medieninhaber oder verantwortlicher Beauftragter bewirkt, dass Ankündigungen, Empfehlungen, sonstige Beiträge und Berichte entgegen den Vorschriften des § 26 Abs. 1 veröffentlicht werden;
-- 3. als Medieninhaber oder verantwortlicher Beauftragter bewirkt, dass entgeltliche Veröffentlichungen entgegen den Vorschriften des § 26 Abs. 2 veröffentlicht werden.
+- 2. als Medieninhaber oder verantwortlicher Beauftragter bewirkt, dass Ankündigungen, Empfehlungen, sonstige Beiträge und Berichte entgegen den Vorschriften des § 26 Abs. 1 veröffentlicht werden.
+(Anm.: Z 3 aufgehoben durch Art. 3 Z 3, BGBl. I Nr. 21/2026)
 (2) Für die örtliche Zuständigkeit ist im Fall der Verletzung des § 24 der Herstellungsort, sonst der Sitz des Medienunternehmens, wenn aber das Medium nicht von einem Medienunternehmen verbreitet wird, der Verlagsort maßgeblich.
 
 ## § 28
