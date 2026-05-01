@@ -13,7 +13,7 @@ language_status: "official"
 # Führerscheingesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40172231","since":"2015-10-01","amended_by":"BGBl. I Nr. 74/2015"} -->
+<!-- {"label":"§ 1","id":"NOR40277330","since":"2026-05-01","amended_by":"BGBl. I Nr. 17/2026"} -->
 
 **1. Abschnitt**
 **Allgemeiner Teil**
@@ -26,6 +26,7 @@ diese Fahrzeuge unterliegen jedoch den Bestimmungen des Abs. 5 sowie § 37 Abs. 
 - 3. Kraftfahrzeuge, die bei einer kraftfahrsportlichen Veranstaltung und ihren Trainingsfahrten auf einer für den übrigen Verkehr gesperrten Straße verwendet werden, für die Dauer einer solchen Veranstaltung;
 - 4. nicht zum Verkehr zugelassene Anhänger (§ 104 Abs. 5 dritter und vierter Satz sowie Abs. 7 KFG 1967);
 - 5. elektrisch angetriebene Fahrräder gemäß § 1 Abs. 2a KFG 1967;
+- 5a. elektrisch betriebene Klein- und Miniroller gemäß § 1 Abs. 2b KFG 1967;
 - 6. Heeresfahrzeuge (§ 2 Z 38 KFG 1967), diese Fahrzeuge unterliegen jedoch den Bestimmungen der §§ 22, 37 und 38.
 (2) Alle personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
 (3) Das Lenken eines Kraftfahrzeuges und das Ziehen eines Anhängers ist, ausgenommen in den Fällen des Abs. 5, nur zulässig mit einer von der Behörde erteilten gültigen Lenkberechtigung für die Klasse (§ 2), in die das Kraftfahrzeug fällt. Das Lenken von Feuerwehrfahrzeugen gemäß § 2 Abs. 1 Z 28 KFG 1967 ist jedoch außerdem mit einer Lenkberechtigung für die Klasse B in Verbindung mit einem Feuerwehrführerschein (§ 32a) zulässig. Weiters ist das Ziehen von anderen als leichten Anhängern, die gemäß § 2 Abs. 1 Z 28 KFG 1967 Feuerwehrfahrzeuge sind, mit Zugfahrzeugen für die Klassen C(C1) oder D(D1) zulässig, wenn der Besitzer einer Lenkberechtigung für die Klasse BE einen Feuerwehrführerschein (§ 32a) besitzt. Feuerwehrfahrzeuge sowie Rettungs- und Krankentransportfahrzeuge gesetzlich anerkannter Rettungsorganisationen mit einer höchstzulässigen Gesamtmasse bis 5 500 kg dürfen überdies mit einer Lenkberechtigung für die Klasse B gelenkt werden, wenn der Lenker
