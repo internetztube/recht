@@ -88,18 +88,25 @@ erreicht oder überstiegen wird.
 (3) Der Anwendungsbereich einer Ausnahme für an Handelsplätzen geschlossen Geschäfte gemäß Abs. 1 erstreckt sich gemäß Art. 20 Abs. 2 zweiter Satz der Verordnung (EU) Nr. 600/2014 auch auf die Pflicht zur Nachhandelstransparenz gemäß Art. 20 Abs. 1 der Verordnung (EU) Nr. 600/2014 für Rechtsträger im Hinblick auf Geschäfte, die außerhalb eines Handelsplatzes abgeschlossen werden.
 (4) Betreiber von Handelsplätzen und Rechtsträger, die von der Möglichkeit zur verzögerten Nachhandelstransparenz gemäß Abs. 1 bis 3 Gebrauch machen, haben die Marktteilnehmer und das anlagesuchende Publikum über die Regelungen für eine spätere Veröffentlichung auf geeignete Art, jedenfalls auf ihrer Internetseite zu informieren.
 
+## § 5
+<!-- {"label":"§ 5","id":"NOR40277638","since":"2026-05-04","amended_by":"BGBl. II Nr. 108/2026"} -->
+
+**Ausnahmen von der Handelstransparenz im Hinblick auf öffentliche Schuldtitel, die von der Republik Österreich begeben werden**
+§ 5. (1) Betreiber eines Handelsplatzes gemäß § 1 Z 26 WAG 2018 und Wertpapierfirmen, die außerhalb eines Handelsplatzes handeln, können Nachhandelsinformationen über abgeschlossene Geschäfte, die in die Kategorie 1 der Tabelle 2.6 des Anhangs III zur Delegierten Verordnung (EU) 2017/583 fallen (Geschäfte mittlerer Größe), im Hinblick auf öffentliche Schuldtitel der Republik Österreich, die in die Gruppe 1 der Tabelle 2.2 des Anhangs III zur Delegierten Verordnung (EU) 2017/583 fallen (liquide Instrumente), zeitlich verzögert in Bezug auf den gemäß Art. 10 der Verordnung (EU) Nr. 600/2014 festgelegten Zeitpunkt spätestens mit Ende des Handelstages veröffentlichen. Die zeitlich verzögerte Veröffentlichung hat durch eine zeitlich verzögerte Veröffentlichung des Volumens des Geschäfts gemäß Art. 11 Abs. 3 erster Unterabsatz Buchstabe a der Verordnung (EU) Nr. 600/2014 zu erfolgen.
+(2) Öffentlichen Schuldtiteln der Republik Österreich gleichgehalten sind öffentliche Schuldtitel eines oder mehrerer österreichischer Bundesländer.
+
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40272897","since":"2025-12-01","amended_by":"BGBl. II Nr. 254/2025"} -->
+<!-- {"label":"§ 7","id":"NOR40277636","since":"2026-05-04","amended_by":"BGBl. II Nr. 108/2026"} -->
 
 **3. Abschnitt**
 **Schlussbestimmungen**
 **Verweise**
 § 7. Soweit in dieser Verordnung auf Bundesgesetze oder Unionsrecht verwiesen wird, sind diese in der nachfolgend genannten Fassung anzuwenden:
-- 1. Wertpapieraufsichtsgesetz 2018 – WAG 2018, BGBl. I Nr. 107/2017, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2025;
+- 1. Wertpapieraufsichtsgesetz 2018 – WAG 2018, BGBl. I Nr. 107/2017, in der Fassung des Bundesgesetzes BGBl. I Nr. 27/2026;
 - 2. Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, in der Fassung der Richtlinie (EU) 2024/790, ABl. Nr. L 2024/790 vom 08.03.2024;
-- 3. Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 15.05.2014 S. 84, in der Fassung der Verordnung (EU) 2024/2809, ABl. Nr. L 2024/2809 vom 14.11.2024;
+- 3. Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84, in der Fassung der Verordnung (EU) 2024/2809, ABl. Nr. L 2024/2809 vom 14.11.2024;
 - 4. Delegierten Verordnung (EU) 2017/587 zur Ergänzung der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente durch technische Regulierungsstandards mit Transparenzanforderungen für Handelsplätze und Wertpapierfirmen in Bezug auf Aktien, Aktienzertifikate, börsengehandelte Fonds, Zertifikate und andere vergleichbare Finanzinstrumente und mit Ausführungspflichten in Bezug auf bestimmte Aktiengeschäfte an einem Handelsplatz oder über einen systematischen Internalisierer, ABl. Nr. L 87 vom 31.03.2017 S. 387, in der Fassung der Delegierten Verordnung (EU) 2025/1246, ABl. Nr. L 2025/1246 vom 03.11.2025;
-- 5. Delegierte Verordnung (EU) 2017/583 zur Ergänzung der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente durch technische Regulierungsstandards zu den Transparenzanforderungen für Handelsplätze und Wertpapierfirmen in Bezug auf Anleihen, strukturierte Finanzprodukte, Emissionszertifikate und Derivate, ABl. Nr. L 87 vom 31.03.2017 S. 229, in der Fassung der Delegierten Verordnung (EU) 2025/1245, ABl. Nr. L 2025/1246 vom 03.11.2025.
+- 5. Delegierte Verordnung (EU) 2017/583 zur Ergänzung der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente durch technische Regulierungsstandards zu den Transparenzanforderungen für Handelsplätze und Wertpapierfirmen in Bezug auf Anleihen, strukturierte Finanzprodukte, Emissionszertifikate und Derivate, ABl. Nr. L 87 vom 31.03.2017 S. 229, in der Fassung der Delegierten Verordnung (EU) 2025/1246, ABl. Nr. L 2025/1246 vom 03.11.2025.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40277637","since":"2026-05-01","amended_by":"BGBl. II Nr. 108/2026"} -->
