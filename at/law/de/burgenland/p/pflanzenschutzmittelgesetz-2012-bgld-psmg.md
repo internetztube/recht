@@ -345,17 +345,3 @@ Die Landesregierung hat den Behörden des Bundes die zur Erfüllung unionsrechtl
 **Übergangsbestimmungen**
 (1) Pflanzenschutzmittel gemäß § 3 Abs. 4 des Pflanzenschutzmittelgesetzes 1997 dürfen unter der Voraussetzung, dass die Zulassung im Herkunftsland noch aufrecht ist und die Konformität mit den Rechtsvorschriften der Europäischen Union gegeben ist, bis längstens 31. Dezember 2014 beseitigt, gelagert und verbraucht werden.
 (2) Bis 25. November 2015 dürfen Pflanzenschutzmittel von Verwenderinnen oder Verwendern, die sachkundig im Sinne des § 3 Abs. 2 und 3 und § 11 Abs. 1 und 2 des Burgenländischen Pflanzenschutzmittelgesetzes, LGBl. Nr. 32/1995, in der Fassung des Gesetzes LGBl. Nr. 57/2006, sind, ohne Ausbildungsbescheinigung gemäß § 5 verwendet werden.
-
-## § 21
-<!-- {"label":"§ 21","id":"LBG40028461","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
-
-**§ 21**
-**Inkrafttreten, Außerkrafttreten**
-(1) Dieses Gesetz tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
-(2) Mit Inkrafttreten dieses Gesetzes tritt das Gesetz über die Verwendung von Pflanzenschutzmitteln in der Landwirtschaft (Burgenländisches Pflanzenschutzmittelgesetz), LGBl. Nr. 32/1995, in der Fassung des Gesetzes LGBl. Nr. 57/2006, außer Kraft.
-(3) § 5 Abs. 3 und 7, § 10 Abs. 1, § 11 Abs. 4, § 12 Abs. 4 und § 18 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
-(4) § 5 Abs. 10, § 7 Abs. 1, § 17 Abs. 2 und 3 und § 19 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 45/2014 treten mit der Kundmachung folgenden Tag in Kraft.
-(5) §§ 7, 17 Abs. 3 und § 19 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 23/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
-(6) § 7 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 31/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft.
-(7) § 17 Abs. 3 und § 19 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 16/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
-(8) § 7 Abs. 3 und § 10 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 58/2025 treten mit 1. September 2025 in Kraft.
