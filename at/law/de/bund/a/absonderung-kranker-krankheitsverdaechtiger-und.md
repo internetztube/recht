@@ -44,10 +44,10 @@ Auch sind, nach Infektionskrankheiten getrennt, für Kranke, Krankheitsverdächt
 Es kann angeordnet werden, daß den für die Wartung und Pflege notwendigen Personen ein eigener, mit dem Krankenraume unmittelbar verbundener sanitär einwandfreier Schlafraum zur Verfügung stehe.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40251247","since":"2023-02-28","amended_by":"BGBl. II Nr. 56/2023"} -->
+<!-- {"label":"§ 4","id":"NOR40277694","since":"2026-05-09","amended_by":"BGBl. II Nr. 114/2026"} -->
 
 **§ 4.**
-Bei Diphtherie, Abdominaltyphus, Paratyphus, Ruhr (Dysenterie), epidemischer Genickstarre, Flecktyphus, Blattern, asiatischer Cholera, Pest, Rückfalltyphus, gelbem Fieber, Rotz der Poliomyelitis anterior acuta, SARS (Severe Acute Respiratory Syndrome),viralem hämorrhagischem Fieber oder MERS-CoV (Middle East Respiratory Syndrome Coronavirus/“neues Corona-Virus“) sind die Kranken oder Krankheitsverdächtigen abzusondern und Influenzainfektion mit dem Virus A/H5N1 oder einem anderen Vogelgrippevirus. Bei Wochenbettfieber, Aussatz (Lepra) oder Wutkrankheit und wenn eine besondere Gefahr der Übertragung besteht, auch bei ägyptischer Augenentzündung (Trachom) oder Milzbrand, sind die Kranken abzusondern oder nach den Umständen des Falles lediglich bestimmten Verkehrsbeschränkungen zu unterwerfen. Bei Masern oder Mpox sind die Kranken und Krankheitsverdächtigen abzusondern oder nach den Umständen des Falles lediglich bestimmten Verkehrsbeschränkungen zu unterwerfen.
+Bei Diphtherie, Abdominaltyphus, Paratyphus, Ruhr (Dysenterie), epidemischer Genickstarre, Flecktyphus, Blattern, asiatischer Cholera, Pest, Rückfalltyphus, gelbem Fieber, Rotz der Poliomyelitis anterior acuta, SARS (Severe Acute Respiratory Syndrome),viralem hämorrhagischem Fieber oder MERS-CoV (Middle East Respiratory Syndrome Coronavirus/“neues Corona-Virus“) sind die Kranken oder Krankheitsverdächtigen abzusondern und Influenzainfektion mit dem Virus A/H5N1 oder einem anderen Vogelgrippevirus. Bei Wochenbettfieber, Aussatz (Lepra) oder Wutkrankheit und wenn eine besondere Gefahr der Übertragung besteht, auch bei ägyptischer Augenentzündung (Trachom) oder Milzbrand, sind die Kranken abzusondern oder nach den Umständen des Falles lediglich bestimmten Verkehrsbeschränkungen zu unterwerfen. Bei von Mensch zu Mensch übertragbaren Hanta-Virus-Infektionen, Masern oder Mpox sind die Kranken und Krankheitsverdächtigen abzusondern oder nach den Umständen des Falles lediglich bestimmten Verkehrsbeschränkungen zu unterwerfen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12129139","since":"1915-02-23"} -->
@@ -111,7 +111,7 @@ Die von der politischen Bezirksbehörde auf Grund des § 21 des Gesetzes verfüg
 Diese Tafeln sind an augenfälligen Stellen anzubringen und bei Nacht entsprechend zu beleuchten.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40253156","since":"2023-06-02","amended_by":"BGBl. II Nr. 159/2023"} -->
+<!-- {"label":"§ 12","id":"NOR40277695","since":"2026-05-09","amended_by":"BGBl. II Nr. 114/2026"} -->
 
 **§ 12.**
 (1) Diese Verordnung tritt am Tage der Kundmachung in Kraft.
@@ -121,6 +121,7 @@ Diese Tafeln sind an augenfälligen Stellen anzubringen und bei Nacht entspreche
 (5) Anlage I in der Fassung der Verordnung BGBl. II Nr. 414/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (6) § 4 in der Fassung der Verordnung BGBl. II Nr. 56/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (7) § 4a in der Fassung der Verordnung BGBl. II Nr. 159/2023 tritt mit Ablauf des 30. Juni 2023 außer Kraft.
+(8) § 4 in der Fassung der Verordnung BGBl. II Nr. 114/2026 tritt mit dem der Kundmachung folgenden Tag in Kraft. Mit 1. Jänner 2027 tritt § 4 wieder in der Fassung der Verordnung BGBl. II Nr. 56/2023 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40248322","since":"2022-11-16","amended_by":"BGBl. II Nr. 414/2022"} -->
