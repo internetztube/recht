@@ -13,11 +13,11 @@ language_status: "official"
 # Ausländerbeschäftigungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40260386","since":"2024-02-20","amended_by":"BGBl. II Nr. 59/2024"} -->
+<!-- {"label":"§ 1","id":"NOR40277701","since":"2026-05-12","amended_by":"BGBl. II Nr. 117/2026"} -->
 
 § 1. Vom Geltungsbereich des Ausländerbeschäftigungsgesetzes sind ausgenommen:
 - 1. das ausländische Personal des auf Grund eines Übereinkommens zwischen den Vereinten Nationen und der Österreichischen Bundesregierung errichteten Europäischen Zentrums für Ausbildung und Forschung auf dem Gebiet der sozialen Wohlfahrt (BGBl. Nr. 31/1982) hinsichtlich seiner wissenschaftlichen, pädagogischen, kulturellen und sozialen Tätigkeiten im Rahmen dieses Zentrums;
-- 2. das ausländische Lehrpersonal hinsichtlich seiner pädagogischen Tätigkeiten einschließlich der Betreuung der Vorschulstufen ab dem dritten Lebensjahr an der Internationalen Schule in Wien, an der Amerikanischen Internationalen Schule in Wien, an der Danube International School, an der Graz International and Bilingual School, an der Linz International School Auhof, an der Anton-Bruckner-International-School, an der American International School Salzburg, an der Vienna Elementary School, an der Vienna European School, an der Amadeus International School Vienna, an der Japanischen Internationalen Schule in Wien, an der International School Carinthia, am Akademischen Gymnasium Innsbruck, an der Lauder Business School und an den Schulen des Lauder Chabad Campus;
+- 2. das ausländische Lehrpersonal hinsichtlich seiner pädagogischen Tätigkeiten einschließlich der Betreuung der Vorschulstufen ab dem dritten Lebensjahr an der Internationalen Schule in Wien, an der Amerikanischen Internationalen Schule in Wien, an der Danube International School, an der Graz International and Bilingual School, an der Linz International School Auhof, an der Anton-Bruckner-International-School, an der American International School Salzburg, an der Vienna Elementary School, an der Vienna European School, an der Amadeus International School Vienna, an der Japanischen Internationalen Schule in Wien, an der International School Carinthia, am Akademischen Gymnasium Innsbruck, an der Volksschule Saggen Siebererschule, an der Volksschule Kufstein Sparchen, an der International School Kufstein Tirol, an der Lauder Business School und an den Schulen des Lauder Chabad Campus;
 - 3. Ausländer hinsichtlich ihrer Tätigkeit als Austauschlehrer und Sprachassistenten an Unterrichtsanstalten und Universitäten im Rahmen zwischenstaatlicher Abkommen und Austauschprogramme;
 - 4. Ausländer hinsichtlich ihrer technischen Tätigkeiten im Rahmen zwischenstaatlicher Abkommen über den Luftverkehr;
 - 5. ausländische Studenten oder Absolventen im Rahmen eines auf Gegenseitigkeit beruhenden Austauschprogrammes, sofern der Austausch über Vereine, bei denen entweder eine österreichische Hochschule Mitglied ist oder welche in Zusammenarbeit mit einer österreichischen Hochschule tätig sind, abgewickelt wird;
@@ -25,6 +25,10 @@ language_status: "official"
   - a) eine Ausbildung in einem Pflegeassistenzberuf oder im gehobenen Dienst für Gesundheits- und Krankenpflege nach den Bestimmungen des Bundesgesetzes über Gesundheits- und Krankenpflegeberufe – GuKG, BGBl. I Nr. 108/1997, oder
   - b) eine Ausbildung in einem Sozialbetreuungsberuf im Sinne der Vereinbarung gemäß Artikel 15a B-VG zwischen dem Bund und den Ländern über Sozialbetreuungsberufe, BGBl. I Nr. 55/2005, einschließlich der Ausbildungen an Höheren Lehranstalten für Pflege und Sozialbetreuung (§§ 83 oder 84 Schulorganisationsgesetz- SchOG, BGBl. Nr. 242/1962) oder an Fachschulen für Sozialberufe bzw. an Fachschulen für Sozialberufe mit Pflegevorbereitung (§§ 63 oder 63a SchOG)
 absolviert haben und zur Berufsausübung berechtigt sind;
+- 6a. Ausländerinnen und Ausländer, die in Österreich im Rahmen
+  - a) eines Nostrifikationsverfahrens nach dem Gesundheits- und Krankenpflegegesetz (GuKG) oder
+  - b) einer Ausbildung nach dem Gesundheits- und Krankenpflegegesetz (GuKG)
+ein im Nostrifikationsbescheid oder im Lehrplan vorgeschriebenes Berufspraktikum absolvieren;
 - 7. Ausländer hinsichtlich ihrer Lehr- oder Forschungstätigkeit an Einrichtungen zur Durchführung von Fachhochschul-Studiengängen gemäß dem Bundesgesetz über Fachhochschul-Studiengänge, BGBl. Nr. 340/1993;
 - 8. Ausländer hinsichtlich ihrer militärfachlichen Tätigkeit an einer Dienststelle des Bundesministeriums für Landesverteidigung;
 - 9. Ausländer hinsichtlich ihrer wissenschaftlichen oder pädagogischen Tätigkeit oder im Rahmen ihrer Ausbildung an der Diplomatischen Akademie und an der Sicherheitsakademie (§ 10a SPG);
@@ -38,7 +42,7 @@ absolviert haben und zur Berufsausübung berechtigt sind;
 - 16. AusländerInnen, die seit mindestens drei Monaten zum Asylverfahren zugelassen sind, hinsichtlich der Erbringung von einfachen haushaltstypischen Dienstleistungen in Privathaushalten gemäß § 1 Abs. 1 des Dienstleistungsscheckgesetzes (DLSG), BGBl. I Nr. 45/2005.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40260387","since":"2024-02-20","amended_by":"BGBl. II Nr. 59/2024"} -->
+<!-- {"label":"§ 2","id":"NOR40277702","since":"2026-05-12","amended_by":"BGBl. II Nr. 117/2026"} -->
 
 § 2. (1) Diese Verordnung tritt mit 1. Oktober 1990 in Kraft.
 (2) § 1 Z 4, 7 und 8 in der Fassung der Verordnung BGBl. Nr. 729/1993 treten mit 1. November 1993 in Kraft.
@@ -52,4 +56,5 @@ absolviert haben und zur Berufsausübung berechtigt sind;
 (10) § 1 Z 6 und 12 in der Fassung der Verordnung BGBl. II Nr. 325/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (11) § 1 Z 2, 13, und 14 in der Fassung der Verordnung BGBl. II Nr. 176/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (12) § 1 Z 6 in der Fassung der Verordnung BGBl. II Nr. 13/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
-(11) (Anm.: gemeint: (13)) § 1 Z 14 und 14a in der Fassung der Verordnung BGBl. II Nr. 59/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(13) § 1 Z 14 und 14a in der Fassung der Verordnung BGBl. II Nr. 59/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(14) § 1 Z 2 und Z 6a in der Fassung der Verordnung BGBl. II Nr. 117/2026 treten mit dem der Kundmachung folgenden Tag in Kraft.
