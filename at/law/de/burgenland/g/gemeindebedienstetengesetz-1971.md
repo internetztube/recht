@@ -499,16 +499,17 @@ Disziplinarbehörden sind
 (4) Auf Gemeindebeamtinnen und Gemeindebeamte der Dienstklasse VII, deren Beförderung in die Dienstklasse VII vor dem 1. Jänner 2015 wirksam geworden ist, ist § 22 in der bis zum Ablauf des 31. Dezember 2014 geltenden Fassung weiterhin anzuwenden.
 
 ## § 46b
-<!-- {"label":"§ 46b","id":"LBG40025670","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
+<!-- {"label":"§ 46b","id":"LBG40029319","since":"2026-05-12","amended_by":"LGBl. Nr. 40/2026"} -->
 
 **§ 46b**
 **Umsetzungshinweise**
 Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 1. Richtlinie 2019/1152/EU über transparente und vorhersehbare Arbeitsbedingungen in der Europäischen Union, ABl. Nr. L 186 vom 11.07.2019 S. 105,
-- 2. Richtlinie 2019/1158/EU zur Vereinbarkeit von Beruf und Privatleben für Eltern und pflegende Angehörige und zur Aufhebung der Richtlinie 2010/18/EU, ABl. Nr. L 188 vom 12.07.2019 S. 79.
+- 2. Richtlinie 2019/1158/EU zur Vereinbarkeit von Beruf und Privatleben für Eltern und pflegende Angehörige und zur Aufhebung der Richtlinie 2010/18/EU, ABl. Nr. L 188 vom 12.07.2019 S. 79,
+- 3. Richtlinie 2024/1233/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaates aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. L 2024/1233, 30.04.2024.
 
 ## § 47
-<!-- {"label":"§ 47","id":"LBG40028125","since":"2025-05-24","amended_by":"LGBl. Nr. 35/2025"} -->
+<!-- {"label":"§ 47","id":"LBG40029320","since":"2026-05-12","amended_by":"LGBl. Nr. 40/2026"} -->
 
 **§ 47**
 **Inkrafttreten, Außerkrafttreten**
@@ -537,6 +538,7 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 (10) § 46b in der Fassung des Gesetzes LGBl. Nr. 35/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (11) § 32 Abs. 1a und § 46 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 34/2024 treten mit 1. Jänner 2024 in Kraft.
 (12) § 18 Abs. 2, §§ 18a und 22 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 35/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(13) § 46b in der Fassung des Gesetzes LGBl. Nr. 40/2026 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG12007431","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->
