@@ -169,7 +169,7 @@ Abs. 2 vorletzter Satz ist anzuwenden.
 § 10a. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40269613","since":"2025-06-18","amended_by":"BGBl. II Nr. 109/2025"} -->
+<!-- {"label":"§ 11","id":"NOR40277813","since":"2026-05-13","amended_by":"BGBl. II Nr. 120/2026"} -->
 
 § 11. (1) Diese Verordnung tritt mit 1. Dezember 2004 in Kraft.
 (2) Die Verordnung des Bundesministers für Unterricht und Kunst vom 29. Juni 1973 über die Einrechnung von Nebenleistungen in die Lehrverpflichtung der Bundeslehrer, BGBl. Nr. 346/1973 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000, und die Verordnung des Bundesministers für Unterricht, Kunst und Sport über das Ausmaß der Lehrverpflichtung der Bundeslehrer an Pädagogischen Akademien, Berufspädagogischen Akademien und Pädagogischen Instituten, BGBl. Nr. 688/1990 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000, treten mit Ablauf des 30. November 2004 außer Kraft.
@@ -182,4 +182,8 @@ Abs. 2 vorletzter Satz ist anzuwenden.
 (7) Der Titel, §§ 6, 6a, 7 und 10 in der Fassung der Verordnung BGBl. II Nr. 212/2014 treten mit 1. September 2014 in Kraft. § 6a in der Fassung der Verordnung BGBl. II Nr. 212/2014 tritt mit Ablauf des 31. August 2015 außer Kraft.
 (8) § 4 Abs. 2, § 6 Abs. 1, § 7, § 10 und § 10a in der Fassung der Verordnung BGBl. II Nr. 90/2017 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (9) Der Titel und § 5 in der Fassung der Verordnung BGBl. II Nr. 256/2019 treten mit 1. September 2019 in Kraft.
-(10) Der Titel sowie § 6 Abs. 4a und 6 in der Fassung der Verordnung BGBl. II Nr. 399/2021 treten mit 6. September 2021 in Kraft. § 6 Abs. 4a in der Fassung der Verordnung BGBl. II Nr. 399/2021 tritt mit Ablauf des 31. August 2027 außer Kraft.
+(10) Der Titel sowie § 6 Abs. 4a und 6 in der Fassung der Verordnung BGBl. II Nr. 399/2021 treten mit 6. September 2021 in Kraft.
+(11) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 120/2026 treten wie folgt in Kraft:
+- 1. § 1a Abs. 1 bis 3 und Abs. 5 bis 7 mit 1. September 2026,
+- 2. § 1a Abs. 4 mit 1. September 2027.
+§ 11 Abs. 10 zweiter Satz tritt mit dem der Kundmachung folgenden Tag außer Kraft.
