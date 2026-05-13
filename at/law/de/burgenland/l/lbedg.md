@@ -2206,7 +2206,7 @@ Abweichend von § 64 tritt der Verfall von Erholungsurlaub, dessen Verbrauch aus
 Auf Bedienstete gemäß § 2 Abs. 1, die zum Ausbildungs- oder Präsenzdienst einberufen oder zum Zivildienst zugewiesen werden, ist das Arbeitsplatz-Sicherungsgesetz 1991 sinngemäß anzuwenden.
 
 ## § 143
-<!-- {"label":"§ 143","id":"LBG40027479","since":"2024-12-20","amended_by":"LGBlTir. Nr. 104/2024"} -->
+<!-- {"label":"§ 143","id":"LBG40029311","since":"2026-05-13","amended_by":"LGBl. Nr. 40/2026"} -->
 
 **§ 143**
 **Umsetzungshinweise**
@@ -2222,16 +2222,16 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 9. Richtlinie 2010/18/EG zur Durchführung der von BUSINESSEUROPE, UEAPME, CEEP und EGB geschlossenen überarbeiteten Rahmenvereinbarung über den Elternurlaub und zur Aufhebung der Richtlinie 96/34/EG, ABl. Nr. L 68 vom 18.03.2010 S. 13,
 - 10. Richtlinie 2011/51/EU zur Änderung der Richtlinie 2003/109/EG zur Erweiterung ihres Anwendungsbereichs auf Personen, die internationalen Schutz genießen, ABl. Nr. L 132 vom 19.05.2011 S. 1,
 - 11. Richtlinie 2011/95/EU über Normen für die Anerkennung von Drittstaatsangehörigen oder Staatenlosen als Personen mit Anspruch auf internationalen Schutz, für einen einheitlichen Status für Flüchtlinge oder für Personen mit Anrecht auf subsidiären Schutz und für den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 337 vom 20.12.2011 S. 9,
-- 12. Richtlinie 2011/98/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaats aufzuhalten und zu arbeiten, sowie ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. Nr. L 343 vom 23.12.2011 S. 1,
-- 13. Richtlinie 2011/93/EU zur Bekämpfung des sexuellen Missbrauchs und der sexuellen Ausbeutung von Kindern sowie der Kinderpornografie sowie zur Ersetzung des Rahmenbeschlusses 2004/68/JI des Rates, ABl. Nr. L 335 vom 17.12.2011 S. 1, in der Fassung der Berichtigung, ABl. Nr. L 018 vom 21.01.2012 S. 7,
-- 14. Richtlinie 2019/1937/EU zum Schutz von Personen, die Verstöße gegen das Unionsrecht melden, ABl. Nr. L 305 vom 26.11.2019 S. 17,
-- 15. Richtlinie 2019/1152/EU über transparente und vorhersehbare Arbeitsbedingungen in der Europäischen Union, ABl. Nr. L 186 vom 11.07.2019 S. 105,
-- 16. Richtlinie 2019/1158/EU zur Vereinbarkeit von Beruf und Privatleben für Eltern und pflegende Angehörige und zur Aufhebung der Richtlinie 2010/18/EU, ABl. Nr. L 188 vom 12.07.2019 S. 79,
-- 17. Richtlinie 2021/1883/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangenhörigen zur Ausübung einer hoch qualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG des Rates, ABl. Nr. L 382 vom 28.10.2021 S. 1.
-- 18. Richtlinie 2022/2041/EU über angemessene Mindestlöhne in der Europäischen Union, ABl. Nr. L 275 vom 25.10.2022 S. 33.
+- 12. Richtlinie 2011/93/EU zur Bekämpfung des sexuellen Missbrauchs und der sexuellen Ausbeutung von Kindern sowie der Kinderpornografie sowie zur Ersetzung des Rahmenbeschlusses 2004/68/JI des Rates, ABl. Nr. L 335 vom 17.12.2011 S. 1, in der Fassung der Berichtigung, ABl. Nr. L 018 vom 21.01.2012 S. 7,
+- 13. Richtlinie 2019/1937/EU zum Schutz von Personen, die Verstöße gegen das Unionsrecht melden, ABl. Nr. L 305 vom 26.11.2019 S. 17,
+- 14. Richtlinie 2019/1152/EU über transparente und vorhersehbare Arbeitsbedingungen in der Europäischen Union, ABl. Nr. L 186 vom 11.07.2019 S. 105,
+- 15. Richtlinie 2019/1158/EU zur Vereinbarkeit von Beruf und Privatleben für Eltern und pflegende Angehörige und zur Aufhebung der Richtlinie 2010/18/EU, ABl. Nr. L 188 vom 12.07.2019 S. 79,
+- 16. Richtlinie 2021/1883/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangenhörigen zur Ausübung einer hoch qualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG des Rates, ABl. Nr. L 382 vom 28.10.2021 S. 1,
+- 17. Richtlinie 2022/2041/EU über angemessene Mindestlöhne in der Europäischen Union, ABl. Nr. L 275 vom 25.10.2022 S. 33,
+- 18. Richtlinie 2024/1233/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaates aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. L 2024/1233, 30.04.2024.
 
 ## § 144
-<!-- {"label":"§ 144","id":"LBG40028379","since":"2025-09-01"} -->
+<!-- {"label":"§ 144","id":"LBG40029312","since":"2026-05-13","amended_by":"LGBl. Nr. 40/2026"} -->
 
 **§ 144**
 **Inkrafttreten, Außerkrafttreten**
@@ -2269,6 +2269,7 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 2. § 13 Abs. 2 und § 141 mit dem der Kundmachung folgenden Tag.
 (20) § 68 in der Fassung des Gesetzes LGBl. Nr. 55/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (21) Das Inhaltsverzeichnis, §§ 17, 33 Abs. 1 und § 138 in der Fassung des Gesetzes LGBl. Nr. 58/2025 treten mit 1. September 2025 in Kraft.
+(22) § 143 in der Fassung des Gesetzes LGBl. Nr. 40/2026 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40029501","since":"2026-01-01","amended_by":"LGBl. Nr. 50/2026"} -->

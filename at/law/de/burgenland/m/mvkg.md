@@ -552,17 +552,18 @@ Dieses Gesetz ist in jeder Dienststelle des Landes, einer Gemeinde und eines Gem
 - 7. Zivilprozessordnung - ZPO, RGBl. Nr. 113/1895, in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2015.
 
 ## § 44
-<!-- {"label":"§ 44","id":"LBG40025653","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
+<!-- {"label":"§ 44","id":"LBG40029323","since":"2026-05-13","amended_by":"LGBl. Nr. 40/2026"} -->
 
 **§ 44**
 **Richtlinienumsetzung**
 Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 1. Richtlinie 96/34/EG zu der von UNICE, CEEP und EGB geschlossenen Rahmenvereinbarung über Elternurlaub, ABl. Nr. L 145 vom 19.06.1996 S. 4,
 - 2. Richtlinie 2019/1152/EU über transparente und vorhersehbare Arbeitsbedingungen in der Europäischen Union, ABl. Nr. L 186 vom 11.07.2019 S. 105,
-- 3. Richtlinie 2019/1158/EU zur Vereinbarkeit von Beruf und Privatleben für Eltern und pflegende Angehörige und zur Aufhebung der Richtlinie 2010/18/EU, ABl. Nr. L 188 vom 12.07.2019 S. 79.
+- 3. Richtlinie 2019/1158/EU zur Vereinbarkeit von Beruf und Privatleben für Eltern und pflegende Angehörige und zur Aufhebung der Richtlinie 2010/18/EU, ABl. Nr. L 188 vom 12.07.2019 S. 79,
+- 4. Richtlinie 2024/1233/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaates aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. L 2024/1233, 30.04.2024.
 
 ## § 45
-<!-- {"label":"§ 45","id":"LBG40028393","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
+<!-- {"label":"§ 45","id":"LBG40029324","since":"2026-05-13","amended_by":"LGBl. Nr. 40/2026"} -->
 
 **§ 45**
 **Inkrafttreten, Außerkrafttreten**
@@ -579,3 +580,4 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 (9) § 21 Abs. 1 und 2, § 22 Abs. 3, § 27 Abs. 1 und § 44 in der Fassung des Gesetzes LGBl. Nr. 35/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (10) § 19 Abs. 1, 1a, 1b und 3a, § 20 Abs. 1 und 2, § 21 Abs. 1, 3, 4 und 7, § 27 Abs. 2, § 29 Abs. 1 und 2, § 33 Abs. 1, § 34 Abs. 4, § 36 Abs. 1, 1a und 3 in der Fassung des Gesetzes LGBl. Nr. 14/2024 treten mit dem der Kundmachung folgenden Tag in Kraft und gelten für Mütter (Adoptiv- und Pflegemütter) und Väter, deren Kinder ab diesem Zeitpunkt geboren (adoptiert oder in unentgeltliche Pflege genommen) werden.
 (11) Das Inhaltsverzeichnis, § 16 Abs. 2 und die Überschrift zu § 45 in der Fassung des Gesetzes LGBl. Nr. 58/2025 treten mit 1. September 2025 in Kraft.
+(12) § 44 in der Fassung des Gesetzes LGBl. Nr. 40/2026 tritt mit dem der Kundmachung folgenden Tag in Kraft.

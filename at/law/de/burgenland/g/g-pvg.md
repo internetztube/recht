@@ -541,14 +541,17 @@ Soweit in diesem Gesetz auf andere Gesetze verwiesen wird und nicht ausdrücklic
 - 4. Vertragsbedienstetengesetz 1948, BGBl. Nr. 86, in der für die Gemeindevertragsbediensteten jeweils geltenden Fassung.
 
 ## § 40a
-<!-- {"label":"§ 40a","id":"LBG40026312","since":"2024-03-28","amended_by":"LGBl. Nr. 16/2024"} -->
+<!-- {"label":"§ 40a","id":"LBG40029329","since":"2026-05-13","amended_by":"LGBl. Nr. 40/2026"} -->
 
 **§ 40a**
 **Umsetzungshinweis**
-Mit diesem Gesetz wird die Richtlinie 2021/1883/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangenhörigen zur Ausübung einer hoch qualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG des Rates, ABl. Nr. L 382 vom 28.10.2021 S. 1, umgesetzt.
+Mit diesem Gesetz werden folgende Rechtsakte der Europäischen Union umgesetzt:
+- 1. Richtlinie 2021/1883/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zur Ausübung einer hoch qualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG des Rates, ABl. Nr. L 382 vom 28.10.2021 S. 1,
+- 2. Richtlinie 2022/2041/EU über angemessene Mindestlöhne in der Europäischen Union, ABl. Nr. L 275 vom 25.10.2022 S. 33,
+- 3. Richtlinie 2024/1233/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaates aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. L 2024/1233, 30.04.2024.
 
 ## § 41
-<!-- {"label":"§ 41","id":"LBG40028358","since":"2025-08-31","amended_by":"LGBl. Nr. 58/2025"} -->
+<!-- {"label":"§ 41","id":"LBG40029330","since":"2026-05-13","amended_by":"LGBl. Nr. 40/2026"} -->
 
 **§ 41**
 **Wirksamkeitsbeginn**
@@ -558,6 +561,7 @@ Mit diesem Gesetz wird die Richtlinie 2021/1883/EU über die Bedingungen für di
 (4) § 29 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 40/2018 tritt mit 25. Mai 2018 in Kraft.
 (5) § 40a in der Fassung des Gesetzes LGBl. Nr. 16/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (6) § 30 in der Fassung des Gesetzes LGBl. Nr. 58/2025 tritt mit 1. September 2025 in Kraft.
+(7) § 40a in der Fassung des Gesetzes LGBl. Nr. 40/2026 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40003174","since":"2002-11-01","amended_by":"LGBl. Nr. 102/2002"} -->

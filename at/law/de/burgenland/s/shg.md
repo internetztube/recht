@@ -672,7 +672,7 @@ Ansprüche auf Leistungen der Sozialhilfe dürfen weder gepfändet noch verpfän
 (2) Verweise in diesem Gesetz auf landesrechtliche Regelungen sind - sofern keine besonderen Anordnungen getroffen wurden - als Verweise auf die jeweils geltende Fassung zu verstehen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"LBG40026492","since":"2024-10-01"} -->
+<!-- {"label":"§ 50","id":"LBG40029291","since":"2026-05-13","amended_by":"LGBl. Nr. 40/2026"} -->
 
 **§ 50**
 **Umsetzungshinweise**
@@ -681,10 +681,11 @@ Durch dieses Gesetz werden folgende Rechtsakte der Europäischen Union umgesetzt
 - 2. Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, ABl. Nr. L 158 vom 30.04.2004 S. 77;
 - 3. Richtlinie 2011/51/EU zur Änderung der Richtlinie 2003/109/EG zur Erweiterung ihres Anwendungsbereichs auf Personen, die internationalen Schutz genießen, ABl. Nr. L 132 vom 19.05.2011 S. 1;
 - 4. Richtlinie 2011/95/EU über Normen für die Anerkennung von Drittstaatsangehörigen oder Staatenlosen als Personen mit Anspruch auf internationalen Schutz für einen einheitlichen Status für Flüchtlinge oder für Personen mit Anrecht auf subsidiären Schutz und für den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 337 vom 20.12.2011 S. 9;
-- 5. Richtlinie 2021/1883/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zur Ausübung einer hochqualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG, ABl. Nr. L 382 vom 28.10.2021 S. 1.
+- 5. Richtlinie 2021/1883/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zur Ausübung einer hochqualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG, ABl. Nr. L 382 vom 28.10.2021 S. 1;
+- 6. Richtlinie 2024/1233/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaates aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. L 2024/1233, 30.04.2024.
 
 ## § 51
-<!-- {"label":"§ 51","id":"LBG40028983","since":"2025-12-30","amended_by":"LGBl. Nr. 108/2025"} -->
+<!-- {"label":"§ 51","id":"LBG40029292","since":"2026-05-13","amended_by":"LGBl. Nr. 40/2026"} -->
 
 **§ 51**
 **Inkrafttreten, Außerkrafttreten**
@@ -698,3 +699,4 @@ Durch dieses Gesetz werden folgende Rechtsakte der Europäischen Union umgesetzt
 - 5. Verordnung über die Geschäftsordnung für den Sozialhilfebeirat, LGBl. Nr. 15/2000;
 - 6. Verordnung, mit der die Mindestanforderungen betreffend die baulichen Voraussetzungen, die Ausstattung und Größe der Gebäude und Räume sowie die zur Sicherung einer fachgerechten Sozialhilfe notwendigen therapeutischen und personellen Voraussetzungen für Wohn- und Tagesheime nach dem Burgenländischen Sozialhilfegesetz 2000 geregelt werden, LGBl. Nr. 13/2000, in der Fassung der Verordnung LGBl. Nr. 79/2008.
 (4) § 10 Abs. 3, § 15 Abs. 1, § 30 Abs. 3a und § 49 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 108/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(5) § 50 in der Fassung des Gesetzes LGBl. Nr. 40/2026 tritt mit dem der Kundmachung folgenden Tag in Kraft.

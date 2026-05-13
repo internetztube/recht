@@ -412,14 +412,17 @@ Die Bediensteten dürfen in der Ausübung ihrer Rechte in der Dienststellenversa
 (4) Die bestehende Provisorische Personalvertretung ist zur Mitwirkung an der Vorbereitung und Durchführung der ersten Wahl heranzuziehen.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"LBG40026310","since":"2024-03-28","amended_by":"LGBl. Nr. 16/2024"} -->
+<!-- {"label":"§ 31a","id":"LBG40029327","since":"2026-05-13","amended_by":"LGBl. Nr. 40/2026"} -->
 
 **§ 31a**
 **Umsetzungshinweis**
-Mit diesem Gesetz wird die Richtlinie 2021/1883/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsagenhörigen zur Ausübung einer hoch qualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG des Rates, ABl. Nr. L 382 vom 28.10.2021 S. 1, umgesetzt.
+Mit diesem Gesetz werden folgende Rechtsakte der Europäischen Union umgesetzt:
+- 1. Richtlinie 2021/1883/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zur Ausübung einer hoch qualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG des Rates, ABl. Nr. L 382 vom 28.10.2021 S. 1,
+- 2. Richtlinie 2022/2041/EU über angemessene Mindestlöhne in der Europäischen Union, ABl. Nr. L 275 vom 25.10.2022 S. 33,
+- 3. Richtlinie 2024/1233/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaates aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. L 2024/1233, 30.04.2024.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40028381","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
+<!-- {"label":"§ 32","id":"LBG40029328","since":"2026-05-13","amended_by":"LGBl. Nr. 40/2026"} -->
 
 **Inkrafttreten und Außerkrafttreten**
 **§ 32**
@@ -430,3 +433,4 @@ Mit diesem Gesetz wird die Richtlinie 2021/1883/EU über die Bedingungen für di
 (5) § 28 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 75/2018 tritt mit 1. März 2011 in Kraft. § 28 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 75/2018 ist erstmals auf jene Vertrauenspersonen anzuwenden, die im Jahr 2011 gewählt wurden.
 (6) § 13 Abs. 5 und § 31a in der Fassung des Gesetzes LGBl. Nr. 16/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (7) § 25 in der Fassung des Gesetzes LGBl. Nr. 58/2025 tritt mit 1. September 2025 in Kraft.
+(8) § 31a in der Fassung des Gesetzes LGBl. Nr. 40/2026 tritt mit dem der Kundmachung folgenden Tag in Kraft.

@@ -904,8 +904,15 @@ Das Land hat die Landwirtschaftskammer entsprechend dem Aufwand, der für die in
 (5) Die gemäß § 26 Abs. 2 des Gesetzes über die Errichtung einer Landwirtschaftskammer für das Burgenland, LGBl. Nr. 71/1926, zuletzt geändert mit Gesetz LGBl. Nr. 17/1998, erlassenen Vorschriften über den Pensionsfonds gelten für jene Bediensteten weiter, deren Pensionsansprüche nach diesen Vorschriften bestehen, sofern mit ihnen nicht einvernehmlich andere Regelungen getroffen wurden.
 (6) § 21 Abs. 7 und § 23 Abs. 6 gelten sinngemäß auch für solche Personen, die im Zeitpunkt des Inkrafttretens dieser Bestimmung bereits einen Anspruch auf Leistungen, etwa auch aufgrund einer Vereinbarung gemäß § 23 Abs. 5 oder § 110 Abs. 5, erworben oder solche Leistungen bereits bezogen haben oder daraus eine entsprechende Anwartschaft auf eine künftige Ruhegenussleistung erworben haben.
 
+## § 110a
+<!-- {"label":"§ 110a","id":"LBG40029286","since":"2026-05-13","amended_by":"LGBl. Nr. 40/2026"} -->
+
+**§ 110a**
+**Umsetzungshinweis**
+Mit dem Gesetz wird die Richtlinie 2024/1233/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaates aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. L 2024/1233, 30.04.2024, umgesetzt.
+
 ## § 111
-<!-- {"label":"§ 111","id":"LBG40027180","since":"2024-11-19","amended_by":"LGBl. Nr. 81/2024"} -->
+<!-- {"label":"§ 111","id":"LBG40029284","since":"2026-05-13","amended_by":"LGBl. Nr. 40/2026"} -->
 
 **§ 111**
 **Inkrafttreten, Außerkrafttreten**
@@ -921,3 +928,4 @@ Das Land hat die Landwirtschaftskammer entsprechend dem Aufwand, der für die in
 (10) In der Fassung des Gesetzes LGBl. Nr. 81/2024 treten in Kraft:
 - 1. § 27 mit dem der Kundmachung folgenden Tag;
 - 2. das Inhaltsverzeichnis, § 3 Abs. 3, § 5 Abs. 1, §§ 10, 12 Abs. 1, § 17 Abs. 4 und § 22 Abs. 2, 3 und 4 mit 1. Jänner 2025; gleichzeitig treten das 2. und 3. Hauptstück samt Überschriften sowie die §§ 29 bis 108 und die Anlagen 1 bis 4 außer Kraft.
+(11) Das Inhaltsverzeichnis und § 110a in der Fassung des Gesetzes LGBl. Nr. 40/2026 treten mit dem der Kundmachung folgenden Tag in Kraft.

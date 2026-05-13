@@ -276,7 +276,7 @@ Die Gemeinden haben die in diesem Abschnitt geregelten Angelegenheiten im eigene
 - 3. Zustellgesetz - ZustG, BGBl. Nr. 200/1982, in der Fassung des Bundesgesetzes BGBl. I Nr. 205/2022.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40028568","since":"2025-09-26","amended_by":"LGBl. Nr. 68/2025"} -->
+<!-- {"label":"§ 14","id":"LBG40029295","since":"2026-05-13","amended_by":"LGBl. Nr. 40/2026"} -->
 
 **§ 14**
 **Umsetzungshinweise**
@@ -288,16 +288,16 @@ Durch dieses Gesetz werden in österreichisches Recht umgesetzt:
 - 5. (Anm.: entfallen mit LGBl. Nr. 16/2024)
 - 6. die Richtlinie 2011/51/EU zur Änderung der Richtlinie 2003/109/EG zur Erweiterung ihres Anwendungsbereiches auf Personen, die internationalen Schutz genießen, ABl. Nr. L 132 vom 19.05.2011 S. 1;
 - 7. die Richtlinie 2011/95/EU über Normen für die Anerkennung von Drittstaatsangehörigen oder Staatenlosen als Personen mit Anspruch auf internationalen Schutz, für einen einheitlichen Status für Flüchtlinge oder für Personen mit Anrecht auf subsidiären Schutz und für den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 337 vom 20.12.2011 S. 9;
-- 8. die Richtlinie 2011/98/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaats aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. Nr. L 343 vom 23.12.2011 S. 1;
-- 9. die Richtlinie 2013/55/EU zur Änderung der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen und der Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems („IMI-Verordnung“), ABl. Nr. L 354 vom 28.12.2013 S. 132;
-- 10. die Richtlinie 2014/36/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zwecks Beschäftigung als Saisonarbeitnehmer, ABl. Nr. L 094 vom 28.03.2014 S. 375;
-- 11. die Richtlinie 2014/66/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen im Rahmen eines unternehmensinternen Transfers, ABl. Nr. L 157 vom 27.05.2014 S. 1;
-- 12. die Richtlinie 2016/801/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zu Forschungs- oder Studienzwecken, zur Absolvierung eines Praktikums, zur Teilnahme an einem Freiwilligendienst, Schüleraustauschprogrammen oder Bildungsvorhaben und zur Ausübung einer Au-pair-Tätigkeit, ABl. Nr. L 132 vom 21.05.2016 S. 21;
-- 13. Richtlinie 2018/958/EU über eine Verhältnismäßigkeitsprüfung vor Erlass neuer Berufsreglementierungen, ABl. Nr. L 173 vom 09.07.2018 S. 25;
-- 14. Richtlinie 2021/1883/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zur Ausübung einer hoch qualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG des Rates, ABl. Nr. L 382 vom 28.10.2021 S. 1.
+- 8. die Richtlinie 2013/55/EU zur Änderung der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen und der Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems („IMI-Verordnung“), ABl. Nr. L 354 vom 28.12.2013 S. 132;
+- 9. die Richtlinie 2014/36/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zwecks Beschäftigung als Saisonarbeitnehmer, ABl. Nr. L 094 vom 28.03.2014 S. 375;
+- 10. die Richtlinie 2014/66/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen im Rahmen eines unternehmensinternen Transfers, ABl. Nr. L 157 vom 27.05.2014 S. 1;
+- 11. die Richtlinie 2016/801/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zu Forschungs- oder Studienzwecken, zur Absolvierung eines Praktikums, zur Teilnahme an einem Freiwilligendienst, Schüleraustauschprogrammen oder Bildungsvorhaben und zur Ausübung einer Au-pair-Tätigkeit, ABl. Nr. L 132 vom 21.05.2016 S. 21;
+- 12. Richtlinie 2018/958/EU über eine Verhältnismäßigkeitsprüfung vor Erlass neuer Berufsreglementierungen, ABl. Nr. L 173 vom 09.07.2018 S. 25;
+- 13. Richtlinie 2021/1883/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zur Ausübung einer hoch qualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG des Rates, ABl. Nr. L 382 vom 28.10.2021 S. 1;
+- 14. Richtlinie 2024/1233/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaates aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. L 2024/1233, 30.04.2024.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40028569","since":"2025-09-26","amended_by":"LGBl. Nr. 68/2025"} -->
+<!-- {"label":"§ 15","id":"LBG40029296","since":"2026-05-13","amended_by":"LGBl. Nr. 40/2026"} -->
 
 **§ 15**
 **Inkrafttreten, Außerkrafttreten**
@@ -308,3 +308,4 @@ Durch dieses Gesetz werden in österreichisches Recht umgesetzt:
 (5) (Verfassungsbestimmung) § 11b Abs. 2 Z 2, § 11c Abs. 5 Z 2 und § 11f Abs. 2 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (6) § 14 in der Fassung des Gesetzes LGBl. Nr. 16/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (7) § 11 Abs. 5, § 11a Abs. 3, § 11e Abs. 2, § 13 Abs. 2 und § 14 in der Fassung des Gesetzes LGBl. Nr. 68/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(8) § 14 in der Fassung des Gesetzes LGBl. Nr. 40/2026 tritt mit dem der Kundmachung folgenden Tag in Kraft.

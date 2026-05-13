@@ -708,7 +708,7 @@ Ansprüche auf Leistungen nach diesem Gesetz dürfen weder gepfändet noch verpf
 (2) Verweise in diesem Gesetz auf landesrechtliche Regelungen sind - sofern keine besonderen Anordnungen getroffen wurden - als Verweise auf die jeweils geltende Fassung zu verstehen.
 
 ## § 55
-<!-- {"label":"§ 55","id":"LBG40026549","since":"2024-10-01"} -->
+<!-- {"label":"§ 55","id":"LBG40029293","since":"2026-05-13","amended_by":"LGBl. Nr. 40/2026"} -->
 
 **§ 55**
 **Umsetzungshinweise**
@@ -717,12 +717,14 @@ Durch dieses Gesetz werden folgende Rechtsakte der Europäischen Union umgesetzt
 - 2. Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, ABl. Nr. L 158 vom 30.04.2004 S. 77;
 - 3. Richtlinie 2011/51/EU zur Änderung der Richtlinie 2003/109/EG zur Erweiterung ihres Anwendungsbereichs auf Personen, die internationalen Schutz genießen, ABl. Nr. L 132 vom 19.05.2011 S. 1;
 - 4. Richtlinie 2011/95/EU über Normen für die Anerkennung von Drittstaatsangehörigen oder Staatenlosen als Personen mit Anspruch auf internationalen Schutz für einen einheitlichen Status für Flüchtlinge oder für Personen mit Anrecht auf subsidiären Schutz und für den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 337 vom 20.12.2011 S. 9;
-- 5. Richtlinie 2021/1883/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zur Ausübung einer hochqualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG, ABl. Nr. L 382 vom 28.10.2021 S. 1.
+- 5. Richtlinie 2021/1883/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zur Ausübung einer hochqualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG, ABl. Nr. L 382 vom 28.10.2021 S. 1;
+- 6. Richtlinie 2024/1233/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaates aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. L 2024/1233, 30.04.2024.
 
 ## § 56
-<!-- {"label":"§ 56","id":"LBG40026550","since":"2024-10-01"} -->
+<!-- {"label":"§ 56","id":"LBG40029294","since":"2026-05-13","amended_by":"LGBl. Nr. 40/2026"} -->
 
 **§ 56**
 **Inkrafttreten**
 (1) Dieses Gesetz tritt mit 1. Oktober 2024 in Kraft.
 (2) Verordnungen auf Grund dieses Gesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen bis zum 30. September 2025 auch rückwirkend, frühestens jedoch mit 1. Oktober 2024 in Kraft gesetzt werden.
+(3) § 55 in der Fassung des Gesetzes LGBl. Nr. 40/2026 tritt mit dem der Kundmachung folgenden Tag in Kraft.

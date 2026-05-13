@@ -1055,7 +1055,7 @@ Als Erreichbarkeitsdaten gelten Telefonnummern und E-Mail-Adressen. Grundstücks
 - 7. Verordnung über belastete Gebiete (Luft) zum UVP-Gesetz 2000, BGBl. II Nr. 166/2015 in der Fassung der Bundesverordnung BGBl. II Nr. 101/2019.
 
 ## § 53
-<!-- {"label":"§ 53","id":"LBG40023973","since":"2021-09-29","amended_by":"LGBl. Nr. 70/2021"} -->
+<!-- {"label":"§ 53","id":"LBG40029287","since":"2026-05-13","amended_by":"LGBl. Nr. 40/2026"} -->
 
 **§ 53**
 **Umsetzungshinweise**
@@ -1068,10 +1068,10 @@ Als Erreichbarkeitsdaten gelten Telefonnummern und E-Mail-Adressen. Grundstücks
 - 6. Richtlinie 2009/125/EG zur Schaffung eines Rahmens für die Festlegung von Anforderungen an die umweltgerechte Gestaltung energieverbrauchsrelevanter Produkte, ABl. Nr. L 285 vom 31.10.2009 S. 10;
 - 7. Richtlinie 2010/31/EU über die Gesamtenergieeffizienz von Gebäuden, ABl. Nr. L 153 vom 18.06.2010 S. 13;
 - 8. Richtlinie 2011/95/EU über Normen für die Anerkennung von Drittstaatsangehörigen oder Staatenlosen als Personen mit Anspruch auf internationalen Schutz, für einen einheitlichen Status für Flüchtlinge oder für Personen mit Anrecht auf subsidiären Schutz und für den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 337 vom 20.12.2011 S. 9;
-- 9. Richtlinie 2011/98/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaats aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. Nr. L 343 vom 23.12.2011 S. 1;
-- 10. Richtlinie 2015/2193/EU zur Begrenzung der Emissionen bestimmter Schadstoffe aus mittelgroßen Feuerungsanlagen in die Luft, ABl. Nr. L 313 vom 28.11.2015 S. 1;
-- 11. Richtlinie 2016/802/EU über eine Verringerung des Schwefelgehalts bestimmter flüssiger Kraft- oder Brennstoffe, ABl. Nr. L 132 vom 21.05.2016 S. 58;
-- 12. Richtlinie 2018/844/EU zur Änderung der Richtlinie 2010/31/EU über die Gesamtenergieeffizienz von Gebäuden und der Richtlinie 2012/27/EU über Energieeffizienz, ABl. Nr. L 156 vom 19.06.2018 S. 75.
+- 9. Richtlinie 2015/2193/EU zur Begrenzung der Emissionen bestimmter Schadstoffe aus mittelgroßen Feuerungsanlagen in die Luft, ABl. Nr. L 313 vom 28.11.2015 S. 1;
+- 10. Richtlinie 2016/802/EU über eine Verringerung des Schwefelgehalts bestimmter flüssiger Kraft- oder Brennstoffe, ABl. Nr. L 132 vom 21.05.2016 S. 58;
+- 11. Richtlinie 2018/844/EU zur Änderung der Richtlinie 2010/31/EU über die Gesamtenergieeffizienz von Gebäuden und der Richtlinie 2012/27/EU über Energieeffizienz, ABl. Nr. L 156 vom 19.06.2018 S. 75;
+- 12. Richtlinie 2024/1233/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaates aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. L 2024/1233, 30.04.2024.
 (2) Durch dieses Gesetz werden folgende Verordnungen der Europäischen Union durchgeführt:
 - 1. Verordnung (EG) 1221/2009 über die freiwillige Teilnahme von Organisationen an einem Gemeinschaftssystem für Umweltmanagement und Umweltbetriebsprüfung und zur Aufhebung der Verordnung (EG) Nr. 761/2001, sowie der Beschlüsse der Kommission 2001/681/EG und 2006/193/EG, ABl. Nr. L 342 vom 22.12.2009 S. 1;
 - 2. Verordnung 2016/679/EU zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1;
@@ -1100,7 +1100,7 @@ Als Erreichbarkeitsdaten gelten Telefonnummern und E-Mail-Adressen. Grundstücks
 (2) Das Gesetz in der Fassung LGBl. Nr. 70/2021 wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, notifiziert (Notifikationsnummer 2021/115/A).
 
 ## § 56
-<!-- {"label":"§ 56","id":"LBG40027381","since":"2024-11-26","amended_by":"LGBl. Nr. 83/2024"} -->
+<!-- {"label":"§ 56","id":"LBG40029288","since":"2026-05-13","amended_by":"LGBl. Nr. 40/2026"} -->
 
 **§ 56**
 **Inkrafttreten und Außerkrafttreten**
@@ -1114,3 +1114,4 @@ Als Erreichbarkeitsdaten gelten Telefonnummern und E-Mail-Adressen. Grundstücks
 (8) In der Fassung des Gesetzes LGBl. Nr. 83/2024 treten in Kraft:
 - 1. § 46 Abs. 7 und § 47 Abs. 4 mit dem der Kundmachung folgenden Tag;
 - 2. § 6 Abs. 1a mit 1. Jänner 2025.
+(9) § 53 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 40/2026 tritt mit dem der Kundmachung folgenden Tag in Kraft.

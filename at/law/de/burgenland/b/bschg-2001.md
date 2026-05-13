@@ -1608,13 +1608,14 @@ Die den Gemeinden und Gemeindeverbänden nach diesem Gesetz zukommenden Aufgaben
 Die in diesem Gesetz verwendeten geschlechtsspezifischen Bezeichnungen gelten für Frauen in der jeweiligen weiblichen Form.
 
 ## § 98a
-<!-- {"label":"§ 98a","id":"LBG40026304","since":"2024-03-28","amended_by":"LGBl. Nr. 16/2024"} -->
+<!-- {"label":"§ 98a","id":"LBG40029325","since":"2026-05-13","amended_by":"LGBl. Nr. 40/2026"} -->
 
 **§ 98a**
 **Umsetzungshinweise**
 Mit diesem Gesetz werden folgende Rechtsakte der Europäischen Union umgesetzt:
 - 1. Richtlinie 89/391/EWG über die Durchführung von Maßnahmen zur Verbesserung der Sicherheit und des Gesundheitsschutzes der Arbeitnehmer bei der Arbeit, ABl. Nr. L 183 vom 29.06.1989 S. 1,
-- 2. Richtlinie 2021/1883/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangenhörigen zur Ausübung einer hoch qualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG des Rates, ABl. Nr. L 382 vom 28.10.2021 S. 1.
+- 2. Richtlinie 2021/1883/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zur Ausübung einer hoch qualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG des Rates, ABl. Nr. L 382 vom 28.10.2021 S. 1,
+- 3. Richtlinie 2024/1233/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaates aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. L 2024/1233, 30.04.2024.
 
 ## § 99
 <!-- {"label":"§ 99","id":"LBG40018785","since":"2017-03-23","amended_by":"LGBl. Nr. 11/2017"} -->
@@ -1684,7 +1685,7 @@ Mit diesem Gesetz werden folgende Rechtsakte der Europäischen Union umgesetzt:
 (Anm.: entfallen mit LGBl. Nr. 11/2017)
 
 ## § 106
-<!-- {"label":"§ 106","id":"LBG40026302","since":"2024-03-28","amended_by":"LGBl. Nr. 16/2024"} -->
+<!-- {"label":"§ 106","id":"LBG40029326","since":"2026-05-13","amended_by":"LGBl. Nr. 40/2026"} -->
 
 **3. Abschnitt**
 **Geltungsbeginn**
@@ -1696,3 +1697,5 @@ Mit diesem Gesetz werden folgende Rechtsakte der Europäischen Union umgesetzt:
 (4) § 87 Abs. 3a und 3b in der Fassung des Gesetzes LGBl. Nr. 25/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 (5) § 87 Abs. 3a und 3b in der Fassung des Gesetzes LGBl. Nr. 83/2020 tritt mit 1. Jänner 2021 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
 (6) Das Inhaltsverzeichnis und § 98a in der Fassung des Gesetzes LGBl. Nr. 16/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(7) (Verfassungsbestimmung) Die Überschrift zu § 106 und § 106 Abs. 1 und 2 in der Fassung des Gesetzes LGBl. Nr. 40/2026 treten rückwirkend mit 2. Oktober 2001 in Kraft.
+(8) § 98a in der Fassung des Gesetzes LGBl. Nr. 40/2026 tritt mit dem der Kundmachung folgenden Tag in Kraft.
