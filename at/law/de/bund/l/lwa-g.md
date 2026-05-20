@@ -147,7 +147,7 @@ durchzuführen, wobei die Abfrage ausschließlich zum jeweiligen Zeitpunkt der z
 **3. Abschnitt**
 **Schlussbestimmungen**
 **Vollziehung**
-§ 13. Mit der Vollziehung der §§ 3d und 3e sind die in § 3e Abs. 1 erster Satz genannten Bundesminister für ihren jeweiligen Verantwortungsbereich betraut. Mit der Vollziehung der anderen Bestimmungen dieses Bundesgesetzes ist der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz betraut.
+§ 13. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin bzw. der Bundesminister für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz betraut.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40277626","since":"2026-05-20","amended_by":"BGBl. I Nr. 30/2026"} -->
