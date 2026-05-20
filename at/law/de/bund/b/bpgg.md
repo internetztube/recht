@@ -27,7 +27,7 @@ language_status: "official"
 § 2. Soweit im folgenden personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40168005","since":"2015-01-01","amended_by":"BGBl. I Nr. 12/2015"} -->
+<!-- {"label":"§ 3","id":"NOR40277590","since":"2026-05-20","amended_by":"BGBl. I Nr. 32/2026"} -->
 
 **2. ABSCHNITT**
 **Anspruchsberechtigte Personen**
@@ -41,6 +41,7 @@ language_status: "official"
   - e) Notarversicherungsgesetz 1972 (NVG 1972), BGBl. Nr. 66;
   - f) Beamten-Kranken- und Unfallversicherungsgesetz (B-KUVG), BGBl. Nr. 200/1967;
   - g) § 80 des Strafvollzugsgesetzes (StVG), BGBl. Nr. 144/1969;
+  - h) Allgemeinen Pensionsgesetz (APG), BGBl. I Nr. 142/2004;
 - 2. die nach § 8 Abs.1 Z 3 lit. h, i und l ASVG teilversicherten Kinder, Schüler und Studenten, deren Pflegebedarf durch den Arbeitsunfall oder die Berufskrankheit verursacht wurde, in der Zeit vom Tag nach Abschluss der Heilbehandlung bis zu dem Zeitpunkt, in dem der Schulbesuch voraussichtlich abgeschlossen gewesen und der Eintritt in das Erwerbsleben erfolgt wäre;
 - 3. Personen, deren Rente nach den sozialversicherungsrechtlichen Vorschriften abgefunden worden ist, wenn deren Pflegebedarf durch den Arbeits(Dienst)unfall oder die Berufskrankheit verursacht wurde;
 - 4. Bezieher eines Ruhe- oder Versorgungsgenusses, Übergangsbeitrages, Versorgungsgeldes, Unterhaltsbeitrages oder Emeritierungsbezuges nach
@@ -287,14 +288,14 @@ für 2026: 2 214,80 €)
 (7) Pflegegelder, die für einen nach dem Zeitpunkt des Todes liegenden Zeitraum ausgezahlt wurden, sind zu ersetzen. Empfang in gutem Glauben kann nicht eingewendet werden. Abs. 5 und 6 gelten sinngemäß.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40130108","since":"2012-01-01","amended_by":"BGBl. I Nr. 58/2011"} -->
+<!-- {"label":"§ 12","id":"NOR40277591","since":"2026-05-20","amended_by":"BGBl. I Nr. 32/2026"} -->
 
 **Ruhen des Anspruches**
 § 12. (1) Der Anspruch auf Pflegegeld ruht
 - 1. während eines stationären Aufenthaltes in einer Krankenanstalt oder einer stationären Einrichtung für medizinische Maßnahmen der Rehabilitation, Maßnahmen der Gesundheitsvorsorge, zur Festigung der Gesundheit oder der Unfallheilbehandlung im In- oder Ausland ab dem Tag, der auf die Aufnahme folgt, wenn ein in- oder ausländischer Träger der Sozialversicherung, ein Landesgesundheitsfonds im Sinne der Vereinbarung gemäß Art. 15a BVG über die Organisation und Finanzierung des Gesundheitswesens, BGBl. I Nr. 105/2008, der Bund oder eine Krankenfürsorgeanstalt für die Kosten der Pflege der allgemeinen Gebührenklasse oder des Aufenthaltes in einer stationären Einrichtung überwiegend aufkommt,
 - 2. für die Dauer der Rentenumwandlung gemäß § 56 KOVG 1957, § 61 HVG oder § 2 OFG sowie einer Unterbringung gemäß § 2 Abs. 2 lit. c des Impfschadengesetzes,
 - 3. für die Dauer der Verbüßung einer Freiheitsstrafe; dies gilt nicht, wenn die Freiheitsstrafe durch Anhaltung im elektronisch überwachten Hausarrest nach dem Fünften Abschnitt des Strafvollzugsgesetzes vollzogen wird,
-- 4. für die Dauer der Unterbringung des Anspruchsberechtigten auf Kosten des Bundes in einer Anstalt für geistig abnorme Rechtsbrecher gemäß § 21 des Strafgesetzbuches (StGB), BGBl. Nr. 60/1974, für entwöhnungsbedürftige Rechtsbrecher gemäß § 22 StGB oder für gefährliche Rückfallstäter gemäß § 23 StGB.
+- 4. für die Dauer der Unterbringung des Anspruchsberechtigten auf Kosten des Bundes in einem forensisch-therapeutischen Zentrum gemäß § 21 des Strafgesetzbuches (StGB), BGBl. Nr. 60/1974, in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher gemäß § 22 StGB oder in einer Anstalt für gefährliche Rückfallstäter gemäß § 23 StGB.
 (2) Die Träger der Kranken- und Unfallversicherung, die Krankenfürsorgeanstalten sowie die in Abs. 1 Z 1 genannten Landesgesundheitsfonds sind verpflichtet, dem zuständigen Entscheidungsträger einen stationären Aufenthalt gemäß Abs. 1 Z 1 eines Pflegegeldbeziehers umgehend zu melden.
 (3) Das Pflegegeld ist auf Antrag weiter zu leisten
 - 1. für die Dauer von höchstens drei Monaten des stationären Aufenthaltes gemäß Abs. 1 Z 1 in dem Umfang, in dem pflegebedingte Aufwendungen nachgewiesen werden, die sich aus
@@ -365,10 +366,10 @@ stationär gepflegt, so geht für die Zeit dieser Pflege der Anspruch auf Pflege
 (4) Die nach diesem Bundesgesetz gebührenden Geldleistungen sind auf Beträge von vollen 10 Cent zu runden; dabei sind Beträge unter 5 Cent zu vernachlässigen und Beträge von 5 Cent an auf 10 Cent zu ergänzen.
 
 ## § 18a
-<!-- {"label":"§ 18a","id":"NOR40144595","since":"2013-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
+<!-- {"label":"§ 18a","id":"NOR40277592","since":"2026-05-20","amended_by":"BGBl. I Nr. 32/2026"} -->
 
 **Auszahlung und Vorschüsse bei Familienhospizkarenz**
-§ 18a. (1) Personen, die zum Zwecke der Sterbebegleitung eines nahen Angehörigen oder der Begleitung von im gemeinsamen Haushalt lebenden, schwerst erkrankten Kindern (Wahl- oder Pflegekindern) eine Familienhospizkarenz
+§ 18a. (1) Personen, die zum Zwecke der Sterbebegleitung eines nahen Angehörigen oder der Begleitung von schwerst erkrankten Kindern (Wahl- oder Pflegekindern) eine Familienhospizkarenz
 - 1. gemäß §§ 14a oder 14b des Arbeitsvertragsrechts-Anpassungsgesetzes (AVRAG), BGBl. Nr. 459/1993, gegen gänzlichen Entfall des Arbeitsentgeltes oder
 - 2. gemäß § 32 des Arbeitslosenversicherungsgesetzes 1977, BGBl. Nr. 609, oder
 - 3. nach gleichartigen bundes- oder landesgesetzlichen Regelungen gegen gänzlichen Entfall der Bezüge
@@ -583,13 +584,18 @@ beim Bundesamt für Soziales und Behindertenwesen einzubringen. Wird der Antrag 
 (3) In Fällen einer Familienhospizkarenz sind die Abs. 1 und 2 sinngemäß anzuwenden.
 
 ## § 21g
-<!-- {"label":"§ 21g","id":"NOR40264534","since":"2024-07-20","amended_by":"BGBl. I Nr. 109/2024"} -->
+<!-- {"label":"§ 21g","id":"NOR40277593","since":"2026-05-20","amended_by":"BGBl. I Nr. 32/2026"} -->
 
 **3c. Abschnitt**
 **Angehörigenbonus bei Selbst- oder Weiterversicherung**
 § 21g. (1) Personen, die einen nahen Angehörigen oder eine nahe Angehörige mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach § 5 dieses Gesetzes in häuslicher Umgebung pflegen und sich aufgrund dieser Tätigkeit gemäß § 18a oder § 18b ASVG in der Pensionsversicherung selbstversichert haben oder gemäß § 77 Abs. 6 ASVG, § 28 Abs. 6 BSVG oder § 33 Abs. 9 GSVG in der Pensionsversicherung weiterversichert haben, gebührt der Angehörigenbonus monatlich in Höhe von 125 Euro (Anm. 1).
-(2) Der Angehörigenbonus ist von Amts wegen bei Vorliegen der Voraussetzungen gem. Abs. 1 höchstens für ein Jahr rückwirkend jedoch frühestens ab 1. Juli 2023 an die anspruchsberechtigte Person durch den für die Selbstversicherung nach § 18a oder § 18b ASVG bzw. den für die Weiterversicherung gemäß § 77 Abs. 6 ASVG, § 28 Abs. 6 BSVG oder § 33 Abs. 9 GSVG zuständigen Entscheidungsträger in monatlichen Teilbeträgen zur Auszahlung zu bringen. In jenen Fällen, in denen sowohl eine Selbstversicherung in der Pensionsversicherung nach § 18a oder § 18b ASVG, als auch eine Weiterversicherung in der Pensionsversicherung nach § 77 Abs. 6 ASVG, § 28 Abs. 6 BSVG oder § 33 Abs. 9 GSVG vorliegt, gebührt der Angehörigenbonus nur einmal.
+(2) Der Angehörigenbonus ist von Amts wegen bei Vorliegen der Voraussetzungen gem. Abs. 1 höchstens für ein Jahr rückwirkend jedoch frühestens ab 1. Juli 2023 an die anspruchsberechtigte Person durch den für die Selbstversicherung nach § 18a oder § 18b ASVG bzw. den für die Weiterversicherung gemäß § 77 Abs. 6 ASVG, § 28 Abs. 6 BSVG oder § 33 Abs. 9 GSVG zuständigen Entscheidungsträger zur Auszahlung zu bringen. In jenen Fällen, in denen sowohl eine Selbstversicherung in der Pensionsversicherung nach § 18a oder § 18b ASVG, als auch eine Weiterversicherung in der Pensionsversicherung nach § 77 Abs. 6 ASVG, § 28 Abs. 6 BSVG oder § 33 Abs. 9 GSVG vorliegt, gebührt der Angehörigenbonus nur einmal.
 (3) Über die Gewährung oder Entziehung des Angehörigenbonus entscheidet der jeweils zuständige Entscheidungsträger nach Abs. 2 mittels Bescheid. In jenen Fällen, in denen sowohl eine Selbstversicherung in der Pensionsversicherung nach § 18a oder § 18b ASVG, als auch eine Weiterversicherung in der Pensionsversicherung nach § 77 Abs. 6 ASVG, § 28 Abs. 6 BSVG oder § 33 Abs. 9 GSVG vorliegt, richtet sich die Zuständigkeit nach der Selbstversicherung. Die Zuständigkeit zur Gewährung des Angehörigenbonus wird durch eine später erworbene zusätzliche Selbstversicherung in der Pensionsversicherung nach § 18a oder § 18b ASVG nicht berührt.
+(3a) Der Anspruch auf Angehörigenbonus endet mit dem Ende des Kalendermonats, in dem
+- 1. die Selbstversicherung gemäß § 18a oder § 18b ASVG oder die Weiterversicherung gemäß § 77 Abs. 6 ASVG, § 28 Abs. 6 BSVG oder § 33 Abs. 9 GSVG für die Pflege der pflegebedürftigen Person nach Abs. 1 endet,
+- 2. der Anspruch der pflegebedürftigen Person nach Abs. 1 auf Pflegegeld ab der Stufe 4 endet,
+- 3. die sonstigen Voraussetzungen gemäß Abs. 1 wegfallen,
+- 4. die pflegebedürftige Person nach Abs. 1 verstirbt.
 (4) Die Entscheidungsträger sind ermächtigt, die für die Durchführung des nach Abs. 1 gewährten Angehörigenbonus in Abs. 5 angeführten, personenbezogenen Daten zu verarbeiten.
 (5) Im Zuge der Vollziehung dürfen folgende Datenarten verarbeitet werden:
 - 1. personenbezogene Daten der pflegebedürftigen Person:
@@ -609,21 +615,21 @@ beim Bundesamt für Soziales und Behindertenwesen einzubringen. Wird der Antrag 
   - h) Kontodaten.
 (6) Die Entscheidungsträger sind ermächtigt, die in Abs. 5 Z 1 angeführten Datenarten der pflegebedürftigen Person im Einzelfall zur Feststellung eines Anspruches nach Abs. 1 aus der Anwendung Pflegegeldinformation – PFIF des Dachverbandes der Sozialversicherungsträger abzufragen.
 (7) Der Angehörigenbonus gilt nicht als Einkommen im Sinne von bundesgesetzlichen Vorschriften und ist unpfändbar und unverpfändbar.
-(8) § 9 Abs. 3 erster Satz und Abs. 5 erster Satz, § 10 auch iVm § 39 ASVG, § 19 GSVG und § 17 BSVG, § 11, § 17 Abs. 2, § 18 Abs. 4, § 21, § 23, § 24, § 26 und § 27 Abs. 5 sind sinngemäß anzuwenden.
+(8) § 9 Abs. 3 erster Satz, § 10 auch iVm § 39 ASVG, § 19 GSVG und § 17 BSVG, § 11, § 17 Abs. 2, § 18 Abs. 4, § 21, § 23, § 24, § 26 und § 27 Abs. 5 sind sinngemäß anzuwenden.
 (9) Der in Abs. 1 genannte Betrag ist mit Wirkung vom 1. Jänner 2025 und in der Folge mit Wirkung vom 1. Jänner jeden Jahres mit dem Anpassungsfaktor (§ 108f ASVG) zu vervielfachen und auf volle 10 Cent zu runden. Der Vervielfachung sind die für das jeweils vorangegangene Jahr ermittelten und gerundeten Beträge zugrunde zu legen. Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat den sich ergebenden Betrag für jedes Jahr durch Verordnung festzustellen. Diese Verordnung kann auch rückwirkend in Kraft gesetzt werden.
 (______________
 Anm. 1: gemäß BGBl. II Nr. 417/2024 für 2025: 130,80 €
 gemäß BGBl. II Nr. 263/2025 für 2026: 134,30 €)
 
 ## § 21h
-<!-- {"label":"§ 21h","id":"NOR40264535","since":"2024-07-20","amended_by":"BGBl. I Nr. 109/2024"} -->
+<!-- {"label":"§ 21h","id":"NOR40277594","since":"2026-05-20","amended_by":"BGBl. I Nr. 32/2026"} -->
 
 **Angehörigenbonus**
 § 21h. (1) Personen, die einen nahen Angehörigen oder eine nahe Angehörige mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach § 5 dieses Gesetzes in häuslicher Umgebung seit mindestens einem Jahr überwiegend pflegen und keinen Anspruch auf einen Angehörigenbonus nach § 21g dieses Gesetzes haben, gebührt der Angehörigenbonus monatlich in Höhe von 125 Euro (Anm. 1). Der Angehörigenbonus kann aufgrund eines Pflegefalles nur einem pflegenden nahen Angehörigen zuerkannt werden. Einem pflegenden Angehörigen kann der Angehörigenbonus nur aufgrund eines Pflegefalls zuerkannt werden.
 (2) Der Anspruch nach Abs. 1 besteht nur, wenn
 - 1. der nahe Angehörige oder die nahe Angehörige die Person mit Anspruch auf Pflegegeld seit mindestens einem Jahr vor dem Beginn des Anspruchs auf den Angehörigenbonus überwiegend gepflegt hat und in diesem Zeitraum ein Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 bestanden hat und
 - 2. das monatliche Netto-Jahresdurchschnittseinkommen des nahen Angehörigen oder der nahen Angehörigen im Kalenderjahr, welches der Antragstellung vorangeht, einen Betrag von 1.500 Euro (Anm. 2) pro Monat nicht übersteigt. Für die Ermittlung der Höhe dieses Einkommens ist der § 264 Abs. 5 ASVG sinngemäß anzuwenden und vom Jahresbruttoeinkommen die einbehaltenen SV-Beiträge, Kammerumlage, Wohnbauförderung und die insgesamt einbehaltene Lohnsteuer oder die Einkommensteuer in Abzug zu bringen. Als monatliches Netto-Jahresdurchschnittseinkommen gilt ein Zwölftel des so ermittelten Betrages. Der Nachweis ist durch den letzten rechtskräftigen Einkommensteuerbescheid, durch Lohnzettel, eine Einnahmen-Ausgaben-Rechnung, eine Einkommensteuererklärung, eine wahrheitsgemäße Erklärung über das Einkommen oder durch Bestätigungen der, die Einkommen auszahlenden Stellen, zu erbringen.
-(3) Der Angehörigenbonus ist auf Antrag bei Vorliegen der Voraussetzungen gem. Abs. 1 und 2 frühestens ab 1. Juli 2023 an die anspruchsberechtigte Person durch den zuständigen Entscheidungsträger in monatlichen Teilbeträgen zur Auszahlung zu bringen. Liegen die Anspruchsvoraussetzungen des Abs. 1 und Abs. 2 deshalb erst nach dem 1. Juli 2023 vor, weil der Jahreszeitraum gem. Abs. 2 Z 1 erst nach diesem erfüllt ist, gebührt der Angehörigenbonus rückwirkend ab 1. Juli 2023. Wird der Jahreszeitraum des Abs. 2 Z 1 erst vollständig nach dem 1. Juli 2023 erfüllt, gebührt der Angehörigenbonus ein Jahr rückwirkend gerechnet ab dem auf die Antragstellung folgenden Monat.
+(3) Der Angehörigenbonus ist auf Antrag bei Vorliegen der Voraussetzungen gem. Abs. 1 und 2 ein Jahr rückwirkend gerechnet ab dem auf die Antragstellung folgenden Monat, frühestens ab 1. Juli 2023, an die anspruchsberechtigte Person durch den zuständigen Entscheidungsträger zur Auszahlung zu bringen, sofern die Voraussetzungen gem. Abs. 1 und 2 am auf die Antragstellung folgenden Monatsersten noch vorliegen.
 (4) Über die Gewährung, Entziehung oder Ablehnung des Angehörigenbonus entscheidet der jeweils für das Pflegegeld der gepflegten Person zuständige Entscheidungsträger mittels Bescheid.
 (5) Die zuständigen Entscheidungsträger sind ermächtigt, die für die Durchführung der nach Abs. 1 gewährten Zuwendung in Abs. 6 angeführten, personenbezogenen Daten zu verarbeiten.
 (6) Im Zuge der Vollziehung dürfen folgende Datenarten verarbeitet werden:
@@ -632,7 +638,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 134,30 €)
   - b) Sozialversicherungsnummer,
   - c) Geburtsdatum,
   - d) Geschlecht,
-  - e) Pflegegeldstufe,
+  - e) Pflegegeldstufe und Pflegebedarf (§§ 32 und 33),
   - f) Adresse;
 - 2. personenbezogene Daten des pflegenden nahen Angehörigen oder der pflegenden nahen Angehörigen:
   - a) Name,
@@ -643,11 +649,21 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 134,30 €)
   - f) Verwandtschaftsverhältnis zur pflegebedürftigen Person,
   - g) Netto-Jahresdurchschnittseinkommen und monatliche Nettoeinkommen; Bruttoeinkommen und einbehaltene SV-Beiträge, Kammerumlage, Wohnbauförderung sowie die insgesamt einbehaltene Lohnsteuer oder die Einkommensteuer,
   - h) Kontodaten,
-  - i) Vorliegen eines Angehörigenbonus nach § 21g BPGG.
+  - i) Vorliegen eines Angehörigenbonus nach § 21g BPGG,
+  - j) Pflegegeldstufe und Pflegebedarf (§§ 32 und 33).
 (7) Die zuständigen Entscheidungsträger sind ermächtigt, die in Abs. 6 Z 1 lit a bis e angeführten Datenarten im Einzelfall aus der Anwendung Pflegegeldinformation – PFIF des Dachverbandes der Sozialversicherungsträger und für die in Abs. 6 Z 2 angeführten Datenarten im Einzelfall aus anderen Datenbanken des Dachverbandes der Sozialversicherungsträger, abzufragen.
 (8) Der Angehörigenbonus gilt nicht als Einkommen im Sinne von bundesgesetzlichen Vorschriften und ist unpfändbar und unverpfändbar.
-(9) Ein Wegfall der Voraussetzungen gemäß Abs. 1 und 2 ist dem zuständigen Entscheidungsträger binnen 4 Wochen zu melden und führt zu einer Entziehung des Angehörigenbonus durch den zuständigen Entscheidungsträger. Wird nach der Gewährung in weiterer Folge die Einkommensgrenze gemäß Abs. 2 Z 2 in einem vorangegangenen Kalenderjahr überschritten, ist der Angehörigenbonus, mit dem auf die Feststellung folgenden Monat zu entziehen.
-(10) § 9 Abs. 3 erster Satz und Abs. 5 erster Satz, § 10, § 11, § 17 Abs. 2, § 18 Abs. 4, § 21, § 23, § 24, § 25 Abs. 1, § 26 und § 27 Abs. 5 sind sinngemäß anzuwenden.
+(9) Ein Wegfall der Voraussetzungen gemäß Abs. 1 und 2 ist dem zuständigen Entscheidungsträger binnen 4 Wochen zu melden und führt zu einer Entziehung des Angehörigenbonus durch den zuständigen Entscheidungsträger.
+(9a) Der Anspruch auf Angehörigenbonus endet mit dem Ende des Kalendermonats,
+- 1. der vor dem Beginn des Anspruches des pflegenden nahen Angehörigen oder der pflegenden nahen Angehörigen auf Angehörigenbonus nach § 21g dieses Gesetzes liegt,
+- 2. der vor dem Beginn des gemäß § 48g Abs. 9 dieses Gesetzes vorrangigen Anspruches auf Angehörigenbonus nach § 21g dieses Gesetzes für die pflegebedürftige Person nach Abs. 1 liegt,
+- 3. in dem der Anspruch der pflegebedürftigen Person nach Abs. 1 auf Pflegegeld ab der Stufe 4 endet,
+- 4. in dem die Pflege der pflegebedürftigen Person nach Abs. 1 in häuslicher Umgebung endet,
+- 5. in dem die überwiegende Pflege der pflegebedürftigen Person nach Abs. 1 endet,
+- 6. in dem eine der sonstigen Voraussetzungen gemäß Abs. 1 und 2 Z 1 wegfällt,
+- 7. in dem nach der Gewährung festgestellt wird, dass die Einkommensgrenze gemäß Abs. 2 Z 2 in einem vorangegangenen Kalenderjahr überschritten wurde,
+- 8. in dem die pflegebedürftige Person nach Abs. 1 verstirbt.
+(10) § 9 Abs. 3 erster Satz, § 10, § 11, § 17 Abs. 2, § 18 Abs. 4, § 21, § 23, § 24, § 25 Abs. 1, § 26 und § 27 Abs. 5 sind sinngemäß anzuwenden.
 (11) Der in Abs. 2 Z 2 genannte Betrag ist mit Wirkung vom 1. Jänner 2025 und in der Folge mit Wirkung vom 1. Jänner jeden Jahres mit der Aufwertungszahl (§ 108a ASVG), der in Abs. 1 genannte Betrag ist mit Wirkung vom 1. Jänner 2025 und in der Folge mit Wirkung vom 1. Jänner jeden Jahres mit dem Anpassungsfaktor (§ 108f ASVG) zu vervielfachen und auf volle 10 Cent zu runden. Der Vervielfachung sind die für das jeweils vorangegangene Jahr ermittelten und gerundeten Beträge zugrunde zu legen. Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat die sich ergebenden Beträge für jedes Jahr durch Verordnung festzustellen. Diese Verordnung kann auch rückwirkend in Kraft gesetzt werden.
 (______________
 Anm. 1: gemäß BGBl. II Nr. 417/2024 für 2025: 130,80 €
@@ -656,13 +672,13 @@ Anm. 2: für 2025: 1 594,50 €
 für 2026: 1 710,90 €)
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40215215","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 22","id":"NOR40277595","since":"2026-05-20","amended_by":"BGBl. I Nr. 32/2026"} -->
 
 **4. ABSCHNITT**
 **Entscheidungsträger**
 § 22. (1) Zur Entscheidung in Angelegenheiten nach diesem Bundesgesetz sind zuständig:
 Für Personen nach
-- 1. § 3 Abs. 1 Z 1 lit. a bis d und f sowie Z 7 der für die Gewährung der Vollrente, Pension oder des Sonderruhegeldes zuständige Sozialversicherungsträger; in jenem Bereich, in dem die Allgemeine Unfallversicherungsanstalt für die Gewährung der Vollrente zuständig ist, die Pensionsversicherungsanstalt;
+- 1. § 3 Abs. 1 Z 1 lit. a bis d, f und h sowie Z 7 der für die Gewährung der Vollrente, Pension oder des Sonderruhegeldes zuständige Sozialversicherungsträger; in jenem Bereich, in dem die Allgemeine Unfallversicherungsanstalt für die Gewährung der Vollrente zuständig ist, die Pensionsversicherungsanstalt;
 - 2. § 3 Abs. 1 Z 2 und 3 der zuständige Unfallversicherungsträger; in jenem Bereich, in dem die Allgemeine Unfallversicherungsanstalt zuständig ist, die Pensionsversicherungsanstalt;
 - 3. § 3 Abs. 1 Z 4 lit. a bis i und k sowie Z 9 die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau;
 - 4. § 3 Abs. 1 Z 4 lit. j und l die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau und
@@ -752,16 +768,16 @@ Für Personen nach
 § 31. Bezüglich der Bestellung, Enthebung und Honorierung der freien ärztlichen Sachverständigen gelten die beim jeweiligen Entscheidungsträger in Vollziehung der im § 3 genannten Normen anzuwendenden Bestimmungen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40202369","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 32","id":"NOR40277596","since":"2026-05-20","amended_by":"BGBl. I Nr. 32/2026"} -->
 
 **Verarbeitung von personenbezogenen Daten**
-§ 32. Die Entscheidungsträger und Gerichte sind ermächtigt, die auf Grund der im § 3 genannten Normen verarbeiteten personenbezogenen Daten von Anspruchsberechtigten oder Anspruchswerbern nach diesem Bundesgesetz betreffend Generalien, Versicherungsnummer, Art und Einschätzung der Gesundheitsschädigung, das sind personenbezogene Daten aus ärztlichen Befunden und Sachverständigengutachten, sowie Art und Höhe von pflegebezogenen Geldleistungen zur Feststellung der Gebührlichkeit und Höhe des Pflegegeldes zu verarbeiten.
+§ 32. Die Entscheidungsträger und Gerichte sind ermächtigt, die auf Grund der in den §§ 3 und 3a genannten Normen verarbeiteten personenbezogenen Daten von Anspruchsberechtigten oder Anspruchswerbern nach diesem Bundesgesetz betreffend Generalien, Versicherungsnummer, Art und Einschätzung der Gesundheitsschädigung, das sind personenbezogene Daten aus ärztlichen Befunden und Sachverständigengutachten, sowie Art und Höhe von pflegebezogenen Geldleistungen zur Feststellung der Gebührlichkeit und Höhe des Pflegegeldes zu verarbeiten.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40264536","since":"2024-07-20","amended_by":"BGBl. I Nr. 109/2024"} -->
+<!-- {"label":"§ 33","id":"NOR40277597","since":"2026-05-20","amended_by":"BGBl. I Nr. 32/2026"} -->
 
 **Mitwirkung**
-§ 33. (1) Die Entscheidungsträger und die übrigen Träger der Sozialversicherung, die Bezirksverwaltungsbehörden und Ämter der Landesregierungen sind verpflichtet, auf Verlangen einander sowie den Gerichten die zur Feststellung der Gebührlichkeit und Höhe des Pflegegeldes erforderlichen personenbezogenen Daten betreffend Generalien der Anspruchsberechtigten oder Anspruchswerber, Versicherungsnummer, Zugehörigkeit zum anspruchsberechtigten Personenkreis (§ 3), Art und Einschätzung der Gesundheitsschädigung, das sind personenbezogene Daten aus ärztlichen Befunden und Sachverständigengutachten, sowie Art und Höhe von pflegebezogenen Geldleistungen zu übermitteln.
+§ 33. (1) Die Entscheidungsträger und die übrigen Träger der Sozialversicherung, die Bezirksverwaltungsbehörden und Ämter der Landesregierungen sind verpflichtet, auf Verlangen einander sowie den Gerichten die zur Feststellung der Gebührlichkeit und Höhe des Pflegegeldes erforderlichen personenbezogenen Daten betreffend Generalien der Anspruchsberechtigten oder Anspruchswerber, Versicherungsnummer, Zugehörigkeit zum anspruchsberechtigten Personenkreis (§§ 3 und 3a), Art und Einschätzung der Gesundheitsschädigung, das sind personenbezogene Daten aus ärztlichen Befunden und Sachverständigengutachten, sowie Art und Höhe von pflegebezogenen Geldleistungen zu übermitteln.
 (2) Die Entscheidungsträger (§ 22) sind verpflichtet, dem Dachverband der Sozialversicherungsträger auf Verlangen folgende personenbezogene Daten zur automationsunterstützten Besorgung der Statistik der Pflegevorsorge im Einzelfall zu übermitteln:
 - 1. Versicherungsnummer der Bezieher von Pflegegeld und Ordnungsbegriff des Entscheidungsträgers
 - 2. Geschlecht der Bezieher von Pflegegeld
@@ -779,7 +795,8 @@ Für Personen nach
 - 14. Datum und Art der Anträge
 - 15. Datum und Art der Erledigungen
 - 16. Betreuungs- und Hilfsmaßnahmen sowie das Gesamtausmaß des festgestellten Pflegebedarfes
-- 17. Höhe des Betrages, der gemäß § 18 Abs. 2 an den Empfänger des Kostenersatzes ausbezahlt wird.
+- 17. Höhe des Betrages, der gemäß § 18 Abs. 2 an den Empfänger des Kostenersatzes ausbezahlt wird
+- 18. ICD 10 Code.
 (3) Die Bezirksverwaltungsbehörden, die Ämter der Landesregierungen, die Sozialhilfeverbände, der Fonds Soziales Wien, die Gemeinden, die Abgabenbehörden des Bundes, die öffentlichen und privaten Krankenanstalten, die Krankenfürsorgeanstalten, die privaten stationären Betreuungs- und Pflegeeinrichtungen sowie die gesetzlichen beruflichen Vertretungen der Rechtsanwälte sind verpflichtet, auf begründetes Ersuchen der Entscheidungsträger oder der Gerichte im Ermittlungsverfahren zur Durchführung dieses Bundesgesetzes mitzuwirken, wenn dies im Interesse der Einfachheit, Zweckmäßigkeit und Kostenersparnis gelegen ist. Die Mitwirkungspflicht umfasst auch die Übermittlung von personenbezogenen Daten im Sinne des Abs. 1.
 (4) Ist in Angelegenheiten nach diesem Bundesgesetz der in § 22 Abs. 1 Z 3 genannte Entscheidungsträger zuständig, so hat die Bundesrechenzentrum GmbH als Auftragsverarbeiter gemäß Art. 4 Z 8 der Datenschutz-Grundverordnung an der Berechnung und Zahlbarstellung des Pflegegeldes sowie an der Durchführung von Verfahren nach diesem Bundesgesetz mitzuwirken.
 (5) Die Ämter der Landesregierungen, der Landesschulrat für Oberösterreich, die Österreichische Post AG, die Telekom Austria AG und die Österreichische Postbus AG sind verpflichtet, der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau als Entscheidungsträger gemäß § 22 Abs. 1 Z 3 sowie der Pensionsversicherungsanstalt als Entscheidungsträger gemäß § 22 Abs. 1 Z 5 sämtliche für die Übernahme der Pflegegeldfälle auf Grund des Bundesgesetzes BGBl. I Nr. 58/2011 erforderlichen personenbezogenen Daten in elektronisch verwertbarer Form zeitgerecht zu überlassen.
@@ -788,16 +805,22 @@ Für Personen nach
 - 2. Beginn der Leistung,
 - 3. Datum und Grund der Einstellung des Leistungsbezuges.
 Die beim Dachverband der Sozialversicherungsträger dafür anfallenden Kosten sind von den Ländern zu ersetzen.
-(7) Der Dachverband der Sozialversicherungsträger ist ermächtigt, folgende personenbezogene Daten der pflegebedürftigen Person in pseudonymisierter Form aus der Anwendung Pflegegeldinformation – PFIF an die Gesundheit Österreich GmbH zu wissenschaftlichen Forschungszwecken sowie zu statistischen Zwecken zur Erfüllung der Aufgaben der Gesellschaft gemäß § 4 des Bundesgesetzes über die Gesundheit Österreich GmbH, BGBl. I Nr. 132/2006 in der jeweils geltenden Fassung, elektronisch zu übermitteln:
+(6a) Der Dachverband der Sozialversicherungsträger ist ermächtigt einmal jährlich, folgende personenbezogene Daten der pflegebedürftigen Person in pseudonymisierter Form unter Verwendung des bPKGH aus der Anwendung Pflegegeldinformation – PFIF an die Gesundheit Österreich GmbH zum Zweck der Planung, Qualitätssicherung und Qualitätsberichtserstattung im österreichischen Gesundheits- und Sozialwesen zur Erfüllung der Aufgaben der Gesellschaft gemäß § 4 des Bundesgesetzes über die Gesundheit Österreich GmbH, BGBl. I Nr. 132/2006, sowie an die Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz für Zwecke der Statistik als Grundlage zur Planung und Steuerung des österreichischen Gesundheitswesens, zur Qualitätssicherung für wissenschaftliche Zwecke sowie zur Umsetzung von Public-Health-Maßnahmen elektronisch zu übermitteln:
 - 1. Pflegegeldstufe,
-- 2. Veränderung der Pflegegeldstufe,
-- 3. Anzahl der Ruhenstage pro Monat,
-- 4. Erschwerniszuschlag,
-- 5. Postleitzahl.
-(8) Abs. 7 tritt mit Ablauf des 30. Juni 2022 außer Kraft.
+- 2. Anzahl der Ruhenstage pro Monat sowie der Grund für das Ruhen (§ 12 BPGG),
+- 3. Erschwerniszuschlag,
+- 4. Geburtsjahr,
+- 5. Geschlecht,
+- 6. Bundesland,
+- 7. Übergang des Pflegegeldanspruchs nach § 13 BPGG sowie der Grund für den Übergang nach § 13 BPGG,
+- 8. Information, dass die Person verstorben ist,
+- 9. ICD 10 Code.
+Die Herstellung eines Personenbezugs bei der Verarbeitung der in diesem Absatz genannten Daten ist untersagt, soweit es nicht für die Erfüllung der vorgesehenen Aufgaben erforderlich ist. Die übermittelten personenbezogenen Daten sind von Gesundheit Österreich GmbH und der Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz zu löschen, sobald sie für die in diesem Absatz festgelegten Zwecke nicht mehr erforderlich sind, jedoch spätesten nach 15 Jahren.
+(7) Die Sozialversicherungsanstalt der Selbständigen ist ermächtigt, personenbezogene Daten gemäß § 33a Abs. 3a BPGG zum Zweck der Vermeidung einer Unterversorgung der pflegebedürftigen Person an die Entscheidungsträger zu übermitteln.
+(Anm.: Abs. 8 aufgehoben durch Z 18, BGBl. I Nr. 32/2026)
 
 ## § 33a
-<!-- {"label":"§ 33a","id":"NOR40215219","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 33a","id":"NOR40277598","since":"2026-05-20","amended_by":"BGBl. I Nr. 32/2026"} -->
 
 **6a. Abschnitt**
 **Qualitätssicherung**
@@ -826,7 +849,33 @@ Die beim Dachverband der Sozialversicherungsträger dafür anfallenden Kosten si
   - k) Energieressourcen,
   - l) Ziele zur Entlastung der Situation,
   - m) Empfehlungen durch Berater.
-(4) Die Sozialversicherungsanstalt der Selbständigen ist verpflichtet, die in Abs. 3 angeführten personenbezogenen Daten im Einzelfall der Anwendung Pflegegeldinformation – PFIF des Dachverbandes der Sozialversicherungsträger zur Selektionsmöglichkeit für weitere Qualitätssicherungsmaßnahmen und zur Besorgung der Statistik elektronisch zu übermitteln.
+(3a) Die Sozialversicherungsanstalt der Selbständigen ist als Verantwortliche im Sinne des Art. 4 Abs. 7 DSGVO ermächtigt, die für die Durchführung der Hausbesuche bei pflegebedürftigen Personen nach Abs. 1 notwendigen personenbezogenen Daten zu verarbeiten. Folgende Datenarten dürfen dabei verarbeitet werden:
+- 1. personenbezogene Daten der pflegebedürftigen Person:
+  - a) Name,
+  - b) Sozialversicherungsnummer,
+  - c) Pflegegeldstufe,
+  - d) Alter,
+  - e) Geschlecht,
+  - f) Adresse und Telefonnummer,
+  - g) Informationen zur Inanspruchnahme von Pflege-, Betreuungs- und Therapieleistungen,
+  - h) kognitiver Status sowie Mobilitätsstatus,
+  - i) Informationen zur Körperpflege,
+  - j) Medizinisch-pflegerische Versorgung,
+  - k) Informationen zu Ernährung und Flüssigkeitszufuhr,
+  - l) Informationen zu Aktivitäten/Beschäftigung/Sozialleben,
+  - m) Wohnsituation inklusive Namen der Personen, die mit der pflegebedürftigen Person im selben Haushalt leben.
+- 2. personenbezogene Daten der Hauptbetreuungsperson:
+  - a) Name,
+  - b) Sozialversicherungsnummer,
+  - c) Alter,
+  - d) Geschlecht,
+  - e) Adresse und Telefonnummer,
+  - f) angegebene psychische, körperliche, zeitliche und finanzielle Belastungen,
+  - g) Berufstätigkeit,
+  - h) freiwillige Pensionsversicherung für pflegende Angehörige,
+  - i) Inanspruchnahme eines Hausarztes.
+(4) Die Sozialversicherungsanstalt der Selbständigen ist verpflichtet, die in Abs. 3 und 3a angeführten personenbezogenen Daten im Einzelfall der Anwendung Pflegegeldinformation – PFIF des Dachverbandes der Sozialversicherungsträger zur Selektionsmöglichkeit für weitere Qualitätssicherungsmaßnahmen und zur Besorgung der Statistik elektronisch zu übermitteln.
+(5) Die in Abs. 1 und 2 genannten Maßnahmen sind für die Entscheidungsträger gemäß § 22 Abs. 1 Z 1, 2 und 5 von der Sozialversicherungsanstalt der Selbständigen durchzuführen. Ziel der in Abs. 1 normierten Maßnahme ist es auch, die regionale Betreuungs- und Versorgungssituation der pflegebedürftigen Personen zu erheben. Ziel der in Abs. 2 normierten Maßnahme ist es auch die jeweilige Situation der pflegenden Angehörigen in der Region zu erheben.
 
 ## § 33b
 <!-- {"label":"§ 33b","id":"NOR40205192","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
@@ -1134,7 +1183,7 @@ Anm. 1: vgl. BGBl. II Nr. 335/2023)
 (5) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz nach Maßgabe der technischen und organisatorischen Möglichkeiten durch Verordnung zu bestimmen. Die entsprechende Verordnung ist bis spätestens 31. Dezember 2023 zu erlassen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40264537","since":"2024-07-20","amended_by":"BGBl. I Nr. 109/2024"} -->
+<!-- {"label":"§ 49","id":"NOR40277600","since":"2026-05-20","amended_by":"BGBl. I Nr. 32/2026"} -->
 
 **Inkrafttreten**
 § 49. (1) § 4 Abs. 1, § 5, § 9 Abs. 1 und Abs. 3 Z 2, § 12, § 13 Abs. 1, § 14a, § 17, § 25 Abs. 1, § 32 und § 47 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Mai 1996 in Kraft.
@@ -1186,6 +1235,7 @@ Anm. 1: vgl. BGBl. II Nr. 335/2023)
 (37) § 21g Abs. 3 letzter Satz, § 21g Abs. 8, § 21h Abs. 1 erster Satz, § 21h Abs. 2 Z 2 letzter Satz, § 21h Abs. 3, § 48g Abs. 11 bis 13 sowie § 48h Abs. 1 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (38) § 48d Abs. 3 tritt gleichzeitig mit dem Inkrafttreten des Finanzausgleichsgesetzes 2024, BGBl. I Nr. 168/2023 außer Kraft.
 (39) § 21b Abs. 2 Z 5 lit. c und Abs. 7a, § 21g Abs. 1 und Abs. 9 erster Satz, § 21h Abs. 1 erster Satz und Abs. 11 erster Satz sowie § 33 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(40) § 3 Abs. 1 Z 1 lit. h, § 12 Abs. 1 Z 4, § 18a Abs. 1, § 21g Abs. 2, 3a und 8, § 21h Abs. 3, 6 Z 1 lit. e, 6 Z 2 lit. i und j, 9, 9a und 10, § 22 Abs. 1 Z 1, § 32, § 33 Abs. 1, 2 Z 17 und Z 18, 6a, 7 und 8 sowie § 33a Abs. 3a, 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2026 treten mit Ablauf des Tages ihrer Kundmachung in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161597","since":"1995-07-01"} -->
