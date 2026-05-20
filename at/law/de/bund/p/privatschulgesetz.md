@@ -55,12 +55,12 @@ Dieses Bundesgesetz regelt die Errichtung und Führung von Privatschulen – mit
 (5) Der Schulerhalter hat sich der Einflußnahme auf die nach den schulrechtlichen Vorschriften dem Leiter der Schule – sofern er nicht selbst Leiter der Schule ist (§ 5 Abs. 2) – und den Lehrern zukommenden Aufgaben zu enthalten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40244989","since":"2022-06-30","amended_by":"BGBl. I Nr. 96/2022"} -->
+<!-- {"label":"§ 5","id":"NOR40277607","since":"2026-05-20","amended_by":"BGBl. I Nr. 31/2026"} -->
 
 **§ 5. Leiter und Lehrer.**
 (1) Für die pädagogische und schuladministrative Leitung der Privatschule ist ein Leiter zu bestellen,
 - a) der die österreichische Staatsbürgerschaft besitzt,
-- b) der die Eignung zum Lehrer in sittlicher und gesundheitlicher Hinsicht aufweist,
+- b) der die Eignung zum Lehrer in sittlicher Hinsicht aufweist,
 - c) der die Lehrbefähigung für die betreffende oder eine verwandte Schulart oder eine sonstige geeignete Befähigung nachweist,
 - d) der in der deutschen Sprache Sprachkenntnisse nach zumindest dem Referenzniveau C 1 des Gemeinsamen Europäischen Referenzrahmens für Sprachen entsprechend der Empfehlung des Ministerkomitees des Europarates an die Mitgliedsstaaten Nr. R (98) 6 vom 17. März 1998 zum Gemeinsamen Europäischen Referenzrahmen für Sprachen – GER nachweisen kann und
 - e) in dessen Person keine Umstände vorliegen, die nachteilige Auswirkungen auf das österreichische Schulwesen erwarten lassen.
@@ -315,6 +315,13 @@ ist vom Fortbestand der Schule auszugehen. Für diese privaten Schulen bestehend
 
 § 27a. Die zuständige Schulbehörde kann auf Antrag des jeweiligen Schulerhalters für am 31. August 2018 in Verwendung stehende Leiterinnen und Leiter bzw. Lehrerinnen und Lehrer vom Erfordernis des Nachweises der Sprachkenntnisse in der deutschen Sprache (§ 5 Abs. 1 lit. d und Abs. 4) Nachsicht erteilen, wenn öffentliche Interessen der Nachsichterteilung nicht entgegenstehen. Solche Nachsichterteilungen sind auf längstens vier Jahre zu befristen.
 
+## § 27b
+<!-- {"label":"§ 27b","id":"NOR40277620","since":"2026-05-20","amended_by":"BGBl. I Nr. 31/2026"} -->
+
+**§ 27b. Übergangsbestimmungen zum Bundesgesetz BGBl. I Nr. 31/2026.**
+(Anm.: Abs. 1 bis 6 treten mit 1.1.2027 in Kraft)
+(7) Anträge gemäß § 3 und auf Verleihung des Öffentlichkeitsrechts für Schuljahre ab dem Schuljahr 2027/28 können vor dem 1. Jänner 2027 gestellt werden und auf diese Anträge sind jedenfalls die Bestimmungen des Bundesgesetzes in der Fassung des BGBl. I Nr. 31/2026 anzuwenden.
+
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12118609","since":"1962-11-01"} -->
 
@@ -327,7 +334,7 @@ ist vom Fortbestand der Schule auszugehen. Für diese privaten Schulen bestehend
 - c) die §§ 187 bis 203 der Verordnung des Ministeriums für Kultus und Unterricht vom 29. September 1905, RGBl. Nr. 159 (Schul- und Unterrichtsordnung für allgemeine Volksschulen und für Bürgerschulen).
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40273749","since":"2025-12-31","amended_by":"BGBl. I Nr. 117/2025"} -->
+<!-- {"label":"§ 29","id":"NOR40277618","since":"2026-05-20","amended_by":"BGBl. I Nr. 31/2026"} -->
 
 **§ 29.**
 (1) Dieses Bundesgesetz tritt am 1. November 1962 in Kraft.
@@ -359,6 +366,9 @@ ist vom Fortbestand der Schule auszugehen. Für diese privaten Schulen bestehend
 (15) In der Fassung des Bundesgesetzes BGBl. I Nr. 117/2025 treten in Kraft:
 - 1. § 2 Abs. 2 mit 1. September.2026,
 - 2. § 2b, § 22 Abs. 1 und § 24 mit 1. September.2026.
+(16) Für das In- und Außerkrafttreten der von der Novelle BGBl. I Nr. 31/2026 erfassten Bestimmungen gilt Folgendes:
+- 1. § 1, § 2 Abs. 1 bis 3, die Überschrift des Abschnitts I, die Bezeichnung und die Überschrift des § 3, § 3 Abs. 2 bis 5, § 4 Abs. 3 bis 6, § 5 Abs. 1 lit. c und Abs. 4 lit. b, § 7, § 8, § 10 Abs. 1, § 11 Abs. 2 lit. b, § 12 zweiter Satz, § 15, § 16 Abs. 1, § 23 Abs. 1 und 2 lit. b und d sowie Abs. 4, § 24 Abs. 1 lit. a, d und e, § 27 Abs. 6, § 27b Abs. 1 bis 6 und § 30 treten mit 1. Jänner 2027 in Kraft; gleichzeitig treten § 11 Abs. 4 sowie § 24 Abs. 1 lit. f außer Kraft.
+- 2. § 27b Abs. 7 tritt mit dem Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40204186","since":"2018-09-01","amended_by":"BGBl. I Nr. 43/2018"} -->
