@@ -218,18 +218,18 @@ unentgeltlich und, wenn in elektronisch lesbarer Form vorhanden, elektronisch zu
 (6) Die Veröffentlichungstermine für alle in § 1 genannten Indizes sind bis 31. Dezember des der Veröffentlichung des Indizes vorangehenden Jahres der Öffentlichkeit bekannt zu geben.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40242520","since":"2022-01-01","amended_by":"BGBl. II Nr. 67/2022"} -->
+<!-- {"label":"§ 16","id":"NOR40278148","since":"2026-05-29","amended_by":"BGBl. II Nr. 126/2026"} -->
 
 **Kostenersatz**
-§ 16. (1) Der Bundesanstalt gebührt ein zusätzlicher jährlicher Kostenersatz gegenüber der Bundesministerin für Digitalisierung und Wirtschaftsstandort (BMDW), der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie (BMK), der Bundesministerin für Justiz (BMJ), der Bundesministerin für Landwirtschaft, Regionen und Tourismus (BMLRT) sowie dem Bundeskanzler (BK) für die Erhebungsjahre 2021 bis 2025 in folgender Höhe:
-| BMDW | BMK | BMJ | BMLRT | BK |
-| 2021 | 479 595 Euro | 175 614 Euro | 26 966 Euro | 188 781 Euro | 23 422 Euro |
-| 2022 | 888 124 Euro | 180 183 Euro | 27 668 Euro | 193 691 Euro | 24 031 Euro |
-| 2023 | 911 190 Euro | 184 862 Euro | 28 387 Euro | 198 722 Euro | 24 655 Euro |
-| 2024 | 766 841 Euro | 153 597 Euro | 29 125 Euro | 170 457 Euro | 17 378 Euro |
-| 2025 | 786 795 Euro | 157 594 Euro | 29 882 Euro | 174 892 Euro | 17 831 Euro |
+§ 16. (1) Der Bundesanstalt gebührt ein zusätzlicher jährlicher Kostenersatz gegenüber dem Bundesminister für Wirtschaft, Energie und Tourismus (BMWET), dem Bundesminister für Innovation, Mobilität und Infrastruktur (BMIMI), der Bundesministerin für Justiz (BMJ), dem Bundesminister für Wohnen, Kunst, Kultur, Medien und Sport (BMWKMS) sowie dem Bundeskanzler (BK) für die Erhebungsjahre 2026 bis 2030 in folgender Höhe:
+| BMWET | BMIMI | BMJ | BMWKMS | BK |
+| 2026 | 938 119 Euro | 189 620 Euro | 9 980 Euro | 129 740 Euro | 59 880 Euro |
+| 2027 | 968 139 Euro | 195 688 Euro | 10 299 Euro | 133 892 Euro | 61 796 Euro |
+| 2028 | 998 151 Euro | 201 754 Euro | 10 619 Euro | 138 042 Euro | 63 712 Euro |
+| 2029 | 1 027 098 Euro | 207 605 Euro | 10 927 Euro | 142 045 Euro | 65 559 Euro |
+| 2030 | 1 056 884 Euro | 213 625 Euro | 11 243 Euro | 146 165 Euro | 67 461 Euro |
 (2) Die Bundesanstalt ist verpflichtet, bei der Europäischen Union alle möglichen Zuwendungen für die Durchführung der Statistiken nach dieser Verordnung in Anspruch zu nehmen. Der Kostenersatz reduziert sich jeweils um den Betrag, den die Bundesanstalt von der Europäischen Union erhält.
-(3) Im Jahr 2025 sind die Kosten für die Durchführung der Statistiken nach dieser Verordnung einer Evaluierung unter Nachweis der tatsächlichen jährlichen Kosten zu unterziehen und der Kostenersatz für die Jahre ab 2026 neu festzulegen.
+(3) Im Jahr 2030 sind die Kosten für die Durchführung der Statistiken nach dieser Verordnung einer Evaluierung unter Nachweis der tatsächlichen jährlichen Kosten zu unterziehen und der Kostenersatz für die Jahre ab 2031 neu festzulegen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40088385","since":"2007-06-28"} -->
@@ -238,7 +238,7 @@ unentgeltlich und, wenn in elektronisch lesbarer Form vorhanden, elektronisch zu
 § 17. Soweit in dieser Verordnung personenbezogene Begriffe verwendet werden, kommt ihnen keine geschlechtsspezifische Bedeutung zu. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form zu verwenden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40272225","since":"2025-10-21","amended_by":"BGBl. II Nr. 222/2025"} -->
+<!-- {"label":"§ 18","id":"NOR40278149","since":"2026-05-29","amended_by":"BGBl. II Nr. 126/2026"} -->
 
 **Verweisungen**
 § 18. Soweit in dieser Verordnung auf andere Rechtvorschriften verwiesen wird, sind diese in folgender Fassung anzuwenden:
@@ -246,7 +246,7 @@ unentgeltlich und, wenn in elektronisch lesbarer Form vorhanden, elektronisch zu
 - 2. Durchführungsverordnung (EU) 1197/2020 zur Festlegung technischer Spezifikationen und Einzelheiten nach der Verordnung (EU) 2152/2019, ABl. Nr. L 271 vom 18.08.2020 S. 1, zuletzt geändert durch die Durchführungsverordnung (EU) 1840/2024, ABl. Nr. L 1840/2024 vom 04.07.2024 S. 1;
 - 3. Verordnung (EU) Nr. 549/2013 zum Europäischen System Volkswirtschaftlicher Gesamtrechnungen auf nationaler und regionaler Ebene in der Europäischen Union, ABl. Nr. L 174 vom 26.06.2013 S. 1, zuletzt geändert durch die Verordnung (EU) 734/2023, ABl. Nr. L 97 vom 05.04.2023 S. 1;
 - 4. Verordnung (EWG) Nr. 696/93 betreffend die statistischen Einheiten für die Beobachtung und Analyse der Wirtschaft in der Gemeinschaft, ABl. Nr. L 76 vom 30.03.1993 S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 1137/2008, ABl. Nr. L 311 vom 21.11.2008 S. 1;
-- 5. Körperschaftsteuergesetz 1988 (KStG 1988), BGBl. Nr. 401/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025;
+- 5. Körperschaftsteuergesetz 1988 (KStG 1988), BGBl. Nr. 401/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2025;
 - 6. Verordnung über die Konjunkturstatistik im Produzierenden Bereich, BGBl. II Nr. 210/2003, in der Fassung der Verordnung BGBl. II Nr. 362/2024;
 - 7. Verordnung über die Konjunkturstatistik im Dienstleistungsbereich, BGBl. II Nr. 233/2003, in der Fassung der Verordnung BGBl. II Nr. 10/2024;
 - 8. Leistungs- und Strukturstatistik-Verordnung 2022, BGBl. II Nr. 305/2022;
@@ -259,9 +259,10 @@ unentgeltlich und, wenn in elektronisch lesbarer Form vorhanden, elektronisch zu
 § 19. Mit In-Kraft-Treten dieser Verordnung tritt die Verordnung über die Erstellung von Indizes der Preisentwicklung in der Wirtschaft, BGBl. II Nr. 369/2003, in der Fassung der Verordnung BGBl. II Nr. 399/2005, außer Kraft.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40272226","since":"2025-10-21","amended_by":"BGBl. II Nr. 222/2025"} -->
+<!-- {"label":"§ 20","id":"NOR40278150","since":"2026-05-29","amended_by":"BGBl. II Nr. 126/2026"} -->
 
 **Inkrafttreten und Übergangsbestimmung**
 § 20. (1) Der Titel und die §§ 1, 2 Z 1 und 2, 3 Abs. 1, 4 Abs. 2, 5 Abs. 1, 6 Abs. 2 Z 5, 7 Abs. 1 und 2, 14 Z 5, 15 Abs. 1 und 2, 16 und 18 in der Fassung der Verordnung BGBl. II Nr. 67/2022 treten am 1. Jänner 2022 in Kraft.
 (2) Für Tätigkeiten gemäß § 4 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 67/2022 hat die Erhebung der Teilindizes des Erzeugerpreisindex von Dienstleistungen erstmalig für die Berichtsperioden erstes Quartal 2021 bis viertes Quartal 2022 im ersten Quartal 2023 zu erfolgen. Die Auskunftspflichtigen haben die Auskunft gemäß § 11 Abs. 1 Z 4 bis zum 15. Jänner 2023 und in Folge vierteljährlich (§ 3 Abs. 1 Z 3) über das vorangehende Berichtsquartal bis zum 15. des dem Berichtsquartal folgenden Monats zu erteilen. Die Veröffentlichung (§ 15 Abs. 1 Z 6) der Teilindizes des Erzeugerpreisindex von Dienstleistungen für Tätigkeiten gemäß § 4 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 67/2022 hat erstmalig mit 28. Juni 2024 zu erfolgen.
 (3) Der Titel, § 1, § 2 Z 2, § 4 Abs. 2 und 3, § 5 Abs. 2, § 6 Abs. 2 und 4, § 9 Abs. 3 Z 1, § 15 Abs. 2 und § 18 in der Fassung der Verordnung BGBl. II Nr. 222/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(4) Der Titel, § 16 samt Überschrift und § 18 Z 5 in der Fassung der Verordnung BGBl. II Nr. 126/2026 treten mit dem der Kundmachung folgenden Tag in Kraft.
