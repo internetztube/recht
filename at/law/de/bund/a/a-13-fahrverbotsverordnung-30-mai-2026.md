@@ -27,6 +27,6 @@ verboten, wenn das Ziel der Fahrt über den Autobahnabschnitt Hauptmautstelle Sc
 § 2. Das Befahren der A 13 Brenner Autobahn zwischen der Hauptmautstelle Schönberg und der Anschlussstelle Brenner Nord ist am 30. Mai 2026 in der Zeit von 11:00 bis 19:00 Uhr in beiden Fahrtrichtungen verboten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40278065","since":"2026-05-27"} -->
+<!-- {"label":"§ 3","id":"NOR40278172","since":"2026-05-30","amended_by":"BGBl. II Nr. 127/2026"} -->
 
-§ 3. Die Erklärung zur Autobahn der A 13 Brenner Autobahn wird am 30. Mai 2025 in der Zeit von 11:00 bis 19:00 Uhr im Bereich der Anschlussstelle Matrei zwischen km 19,0 und km 19,5 aufgehoben.
+§ 3. Die Erklärung zur Autobahn der A 13 Brenner Autobahn wird am 30. Mai 2026 in der Zeit von 11:00 bis 19:00 Uhr im Bereich der Anschlussstelle Matrei zwischen km 19,0 und km 19,5 aufgehoben.
