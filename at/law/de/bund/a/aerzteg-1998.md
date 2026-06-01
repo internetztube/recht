@@ -203,17 +203,29 @@ einzurichten, wobei bei der Festlegung der Zusammensetzung und der Meinungsbildu
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40279696","since":"2026-06-01","amended_by":"BGBl. I Nr. 65/2026"} -->
 
-**Ausbildung zum Arzt für Allgemeinmedizin**
-§ 7. (1) Die Ausbildung zum Arzt für Allgemeinmedizin umfasst nach erfolgreicher Absolvierung der Basisausbildung gemäß § 6a eine Dauer von zumindest dreiunddreißig Monaten. Personen, die die Erfordernisse für die unselbständige Ausübung des ärztlichen Berufes als Turnusarzt erfüllen und beabsichtigen, die selbständige Berufsberechtigung als Arzt für Allgemeinmedizin zu erlangen, haben im Anschluss an die Basisausbildung
-- 1. eine im Rahmen eines Arbeitsverhältnisses praktische Ausbildung zum Arzt für Allgemeinmedizin sowie
-- 2. die Prüfung zum Arzt für Allgemeinmedizin
-zu absolvieren und den Erfolg der Ausbildung und Prüfung nachzuweisen (§ 26).
-(2) Die Ausbildung hat jedenfalls auf den Fachgebieten Allgemeinmedizin und Innere Medizin sowie auf weiteren in der Verordnung gemäß § 24 Abs. 1 bestimmten Fachgebieten zu erfolgen.
-(3) Die Ausbildung ist, soweit Abs. 4 nicht anderes bestimmt, in Ausbildungsstätten gemäß § 9 zu absolvieren. Zudem hat die Ausbildung in diesen anerkannten Ausbildungsstätten auf einer für die jeweiligen Fachgebiete für die Ausbildung zum Arzt für Allgemeinmedizin festgesetzten Ausbildungsstelle zu erfolgen. Dies schließt unbeschadet des § 3 Abs. 3 eine abteilungs- oder organisationseinheitenübergreifende Tätigkeit am selben Standort nach Abschluss der Basisausbildung nicht aus, sofern es sich ausschließlich um Tätigkeiten der im Rahmen der Basisausbildung erworbenen Kompetenzen handelt, diese außerhalb der Kernausbildungszeit stattfinden und zu jedem Zeitpunkt ein fachlich verantwortlicher Arzt am jeweiligen Standort der Krankenanstalt zur Verfügung steht. Durch organisatorische Maßnahmen ist sicherzustellen, dass die sich aus dieser Tätigkeit ergebenden qualitativen und quantitativen Anforderungen an die Turnusärzte sowie an deren Ausbildungsziele verhältnismäßig sind. Die Gesamtzahl der auf den einzelnen Turnusarzt entfallenden Betten darf bei Tätigwerden in zwei Abteilungen oder sonstigen Organisationseinheiten 60 nicht überschreiten, bei Tätigwerden in drei Abteilungen oder sonstigen Organisationseinheiten 45 nicht überschreiten. Eine abteilungs- oder organisationseinheitenübergreifende Tätigkeit in Ambulanzen ist unzulässig.
-(4) Am Ende der Ausbildung ist das Fachgebiet Allgemeinmedizin zumindest im Umfang von sechs Monaten in Lehrpraxen oder Lehrgruppenpraxen niedergelassener Ärzte für Allgemeinmedizin sowie in Lehrambulatorien zu absolvieren. Für deren Organisation und Administration hat die Österreichische Ärztekammer unter Einbeziehung der Kommission für die ärztliche Ausbildung gemäß § 6b zu sorgen.(Anm. 1) Die auf die Ausbildung anrechenbare Gesamtdauer der in Lehrpraxen, Lehrgruppenpraxen oder Lehrambulatorien absolvierten Ausbildung beträgt insgesamt höchstens achtzehn Monate. Unbeschadet der Tätigkeit in einer Lehrpraxis, einer Lehrgruppenpraxis oder einem Lehrambulatorium gemäß § 12, § 12a und § 13 ist zusätzlich auch das unselbständige Tätigwerden entsprechend den bisher erworbenen Kompetenzen in einem Fachgebiet der Ausbildung zum Arzt für Allgemeinmedizin im Rahmen eines Arbeitsverhältnisses in einer Ausbildungsstätte einer Krankenanstalt zulässig.
-(5) Die Organisation und Durchführung der Prüfung zum Arzt für Allgemeinmedizin obliegt der Österreichischen Ärztekammer, die sich dazu der Österreichischen Akademie der Ärzte bedienen darf. Die Österreichische Ärztekammer hat nähere Vorschriften über die Organisation und Durchführung der Prüfung zum Arzt für Allgemeinmedizin, einschließlich eines für die Durchführung der Prüfung zu entrichtenden Prüfungsentgeltes zu erlassen. Bei der Festsetzung des Prüfungsentgeltes ist auf den mit der Organisation und Durchführung der Prüfung verbundenen Zeit- und Sachaufwand Bedacht zu nehmen.
-(__________
-Anm. 1: Z 3 der Novelle BGBl. I Nr. 17/2023 lautet: „In § 7 Abs. 4 erster Satz und § 196 wird die Wort- und Zeichenfolge „Artikel 44 der Vereinbarung gemäß Artikel 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens, BGBl. I Nr. 105/2008, in der Fassung BGBl. I Nr. 199/2013,“ durch die Zeichenfolge „§ 6b“ ersetzt.“ Offensichtlich gemeint ist § 7 Abs. 4 zweiter Satz.)
+**Ausbildung zur Fachärztin/zum Facharzt für Allgemeinmedizin und Familienmedizin**
+§ 7. (1) Die Ausbildung zur Fachärztin/zum Facharzt für Allgemeinmedizin und Familienmedizin umfasst nach erfolgreicher Absolvierung der Basisausbildung gemäß § 6a eine Dauer von zumindest 51 Monaten. Personen, die die Erfordernisse für die unselbständige Ausübung des ärztlichen Berufes als Turnusärztin/Turnusarzt erfüllen und beabsichtigen, die selbständige Berufsberechtigung im Sonderfach Allgemeinmedizin und Familienmedizin zu erlangen, haben im Anschluss an die Basisausbildung
+- 1. als Sonderfach-Grundausbildung im Rahmen von Arbeitsverhältnissen eine praktische Ausbildung in der Dauer von zumindest 33 Monaten, davon in
+  - a) Allgemeinmedizin und Familienmedizin in der Dauer von zumindest sechs Monaten,
+  - b) Innerer Medizin in der Dauer von zumindest sechs Monaten und
+  - c) weiteren, in der Verordnung gemäß § 24 Abs. 1 bestimmten Sonderfächern, die zur Erreichung der Ausbildungsziele erforderlich sind, in der Gesamtdauer von zumindest 21 Monaten,
+- 2. als Sonderfach-Schwerpunktausbildung im Rahmen von Arbeitsverhältnissen eine praktische Ausbildung in Allgemeinmedizin und Familienmedizin einschließlich, in der Verordnung gemäß § 24 Abs. 1 bestimmter, gesonderter Ausbildungseinheiten zum vertieften Kompetenzerwerb, in der Dauer von zumindest 18 Monaten, sofern § 257 nicht anderes bestimmt, sowie
+- 3. die fachärztliche Prüfung
+zu absolvieren und den Erfolg der Ausbildung und fachärztlichen Prüfung nachzuweisen (§ 26).
+(2) Die Ausbildung ist, soweit Abs. 3 und 4 nicht anderes bestimmen, in Ausbildungsstätten gemäß § 9 zu absolvieren. Zudem hat die Ausbildung in diesen Ausbildungsstätten auf einer für die Sonderfach-Grundausbildung gemäß Abs. 1 Z 1 lit. b und c festgesetzten Ausbildungsstelle zu erfolgen. Dies schließt unbeschadet des § 3 Abs. 3 eine abteilungs- oder organisationseinheitenübergreifende Tätigkeit am selben Standort nach Abschluss der Basisausbildung nicht aus, sofern es sich ausschließlich um Tätigkeiten der im Rahmen der Basisausbildung erworbenen Kompetenzen handelt, diese außerhalb der Kernausbildungszeit stattfinden und zu jedem Zeitpunkt eine fachlich verantwortliche Ärztin/ein fachlich verantwortlicher Arzt am jeweiligen Standort der Krankenanstalt zur Verfügung steht. Durch organisatorische Maßnahmen ist sicherzustellen, dass die sich aus dieser Tätigkeit ergebenden qualitativen und quantitativen Anforderungen an die Turnusärztinnen/Turnusärzte sowie an deren Ausbildungsziele verhältnismäßig sind. Die Gesamtzahl der auf die einzelne Turnusärztin/den einzelnen Turnusarzt entfallenden Betten darf bei Tätigwerden in zwei Abteilungen oder sonstigen Organisationseinheiten 60 nicht überschreiten, bei Tätigwerden in drei Abteilungen oder sonstigen Organisationseinheiten 45 nicht überschreiten. Eine abteilungs- oder organisationseinheitenübergreifende Tätigkeit in Ambulanzen ist unzulässig.
+(3) Die Sonderfach-Grundausbildung gemäß Abs. 1 Z 1 lit. a ist in
+- 1. Lehrpraxen oder
+- 2. Lehrgruppenpraxen oder
+- 3. Lehrambulatorien oder
+- 4. einer Zentralen Ambulanten Erstversorgung (ZAE) gemäß § 6 Abs. 7 Z 6 KAKuG
+zu absolvieren.
+(4) Die Sonderfach-Schwerpunktausbildung gemäß Abs. 1 Z 2 ist in
+- 1. Lehrpraxen oder
+- 2. Lehrgruppenpraxen oder
+- 3. Lehrambulatorien
+zu absolvieren.
+(5) Soweit es mit der Erreichung des Ausbildungszieles vereinbar ist, können die Sonderfächer der Sonderfach-Grundausbildung gemäß Abs. 1 Z 1 lit. c bis zu einer in der Verordnung gemäß § 24 Abs. 1 festzulegenden Dauer von insgesamt höchstens sechs Monaten in Lehrpraxen oder Lehrgruppenpraxen niedergelassener Fachärztinnen/Fachärzte oder in Lehrambulatorien absolviert werden. Unbeschadet der Tätigkeit in einer Lehrpraxis, einer Lehrgruppenpraxis oder einem Lehrambulatorium gemäß § 12, § 12a und § 13 ist zusätzlich auch das unselbständige Tätigwerden entsprechend der bisher erworbenen Kompetenzen in einem Fachgebiet der Ausbildung zur Fachärztin/zum Facharzt im Rahmen eines Arbeitsverhältnisses in einer Ausbildungsstätte einer Krankenanstalt zulässig.
+(6) Die Organisation und Durchführung der fachärztlichen Prüfung gemäß Abs. 1 Z 3 obliegt der Österreichischen Ärztekammer, die sich dazu der Österreichischen Akademie der Ärzte bedienen darf. Die Österreichische Ärztekammer hat nähere Vorschriften über die Organisation und Durchführung der fachärztlichen Prüfung einschließlich eines für die Durchführung der Prüfung zu entrichtenden Prüfungsentgeltes zu erlassen. Bei der Festsetzung des Prüfungsentgeltes ist auf den mit der Organisation und Durchführung der Prüfung verbundenen Zeit- und Sachaufwand Bedacht zu nehmen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40260681","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
@@ -664,9 +676,8 @@ zu erlassen.
 - 2. im Ausland gemäß den entsprechenden ausländischen Aus- oder Weiterbildungsvorschriften absolvierte ärztliche Aus- oder Weiterbildungszeiten,
 - 3. in einem anderen Mitgliedstaat der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft unter Anleitung und Aufsicht absolvierte Zeiten ärztlicher Tätigkeiten zum Zweck des Erwerbs von auf die Erlangung der Berufsberechtigung als Arzt für Allgemeinmedizin oder als Facharzt gerichteten Kenntnissen, Erfahrungen und Fertigkeiten,
 - 4. Zeiten des Präsenz- oder Ausbildungsdienstes,
-- 5. des Zivildienstes,
-(Anm.: Z 6 tritt mit 1.6.2026 in Kraft)
-- 7. hinsichtlich des Erwerbs von Spezialisierungen gemäß § 11a Abs. 1 auch ärztliche Tätigkeiten
+- 5. des Zivildienstes sowie
+- 6. hinsichtlich des Erwerbs von Spezialisierungen gemäß § 11a Abs. 1 auch ärztliche Tätigkeiten
 auf die jeweils für die Ausbildung zur Ärztin/zum Arzt für Allgemeinmedizin oder zur Fachärztin/zum Facharzt oder für die Ausbildung in einem Additivfach gemäß der Ärztinnen-/Ärzte-Ausbildungsordnung 2006 (ÄAO 2006), BGBl. II Nr. 286/2006, oder der Ärztinnen-/Ärzte-Ausbildungsordnung 2015 (ÄAO 2015), BGBl. II Nr. 147/2015, oder für die Spezialisierung gemäß der Verordnung gemäß § 11a Abs. 3 vorgesehene Dauer anzurechnen.
 (2) Bei einem Antrag gemäß Abs. 1 hat die Österreichische Ärztekammer den Antragsteller nach Beurteilung von Inhalt und Dauer der absolvierten Zeiten anhand der vorgelegten Unterlagen und unter Berücksichtigung seiner Berufserfahrung, Zusatzausbildung und sonstigen ärztlichen Aus- oder Weiterbildung über die anrechenbaren Ausbildungszeiten zu unterrichten.
 (3) Die Österreichische Ärztekammer hat mit Bescheid innerhalb einer Frist von vier Monaten ab dem Zeitpunkt, zu dem der Antragsteller den Antrag einschließlich der vollständigen Unterlagen einreicht, zu entscheiden.
@@ -897,15 +908,18 @@ ab Einlangen der vollständigen erforderlichen Dokumente beim einheitlichen Ansp
 <!-- {"label":"§ 31","id":"NOR40279706","since":"2026-06-01","amended_by":"BGBl. I Nr. 65/2026"} -->
 
 **Selbständige Berufsausübung**
-§ 31. (1) Ärzte, die die Erfordernisse für die Ausübung des ärztlichen Berufes als Arzt für Allgemeinmedizin oder als approbierter Arzt erfüllt haben, sind zur selbständigen Ausübung einer allgemeinärztlichen Berufstätigkeit als Arzt für Allgemeinmedizin oder als approbierter Arzt berechtigt, gleichgültig, ob diese Berufstätigkeit freiberuflich oder im Rahmen eines Dienstverhältnisses ausgeübt wird.
-(2) Ärzte, die die Erfordernisse für die Ausübung des ärztlichen Berufes als Facharzt für ein Sonderfach der Heilkunde erfüllt haben, sind zur selbständigen Ausübung des ärztlichen Berufes als Facharzt auf diesem Teilgebiet der Heilkunde als Sonderfach berechtigt, gleichgültig, ob diese Berufstätigkeit freiberuflich oder im Rahmen eines Dienstverhältnisses ausgeübt wird.
-(3) Fachärzte haben ihre fachärztliche Berufstätigkeit auf ihr Sonderfach zu beschränken. Dies gilt nicht für
+§ 31. (1) Ärztinnen/Ärzte, die die Erfordernisse für die Ausübung des ärztlichen Berufs als
+- 1. Ärztinnen/Ärzte für Allgemeinmedizin oder approbierte Ärztinnen/Ärzte oder
+- 2. Fachärztinnen/Fachärzte für Allgemeinmedizin und Familienmedizin
+erfüllen, sind zur selbständigen Ausübung einer allgemeinmedizinischen (Z 1) oder einer allgemein- und familienmedizinischen Tätigkeit (Z 2) berechtigt, gleichgültig, ob diese Berufstätigkeit freiberuflich oder im Rahmen eines Dienstverhältnisses ausgeübt wird.
+(2) Ärztinnen/Ärzte, die die Erfordernisse für die Ausübung des ärztlichen Berufs als Fachärztin/Facharzt für ein von Abs. 1 Z 2 verschiedenes Sonderfach der Heilkunde erfüllen, sind zur selbständigen Ausübung auf diesem Teilgebiet der Heilkunde als Sonderfach berechtigt, gleichgültig, ob diese Berufstätigkeit freiberuflich oder im Rahmen eines Dienstverhältnisses ausgeübt wird.
+(3) Fachärztinnen/Fachärzte gemäß Abs. 2 haben ihre fachärztliche Berufstätigkeit auf ihr Sonderfach zu beschränken. Dies gilt nicht für
 - 1. Tätigkeiten als Arbeitsmediziner im Sinne des ArbeitnehmerInnenschutzgesetzes,
 - 2. Fachärzte, die unter den Voraussetzungen des § 40 in organisierten Notarztdiensten (Notarztwagen bzw. Notarzthubschrauber) fächerüberschreitend tätig werden,
 - 3. Fachärztinnen/Fachärzte der chirurgischen und internistischen Sonderfächer sowie der Sonderfächer Anästhesiologie und Intensivmedizin, Orthopädie und Traumatologie sowie Unfallchirurgie, sofern diese auf Grund krankenanstaltenrechtlicher Organisationsvorschriften im Rahmen sofortiger notfallmedizinischer Versorgung tätig werden und die notärztliche Qualifikation gemäß § 40 erworben haben,
 - 4. Fachärzte in Ausbildung in einem Additivfach, sofern diese Ausbildung an einer für ein anderes Sonderfach anerkannten Ausbildungsstätte erfolgt, diese Ausbildungsstätte aber auch als Ausbildungsstätte für das angestrebte Additivfach anerkannt ist,
 - 5. im Kontext epidemiologischer Situationen, insbesondere bei einer Pandemie, sofern der für das Gesundheitswesen zuständige Bundesminister diese Ausnahme von der Sonderfachbeschränkung zum Zweck der Sicherstellung der ärztlichen Versorgung der österreichischen Bevölkerung durch Verordnung zeitlich beschränkt angeordnet hat, sowie
-- 6. im Hinblick auf die Durchführung von Impfungen.
+- 6. die Durchführung von Impfungen.
 (4) Ärztinnen/Ärzte mit partiellem Berufszugang (§ 5a Abs. 1a) sind zur eingeschränkten Ausübung des ärztlichen Berufes berechtigt, gleichgültig, ob diese Berufstätigkeit freiberuflich oder im Rahmen eines Dienstverhältnisses ausgeübt wird. Sie haben ihre Berufstätigkeit auf diejenigen ärztlichen Tätigkeiten zu beschränken, die sie im Rahmen ihrer Ausbildung im Herkunftsmitgliedstaat erworben haben und zu denen sie im Herkunftsmitgliedstaat berufsberechtigt sind.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 156/2005)
 
