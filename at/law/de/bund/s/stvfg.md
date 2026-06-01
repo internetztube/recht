@@ -123,13 +123,13 @@ In das Dokument ist auch die Dosierungsanordnung (§ 7 Abs. 2 Z 2) aufzunehmen. 
 - 6. Datum der Meldung.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40240928","since":"2022-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40267600","since":"2026-06-01","amended_by":"BGBl. I Nr. 160/2024"} -->
 
 **Unwirksamkeit, Widerrufbarkeit**
 § 10. (1) Außer im Fall der Nichteinhaltung einer in diesem Bundesgesetz vorgesehenen Wirksamkeitsvoraussetzungen ist eine Sterbeverfügung auch dann unwirksam, wenn ihr Inhalt strafrechtlich nicht zulässig ist.
-(2) Eine Sterbeverfügung verliert ihre Wirksamkeit, wenn die sterbewillige Person sie widerruft oder zu erkennen gibt, dass sie nicht mehr wirksam sein soll, sowie nach Ablauf eines Jahres nach ihrer Errichtung.
+(2) Eine Sterbeverfügung verliert ihre Wirksamkeit, wenn die sterbewillige Person sie widerruft oder zu erkennen gibt, dass sie nicht mehr wirksam sein soll.
 (3) Die für die Aufbewahrung verantwortliche Person hat die Abschrift der Sterbeverfügung (§ 9 Abs. 1) zu vernichten:
-- 1. fünf Jahre nach Ablauf der Jahresfrist (Abs. 2), wenn kein Präparat (§ 11) bezogen wurde; dies hat die für die Aufbewahrung verantwortliche Person durch Einsichtnahme in das Sterbeverfügungsregister zu überprüfen;
+- 1. wenn kein Präparat (§ 11) bezogen wurde; dies hat die für die Aufbewahrung verantwortliche Person durch Einsichtnahme in das Sterbeverfügungsregister zu überprüfen;
 - 2. ansonsten 10 Jahre nach ihrer Errichtung.
 (4) Auf Wunsch der sterbewilligen Person hat die für die Aufbewahrung verantwortliche Person die Abschrift der Sterbeverfügung (§ 9 Abs. 1) bei Widerruf oder nach Ablauf der Jahresfrist (Abs. 2) nur dann zu vernichten, wenn
 - 1. noch kein Präparat (§ 11) bezogen wurde oder das bezogene Präparat nachweislich zurückgegeben wurde, was die für die Aufbewahrung verantwortliche Person durch Einsichtnahme in das Sterbeverfügungsregister zu überprüfen hat, und
