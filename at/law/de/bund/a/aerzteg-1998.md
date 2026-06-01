@@ -13,16 +13,24 @@ language_status: "official"
 # Ärztegesetz 1998
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40243881","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
+<!-- {"label":"§ 1","id":"NOR40260656","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
 
 **1. Hauptstück**
 **Ärzteordnung**
 **1. Abschnitt**
 **Berufsordnung für Ärzte**
-**Begriffsbestimmung**
-§ 1. Soweit in den einzelnen Vorschriften nicht anderes bestimmt ist, bezieht sich in diesem Bundesgesetz
-- 1. die allgemeine Bezeichnung „Arzt“ („ärztlich“) auf alle Ärzte, die über eine Berufsberechtigung als „Arzt für Allgemeinmedizin“, „approbierter Arzt“, „Facharzt“, „Arzt mit partiellem Berufszugang“ (§ 5a Abs. 1a) oder „Turnusarzt“ verfügen,
-- 2. die Bezeichnung „Turnusarzt“ auf alle Turnusärzte in Ausbildung.
+**Begriffsbestimmungen**
+§ 1. Soweit in den einzelnen Vorschriften nicht anderes bestimmt ist, sind im Geltungsbereich dieses Gesetzes folgende Begriffsbestimmungen maßgebend:
+- 1. „Ärztin“/„Arzt“ bezeichnet alle Personen, die über eine Berufsberechtigung als
+  - a) Fachärztin/Facharzt eines Sonderfaches oder
+  - b) Ärztin/Arzt für Allgemeinmedizin oder
+  - c) approbierte Ärztin/approbierter Arzt oder
+  - d) Ärztin/Arzt mit partiellem Berufszugang gemäß § 5a Abs. 1a oder
+  - e) Ärztinnen/Ärzte mit einer Sonderberechtigung gemäß §§ 34 bis 36b und § 205 oder
+  - f) „Turnusärztin“/„Turnusarzt“ verfügen.
+- 2. „fachärztliche Prüfung“ bezeichnet die Prüfung zur Fachärztin/zum Facharzt.
+- 3. „Sonderfach“ bezeichnet ein Teilgebiet der Medizin gemäß der Verordnung über die ärztliche Ausbildung gemäß § 24 Abs. 1.
+- 4. „Turnusärztin“/„Turnusarzt“ bezeichnet alle Personen in Ausbildung zur Fachärztin/zum Facharzt eines Sonderfaches oder zur Ärztin/zum Arzt für Allgemeinmedizin.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40253527","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
@@ -42,16 +50,16 @@ language_status: "official"
 (3) Jeder zur selbständigen Ausübung des Berufes berechtigte Arzt ist befugt, ärztliche Zeugnisse auszustellen und ärztliche Gutachten zu erstatten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40243882","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
+<!-- {"label":"§ 3","id":"NOR40260657","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
 
-§ 3. (1) Die selbstständige Ausübung des ärztlichen Berufes ist ausschließlich Ärztinnen/Ärzten für Allgemeinmedizin, approbierten Ärztinnen/Ärzten, Fachärztinnen/Fachärzten und Ärztinnen/Ärzten mit partiellem Berufszugang (§ 5a Abs. 1a) vorbehalten.
+§ 3. (1) Die selbstständige Ausübung des ärztlichen Berufes ist ausschließlich Ärztinnen/Ärzten für Allgemeinmedizin, approbierten Ärztinnen/Ärzten, Fachärztinnen/Fachärzten und Ärztinnen/Ärzten mit partiellem Berufszugang (§ 5a Abs. 1a) oder eine Sonderberechtigung gemäß §§ 34, 36, 36a, 36b oder § 205 vorbehalten.
 (2) Die selbständige Ausübung des ärztlichen Berufes besteht in der eigenverantwortlichen Ausführung der im § 2 Abs. 2 und 3 umschriebenen Tätigkeiten, gleichgültig, ob solche Tätigkeiten freiberuflich oder im Rahmen eines Dienstverhältnisses ausgeübt werden.
 (3) Die in Ausbildung zur Ärztin/zum Arzt für Allgemeinmedizin oder zur Fachärztin/zum Facharzt befindlichen Ärztinnen/Ärzte (Turnusärztinnen/Turnusärzte) sind lediglich zur unselbstständigen Ausübung der im § 2 Abs. 2 und 3 umschriebenen Tätigkeiten im Rahmen
 - 1. der gemäß den §§ 6a, 9 und 10 anerkannten Ausbildungsstätten,
 - 2. von Organisationseinheiten an Krankenanstalten, an die organisierte Notarztdienste angebunden sind (§ 40 Abs. 4) sowie
 - 3. der gemäß den §§ 12, 12a und 13 bewilligten Lehrpraxen, Lehrgruppenpraxen und Lehrambulatorien
 unter Anleitung und Aufsicht der ausbildenden Ärztinnen/Ärzte berechtigt. Sofern krankenanstaltenrechtliche Organisationsvorschriften keine dauernde Anwesenheit einer Fachärztin/eines Facharztes erfordern, können Turnusärztinnen/Turnusärzte vorübergehend auch ohne Aufsicht einer/eines für die Ausbildung verantwortlichen Fachärztin/Facharztes an einer Abteilung oder sonstigen Organisationseinheit für ein Sonderfach tätig werden, sofern sie bereits im Rahmen des Turnus in dem betreffenden Sonderfach hinreichend ausgebildet worden sind, und über die für ein vorübergehendes Tätigwerden ohne Aufsicht entsprechenden Kenntnisse und Fertigkeiten verfügen, wobei ein gleichzeitiges Tätigwerden für mehr als eine Abteilung oder Organisationseinheit unzulässig ist. Unter den Voraussetzungen des § 40 Abs. 5 entfällt die Anleitung und Aufsicht über Turnusärztinnen/Turnusärzte, die an Einsätzen im Rahmen krankenanstaltenangebundener organisierter Notarztdienste teilnehmen.
-(4) Anderen als den in den Abs. 1 und 3 Genannten ist jede Ausübung des ärztlichen Berufes verboten.
+(4) Anderen als den in den § 1 Z 1 Genannten ist jede Ausübung des ärztlichen Berufes verboten.
 
 ## § 3a
 <!-- {"label":"§ 3a","id":"NOR40179646","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
@@ -80,7 +88,7 @@ in österreichisches Recht umgesetzt.
 (3) Werden Daten gemäß Abs. 1 zu wissenschaftlichen oder historischen Forschungszwecken oder statistischen Zwecken weiterverarbeitet, hat die Weiterverarbeitung in pseudonymisierter Form zu erfolgen, wenn auf diese Weise die Zwecke erreicht werden können. Soweit der Personenbezug für die Verwirklichung des Zwecks unerlässlich ist, dürfen die Rechte der Betroffenen gemäß Art. 15, 16, 18 und 21 Datenschutz-Grundverordnung vom Verantwortlichen insofern ausgeschlossen werden, als diese Rechte die Verwirklichung der spezifischen Zwecke unmöglich machen oder ernsthaft beeinträchtigen würden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40260659","since":"2024-07-01","amended_by":"BGBl. I Nr. 21/2024"} -->
+<!-- {"label":"§ 4","id":"NOR40260674","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
 
 **Erfordernisse zur Berufsausübung**
 § 4. (1) Zur selbständigen Ausübung des ärztlichen Berufes als approbierte/r Ärztin/Arzt, Ärztin/Arzt für Allgemeinmedizin, Fachärztin/Facharzt oder Ärztin/Arzt mit partiellem Berufszugang (§ 5a Abs. 1a) bedarf es, unbeschadet der §§ 34 bis 37, des Nachweises der Erfüllung der nachfolgend angeführten allgemeinen und besonderen Erfordernisse sowie der Eintragung in die Ärzteliste.
@@ -111,25 +119,25 @@ zuerkannt worden ist (Personen gemäß Art. 28 der Richtlinie 2011/95/EU), nicht
 (6) Im Fall des Abs. 5 hat die Österreichische Ärztekammer aufgrund der Angaben der Antragstellerin/des Antragstellers die Erfüllung der besonderen Erfordernisse unter Anwendung der §§ 5a und 14 zu prüfen. Allfällige fehlende Ausbildungszeiten hat die Antragstellerin/der Antragsteller als Turnusärztin/Turnusarzt nachzuholen. Sofern die besonderen Erfordernisse hinsichtlich der praktischen Ausbildung erfüllt sind, hat die Österreichische Ärztekammer der Antragstellerin/dem Antragssteller Zugang zur Prüfung zur Ärztin/zum Arzt für Allgemeinmedizin oder zur Fachärztinprüfung/Facharztprüfung zu gewähren und bei erfolgreicher Absolvierung ein Diplom gemäß § 15 auszustellen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40179648","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
+<!-- {"label":"§ 5","id":"NOR40260676","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
 
 **Automatische Anerkennung von EWR-Berufsqualifikationen**
 § 5. Folgende Berufsqualifikationen sind als ärztliche Berufsqualifikationen nach den Bestimmungen der Richtlinie 2005/36/EG automatisch anzuerkennen:
-- 1. Für die Erlangung der Berufsberechtigung als Turnusarzt ein ärztlicher Ausbildungsnachweis für die ärztliche Grundausbildung gemäß Anhang V Nummer 5.1.1. der Richtlinie 2005/36/EG.
-- 2. Für die Erlangung der Berufsberechtigung als Arzt für Allgemeinmedizin:
+- 1. für die Erlangung der Berufsberechtigung als Turnusärztin/Turnusarzt ein ärztlicher Ausbildungsnachweis für die ärztliche Grundausbildung gemäß Anhang V Nummer 5.1.1. der Richtlinie 2005/36/EG,
+- 2. für die Erlangung der Berufsberechtigung als Fachärztin/Facharzt für Allgemeinmedizin und Familienmedizin
   - a) ein Ausbildungsnachweis für den Allgemeinmediziner gemäß Anhang V Nummer 5.1.4. der Richtlinie 2005/36/EG oder
-  - b) ein ärztlicher Ausbildungsnachweis einschließlich einer im Hinblick auf die angestrebte Berufsberechtigung als Arzt für Allgemeinmedizin entsprechenden Bescheinigung gemäß Artikel 30 der Richtlinie 2005/36/EG.
-- 3. Für die Erlangung der Berufsberechtigung als Facharzt:
-  - a) ein Ausbildungsnachweis für den Facharzt gemäß Anhang V Nummer 5.1.2. der Richtlinie 2005/36/EG für ein in Österreich bestehendes Sonderfach gemäß Anhang V Nummer 5.1.3. der Richtlinie 2005/36/EG oder
-  - b) ein ärztlicher Ausbildungsnachweis einschließlich einer im Hinblick auf die angestrebte Berufsberechtigung als Facharzt für ein in Österreich bestehendes Sonderfach entsprechenden Bescheinigung gemäß Artikel 23 oder Artikel 27 Abs. 1, 2 oder 2a der Richtlinie 2005/36/EG.
+  - b) ein ärztlicher Ausbildungsnachweis einschließlich einer im Hinblick auf die angestrebte Berufsberechtigung als Fachärztin/Facharzt für Allgemeinmedizin und Familienmedizin entsprechenden Bescheinigung gemäß Art. 30 der Richtlinie 2005/36/EG und
+- 3. für die Erlangung der Berufsberechtigung als Fachärztin/Facharzt eines anderen, harmonisierten und in Österreich bestehenden Sonderfaches
+  - a) ein Ausbildungsnachweis für den Facharzt gemäß Anhang V Nummer 5.1.2. der Richtlinie 2005/36/EG gemäß Anhang V Nummer 5.1.3. der Richtlinie 2005/36/EG oder
+  - b) ein ärztlicher Ausbildungsnachweis einschließlich einer im Hinblick auf die angestrebte Berufsberechtigung als Fachärztin/Facharzt entsprechenden Bescheinigung gemäß Art. 23 oder Art. 27 Abs. 1, 2 oder 2a der Richtlinie 2005/36/EG.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40243884","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
+<!-- {"label":"§ 5a","id":"NOR40260677","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
 
 **Nicht automatische Anerkennung von EWR-Berufsqualifikationen und Drittlanddiplomen**
-§ 5a. (1) Nachfolgende Berufsqualifikationen, die erforderlichenfalls durch den Nachweis einer erfolgreich absolvierten Eignungsprüfung oder eines erfolgreich absolvierten Anpassungslehrganges gemäß Abs. 2 ergänzt worden sind, sind nach den Bestimmungen der Richtlinie 2005/36/EG als ärztliche Berufsqualifikationen für die Erlangung der Berufsberechtigung als Facharzt oder Turnusarzt anzuerkennen:
-- 1. Entweder ein in einem Mitgliedstaat der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft erworbener ärztlicher Ausbildungsnachweis, der die Anforderungen an die Ausbildung gemäß Artikel 24 und 25 der Richtlinie 2005/36/EG nicht zur Gänze erfüllt und der Antragsteller die für die automatische Anerkennung erforderliche mindestens dreijährige Berufserfahrung nicht nachweisen kann (Artikel 10 lit. b der Richtlinie 2005/36/EG), oder
-- 2. eine in einem Mitgliedstaat der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft erworbener ärztlicher Ausbildungsnachweis für eine Spezialisierung, der nach der ärztlichen Grundausbildung zum Erwerb einer der im Anhang V Nummer 5.1.1. angeführten Bezeichnung erworben worden ist und unter der Voraussetzung, dass eine Anerkennung für ein in Österreich bestehendes Sonderfach der Medizin angestrebt wird (Artikel 10 lit. d der Richtlinie 2005/36/EG), und
+§ 5a. (1) Nachfolgende Berufsqualifikationen, die erforderlichenfalls durch den Nachweis einer erfolgreich absolvierten Eignungsprüfung oder eines erfolgreich absolvierten Anpassungslehrganges gemäß Abs. 2 ergänzt worden sind, sind nach den Bestimmungen der Richtlinie 2005/36/EG als ärztliche Berufsqualifikationen für die Erlangung der Berufsberechtigung als Fachärztin/Facharzt oder Turnusärztin/Turnusarzt anzuerkennen:
+- 1. Entweder ein in einem Mitgliedstaat der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft erworbener ärztlicher Ausbildungsnachweis, der die Anforderungen an die Ausbildung gemäß Artikel 24 und 25 der Richtlinie 2005/36/EG nicht zur Gänze erfüllt und die antragstellende Person die für die automatische Anerkennung erforderliche mindestens dreijährige Berufserfahrung nicht nachweisen kann (Artikel 10 lit. b der Richtlinie 2005/36/EG), oder
+- 2. eine in einem Mitgliedstaat der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft erworbener ärztlicher Ausbildungsnachweis für eine Spezialisierung, der nach der ärztlichen Grundausbildung zum Erwerb einer der im Anhang V Nummer 5.1.2. angeführten Bezeichnung erworben worden ist und unter der Voraussetzung, dass eine Anerkennung für ein in Österreich bestehendes Sonderfach der Medizin angestrebt wird (Artikel 10 lit. d der Richtlinie 2005/36/EG), und
 - 3. erforderlichenfalls unter den Voraussetzungen des Abs. 2 zusätzlich zum Ausbildungsnachweis gemäß Z 1 oder 2 als Ausgleichsmaßnahme der Nachweis einer erfolgreich absolvierten Eignungsprüfung oder eines erfolgreich absolvierten Anpassungslehrganges.
 (1a) Personen, die in einem anderen Mitgliedstaat der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft als Ärztin/Arzt eine Berufsqualifikation in einem Teilgebiet eines ärztlichen Sonderfaches erworben haben, ist auf Antrag im Wege der Eintragung in die Ärzteliste im Einzelfall ein partieller Zugang zu einer eingeschränkten Ausübung des ärztlichen Berufs (partieller Berufszugang) zu gewähren, wenn sämtliche der folgenden Bedingungen erfüllt sind:
 - 1. die/der Berufsangehörige ist im Herkunftsmitgliedstaat ohne Einschränkung zur Ausübung der beruflichen Tätigkeit in dem betreffenden Teilgebiet des ärztlichen Berufs qualifiziert und berechtigt;
@@ -141,17 +149,17 @@ zuerkannt worden ist (Personen gemäß Art. 28 der Richtlinie 2011/95/EU), nicht
 (1b) Personen, denen gemäß Abs. 1a ein partieller Berufszugang gewährt wurde, haben
 - 1. ihren Beruf unter der Berufsbezeichnung ihres Herkunftsmitgliedstaats mit einem Hinweis auf den partiellen Berufszugang sowie erforderlichenfalls zusätzlich unter der im Anerkennungsbescheid festgelegten deutschsprachigen Bezeichnung auszuüben und
 - 2. die von ihrer ärztlichen Tätigkeit betroffenen Personen, ihre Dienstgeber/innen bzw. Dienstleistungsempfänger/innen eindeutig über den eingeschränkten Umfang ihrer beruflichen Tätigkeiten zu informieren.
-(2) Die Österreichische Ärztekammer hat die Erlangung der Berufsberechtigung im Rahmen des Verfahrens zur Eintragung in die Ärzteliste gemäß § 27 an die Bedingung der erfolgreichen Absolvierung einer Eignungsprüfung oder eines erfolgreich absolvierten Anpassungslehrganges zu knüpfen, wenn sich die absolvierte Ausbildung (Weiterbildung) hinsichtlich der angestrebten Berufsberechtigung als Arzt für Allgemeinmedizin oder als Facharzt wesentlich von der österreichischen Ausbildung zum Arzt für Allgemeinmedizin oder zum Facharzt des betreffenden Sonderfachs unterscheidet und der wesentliche Unterschied nicht durch die Berücksichtigung der im Rahmen der bisherigen Berufserfahrung erworbenen und gefestigten Kenntnisse, Erfahrungen und Fertigkeiten ausgeglichen wird.
-(3) Ein wesentlicher Ausbildungsunterschied gemäß Abs. 2 hinsichtlich der angestrebten Berufsberechtigung als Arzt für Allgemeinmedizin oder als Facharzt liegt vor, wenn der Befähigungs- oder Ausbildungsnachweis den Abschluss einer Ausbildung (Weiterbildung) belegt,
+(2) Die Österreichische Ärztekammer hat die Erlangung der Berufsberechtigung im Rahmen des Verfahrens zur Eintragung in die Ärzteliste gemäß § 27 an die Bedingung der erfolgreichen Absolvierung einer Eignungsprüfung oder eines erfolgreich absolvierten Anpassungslehrganges zu knüpfen, wenn sich die absolvierte Ausbildung (Weiterbildung) hinsichtlich der angestrebten Berufsberechtigung als Fachärztin/Facharzt wesentlich von der österreichischen Ausbildung zur Fachärztin/zum Facharzt des betreffenden Sonderfachs unterscheidet und der wesentliche Unterschied nicht durch die Berücksichtigung der im Rahmen der bisherigen Berufserfahrung erworbenen und gefestigten Kenntnisse, Erfahrungen und Fertigkeiten ausgeglichen wird.
+(3) Ein wesentlicher Ausbildungsunterschied gemäß Abs. 2 hinsichtlich der angestrebten Berufsberechtigung als Fachärztin/Facharzt liegt vor, wenn der Befähigungs- oder Ausbildungsnachweis den Abschluss einer Ausbildung (Weiterbildung) belegt,
 - 1. deren Fächer bedeutende Abweichungen hinsichtlich der Dauer oder dem Inhalt gegenüber der entsprechenden ärztlichen Ausbildung gemäß den Verordnungen gemäß § 24 Abs. 1 und 2 aufweisen und die in diesen Fächern vermittelten Kenntnisse, Erfahrungen und Fertigkeiten eine wesentliche fachliche Voraussetzung für eine gewissenhafte Ausübung des angestrebten Berufes als Arzt für Allgemeinmedizin oder als Facharzt darstellt, oder
 - 2. wenn
-  - a) das durch dieses Bundesgesetz und die Verordnung gemäß § 24 Abs. 1 festgelegte Berufsbild des Arztes für Allgemeinmedizin oder des Facharztes eine oder mehrere Tätigkeiten umfasst, die im Herkunftsstaat des Antragstellers nicht Bestandteil des entsprechenden Berufsbildes ist oder sind, und
-  - b) wenn der Unterschied gemäß lit. a in einer besonderen Ausbildung besteht, die gemäß den Verordnungen gemäß § 24 Abs. 1 und 2 vorgeschrieben ist und sich auf Fächer bezieht, die sich wesentlich von denen unterscheiden, die vom Befähigungs- oder Ausbildungsnachweis abgedeckt werden, den der Antragsteller vorlegt.
+  - a) das durch dieses Bundesgesetz und die Verordnung gemäß § 24 Abs. 1 festgelegte Berufsbild der Fachärztin/des Facharztes eine oder mehrere Tätigkeiten umfasst, die im Herkunftsstaat der antragstellenden Person nicht Bestandteil des entsprechenden Berufsbildes ist oder sind, und
+  - b) wenn der Unterschied gemäß lit. a in einer Ausbildung besteht, die gemäß den Verordnungen gemäß § 24 Abs. 1 und 2 vorgeschrieben ist und sich auf Fächer bezieht, die sich wesentlich von denen unterscheiden, die vom Befähigungs- oder Ausbildungsnachweis abgedeckt werden, den die antragstellende Person vorlegt.
 (4) Die Organisation und Durchführung der Eignungsprüfung im Rahmen des Verfahrens zur Eintragung in die Ärzteliste gemäß § 27 obliegen der Österreichischen Ärztekammer, die sich dazu der Österreichischen Akademie der Ärzte bedienen darf.
 (5) Die Österreichische Ärztekammer hat nähere Vorschriften über die Organisation und Durchführung der Eignungsprüfung einschließlich eines für die Durchführung der Eignungsprüfung zu entrichtenden Prüfungsentgelts zu erlassen. Bei der Festsetzung des Prüfungsentgelts ist auf den mit der Organisation und Durchführung der Eignungsprüfung verbundenen Zeit- und Sachaufwand Bedacht zu nehmen.
-(6) Drittlanddiplome sind unter Anwendung der Abs. 2 bis 5 als ärztliche Ausbildungsnachweise anzuerkennen, sofern dessen Inhaber
+(6) Drittlanddiplome sind unter Anwendung der Abs. 2 bis 5 als ärztliche Ausbildungsnachweise anzuerkennen, sofern deren inhabende Person
 - 1. in einem anderen Mitgliedstaat der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft zur selbstständigen Ausübung des ärztlichen Berufes berechtigt ist und
-- 2. eine Bescheinigung des betreffenden Staates gemäß Z 1 darüber vorlegt, dass er drei Jahre den ärztlichen Beruf im Hoheitsgebiet dieses Staates tatsächlich und rechtmäßig ausgeübt hat.
+- 2. eine Bescheinigung des betreffenden Staates gemäß Z 1 darüber vorlegt, dass sie drei Jahre den ärztlichen Beruf im Hoheitsgebiet dieses Staates tatsächlich und rechtmäßig ausgeübt hat.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40165438","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
@@ -160,20 +168,20 @@ zuerkannt worden ist (Personen gemäß Art. 28 der Richtlinie 2011/95/EU), nicht
 § 6. Der Bundesminister für Gesundheit hat nach Anhörung der Österreichischen Ärztekammer durch Verordnung nähere Bestimmungen über die gemäß §§ 5 und 5a anzuerkennenden Berufsqualifikationen zu erlassen.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40250612","since":"2023-01-01","amended_by":"BGBl. I Nr. 17/2023"} -->
+<!-- {"label":"§ 6a","id":"NOR40260678","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
 
-**Basisausbildung im Rahmen der Ausbildung zum Arzt für Allgemeinmedizin oder zum Facharzt**
-§ 6a. (1) Personen, die die Erfordernisse für die unselbstständige Ausübung des ärztlichen Berufes als Turnusarzt erfüllen und beabsichtigen, die selbstständige Berufsberechtigung als Arzt für Allgemeinmedizin oder als Facharzt zu erlangen, haben zuvor eine im Rahmen eines Arbeitsverhältnisses mindestens neunmonatige praktische Ausbildung (Basisausbildung) zur Vermittlung klinischer Basiskompetenzen in chirurgischen und konservativen Fachgebieten zu absolvieren.
+**Basisausbildung im Rahmen der Ausbildung zur Fachärztin/zum Facharzt**
+§ 6a. (1) Personen, die die Erfordernisse für die unselbstständige Ausübung des ärztlichen Berufes als Turnusärztin/Turnusarzt erfüllen und beabsichtigen, die selbstständige Berufsberechtigung als Fachärztin/Facharzt zu erlangen, haben zuvor eine im Rahmen eines Arbeitsverhältnisses mindestens neunmonatige praktische Ausbildung (Basisausbildung) zur Vermittlung klinischer Basiskompetenzen in chirurgischen und konservativen Fachgebieten zu absolvieren.
 (2) Die Basisausbildung ist in anerkannten Ausbildungsstätten zu absolvieren.
 - (3) Anerkannte Ausbildungsstätten für die Basisausbildung sind
   - 1. allgemeine Krankenanstalten gemäß § 2a Krankenanstalten- und Kuranstaltengesetz (KAKuG), BGBl. Nr. 1/1957, sowie
   - 2. Sonderkrankenanstalten gemäß § 2 Abs. 1 Z 2 KAKuG, die mit Bescheid als Ausbildungsstätte für die gesamte oder nur einen Teil der Basisausbildung anerkannt worden sind.
 (4) Eine (Teil-)Anerkennung als Ausbildungsstätte gemäß Abs. 3 Z 2 ist möglich, sofern die entsprechenden Voraussetzungen für die Vermittlung der klinischen Basiskompetenzen in der Sonderkrankenanstalt gegeben sind.
 (5) Die Anerkennung als Ausbildungsstätte gemäß Abs. 3 Z 2 ist zurückzunehmen oder einzuschränken, wenn sich die für die Anerkennung maßgeblichen Umstände geändert haben oder nachträglich hervorkommt, dass eine hiefür erforderliche Voraussetzung schon ursprünglich nicht bestanden hat.
-(6) Die Verpflichtung zur Absolvierung der Basisausbildung vor Beginn der Ausbildung zum Facharzt gemäß § 8 entfällt für jene Sonderfächer, die in der Verordnung gemäß § 24 Abs. 1 festgelegt worden sind.
+(6) Die Verpflichtung zur Absolvierung der Basisausbildung vor Beginn der Ausbildung zur Fachärztin/zum Facharzt gemäß § 8 entfällt für jene Sonderfächer, die in der Verordnung gemäß § 24 Abs. 1 festgelegt worden sind.
 
 ## § 6b
-<!-- {"label":"§ 6b","id":"NOR40260679","since":"2024-03-29","amended_by":"BGBl. I Nr. 21/2024"} -->
+<!-- {"label":"§ 6b","id":"NOR40260691","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
 
 **Kommission für die ärztliche Ausbildung**
 § 6b. (1) Der für das Gesundheitswesen zuständige Bundesminister hat eine Kommission gemäß § 8 Bundesministeriengesetz 1986 (BMG), BGBl. Nr. 76/1986, zur Beratung in Angelegenheiten der ärztlichen Ausbildung gemäß Abs. 2, jedenfalls unter Einbeziehung von Vertreterinnen/Vertretern der
@@ -193,7 +201,7 @@ einzurichten, wobei bei der Festlegung der Zusammensetzung und der Meinungsbildu
 - 5. Weiterentwicklung, insbesondere Erarbeitung von Vorschlägen zur kontinuierlichen qualitäts- und bedarfsorientierten Gestaltung der ärztlichen Ausbildung.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40250613","since":"2023-01-01","amended_by":"BGBl. I Nr. 17/2023"} -->
+<!-- {"label":"§ 7","id":"NOR40279696","since":"2026-06-01","amended_by":"BGBl. I Nr. 65/2026"} -->
 
 **Ausbildung zum Arzt für Allgemeinmedizin**
 § 7. (1) Die Ausbildung zum Arzt für Allgemeinmedizin umfasst nach erfolgreicher Absolvierung der Basisausbildung gemäß § 6a eine Dauer von zumindest dreiunddreißig Monaten. Personen, die die Erfordernisse für die unselbständige Ausübung des ärztlichen Berufes als Turnusarzt erfüllen und beabsichtigen, die selbständige Berufsberechtigung als Arzt für Allgemeinmedizin zu erlangen, haben im Anschluss an die Basisausbildung
@@ -208,31 +216,36 @@ zu absolvieren und den Erfolg der Ausbildung und Prüfung nachzuweisen (§ 26).
 Anm. 1: Z 3 der Novelle BGBl. I Nr. 17/2023 lautet: „In § 7 Abs. 4 erster Satz und § 196 wird die Wort- und Zeichenfolge „Artikel 44 der Vereinbarung gemäß Artikel 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens, BGBl. I Nr. 105/2008, in der Fassung BGBl. I Nr. 199/2013,“ durch die Zeichenfolge „§ 6b“ ersetzt.“ Offensichtlich gemeint ist § 7 Abs. 4 zweiter Satz.)
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40250614","since":"2023-01-01","amended_by":"BGBl. I Nr. 17/2023"} -->
+<!-- {"label":"§ 8","id":"NOR40260681","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
 
-**Ausbildung zum Facharzt**
-§ 8. (1) Die Ausbildung zum Facharzt umfasst nach erfolgreicher Absolvierung der Basisausbildung gemäß § 6a eine Dauer von zumindest dreiundsechzig Monaten, sofern die Verordnung gemäß § 24 Abs. 1 nicht anderes bestimmt. Personen, die die Erfordernisse für die unselbständige Ausübung des ärztlichen Berufes als Turnusarzt erfüllen und beabsichtigen, die selbständige Berufsberechtigung in einem Teilgebiet der Medizin (Sonderfach) zu erlangen, haben im Anschluss an die Basisausbildung
-- 1. eine im Rahmen eines Arbeitsverhältnisses mindestens siebenundzwanzigmonatige praktische Ausbildung im entsprechenden Sonderfach (Sonderfach-Grundausbildung), ausgenommen die Ausbildung in chirurgischen Fachgebieten in der Dauer von zumindest fünfzehn Monaten, und
-- 2. eine im Rahmen eines Arbeitsverhältnisses mindestens siebenundzwanzigmonatige praktische Schwerpunktausbildung (Sonderfach-Schwerpunktausbildung), ausgenommen die Ausbildung im Sonderfach Mund-, Kiefer- und Gesichtschirurgie, sowie
-- 3. die Facharztprüfung
-zu absolvieren und den Erfolg der Ausbildung und Prüfung nachzuweisen (§ 26).
-(2) Die Ausbildung ist, soweit Abs. 3 und 4 nicht anderes bestimmen, in Ausbildungsstätten gemäß § 10 zu absolvieren. Zudem hat die Ausbildung in diesen Ausbildungsstätten auf einer für das jeweilige Sonderfach für die entsprechende Ausbildung zum Facharzt festgesetzten Ausbildungsstelle zu erfolgen. Dies schließt unbeschadet des § 3 Abs. 3 eine abteilungs- oder organisationseinheitenübergreifende Tätigkeit am selben Standort nach Abschluss der Basisausbildung nicht aus, sofern es sich ausschließlich um Tätigkeiten der im Rahmen der Basisausbildung erworbenen Kompetenzen handelt, diese außerhalb der Kernausbildungszeit stattfinden und zu jedem Zeitpunkt ein fachlich verantwortlicher Arzt am jeweiligen Standort der Krankenanstalt zur Verfügung steht. Durch organisatorische Maßnahmen ist sicherzustellen, dass die sich aus dieser Tätigkeit ergebenden qualitativen und quantitativen Anforderungen an die Turnusärzte sowie an deren Ausbildungsziele verhältnismäßig sind. Die Gesamtzahl der auf den einzelnen Turnusarzt entfallenden Betten darf bei Tätigwerden in zwei Abteilungen oder sonstigen Organisationseinheiten 60 nicht überschreiten, bei Tätigwerden in drei Abteilungen oder sonstigen Organisationseinheiten 45 nicht überschreiten. Eine abteilungs- oder organisationseinheitenübergreifende Tätigkeit in Ambulanzen ist unzulässig.
-(3) Der Bundesminister für Gesundheit kann in der Verordnung gemäß § 24 Abs. 1 für die praktische Ausbildung in einzelnen Sonderfächern eine mindestens sechsmonatige und höchstens zwölfmonatige Pflichtrotation an andere Ausbildungsstätten, Lehrpraxen, Lehrgruppenpraxen oder Lehrambulatorien vorsehen.
-(4) Soweit es mit der Erreichung des Ausbildungszieles vereinbar ist, kann jeweils ein Teil der Sonderfach-Grundausbildung sowie der Sonderfach-Schwerpunktausbildung bis zu einer in der Verordnung gemäß § 24 Abs. 1 festzulegenden Dauer von insgesamt höchstens vierundzwanzig Monaten in Lehrpraxen oder Lehrgruppenpraxen niedergelassener Fachärztinnen/Fachärzte oder in Lehrambulatorien absolviert werden. Unbeschadet der Tätigkeit in einer Lehrpraxis, einer Lehrgruppenpraxis oder einem Lehrambulatorium gemäß § 12, § 12a und § 13 ist zusätzlich auch das unselbständige Tätigwerden entsprechend der bisher erworbenen Kompetenzen in einem Fachgebiet der Ausbildung zum Facharzt im Rahmen eines Arbeitsverhältnisses in einer Ausbildungsstätte einer Krankenanstalt zulässig.
-(5) Die Organisation und Durchführung der Facharztprüfung obliegt der Österreichischen Ärztekammer, die sich dazu der Österreichischen Akademie der Ärzte bedienen darf. Die Österreichische Ärztekammer hat nähere Vorschriften über die Organisation und Durchführung der Facharztprüfung, einschließlich eines für die Durchführung der Prüfung zu entrichtenden Prüfungsentgeltes zu erlassen. Bei der Festsetzung des Prüfungsentgeltes ist auf den mit der Organisation und Durchführung der Prüfung verbundenen Zeit- und Sachaufwand Bedacht zu nehmen.
+**Ausbildung zur Fachärztin/zum Facharzt eines anderen Sonderfaches**
+§ 8. (1) Die Ausbildung zur Fachärztin/zum Facharzt eines Sonderfaches, ausgenommen Allgemeinmedizin und Familienmedizin, umfasst nach erfolgreicher Absolvierung der Basisausbildung gemäß § 6a eine Dauer von zumindest dreiundsechzig Monaten, sofern die Verordnung gemäß § 24 Abs. 1 nicht anderes bestimmt. Personen, die die Erfordernisse für die unselbständige Ausübung des ärztlichen Berufes als Turnusärztin/Turnusarzt erfüllen und beabsichtigen, die selbständige Berufsberechtigung zu erlangen, haben im Anschluss an die Basisausbildung
+- 1. eine im Rahmen eines Arbeitsverhältnisses praktische Ausbildung im entsprechenden Sonderfach (Sonderfach-Grundausbildung) in der Dauer von zumindest 27 Monaten, ausgenommen die Ausbildung in chirurgischen Fachgebieten in der Dauer von zumindest 15 Monaten, und
+- 2. eine im Rahmen eines Arbeitsverhältnisses praktische Schwerpunktausbildung (Sonderfach-Schwerpunktausbildung) in der Dauer von zumindest 27 Monaten, ausgenommen die Ausbildung im Sonderfach Mund-, Kiefer- und Gesichtschirurgie, sowie
+- 3. die fachärztliche Prüfung
+zu absolvieren und den Erfolg der Ausbildung und fachärztlichen Prüfung nachzuweisen (§ 26).
+(2) Die Ausbildung ist, soweit Abs. 3 und 4 nicht anderes bestimmen, in Ausbildungsstätten gemäß § 10 zu absolvieren. Zudem hat die Ausbildung in diesen Ausbildungsstätten auf einer für das jeweilige Sonderfach für die entsprechende Ausbildung zur Fachärztin/zum Facharzt festgesetzten Ausbildungsstelle zu erfolgen. Dies schließt unbeschadet des § 3 Abs. 3 eine abteilungs- oder organisationseinheitenübergreifende Tätigkeit am selben Standort nach Abschluss der Basisausbildung nicht aus, sofern es sich ausschließlich um Tätigkeiten der im Rahmen der Basisausbildung erworbenen Kompetenzen handelt, diese außerhalb der Kernausbildungszeit stattfinden und zu jedem Zeitpunkt eine fachlich verantwortliche Ärztin/ein fachlich verantwortlicher Arzt am jeweiligen Standort der Krankenanstalt zur Verfügung steht. Durch organisatorische Maßnahmen ist sicherzustellen, dass die sich aus dieser Tätigkeit ergebenden qualitativen und quantitativen Anforderungen an die Turnusärztinnen/Turnusärzte sowie an deren Ausbildungsziele verhältnismäßig sind. Die Gesamtzahl der auf die einzelne Turnusärztin/den einzelnen Turnusarzt entfallenden Betten darf bei Tätigwerden in zwei Abteilungen oder sonstigen Organisationseinheiten 60 nicht überschreiten, bei Tätigwerden in drei Abteilungen oder sonstigen Organisationseinheiten 45 nicht überschreiten. Eine abteilungs- oder organisationseinheitenübergreifende Tätigkeit in Ambulanzen ist unzulässig.
+(3) Der für das Gesundheitswesen zuständige Bundesminister kann in der Verordnung gemäß § 24 Abs. 1 für die praktische Ausbildung in einzelnen Sonderfächern eine mindestens sechsmonatige und höchstens zwölfmonatige Pflichtrotation an andere Ausbildungsstätten, Lehrpraxen, Lehrgruppenpraxen oder Lehrambulatorien vorsehen.
+(4) Soweit es mit der Erreichung des Ausbildungszieles vereinbar ist, kann jeweils ein Teil der Sonderfach-Grundausbildung sowie der Sonderfach-Schwerpunktausbildung bis zu einer in der Verordnung gemäß § 24 Abs. 1 festzulegenden Dauer von insgesamt höchstens 24 Monaten in Lehrpraxen oder Lehrgruppenpraxen niedergelassener Fachärztinnen/Fachärzte oder in Lehrambulatorien absolviert werden. Unbeschadet der Tätigkeit in einer Lehrpraxis, einer Lehrgruppenpraxis oder einem Lehrambulatorium gemäß § 12, § 12a und § 13 ist zusätzlich auch das unselbständige Tätigwerden entsprechend der bisher erworbenen Kompetenzen in einem Fachgebiet der Ausbildung zur Fachärztin/zum Facharzt im Rahmen eines Arbeitsverhältnisses in einer Ausbildungsstätte einer Krankenanstalt zulässig.
+(5) Die Organisation und Durchführung der fachärztlichen Prüfung obliegt der Österreichischen Ärztekammer, die sich dazu der Österreichischen Akademie der Ärzte bedienen darf. Die Österreichische Ärztekammer hat nähere Vorschriften über die Organisation und Durchführung der fachärztlichen Prüfung, einschließlich eines für die Durchführung der Prüfung zu entrichtenden Prüfungsentgeltes zu erlassen. Bei der Festsetzung des Prüfungsentgeltes ist auf den mit der Organisation und Durchführung der Prüfung verbundenen Zeit- und Sachaufwand Bedacht zu nehmen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40258964","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
+<!-- {"label":"§ 9","id":"NOR40260682","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
 
-**Ausbildungsstätten für die Ausbildung zum Arzt für Allgemeinmedizin**
-§ 9. (1) Ausbildungsstätten für die Ausbildung gemäß § 7 sind Abteilungen und sonstige Organisationseinheiten von Krankenanstalten, einschließlich Universitätskliniken, sonstige Organisationseinheiten von Medizinischen Universitäten oder Universitäten, an denen eine Medizinische Fakultät eingerichtet ist, sowie Sonderkrankenanstalten, die als Ausbildungsstätten für die Ausbildung zum Arzt für Allgemeinmedizin anerkannt worden sind.
-(2) Die Anerkennung als Ausbildungsstätte für die Ausbildung zur Ärztin/zum Arzt für Allgemeinmedizin im jeweiligen Fachgebiet ist gemäß Abs. 1 zu erteilen, wenn gewährleistet ist, dass entsprechend den fachlichen Erfordernissen die Ausbildungsstätte nachweislich
+**Ausbildungsstätten für die Ausbildung zur Fachärztin/zum Facharzt für Allgemeinmedizin und Familienmedizin**
+§ 9. (1) Ausbildungsstätten für die Ausbildung gemäß § 7 Abs. 2 sind
+- 1. Abteilungen und sonstige Organisationseinheiten einschließlich der Zentralen Ambulanten Erstversorgung (ZAE) gemäß § 6 Abs. 7 Z 6 KAKuG von Krankenanstalten einschließlich Universitätskliniken, sonstige Organisationseinheiten von Medizinischen Universitäten oder Universitäten, an denen eine Medizinische Fakultät eingerichtet ist,
+- 2. Sonderkrankenanstalten,
+- 3. Anstalten, die für die Unterbringung geistig abnormer oder entwöhnungsbedürftiger Rechtsbrecher bestimmt sind, sowie
+- 4. Krankenabteilungen in Justizanstalten,
+die als Ausbildungsstätten für die Ausbildung zur Fachärztin/zum Facharzt für Allgemeinmedizin und Familienmedizin anerkannt worden sind.
+(2) Die Anerkennung als Ausbildungsstätte für die Ausbildung zur Fachärztin/zum Facharzt für Allgemeinmedizin und Familienmedizin ist gemäß Abs. 1 für den jeweiligen Teil der Sonderfach-Grundausbildung gemäß § 7 Abs. 1 Z 1 lit. a bis c zu erteilen, wenn gewährleistet ist, dass entsprechend den fachlichen Erfordernissen die Ausbildungsstätte nachweislich
 - 1. über einen fachärztlichen Dienst verfügt, der von einer Fachärztin/einem Facharzt geleitet wird, wobei diese/dieser oder die/der die Leiterin/den Leiter vertretende Fachärztin/Facharzt zumindest während der Kernarbeitszeit anwesend ist, sodass die Anleitung und Aufsicht der Turnusärztinnen/Turnusärzte gewährleistet ist,
 - 2. über ein ausreichendes Leistungsspektrum verfügt, um den Turnusärztinnen/Turnusärzten die nach Inhalt und Umfang gemäß den Verordnungen gemäß §§ 24 bis 26 erforderlichen Kenntnisse, Erfahrungen und Fertigkeiten in den entsprechenden Fachgebieten zu vermitteln,
 - 3. über alle zur Erreichung des Ausbildungszieles erforderlichen fachlichen Einrichtungen und Geräte einschließlich des erforderlichen Lehr- und Untersuchungsmaterials verfügt,
 - 4. sofern pflegerische Leistungen zu erbringen sind, über einen Pflegedienst verfügt, der die Durchführung jener Tätigkeiten, die in § 15 Abs. 5 Gesundheits- und Krankenpflegegesetz (GuKG), BGBl. I Nr. 108/1997, in der Fassung des Bundesgesetzes BGBI. I Nr. 185/2013, ausdrücklich bezeichnet sind, gewährleistet und Turnusärztinnen/Turnusärzte für diese Tätigkeiten insbesondere im Zeitraum der neunmonatigen Basisausbildung herangezogen werden können, wenn dies für den Erwerb der für die Erreichung des Ausbildungsziels erforderlichen Kenntnisse, Erfahrungen und Fertigkeiten notwendig ist, sowie
 - 5. über ein schriftliches Ausbildungskonzept verfügt, das unter Darlegung der Ausbildungsstättenstruktur und möglicher Rotationen die Vermittlung der Kenntnisse, Erfahrungen und Fertigkeiten gemäß den Verordnungen gemäß §§ 24 bis 26 zeitlich und inhaltlich strukturiert festlegt.
-(3) Gleichzeitig mit der Anerkennung einer Ausbildungsstätte für die Ausbildung zum Arzt für Allgemeinmedizin gemäß § 7 ist die Zahl der Ausbildungsstellen für die Ausbildung im jeweiligen Fachgebiet, festzusetzen. Dabei sind die in Abs. 2 für die Anerkennung als Ausbildungsstätte genannten Voraussetzungen einschließlich der Zahl der ausbildenden Ärzte, die allfällige Bettenzahl sowie der Inhalt und Umfang der medizinischen Leistungen der Einrichtung entsprechend zu berücksichtigen. Die Zahl der in einer Ausbildungsstätte festgesetzten Ausbildungsstellen für die Ausbildung zum Arzt für Allgemeinmedizin darf die Zahl der dort beschäftigten Fachärzte nicht überschreiten.
+(3) Gleichzeitig mit der Anerkennung einer Ausbildungsstätte für die Ausbildung zur Fachärztin/zum Facharzt für Allgemeinmedizin und Familienmedizin gemäß Abs. 1 für den jeweiligen Teil der Sonderfach-Grundausbildung gemäß § 7 Abs. 1 Z 1 lit. a bis c ist die Zahl der Ausbildungsstellen festzusetzen. Dabei sind die in Abs. 2 für die Anerkennung als Ausbildungsstätte genannten Voraussetzungen einschließlich der Zahl der ausbildenden Ärztinnen/Ärzte, die allfällige Bettenzahl sowie der Inhalt und Umfang der medizinischen Leistungen der Einrichtung entsprechend zu berücksichtigen. Die Zahl der in einer Ausbildungsstätte festgesetzten Ausbildungsstellen für die Ausbildung zur Fachärztin/zum Facharzt für Allgemeinmedizin und Familienmedizin darf die Zahl der dort beschäftigten Fachärztinnen/Fachärzte nicht überschreiten.
 (3a) Der Träger der Krankenanstalt hat die Anerkennung gemäß Abs. 2 und die Festsetzung einer bestimmten Zahl von Ausbildungsstellen gemäß Abs. 3 zu beantragen und die zum Nachweis der Voraussetzungen gemäß Abs. 2 Z 1 bis 5 erforderlichen Unterlagen anzuschließen.
 (3b) Der Nachweis der Voraussetzung gemäß Abs. 2 Z 2 ist hinsichtlich der zu vermittelnden Fertigkeiten durch eine den Vorgaben der Z 1 und 2 entsprechend aufbereitete Darstellung des Leistungsspektrums zu erbringen, aus der die für die beantragte Anzahl von Ausbildungsstellen umfängliche und inhaltliche Vermittelbarkeit vollständig, nachvollziehbar und schlüssig hervorgeht. Vorzulegen sind
 - 1. eine vollständig befüllte Schablone, in der,
@@ -241,30 +254,27 @@ zu absolvieren und den Erfolg der Ausbildung und Prüfung nachzuweisen (§ 26).
   - c) die Leistungszahlen gemäß Abs. 3c,
   - d) den in der Verordnung gemäß § 24 Abs. 2 vorgesehenen Richtzahlen
 gegenübergestellt werden, sowie
-- 2. die nachvollziehbare, leistungsbezogen berechnete, beabsichtigte Zahl der Ausbildungsstellen, wobei zu beachten ist, dass die Leistungszahlen gemäß Abs. 3c über die rein rechnerisch erforderliche Höhe in einen solchen Ausmaß hinausgehen müssen, dass die durch Fachärztinnen/Fachärzte der Organisationseinheiten zu erbringenden Leistungen angemessen berücksichtigt werden.
+- 2. die nachvollziehbare, leistungsbezogen berechnete, beabsichtigte Zahl der Ausbildungsstellen, wobei zu beachten ist, dass die Leistungszahlen gemäß Abs. 3c über die rein rechnerisch erforderliche Höhe in einem solchen Ausmaß hinausgehen müssen, dass die durch Turnusärztinnen/Turnusärzte gemäß § 8 und Fachärztinnen/Fachärzte der Organisationseinheiten zu erbringenden Leistungen angemessen berücksichtigt werden.
 (3c) Als Leistungszahlen gemäß Abs. 3b Z 1 lit. c sind zumindest aus dem zuletzt abgeschlossenen Kalenderjahr
-- 1 die gemäß dem Bundesgesetz über Dokumentation im Gesundheitswesen, BGBl. Nr. 745/1996, dokumentierten Daten aus dem Dokumentations- und Informationssystem für Analysen im Gesundheitswesen (DIAG) und,
+- 1. die gemäß dem Bundesgesetz über Dokumentation im Gesundheitswesen, BGBl. Nr. 745/1996, dokumentierten Daten aus dem Dokumentations- und Informationssystem für Analysen im Gesundheitswesen (DIAG) und,
 - 2. soweit Leistungen gefordert sind, die nicht im DIAG erfasst oder ausgewertet werden können, die trägereigenen organisationseinheitenbezogenen Daten
 heranzuziehen. Der für das Gesundheitswesen zuständige Bundesminister hat Trägern von Krankenanstalten die Schablonen, befüllt mit den Leistungszahlen gemäß Z 1, zur Verfügung zu stellen.
-(Anm.: Abs. 4 aufgehoben durch Z 7, BGBl. I Nr. 17/2023)
-(5) Die Anerkennung als Ausbildungsstätte und Festsetzung von Ausbildungsstellen haben erforderlichenfalls unter Auflagen und Bedingungen zu erfolgen, wenn deren Erfüllung oder Einhaltung für die gesetzmäßige Ausübung der Ausbildungstätigkeit, die Sicherstellung eines qualitativ hochwertigen Ausbildungsniveaus oder zur Wahrung der Ausbildungsvoraussetzungen geboten ist.
-(6) Die Anerkennung als Ausbildungsstätte ist zurückzunehmen oder einzuschränken, wenn
+(4) Die Anerkennung als Ausbildungsstätte und Festsetzung von Ausbildungsstellen haben erforderlichenfalls unter Auflagen und Bedingungen zu erfolgen, wenn deren Erfüllung oder Einhaltung für die gesetzmäßige Ausübung der Ausbildungstätigkeit, die Sicherstellung eines qualitativ hochwertigen Ausbildungsniveaus oder zur Wahrung der Ausbildungsvoraussetzungen geboten ist.
+(5) Die Anerkennung als Ausbildungsstätte ist zurückzunehmen oder einzuschränken, wenn
 - 1. die für die Anerkennung als Ausbildungsstätte erforderlichen Voraussetzungen schon ursprünglich nicht gegeben waren oder
 - 2. diese teilweise oder zur Gänze weggefallen sind oder
 - 3. Tatsachen vorliegen, aus denen sich ergibt, dass die Anforderungen an die Ausbildung nicht oder nicht mehr erfüllt werden oder
 - 4. Veränderungen im Versorgungsauftrag, der Leistungsstatistik und/oder der personellen oder materiellen Ausstattung der Ausbildungsstätte auftreten, die die Ausbildung nicht mehr gewährleisten.
-Gleiches gilt sinngemäß für die Zahl der festgesetzten Ausbildungsstellen. Der Träger der Ausbildungsstätte hat im Falle einer Umstrukturierung einer Ausbildungsstätte dies unverzüglich schriftlich bekanntzugeben, wobei die Anerkennung und die Zahl der festgesetzten Ausbildungsstellen weiterhin bestehen bleiben, sofern die erforderlichen Voraussetzungen weiterhin erfüllt sind. (Anm. 1)
-(7) Mit der Anerkennung als Ausbildungsstätte kann das Anerkennungsausmaß entsprechend eingeschränkt werden, wenn die Ausbildungsstätte nicht das gesamte Gebiet des betreffenden Fachgebietes umfasst oder die von ihr erbrachten medizinischen Leistungen nicht gewährleisten, dass den Turnusärzten die erforderlichen Kenntnisse, Erfahrungen und Fertigkeiten auf dem jeweiligen Fachgebiet zur Gänze vermittelt werden können.
-(8) Eine rückwirkende Anerkennung als Ausbildungsstätte oder rückwirkende Festsetzung einer Ausbildungsstelle für die Ausbildung zum Arzt für Allgemeinmedizin ist nur auf Antrag und nur für einen Zeitraum von höchstens einem Jahr ab Antragstellung zulässig. In diesem Zeitraum müssen die hiefür geltenden Voraussetzungen ohne Unterbrechung vorgelegen sein.
-(9) Die Ausbildungsstätten sind in das elektronisch geführte Verzeichnis der Ausbildungsstätten für die Ausbildung zum Arzt für Allgemeinmedizin aufzunehmen. Das Verzeichnis ist laufend zu aktualisieren und auf der Homepage der Österreichischen Ärztekammer zu veröffentlichen.
-(10) Hinsichtlich der Anerkennung von sowie der Festsetzung von Ausbildungsstellen in Universitätskliniken und sonstigen Organisationseinheiten einschließlich allfälliger Untereinheiten von Medizinischen Universitäten oder Universitäten, an denen eine Medizinische Fakultät eingerichtet ist (§ 6 Universitätsgesetz 2002, BGBl. I Nr. 120/2002), ist das Einvernehmen mit dem Bundesminister für Wissenschaft, Forschung und Wirtschaft herzustellen.
-(11) Die Tätigkeit eines Facharztes als Konsiliararzt kann die Anerkennung einer Abteilung oder sonstigen Organisationseinheit als Ausbildungsstätte einer Krankenanstalt dann ersetzen, wenn diese bereits über zumindest eine Ausbildungsstätte verfügt und insoweit, als durch die Tätigkeit des Konsiliararztes die Ausbildung eines Turnusarztes auf einem Teil eines Fachgebietes im Ausmaß von zumindest 30 Wochenstunden, auch kombiniert mit einer Tätigkeit in einer Lehrpraxis oder Lehrgruppenpraxis, unter Anleitung und Aufsicht des Konsiliararztes gewährleistet werden kann. Diesbezüglich ist die Krankenanstalt unter sinngemäßer Berücksichtigung der Erfordernisse gemäß Abs. 2 als Ausbildungsstätte für dieses Fachgebiet anzuerkennen und je Konsiliararzt eine Ausbildungsstelle festzusetzen. Die sonstigen Bestimmungen betreffend Ausbildungsstätten sowie die Wahrung der Ausbildungsqualität gelten sinngemäß. In der Verordnung gemäß § 24 Abs. 1 sind jene Fachgebiete festzulegen, die durch einen Konsiliararzt vermittelt werden können. Ist der Konsiliararzt auch Lehrpraxisinhaber gemäß § 12 oder Gesellschafter einer Lehrgruppenpraxis gemäß § 12a, so ist auch das Tätigwerden des Turnusarztes in dieser Lehrpraxis oder Lehrgruppenpraxis unter Berücksichtigung der entsprechenden Bestimmungen zulässig.
-(12) Bei der Anerkennung von Ausbildungsstätten und der Festsetzung von Ausbildungsstellen sind die Zahl der betroffenen Turnusärzte und Abteilungen oder sonstigen Organisationseinheiten sowie die entsprechenden organisatorischen Rahmenbedingungen von abteilungs- oder organisationseinheitsübergreifender Tätigkeit gemäß § 7 Abs. 3 vorzulegen.
-(________________
-Anm. 1.: Z 10 der Novelle BGBl. I Nr. 17/2023 lautet: „In § 9 Abs. 6 zweiter Satz lautet: „Der Träger der Ausbildungsstätte…“ Offensichtlich gemeint ist § 9 Abs. 6 dritter Satz.)
+Gleiches gilt sinngemäß für die Zahl der festgesetzten Ausbildungsstellen. Der Träger der Ausbildungsstätte hat im Falle einer Umstrukturierung einer Ausbildungsstätte dies unverzüglich schriftlich bekanntzugeben, wobei die Anerkennung und die Zahl der festgesetzten Ausbildungsstellen weiterhin bestehen bleiben, sofern die erforderlichen Voraussetzungen weiterhin erfüllt sind.
+(6) Mit der Anerkennung als Ausbildungsstätte kann das Anerkennungsausmaß entsprechend eingeschränkt werden, wenn die Ausbildungsstätte nicht das gesamte Gebiet des jeweiligen Teils der Sonderfach-Grundausbildung gemäß § 7 Abs. 1 Z 1 lit. a bis c umfasst oder die von ihr erbrachten medizinischen Leistungen nicht gewährleisten, dass den Turnusärztinnen/Turnusärzten die erforderlichen Kenntnisse, Erfahrungen und Fertigkeiten im jeweiligen Teil der Sonderfach-Grundausbildung gemäß § 7 Abs. 1 Z 1 lit. a bis c zur Gänze vermittelt werden können.
+(7) Eine rückwirkende Anerkennung als Ausbildungsstätte oder rückwirkende Festsetzung einer Ausbildungsstelle für die Ausbildung zur Fachärztin/zum Facharzt für Allgemeinmedizin und Familienmedizin ist nur auf Antrag und nur für einen Zeitraum von höchstens einem Jahr ab Antragstellung zulässig. In diesem Zeitraum müssen die hiefür geltenden Voraussetzungen ohne Unterbrechung vorgelegen sein.
+(8) Die Ausbildungsstätten sind in das elektronisch geführte Verzeichnis der Ausbildungsstätten für die Ausbildung zur Fachärztin/zum Facharzt für Allgemeinmedizin und Familienmedizin aufzunehmen. Das Verzeichnis ist laufend zu aktualisieren und auf der Homepage der Österreichischen Ärztekammer zu veröffentlichen.
+(9) Hinsichtlich der Anerkennung von sowie der Festsetzung von Ausbildungsstellen in Universitätskliniken und sonstigen Organisationseinheiten einschließlich allfälliger Untereinheiten von Medizinischen Universitäten oder Universitäten, an denen eine Medizinische Fakultät eingerichtet ist (§ 6 Universitätsgesetz 2002, BGBl. I Nr. 120/2002), ist das Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Forschung herzustellen.
+(10) Die Tätigkeit einer Fachärztin/eines Facharztes als Konsiliarärztin/Konsiliararzt mit einer durchschnittlichen Anwesenheit im Ausmaß von 20 Wochenstunden in der Krankenanstalt kann die Anerkennung einer Abteilung oder sonstigen Organisationseinheit als Ausbildungsstätte einer Krankenanstalt dann ersetzen, wenn diese bereits über zumindest eine Ausbildungsstätte verfügt und insoweit, als durch die Tätigkeit der Konsiliarärztin/des Konsiliararztes die Ausbildung einer Turnusärztin/eines Turnusarztes auf einem Teil eines Fachgebietes im Ausmaß von zumindest 30 Wochenstunden, auch kombiniert mit einer Tätigkeit in einer Lehrpraxis oder Lehrgruppenpraxis, unter Anleitung und Aufsicht der Konsiliarärztin/des Konsiliararztes gewährleistet werden kann. Diesbezüglich ist die Krankenanstalt unter sinngemäßer Berücksichtigung der Erfordernisse gemäß Abs. 2 als Ausbildungsstätte für dieses Fachgebiet anzuerkennen und je Konsiliarärztin/Konsiliararzt eine Ausbildungsstelle festzusetzen. Die sonstigen Bestimmungen betreffend Ausbildungsstätten sowie die Wahrung der Ausbildungsqualität gelten sinngemäß. In der Verordnung gemäß § 24 Abs. 1 sind jene Fachgebiete festzulegen, die durch eine Konsiliarärztin/einen Konsiliararzt vermittelt werden können. Ist die Konsiliarärztin/der Konsiliararzt auch Lehrpraxisinhaberin/Lehrpraxisinhaber gemäß § 12 oder Gesellschafterin/Gesellschafter einer Lehrgruppenpraxis gemäß § 12a, so ist auch das Tätigwerden der Turnusärztin/des Turnusarztes in dieser Lehrpraxis oder Lehrgruppenpraxis unter Berücksichtigung der entsprechenden Bestimmungen zulässig.
+(11) Bei der Anerkennung von Ausbildungsstätten und der Festsetzung von Ausbildungsstellen sind die Zahl der betroffenen Turnusärztinnen/Turnusärzte und Abteilungen oder sonstigen Organisationseinheiten sowie die entsprechenden organisatorischen Rahmenbedingungen von abteilungs- oder organisationseinheitsübergreifender Tätigkeit gemäß § 7 Abs. 2 vorzulegen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40260683","since":"2024-03-29","amended_by":"BGBl. I Nr. 21/2024"} -->
+<!-- {"label":"§ 10","id":"NOR40260692","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
 
 **Ausbildungsstätten für die Ausbildung zum Facharzt**
 § 10. (1) Ausbildungsstätten für die Ausbildung gemäß § 8 sind
@@ -313,18 +323,18 @@ Gleiches gilt sinngemäß für die Zahl der festgesetzten Ausbildungsstellen. De
 (13) Bei der Anerkennung von Ausbildungsstätten und der Festsetzung von Ausbildungsstellen sind die Zahl der betroffenen Turnusärzte und Abteilungen oder sonstigen Organisationseinheiten sowie die entsprechenden organisatorischen Rahmenbedingungen von abteilungs- oder organisationseinheitsübergreifender Tätigkeit gemäß § 8 Abs. 2 vorzulegen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40250617","since":"2023-01-01","amended_by":"BGBl. I Nr. 17/2023"} -->
+<!-- {"label":"§ 11","id":"NOR40260684","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
 
 **Wahrung der Ausbildungsqualität**
-§ 11. (1) Der Träger der Ausbildungsstätte hat in kürzestmöglicher Zeit und unter Beachtung der für die Ausbildung zum Arzt für Allgemeinmedizin oder zum Facharzt vorgesehenen Ausbildungszeiten in der Ausbildungsstätte für die bestqualifizierende Ausbildung der Turnusärzte zu sorgen und sicherzustellen, dass Turnusärzten die für den Erwerb der auf die Erreichung der Ausbildungsziele gerichteten erforderlichen Kenntnisse, Erfahrungen und Fertigkeiten vermittelt werden. Soweit es zur Erreichung des Ausbildungszieles erforderlich ist, hat die Ausbildung auch begleitende theoretische Unterweisungen zu umfassen.
-(2) Der Träger der Ausbildungsstätte hat dem Turnusarzt zu Beginn der nach der Basisausbildung weiteren praktischen Ausbildung zum Arzt für Allgemeinmedizin oder zum Facharzt einen Ausbildungsplan vorzulegen.
-(3) Der Leiter der Ausbildungsstätte ist zur Ausbildung der Ärzte mit dem Ziel der selbständigen Ausübung des ärztlichen Berufes als Arzt für Allgemeinmedizin oder Facharzt des jeweiligen Sonderfaches ebenso verpflichtet und dafür verantwortlich wie der Leiter der Abteilung oder Organisationseinheit für die Basisausbildung (Ausbildungsverantwortliche). Eine Ausbildung von Ärzten in einer Abteilung oder sonstigen Organisationseinheit, die unter ihrer Leitung stehen, ist unzulässig.
-(4) Der Ausbildungsverantwortliche kann von einem zur selbständigen Berufsausübung berechtigten Facharzt des jeweiligen Sonderfaches unterstützt werden.
-(5) Der Ausbildungsverantwortliche hat den Erwerb von Kenntnissen, Erfahrungen und Fertigkeiten laufend zu überprüfen und dabei zu beurteilen, inwieweit diese dem Turnusarzt in dem in den Rasterzeugnissen für die jeweiligen Fachgebiete angeführten Umfang tatsächlich vermittelt worden sind. Auf Verlangen des Turnusarztes hat der Ausbildungsverantwortliche nach der Hälfte der Ausbildungszeit der Sonderfach-Grundausbildung oder nach jeder Rotationsabteilung in der Ausbildung zum Arzt für Allgemeinmedizin eine Bestätigung über die bis dahin vermittelten Kenntnisse, Fertigkeiten und Erfahrungen auszustellen.
+§ 11. (1) Der Träger der Ausbildungsstätte gemäß § 9 oder § 10 hat in kürzestmöglicher Zeit und unter Beachtung der für die Ausbildung vorgesehenen Ausbildungszeiten in der Ausbildungsstätte für die bestqualifizierende Ausbildung der Turnusärztinnen/Turnusärzte zu sorgen und sicherzustellen, dass Turnusärztinnen/Turnusärzten die für den Erwerb der auf die Erreichung der Ausbildungsziele gerichteten erforderlichen Kenntnisse, Erfahrungen und Fertigkeiten vermittelt werden. Soweit es zur Erreichung des Ausbildungszieles erforderlich ist, hat die Ausbildung auch begleitende theoretische Unterweisungen zu umfassen.
+(2) Der Träger der Ausbildungsstätte hat der Turnusärztin/dem Turnusarzt zu Beginn der nach der Basisausbildung weiteren praktischen Ausbildung einen Ausbildungsplan vorzulegen.
+(3) Der Leiter der Ausbildungsstätte ist zur Ausbildung der Turnusärztinnen/Turnusärzte mit dem Ziel der selbständigen Ausübung des ärztlichen Berufes als Fachärztin/Facharzt des jeweiligen Sonderfaches ebenso verpflichtet und dafür verantwortlich wie die Leiterin/der Leiter der Abteilung oder Organisationseinheit für die Basisausbildung (Ausbildungsverantwortliche). Eine Ausbildung einer Ärztin/eines Arztes in einer Abteilung oder sonstigen Organisationseinheit, die unter deren/dessen Leitung steht, ist unzulässig.
+(4) Die/Der Ausbildungsverantwortliche kann von einer/einem zur selbständigen Berufsausübung berechtigten Fachärztin/Facharzt des jeweiligen Sonderfaches unterstützt werden.
+(5) Die/Der Ausbildungsverantwortliche hat den Erwerb von Kenntnissen, Erfahrungen und Fertigkeiten laufend zu überprüfen und dabei zu beurteilen, inwieweit diese der Turnusärztin/dem Turnusarzt in dem in den Rasterzeugnissen für die jeweiligen Fachgebiete angeführten Umfang tatsächlich vermittelt worden sind. Auf Verlangen der Turnusärztin/des Turnusarztes hat die/der Ausbildungsverantwortliche nach jedem Teil der Sonderfach-Grundausbildung gemäß § 7 Abs. 1 Z 1 oder nach der Hälfte der Ausbildungszeit der Sonderfach-Grundausbildung gemäß § 8 Abs. 1 Z 1 eine Bestätigung über die bis dahin vermittelten Kenntnisse, Fertigkeiten und Erfahrungen auszustellen.
 (6) Der Träger der Ausbildungsstätte hat jede Änderung der für die Anerkennung und für den Fortbestand als Ausbildungsstätte oder einer Ausbildungsstelle maßgeblichen Umstände unverzüglich schriftlich bekanntzugeben.
 (Anm.: Abs. 7 aufgehoben durch Z 17, BGBl. I Nr. 17/2023)
-(8) Zur Erreichung des Ausbildungszieles ist, sofern sich in Ausnahmefällen aus der Einhaltung des Krankenanstalten-Arbeitszeitgesetzes (KA-AZG), BGBl. I Nr. 8/1997, nicht anderes ergibt, die Wochendienstzeit möglichst gleichmäßig bei einer Kernausbildungszeit von 35 Wochenstunden auf die Arbeitstage der Woche aufzuteilen. Zusätzlich sind, sofern fachlich erforderlich, Nachtdienste sowie Wochenend- und Feiertagsdienste zu absolvieren. Die Kernausbildungszeit hat zu gewährleisten, dass die Ausbildung der Turnusärzte möglichst in den Hauptzeiten, in denen der überwiegende Teil des fachärztlichen Stammpersonals in der Ausbildungsstätte anwesend ist, absolviert wird. Von den 35 Wochenstunden sind jedenfalls 25 Stunden in der Zeit zwischen 7.00 Uhr und 16.00 Uhr zu absolvieren, wobei die in Ausbildungsstätten zusätzlich zu absolvierenden Nacht-, Wochenend- und Feiertagsdienste entsprechend zu berücksichtigen sind.
-(9) Unter Wahrung der Qualität der Ausbildung kann mit dem Turnusarzt auf dessen Wunsch Teilzeitbeschäftigung vereinbart werden. Die vereinbarte Teilzeitbeschäftigung muss mindestens zwölf Stunden pro Woche betragen. Nachtdienste sowie Wochenend- und Feiertagsdienste sind entsprechend eingeschränkt zu absolvieren. Die Gesamtdauer der Ausbildung wird, sofern Teilzeitbeschäftigung in Anspruch genommen wird, entsprechend verlängert.
+(8) Zur Erreichung des Ausbildungszieles ist, sofern sich in Ausnahmefällen aus der Einhaltung des Krankenanstalten-Arbeitszeitgesetzes (KA-AZG), BGBl. I Nr. 8/1997, nicht anderes ergibt, die Wochendienstzeit möglichst gleichmäßig bei einer Kernausbildungszeit von 35 Wochenstunden auf die Arbeitstage der Woche aufzuteilen. Zusätzlich sind, sofern fachlich erforderlich, Nachtdienste sowie Wochenend- und Feiertagsdienste zu absolvieren. Die Kernausbildungszeit hat zu gewährleisten, dass die Ausbildung der Turnusärztinnen/Turnusärzte möglichst in den Hauptzeiten, in denen der überwiegende Teil des fachärztlichen Stammpersonals in der Ausbildungsstätte anwesend ist, absolviert wird. Von den 35 Wochenstunden sind jedenfalls 25 Stunden in der Zeit zwischen 7.00 Uhr und 16.00 Uhr zu absolvieren, wobei die in Ausbildungsstätten zusätzlich zu absolvierenden Nacht-, Wochenend- und Feiertagsdienste entsprechend zu berücksichtigen sind.
+(9) Unter Wahrung der Qualität der Ausbildung kann mit der Turnusärztin/dem Turnusarzt auf dessen Wunsch Teilzeitbeschäftigung vereinbart werden. Die vereinbarte Teilzeitbeschäftigung muss mindestens zwölf Stunden pro Woche betragen. Nachtdienste sowie Wochenend- und Feiertagsdienste sind entsprechend eingeschränkt zu absolvieren. Die Gesamtdauer der Ausbildung wird, sofern Teilzeitbeschäftigung in Anspruch genommen wird, entsprechend verlängert.
 
 ## § 11a
 <!-- {"label":"§ 11a","id":"NOR40260685","since":"2024-03-29","amended_by":"BGBl. I Nr. 21/2024"} -->
@@ -383,7 +393,7 @@ zum Zeitpunkt der Eintragung dieses Datums in die Ärzteliste.
 (12) Die Absolvierung einer Spezialisierung durch Ärztinnen/Ärzten in einer Abteilung oder sonstigen Organisationseinheit, die unter ihrer eigenen Leitung steht, ist unzulässig.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40279725","since":"2024-03-29","amended_by":"BGBl. I Nr. 65/2026"} -->
+<!-- {"label":"§ 12","id":"NOR40279724","since":"2026-06-01","amended_by":"BGBl. I Nr. 65/2026"} -->
 
 **Lehrpraxen**
 § 12. (1) Lehrpraxen im Sinne des § 7 Abs. 4 sowie § 8 Abs. 3 und 4 sind die Ordinationsstätten von
@@ -422,7 +432,7 @@ Die/Der Antragstellende hat dem Antrag die zum Nachweis der Voraussetzungen gem�
 (Anm.: Abs. 8 aufgehoben durch Z 21, BGBl. I Nr. 17/2023)
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40279727","since":"2024-03-29","amended_by":"BGBl. I Nr. 65/2026"} -->
+<!-- {"label":"§ 12a","id":"NOR40279726","since":"2026-06-01","amended_by":"BGBl. I Nr. 65/2026"} -->
 
 **Lehrgruppenpraxen**
 § 12a. (1) Lehrgruppenpraxen im Sinne des § 7 Abs. 4 sowie § 8 Abs. 3 und 4 sind jene Gruppenpraxen gemäß § 52a, denen die Anerkennung als Lehrgruppenpraxis
@@ -463,7 +473,7 @@ Gleiches gilt sinngemäß für die Zahl der festgesetzten Ausbildungsstellen.
 (Anm.: Abs. 9 aufgehoben durch Z 27, BGBl. I Nr. 17/2023)
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40260688","since":"2024-03-29","amended_by":"BGBl. I Nr. 21/2024"} -->
+<!-- {"label":"§ 13","id":"NOR40260695","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
 
 **Lehrambulatorien**
 § 13. (1) Lehrambulatorien im Sinne des § 7 Abs. 4 sowie § 8 Abs. 3 und 4 sind jene Krankenanstalten in der Betriebsform selbstständiger Ambulatorien, denen die Anerkennung als Lehrambulatorium
@@ -504,7 +514,7 @@ Das Ambulatorium hat dem Antrag die zum Nachweis der Voraussetzungen gemäß Abs
 Gleiches gilt sinngemäß für die Zahl der festgesetzten Ausbildungsstellen.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR40250622","since":"2023-01-01","amended_by":"BGBl. I Nr. 17/2023"} -->
+<!-- {"label":"§ 13a","id":"NOR40260689","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
 
 **Ausbildungsstellenverwaltung**
 § 13a. (1) Die Österreichische Ärztekammer hat mittels einer von ihr zur Verfügung gestellten Applikation zum Zweck der Nachvollziehbarkeit der zeitlichen Besetzung von Ausbildungsstellen und Spezialisierungsstellen durch Ärztinnen/Ärzten in Aus- oder Weiterbildung („Ausbildungsstellenverwaltung“) aufgrund von Meldungen gemäß Abs. 3 und § 13c Abs. 3 letzter Satz im Hinblick auf die
@@ -524,7 +534,7 @@ nachfolgende Daten gemäß Abs. 2 zu verarbeiten.
   - c) Wechsel der Ausbildungsstelle oder Ausbildungsstätte,
   - d) Unterbrechung der Basisausbildung,
   - e) Abschluss der Basisausbildung,
-- 7. hinsichtlich der Ausbildungsstellen in Ausbildungsstätten für die Ausbildung zur Ärztin/zum Arzt für Allgemeinmedizin gemäß § 9:
+- 7. hinsichtlich der Ausbildungsstellen in Ausbildungsstätten für die Ausbildung zur Fachärztin/zum Facharzt für Allgemeinmedizin und Familienmedizin gemäß § 9:
   - a) Beginn der Ausbildung,
   - b) Änderung des Ausbildungsausmaßes,
   - c) Wechsel der Ausbildungsstelle oder Ausbildungsstätte,
@@ -562,14 +572,20 @@ nachfolgende Daten gemäß Abs. 2 zu verarbeiten.
   - c) Änderung des Aus- oder Weiterbildungsausmaßes,
   - d) Wechsel des Lehrambulatoriums,
   - e) Unterbrechung der Aus- oder Weiterbildung,
-  - f) Abschluss der Aus- oder Weiterbildung.
-(3) Die entsprechenden Daten gemäß Abs. 2 Z 6 bis 12 betreffend Ärztinnen/Ärzte in Aus- oder Weiterbildung sind von
+  - f) Abschluss der Aus- oder Weiterbildung,
+- 13. hinsichtlich der Ausbildungsstellen in Ausbildungseinrichtungen für die Ausbildung zur Ärztin/zum Arzt für Allgemeinmedizin gemäß § 258 Abs. 1:
+  - a) Beginn der Ausbildung,
+  - b) Änderung des Ausbildungsausmaßes,
+  - c) Wechsel der Ausbildungsstelle oder Einrichtung,
+  - d) Unterbrechung der Ausbildung,
+  - e) Abschluss der Ausbildung.
+(3) Die entsprechenden Daten gemäß Abs. 2 Z 6 bis 13 betreffend Ärztinnen/Ärzte in Aus- oder Weiterbildung sind von
 - 1. Trägern der Ausbildungsstätten gemäß §§ 6a, 9, 10,
 - 2. Trägern der Spezialisierungsstätten gemäß § 11a Abs. 2,
 - 3. Lehrpraxisinhaberinnen/Lehrpraxisinhaber gemäß § 12,
 - 4. Gesellschafterinnen/Gesellschaftern von Lehrgruppenpraxen gemäß § 12a sowie
 - 5. Leiterinnen/Leitern der Lehrambulatorien gemäß § 13
-unter Angabe der Daten gemäß Abs. 2 Z 3 bis 5, soweit vorhanden auch der Daten gemäß Abs. 2 Z 1 oder 2, der Österreichischen Ärztekammer innerhalb eines Monats ab Eintritt des aus- oder weiterbildungsbezogenen Meldegrundes (Beginn, Ausmaßänderung, Wechsel, Unterbrechung oder Abschluss) schriftlich durch Dateneingabe in die zur Verfügung gestellte Applikation gemäß Abs. 1 zu melden. Gleiches gilt für Einrichtungen gemäß § 235 Abs. 4. Lehrpraxisinhaberinnen/Lehrpraxisinhaber sowie Gesellschafterinnen/Gesellschaftern von Lehrgruppenpraxen dürfen die Meldungen auch in sonstiger Weise schriftlich an die Österreichische Ärztekammer vornehmen.
+unter Angabe der Daten gemäß Abs. 2 Z 3 bis 5, soweit vorhanden auch der Daten gemäß Abs. 2 Z 1 oder 2, der Österreichischen Ärztekammer innerhalb eines Monats ab Eintritt des aus- oder weiterbildungsbezogenen Meldegrundes (Beginn, Ausmaßänderung, Wechsel, Unterbrechung oder Abschluss) schriftlich durch Dateneingabe in die zur Verfügung gestellte Applikation gemäß Abs. 1 zu melden. Gleiches gilt für Einrichtungen gemäß § 235 Abs. 4 und § 261 Abs. 1. Lehrpraxisinhaberinnen/Lehrpraxisinhaber sowie Gesellschafterinnen/Gesellschaftern von Lehrgruppenpraxen dürfen die Meldungen auch in sonstiger Weise schriftlich an die Österreichische Ärztekammer vornehmen.
 (4) Datenschutzrechtlich Verantwortliche im Sinne des Art. 4 Z 7 DSGVO für die Erhebung der Daten gemäß Abs. 2 sowie für die Übermittlung gemäß Abs. 3 sind jeweils die in Abs. 3 Z 1 bis 5 genannten Übermittlungsverpflichteten. Die Österreichische Ärztekammer ist für die Führung der Ausbildungsstellenverwaltung Verantwortliche im Sinne des Art. 4 Z 7 DSGVO.
 
 ## § 13b
@@ -582,17 +598,17 @@ unter Angabe der Daten gemäß Abs. 2 Z 3 bis 5, soweit vorhanden auch der Daten
 erlassen. Die Höhe der jeweiligen Bearbeitungsgebühr hat sich nach dem mit der Durchführung der jeweiligen Aufgabe durchschnittlich verbundenen Personal- und Sachaufwand zu richten.
 
 ## § 13c
-<!-- {"label":"§ 13c","id":"NOR40250624","since":"2023-01-01","amended_by":"BGBl. I Nr. 17/2023"} -->
+<!-- {"label":"§ 13c","id":"NOR40260690","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
 
-**Bestimmungen für Verfahren und Angelegenheiten gemäß §§ 6a, 9, 10, 11a Abs. 2, 12, 12a, 13, 13e, 38 und § 235 Abs. 4**
-§ 13c. (1) Zuständige Behörde für Verfahren gemäß §§ 6a, 9, 10, 11a Abs. 2, §§ 12, 12a, 13, 38 und § 235 Abs. 4 sowie für Visitationen gemäß § 13e ist die Landeshauptfrau/der Landeshauptmann.
+**Bestimmungen für Verfahren und Angelegenheiten gemäß §§ 6a, 9, 10, 11a Abs. 2, 12, 12a, 13, 13e, 38, § 235 Abs. 4 und § 261 Abs. 2 und 3**
+§ 13c. (1) Zuständige Behörde für Verfahren gemäß §§ 6a, 9, 10, 11a Abs. 2, §§ 12, 12a, 13, 38, § 235 Abs. 4 und § 261 Abs. 2 und 3 sowie für Visitationen gemäß § 13e ist die Landeshauptfrau/der Landeshauptmann.
 (2) Zuständige Behörde für die Führung der Ausbildungsstellenverwaltung gemäß § 13a sowie der Ausbildungsstättenverzeichnisse gemäß § 9 Abs. 9, § 10 Abs. 11, § 11a Abs. 2, § 12 Abs. 1, § 12a Abs. 1 und § 13 Abs. 1 ist die Österreichische Ärztekammer.
-(3) In den Verfahren gemäß §§ 6a, 9, 10, 11a Abs. 2, §§ 12, 12a, 13, 38 und § 235 Abs. 4 hat die Österreichische Ärztekammer als Beteiligte des Verfahrens die Möglichkeit, eine Stellungnahme in angemessener Frist abzugeben. Die Landeshauptfrau/Der Landeshauptmann hat der Österreichischen Ärztekammer im Hinblick auf die Führung der Ausbildungsstellenverwaltung sowie der Ausbildungsstättenverzeichnisse gemäß Abs. 2 die verfahrensbeendenden Erledigungen unverzüglich zuzustellen.
+(3) In den Verfahren gemäß §§ 6a, 9, 10, 11a Abs. 2, §§ 12, 12a, 13, 38, § 235 Abs. 4 und § 261 Abs. 2 und 3 hat die Österreichische Ärztekammer als Beteiligte des Verfahrens die Möglichkeit, eine Stellungnahme in angemessener Frist abzugeben. Die Landeshauptfrau/Der Landeshauptmann hat der Österreichischen Ärztekammer im Hinblick auf die Führung der Ausbildungsstellenverwaltung sowie der Ausbildungsstättenverzeichnisse gemäß Abs. 2 die verfahrensbeendenden Erledigungen unverzüglich zuzustellen.
 (4) Die Österreichische Ärztekammer hat der Landeshauptfrau/dem Landeshauptmann im Rahmen der Amtshilfe gemäß § 117f sämtliche zur Vollziehung der behördlichen Aufgaben gemäß Abs. 1 erforderlichen Auskünfte über von ihr durchgeführte Verfahren und Visitationen, möglichst automationsunterstützt, zu erteilen.
 (5) Die Landeshauptfrauen/Landeshauptmänner sind ermächtigt, die zur Verfügung gestellten Daten zum Zweck der Vollziehung der Aufgaben gemäß Abs. 1 zu verarbeiten, wobei jede Landeshauptfrau/jeder Landeshauptmann Verantwortliche/Verantwortlicher gemäß Art. 4 Z 7 DSGVO für die ihr/ihm übermittelten Daten ist. Die Landeshauptfrauen/die Landeshauptmänner sind verpflichtet, die Daten zu löschen, sofern diese für die Vollziehung der behördlichen Aufgaben gemäß Abs. 1 nicht mehr erforderlich sind.
-(6) Für Verfahren gemäß §§ 6a, 9, 10, 11a Abs. 2, §§ 12, 12a, 13, 38 und § 235 Abs. 4 sowie Visitationen gemäß § 13e hat der für das Gesundheitswesen zuständige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung kostendeckende Gebühren und Auslagen nach Maßgabe eines Tarifes (§ 57 AVG) festzusetzen, die von den Antragstellenden oder bei amtswegiger Einleitung von den Parteien zu entrichten sind. In der Verordnung können Vorschriften über die Einhebung der Gebühren und Auslagen, insbesondere über den Zeitpunkt der Entrichtung, vorgesehen werden. Die Gebühren und Auslagen sind von der Landeshauptfrau/vom Landeshauptmann einzuheben und zur Finanzierung der Vollziehung der genannten behördlichen Aufgaben zweckgebunden zu verwenden.
-(7) Über Beschwerden gegen Bescheide der Landeshauptfrau/des Landeshauptmanns in den Verfahren gemäß §§ 6a, 9, 10, 11a Abs. 2, §§ 12, 12a, 13, 38 und § 235 Abs. 4 entscheidet das Bundesverwaltungsgericht.
-(8) Die Landeshauptfrau/Der Landeshauptmann hat dem für das Gesundheitswesen zuständigen Bundesminister einen jährlichen Bericht über die anhängigen und abgeschlossenen Verfahren gemäß §§ 6a, 9, 10, 11a Abs. 2, §§ 12, 12a, 13, 38 und § 235 Abs. 4 nach standardisierten Vorgaben bis zum Ablauf des auf das Berichtsjahr folgenden Kalendermonats zu erstatten und auch der Österreichischen Ärztekammer zu übermitteln.
+(6) Für Verfahren gemäß §§ 6a, 9, 10, 11a Abs. 2, §§ 12, 12a, 13, 38, § 235 Abs. 4 und § 261 Abs. 2 und 3 sowie Visitationen gemäß § 13e hat der für das Gesundheitswesen zuständige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung kostendeckende Gebühren und Auslagen nach Maßgabe eines Tarifes (§ 57 AVG) festzusetzen, die von den Antragstellenden oder bei amtswegiger Einleitung von den Parteien zu entrichten sind. In der Verordnung können Vorschriften über die Einhebung der Gebühren und Auslagen, insbesondere über den Zeitpunkt der Entrichtung, vorgesehen werden. Die Gebühren und Auslagen sind von der Landeshauptfrau/vom Landeshauptmann einzuheben und zur Finanzierung der Vollziehung der genannten behördlichen Aufgaben zweckgebunden zu verwenden.
+(7) Über Beschwerden gegen Bescheide der Landeshauptfrau/des Landeshauptmanns in den Verfahren gemäß §§ 6a, 9, 10, 11a Abs. 2, §§ 12, 12a, 13, 38, § 235 Abs. 4 und § 261 Abs. 2 und 3 entscheidet das Bundesverwaltungsgericht.
+(8) Die Landeshauptfrau/Der Landeshauptmann hat dem für das Gesundheitswesen zuständigen Bundesminister einen jährlichen Bericht über die anhängigen und abgeschlossenen Verfahren gemäß §§ 6a, 9, 10, 11a Abs. 2, §§ 12, 12a, 13, 38, § 235 Abs. 4 und § 261 Abs. 2 und 3 nach standardisierten Vorgaben bis zum Ablauf des auf das Berichtsjahr folgenden Kalendermonats zu erstatten und auch der Österreichischen Ärztekammer zu übermitteln.
 
 ## § 13d
 <!-- {"label":"§ 13d","id":"NOR40250639","since":"2023-01-01","amended_by":"BGBl. I Nr. 17/2023"} -->
@@ -605,12 +621,12 @@ bildet das Definitionenhandbuch der Fertigkeiten für die ärztliche Aus- uns We
 (2) Der für das Gesundheitswesen zuständige Bundesminister hat das Definitionenhandbuch für die ärztliche Aus- und Weiterbildung unter Mitwirkung der Kommission für die ärztliche Ausbildung gemäß § 6b und der Österreichischen Ärztekammer zu erarbeiten, weiterzuentwickeln und als Anlage zur Verordnung gemäß § 24 Abs. 1 kundzumachen
 
 ## § 13e
-<!-- {"label":"§ 13e","id":"NOR40250640","since":"2023-01-01","amended_by":"BGBl. I Nr. 17/2023"} -->
+<!-- {"label":"§ 13e","id":"NOR40260696","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
 
 **Visitationen**
-§ 13e. (1) Die Landeshauptfrau/Der Landeshauptmann hat die Qualität der ärztlichen Aus- und Weiterbildung anhand von standardisierten Kriterien entsprechend den aus- und weiterbildungsrechtlichen Vorschriften an Ort und Stelle in Einrichtungen gemäß §§ 6a, 9, 10, 11a Abs. 2 iVm § 11b, §§ 12, 12a, 13, 38 und 235 Abs. 4 (im Folgenden Einrichtungen) zu überprüfen, sofern dies
+§ 13e. (1) Die Landeshauptfrau/Der Landeshauptmann hat die Qualität der ärztlichen Aus- und Weiterbildung anhand von standardisierten Kriterien entsprechend den aus- und weiterbildungsrechtlichen Vorschriften an Ort und Stelle in Einrichtungen gemäß §§ 6a, 9, 10, 11a Abs. 2 iVm § 11b, §§ 12, 12a, 13, 38, § 235 Abs. 4 und § 261 Abs. 2 (im Folgenden Einrichtungen) zu überprüfen, sofern dies
 - 1. als anlassbezogene Visitation
-  - a) zur Überprüfung von Voraussetzungen für die An- oder Aberkennung in einem Verfahren gemäß §§ 6a, 9, 10, 11a Abs. 2 iVm § 11b, §§ 12, 12a, 13, 38 oder 235 Abs. 4 oder
+  - a) zur Überprüfung von Voraussetzungen für die An- oder Aberkennung in einem Verfahren gemäß §§ 6a, 9, 10, 11a Abs. 2 iVm § 11b, §§ 12, 12a, 13, 38, § 235 Abs. 4 und § 261 Abs. 2 oder
   - b) zur Klärung von Beschwerden über die Aus- oder Weiterbildungsqualität oder
 - 2. als stichprobenbezogene Visitation aufgrund einer Auswahl mittels Zufallsverfahren zur allgemeinen Kontrolle der Aus- oder Weiterbildungsqualität
 erforderlich ist. Über jede durchgeführte Visitation ist ein Bericht nach standardisierten Kriterien zu verfassen, der der Einrichtung schriftlich zur Kenntnis zu bringen ist. Wenn eine Visitation gemäß Z 1 oder 2 einen Mangel der Aus- oder Weiterbildungsqualität hervorbringt, hat die Landeshauptfrau/der Landeshauptmann gemäß § 6a Abs. 5, § 9 Abs. 6, § 10 Abs. 8, § 11b Abs. 9, § 12 Abs. 4, § 12a Abs. 5 oder § 13 Abs. 10 vorzugehen.
@@ -631,7 +647,7 @@ verbunden werden soll. Die Anregungs- und Teilnahmerechte gemäß Abs. 2 und 3 w
 - 3. alle erforderlichen Auskünfte zu erteilen.
 (7) Die Landeshauptfrau/Der Landeshauptmann hat dem für das Gesundheitswesen zuständigen Bundesminister einen jährlichen Bericht über die durchgeführten Visitationen nach standardisierten Vorgaben bis zum Ablauf des auf das Berichtsjahr folgenden Kalendermonats zu erstatten und auch der Österreichischen Ärztekammer zu übermitteln.
 (8) Der für das Gesundheitswesen zuständige Bundesminister hat im Rahmen der Verordnung gemäß § 24 Abs. 1 nähere Vorschriften über die Ausgestaltung der Visitationen gemäß Abs. 1 bis 6, insbesondere über die
-- 1. Stichprobengröße und Dauer des Visitationszyklus für die stichprobenbezogenen Visitationen, wobei regional und nach Art der Einrichtungen gemäß §§ 6a, 9, 10, 12, 12a, 13 oder 38 und § 235 Abs. 4 unterschieden werden kann,
+- 1. Stichprobengröße und Dauer des Visitationszyklus für die stichprobenbezogenen Visitationen, wobei regional und nach Art der Einrichtungen gemäß §§ 6a, 9, 10, 12, 12a, 13 oder 38, § 235 Abs. 4 und § 261 Abs. 2 unterschieden werden kann,
 - 2. Qualifikation von visitierenden Personen,
 - 3. Organisation (Vorbereitung und Ablauf) der Visitationen,
 - 4. Überprüfungskriterien entsprechend der ausbildungsrechtlichen Vorschriften,
@@ -640,7 +656,7 @@ verbunden werden soll. Die Anregungs- und Teilnahmerechte gemäß Abs. 2 und 3 w
 zu erlassen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40260703","since":"2024-03-29","amended_by":"BGBl. I Nr. 21/2024"} -->
+<!-- {"label":"§ 14","id":"NOR40279701","since":"2026-06-01","amended_by":"BGBl. I Nr. 65/2026"} -->
 
 **Anrechnung von Zeiten ärztlicher Aus- oder Weiterbildung und ärztlicher Tätigkeiten**
 § 14. (1) Sofern § 5a nicht zur Anwendung kommt, hat die Österreichische Ärztekammer auf Antrag unter der Voraussetzung der Gleichwertigkeit
@@ -690,20 +706,20 @@ hat die betreffende Person auf Verlangen der Österreichischen Ärztekammer die 
 (Anm.: § 23 aufgehoben durch BGBl. I Nr. 156/2005)
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40250627","since":"2023-01-01","amended_by":"BGBl. I Nr. 17/2023"} -->
+<!-- {"label":"§ 24","id":"NOR40260697","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
 
 **Verordnung über die ärztliche Ausbildung**
 § 24. (1) Der für das Gesundheitswesen zuständige Bundesminister hat unter Bedachtnahme auf den jeweiligen Stand der medizinisch-wissenschaftlichen Erkenntnisse nach Anhörung der Österreichischen Ärztekammer durch Verordnung Näheres zu bestimmen über
 - 1. die für die Basisausbildung gemäß § 6a vorzusehenden Ausbildungserfordernisse einschließlich Definition des Aufgabengebietes, Ziele der Ausbildung und Umfang der Ausbildung sowie die von der Verpflichtung zur Absolvierung der Basisausbildung ausgenommenen Sonderfächer gemäß § 6a Abs. 6,
-- 2. die für die weitere Ausbildung zur Ärztin/zum Arzt für Allgemeinmedizin gemäß § 7 vorzusehenden Ausbildungserfordernisse einschließlich Definition des Aufgabengebietes, Ziele der Ausbildung und Umfang der Ausbildung (Fachgebiete samt Dauer), ausgenommen die Prüfung zur Ärztin/zum Arzt für Allgemeinmedizin, weiters jene Fachgebiete, die gemäß § 9 Abs. 11 durch eine Konsiliarärztin/einen Konsiliararzt vermittelt werden,
-- 3. die für die jeweilige Sonderfach-Grundausbildung und Sonderfach-Schwerpunktausbildung vorzusehenden Ausbildungserfordernisse gemäß § 8 einschließlich Definition des Aufgabengebietes, Ziele der Ausbildung, Umfang der Ausbildung (Fachgebiete samt Dauer), allfällige Pflichtrotationen gemäß § 8 Abs. 3 sowie die jeweilige Höchstdauer der in Lehrpraxen, Lehrgruppenpraxen und Lehrambulatorien absolvierbaren Ausbildungszeiten gemäß § 8 Abs. 4, ausgenommen die Prüfung zur Fachärztin/zum Facharzt,
+- 2. die für die weitere Ausbildung zur Fachärztin/zum Facharzt für Allgemeinmedizin und Familienmedizin gemäß § 7 vorzusehenden Ausbildungserfordernisse einschließlich Definition des Aufgabengebietes, Ziele der Ausbildung und Umfang der Ausbildung (Sonderfächer samt Dauer), ausgenommen die fachärztliche Prüfung, weiters jene Sonderfächer, die gemäß § 9 Abs. 10 durch eine Konsiliarärztin/einen Konsiliararzt vermittelt werden,
+- 3. die für die jeweilige Sonderfach-Grundausbildung und Sonderfach-Schwerpunktausbildung vorzusehenden Ausbildungserfordernisse gemäß § 8 einschließlich Definition des Aufgabengebietes, Ziele der Ausbildung, Umfang der Ausbildung (Sonderfächer samt Dauer), allfällige Pflichtrotationen gemäß § 8 Abs. 3 sowie die jeweilige Höchstdauer der in Lehrpraxen, Lehrgruppenpraxen und Lehrambulatorien absolvierbaren Ausbildungszeiten gemäß § 8 Abs. 4, ausgenommen die fachärztliche Prüfung,
 - 4. jene weiteren geeigneten Sonderfächer, in denen eine Ausbildung zur Fachärztin/zum Facharzt gemäß § 10 Abs. 1 Z 3 erfolgen kann,
 - 5. notwendige Übergangsbestimmungen zu Regelungen gemäß Z 1 bis 4,
 - 6. das Definitionenhandbuch gemäß § 13d Abs. 1, das gemäß § 13d Abs. 2 als Anlage kundzumachen ist,
 - 7. die Ausgestaltung der Visitationen gemäß § 13e Abs. 8,
-- 8. den Erfolgsnachweis gemäß § 26 für die Basisausbildung sowie die praktische Ausbildung zur Ärztin/zum Arzt für Allgemeinmedizin und zur Fachärztin/zum Facharzt hinsichtlich der Ausgestaltung und Form von Rasterzeugnissen und Prüfungszertifikaten jedoch nur, soweit die Österreichische Ärztekammer keine Verordnung erlassen hat, sowie
+- 8. den Erfolgsnachweis gemäß § 26 für die Basisausbildung sowie die praktische Ausbildung zur Fachärztin/zum Facharzt hinsichtlich der Ausgestaltung und Form von Rasterzeugnissen und Prüfungszertifikaten jedoch nur, soweit die Österreichische Ärztekammer keine Verordnung erlassen hat, sowie
 - 9. eine kürzere Ausbildungsdauer als zweiundsiebzig Monate hinsichtlich der praktischen Ausbildung zur Fachärztin/zum Facharzt für Mund-, Kiefer- und Gesichtschirurgie gemäß § 8 Abs. 1 Z 2 unter Bedachtnahme auf die im Rahmen der Universitätsstudien der Medizin und der Zahnmedizin vorgesehenen Ausbildungsinhalte, soweit dies mit der Erreichung der Ausbildungsziele vereinbar ist.
-(2) Über die für die Basisausbildung sowie für die die Fachgebiete der weiteren Ausbildung zum Arzt für Allgemeinmedizin und über die für die jeweilige Sonderfach-Grundausbildung und die für die jeweilige Sonderfach-Schwerpunktausbildung erforderlichen Kenntnisse, Erfahrungen und Fertigkeiten hat die Österreichische Ärztekammer unter Beachtung des aktuellen Standes der medizinischen Wissenschaft und der internationalen Entwicklung eine Verordnung im übertragenen Wirkungsbereich zu erlassen und regelmäßig anzupassen.
+(2) Über die für die Basisausbildung und über die für die jeweilige Sonderfach-Grundausbildung und die für die jeweilige Sonderfach-Schwerpunktausbildung erforderlichen Kenntnisse, Erfahrungen und Fertigkeiten hat die Österreichische Ärztekammer unter Beachtung des aktuellen Standes der medizinischen Wissenschaft und der internationalen Entwicklung eine Verordnung im übertragenen Wirkungsbereich zu erlassen und regelmäßig anzupassen.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40071962","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
@@ -712,10 +728,10 @@ hat die betreffende Person auf Verlangen der Österreichischen Ärztekammer die 
 § 25. Die Österreichische Ärztekammer kann unter Beachtung der Bestimmungen über die Ärzteausbildung Näheres über die von den Ausbildungsstätten, Lehrpraxen, Lehrgruppenpraxen und Lehrambulatorien nach Inhalt und Umfang zu erbringenden medizinischen Leistungen bestimmen (Lehr- und Lernzielkatalog).
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40165451","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
+<!-- {"label":"§ 26","id":"NOR40260698","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
 
 **Erfolgsnachweis**
-§ 26. (1) Der Nachweis über die mit Erfolg zurückgelegte Basisausbildung sowie die Ausbildung zum Arzt für Allgemeinmedizin oder zum Facharzt sind durch Rasterzeugnisse, in denen auf Inhalt (die vermittelten Kenntnisse, Erfahrungen und Fertigkeiten) und Dauer der jeweiligen Ausbildungsfächer entsprechend Bedacht genommen wird, sowie durch ein Prüfungszertifikat über die mit Erfolg zurückgelegte Arztprüfung (Prüfung zum Arzt für Allgemeinmedizin oder Facharztprüfung) zu erbringen.
+§ 26. (1) Der Nachweis über die mit Erfolg zurückgelegte Basisausbildung sowie die Ausbildung zur Fachärztin/zum Facharzt sind durch Rasterzeugnisse, in denen auf Inhalt (die vermittelten Kenntnisse, Erfahrungen und Fertigkeiten) und Dauer der jeweiligen Ausbildungsfächer entsprechend Bedacht genommen wird, sowie durch ein Prüfungszertifikat über die mit Erfolg zurückgelegte fachärztliche Prüfung zu erbringen.
 (2) Das Rasterzeugnis ist von den ausbildenden Ärzten der anerkannten Ausbildungsstätten, Lehrpraxen, Lehrgruppenpraxen und Lehrambulatorien zu unterfertigen und hat die Feststellung zu enthalten, dass die Ausbildung im jeweiligen Ausbildungsfach mit oder ohne Erfolg zurückgelegt worden ist.
 (3) Die Österreichische Ärztekammer hat eine Verordnung über die Ausgestaltung und Form einschließlich der Einführung von Ausbildungsbüchern als integrative Bestandteile der Rasterzeugnisse sowie über die Ausgestaltung der Prüfungszertifikate zu erlassen.
 
@@ -761,7 +777,7 @@ zu erbringen. In der Bescheinigung (den Bescheinigungen) darf keine Verurteilung
 (13) Gleichzeitig mit den Meldungen zur Sozialversicherung (§ 41 ASVG § 15a Beamten-Kranken- und Unfallversicherungsgesetz [B-KUVG], BGBl. Nr. 200/1967) haben die Dienstgeber die für die Eintragung in die Ärzteliste erforderlichen Daten (§ 27 Abs. 1 Z 2 bis 6, 8 und 10) der bei ihnen als Dienstnehmer beschäftigten Ärzte der Österreichischen Ärztekammer zum Zwecke der ordnungsgemäßen Führung der Ärzteliste bekannt zu geben.
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR40250629","since":"2023-01-01","amended_by":"BGBl. I Nr. 17/2023"} -->
+<!-- {"label":"§ 27a","id":"NOR40260699","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
 
 **Datenverarbeitung durch die Landeshauptfrauen/Landeshauptmänner, Landesregierungen und Landesgesundheitsfonds**
 § 27a. (1) Die Österreichische Ärztekammer hat den
@@ -787,12 +803,12 @@ zu erbringen. In der Bescheinigung (den Bescheinigungen) darf keine Verurteilung
 - 15. Hinweise auf Einstellung, Verzicht, Wiederaufnahme, Untersagung und Erlöschen der Berufsausübung,
 - 16. Hinweise auf Eröffnung und Schließung von Ordinationen, Ordinations- und Apparategemeinschaften sowie Beginn und Ende der Beteiligung an einer solchen sowie
 - 17. Hinweise auf Eröffnung, Erweiterung und Schließung von Gruppenpraxen sowie Beginn und Ende der Beteiligung an einer solchen.
-(3) Aus der Ausbildungsstellenverwaltung (§ 13a Abs. 1 und 2) sind sämtliche Daten gemäß Abs. 2 Z 1 bis 12 zur Verfügung zu stellen.
+(3) Aus der Ausbildungsstellenverwaltung (§ 13a Abs. 1 und 2) sind sämtliche Daten gemäß Abs. 2 Z 1 bis 13 zur Verfügung zu stellen.
 (4) Die Landeshauptfrauen/Landeshauptmänner, Landesregierungen und Landesgesundheitsfonds sind in Angelegenheiten des Art. 10 Abs. 1 Z 12 B-VG ermächtigt, die in Abs. 2 und 3 aufgelisteten Daten zu den in Abs. 1 normierten Zwecken zu verarbeiten. Datenschutzrechtlich Verantwortliche im Sinne des Art. 4 Z 7 DSGVO für die Bereitstellung und Übermittlung der Daten gemäß Abs. 2 und 3 ist die Österreichische Ärztekammer. Die Landeshauptfrauen/Landeshauptmänner, Landesregierungen und Landesgesundheitsfonds sind für die Verarbeitung gemäß Abs. 4 Verantwortliche im Sinne des Art. 4 Z 7 DSGVO. Die Landeshauptfrauen/Landeshauptmänner, Landesregierungen und Landesgesundheitsfonds sind in Angelegenheiten des Art. 10 Abs. 1 Z 12 B-VG verpflichtet, die Daten zu löschen, sofern diese für die verfolgten Zwecke nicht mehr erforderlich sind, spätestens jedoch nach der Streichung der Ärztin/des Arztes aus der Ärzteliste gemäß § 59 Abs. 3.
 (5) (Grundsatzbestimmung) Die Landesgesetzgebung hat in Angelegenheiten des Art. 12 Abs. 1 Z 1 B-VG sicherzustellen, dass die Landesregierungen und die Landesgesundheitsfonds ermächtigt sind, die in Abs. 2 und 3 aufgelisteten Daten zu den in Abs. 1 normierten Zwecken zu verarbeiten, wobei jede Landesregierung und jeder Landesgesundheitsfonds Verantwortliche/Verantwortlicher gemäß Art. 4 Z 7 DSGVO für die ihr/ihm übermittelten Daten ist. Die Landesgesetzgebung hat in Angelegenheiten des Art. 12 Abs. 1 Z 1 B-VG sicherzustellen, dass die Landesregierungen und die Landesgesundheitsfonds verpflichtet sind, die Daten zu löschen, sofern diese für die verfolgten Zwecke nicht mehr erforderlich sind, spätestens jedoch nach der Streichung der Ärztin/des Arztes aus der Ärzteliste gemäß § 59 Abs. 3.
 
 ## § 27b
-<!-- {"label":"§ 27b","id":"NOR40250641","since":"2023-01-01","amended_by":"BGBl. I Nr. 17/2023"} -->
+<!-- {"label":"§ 27b","id":"NOR40260702","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
 
 **Datenverarbeitung durch den für das Gesundheitswesen zuständigen Bundesminister**
 § 27b. (1) Die Österreichische Ärztekammer hat dem für das Gesundheitswesen zuständigen Bundesminister zu Zwecken der Erstellung des Österreichischen Strukturplans Gesundheit und der Qualitätssicherung einschließlich der Sicherstellung der Angelegenheiten der Zielsteuerung-Gesundheit auf Bundesebene gemäß Art. 8 der Vereinbarungen gemäß Art. 15a B-VG Zielsteuerung-Gesundheit nach Maßgabe bundesgesetzlicher Vorschriften über standardisierte elektronische Schnittstellen die in Abs. 2 und 3 aufgelisteten Daten aus der Ärzteliste (§ 27 Abs. 1) und der Ausbildungsstellenverwaltung (§ 13a Abs. 1 und 2) zur Verfügung zu stellen.
@@ -814,7 +830,7 @@ zu erbringen. In der Bescheinigung (den Bescheinigungen) darf keine Verurteilung
 - 15. Hinweise auf Einstellung, Verzicht, Wiederaufnahme und Untersagung der Berufsausübung und Erlöschen der Berufsberechtigung,
 - 16. Hinweise auf Eröffnung und Schließung von Ordinationen, Ordinations- und Apparategemeinschaften sowie Beginn und Ende der Beteiligung an einer solchen sowie
 - 17. Hinweise auf Eröffnung, Erweiterung und Schließung von Gruppenpraxen sowie Beginn und Ende der Beteiligung an einer solchen.
-(3) Aus der Ausbildungsstellenverwaltung (§ 13a Abs. 1 und 2) sind sämtliche Daten gemäß Abs. 2 Z 1 bis 12 zur Verfügung zu stellen.
+(3) Aus der Ausbildungsstellenverwaltung (§ 13a Abs. 1 und 2) sind sämtliche Daten gemäß Abs. 2 Z 1 bis 13 zur Verfügung zu stellen.
 (4) Der für das Gesundheitswesen zuständige Bundesminister ist in Angelegenheiten des Art. 10 Abs. 1 Z 12 B-VG ermächtigt, die in Abs. 2 und 3 aufgelisteten Daten zu den in Abs. 1 normierten Zwecken zu verarbeiten.
 (5) Datenschutzrechtlich Verantwortliche im Sinne des Art. 4 Z 7 DSGVO für die Bereitstellung und Übermittlung der Daten gemäß Abs. 2 und 3 ist die Österreichische Ärztekammer. Der für das Gesundheitswesen zuständige Bundesminister ist für die Verarbeitung gemäß Abs. 4 Verantwortlicher im Sinne des Art. 4 Z 7 DSGVO.
 (6) Der für das Gesundheitswesen zuständige Bundesminister ist verpflichtet, die Daten zu löschen, sofern diese für die verfolgten Zwecke nicht mehr erforderlich sind, spätestens jedoch nach der Streichung der Ärztin/des Arztes aus der Ärzteliste gemäß § 59 Abs. 3.
@@ -878,7 +894,7 @@ ab Einlangen der vollständigen erforderlichen Dokumente beim einheitlichen Ansp
 (6) Der Bundesminister für Gesundheit oder die Österreichische Ärztekammer haben im Rahmen der Anwendung der Richtlinie 2005/36/EG mit den zuständigen Behörden der anderen Mitgliedstaaten der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft zusammenzuarbeiten, Amtshilfe zu leisten und die erforderlichen Auskünfte unter Sicherstellung der Vertraulichkeit der ausgetauschten Informationen, insbesondere im Wege des Binnenmarktinformationssystems (IMI) im Sinne der IMI-Verordnung, einzuholen und zu erteilen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40250630","since":"2023-02-28","amended_by":"BGBl. I Nr. 17/2023"} -->
+<!-- {"label":"§ 31","id":"NOR40279706","since":"2026-06-01","amended_by":"BGBl. I Nr. 65/2026"} -->
 
 **Selbständige Berufsausübung**
 § 31. (1) Ärzte, die die Erfordernisse für die Ausübung des ärztlichen Berufes als Arzt für Allgemeinmedizin oder als approbierter Arzt erfüllt haben, sind zur selbständigen Ausübung einer allgemeinärztlichen Berufstätigkeit als Arzt für Allgemeinmedizin oder als approbierter Arzt berechtigt, gleichgültig, ob diese Berufstätigkeit freiberuflich oder im Rahmen eines Dienstverhältnisses ausgeübt wird.
@@ -1641,13 +1657,13 @@ Eine Verlegung des Dienstortes gemäß Z 1 liegt nicht vor, wenn der Arzt auf Gr
 (6) Jeder Kammerangehörige darf nur einer Kurie angehören. Im Zweifel entscheidet der Vorstand der Ärztekammer über die Kurienzugehörigkeit.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40190746","since":"2018-07-01","amended_by":"BGBl. I Nr. 25/2017"} -->
+<!-- {"label":"§ 72","id":"NOR40260700","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
 
 § 72. (1) In Ärztekammern mit mehr als 3 000 Kammerangehörigen sind
-- 1. in der Kurie der angestellten Ärzte je eine Sektion der zur selbständigen Berufsausübung berechtigten Ärzte und der Turnusärzte und
-- 2. in der Kurie der niedergelassenen Ärzte je eine Sektion der Ärzte für Allgemeinmedizin und approbierten Ärzte sowie der Fachärzte
-zu bilden. In Ärztekammern mit weniger als 3 000 Kammerangehörigen können entsprechende Sektionen gebildet werden. Innerhalb der Sektionen können die Kammerangehörigen in Fachgruppen erfaßt werden.
-(2) Jeder Kammerangehörige darf nur einer Sektion angehören. Im Zweifelsfall entscheidet der Kammervorstand über die Zugehörigkeit. Ärzte, die sowohl als zur selbstständigen Berufausübung berechtigte Ärzte als auch als Turnusärzte eingetragen sind, sowie Ärzte, die sowohl zur selbstständigen Berufsausübung als Arzt für Allgemeinmedizin als auch als Facharzt in einem oder mehreren Sonderfächern eingetragen sind, sind in der Sektion zu erfassen, die der letzten Eintragung ihrer Berufsberechtigung entspricht. Die betreffenden Ärzte haben jedoch das Recht, ihre Sektionszugehörigkeit selbst zu bestimmen. Eine entsprechende Mitteilung ist schriftlich an die jeweilige Landesärztekammer bis zum Ablauf der zwölften Stunde des siebenten Tages vor dem Tag der Wahlanordnung zu hinterlegen.
+- 1. in der Kurie der angestellten Ärztinnen/Ärzte je eine Sektion der zur selbständigen Berufsausübung berechtigten Ärztinnen/Ärzte und der Turnusärztinnen/Turnusärzte und
+- 2. in der Kurie der niedergelassenen Ärztinnen/Ärzte eine Sektion der Ärztinnen/Ärzte für Allgemeinmedizin, Fachärztinnen/Fachärzte für Allgemeinmedizin und Familienmedizin und approbierten Ärztinnen/Ärzte sowie für die anderen Sonderfächer eine Sektion der Fachärztinnen/Fachärzte
+zu bilden. In Ärztekammern mit weniger als 3 000 Kammerangehörigen können entsprechende Sektionen gebildet werden. Innerhalb der Sektionen können die Kammerangehörigen in Fachgruppen erfasst werden.
+(2) Jede/Jeder Kammerangehörige darf nur einer Sektion angehören. Im Zweifelsfall entscheidet der Kammervorstand über die Zugehörigkeit. Ärztinnen/Ärzte, die sowohl als zur selbstständigen Berufsausübung berechtigten Ärztinnen/Ärzte als auch als Turnusärztinnen/Turnusärzte eingetragen sind, sowie Ärztinnen/Ärzte, die sowohl zur selbstständigen Berufsausübung als Ärztin/Arzt für Allgemeinmedizin, als Fachärztin/Facharzt für Allgemeinmedizin und Familienmedizin als auch als Fachärztin/Facharzt in einem oder mehreren anderen Sonderfächern eingetragen sind, sind in der Sektion zu erfassen, die der letzten Eintragung ihrer Berufsberechtigung entspricht. Die betreffenden Ärztinnen/Ärzte haben jedoch das Recht, ihre Sektionszugehörigkeit selbst zu bestimmen. Eine entsprechende Mitteilung ist schriftlich an die jeweilige Landesärztekammer bis zum Ablauf der zwölften Stunde des siebenten Tages vor dem Tag der Wahlanordnung zu hinterlegen.
 (3) Die Kammerangehörigen können örtlich in Sprengeln und fachlich in Sektionen und Fachgruppen erfasst werden. Die örtliche Untergliederung in Sprengel hat auf die regionalen Grenzen der Bezirksverwaltungsbehörden, in Wien auf die Gemeindebezirke, Bedacht zu nehmen.
 (4) Nähere Vorschriften über die örtliche und fachliche Gliederung können durch Satzung erlassen werden.
 
@@ -1735,7 +1751,7 @@ der Teilwahlkommissionen zu ernennen.
 (10) Eine Teilwahlkommission hat jene Aufgaben durchzuführen, die hinsichtlich des Abstimmungsverfahrens und des Ermittlungsverfahrens der Wahlkommission obliegen.
 
 ## § 75b
-<!-- {"label":"§ 75b","id":"NOR40190763","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
+<!-- {"label":"§ 75b","id":"NOR40260701","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
 
 **Wahlverfahren**
 § 75b. (1) Die Wahlen in die Ärztekammern in den Bundesländern sind für jede Ärztekammer gesondert durchzuführen.
@@ -1743,7 +1759,7 @@ der Teilwahlkommissionen zu ernennen.
 - 1. in Ärztekammern mit 3000 und mehr Kammerangehörigen sowie in jenen Ärztekammern mit weniger als 3000 Kammerangehörigen, in denen Sektionen durch die Satzung vorgesehen und gebildet wurden, die
   - a) Sektion der zur selbständigen Berufsausübung berechtigten Ärztinnen/Ärzte innerhalb der Kurie der angestellten Ärztinnen/Ärzte,
   - b) Sektion der Turnusärztinnen/Turnusärzte innerhalb der Kurie der angestellten Ärztinnen/Ärzte,
-  - c) Sektion der Ärztinnen/Ärzte für Allgemeinmedizin und der approbierten Ärztinnen/Ärzte innerhalb der Kurie der niedergelassenen Ärztinnen/Ärzte,
+  - c) Sektion der Ärztinnen/Ärzte für Allgemeinmedizin, der Fachärztinnen/Fachärzte für Allgemeinmedizin und Familienmedizin sowie der approbierten Ärztinnen/Ärzte innerhalb der Kurie der niedergelassenen Ärztinnen/Ärzte,
   - d) Sektion der Fachärztinnen/Fachärzte innerhalb der Kurie der niedergelassenen Ärztinnen/Ärzte und
 - 2. in Ärztekammern mit weniger als 3000 Kammerangehörigen ohne Sektionenbildung die
   - a) Kurie der angestellten Ärztinnen/Ärzte und
@@ -1969,11 +1985,11 @@ Der Kammervorstand kann einer Kurienversammlung einzelne Angelegenheiten mit ein
 (11) Der Präsident kann an allen Sitzungen der Kurienversammlungen teilnehmen. Er kann Anträge stellen, hat jedoch nur Stimmrecht in der Kurienversammlung, der er angehört. Der Präsident kann ferner Angelegenheiten auf die Tagesordnung der Kurienversammlungen setzen.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40165466","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
+<!-- {"label":"§ 84","id":"NOR40260705","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
 
 **Kurienversammlungen**
-§ 84. (1) Die von den Mitgliedern einer Kurie gewählten Kammerräte bilden die Kurienversammlung. Diese wird erstmals in der Funktionsperiode vom bisherigen Präsidenten einberufen.
-(2) Die Kurienversammlung wählt in der Eröffnungssitzung für die Dauer der Funktionsperiode der Vollversammlung aus ihrer Mitte in getrennten Wahlgängen mit absoluter Mehrheit der abgegebenen gültigen Stimmen den Kurienobmann und zwei Stellvertreter. Wird bei der ersten Wahl des Kurienobmannes oder seiner Stellvertreter keine absolute Mehrheit der abgegebenen gültigen Stimmen erzielt, so findet eine engere Wahl statt. In diese kommen jene beiden Personen, die bei der ersten Wahl die meisten Stimmen erhalten haben. Soweit bei der ersten Wahl mehrere Personen gleich viele Stimmen erhalten haben, entscheidet das Los, wer von ihnen in die engere Wahl kommt. Ergibt sich auch bei der engeren Wahl Stimmengleichheit, so hat ebenfalls das Los zu entscheiden. In der Kurienversammlung der angestellten Ärzte ist im Fall der Wahl eines den ärztlichen Beruf ausschließlich selbständig ausübenden Arztes zum Kurienobmann der erste Stellvertreter aus dem Kreis der Turnusärzte zu wählen und umgekehrt. Sofern nicht bereits der Kurienobmann oder der erste Stellvertreter ein Arzt mit Leitungsfunktion in einer Krankenanstalt ist, ist jedenfalls ein solcher Arzt, sofern ein solcher zur Verfügung steht, zum zweiten Stellvertreter zu wählen. Steht nur ein einziger Arzt mit Leitungsfunktion in einer Krankenanstalt hiefür zur Verfügung, so gilt dieser als zweiter Stellvertreter gewählt, sofern er auf diese Funktion nicht verzichtet. In der Kurienversammlung der niedergelassenen Ärzte ist im Falle der Wahl eines Arztes für Allgemeinmedizin zum Kurienobmann der erste Stellvertreter aus dem Kreis der Fachärzte zu wählen und umgekehrt. Der Präsident darf nicht Kurienobmann oder Kurienobmannstellvertreter sein. Die Kurienversammlung wählt weiters nach den Grundsätzen des Verhältniswahlrechtes für die Dauer der Funktionsperiode der Vollversammlung aus ihrer Mitte die auf die Kurie entfallenden weiteren Kammerräte des Kammervorstandes (§ 81 Abs. 1 Z 5). Beschlüsse, mit denen dem Kurienobmann oder einem seiner Stellvertreter das Vertrauen entzogen wird (§ 85 Abs. 3), bedürfen der Zweidrittelmehrheit der abgegebenen gültigen Stimmen. Im Übrigen gilt hinsichtlich der Beschlussfassung in der Kurienversammlung § 79 Abs. 5 sinngemäß. In dringenden Fällen können Beschlüsse der Kurienversammlung auch durch schriftliche Abstimmung gefasst werden. Dazu sind alle Mitglieder der Kurienversammlung anzuschreiben. Ein Beschluss kommt gültig zustande, wenn die Antwort von mindestens der Hälfte der Kammerräte bei der Ärztekammer eingelangt ist. Solche Beschlüsse werden mit absoluter Mehrheit der abgegebenen gültigen Stimmen gefasst.
+§ 84. (1) Die von den Mitgliedern einer Kurie gewählten Kammerrätinnen/Kammerräte bilden die Kurienversammlung. Diese wird erstmals in der Funktionsperiode von der bisherigen Präsidentin/vom bisherigen Präsidenten einberufen.
+(2) Die Kurienversammlung wählt in der Eröffnungssitzung für die Dauer der Funktionsperiode der Vollversammlung aus ihrer Mitte in getrennten Wahlgängen mit absoluter Mehrheit der abgegebenen gültigen Stimmen die Kurienobfrau/den Kurienobmann und zwei Stellvertreterinnen/Stellvertreter. Wird bei der ersten Wahl der Kurienobfrau/des Kurienobmannes oder ihrer/seiner Stellvertreterin/Stellvertreter keine absolute Mehrheit der abgegebenen gültigen Stimmen erzielt, so findet eine engere Wahl statt. In diese kommen jene beiden Personen, die bei der ersten Wahl die meisten Stimmen erhalten haben. Soweit bei der ersten Wahl mehrere Personen gleich viele Stimmen erhalten haben, entscheidet das Los, wer von ihnen in die engere Wahl kommt. Ergibt sich auch bei der engeren Wahl Stimmengleichheit, so hat ebenfalls das Los zu entscheiden. In der Kurienversammlung der angestellten Ärztinnen/Ärzte ist im Fall der Wahl einer/eines den ärztlichen Beruf ausschließlich selbständig ausübenden Ärztin/Arztes zur Kurienobfrau/zum Kurienobmann die/der erste Stellvertreterin/Stellvertreter aus dem Kreis der Turnusärztinnen/Turnusärzte zu wählen und umgekehrt. Sofern nicht bereits die Kurienobfrau/der Kurienobmann oder die/der erste Stellvertreterin/Stellvertreter eine Ärztin/ein Arzt mit Leitungsfunktion in einer Krankenanstalt ist, ist jedenfalls eine solche Ärztin/ein solcher Arzt, sofern eine/ein solche/solcher zur Verfügung steht, zur/zum zweiten Stellvertreterin/Stellvertreter zu wählen. Steht nur eine einzige Ärztin/ein einziger Arzt mit Leitungsfunktion in einer Krankenanstalt hiefür zur Verfügung, so gilt dieser als zweite/zweiter Stellvertreterin/Stellvertreter gewählt, sofern sie/er auf diese Funktion nicht verzichtet. In der Kurienversammlung der niedergelassenen Ärztinnen/Ärzte ist im Falle der Wahl einer Ärztin/eines Arztes für Allgemeinmedizin oder einer Fachärztin/eines Facharztes für Allgemeinmedizin und Familienmedizin zur Kurienobfrau/zum Kurienobmann die/der erste Stellvertreterin/Stellvertreter aus dem Kreis der Fachärztinnen/Fachärzte zu wählen und umgekehrt. Die Präsidentin/Der Präsident darf nicht Kurienobfrau/Kurienobmann oder Kurienobfraustellvertreterin/Kurienobmannstellvertreter sein. Die Kurienversammlung wählt weiters nach den Grundsätzen des Verhältniswahlrechtes für die Dauer der Funktionsperiode der Vollversammlung aus ihrer Mitte die auf die Kurie entfallenden weiteren Kammerrätinnen/Kammerräte des Kammervorstandes (§ 81 Abs. 1 Z 5). Beschlüsse, mit denen der Kurienobfrau/dem Kurienobmann oder eine ihrer Stellvertreterinnen/einem seiner Stellvertreter das Vertrauen entzogen wird (§ 85 Abs. 3), bedürfen der Zweidrittelmehrheit der abgegebenen gültigen Stimmen. Im Übrigen gilt hinsichtlich der Beschlussfassung in der Kurienversammlung § 79 Abs. 5 sinngemäß. In dringenden Fällen können Beschlüsse der Kurienversammlung auch durch schriftliche Abstimmung gefasst werden. Dazu sind alle Mitglieder der Kurienversammlung anzuschreiben. Ein Beschluss kommt gültig zustande, wenn die Antwort von mindestens der Hälfte der Kammerrätinnen/Kammerräte bei der Ärztekammer eingelangt ist. Solche Beschlüsse werden mit absoluter Mehrheit der abgegebenen gültigen Stimmen gefasst.
 (3) Der Kurienversammlung der angestellten Ärzte obliegen ausschließlich folgende Angelegenheiten, wobei Verhandlungs- und Abschlussbefugnisse der jeweiligen freiwilligen Berufsvereinigung der Arbeitnehmer (§ 4 Abs. 2 Arbeitsverfassungsgesetz – ArbVG, BGBl. Nr. 22/1974) sowie der Organe der Arbeitnehmerschaft (§ 40 ArbVG) und der Personalvertretungen unberührt bleiben:
 - 1. die Wahrnehmung und Förderung der beruflichen, wirtschaftlichen und sozialen Interessen der angestellten Ärzte, insbesondere der Abschluss und die Lösung von Vereinbarungen, die Entgelte (im Speziellen Gehälter und Zulagen) der angestellten Ärzte betreffen,
 - 2. die Erstattung von Berichten und Vorschlägen an die gemeinsamen Organe der Ärztekammer, insbesondere Stellungnahmen zu Anträgen gemäß § 35,
@@ -2101,10 +2117,10 @@ der Kammerangehörigen festzusetzen, wobei die Höhe der Umlagen betragsmäßig 
 (2) Die Umlagenordnung kann bestimmen, dass fällige Umlagen von den beanspruchten und gewährten Leistungen abgezogen werden, unabhängig davon, wem oder aus welchem Titel diese Leistung zusteht.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40072002","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+<!-- {"label":"§ 94","id":"NOR40260706","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
 
 **Schlichtungsverfahren**
-§ 94. (1) Die Kammerangehörigen sind verpflichtet, vor Einbringung einer zivilgerichtlichen Klage oder Erhebung einer Privatanklage alle sich zwischen ihnen bei Ausübung des ärztlichen Berufes oder im Rahmen ihrer Tätigkeit in der Standesvertretung ergebenden Streitigkeiten einem Schlichtungsausschuß der Ärztekammer zur Schlichtung vorzulegen. Diese Bestimmung ist auf Ärzte für Allgemeinmedizin, approbierte Ärzte und Fachärzte, die ihren Beruf im Rahmen eines Dienstverhältnisses bei einer Gebietskörperschaft oder einer anderen Körperschaft öffentlichen Rechts ausüben, nur insoweit anzuwenden, als sich die Streitigkeiten nicht auf das Dienstverhältnis oder die Dienststellung des Arztes beziehen.
+§ 94. (1) Die Kammerangehörigen sind verpflichtet, vor Einbringung einer zivilgerichtlichen Klage oder Erhebung einer Privatanklage alle sich zwischen ihnen bei Ausübung des ärztlichen Berufes oder im Rahmen ihrer Tätigkeit in der Standesvertretung ergebenden Streitigkeiten einem Schlichtungsausschuß der Ärztekammer zur Schlichtung vorzulegen. Diese Bestimmung ist auf Ärztinnen/Ärzte, die ihren Beruf im Rahmen eines Dienstverhältnisses bei einer Gebietskörperschaft oder einer anderen Körperschaft öffentlichen Rechts ausüben, nur insoweit anzuwenden, als sich die Streitigkeiten nicht auf das Dienstverhältnis oder die Dienststellung des Arztes beziehen.
 (2) Gehören die Streitteile verschiedenen Ärztekammern an, so ist die zuerst angerufene Ärztekammer zuständig.
 (3) Die Zeit, während der die Ärztekammer oder der Schlichtungsausschuß mit der Sache befaßt ist, wird in die Verjährungsfrist sowie in andere Fristen für die Geltendmachung des Anspruches bis zur Dauer von drei Monaten nicht eingerechnet.
 (4) Eine zivilgerichtliche Klage darf erst eingebracht und eine Privatanklage darf erst erhoben werden, sobald entweder die im Abs. 3 genannte Zeit verstrichen oder noch vor Ablauf dieser Zeit das Schlichtungsverfahren beendet ist.
@@ -2384,7 +2400,7 @@ Für jeden Rechnungsprüfer ist ein Stellvertreter zu wählen.
 (2) Der Wirkungskreis gemäß Abs. 1 gliedert sich in einen eigenen und einen übertragenen Wirkungsbereich.
 
 ## § 117b
-<!-- {"label":"§ 117b","id":"NOR40250638","since":"2023-01-01","amended_by":"BGBl. I Nr. 17/2023"} -->
+<!-- {"label":"§ 117b","id":"NOR40260707","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
 
 **Eigener Wirkungsbereich**
 § 117b. (1) Die Österreichische Ärztekammer ist berufen, im eigenen Wirkungsbereich insbesondere folgende Aufgaben wahrzunehmen:
@@ -2423,7 +2439,7 @@ hiezu kann sich die Österreichische Ärztekammer auch der Österreichischen Aka
 - 3. Umlagen- und Beitragsordnung,
 - 4. Verordnung über den Solidarfonds (§ 118),
 - 5. Verordnung über die Eignungsprüfung gemäß § 5a,
-- 6. Verordnung über die Prüfung zum Arzt für Allgemeinmedizin (§ 7 Abs. 5) und die Facharztprüfung (§ 8 Abs. 5),
+- 6. Verordnung über die fachärztliche Prüfung (§ 7 Abs. 5 und § 8 Abs. 5),
 - 7. Verordnung über die Einhebung von Bearbeitungsgebühren (§ 13b Z 1),
 (Anm.: Z 8 aufgehoben durch Z 16, BGBl. I Nr. 86/2020)
 - 9. Verordnung über die Ausgestaltung der ärztlichen Berufsausübung, insbesondere hinsichtlich der
@@ -2440,7 +2456,7 @@ hiezu kann sich die Österreichische Ärztekammer auch der Österreichischen Aka
 - 14. Rechnungsabschluss.
 
 ## § 117c
-<!-- {"label":"§ 117c","id":"NOR40258975","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
+<!-- {"label":"§ 117c","id":"NOR40260708","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
 
 **Übertragener Wirkungsbereich**
 § 117c. (1) Die Österreichische Ärztekammer hat im übertragenen Wirkungsbereich folgende Aufgaben wahrzunehmen:
@@ -2457,7 +2473,7 @@ hiezu kann sich die Österreichische Ärztekammer auch der Österreichischen Aka
 (2) Im übertragenen Wirkungsbereich obliegt der Österreichischen Ärztekammer die Erlassung nachfolgender Verordnungen:
 - 1. Verordnung über die Einhebung von Bearbeitungsgebühren (§ 13b Z 2),
 (Anm.: Z 1a mit 31.12.2022 außer Kraft getreten)
-- 2. Verordnung über die für Basisausbildung sowie für die Fachgebiete in der Ausbildung zum Arzt für Allgemeinmedizin, für die jeweilige Sonderfach-Grundausbildung und die jeweilige Sonderfach-Schwerpunktausbildung erforderlichen Kenntnisse, Erfahrungen und Fertigkeiten (§ 24 Abs. 2),
+- 2. Verordnung über die für Basisausbildung sowie für die jeweilige Sonderfach-Grundausbildung und die jeweilige Sonderfach-Schwerpunktausbildung erforderlichen Kenntnisse, Erfahrungen und Fertigkeiten (§ 24 Abs. 2),
 - 3. Verordnung über den Lehr- und Lernzielkatalog (§ 25),
 - 4. Verordnung über die Ausgestaltung und Form einschließlich der Einführung von Ausbildungsbüchern als integrative Bestandteile der Rasterzeugnisse und über die Ausgestaltung der Prüfungszertifikate (§ 26),
 - 5. Ärzteliste-Verordnung (§ 29 Abs. 3) hinsichtlich Personen mit Bewilligungen gemäß § 35 und Dienstleistungserbringer gemäß § 37,
@@ -2622,10 +2638,10 @@ Im Falle der Verhinderung des Präsidenten und der Vizepräsidenten geht das Rec
 Anm. 1: Z 29 der Novelle BGBl. I Nr. 172/2021 lautet: „In § 125 wird nach Abs. 3 folgender Abs. 4 eingefügt:…“. Aufgrund dieser Anweisung wurde Abs. 4 ein zweites Mal vergeben.)
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40165471","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
+<!-- {"label":"§ 126","id":"NOR40260710","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
 
 **Bundeskurien**
-§ 126. (1) Die Obmänner und Obmannstellvertreter der Kurienversammlungen der Ärztekammern bilden jeweils die Bundeskurie der angestellten Ärzte und der niedergelassenen Ärzte. Die Bundeskurien werden erstmals in der Funktionsperiode vom Präsidenten einberufen. Jede Bundeskurie wählt in der Eröffnungssitzung für die Dauer der Funktionsperiode der Vollversammlung aus ihrer Mitte in getrennten Wahlgängen mit absoluter Mehrheit der abgegebenen gültigen Stimmen einen Bundeskurienobmann sowie zwei Stellvertreter. In der Bundeskurie der angestellten Ärzte ist im Falle der Wahl eines den ärztlichen Beruf ausschließlich selbständig ausübenden Arztes zum Bundeskurienobmann der erste Stellvertreter aus dem Kreis der Turnusärzte zu wählen und umgekehrt. Sofern nicht bereits der Bundeskurienobmann oder der erste Stellvertreter ein Arzt mit Leitungsfunktion in einer Krankenanstalt ist, ist jedenfalls ein solcher Arzt, sofern ein solcher zur Verfügung steht, zum zweiten Stellvertreter zu wählen. Steht nur ein einziger Arzt mit Leitungsfunktion in einer Krankenanstalt hiefür zur Verfügung, so gilt dieser als zweiter Stellvertreter gewählt, sofern er auf diese Funktion nicht verzichtet. In der Bundeskurie der niedergelassenen Ärzte ist im Falle der Wahl eines Arztes für Allgemeinmedizin oder approbierten Arztes zum Bundeskurienobmann der erste Stellvertreter aus dem Kreis der Fachärzte zu wählen und umgekehrt. Wird bei der ersten Wahl des Bundeskurienobmannes oder seiner Stellvertreter keine absolute Mehrheit der abgegebenen gültigen Stimmen erzielt, so findet eine engere Wahl statt. In diese kommen jene beiden Personen, die bei der ersten Wahl die meisten Stimmen erhalten haben. Soweit bei der ersten Wahl mehrere Personen gleich viele Stimmen erhalten haben, entscheidet das Los, wer von ihnen in die engere Wahl kommt. Ergibt sich auch bei der engeren Wahl Stimmengleichheit, so hat ebenfalls das Los zu entscheiden.
+§ 126. (1) Die Obfrauen/Obmänner und Obfrauenstellvertreterinnen/Obmannstellvertreter der Kurienversammlungen der Ärztekammern bilden jeweils die Bundeskurie der angestellten Ärztinnen/Ärzte und der niedergelassenen Ärztinnen/Ärzte. Die Bundeskurien werden erstmals in der Funktionsperiode von der Präsidentin/vom Präsidenten einberufen. Jede Bundeskurie wählt in der Eröffnungssitzung für die Dauer der Funktionsperiode der Vollversammlung aus ihrer Mitte in getrennten Wahlgängen mit absoluter Mehrheit der abgegebenen gültigen Stimmen eine Bundeskurienobfrau/einen Bundeskurienobmann sowie zwei Stellvertreterinnen/Stellvertreter. In der Bundeskurie der angestellten Ärztinnen/Ärzte ist im Falle der Wahl einer/eines den ärztlichen Beruf ausschließlich selbständig ausübenden Ärztin/Arztes zur Bundeskurienobfrau/zum Bundeskurienobmann die/der erste Stellvertreterin/Stellvertreter aus dem Kreis der Turnusärztinnen/Turnusärzte zu wählen und umgekehrt. Sofern nicht bereits die Bundeskurienobfrau/der Bundeskurienobmann oder die/der erste Stellvertreterin/Stellvertreter eine Ärztin/ein Arzt mit Leitungsfunktion in einer Krankenanstalt ist, ist jedenfalls eine solche Ärztin/ein solcher Arzt, sofern eine solche/ein solcher zur Verfügung steht, zur/zum zweiten Stellvertreterin/Stellvertreter zu wählen. Steht nur eine einzige Ärztin/ein einziger Arzt mit Leitungsfunktion in einer Krankenanstalt hiefür zur Verfügung, so gilt diese/dieser als zweite Stellvertreterin/zweiter Stellvertreter gewählt, sofern sie/er auf diese Funktion nicht verzichtet. In der Bundeskurie der niedergelassenen Ärztinnen/Ärzte ist im Falle der Wahl einer Ärztin/eines Arztes für Allgemeinmedizin, einer Fachärztin/eines Facharztes für Allgemeinmedizin und Familienmedizin oder approbierten Ärztin/Arztes zur Bundeskurienobfrau/zum Bundeskurienobmann die/der erste Stellvertreterin/Stellvertreter aus dem Kreis der Fachärztinnen/Fachärzte zu wählen und umgekehrt. Wird bei der ersten Wahl der Bundeskurienobfrau/des Bundeskurienobmannes oder ihrer Stellvertreterinnen/seiner Stellvertreter keine absolute Mehrheit der abgegebenen gültigen Stimmen erzielt, so findet eine engere Wahl statt. In diese kommen jene beiden Personen, die bei der ersten Wahl die meisten Stimmen erhalten haben. Soweit bei der ersten Wahl mehrere Personen gleich viele Stimmen erhalten haben, entscheidet das Los, wer von ihnen in die engere Wahl kommt. Ergibt sich auch bei der engeren Wahl Stimmengleichheit, so hat ebenfalls das Los zu entscheiden.
 (2) Die Bundeskurie ist beschlussfähig, wenn die Obmänner oder zumindest ein Stellvertreter von mindestens sechs Landeskurien anwesend sind. Beschlüsse, mit denen dem Bundeskurienobmann oder einem seiner Stellvertreter das Vertrauen entzogen wird (§ 127 Abs. 3), bedürfen der Zweidrittelmehrheit der abgegebenen gültigen Stimmen. Im Übrigen ist für Beschlüsse der Bundeskurie die absolute Mehrheit der abgegebenen gültigen Stimmen erforderlich, wobei über jeden Antrag gesondert abzustimmen ist. In dringenden Fällen können Beschlüsse der Kurie auch durch schriftliche Abstimmung gefasst werden. Dazu sind alle Mitglieder der Kurienversammlung anzuschreiben. Ein Beschluss kommt gültig zustande, wenn die Antwort von mindestens der Hälfte der Kammerräte bei der Österreichischen Ärztekammer eingelangt ist. Solche Beschlüsse werden mit absoluter Mehrheit der abgegebenen gültigen Stimmen gefasst.
 (3) Der Bundeskurie der angestellten Ärzte obliegen ausschließlich folgende Angelegenheiten, wobei Verhandlungs- und Abschlussbefugnisse der jeweiligen freiwilligen Berufsvereinigung der Arbeitnehmer (§ 4 Abs. 2 ArbVG) sowie der Organe der Arbeitnehmerschaft (§ 40 ArbVG) und der Personalvertretungen unberührt bleiben:
 - 1. die Wahrnehmung und Förderung der beruflichen, wirtschaftlichen und sozialen Interessen der angestellten Ärzte, insbesondere der Abschluss und die Lösung von Vereinbarungen, die Entgelte (im Speziellen Gehälter und Zulagen) der angestellten Ärzte betreffen,
@@ -2652,7 +2668,7 @@ Anm. 1: Z 29 der Novelle BGBl. I Nr. 172/2021 lautet: „In § 125 wird nach Abs
 (5) Bei Abstimmungen in den Bundeskurien stehen den Vertretern der einzelnen Landeskurienversammlungen zumindest zwei Stimmen zu. Das Stimmgewicht der Vertreter der einzelnen Landeskurienversammlungen erhöht sich
 - 1. auf drei Stimmen bei 300 bis 599 Kurienangehörigen,
 - 2. auf vier Stimmen bei 600 bis 899 Kurienangehörigen usw.
-(6) Die der Landeskurienversammlung der angestellten Ärzte zustehenden Stimmen können entsprechend der von der Landeskurienversammlung vertretenen Turnusärzte zur Anzahl der von der Landeskurienversammlung vertretenen, ihren Beruf ausschließlich selbständig ausübenden angestellten Ärzte auf den Landeskurienobmann und seinen ersten Stellvertreter verteilt werden. Die der Landeskurienversammlung der niedergelassenen Ärzte zustehenden Stimmen können entsprechend der Anzahl der von der Landeskurienversammlung vertretenen Ärzte für Allgemeinmedizin und approbierten Ärzte zur Anzahl der von der Landeskurienversammlung vertretenen Fachärzte auf den Landeskurienobmann und seinen ersten Stellvertreter verteilt werden.
+(6) Die der Landeskurienversammlung der angestellten Ärztinnen/Ärzte zustehenden Stimmen können entsprechend der von der Landeskurienversammlung vertretenen Turnusärztinnen/Turnusärzte zur Anzahl der von der Landeskurienversammlung vertretenen, ihren Beruf ausschließlich selbständig ausübenden angestellten Ärztinnen/Ärzte auf die Landeskurienobfrau/den Landeskurienobmann und deren erste/ersten Stellvertreterin/Stellvertreter verteilt werden. Die der Landeskurienversammlung der niedergelassenen Ärztinnen/Ärzte zustehenden Stimmen können entsprechend der Anzahl der von der Landeskurienversammlung vertretenen Fachärztinnen/Fachärzten für Allgemeinmedizin und Familienmedizin, Ärztinnen/Ärzte für Allgemeinmedizin und approbierten Ärztinnen/Ärzte zur Anzahl der von der Landeskurienversammlung vertretenen Fachärztinnen/Fachärzte auf die Landeskurienobfrau/den Landeskurienobmann und ihre/seinen ersten Stellvertreterin/Stellvertreter verteilt werden.
 (7) Der Präsident kann an allen Sitzungen der Bundeskurien teilnehmen. Er kann Anträge stellen, hat jedoch kein Stimmrecht. Der Präsident kann ferner Angelegenheiten auf die Tagesordnung der Bundeskurien setzen.
 
 ## § 127
@@ -2697,17 +2713,20 @@ Da es keinen Absatz 5 gibt, konnte diese Anweisung nicht eingearbeitet werden.)
 (7) Die Österreichische Ärztekammer hat nähere Vorschriften über die Struktur und Aufgaben der Ausbildungskommission in der Geschäftsordnung festzulegen.
 
 ## § 129
-<!-- {"label":"§ 129","id":"NOR40072049","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+<!-- {"label":"§ 129","id":"NOR40260712","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
 
 **Bundessektionen und Bundesfachgruppen**
-§ 129. (1) Zur medizinisch-fachlichen Beratung der Organe der Österreichischen Ärztekammer sowie zur Erstattung von medizinisch-fachlichen Gutachten an diese Organe, insbesondere auch in den Angelegenheiten der Qualitätssicherung, können Bundessektionen für die Turnusärzte, die Ärzte für Allgemeinmedizin und approbierten Ärzte sowie für die Fachärzte errichtet werden. Im Rahmen der Bundessektion Fachärzte können zur medizinisch-fachspezifischen Beratung jeweils Bundesfachgruppen für einzelne Sonderfächer oder Gruppen von Sonderfächern gebildet werden.
+§ 129. (1) Zur medizinisch-fachlichen Beratung der Organe der Österreichischen Ärztekammer sowie zur Erstattung von medizinisch-fachlichen Gutachten an diese Organe, insbesondere auch in den Angelegenheiten der Qualitätssicherung, können folgende Bundessektionen errichtet werden:
+- 1. Bundessektion für Turnusärztinnen/Turnusärzte,
+- 2. Bundessektion für Fachärztinnen/Fachärzte für Allgemeinmedizin und Familienmedizin, Ärztinnen/Ärzte für Allgemeinmedizin und approbierte Ärztinnen/Ärzte (Bundessektion Allgemeinmedizin und Familienmedizin),
+- 3. Bundessektion für Fachärztinnen/Fachärzte, ausgenommen Fachärztinnen/Fachärzte für Allgemeinmedizin und Familienmedizin. Im Rahmen der Bundessektion Fachärztinnen/Fachärzte können zur medizinisch-fachspezifischen Beratung jeweils Bundesfachgruppen für einzelne Sonderfächer oder Gruppen von Sonderfächern gebildet werden.
 (2) Mitglieder der Bundessektionen sind die Sektionsobmänner der jeweiligen Landessektionen. Mitglieder der Bundessektion Fachärzte sind außerdem die Bundesfachgruppenobmänner. Die Ärztekammern haben, sofern bei ihnen entsprechende Fachgruppen eingerichtet sind, in jede Bundesfachgruppe aus dem Kreis der Fachärzte eines Sonderfaches je ein Mitglied zu entsenden.
 (3) Die Vollversammlung der Österreichischen Ärztekammer wählt aus dem Kreis der Vorstandsmitglieder
-- 1. für die Bundessektion Fachärzte einen Obmann und einen Stellvertreter des Obmanns, wobei diese nicht derselben Bundeskurie angehören dürfen, und
-- 2. für die Bundessektion Turnusärzte sowie die Bundessektion Ärzte für Allgemeinmedizin und approbierte Ärzte je einen Obmann.
+- 1. für die Bundessektion Fachärztinnen/Fachärzte eine Obfrau/einen Obmann und eine Stellvertreterin/einen Stellvertreter der Obfrau/des Obmanns, wobei diese nicht derselben Bundeskurie angehören dürfen, und
+- 2. für die Bundessektion Turnusärztinnen/Turnusärzte sowie die Bundessektion Allgemeinmedizin und Familienmedizin je eine Obfrau/einen Obmann.
 (4) Nähere Vorschriften über die Bildung von Bundessektionen und Bundesfachgruppen bei der Österreichischen Ärztekammer sind durch die Satzung zu erlassen. In der Satzung ist insbesondere zu regeln:
 - 1. der organisatorische Aufbau, die Bildung der Delegiertenversammlungen und das Stimmengewicht der Delegierten der einzelnen Ärztekammern,
-- 2. die Zahl der Stellvertreter des Obmannes der Bundessektionen Turnusärzte sowie Ärzte für Allgemeinmedizin und der Bundesfachgruppen,
+- 2. die Zahl der Stellvertreterinnen/Stellvertreter der Obfrau/des Obmannes der Bundessektion Turnusärztinnen/Turnusärzte sowie der Bundessektion Allgemeinmedizin und Familienmedizin und der Bundesfachgruppen,
 - 3. die Aufgabenkreise der Bundessektionen und der Bundesfachgruppen,
 - 4. die Wahl der Organe sowie
 - 5. die Deckung der Kosten.
@@ -3238,11 +3257,11 @@ und die Österreichische Ärztekammer im Rahmen der gesetzlichen Möglichkeiten 
 (2) Im Fall einer Amtsenthebung aufgrund von Beschlussunfähigkeit gemäß Abs. 1 Z 3 hat der Bundesminister für Gesundheit für die Österreichische Ärztekammer einen Regierungskommissär zu ernennen, der die Geschäfte weiterzuführen und umgehend Neuwahlen anzuordnen hat. Der Regierungskommissär ist aus dem Kreis der Bediensteten des Bundesministeriums für Gesundheit zu bestellen. Ihm ist ein zweigliedriger Beirat aus dem Kreis der Organwalter der Österreichischen Ärztekammer zur Seite zu stellen. Die aus der Bestellung eines Regierungskommissärs dem Bund erwachsenden Kosten sind von der Österreichischen Ärztekammer zu tragen.
 
 ## § 196
-<!-- {"label":"§ 196","id":"NOR40250645","since":"2023-01-01","amended_by":"BGBl. I Nr. 17/2023"} -->
+<!-- {"label":"§ 196","id":"NOR40260713","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
 
 **5. Hauptstück**
 **Sonstige Bestimmungen**
-§ 196. (Grundsatzbestimmung) Die Träger von Krankenanstalten, die über Landesgesundheitsfonds abgerechnet werden, sind verpflichtet, entsprechend dem ausgewiesenen Leistungsspektrum sicherzustellen, dass dem künftigen Bedarf an Ärzten für Allgemeinmedizin entsprechend und unter Bedachtnahme auf die Beratungsergebnisse der Kommission für die ärztliche Ausbildung gemäß § 6b eine ausreichende Zahl an Ausbildungsstellen für die Ausbildung zum Arzt für Allgemeinmedizin zur Verfügung steht.
+§ 196. (Grundsatzbestimmung) Die Träger von Krankenanstalten, die über Landesgesundheitsfonds abgerechnet werden, sind verpflichtet, entsprechend dem ausgewiesenen Leistungsspektrum sicherzustellen, dass dem künftigen Bedarf an Ärztinnen/Ärzten für Allgemeinmedizin oder Fachärztinnen/Fachärzten für Allgemeinmedizin und Familienmedizin entsprechend und unter Bedachtnahme auf die Beratungsergebnisse der Kommission für die ärztliche Ausbildung gemäß § 6b eine ausreichende Zahl an entsprechenden Ausbildungsstellen zur Verfügung steht.
 
 ## § 197
 <!-- {"label":"§ 197","id":"NOR40150174","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
@@ -3705,8 +3724,57 @@ mit 1. Jänner 2023 fortzuführen.
 **Beginn der Ausbildung zur Fachärztin/zum Facharzt für Allgemeinmedizin und Familienmedizin**
 § 256. Die Ausbildung zur Fachärztin/zum Facharzt für Allgemeinmedizin und Familienmedizin gemäß § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2024, darf, beginnend mit der Basisausbildung gemäß § 6a, erst ab 1. Juni 2026 begonnen werden.
 
+## § 257
+<!-- {"label":"§ 257","id":"NOR40260719","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
+
+**Übergangsbestimmung über die Dauer der Sonderfach-Schwerpunktausbildung des Sonderfaches Allgemeinmedizin und Familienmedizin**
+§ 257. Abhängig vom Zeitpunkt des Beginns der Basisausbildung gemäß § 6a ist die Sonderfach-Schwerpunktausbildung – abweichend von der achtzehnmonatigen Dauer gemäß § 7 Abs. 1 Z 2 – in verkürzter Dauer zu absolvieren:
+- 1. sechs Monate bei einem Beginn ab dem 1. Juni 2026 bis zum 31. Mai 2027,
+- 2. neun Monate bei einem Beginn ab dem 1. Juni 2027 bis zum 31. Mai 2028,
+- 3. zwölf Monate bei einem Beginn ab dem 1. Juni 2028 bis zum 31. Mai 2029,
+- 4. 15 Monate bei einem Beginn ab dem 1. Juni 2029 bis zum 31. Mai 2030.
+
+## § 258
+<!-- {"label":"§ 258","id":"NOR40260720","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
+
+**Einführung der fachärztlichen Prüfung für das Sonderfach Allgemeinmedizin und Familienmedizin**
+§ 258. (1) Die Österreichische Ärztekammer hat einen Antritt zur fachärztlichen Prüfung für das Sonderfach Allgemeinmedizin und Familienmedizin gemäß § 7 Abs. 1 Z 3 iVm § 7 Abs. 6 spätestens ab dem 1. Juni 2027 zu ermöglichen.
+(2) Die Österreichische Ärztekammer hat antragstellenden Personen gemäß § 4 Abs. 5, abweichend von § 4 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2024, den Zugang zur Prüfung zur Ärztin/zum Arzt für Allgemeinmedizin zu gewähren, sofern der Antrag vor Ablauf des 31. Mai 2027 gestellt worden ist.
+
+## § 259
+<!-- {"label":"§ 259","id":"NOR40260721","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
+
+**Übergangsbestimmung für Ärztinnen/Ärzte für Allgemeinmedizin**
+§ 259. Ärztinnen/Ärzte für Allgemeinmedizin bleiben bis längstens 31. Mai 2030 berechtigt, im Rahmen der aus- und weiterbildungsrechtlichen Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2024, die Ausbildungstätigkeit als Fachärztinnen/Fachärzte für Allgemeinmedizin und Familienmedizin auszuüben.
+
+## § 260
+<!-- {"label":"§ 260","id":"NOR40260722","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
+
+**Übergangsbestimmung für in Ausbildung zur Ärztin/zum Arzt für Allgemeinmedizin stehende Personen**
+§ 260. Personen, die bis längstens 31. Mai 2026 eine Ausbildung, beginnend mit der Basisausbildung gemäß § 6a, zur Ärztin/zum Arzt für Allgemeinmedizin begonnen haben und in die Ärzteliste eingetragen worden sind, sind berechtigt, diese begonnene Ausbildung
+- 1. gemäß den Bestimmungen
+  - a) dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2023,
+  - b) der Ärztinnen-/Ärzte-Ausbildungsordnung 2015 (ÄAO 2015), BGBl. II Nr. 147/2015 in der Fassung BGBl. II Nr. 129/2023,
+  - c) der Verordnung der Österreichischen Ärztekammer über Kenntnisse, Erfahrungen und Fertigkeiten in der Ausbildung zur Ärztin für Allgemeinmedizin/zum Arzt für Allgemeinmedizin und zur Fachärztin/zum Facharzt, sowie über die Ausgestaltung und Form der Rasterzeugnisse, Prüfungszertifikate und Ausbildungsbücher (KEF und RZV 2015), Kundmachung der Österreichischen Ärztekammer, Nr. 1/2015 veröffentlicht am 24.6.2015, zuletzt geändert durch die Kundmachung der Österreichischen Ärztekammer, Nr. 06/2021, veröffentlicht am 20.12.2021, auf der Website der Österreichischen Ärztekammer (www.aerztekammer.at), und
+  - d) Verordnung der Österreichischen Ärztekammer über die Prüfung zum Arzt für Allgemeinmedizin und die Facharztprüfung – PO 2015, Kundmachung der Österreichischen Ärztekammer, Nr. 2/2015 veröffentlicht am 24.6.2015, zuletzt geändert durch die Kundmachung der Österreichischen Ärztekammer, Nr. 05/2021, veröffentlicht am 20.12.2021, auf der Website der Österreichischen Ärztekammer (www.aerztekammer.at), oder
+- 2. durch einen Übertritt ab dem 1. Juni 2026 in die Ausbildung gemäß den Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2024,
+abzuschließen.
+
+## § 261
+<!-- {"label":"§ 261","id":"NOR40260723","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
+
+**Übergangsbestimmung für Ausbildungseinrichtungen**
+§ 261. (1) Für die Ausbildung zur Ärztin/zum Arzt für Allgemeinmedizin anerkannte
+- 1. Ausbildungsstätten gemäß § 9,
+- 2. Lehrpraxen gemäß § 12,
+- 3. Lehrgruppenpraxen gemäß § 12a sowie
+- 4. Lehrambulatorien gemäß § 13
+dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2023 gelten nach Ablauf des 31. Mai 2026 weiterhin als für die Ausbildung zur Ärztin/zum Arzt für Allgemeinmedizin anerkannte Ausbildungsstätten, Lehrpraxen, Lehrgruppenpraxen oder Lehrambulatorien einschließlich der Anzahl der dort festgesetzten Ausbildungsstellen.
+(2) Auf Angelegenheiten, ausgenommen § 13a, einschließlich Verfahren von Ausbildungseinrichtungen gemäß Abs. 1 sind die Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2023 weiterhin anzuwenden.
+(3) Ausbildungseinrichtungen gemäß Abs. 1 gelten bis längstens 31. Mai 2029 als für die Ausbildung zur Fachärztin/zum Facharzt für Allgemeinmedizin und Familienmedizin anerkannte Ausbildungsstätten, Lehrpraxen, Lehrgruppenpraxen oder Lehrambulatorien einschließlich der Anzahl der dort festgesetzten Ausbildungsstellen, sofern bis längstens 31. Mai 2027 eine Anerkennung gemäß §§ 9, 12, 12a oder 13 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2024, beantragt worden ist.
+
 ## § 262
-<!-- {"label":"§ 262","id":"NOR40260724","since":"2025-01-01","amended_by":"BGBl. I Nr. 21/2024"} -->
+<!-- {"label":"§ 262","id":"NOR40260726","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
 
 **Übergangsbestimmung zum Erwerb der Bezeichnung Fachärztin/Facharzt für Allgemeinmedizin und Familienmedizin**
 § 262. (1) Unter den Voraussetzungen des Abs. 2 oder 3 sind Personen, die über ein Diplom über die besondere Ausbildung in der Allgemeinmedizin gemäß § 15 Abs. 1 Z 1 oder eine entsprechende Qualifikation gemäß § 5 Z 2 oder § 5a verfügen, berechtigt, nach Eintragung in die Ärzteliste die Bezeichnung „Fachärztin für Allgemeinmedizin und Familienmedizin“ oder „Facharzt für Allgemeinmedizin und Familienmedizin“ zu führen. Die neue Bezeichnung tritt an die Stelle der bis dahin geführten Bezeichnung Ärztin/Arzt für Allgemeinmedizin.
