@@ -25,7 +25,7 @@ language_status: "official"
 (4) Auf freie Dienstnehmerinnen im Sinne des § 4 Abs. 4 ASVG sind § 4 sowie § 7 Abs. 1 und 3 anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40006107","since":"2006-02-16","amended_by":"LGBl. Nr. 9/2006"} -->
+<!-- {"label":"§ 2","id":"LBG40029391","since":"2026-06-03","amended_by":"LGBl. Nr. 44/2026"} -->
 
 **2. Abschnitt**
 **Evaluierung**
@@ -39,7 +39,7 @@ language_status: "official"
 - 4. ionisierende und nichtionisierende Strahlungen;
 - 5. extreme Kälte und Hitze;
 - 6. Bewegungen und Körperhaltungen, geistige und körperliche Ermüdung und sonstige mit der Tätigkeit der Dienstnehmerin verbundene körperliche Belastung;
-- 7. biologische Stoffe im Sinne des § 38 Abs. 4 Z 2 bis 4 Bgld. BSchG 2001 soweit bekannt ist, dass diese Stoffe oder die im Falle einer durch sie hervorgerufenen Schädigung anzuwendenden therapeutischen Maßnahmen die Gesundheit der werdenden Mutter oder des werdenden Kindes gefährden;
+- 7. biologische Stoffe im Sinne des § 38 Abs. 9 Z 2 bis 4 Bgld. BSchG 2001 soweit bekannt ist, dass diese Stoffe oder die im Falle einer durch sie hervorgerufenen Schädigung anzuwendenden therapeutischen Maßnahmen die Gesundheit der werdenden Mutter oder des werdenden Kindes gefährden;
 - 8. gesundheitsgefährdende Arbeitsstoffe;
 - 9. Arbeiten in Druckluft (Luft mit einem Überdruck von mehr als 0,1 bar), insbesondere in Druckkammern und beim Tauchen
 zu berücksichtigen.
@@ -60,7 +60,7 @@ zu berücksichtigen.
 (3) Abs. 1 und 2 sind für Dienstnehmerinnen, die in einem öffentlich-rechtlichen Dienstverhältnis stehen, mit der Maßgabe anzuwenden, dass die Dienstnehmerin an einem ihrer bisherigen dienstrechtlichen Stellung zumindest gleichwertigen Arbeitsplatz zu verwenden ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40023474","since":"2021-03-10","amended_by":"LGBl. Nr. 10/2021"} -->
+<!-- {"label":"§ 4","id":"LBG40029392","since":"2026-06-03","amended_by":"LGBl. Nr. 44/2026"} -->
 
 **3. Abschnitt**
 **Beschäftigungsverbote**
@@ -69,6 +69,7 @@ zu berücksichtigen.
 (1) Werdende Mütter dürfen in den letzten acht Wochen vor der voraussichtlichen Entbindung (Acht-Wochen-Frist) nicht beschäftigt werden.
 (2) Die Acht-Wochen-Frist (Abs. 1) ist aufgrund eines ärztlichen Zeugnisses zu berechnen. Erfolgt die Entbindung zu einem früheren oder späteren als dem im Zeugnis angegebenen Zeitpunkt, so verkürzt oder verlängert sich diese Frist entsprechend.
 (3) Über die Acht-Wochen-Frist (Abs. 1) hinaus darf eine werdende Mutter auch dann nicht beschäftigt werden, wenn nach einem von ihr vorgelegten fachärztlichen Zeugnis Leben oder Gesundheit von Mutter oder Kind bei Fortdauer der Beschäftigung gefährdet wäre.
+(3a) Ist das Arbeitsverhältnis zum Zeitpunkt der Vorlage des Freistellungszeugnisses nach Abs. 3 karenziert, tritt das Beschäftigungsverbot nach Abs. 3 erst nach Ende der Karenz ein.
 (4) Werdende Mütter haben, sobald ihnen ihre Schwangerschaft bekannt ist, dem Dienstgeber hievon unter Bekanntgabe des voraussichtlichen Geburtstermines Mitteilung zu machen. Darüber hinaus sind sie verpflichtet, innerhalb der vierten Woche vor dem Beginn der Acht-Wochen-Frist (Abs. 1) den Dienstgeber auf deren Beginn aufmerksam zu machen. Auf Verlangen des Dienstgebers haben werdende Mütter eine ärztliche Bescheinigung über das Bestehen der Schwangerschaft und den voraussichtlichen Zeitpunkt ihrer Entbindung vorzulegen. Bei einem vorzeitigen Ende der Schwangerschaft ist der Dienstgeber zu verständigen.
 (5) Allfällige Kosten für einen weiteren Nachweis der Schwangerschaft und des voraussichtlichen Zeitpunktes der Entbindung, der vom Dienstgeber verlangt wird, hat der Dienstgeber zu tragen.
 (6) Ist die werdende Mutter durch notwendige schwangerschaftsbedingte Vorsorgeuntersuchungen, insbesondere solche nach der Mutter-Kind-Pass-Verordnung, BGBl. II Nr. 470/2001, die außerhalb der Dienstzeit nicht möglich oder nicht zumutbar sind, an der Dienstleistung verhindert, hat sie Anspruch auf Fortzahlung des Entgelts.
@@ -236,14 +237,14 @@ Werdenden und stillenden Müttern, die in Arbeitsstätten oder auf Baustellen (�
 Im gerichtlichen Verfahren nach den §§ 16, 21 und 28 sowie im Verwaltungsverfahren nach § 5 Abs. 2 Z 9, Abs. 4 und Abs. 5, § 6 Abs. 3, § 7 Abs. 4, § 8 Abs. 3 und § 9 Abs. 3 ist die Dienstnehmerin Partei.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40015006","since":"2014-01-01","amended_by":"LGBl. Nr. 61/2013"} -->
+<!-- {"label":"§ 18","id":"LBG40029393","since":"2026-06-03","amended_by":"LGBl. Nr. 44/2026"} -->
 
 **§ 18**
 **Weiterzahlung des Arbeitsentgelts**
 (1) Macht die Anwendung der §§ 3, 5, 6, 7 Abs. 3 und 4 oder des § 8 eine Änderung der Beschäftigung erforderlich, so hat die Dienstnehmerin Anspruch auf ein Entgelt, das dem Durchschnittsverdienst gleichkommt, den sie während der letzten 13 Wochen des Dienstverhältnisses vor dieser Änderung bezogen hat. Fallen in diesen Zeitraum Zeiten, während derer die Dienstnehmerin infolge Erkrankung oder Kurzarbeit nicht das volle Entgelt bezogen hat, so verlängert sich der Zeitraum von 13 Wochen um diese Zeiten; diese Zeiten bleiben bei der Berechnung des Durchschnittsverdienstes außer Betracht. Diese Regelung gilt auch, wenn sich durch die Änderung der Beschäftigung der Dienstnehmerin eine Verkürzung der Arbeitszeit ergibt, mit der Maßgabe, dass der Berechnung des Entgelts die Arbeitszeit zugrunde zu legen ist, die für die Dienstnehmerin ohne Änderung der Beschäftigung gelten würde.
 (2) Dienstnehmerinnen, die gemäß § 4 Abs. 3 nicht beschäftigt werden dürfen, und Dienstnehmerinnen, für die aufgrund der Vorschriften der §§ 3, 5, 6, 7 Abs. 3 und 4 oder des § 8 keine Beschäftigungsmöglichkeit in der Dienststelle besteht, haben Anspruch auf ein Entgelt, für dessen Berechnung Abs. 1 sinngemäß anzuwenden ist. Für Dienstnehmerinnen, die gemäß § 4 Abs. 3 nicht beschäftigt werden dürfen, besteht dieser Anspruch nicht für Zeiten, während derer ein Anspruch nach § 15a LBBG 2001 oder § 48 Abs. 8 Bgld. LVBG 2013 besteht.
-(3) Der Anspruch nach Abs. 1 und 2 besteht nicht für Zeiten, während derer Wochengeld oder Krankengeld nach dem ASVG bezogen werden kann; ein Anspruch auf einen Zuschuss des Dienstgebers zum Krankengeld wird hiedurch nicht berührt.
-(4) Die Dienstnehmerin behält den Anspruch auf sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 des Einkommensteuergesetzes 1988 (EStG 1988), BGBl. Nr. 400, in den Kalenderjahren, in die Zeiten des Bezuges von Wochengeld nach dem Allgemeinen Sozialversicherungsgesetz fallen, in dem Ausmaß, das dem Teil des Kalenderjahres entspricht, in den keine derartige Zeiten fallen.
+(3) Der Anspruch nach Abs. 1 und 2 besteht nicht für Zeiten, während derer Wochengeld, Sonderwochengeld oder Krankengeld nach dem ASVG bezogen werden kann; ein Anspruch auf einen Zuschuss des Dienstgebers zum Krankengeld wird hiedurch nicht berührt.
+(4) Die Dienstnehmerin behält den Anspruch auf sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 des Einkommensteuergesetzes 1988 (EStG 1988), BGBl. Nr. 400, in den Kalenderjahren, in die Zeiten des Bezuges von Wochengeld oder Sonderwochengeld nach dem Allgemeinen Sozialversicherungsgesetz fallen, in dem Ausmaß, das dem Teil des Kalenderjahres entspricht, in den keine derartige Zeiten fallen.
 
 ## § 19
 <!-- {"label":"§ 19","id":"LBG40026254","since":"2024-03-27","amended_by":"LGBl. Nr. 14/2024"} -->
@@ -334,7 +335,7 @@ geendet hat.
 (3) Dienstnehmerinnen bedürfen für eine Nebenbeschäftigung im Sinne des Abs. 2 der Genehmigung durch die Dienstbehörde bzw. durch den Dienstgeber. § 70 Abs. 4 des Landesbeamten-Dienstrechtsgesetzes 1997 - LBDG 1997, LGBl. Nr. 17/1998, ist anzuwenden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40004973","since":"2005-01-01"} -->
+<!-- {"label":"§ 25","id":"LBG40029394","since":"2026-06-03","amended_by":"LGBl. Nr. 44/2026"} -->
 
 **§ 25**
 **Sonstige gemeinsame Vorschriften zur Karenz**
@@ -343,6 +344,7 @@ geendet hat.
 - 1. dass sie keine Karenz in Anspruch nimmt oder
 - 2. über Beginn und Dauer der Karenz.
 (3) Wird der gemeinsame Haushalt der Mutter mit dem Kind aufgehoben, so endet die Karenz nach diesem Gesetz. Die Dienstnehmerin gilt ab diesem Zeitpunkt bis zum Ende der ursprünglich nach diesem Gesetz gewährten Karenz als gegen Entfall der Bezüge im Sinne der dienstrechtlichen Vorschriften beurlaubt. Wenn es der Dienstgeber jedoch begehrt, hat die Dienstnehmerin vorzeitig den Dienst anzutreten.
+(4) Ein vorzeitiges Ende der Karenz kann nicht vereinbart werden, wenn der Dienstnehmerin bereits ein Freistellungszeugnis nach § 4 Abs. 3 ausgestellt wurde und sie nach dem Ende der Karenz bei Vorlage des Zeugnisses nicht beschäftigt werden dürfte. Die Dienstnehmerin hat in der Vereinbarung schriftlich zu bestätigen, dass ihr kein Freistellungszeugnis nach § 4 Abs. 3 ausgestellt wurde.
 
 ## § 26
 <!-- {"label":"§ 26","id":"LBG40004974","since":"2005-01-01"} -->
@@ -536,20 +538,20 @@ Die nach diesem Gesetz den Gemeinden obliegenden Aufgaben sind solche des eigene
 Dieses Gesetz ist in jeder Dienststelle des Landes, einer Gemeinde und eines Gemeindeverbandes an geeigneter, für die Dienstnehmerinnen und Dienstnehmer leicht zugänglicher Stelle aufzulegen oder den Dienstnehmerinnen und Dienstnehmern mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich zu machen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"LBG40018209","since":"2016-10-01","amended_by":"LGBl. Nr. 65/2016"} -->
+<!-- {"label":"§ 43","id":"LBG40029395","since":"2026-06-03","amended_by":"LGBl. Nr. 44/2026"} -->
 
 **§ 43**
 **Verweisung**
 (1) Verweisungen in den das Dienst-, Besoldungs- und Pensionsrecht der Landes- und Gemeindebediensteten regelnden Landesgesetzen auf Bestimmungen des Mutterschutzgesetzes 1979 oder des Väter-Karenzgesetzes gelten ab dem in § 44 Abs. 1 angeführten Zeitpunkt als Verweisungen auf die entsprechenden Bestimmungen dieses Gesetzes.
 (2) Soweit in diesem Gesetz auf andere Landesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Landesgesetze in ihrer jeweils geltenden Fassung anzuwenden.
 (3) Soweit in diesem Gesetz auf Bundesgesetze oder Verordnungen des Bundes verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese in der nachstehend angeführten Fassung anzuwenden:
-- 1. Allgemeines bürgerliches Gesetzbuch (ABGB), JGS Nr. 946/1811, in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2016,
-- 2. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015,
-- 3. Bauern-Sozialversicherungsgesetz - BSVG, BGBl. Nr. 559/1978, in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015,
-- 4. Einkommensteuergesetz 1988 - EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2015,
-- 5. Gewerbliches Sozialversicherungsgesetz - GSVG, BGBl. Nr. 560/1978, in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015,
+- 1. Allgemeines bürgerliches Gesetzbuch (ABGB), JGS Nr. 946/1811, in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2025,
+- 2. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2025,
+- 3. Bauern-Sozialversicherungsgesetz - BSVG, BGBl. Nr. 559/1978, in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2025,
+- 4. Einkommensteuergesetz 1988 - EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 4/2026,
+- 5. Gewerbliches Sozialversicherungsgesetz - GSVG, BGBl. Nr. 560/1978, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2025,
 - 6. Mutter-Kind-Pass-Verordnung 2002 - MuKiPassV, BGBl. II Nr. 470/2001, in der Fassung der Verordnung BGBl. II Nr. 420/2013,
-- 7. Zivilprozessordnung - ZPO, RGBl. Nr. 113/1895, in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2015.
+- 7. Zivilprozessordnung - ZPO, RGBl. Nr. 113/1895, in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2025.
 
 ## § 44
 <!-- {"label":"§ 44","id":"LBG40029323","since":"2026-05-13","amended_by":"LGBl. Nr. 40/2026"} -->
@@ -563,7 +565,7 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 4. Richtlinie 2024/1233/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaates aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. L 2024/1233, 30.04.2024.
 
 ## § 45
-<!-- {"label":"§ 45","id":"LBG40029324","since":"2026-05-13","amended_by":"LGBl. Nr. 40/2026"} -->
+<!-- {"label":"§ 45","id":"LBG40029396","since":"2026-06-03","amended_by":"LGBl. Nr. 44/2026"} -->
 
 **§ 45**
 **Inkrafttreten, Außerkrafttreten**
@@ -581,3 +583,4 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 (10) § 19 Abs. 1, 1a, 1b und 3a, § 20 Abs. 1 und 2, § 21 Abs. 1, 3, 4 und 7, § 27 Abs. 2, § 29 Abs. 1 und 2, § 33 Abs. 1, § 34 Abs. 4, § 36 Abs. 1, 1a und 3 in der Fassung des Gesetzes LGBl. Nr. 14/2024 treten mit dem der Kundmachung folgenden Tag in Kraft und gelten für Mütter (Adoptiv- und Pflegemütter) und Väter, deren Kinder ab diesem Zeitpunkt geboren (adoptiert oder in unentgeltliche Pflege genommen) werden.
 (11) Das Inhaltsverzeichnis, § 16 Abs. 2 und die Überschrift zu § 45 in der Fassung des Gesetzes LGBl. Nr. 58/2025 treten mit 1. September 2025 in Kraft.
 (12) § 44 in der Fassung des Gesetzes LGBl. Nr. 40/2026 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(13) § 2 Abs. 2, § 4 Abs. 3a, § 18 Abs. 3 und 4, § 25 Abs. 4 und § 43 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 44/2026 treten mit dem der Kundmachung folgenden Tag in Kraft.

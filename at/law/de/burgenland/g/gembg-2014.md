@@ -287,11 +287,12 @@ beinhalten.
 Gemeindebedienstete haben einander achtungsvoll zu begegnen und sich so zu verhalten, dass die menschliche Würde anderer Personen nicht verletzt wird; gleichzeitig fördern sie die dienstliche Zusammenarbeit.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG40016382","since":"2015-01-01"} -->
+<!-- {"label":"§ 23","id":"LBG40029397","since":"2026-06-03","amended_by":"LGBl. Nr. 44/2026"} -->
 
 **§ 23**
 **Dienstpflichten der Vorgesetzten und der Dienststellenleiterinnen und der Dienststellenleiter**
-(1) Die Vorgesetzten haben darauf zu achten, dass ihre Mitarbeiterinnen und Mitarbeiter ihre dienstlichen Aufgaben gesetzmäßig und in zweckmäßiger, wirtschaftlicher und sparsamer Weise erfüllen. Sie haben ihre Mitarbeiterinnen und Mitarbeiter dabei anzuleiten, ihnen erforderlichenfalls Weisungen zu erteilen, aufgetretene Fehler und Missstände abzustellen und für die Einhaltung der Dienstzeit zu sorgen. Sie haben das dienstliche Fortkommen ihrer Mitarbeiterinnen und Mitarbeiter nach Maßgabe ihrer Leistungen zu fördern und ihre Verwendung so zu lenken, dass sie ihren Fähigkeiten weitgehend entspricht. Weiters haben sie darauf hinzuwirken, dass ihre Mitarbeiterinnen und Mitarbeiter den Erholungsurlaub in Anspruch nehmen können und auch in Anspruch nehmen.
+(1) Die Vorgesetzten haben darauf zu achten, dass ihre Mitarbeiterinnen und Mitarbeiter ihre dienstlichen Aufgaben gesetzmäßig und in zweckmäßiger, wirtschaftlicher und sparsamer Weise erfüllen. Sie haben ihre Mitarbeiterinnen und Mitarbeiter dabei anzuleiten, ihnen erforderlichenfalls Weisungen zu erteilen, aufgetretene Fehler und Missstände abzustellen und für die Einhaltung der Dienstzeit zu sorgen. Sie haben das dienstliche Fortkommen ihrer Mitarbeiterinnen und Mitarbeiter nach Maßgabe ihrer Leistungen zu fördern und ihre Verwendung so zu lenken, dass sie ihren Fähigkeiten weitgehend entspricht.
+(1a) Die oder der Vorgesetzte hat im Falle eines drohenden Verfalls des Erholungsurlaubes gemäß § 98 oder einer absehbaren Beendigung des Dienstverhältnisses einer Mitarbeiterin oder eines Mitarbeiters rechtzeitig, unmissverständlich und nachweislich darauf hinzuwirken, dass ihre oder seine Mitarbeiterinnen und Mitarbeiter den Erholungsurlaub in Anspruch nehmen können und auch in Anspruch nehmen.
 (2) Die Leiterinnen und Leiter von Dienststellen oder Dienststellenteilen haben außerdem für ein geordnetes Zusammenwirken der einzelnen ihnen unterstehenden Organisationseinheiten zum Zwecke der Sicherstellung einer gesetzmäßigen Vollziehung sowie einer zweckmäßigen, wirtschaftlichen und sparsamen Geschäftsgebarung zu sorgen.
 (3) Wird den Leiterinnen oder Leitern von Dienststellen in Ausübung ihres Dienstes der begründete Verdacht einer von Amts wegen zu verfolgenden gerichtlich strafbaren Handlung bekannt, die den Wirkungsbereich der von ihnen geleiteten Dienststelle betrifft, so haben sie dies unverzüglich der zur Anzeige berufenen Stelle zu melden oder, wenn sie selbst dazu berufen sind, die Anzeige zu erstatten. Die Anzeigepflicht richtet sich nach § 78 der Strafprozessordnung 1975 (StPO).
 (4) Keine Pflicht zur Meldung nach Abs. 3 besteht,
@@ -648,11 +649,11 @@ Der Wiedereingliederungsplan muss bei der Gestaltung der Wiedereingliederungstei
 - 6. Besitz eines Bescheides nach § 14 Abs. 1 oder 2 des Behinderteneinstellungsgesetzes.
 
 ## § 49
-<!-- {"label":"§ 49","id":"LBG40024638","since":"2022-04-21","amended_by":"LGBl. Nr. 27/2022"} -->
+<!-- {"label":"§ 49","id":"LBG40029398","since":"2026-06-03","amended_by":"LGBl. Nr. 44/2026"} -->
 
 **§ 49**
 **Schutz vor Benachteiligung**
-(1) Die Gemeindebediensteten, die im guten Glauben den begründeten Verdacht einer in § 4 Abs. 1 des Gesetzes über das Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung genannten strafbaren Handlung meldet, darf durch die Vertreterin oder den Vertreter der Gemeinde als Reaktion auf eine solche Meldung nicht benachteiligt werden.
+(1) Die Gemeindebediensteten, die im guten Glauben den begründeten Verdacht einer in § 4 Abs. 1 des Gesetzes über das Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung - BAK-G genannten strafbaren Handlung meldet, darf durch die Vertreterin oder den Vertreter der Gemeinde als Reaktion auf eine solche Meldung nicht benachteiligt werden. Dasselbe gilt, wenn die Gemeindebediensteten von ihrem Melderecht gemäß § 5 BAK-G Gebrauch machen.
 (2) Bedienstete und Personen in einem Lehrverhältnis gemäß § 1 Abs. 2 Z 1, die entsprechend der Richtlinie 2019/1937/EU zum Schutz von Personen, die Verstöße gegen das Unionsrecht melden, ABl. Nr. L 305 vom 26.11.2019 S. 17, im guten Glauben den begründeten Verdacht eines Verstoßes melden oder offenlegen oder mit einer hinweisgebenden Person in Verbindung stehen, dürfen durch die Dienstbehörde als Reaktion auf eine solche Meldung oder Offenlegung nicht benachteiligt werden. In behördlichen und gerichtlichen Verfahren, die sich auf eine erlittene Benachteiligung beziehen und in denen die oder der Bedienstete geltend macht, die Benachteiligung infolge einer Meldung, Offenlegung oder der Verbindung zu einer hinweisgebenden Person erlitten zu haben, wird bis zum Beweis des Gegenteils vermutet, dass die Benachteiligung eine Repressalie für die Meldung oder Offenlegung war. Hinsichtlich der Beweislastumkehr gilt § 19a Abs. 1 und 2 Burgenländisches Landes-Gleichbehandlungsgesetz - Bgld. L-GBG, LGBl. Nr. 59/1997, sinngemäß.
 
 ## § 50
@@ -688,15 +689,27 @@ dürfen eine erwerbsmäßige Nebenbeschäftigung nur ausüben, wenn und insoweit
 Die Gemeindebediensteten bedürfen für die außergerichtliche Abgabe eines Sachverständigengutachtens über Angelegenheiten, die mit ihren dienstlichen Aufgaben in einem Zusammenhang stehen, der Genehmigung der Gemeinde. Die Genehmigung ist zu versagen, wenn nach Gegenstand und Zweck des Gutachtens dienstliche Interessen gefährdet werden.
 
 ## § 53
-<!-- {"label":"§ 53","id":"LBG40017421","since":"2015-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+<!-- {"label":"§ 53","id":"LBG40029399","since":"2026-06-03","amended_by":"LGBl. Nr. 44/2026"} -->
 
 **§ 53**
 **Geschenkannahme**
-(1) Den Gemeindebediensteten ist es untersagt, im Hinblick auf ihre amtliche Stellung für sich oder einen Dritten ein Geschenk, einen anderen Vermögensvorteil oder sonstigen Vorteil zu fordern, anzunehmen oder sich versprechen zu lassen.
-(2) Orts- oder landesübliche Aufmerksamkeiten von geringem Wert gelten nicht als Geschenke im Sinne des Abs. 1.
+(1) Den Gemeindebediensteten ist es untersagt, im Hinblick auf ihre amtliche Stellung oder Amtsführung für sich oder eine Dritte oder einen Dritten ein Geschenk oder einen sonstigen Vorteil zu fordern oder anzunehmen. Ebenso ist es den Gemeindebediensteten untersagt, im Hinblick auf ihre amtliche Stellung oder Amtsführung sich oder einer oder einem Dritten ein Geschenk oder einen sonstigen Vorteil zu verschaffen oder versprechen zu lassen.
+(2) Eine orts- oder landesübliche Aufmerksamkeit von geringem Wert gilt nicht als Geschenk oder sonstiger Vorteil im Sinne des Abs. 1, soweit die Gemeindebediensteten nicht die Absicht verfolgen, sich oder einer oder einem Dritten durch die wiederkehrende Begehung im Sinne des Abs. 1 eine fortlaufende Einnahme zu verschaffen.
 (3) Ehrengeschenke sind Gegenstände, die den Gemeindebediensteten von Staaten, öffentlich-rechtlichen Körperschaften oder Traditionsinstitutionen für Verdienste oder aus Courtoisie übergeben werden.
-(4) Die Gemeindebediensteten dürfen Ehrengeschenke entgegennehmen. Sie haben ihre Gemeinde umgehend davon in Kenntnis zu setzen. Diese hat das Ehrengeschenk zu vereinnahmen. Die eingegangenen Ehrengeschenke sind zu verwerten und deren Erlös für Wohlfahrtszwecke zugunsten der Bediensteten zu verwenden.
+(4) Die Gemeindebediensteten dürfen Ehrengeschenke entgegennehmen. Sie haben ihre Gemeinde umgehend davon in Kenntnis zu setzen. Diese hat das Ehrengeschenk als Vermögen der Gemeinde zu erfassen. Die eingegangenen Ehrengeschenke können einer zweckmäßigen Verwertung zugeführt werden.
 (5) Ehrengeschenke von geringfügigem oder lediglich symbolischem Wert können den Gemeindebediensteten zur persönlichen Nutzung überlassen werden.
+(6) Ein Vorteil, der Gemeindebediensteten im Rahmen einer Veranstaltung gewährt wird, an deren Teilnahme ein dienstliches oder sonst sachlich gerechtfertigtes Interesse besteht, darf von ihnen angenommen werden, wenn dieser Vorteil
+- 1. grundsätzlich allen Teilnehmenden im Rahmen dieser Veranstaltung gewährt wird,
+- 2. dem üblichen Standard vergleichbarer Veranstaltungen entspricht,
+- 3. einen inhaltlichen Bezug zu dieser Veranstaltung hat und
+- 4. abgesehen von Z 3 in keinem Konnex zu einem konkreten Amtsgeschäft steht.
+(7) Ein Geschenk oder sonstiger Vorteil im Sinne des Abs. 1 liegt nicht vor, wenn
+- 1. die Gemeindebediensteten durch ihr Verhalten im Sinne des Abs. 1 eine durch Gesetz, Verordnung oder sonstige generelle Anordnung vorgesehene Zuständigkeit oder einen von zuständiger Stelle ergangenen ausdrücklichen Dienstauftrag erfüllen,
+- 2. diese Zuwendung ausschließlich der Gemeinde oder dem Rechtsträger zukommt, für den die Gemeindebediensteten als solche tätig sind,
+- 3. diese Zuwendung darüber hinaus in keinem Konnex zu einem konkreten Amtsgeschäft steht,
+- 4. bereits der Anschein einer möglichen Beeinflussung oder Abhängigkeit der Amtsführung ausgeschlossen werden kann,
+- 5. der gesamte Vorgang ordnungsgemäß aktenmäßig dokumentiert wird und
+- 6. keine dienstlichen Interessen entgegenstehen.
 
 ## § 54
 <!-- {"label":"§ 54","id":"LBG40020491","since":"2018-05-25","amended_by":"LGBl. Nr. 74/2018"} -->
@@ -969,11 +982,11 @@ beim Besoldungsdienstalter in Abzug zu bringen.
 (4) Die Abs. 1 und 2 sind nicht anzuwenden, wenn die Überstellung nach § 133s Abs. 3 oder § 133v erfolgt.
 
 ## § 70
-<!-- {"label":"§ 70","id":"LBG40017445","since":"2015-11-01","amended_by":"LGBl. Nr. 48/2015"} -->
+<!-- {"label":"§ 70","id":"LBG40029400","since":"2026-06-03","amended_by":"LGBl. Nr. 44/2026"} -->
 
 **§ 70**
 **Vorschuss und Geldaushilfe**
-(1) Den Gemeindebediensteten kann auf Ansuchen ein Vorschuss bis zur Höhe von höchstens 7 300 Euro gewährt werden, wenn sie
+(1) Den Gemeindebediensteten kann auf Ansuchen ein Vorschuss bis zur Höhe von höchstens 12 000 Euro gewährt werden, wenn sie
 - 1. unverschuldet in Notlage geraten sind oder
 - 2. sonst berücksichtigungswürdige Gründe vorliegen.
 Die Gewährung eines Vorschusses kann von Sicherstellungen abhängig gemacht werden.
@@ -1232,7 +1245,7 @@ In diesen Fällen ist der Jubiläumszuwendung das Monatsentgelt, welches der vol
 (7) Das Besoldungsdienstalter im Sinne des Abs. 1 bis 3 ist um die Zeit eines allfälligen Vorbildungsausgleichs zu verbessern.
 
 ## § 90
-<!-- {"label":"§ 90","id":"LBG40028167","since":"2025-07-01","amended_by":"LGBl. Nr. 35/2025"} -->
+<!-- {"label":"§ 90","id":"LBG40029401","since":"2026-06-03","amended_by":"LGBl. Nr. 44/2026"} -->
 
 **4. Abschnitt**
 **Dienstreisen**
@@ -1327,11 +1340,13 @@ Gemeindebediensteten kann bei Vorliegen besonders berücksichtigungswürdiger Um
 (5) Die Abs. 1 bis 3 gelten auch für die notwendige Pflege von Angehörigen gemäß § 113 Abs. 1 Z 1 und Abs. 4 während des Erholungsurlaubs mit der Maßgabe, dass die in Abs. 2 geregelte Nachweiserbringung im Hinblick auf den Pflegebedarf der Angehörigen zu erfolgen hat.
 
 ## § 98
-<!-- {"label":"§ 98","id":"LBG40016457","since":"2015-01-01"} -->
+<!-- {"label":"§ 98","id":"LBG40029402","since":"2026-06-03","amended_by":"LGBl. Nr. 44/2026"} -->
 
 **§ 98**
 **Verfall des Erholungsurlaubs**
-Der Anspruch auf Erholungsurlaub verfällt, wenn die Gemeindebediensteten den Erholungsurlaub nicht bis zum 31. Dezember des dem Urlaubsjahr folgenden Kalenderjahres verbraucht haben. Ist der Verbrauch bis zu diesem Zeitpunkt aus dienstlichen Gründen, aufgrund einer Dienstverhinderung durch Krankheit oder Unfall oder aufgrund eines Beschäftigungsverbots nach dem Bgld. MVKG oder dem MSchG nicht möglich, so tritt der Verfall erst mit Ablauf des zweitfolgenden Kalenderjahres ein. Haben die Gemeindebediensteten eine Karenz nach dem Bgld. MVKG in Anspruch genommen, so wird der Verfallstermin um den Zeitraum der Karenz hinausgeschoben.
+(1) Der Anspruch auf Erholungsurlaub verfällt, wenn die Gemeindebediensteten den Erholungsurlaub nicht bis zum 31. Dezember des dem Urlaubsjahr folgenden Kalenderjahres verbraucht haben. Ist der Verbrauch bis zu diesem Zeitpunkt aus dienstlichen Gründen, aufgrund einer Dienstverhinderung durch Krankheit oder Unfall oder aufgrund eines Beschäftigungsverbots nach dem Bgld. MVKG oder dem MSchG nicht möglich, so tritt der Verfall erst mit Ablauf des zweitfolgenden Kalenderjahres ein. Haben die Gemeindebediensteten eine Karenz nach dem Bgld. MVKG in Anspruch genommen, so wird der Verfallstermin um den Zeitraum der Karenz hinausgeschoben.
+(2) Wurde eine Karenz nach dem Bgld. MVKG in Anspruch genommen, so wird der Verfallstermin um den Zeitraum der Karenz hinausgeschoben.
+(3) Der Verfall tritt nicht ein, wenn die oder der Vorgesetzte nicht entsprechend dem § 23 Abs. 1a rechtzeitig, unmissverständlich und nachweislich auf die Inanspruchnahme des Erholungsurlaubes durch die jeweiligen Gemeindebediensteten hingewirkt hat.
 
 ## § 99
 <!-- {"label":"§ 99","id":"LBG40016458","since":"2015-01-01"} -->
@@ -1377,26 +1392,26 @@ Gemeindebedienstete sind, solange sie die folgenden Funktionen bekleiden, unter 
   - b) der Kommission der Europäischen Union.
 
 ## § 103
-<!-- {"label":"§ 103","id":"LBG40016462","since":"2015-01-01"} -->
+<!-- {"label":"§ 103","id":"LBG40029403","since":"2026-06-03","amended_by":"LGBl. Nr. 44/2026"} -->
 
 **§ 103**
 **Dienstfreistellung für Gemeindemandatare**
 (1) Den vollbeschäftigten Gemeindebediensteten, die die Funktion
 - 1. einer Bürgermeisterin oder eines Bürgermeisters oder
 - 2. eines Mitglieds eines Gemeindevorstandes, eines Stadtsenates oder eines Gemeinderates
-bekleiden, ist auf deren Ansuchen die zur Ausübung des Mandats erforderliche DienstfreisteIlung zu gewähren, wenn der Gemeinde von der Gebietskörperschaft, für die die Gemeindebediensteten tätig werden, Ersatz nach Abs. 8 geleistet wird oder die Gemeindebediensteten diese Dienstfreistellung unter anteiliger Kürzung der Bezüge beantragt haben. Üben die Gemeindebediensteten das Mandat in jener Gemeinde aus, zu der sie in einem Dienstverhältnis stehen, kommt nur eine Dienstfreistellung unter anteiliger Kürzung der Bezüge in Betracht.
-(2) Die DienstfreisteIlung ist nur dann zu gewähren, wenn
+bekleiden, ist auf deren Ansuchen die zur Ausübung des Mandats erforderliche Dienstfreistellung zu gewähren, wenn der Gemeinde von der Gebietskörperschaft, für die die Gemeindebediensteten tätig werden, Ersatz nach Abs. 8 geleistet wird oder die Gemeindebediensteten diese Dienstfreistellung unter anteiliger Kürzung der Bezüge beantragt haben. Üben die Gemeindebediensteten das Mandat in jener Gemeinde aus, zu der sie in einem Dienstverhältnis stehen, kommt nur eine Dienstfreistellung unter anteiliger Kürzung der Bezüge in Betracht.
+(2) Die Dienstfreistellung ist nur dann zu gewähren, wenn
 - 1. mit Dienstplanerleichterung (zB Einarbeitung, Diensttausch) oder
 - 2. durch Gewährung der erforderlichen freien Zeit bis zum Höchstausmaß von 90 Stunden je Kalenderjahr, bei Bürgermeisterinnen und Bürgermeistern bis zum Höchstausmaß von 400 Stunden je Kalenderjahr,
 nicht das Auslangen gefunden werden kann. Eine Maßnahme nach Z 2 ist nur zulässig, wenn Maßnahmen nach Z 1 nicht möglich sind oder nicht ausreichen.
-(3) Eine DienstfreisteIlung darf nicht gewährt werden, wenn die Gemeindebediensteten eine Teilzeitbeschäftigung nach dem Bgld. MVKG in Anspruch nehmen.
-(4) Die DienstfreisteIlung kann bis zum Ausmaß der Hälfte der regelmäßigen Wochendienstzeit der Gemeindebediensteten gewährt werden. Dieses Ausmaß verkürzt sich um jene Stunden freier Zeit, die den Gemeindebediensteten gemäß Abs. 2 Z 2 gewährt werden. Die Dienstfreistellung darf nur in vollen Stunden gewährt werden.
+(3) Eine Dienstfreistellung darf nicht gewährt werden, wenn die Gemeindebediensteten eine Teilzeitbeschäftigung nach dem Bgld. MVKG in Anspruch nehmen.
+(4) Die Dienstfreistellung kann bis zum Ausmaß der Hälfte der regelmäßigen Wochendienstzeit der Gemeindebediensteten gewährt werden. Dieses Ausmaß verkürzt sich um jene Stunden freier Zeit, die den Gemeindebediensteten gemäß Abs. 2 Z 2 gewährt werden. Die Dienstfreistellung darf nur in vollen Stunden gewährt werden.
 (5) Dienstfreistellung, Dienstplanerleichterungen und Gewährung der erforderlichen freien Zeit dürfen nicht zu einer erheblichen Beeinträchtigung des Dienstbetriebs führen und sind unter Berücksichtigung der dienstlichen Interessen und unter Bedachtnahme auf die zur Ausübung des Mandats erforderlichen Zeiträume möglichst gleichmäßig und bleibend im Vorhinein datums- und uhrzeitmäßig festzulegen.
-(6) Die Gewährung der erforderlichen freien Zeit soll im Monatsdurchschnitt eines Kalenderhalbjahres 8 Stunden, bei Bürgermeisterinnen und Bürgermeistern 34 Stunden nicht überschreiten. Die DienstfreisteIlung soll im Monatsdurchschnitt eines Kalenderhalbjahres 78 Stunden nicht überschreiten. In einer Kalenderwoche darf höchstens die Hälfte der als Monatsdurchschnitt festgelegten Dienstfreistellung in Anspruch genommen werden.
+(6) Die Gewährung der erforderlichen freien Zeit soll im Monatsdurchschnitt eines Kalenderhalbjahres 8 Stunden, bei Bürgermeisterinnen und Bürgermeistern 34 Stunden nicht überschreiten. Die Dienstfreistellung soll im Monatsdurchschnitt eines Kalenderhalbjahres 78 Stunden nicht überschreiten. In einer Kalenderwoche darf höchstens die Hälfte der als Monatsdurchschnitt festgelegten Dienstfreistellung in Anspruch genommen werden.
 (7) Die Höchstgrenzen der Freizeitgewährung gemäß Abs. 2 und Abs. 6 erster und zweiter Satz sind während einer Teilzeitbeschäftigung anteilsmäßig zu kürzen.
 (8) Der Ersatz für die Dienstfreistellung hat zu umfassen:
 - 1. den der Zeit der Dienstfreistellung entsprechenden Aktivitätsaufwand für die Gemeindebediensteten und
-- 2. einen Zuschlag im Ausmaß von 30% der der Zeit der DienstfreisteIlung entsprechenden Bezüge nach § 55 (mit Ausnahme der Kinderzulage).
+- 2. einen Zuschlag im Ausmaß von 30% der der Zeit der Dienstfreistellung entsprechenden Bezüge nach § 55 (mit Ausnahme der Kinderzulage).
 (9) Auf die den Gemeindebediensteten auf Ansuchen unter anteiliger Kürzung der Bezüge gewährte Dienstfreistellung ist § 64 Abs. 4 anzuwenden. Wird das Ausmaß der Dienstfreistellung nicht einheitlich für alle Wochen eines Kalendervierteljahres festgelegt, ist für das Ausmaß der Kürzung der Monatsdurchschnitt des jeweiligen Kalendervierteljahres heranzuziehen.
 
 ## § 104
@@ -1436,12 +1451,12 @@ längstens bis zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
 - 3. die kraft Gesetzes eintreten.
 
 ## § 107
-<!-- {"label":"§ 107","id":"LBG40023845","since":"2021-07-10","amended_by":"LGBl. Nr. 55/2021"} -->
+<!-- {"label":"§ 107","id":"LBG40029404","since":"2026-06-03","amended_by":"LGBl. Nr. 44/2026"} -->
 
 **§ 107**
 **Frühkarenzurlaub**
 (1) Den Gemeindebediensteten ist auf ihr oder sein Ansuchen für den Zeitraum von der Geburt eines Kindes oder, im Fall von Mehrlingsgeburten, mehrerer Kinder bis längstens zum Ende des Beschäftigungsverbotes der Mutter gemäß § 7 Abs. 1 und 2 Bgld. MVKG, gleichartiger österreichischer Rechtsvorschriften oder gleichartiger Rechtsvorschriften der Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum ein Urlaub unter Entfall der Bezüge (Frühkarenzurlaub) im Ausmaß von bis zu 31 Tagen zu gewähren, wenn sie oder er mit der Mutter in einer Ehe, eingetragenen Partnerschaft oder Lebensgemeinschaft und der Mutter und dem Kind (den Kindern) im gemeinsamen Haushalt lebt. Wenn keine der genannten Bestimmungen auf die Mutter anzuwenden sind, gelten die im § 7 Abs. 1 und 2 Bgld. MVKG festgelegten Fristen sinngemäß.
-(2) Einem Beamten, der mit seinem Partner in einer Ehe, eingetragenen Partnerschaft oder Lebensgemeinschaft lebt, ist auf sein Ansuchen für den Zeitraum von der Geburt seines Kindes (seiner Kinder) oder des Kindes (der Kinder) des Partner bis zur Vollendung des dritten Lebensmonats des Kindes (der Kinder) ein Frühkarenzurlaub im Ausmaß von bis zu 31 Tagen zu gewähren, wenn er mit dem Partner und dem Kind (den Kindern) im gemeinsamen Haushalt lebt.
+(2) Einem Beamten, der mit seinem Partner in einer Ehe, eingetragenen Partnerschaft oder Lebensgemeinschaft lebt, ist auf sein Ansuchen für den Zeitraum von der Geburt seines Kindes (seiner Kinder) oder des Kindes (der Kinder) des Partners bis zur Vollendung des dritten Lebensmonats des Kindes (der Kinder) ein Frühkarenzurlaub im Ausmaß von bis zu 31 Tagen zu gewähren, wenn er mit dem Partner und dem Kind (den Kindern) im gemeinsamen Haushalt lebt.
 (3) Gemeindebediensteten, die ein Kind, welches das zweite Lebensjahr noch nicht vollendet hat, adoptiert oder in der Absicht, ein Kind an Kindes Statt anzunehmen, dieses in unentgeltliche Pflege genommen haben und mit dem Kind im gemeinsamen Haushalt leben, ist auf ihr Ansuchen ein Frühkarenzurlaub im Ausmaß von bis zu 31 Tagen zu gewähren. Der Frühkarenzurlaub beginnt mit dem Tag der Annahme an Kindes Statt oder der Übernahme in unentgeltliche Pflege.
 (4) Die Gemeindebediensteten haben Beginn und Dauer des Frühkarenzurlaubs spätestens eine Woche vor dem beabsichtigten Antritt bzw. spätestens am Tag der Annahme an Kindes Statt oder der Übernahme in unentgeltliche Pflege zu melden und die anspruchsbegründenden sowie die anspruchsbeendenden Umstände unverzüglich darzulegen.
 (5) Der Frühkarenzurlaub endet vorzeitig, wenn der gemeinsame Haushalt mit dem Kind und der Mutter bzw. dem Partner, im Fall des Abs. 3 der gemeinsame Haushalt mit dem Kind, aufgehoben wird.
@@ -1538,19 +1553,19 @@ betraut zu werden. Bei der Zuweisung eines Arbeitsplatzes einer anderen Dienstst
   - b) zur ehrenamtlichen Mitarbeit in kulturellen und sportlichen Organisationen.
 
 ## § 113
-<!-- {"label":"§ 113","id":"LBG40025640","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
+<!-- {"label":"§ 113","id":"LBG40029405","since":"2026-06-03","amended_by":"LGBl. Nr. 44/2026"} -->
 
 **§ 113**
 **Pflegefreistellung**
 (1) Die Gemeindebediensteten haben - unbeschadet des § 112 - Anspruch auf Pflegefreistellung, wenn sie aus einem der folgenden Gründe nachweislich an der Dienstleistung verhindert sind:
-- 1. wegen der notwendigen Pflege oder Unterstützung eines erkrankten oder verunglückten nahen Angehörigen (Abs. 2) oder einer im gemeinsamen Haushalt lebenden erkrankten oder verunglückten Person oder
+- 1. wegen der notwendigen Pflege eines erkrankten oder verunglückten nahen Angehörigen (Abs. 2) oder einer im gemeinsamen Haushalt lebenden erkrankten oder verunglückten Person oder
 - 2. wegen der notwendigen Betreuung ihres Kindes, Wahl- oder Pflegekindes, Stiefkindes oder des Kindes der Person, mit der die Gemeindebediensteten in Lebensgemeinschaft oder eingetragenen Partnerschaft leben, wenn die Person, die das Kind ständig betreut hat, aus den Gründen des § 23 Abs. 2 Z 1 bis 4 Bgld. MVKG für diese Pflege ausfällt, oder
-- 3. wegen der Begleitung ihres erkrankten Kindes, Wahl- oder Pflegekindes, Stiefkindes oder des Kindes der Person, mit denen sie in Lebensgemeinschaft oder eingetragener Partnerschaft leben, bei einem stationären Aufenthalt in einer Heil- und Pflegeanstalt, sofern das Kind das zehnte Lebensjahr noch nicht vollendet hat.
+- 3. wegen der Begleitung ihres erkrankten Kindes, Wahl- oder Pflegekindes, Stiefkindes oder des Kindes der Person, mit denen sie in Lebensgemeinschaft oder eingetragener Partnerschaft leben, bei einem stationären Aufenthalt in einer Heil- und Pflegeanstalt, sofern das Kind das vierzehnte Lebensjahr noch nicht vollendet hat.
 (2) Als nahe Angehörige sind die Ehegattin, der Ehegatte und Personen anzusehen, die mit den Gemeindebediensteten in gerader Linie verwandt sind, ferner Geschwister, Stief-, Wahl- und Pflegekinder sowie die Person, mit denen die Gemeindebediensteten in Lebensgemeinschaft leben.
 (3) Die Pflegefreistellung nach Abs. 1 darf im Kalenderjahr das Ausmaß der regelmäßigen Wochendienstzeit der Gemeindebediensteten nach § 33 Abs. 2 und 6 nicht übersteigen. Sie vermindert sich entsprechend, wenn die Gemeindebediensteten teilbeschäftigt sind.
 (4) Darüber hinaus besteht - unbeschadet des § 112 - Anspruch auf Pflegefreistellung bis zum Höchstausmaß einer weiteren Woche der im Abs. 3 angeführten Dienstzeit im Kalenderjahr, wenn die Gemeindebediensteten
 - 1. den Anspruch auf Pflegefreistellung nach Abs. 1 verbraucht haben und
-- 2. wegen der notwendigen Pflege ihres im gemeinsamen Haushalt lebenden erkrankten Kindes (einschließlich Wahl-, Pflege- oder Stiefkindes oder Kindes der Personen, mit denen die Gemeindebediensteten in Lebensgemeinschaft oder eingetragener Partnerschaft leben), das das zwölfte Lebensjahr noch nicht überschritten hat oder für das erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376/1967, gewährt wird, an der Dienstleistung neuerlich oder weiterhin verhindert ist.
+- 2. wegen der notwendigen Pflege ihres im gemeinsamen Haushalt lebenden erkrankten Kindes (einschließlich Wahl-, Pflege- oder Stiefkindes oder Kindes der Personen, mit denen die Gemeindebediensteten in Lebensgemeinschaft oder eingetragener Partnerschaft leben), das das vierzehnte Lebensjahr noch nicht überschritten hat oder für das erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376/1967, gewährt wird, an der Dienstleistung neuerlich oder weiterhin verhindert ist.
 (5) Die Pflegefreistellung kann tageweise oder stundenweise in Anspruch genommen werden. Verrichten die Gemeindebediensteten jedoch Schicht- oder Wechseldienst oder unregelmäßigen Dienst, ist die Pflegefreistellung in vollen Stunden zu verbrauchen.
 (6) Ändert sich das Beschäftigungsausmaß der Gemeindebediensteten während des Kalenderjahres, so ist die in diesem Kalenderjahr bereits verbrauchte Zeit der Pflegefreistellung in dem Ausmaß umzurechnen, das der Änderung des Beschäftigungsausmaßes entspricht. Bruchteile von Stunden sind hiebei auf volle Stunden aufzurunden.
 (7) Ist der Anspruch auf Pflegefreistellung erschöpft, kann zu einem in Abs. 4 genannten Zweck noch nicht verbrauchter Erholungsurlaub ohne vorherige Vereinbarung mit der Gemeinde angetreten werden.
@@ -2984,7 +2999,7 @@ anzuwenden ist und deren privatrechtliches Dienstverhältnis zu einer Gemeinde, 
 (6) Mit Wirksamkeit der Optionserklärung findet § 4 GemBÜG 2014 sinngemäß auf die Optanten Anwendung.
 
 ## § 158
-<!-- {"label":"§ 158","id":"LBG40028176","since":"2025-05-24","amended_by":"LGBl. Nr. 35/2025"} -->
+<!-- {"label":"§ 158","id":"LBG40029406","since":"2026-06-03","amended_by":"LGBl. Nr. 44/2026"} -->
 
 **X. HAUPTSTÜCK**
 **Schlussbestimmungen**
@@ -2992,37 +3007,37 @@ anzuwenden ist und deren privatrechtliches Dienstverhältnis zu einer Gemeinde, 
 **Verweise**
 (1) Soweit in diesem Gesetz auf andere Landesgesetze verwiesen wird und nicht ausdrücklich etwas anderes bestimmt wird, sind diese Landesgesetze in der jeweils geltenden Fassung anzuwenden.
 (2) Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese in der nachstehend angeführten Fassung anzuwenden:
-- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2024,
-- 2. Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024,
-- 3. Arbeitslosenversicherungsgesetz 1977 (AlVG), BGBl. Nr. 609/1977, in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025,
+- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2025,
+- 2. Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2025,
+- 3. Arbeitslosenversicherungsgesetz 1977 (AlVG), BGBl. Nr. 609/1977, in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2025,
 - 4. Arbeitsplatz-Sicherungsgesetz 1991 - APSG, BGBl. Nr. 683/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2021,
-- 5. Arbeitsvertragsrechts-Anpassungsgesetz - AVRAG, BGBl. Nr. 459/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025,
-- 6. Behinderteneinstellungsgesetz (BEinstG), BGBl. Nr. 22/1970, in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2024,
-- 7. Betriebspensionsgesetz - BPG, BGBl. Nr. 282/1990, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018,
-- 8. Gesetz über das Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung - BAK-G, BGBl. I Nr. 72/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2023,
+- 5. Arbeitsvertragsrechts-Anpassungsgesetz - AVRAG, BGBl. Nr. 459/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2025,
+- 6. Behinderteneinstellungsgesetz (BEinstG), BGBl. Nr. 22/1970, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2025,
+- 7. Betriebspensionsgesetz - BPG, BGBl. Nr. 282/1990, in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2025,
+- 8. Gesetz über das Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung - BAK-G, BGBl. I Nr. 72/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2025,
 - 9. Bundespflegegeldgesetz - BPGG, BGBl. Nr. 110/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2024,
-- 10. Eingetragene Partnerschaft-Gesetz - EPG, BGBl. I Nr. 135/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2021,
-- 11. Einkommensteuergesetz 1988 - EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025,
-- 12. Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2025,
-- 13. Gehaltsgesetz 1956 - GehG, BGBl. Nr. 54/1956, in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2024,
+- 10. Eingetragene Partnerschaft-Gesetz - EPG, BGBl. I Nr. 135/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2025,
+- 11. Einkommensteuergesetz 1988 - EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 4/2026,
+- 12. Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2025,
+- 13. Gehaltsgesetz 1956 - GehG, BGBl. Nr. 54/1956, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2025,
 - 14. Heeresentschädigungsgesetz - HEG, BGBl. I Nr. 162/2015, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018,
 - 15. Heeresversorgungsgesetz - HVG, BGBl. Nr. 27/1964, in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015,
-- 16. Hochschulgesetz 2005, BGBl. I Nr. 30/2006, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2024,
+- 16. Hochschulgesetz 2005 - HG, BGBl. I Nr. 30/2006, in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2025,
 - 17. Kriegsopferversorgungsgesetz 1957 - KOVG 1957, BGBl. Nr. 152/1957, in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2024,
-- 18. Landeslehrer-Dienstrechtsgesetz - LDG 1984, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2024,
-- 19. Mutterschutzgesetz 1979 - MSchG, BGBl. Nr. 221/1979, in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2024,
-- 20. Opferfürsorgegesetz, BGBl. Nr. 183/1947, in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2024,
-- 21. Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2024,
-- 22. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2024,
-- 23. Strafgesetzbuch - StGB, BGBl. Nr. 60/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2023,
-- 24. Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631/1975, in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024,
-- 25. Strafregistergesetz 1968, BGBl. Nr. 277/1968, in der Fassung des Bundesgesetzes BGBl. I Nr. 223/2022,
-- 26. Universitätsgesetz 2002 - UG, BGBl. I Nr. 120/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2024,
+- 18. Landeslehrer-Dienstrechtsgesetz - LDG 1984, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2025,
+- 19. Mutterschutzgesetz 1979 - MSchG, BGBl. Nr. 221/1979, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2025,
+- 20. Opferfürsorgegesetz, BGBl. Nr. 183/1947, in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2025,
+- 21. Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2026,
+- 22. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2025,
+- 23. Strafgesetzbuch - StGB, BGBl. Nr. 60/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2025,
+- 24. Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631/1975, in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2025,
+- 25. Strafregistergesetz 1968, BGBl. Nr. 277/1968, in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2026,
+- 26. Universitätsgesetz 2002 - UG, BGBl. I Nr. 120/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2025,
 - 27. Unvereinbarkeits- und Transparenz-Gesetz (Unv-Transparenz-G), BGBl. Nr. 330/1983, in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2021,
-- 28. Vertragsbedienstetengesetz 1948 - VBG, BGBl. Nr. 86/1948, in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2024,
+- 28. Vertragsbedienstetengesetz 1948 - VBG, BGBl. Nr. 86/1948, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2025,
 - 29. Volksgruppengesetz - VoGrG, BGBl. Nr. 396/1976, in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2013,
-- 30. Wehrgesetz 2001 - WG 2001, BGBl. I Nr. 146/2001, in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2024,
-- 31. Zivildienstgesetz 1986 - ZDG, BGBl. Nr. 679/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2024,
+- 30. Wehrgesetz 2001 - WG 2001, BGBl. I Nr. 146/2001, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2025,
+- 31. Zivildienstgesetz 1986 - ZDG, BGBl. Nr. 679/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2025,
 - 32. Zustellgesetz - ZustG, BGBl. Nr. 200/1982, in der Fassung des Bundesgesetzes BGBl. I Nr. 205/2022.
 
 ## § 159
@@ -3033,12 +3048,12 @@ anzuwenden ist und deren privatrechtliches Dienstverhältnis zu einer Gemeinde, 
 Soweit in Landesgesetzen auf Bestimmungen des Gemeindebedienstetengesetzes 1971 Bezug genommen oder verwiesen oder dieses Gesetz für anwendbar erklärt wird, treten an die Stelle der oder zusätzlich zu den bezogenen oder verwiesenen Bestimmungen die Bestimmungen dieses Gesetzes.
 
 ## § 160
-<!-- {"label":"§ 160","id":"LBG40029317","since":"2026-05-13","amended_by":"LGBl. Nr. 40/2026"} -->
+<!-- {"label":"§ 160","id":"LBG40029407","since":"2026-06-03","amended_by":"LGBl. Nr. 44/2026"} -->
 
 **§ 160**
 **Umsetzungshinweise**
 (1) Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
-- 1. Richtlinie 89/391/EWG über die Durchführung von Maßnahmen zur Verbesserung der Sicherheit und des Gesundheitsschutzes der Arbeitnehmer bei der Arbeit, ABI. Nr. L 183 vom 29.06.1989 S. 1, in der Fassung der Verodnung (EG) Nr. 1137/2008, ABl. Nr. L 311 vom 21.11.2008 S. 1,
+- 1. Richtlinie 89/391/EWG über die Durchführung von Maßnahmen zur Verbesserung der Sicherheit und des Gesundheitsschutzes der Arbeitnehmer bei der Arbeit, ABI. Nr. L 183 vom 29.06.1989 S. 1, in der Fassung der Verordnung (EG) Nr. 1137/2008, ABl. Nr. L 311 vom 21.11.2008 S. 1,
 - 2. (Anm.:entfallen mit LGBl. Nr. 48/2015)
 - 3. Richtlinie 97/81/EG zu der von UNICE, CEEP und EGB geschlossenen Rahmenvereinbarung über Teilzeitarbeit, ABl. Nr. L 014 vom 20.01.1998 S. 9,
 - 4. Richtlinie 1999/70/EG zu der EGB-UNICE-CEEP-Rahmenvereinbarung über befristete Arbeitsverträge, ABl. Nr. L 175 vom 10.07.1999 S. 43,
@@ -3057,7 +3072,7 @@ Soweit in Landesgesetzen auf Bestimmungen des Gemeindebedienstetengesetzes 1971 
 - 17. Richtlinie 2019/1937/EU zum Schutz von Personen, die Verstöße gegen das Unionsrecht melden, ABl. Nr. L 305 vom 26.11.2019 S. 17,
 - 18. Richtlinie 2019/1152/EU über transparente und vorhersehbare Arbeitsbedingungen in der Europäischen Union, ABl. Nr. L 186 vom 11.07.2019 S. 105,
 - 19. Richtlinie 2019/1158/EU zur Vereinbarkeit von Beruf und Privatleben für Eltern und pflegende Angehörige und zur Aufhebung der Richtlinie 2010/18/EU, ABl. Nr. L 188 vom 12.07.2019 S. 79,
-- 20. Richtlinie 2021/1883/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangenhörigen zur Ausübung einer hoch qualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG des Rates, ABl. Nr. L 382 vom 28.10.2021 S. 1,
+- 20. Richtlinie 2021/1883/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zur Ausübung einer hoch qualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG des Rates, ABl. Nr. L 382 vom 28.10.2021 S. 1,
 - 21. Richtlinie 2022/2041/EU über angemessene Mindestlöhne in der Europäischen Union, ABl. Nr. L 275 vom 25.10.2022 S. 33,
 - 22. Richtlinie 2024/1233/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaates aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. L 2024/1233, 30.04.2024.
 (2) Durch § 162 Abs. 7 zweiter und dritter Halbsatz und Abs. 7a wird Art. 16 lit. a der Richtlinie 2000/78/EG zur Festlegung eines allgemeinen Rahmens für die Verwirklichung der Gleichbehandlung in Beschäftigung und Beruf, ABl. Nr. L 303 vom 02.12.2000 S. 16, für den Bereich des Dienstrechts des Landesbediensteten im österreichischen Recht umgesetzt.
@@ -3070,7 +3085,7 @@ Soweit in Landesgesetzen auf Bestimmungen des Gemeindebedienstetengesetzes 1971 
 Die in diesem Gesetz geregelten Aufgaben der Gemeinden sind solche des eigenen Wirkungsbereiches.
 
 ## § 162
-<!-- {"label":"§ 162","id":"LBG40029318","since":"2026-05-13","amended_by":"LGBl. Nr. 40/2026"} -->
+<!-- {"label":"§ 162","id":"LBG40029408","since":"2026-06-03","amended_by":"LGBl. Nr. 44/2026"} -->
 
 **§ 162**
 **Inkrafttreten, Außerkrafttreten**
@@ -3159,6 +3174,9 @@ zum Gegenstand haben.
 (33) § 102 in der Fassung des Gesetzes LGBl. Nr. 55/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (34) Das Inhaltsverzeichnis, §§ 26, 29a Abs. 1, § 150d Abs. 1 und § 151n Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 58/2025 treten mit 1. September 2025 in Kraft.
 (35) § 160 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 40/2026 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(36) In der Fassung des Gesetzes LGBl. Nr. 44/2026 treten in Kraft:
+- 1. § 23 Abs. 1 und 1a, § 49 Abs. 1, § 53 Abs. 1, 2, 4, 6 und 7, § 70 Abs. 1, §§ 98, 103 Abs. 1 bis 4, 6 und 8, § 107 Abs. 2, § 113 Abs. 1 und 4, § 158 Abs. 2 sowie § 160 Abs. 1 mit dem der Kundmachung folgenden Tag;
+- 2. § 90 Abs. 2 rückwirkend mit 1. Juli 2025.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40018083","since":"2015-11-01"} -->

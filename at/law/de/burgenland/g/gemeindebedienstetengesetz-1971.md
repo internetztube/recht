@@ -32,7 +32,7 @@ language_status: "official"
 Die Gemeinden und Gemeindeverbände (III. Teil) haben ihre in diesem Gesetz geregelten Aufgaben im eigenen Wirkungsbereich zu besorgen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40025135","since":"2023-01-01","amended_by":"LGBl. Nr. 83/2022"} -->
+<!-- {"label":"§ 3","id":"LBG40029389","since":"2026-06-03","amended_by":"LGBl. Nr. 44/2026"} -->
 
 **§ 3**
 **Anwendung anderer landesgesetzlicher Vorschriften**
@@ -43,6 +43,7 @@ Die Gemeinden und Gemeindeverbände (III. Teil) haben ihre in diesem Gesetz gere
 (5) Auf Gemeindebeamtinnen und Gemeindebeamte ist anstelle des § 51 Abs. 3 LBDG 1997 der § 33 Abs. 4 Bgld. GemBG 2014 anzuwenden.
 (6) § 33a LBBG 2001 findet auf Gemeindebeamtinnen und Gemeindebeamten sowie auf Beamtinnen und Beamte von Gemeindeverbänden keine Anwendung.
 (7) Auf Gemeindebeamtinnen und Gemeindebeamte sowie auf Beamtinnen und Beamten von Gemeindeverbänden ist § 19 Abs. 6 LBBG 2001, LGBl. Nr. 67/2001, in der Fassung des Gesetzes LGBl. Nr. 52/2021, sowie § 51 Abs. 3 Z 2, § 50 Z 2 lit. c, §§ 58 und 59 Abs. 2, 3 und 6 sowie Abs. 9 Z 2 LBDG 1997, LGBl. Nr. 17/1998, in der Fassung des Gesetzes LGBl. Nr. 27/2022, weiterhin anzuwenden.
+(8) Für Gemeindebeamtinnen und Gemeindebeamte beträgt die besondere Entschädigung für Personen- und Kombinationskraftwagen je Fahrkilometer 0,50 Euro sowie für Motorfahrräder und Motorräder (§ 62 Abs. 3 LBBG 2001) je Fahrkilometer 0,25 Euro.
 
 ## § 4
 <!-- {"label":"§ 4","id":"LBG40018512","since":"2017-01-01","amended_by":"LGBl. Nr. 84/2016"} -->
@@ -509,7 +510,7 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 3. Richtlinie 2024/1233/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaates aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. L 2024/1233, 30.04.2024.
 
 ## § 47
-<!-- {"label":"§ 47","id":"LBG40029320","since":"2026-05-12","amended_by":"LGBl. Nr. 40/2026"} -->
+<!-- {"label":"§ 47","id":"LBG40029390","since":"2026-06-03","amended_by":"LGBl. Nr. 44/2026"} -->
 
 **§ 47**
 **Inkrafttreten, Außerkrafttreten**
@@ -539,6 +540,7 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 (11) § 32 Abs. 1a und § 46 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 34/2024 treten mit 1. Jänner 2024 in Kraft.
 (12) § 18 Abs. 2, §§ 18a und 22 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 35/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (13) § 46b in der Fassung des Gesetzes LGBl. Nr. 40/2026 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(14) § 3 Abs. 8 in der Fassung des Gesetzes LGBl. Nr. 44/2026 tritt rückwirkend mit 1. Juli 2025 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG12007431","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->

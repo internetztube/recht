@@ -299,14 +299,14 @@ Die Bediensteten haben als Vorgesetzte ihren Mitarbeiterinnen und Mitarbeitern u
 (3) Halten Bedienstete eine Weisung einer oder eines Vorgesetzten aus einem anderen Grund für rechtswidrig, hat sie oder er, wenn es sich nicht wegen Gefahr im Verzug um eine unaufschiebbare Maßnahme handelt, vor Befolgung der Weisung ihre oder seine Bedenken der oder dem Vorgesetzten mitzuteilen. Die oder der Vorgesetzte hat eine solche Weisung schriftlich zu erteilen, widrigenfalls sie als zurückgezogen gilt.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40021763","since":"2020-01-01"} -->
+<!-- {"label":"§ 16","id":"LBG40029426","since":"2026-06-03","amended_by":"LGBl. Nr. 44/2026"} -->
 
 **§ 16**
 **Besondere Dienstpflichten der Vorgesetzten und Dienststellenleiterinnen und Dienststellenleiter**
 (1) Vorgesetzte haben darauf zu achten, dass ihre Mitarbeiterinnen und Mitarbeiter ihre dienstlichen Aufgaben gesetzmäßig und in zweckmäßiger, wirtschaftlicher und sparsamer Weise erfüllen. Sie oder er haben
-- 1. die Mitarbeiterinnen und Mitarbeiter dabei anzuleiten, ihnen erforderlichenfalls Weisungen zu erteilen, aufgetretene Fehler und Missstände abzustellen und für die Einhaltung der Arbeitszeit zu sorgen,
-- 2. das dienstliche Fortkommen der Mitarbeiterinnen und Mitarbeiter nach Maßgabe ihrer Leistungen zu fördern und ihre Verwendung so zu lenken, dass sie ihren Fähigkeiten weitgehend entspricht und
-- 3. darauf hinzuwirken, dass ihre Mitarbeiterinnen und Mitarbeiter den Erholungsurlaub in Anspruch nehmen können und auch in Anspruch nehmen.
+- 1. die Mitarbeiterinnen und Mitarbeiter dabei anzuleiten, ihnen erforderlichenfalls Weisungen zu erteilen, aufgetretene Fehler und Missstände abzustellen und für die Einhaltung der Arbeitszeit zu sorgen und
+- 2. das dienstliche Fortkommen der Mitarbeiterinnen und Mitarbeiter nach Maßgabe ihrer Leistungen zu fördern und ihre Verwendung so zu lenken, dass sie ihren Fähigkeiten weitgehend entspricht.
+(1a) Die oder der Vorgesetzte hat im Falle eines drohenden Verfalls des Erholungsurlaubes gemäß § 64 oder einer absehbaren Beendigung des Dienstverhältnisses einer Mitarbeiterin oder eines Mitarbeiters rechtzeitig, unmissverständlich und nachweislich darauf hinzuwirken, dass ihre oder seine Mitarbeiterinnen und Mitarbeiter den Erholungsurlaub in Anspruch nehmen können und auch in Anspruch nehmen.
 (2) Die Leiterin oder der Leiter einer Dienststelle oder eines Dienststellenteils hat außerdem für ein geordnetes Zusammenwirken der einzelnen ihr oder ihm unterstehenden Organisationseinheiten zum Zwecke der Sicherstellung einer gesetzmäßigen Vollziehung sowie einer zweckmäßigen, wirtschaftlichen und sparsamen Geschäftsgebarung zu sorgen.
 (3) Wird der Leiterin oder dem Leiter einer Dienststelle in Ausübung des Dienstes der begründete Verdacht einer von Amts wegen zu verfolgenden gerichtlich strafbaren Handlung bekannt, die den Wirkungsbereich der Dienststelle betrifft, hat sie oder er dies unverzüglich der zur Anzeige berufenen Stelle zu melden oder, wenn sie oder er selbst hierzu berufen ist, die Anzeige zu erstatten. Die Anzeigepflicht richtet sich nach § 78 der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631/1975.
 (4) Keine Pflicht zur Meldung nach Abs. 3 besteht,
@@ -366,11 +366,13 @@ gelegenen Gründen abweichend von Abs. 2 eine Meldepflicht verfügen.
 Bedienstete haben ihren Wohnsitz so zu wählen, dass sie bei der Erfüllung der dienstlichen Aufgaben nicht beeinträchtigt werden. Aus der Lage des Wohnsitzes kann die oder der Bedienstete, soweit gesetzlich nicht anderes bestimmt ist, keinen Anspruch auf dienstliche Begünstigungen ableiten.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG40021769","since":"2020-01-01"} -->
+<!-- {"label":"§ 22","id":"LBG40029427","since":"2026-06-03","amended_by":"LGBl. Nr. 44/2026"} -->
 
 **§ 22**
 **Nebentätigkeit, Nebenbeschäftigung**
 (1) Den Bediensteten können ohne unmittelbaren Zusammenhang mit den ihrem Arbeitsplatz obliegenden Aufgaben weitere Tätigkeiten für das Land in einem anderen Wirkungskreis übertragen werden (Nebentätigkeit).
+(1a) Eine Nebentätigkeit liegt auch vor, wenn die oder der Bedienstete auf Veranlassung ihrer oder seiner Personalstelle eine Funktion in Organen einer juristischen Person des privaten Rechts ausübt, deren Anteile ganz oder teilweise im Eigentum des Landes stehen.
+(1b) Die oder der Bedienstete, deren oder dessen regelmäßige Wochenarbeitszeit nach §§ 48, 49, 52 oder 53 herabgesetzt worden ist oder die oder der eine Teilzeitbeschäftigung nach dem Bgld. MVKG oder nach gleichartigen österreichischen Rechtsvorschriften in Anspruch nimmt, darf eine Nebentätigkeit nur ausüben, wenn und insoweit der Dienstgeber dies genehmigt. Die Genehmigung ist zu versagen, wenn die Ausübung der Nebentätigkeit dem Grund der Teilzeitbeschäftigung widerstreitet.
 (2) Nebenbeschäftigung ist jede selbständige oder unselbständige Tätigkeit, die die oder der Bedienstete außerhalb ihres oder seines Dienstverhältnisses ausübt und keine Nebentätigkeit ist. Keine Nebenbeschäftigungen sind politische Funktionen und organschaftliche Tätigkeiten in gesetzlich eingerichteten oder freiwilligen beruflichen Interessenvertretungen.
 (3) Die dienstliche Tätigkeit hat Vorrang gegenüber einer Nebenbeschäftigung.
 (4) Die oder der Bedienstete darf keine Nebenbeschäftigung ausüben, die
@@ -379,12 +381,19 @@ Bedienstete haben ihren Wohnsitz so zu wählen, dass sie bei der Erfüllung der 
 - 3. für die Bedienstete oder den Bediensteten eine zusätzliche Belastung schafft, durch die eine Beeinträchtigung der Leistungsfähigkeit im Dienst zu erwarten ist oder
 - 4. sonstige wesentliche Interessen des Landes gefährdet.
 (5) Die oder der Bedienstete,
-- 1. deren oder dessen regelmäßige Wochenarbeitszeit nach §§ 49, 52 oder 53 herabgesetzt worden ist oder
+- 1. deren oder dessen regelmäßige Wochenarbeitszeit nach §§ 48, 49, 52 oder 53 herabgesetzt worden ist oder
 - 2. die oder der eine Teilzeitbeschäftigung nach dem Bgld. MVKG oder nach gleichartigen österreichischen Rechtsvorschriften in Anspruch nimmt oder
 - 3. die oder der sich in einem Karenzurlaub nach §§ 75, 76 oder 77 befindet,
 darf eine erwerbsmäßige Nebenbeschäftigung nur ausüben, wenn und insoweit der Dienstgeber dies genehmigt. Die Genehmigung ist zu versagen, wenn die Ausübung der Nebenbeschäftigung dem Zweck der Herabsetzung der Wochenarbeitszeit (Z 1), der Teilzeitbeschäftigung (Z 2) oder dem Karenzurlaub (Z 3) widerstreitet.
 (6) Die oder der Bedienstete hat dem Land jede erwerbsmäßige Nebenbeschäftigung unverzüglich zu melden. Eine Nebenbeschäftigung ist erwerbsmäßig, wenn sie allein oder mit anderen Nebenbeschäftigungen gemeinsam die Schaffung von nennenswerten Einkünften in Geld- oder Güterform bezweckt. Nennenswert sind Einkünfte, wenn die Summe der Bruttoeinkünfte aus Nebenbeschäftigungen im Kalenderjahr voraussichtlich den Betrag gemäß § 41 Abs. 1 Z 1 Einkommensteuergesetz 1988 - EStG 1988, BGBl. Nr. 400/1988, überschreiten.
 (7) Eine Tätigkeit im Vorstand, Aufsichtsrat, Verwaltungsrat oder in einem sonstigen Organ einer auf Gewinn gerichteten juristischen Person des privaten Rechts hat die oder der Bedienstete jedenfalls zu melden.
+
+## § 22a
+<!-- {"label":"§ 22a","id":"LBG40029435","since":"2026-06-03","amended_by":"LGBl. Nr. 44/2026"} -->
+
+**§ 22a**
+**Gutachten**
+Die oder der Bedienstete bedarf für die außergerichtliche Abgabe eines Sachverständigengutachtens über Angelegenheiten, die mit ihren oder seinen dienstlichen Aufgaben im Zusammenhang stehen, der Genehmigung des Dienstgebers. Die Genehmigung ist zu verweigern, wenn nach Gegenstand und Zweck des Gutachtens dienstliche Interessen gefährdet werden.
 
 ## § 23
 <!-- {"label":"§ 23","id":"LBG40021770","since":"2020-01-01"} -->
@@ -412,15 +421,27 @@ Bestehen berechtigte Zweifel an der für die Erfüllung der dienstlichen Aufgabe
 (2) Die verpflichtende Teilnahme im Rahmen der dienstlichen Aus- und Weiterbildung ist Arbeitszeit.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40021773","since":"2020-01-01"} -->
+<!-- {"label":"§ 26","id":"LBG40029428","since":"2026-06-03","amended_by":"LGBl. Nr. 44/2026"} -->
 
 **§ 26**
 **Verbot der Geschenkannahme**
-(1) Der oder dem Bediensteten ist es untersagt, im Hinblick auf ihre oder seine amtliche Stellung für sich oder einen Dritten ein Geschenk, einen anderen Vermögensvorteil oder sonstigen Vorteil zu fordern, anzunehmen oder sich versprechen zu lassen.
-(2) Orts- oder landesübliche Aufmerksamkeiten von geringem Wert gelten nicht als Geschenke im Sinne des Abs. 1.
+(1) Der oder dem Bediensteten ist es untersagt, im Hinblick auf ihre oder seine amtliche Stellung oder Amtsführung für sich oder eine Dritte oder einen Dritten ein Geschenk oder einen sonstigen Vorteil zu fordern oder anzunehmen. Ebenso ist es der oder dem Bediensteten untersagt, im Hinblick auf ihre oder seine amtliche Stellung oder Amtsführung sich oder einer oder einem Dritten ein Geschenk oder einen sonstigen Vorteil zu verschaffen oder versprechen zu lassen.
+(2) Eine orts- oder landesübliche Aufmerksamkeit von geringem Wert gilt nicht als Geschenk oder sonstiger Vorteil im Sinne des Abs. 1, soweit die oder der Bedienstete nicht die Absicht verfolgt, sich oder einer oder einem Dritten durch die wiederkehrende Begehung im Sinne des Abs. 1 eine fortlaufende Einnahme zu verschaffen.
 (3) Ehrengeschenke sind Gegenstände, die der oder dem Bediensteten von Staaten, öffentlich-rechtlichen Körperschaften oder Traditionsinstitutionen für Verdienste oder aus Courtoisie übergeben werden.
-(4) Die oder der Bedienstete darf Ehrengeschenke entgegennehmen. Sie oder er hat den Dienstgeber umgehend davon in Kenntnis zu setzen. Dieser hat das Ehrengeschenk zu vereinnahmen. Die eingegangenen Ehrengeschenke sind zu verwerten und deren Erlös für Wohlfahrtszwecke zugunsten der Bediensteten zu verwenden.
+(4) Die oder der Bedienstete darf Ehrengeschenke entgegennehmen. Sie oder er hat den Dienstgeber umgehend davon in Kenntnis zu setzen. Der Dienstgeber hat das Ehrengeschenk als Landesvermögen zu erfassen. Die eingegangenen Ehrengeschenke können einer zweckmäßigen Verwertung zugeführt werden.
 (5) Ehrengeschenke von geringfügigem oder symbolischem Wert können der oder dem Bediensteten zur persönlichen Nutzung überlassen werden.
+(6) Ein Vorteil, der einer oder einem Bediensteten im Rahmen einer Veranstaltung gewährt wird, an deren Teilnahme ein dienstliches oder sonst sachlich gerechtfertigtes Interesse besteht, darf von ihr oder ihm angenommen werden, wenn dieser Vorteil
+- 1. grundsätzlich allen Teilnehmenden im Rahmen dieser Veranstaltung gewährt wird,
+- 2. dem üblichen Standard vergleichbarer Veranstaltungen entspricht,
+- 3. einen inhaltlichen Bezug zu dieser Veranstaltung hat und
+- 4. abgesehen von Z 3 in keinem Konnex zu einem konkreten Amtsgeschäft steht.
+(7) Ein Geschenk oder sonstiger Vorteil im Sinne des Abs. 1 liegt nicht vor, wenn
+- 1. die Bedienstete durch ihr oder der Bedienstete durch sein Verhalten im Sinne des Abs. 1 eine durch Gesetz, Verordnung oder sonstige generelle Anordnung vorgesehene Zuständigkeit oder einen von zuständiger Stelle ergangenen ausdrücklichen Dienstauftrag erfüllt,
+- 2. diese Zuwendung ausschließlich dem Land oder dem Rechtsträger zukommt, für den die Bedienstete als solche oder der Bedienstete als solcher tätig ist,
+- 3. diese Zuwendung darüber hinaus in keinem Konnex zu einem konkreten Amtsgeschäft steht,
+- 4. bereits der Anschein einer möglichen Beeinflussung oder Abhängigkeit der Amtsführung ausgeschlossen werden kann,
+- 5. der gesamte Vorgang ordnungsgemäß aktenmäßig dokumentiert wird und
+- 6. keine dienstlichen Interessen entgegenstehen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"LBG40021774","since":"2020-01-01"} -->
@@ -812,11 +833,11 @@ Die oder der Bedienstete, der oder dem keine mit Tätigkeiten nach § 1 Abs. 2 d
 Sicherheitsvertrauenspersonen und Bedienstete, die als Präventivfachkräfte oder als deren Fach- oder Hilfspersonal beschäftigt sind, dürfen wegen der Ausübung dieser Tätigkeit im Zusammenhang mit ihrem Dienstverhältnis weder benachteiligt, insbesondere nicht bei der dienstlichen Verwendung und dem beruflichen Aufstieg, noch aus diesem Grund gekündigt oder entlassen werden.
 
 ## § 56
-<!-- {"label":"§ 56","id":"LBG40024644","since":"2022-04-21","amended_by":"LGBl. Nr. 27/2022"} -->
+<!-- {"label":"§ 56","id":"LBG40029429","since":"2026-06-03","amended_by":"LGBl. Nr. 44/2026"} -->
 
 **§ 56**
 **Schutz bei Meldung von bestimmten strafbaren Handlungen**
-(1) Bedienstete, die im guten Glauben den begründeten Verdacht einer in § 4 Abs. 1 des Bundesgesetzes über die Einrichtung und Organisation des Bundesamts zur Korruptionsprävention und Korruptionsbekämpfung genannten strafbaren Handlung melden, dürfen durch den Dienstgeber als Reaktion auf eine solche Meldung nicht benachteiligt werden.
+(1) Bedienstete, die im guten Glauben den begründeten Verdacht einer in § 4 Abs. 1 des Bundesgesetzes über die Einrichtung und Organisation des Bundesamts zur Korruptionsprävention und Korruptionsbekämpfung - BAK-G genannten strafbaren Handlung melden, dürfen durch den Dienstgeber als Reaktion auf eine solche Meldung nicht benachteiligt werden. Dasselbe gilt, wenn die Bediensteten von ihrem Melderecht gemäß § 5 BAK-G Gebrauch machen.
 (2) Bedienstete sowie Personen in einem Lehrverhältnis gemäß § 2 Abs. 2 Z 2, die entsprechend der Richtlinie 2019/1937/EU zum Schutz von Personen, die Verstöße gegen das Unionsrecht melden, ABl. Nr. L 305 vom 26.11.2019 S. 17, im guten Glauben den begründeten Verdacht eines Verstoßes melden oder offenlegen oder mit einer hinweisgebenden Person in Verbindung stehen, dürfen durch die Dienstbehörde als Reaktion auf eine solche Meldung oder Offenlegung nicht benachteiligt werden. In behördlichen und gerichtlichen Verfahren, die sich auf eine erlittene Benachteiligung beziehen und in denen die oder der Bedienstete geltend macht, die Benachteiligung infolge einer Meldung, Offenlegung oder der Verbindung zu einer hinweisgebenden Person erlitten zu haben, wird bis zum Beweis des Gegenteils vermutet, dass die Benachteiligung eine Repressalie für die Meldung oder Offenlegung war. Hinsichtlich der Beweislastumkehr gilt § 19a Abs. 1 und 2 Burgenländisches Landes-Gleichbehandlungsgesetz - Bgld. L-GBG, LGBl. Nr. 59/1997 sinngemäß.
 
 ## § 57
@@ -897,11 +918,13 @@ Der oder dem Bediensteten kann bei Vorliegen besonders berücksichtigungswürdig
 (5) Die Abs. 1 bis 3 gelten auch für die notwendige Pflege einer oder eines Angehörigen gemäß § 69 Abs. 1 Z 1 und Abs. 4 während des Erholungsurlaubes mit der Maßgabe, dass die in Abs. 2 geregelte Nachweiserbringung im Hinblick auf den Pflegebedarf der oder des Angehörigen zu erfolgen hat.
 
 ## § 64
-<!-- {"label":"§ 64","id":"LBG40021811","since":"2020-01-01"} -->
+<!-- {"label":"§ 64","id":"LBG40029430","since":"2026-06-03","amended_by":"LGBl. Nr. 44/2026"} -->
 
 **§ 64**
 **Verfall des Erholungsurlaubes**
-Der Anspruch auf Erholungsurlaub verfällt, wenn der Erholungsurlaub nicht bis zum 31. Dezember des dem Urlaubsjahr folgenden Kalenderjahres verbraucht wurde. Ist der Verbrauch bis zu diesem Zeitpunkt aus dienstlichen Gründen, aufgrund einer Dienstverhinderung durch Krankheit oder Unfall oder aufgrund eines Beschäftigungsverbots nach dem Bgld. MVKG oder dem MSchG nicht möglich, so tritt der Verfall erst mit Ablauf des folgenden Kalenderjahres ein. Hat die oder der Bedienstete eine Karenz nach dem Bgld. MVKG in Anspruch genommen, so wird der Verfallstermin um den Zeitraum der Karenz hinausgeschoben.
+(1) Der Anspruch auf Erholungsurlaub verfällt, wenn der Erholungsurlaub nicht bis zum 31. Dezember des dem Urlaubsjahr folgenden Kalenderjahres verbraucht wurde. Ist der Verbrauch bis zu diesem Zeitpunkt aus dienstlichen Gründen, aufgrund einer Dienstverhinderung durch Krankheit oder Unfall oder aufgrund eines Beschäftigungsverbots nach dem Bgld. MVKG oder dem MSchG nicht möglich, so tritt der Verfall erst mit Ablauf des folgenden Kalenderjahres ein.
+(2) Wurde eine Karenz nach dem Bgld. MVKG in Anspruch genommen, so wird der Verfallstermin um den Zeitraum der Karenz hinausgeschoben.
+(3) Der Verfall tritt nicht ein, wenn die oder der Vorgesetzte nicht entsprechend dem § 16 Abs. 1a rechtzeitig, unmissverständlich und nachweislich auf die Inanspruchnahme des Erholungsurlaubes durch die jeweilige Bedienstete oder den jeweiligen Bediensteten hingewirkt hat.
 
 ## § 65
 <!-- {"label":"§ 65","id":"LBG40021812","since":"2020-01-01"} -->
@@ -946,19 +969,19 @@ Die oder der Bedienstete, die oder der
 ist, ist für die Dauer dieser Funktion außer Dienst zu stellen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"LBG40025597","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
+<!-- {"label":"§ 69","id":"LBG40029431","since":"2026-06-03","amended_by":"LGBl. Nr. 44/2026"} -->
 
 **§ 69**
 **Pflegefreistellung**
 (1) Die oder der Bedienstete hat - unbeschadet des § 73 - Anspruch auf Pflegefreistellung, wenn sie oder er aus einem der folgenden Gründe nachweislich an der Dienstleistung verhindert ist:
-- 1. wegen der notwendigen Pflege oder Unterstützung einer oder eines erkrankten oder verunglückten nahen Angehörigen (Abs. 2) oder einer im gemeinsamen Haushalt lebenden erkrankten oder verunglückten Person, oder
+- 1. wegen der notwendigen Pflege einer oder eines erkrankten oder verunglückten nahen Angehörigen (Abs. 2) oder einer im gemeinsamen Haushalt lebenden erkrankten oder verunglückten Person, oder
 - 2. wegen der notwendigen Betreuung ihres oder seines Kindes, Wahl- oder Pflegekindes, Stiefkindes oder des Kindes der Person, mit der die oder der Bedienstete in Lebensgemeinschaft oder eingetragener Partnerschaft lebt, wenn die Person, die das Kind ständig betreut hat, aus den Gründen des § 23 Abs. 2 Z 1 bis 4 Bgld. MVKG für diese Pflege ausfällt, oder
-- 3. wegen der Begleitung ihres oder seines erkrankten Kindes, Wahl- oder Pflegekindes, Stiefkindes oder des Kindes der Person, mit der sie oder er in Lebensgemeinschaft oder eingetragener Partnerschaft lebt, bei einem stationären Aufenthalt in einer Heil- und Pflegeanstalt, sofern das Kind das zehnte Lebensjahr noch nicht vollendet hat.
+- 3. wegen der Begleitung ihres oder seines erkrankten Kindes, Wahl- oder Pflegekindes, Stiefkindes oder des Kindes der Person, mit der sie oder er in Lebensgemeinschaft oder eingetragener Partnerschaft lebt, bei einem stationären Aufenthalt in einer Heil- und Pflegeanstalt, sofern das Kind das vierzehnte Lebensjahr noch nicht vollendet hat.
 (2) Als nahe Angehörige sind die Ehegattin, der Ehegatte und Personen anzusehen, die mit der oder dem Bediensteten in gerader Linie verwandt sind, ferner Geschwister, Stief-, Wahl- und Pflegekinder sowie die Person, mit der die oder der Bedienstete in Lebensgemeinschaft oder eingetragener Partnerschaft lebt.
 (3) Die Pflegefreistellung nach Abs. 1 darf im Kalenderjahr das Ausmaß der regelmäßigen Wochenarbeitszeit der oder des Bediensteten nach § 38 Abs. 2 oder 7 nicht übersteigen. Sie vermindert sich entsprechend, wenn die oder der Bedienstete teilbeschäftigt ist.
 (4) Darüber hinaus besteht - unbeschadet des § 73 - Anspruch auf Pflegefreistellung bis zum Höchstausmaß einer weiteren Woche der im Abs. 3 angeführten Arbeitszeit im Kalenderjahr, wenn die oder der Bedienstete
 - 1. den Anspruch auf Pflegefreistellung nach Abs. 1 verbraucht hat und
-- 2. wegen der notwendigen Pflege ihres oder seines im gemeinsamen Haushalt lebenden erkrankten Kindes (einschließlich Wahl-, Pflege- oder Stiefkindes oder Kindes der Person, mit der die oder der Bedienstete in Lebensgemeinschaft oder eingetragener Partnerschaft lebt), das das zwölfte Lebensjahr noch nicht überschritten hat oder für das erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376/1967, gewährt wird, an der Dienstleistung neuerlich oder weiterhin verhindert ist.
+- 2. wegen der notwendigen Pflege ihres oder seines im gemeinsamen Haushalt lebenden erkrankten Kindes (einschließlich Wahl-, Pflege- oder Stiefkindes oder Kindes der Person, mit der die oder der Bedienstete in Lebensgemeinschaft oder eingetragener Partnerschaft lebt), das das vierzehnte Lebensjahr noch nicht überschritten hat oder für das erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376/1967, gewährt wird, an der Dienstleistung neuerlich oder weiterhin verhindert ist.
 (5) Die Pflegefreistellung kann tageweise oder stundenweise in Anspruch genommen werden. Verrichtet die oder der Bedienstete jedoch Schicht- oder Wechseldienst oder unregelmäßigen Dienst, ist die Pflegefreistellung in vollen Stunden zu verbrauchen.
 (6) Ändert sich das Beschäftigungsausmaß der oder des Bediensteten während des Kalenderjahres, so ist die in diesem Kalenderjahr bereits verbrauchte Zeit der Pflegefreistellung in dem Ausmaß umzurechnen, das der Änderung des Beschäftigungsausmaßes entspricht. Bruchteile von Stunden sind hierbei auf volle Stunden aufzurunden.
 (7) Ist der Anspruch auf Pflegefreistellung erschöpft, kann zu einem in Abs. 4 genannten Zweck noch nicht verbrauchter Erholungsurlaub ohne vorherige Vereinbarung mit dem Dienstgeber angetreten werden.
@@ -1491,11 +1514,11 @@ Den Bediensteten, die in der Zeit zwischen 22:00 Uhr und 6:00 Uhr Dienst versehe
 (4) Auf die Pensionskassenvorsorge der in Abs. 1 und 2 genannten Bediensteten sind die Bestimmungen des Betriebspensionsgesetzes anzuwenden, soweit in diesem Gesetz nichts anderes bestimmt ist.
 
 ## § 105
-<!-- {"label":"§ 105","id":"LBG40021852","since":"2020-01-01"} -->
+<!-- {"label":"§ 105","id":"LBG40029432","since":"2026-06-03","amended_by":"LGBl. Nr. 44/2026"} -->
 
 **§ 105**
 **Vorschuss und Geldaushilfe**
-(1) Der oder dem Bediensteten kann auf Antrag ein Vorschuss bis zur Höhe von höchstens 7 300 Euro gewährt werden, wenn sie oder er
+(1) Der oder dem Bediensteten kann auf Antrag ein Vorschuss bis zur Höhe von höchstens 12 000 Euro gewährt werden, wenn sie oder er
 - 1. unverschuldet in Notlage geraten ist oder
 - 2. sonst berücksichtigungswürdige Gründe vorliegen.
 Die Gewährung eines Vorschusses kann von Sicherstellungen abhängig gemacht werden.
@@ -2152,51 +2175,53 @@ Abweichend von § 64 tritt der Verfall von Erholungsurlaub, dessen Verbrauch aus
 (2) Soweit in diesem Gesetz auf das Burgenländische Mutterschutz- und Väter-Karenzgesetz - Bgld. MVKG verwiesen wird und nicht ausdrücklich anderes bestimmt ist, gilt dieser Verweis auch als Verweis auf gleichartige österreichische Rechtsvorschriften.
 
 ## § 141
-<!-- {"label":"§ 141","id":"LBG40028104","since":"2025-05-24","amended_by":"LGBl. Nr. 35/2025"} -->
+<!-- {"label":"§ 141","id":"LBG40029433","since":"2026-06-03","amended_by":"LGBl. Nr. 44/2026"} -->
 
 **§ 141**
 **Verweisung auf Bundesgesetze und -verordnungen**
 (1) Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese in der nachstehend angeführten Fassung anzuwenden:
-- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2024,
-- 2. Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024,
-- 3. Arbeitsverfassungsgesetz - ArbVG, BGBl. Nr. 22/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2024,
+- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2025,
+- 2. Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2025,
+- 3. Arbeitsverfassungsgesetz - ArbVG, BGBl. Nr. 22/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2026,
 - 4. Arbeitsplatz-Sicherungsgesetz 1991 - APSG, BGBl. Nr. 683/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2021,
-- 5. Arbeitsvertragsrechts-Anpassungsgesetz - AVRAG, BGBl. Nr. 459/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025,
-- 6. Arzneimittelgesetz - AMG, BGBl. Nr. 185/1983, in der Fassung des Bundesgesetzes BGBl. I Nr. 193/2023,
-- 7. Ärztegesetz 1998 - ÄrzteG 1998, BGBl. I Nr. 169/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2024,
-- 8. Behinderteneinstellungsgesetz (BEinstG), BGBl. Nr. 22/1970, in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2024,
+- 5. Arbeitsvertragsrechts-Anpassungsgesetz - AVRAG, BGBl. Nr. 459/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2025,
+- 6. Arzneimittelgesetz - AMG, BGBl. Nr. 185/1983, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2025,
+- 7. Ärztegesetz 1998 - ÄrzteG 1998, BGBl. I Nr. 169/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2025,
+- 8. Behinderteneinstellungsgesetz (BEinstG), BGBl. Nr. 22/1970, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2025,
 - 9. Berufsausbildungsgesetz - BAG, BGBl. Nr. 142/1969, in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2023,
-- 10. Betriebliches Mitarbeiter- und Selbständigenvorsorgegesetz - BMSVG, BGBl. I Nr. 100/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025,
-- 11. Betriebspensionsgesetz - BPG, BGBl. Nr. 282/1990, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018,
+- 10. Betriebliches Mitarbeiter- und Selbständigenvorsorgegesetz - BMSVG, BGBl. I Nr. 100/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2025,
+- 11. Betriebspensionsgesetz - BPG, BGBl. Nr. 282/1990, in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2025,
 - 12. Bundespflegegeldgesetz - BPGG, BGBl. Nr. 110/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2024,
-- 13. Eingetragene Partnerschaft-Gesetz - EPG, BGBl. I Nr. 135/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2021,
-- 14. Einkommensteuergesetz 1988 - EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025,
+- 13. Eingetragene Partnerschaft-Gesetz - EPG, BGBl. I Nr. 135/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2025,
+- 14. Einkommensteuergesetz 1988 - EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 4/2026,
 - 15. Entwicklungshelfergesetz, BGBl. Nr. 574/1983, in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2018,
-- 16. Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2025,
+- 16. Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2025,
 - 17. Gesundheits- und Krankenpflegegesetz - GuKG, BGBl. I Nr. 108/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2024,
 - 18. Heeresentschädigungsgesetz - HEG, BGBl. I Nr. 162/2015, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018,
-- 19. Krankenanstalten-Arbeitszeitgesetz - KA-AZG, BGBl. Nr. 8/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2022,
+- 19. Krankenanstalten-Arbeitszeitgesetz - KA-AZG, BGBl. I Nr. 8/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2022,
 - 20. Kriegsopferversorgungsgesetz 1957 - KOVG 1957, BGBl. Nr. 152/1957, in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2024,
-- 21. Landesvertragslehrpersonengesetz 1966 - LVG, BGBl. Nr. 172/1966, in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2024,
-- 22. Land- und forstwirtschaftliches Landeslehrpersonen-Dienstrechtsgesetz - LLDG 1985, BGBl. Nr. 296/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2024,
-- 23. Medizinproduktegesetz 2021, BGBl. Nr. 122/2021, in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2024,
-- 24. Mietrechtsgesetz - MRG, BGBl. Nr. 520/1981, in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2025,
-- 25. Mutterschutzgesetz 1979 - MSchG, BGBl. Nr. 221/1979, in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2024,
-- 26. Opferfürsorgegesetz, BGBl. Nr. 183/1947, in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2024,
-- 27. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2024,
+- 21. Landesvertragslehrpersonengesetz 1966 - LVG, BGBl. Nr. 172/1966, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2025,
+- 22. Land- und forstwirtschaftliches Landeslehrpersonen-Dienstrechtsgesetz - LLDG 1985, BGBl. Nr. 296/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2025,
+- 23. Medizinproduktegesetz 2021 - MPG 2021, BGBl. I Nr. 122/2021, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2025,
+- 24. Mietrechtsgesetz - MRG, BGBl. Nr. 520/1981, in der Fassung des Bundesgesetzes BGBl. I Nr. 114/2025,
+- 25. Mutterschutzgesetz 1979 - MSchG, BGBl. Nr. 221/1979, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2025,
+- 26. Opferfürsorgegesetz, BGBl. Nr. 183/1947, in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2025,
+- 27. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2025,
 - 28. Schulzeitgesetz 1985, BGBl. Nr. 77/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2022,
-- 29. Strafgesetzbuch - StGB, BGBl. Nr. 60/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2023,
-- 30. Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631/1975, in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024,
-- 31. Strafregistergesetz 1968, BGBl. Nr. 277/1968, in der Fassung des Bundesgesetzes BGBl. I Nr. 223/2022,
-- 32. Universitätsgesetz 2002 - UG, BGBl. I Nr. 120/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2024,
-- 33. Unvereinbarkeit- und Transparenz-Gesetz (Unv-Transparenz-G), BGBl. Nr. 330/1983, in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2021,
+- 29. Strafgesetzbuch - StGB, BGBl. Nr. 60/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2025,
+- 30. Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631/1975, in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2025,
+- 31. Strafregistergesetz 1968, BGBl. Nr. 277/1968, in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2025,
+- 32. Universitätsgesetz 2002 - UG, BGBl. I Nr. 120/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2025,
+- 33. Unvereinbarkeits- und Transparenz-Gesetz (Unv-Transparenz-G), BGBl. Nr. 330/1983, in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2021,
 - 34. Verwaltungsvollstreckungsgesetz 1991 - VVG, BGBl. Nr. 53/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2022,
-- 35. Wehrgesetz 2001 - WG 2001, BGBl. I Nr. 146/2001, in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2024,
-- 36. Zivildienstgesetz 1986 - ZDG, BGBl. Nr. 679/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2024,
-- 37. Zustellgesetz - ZustG, BGBl. Nr. 200/1982, in der Fassung des Bundesgesetzes BGBl. I Nr. 205/2022.
+- 35. Wehrgesetz 2001 - WG 2001, BGBl. I Nr. 146/2001, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2025,
+- 36. Zivildienstgesetz 1986 - ZDG, BGBl. Nr. 679/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2025,
+- 37. Zustellgesetz - ZustG, BGBl. Nr. 200/1982, in der Fassung des Bundesgesetzes BGBl. I Nr. 205/2022,
+- 38. Gesetz über das Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung - BAK-G, BGBl. I Nr. 72/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2025.
 (2) Soweit in diesem Gesetz auf Verordnungen des Bundes verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese in der nachstehend angeführten Fassung anzuwenden:
-- 1. Ärztinnen-/Ärzte-Ausbildungsordnung 2015 - ÄAO 2015, BGBl. II Nr. 147/2015, in der Fassung der Verordnung BGBl. II Nr. 381/2024,
-- 2. Fahrradverordnung, BGBl. II Nr. 146/2001, in der Fassung der Verordnung BGBl. II Nr. 297/2013.
+- 1. Ärztinnen-/Ärzte-Ausbildungsordnung 2006 - ÄAO 2006, BGBl. II Nr. 286/2006, in der Fassung der Verordnung BGBl. II Nr. 147/2015,
+- 2. Ärztinnen-/Ärzte-Ausbildungsordnung 2015 - ÄAO 2015, BGBl. II Nr. 147/2015, in der Fassung der Verordnung BGBl. II Nr. 23/2026,
+- 3. Fahrradverordnung, BGBl. II Nr. 146/2001, in der Fassung der Verordnung BGBl. II Nr. 297/2013.
 
 ## § 142
 <!-- {"label":"§ 142","id":"LBG40021889","since":"2020-01-01"} -->
@@ -2231,7 +2256,7 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 18. Richtlinie 2024/1233/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaates aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. L 2024/1233, 30.04.2024.
 
 ## § 144
-<!-- {"label":"§ 144","id":"LBG40029312","since":"2026-05-13","amended_by":"LGBl. Nr. 40/2026"} -->
+<!-- {"label":"§ 144","id":"LBG40029434","since":"2026-06-03","amended_by":"LGBl. Nr. 44/2026"} -->
 
 **§ 144**
 **Inkrafttreten, Außerkrafttreten**
@@ -2270,6 +2295,7 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 (20) § 68 in der Fassung des Gesetzes LGBl. Nr. 55/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (21) Das Inhaltsverzeichnis, §§ 17, 33 Abs. 1 und § 138 in der Fassung des Gesetzes LGBl. Nr. 58/2025 treten mit 1. September 2025 in Kraft.
 (22) § 143 in der Fassung des Gesetzes LGBl. Nr. 40/2026 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(22) Das Inhaltsverzeichnis, § 16 Abs. 1 und 1a, § 22 Abs. 1a, 1b und 5, §§ 22a, 26 Abs. 1, 2, 4, 6, 7, § 56 Abs. 1, §§ 64, 69 Abs. 1 und 4, § 105 Abs. 1 und § 141 in der Fassung des Gesetzes LGBl. Nr. 44/2026 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40029501","since":"2026-01-01","amended_by":"LGBl. Nr. 50/2026"} -->
