@@ -316,7 +316,7 @@ Die Landesregierung hat den Behörden des Bundes die zur Erfüllung unionsrechtl
 (4) Die Frist für die Verfolgungsverjährung beträgt ein Jahr.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG40029280","since":"2026-05-13","amended_by":"LGBl. Nr. 40/2026"} -->
+<!-- {"label":"§ 19","id":"LBG40029349","since":"2026-06-03","amended_by":"LGBl. Nr. 43/2026"} -->
 
 **§ 19**
 **Umsetzungshinweise**
@@ -336,7 +336,9 @@ Die Landesregierung hat den Behörden des Bundes die zur Erfüllung unionsrechtl
 - 13. Richtlinie 2014/66/EU;
 - 14. Richtlinie 2021/1883/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörige zur Ausübung einer hoch qualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG des Rates, ABl. Nr. L 382 vom 28.10.2021 S. 1;
 - 15. Richtlinie 2024/1233/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaates aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. L 2024/1233, 30.04.2024.
-(2) Dieses Gesetz dient der Vollziehung der Verordnung (EG) Nr. 1107/2009.
+(2) Dieses Gesetz verweist auf folgende Rechtsakte der Europäischen Union:
+- 1. Verordnung (EG) Nr. 1107/2009 über das Inverkehrbringen von Pflanzenschutzmitteln und zur Aufhebung der Richtlinien 79/117/EWG und 91/414/EWG des Rates, ABl. Nr. L 309 vom 24.11.2009 S. 1, in der Fassung der Verordnung (EU) 2022/1438 zur Änderung des Anhangs II der Verordnung (EG) Nr. 1107/2009 hinsichtlich spezifischer Kriterien für die Genehmigung von Wirkstoffen, die Mikroorganismen sind, ABl. Nr. L 227 vom 01.09.2022 S. 2;
+- 2. Durchführungsverordnung (EU) 2023/564 betreffend den Inhalt und das Format der gemäß der Verordnung (EG) Nr. 1107/2009 von den beruflichen Verwendern geführten Aufzeichnungen über Pflanzenschutzmittel, ABl. Nr. L 74 vom 13.03.2023 S. 4, in der Fassung der Durchführungsverordnung (EU) 2025/2203 zur Änderung der Durchführungsverordnung (EU) 2023/564 hinsichtlich der Umwandlung der von den beruflichen Verwendern geführten Aufzeichnungen über Pflanzenschutzmittel in ein elektronisches Format, ABl. L 2025/2203, 3.11.2025.
 
 ## § 20
 <!-- {"label":"§ 20","id":"LBG40013491","since":"2012-06-19"} -->
@@ -347,7 +349,7 @@ Die Landesregierung hat den Behörden des Bundes die zur Erfüllung unionsrechtl
 (2) Bis 25. November 2015 dürfen Pflanzenschutzmittel von Verwenderinnen oder Verwendern, die sachkundig im Sinne des § 3 Abs. 2 und 3 und § 11 Abs. 1 und 2 des Burgenländischen Pflanzenschutzmittelgesetzes, LGBl. Nr. 32/1995, in der Fassung des Gesetzes LGBl. Nr. 57/2006, sind, ohne Ausbildungsbescheinigung gemäß § 5 verwendet werden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40029281","since":"2026-05-13","amended_by":"LGBl. Nr. 40/2026"} -->
+<!-- {"label":"§ 21","id":"LBG40029350","since":"2026-06-03","amended_by":"LGBl. Nr. 43/2026"} -->
 
 **§ 21**
 **Inkrafttreten, Außerkrafttreten**
@@ -360,3 +362,4 @@ Die Landesregierung hat den Behörden des Bundes die zur Erfüllung unionsrechtl
 (7) § 17 Abs. 3 und § 19 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 16/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (8) § 7 Abs. 3 und § 10 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 58/2025 treten mit 1. September 2025 in Kraft.
 (9) § 19 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 40/2026 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(10) § 4 Abs. 1 und 13, § 11 Abs. 6 sowie § 19 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 43/2026 treten am 1. Jänner 2026 in Kraft.
