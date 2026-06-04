@@ -13,7 +13,7 @@ language_status: "official"
 # Burgenländisches Kinder- und Jugendhilfegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40024131","since":"2021-11-25","amended_by":"LGBl. Nr. 78/2021"} -->
+<!-- {"label":"§ 1","id":"LBG40029352","since":"2026-06-04","amended_by":"LGBl. Nr. 45/2026"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -23,7 +23,7 @@ language_status: "official"
 (2) Die Pflege, die Förderung der Entwicklung sowie die Erziehung der Kinder und Jugendlichen ist in erster Linie die Pflicht und das Recht der Eltern oder der sonst hiermit betrauten Personen.
 (3) Eltern und andere mit der Pflege und Erziehung betraute Personen sind von der Kinder- und Jugendhilfe bei der Ausübung von Pflege und Erziehung durch Information und Beratung zu unterstützen. Wird das Kindeswohl hinsichtlich Pflege und Erziehung von den Eltern oder von den sonst mit der Pflege und Erziehung betrauten Personen nicht gewährleistet, sind Erziehungshilfen zu gewähren.
 (4) In familiäre Rechte und Beziehungen darf nur insoweit eingegriffen werden, als dies zur Gewährleistung des Kindeswohls notwendig und im Bürgerlichen Recht vorgesehen ist.
-(5) Die Unterstützung und die Erziehungshilfen haben die individuelle Lebenssituation sowie die individuellen Erfordernisse der betroffenen Personen zu beachten, deren persönliche Ressourcen sowie die Ressourcen des familiären und sozialen Umfeldes miteinzubeziehen und die Kinder und Jugendlichen sowie deren Eltern oder sonst zur Pflege und Erziehung berechtigte Personen in der Nutzung dieser Möglichkeiten zu unterstützen. Die spezifischen Bedarfe von Kindern mit Behinderungen sind zu achten.
+(5) Die Unterstützung und die Erziehungshilfen haben die individuelle Lebenssituation sowie die individuellen Erfordernisse der betroffenen Personen zu beachten, deren persönliche Ressourcen sowie die Ressourcen des familiären und sozialen Umfeldes miteinzubeziehen und die Kinder und Jugendlichen sowie deren Eltern oder sonst zur Pflege und Erziehung berechtigte Personen in der Nutzung dieser Möglichkeiten zu unterstützen. Die spezifischen Bedarfe von Kindern und Jugendlichen mit Behinderungen sind zu achten.
 (6) Die Wahrnehmung der Aufgaben der Kinder- und Jugendhilfe erfolgt in Kooperation mit dem Bildungs-, Gesundheits- und Sozialsystem.
 
 ## § 2
@@ -54,7 +54,7 @@ Unter Zugrundelegung der Grundsätze des Übereinkommens über die Rechte des Ki
 - 8. Öffentlichkeitsarbeit zu Zielen, Aufgaben und Arbeitsweisen der Kinder- und Jugendhilfe.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40024134","since":"2021-11-25","amended_by":"LGBl. Nr. 78/2021"} -->
+<!-- {"label":"§ 4","id":"LBG40029353","since":"2026-06-04","amended_by":"LGBl. Nr. 45/2026"} -->
 
 **§ 4**
 **Begriffsbestimmungen**
@@ -63,31 +63,32 @@ Im Sinne dieses Gesetzes bedeuten die Begriffe:
 - 2. „junge Erwachsene“: Personen, die das 18., aber noch nicht das 21. Lebensjahr vollendet haben;
 - 2a. „Care Leaver“: Jugendliche oder junge Erwachsene, die im Auftrag der Kinder- und Jugendhilfe in einer Kinder- und Jugendhilfeeinrichtung betreut werden und deren Übergang in ein selbständiges Leben unmittelbar bevorsteht oder die nach einer Betreuung im Auftrag der Kinder- und Jugendhilfe bereits selbständig leben;
 - 3. „Eltern“: Eltern, einschließlich Adoptiveltern sowie die jeweiligen Elternteile, sofern ihnen Pflege und Erziehung oder vergleichbare Pflichten und Rechte nach ausländischem Recht zukommen;
-- 4. „werdende Eltern“: Schwangere und deren Ehepartner oder der von der Schwangeren als Vater des ungeborenen Kindes bezeichnete Mann;
+- 4. „werdende Eltern“: Schwangere und deren Ehepartnerinnen oder Ehepartner, Lebensgefährtinnen oder Lebensgefährten, eingetragene Partnerinnen oder Partner oder die von der schwangeren Person als zweiter Elternteil des ungeborenen Kindes bezeichnete Person;
 - 5. „mit Pflege und Erziehung betraute Personen“: natürliche Personen, denen Pflege und Erziehung oder vergleichbare Pflichten und Rechte nach ausländischem Recht zukommen;
 - 6. „nahe Angehörige“: bis zum dritten Grad Verwandte oder Verschwägerte und Ehepartnerinnen und Ehepartner oder Lebensgefährtinnen und Lebensgefährten oder eingetragene Partnerinnen und Partner von Elternteilen;
-- 7. „Pflegekinder“: Kinder und Jugendliche, die von anderen als den Eltern oder sonst mit der Pflege und Erziehung betrauten Personen nicht nur vorübergehend gepflegt und erzogen werden. Kinder und Jugendliche, die von nahen Angehörigen nicht nur vorübergehend gepflegt und erzogen werden, gelten nur dann als Pflegekinder, wenn dies im Rahmen der vollen Erziehung geschieht;
+- 7. „Pflegekinder“: Kinder und Jugendliche, die von anderen als den Eltern oder sonst mit der Pflege und Erziehung betrauten Personen nicht nur vorübergehend gepflegt und erzogen werden. Kinder und Jugendliche, die von nahen Angehörigen nicht nur vorübergehend gepflegt und erzogen werden, dies gilt auch für die Unterbringung bei Krisenelternpersonen, gelten nur dann als Pflegekinder, wenn dies im Rahmen der vollen Erziehung geschieht;
 - 8. „Pflegepersonen“: Personen, die Pflegekinder gemäß Z 7 nicht nur vorübergehend pflegen und erziehen;
 - 8a. „Krisenpflegepersonen“: Personen, die Pflegekinder gemäß Z 7 in Krisensituationen unverzüglich aufnehmen und für den Zeitraum der Gefährdungsabklärung pflegen und erziehen;
 - 9. „Leistungserbringerin oder Leistungserbringer“, „Betreiberin oder Betreiber“: natürliche oder juristische Personen sowie Vereine, die ambulante, mobile, teilstationäre oder stationäre Leistungen im Sinne dieses Gesetzes erbringen;
+- 10. „Gemeinnützigkeit des Betriebes einer Kinder- und Jugendhilfeeinrichtung“: Gemeinnützige Führung des Betriebes der Einrichtung im Sinne der §§ 34 ff Bundesabgabenordnung - BAO, BGBl. Nr. 194/1961, in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2025, und Verwendung allenfalls entstandener Einnahmenüberschüsse aus dem Betrieb zur Verbesserung des Angebotes der Einrichtungen für Kinder- und Jugendliche im Burgenland.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40024135","since":"2021-11-25","amended_by":"LGBl. Nr. 78/2021"} -->
+<!-- {"label":"§ 5","id":"LBG40029354","since":"2026-06-04","amended_by":"LGBl. Nr. 45/2026"} -->
 
 **2. Abschnitt**
 **Organisation**
 **§ 5**
 **Persönlicher Anwendungsbereich und örtliche Zuständigkeit**
 (1) Für Leistungen im Rahmen der Kinder- und Jugendhilfe ist der Burgenländische Kinder- und Jugendhilfeträger zuständig, wenn zum Zeitpunkt der erforderlichen Maßnahmen die betroffenen Kinder, Jugendlichen, jungen Erwachsenen, werdenden Eltern, Pflegepersonen oder Adoptivwerberinnen und Adoptivwerber ihren Hauptwohnsitz, mangels eines solchen, ihren Aufenthalt im Burgenland haben.
-(2) Bei Gefahr im Verzug ist vorübergehend der Burgenländische Kinder- und Jugendhilfeträger zuständig, wenn die erforderliche Maßnahme bei Kindern, Jugendlichen oder jungen Erwachsenen aufgrund deren Aufenthalts im Burgenland zu setzen ist, für die gemäß Abs. 1 jedoch ein anderer Kinder- und Jugendhilfeträger örtlich zuständig wäre. Der örtlich zuständige Kinder- und Jugendhilfeträger ist unverzüglich zu verständigen.
-(3) Zuständiges Organ des Burgenländischen Kinder- und Jugendhilfeträgers für Leistungen der Kinder- und Jugendhilfe ist, sofern in diesem Gesetz nichts anderes bestimmt ist, jene Bezirksverwaltungsbehörde des Burgenlandes, in deren Wirkungsbereich die Voraussetzungen für die Zuständigkeit gemäß Abs. 1 oder 2 gegeben sind. Bei Wechsel des Hauptwohnsitzes, des Aufenthalts oder des Aufenthalts in den Sprengel einer anderen Bezirksverwaltungsbehörde des Landes geht die Zuständigkeit auf diese über. Die Bezirksverwaltungsbehörde, die von Umständen Kenntnis erhält, die den Wechsel der Zuständigkeit begründen, hat die gegenbeteiligte Bezirksverwaltungsbehörde unverzüglich darüber zu informieren.
+(2) Bei Gefahr im Verzug ist vorübergehend der Burgenländische Kinder- und Jugendhilfeträger zuständig, wenn die erforderliche Maßnahme bei Kindern, Jugendlichen oder jungen Erwachsenen aufgrund deren Aufenthalts im Burgenland zu setzen ist, für die gemäß Abs. 1 jedoch ein anderer Kinder- und Jugendhilfeträger örtlich zuständig wäre. Der örtlich zuständige Kinder- und Jugendhilfeträger ist unverzüglich zu verständigen. Mit der Verständigung endet die Zuständigkeit des Burgenländischen Kinder- und Jugendhilfeträgers.
+(3) Zuständiges Organ des Burgenländischen Kinder- und Jugendhilfeträgers für Leistungen der Kinder- und Jugendhilfe ist, sofern in diesem Gesetz nichts anderes bestimmt ist, jene Bezirksverwaltungsbehörde des Burgenlandes, in deren Wirkungsbereich die Voraussetzungen für die Zuständigkeit gemäß Abs. 1 oder 2 gegeben sind. Bei Wechsel des Hauptwohnsitzes oder des Aufenthalts in den Sprengel einer anderen Bezirksverwaltungsbehörde des Landes geht die Zuständigkeit auf diese über. Die Bezirksverwaltungsbehörde, die von Umständen Kenntnis erhält, die den Wechsel der Zuständigkeit begründen, hat die gegenbeteiligte Bezirksverwaltungsbehörde unverzüglich darüber zu informieren.
 (4) Bei Wechsel des Hauptwohnsitzes oder Aufenthalts der Personen gemäß Abs. 1 in ein anderes Bundesland oder ins Ausland tritt kein Zuständigkeitswechsel ein, wenn wichtige Gründe nicht dafürsprechen und
 - 1. zum Zeitpunkt des Wechsels die Hilfe in Form der vollen Erziehung gemäß § 32 durch den Burgenländischen Kinder- und Jugendhilfeträger erfolgt oder
 - 2. sich junge Erwachsene im Rahmen der Hilfen des § 35 in einem anderen Bundesland oder im Ausland aufhalten.
 (5) Der Burgenländische Kinder- und Jugendhilfeträger, der Kenntnis von Umständen erhält, die den Wechsel der Zuständigkeit zur Folge haben, hat den anderen Kinder- und Jugendhilfeträger unverzüglich davon zu verständigen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40020571","since":"2019-02-01","amended_by":"LGBl. Nr. 4/2019"} -->
+<!-- {"label":"§ 6","id":"LBG40029355","since":"2026-06-04","amended_by":"LGBl. Nr. 45/2026"} -->
 
 **§ 6**
 **Träger der Kinder- und Jugendhilfe**
@@ -107,28 +108,31 @@ Im Sinne dieses Gesetzes bedeuten die Begriffe:
 - 11. Planungen im Rahmen der Vollziehung dieses Gesetzes;
 - 12. (Anm.: entfallen mit LGBl. Nr. 4/2019)
 - 13. Öffentlichkeitsarbeit zu Zielen, Aufgaben und Arbeitsweisen der Kinder- und Jugendhilfe;
-- 14. die Anregung und Förderung von Forschung im Bereich der Kinder- und Jugendhilfe nach Maßgabe der budgetären Vorgaben.
+- 14. die Anregung und Förderung von Forschung im Bereich der Kinder- und Jugendhilfe nach Maßgabe der budgetären Vorgaben;
+- 15. die landesweite Koordination, fachliche Steuerung und Qualitätssicherung der landeseigenen Schulsozialarbeit einschließlich der Zusammenarbeit mit den Bildungsbehörden und Schulerhaltern.
 (4) Die Besorgung jener Aufgaben, die in anderen Rechtsvorschriften dem Land als Träger der öffentlichen Jugendwohlfahrt oder als Träger der Kinder- und Jugendhilfe übertragen werden, sowie die Vollziehung aller übrigen in Abs. 3 nicht genannten Aufgaben dieses Gesetzes obliegen den Bezirksverwaltungsbehörden.
 (5) Mit der Besorgung der Aufgaben - die nicht dem Kinder- und Jugendhilfeträger vorbehalten sind - können auch private Leistungserbringerinnen oder Leistungserbringer beauftragt werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40024136","since":"2021-11-25","amended_by":"LGBl. Nr. 78/2021"} -->
+<!-- {"label":"§ 7","id":"LBG40029356","since":"2026-06-04","amended_by":"LGBl. Nr. 45/2026"} -->
 
 **§ 7**
 **Personal**
 (1) Für die Erbringung der Leistungen der Kinder- und Jugendhilfe dürfen nur Fachkräfte eingesetzt werden, die für den jeweiligen Tätigkeitsbereich ausgebildet und persönlich geeignet sind. Der Einsatz sonstiger geeigneter Personen ist unter Anleitung einer Fachkraft zulässig, sofern Art und Umfang der Tätigkeit keine Fachausbildung erfordern.
-(2) Die Leiterin oder der Leiter der im Amt der Burgenländischen Landesregierung mit den Aufgaben der Kinder- und Jugendhilfe betrauten Organisationseinheit muss ein abgeschlossenes Universitätsstudium auf dem Gebiet der Rechtswissenschaft aufweisen. Mit Aufgaben der Rechtsvertretung in Unterhalts- und Abstammungsangelegenheiten dürfen nur rechtskundige Personen betraut werden. Die Fachaufsicht und Fachberatung im Amt der Burgenländischen Landesregierung über Sozialarbeit muss in den Händen von Absolventinnen oder Absolventen einer Akademie für Sozialarbeit oder eines Fachhochschulstudienlehrgangs für Soziale Arbeit mit mindestens fünfjähriger Berufserfahrung, davon wenigstens drei Jahre im Rahmen der Jugendwohlfahrt oder Kinder- und Jugendhilfe in einer Bezirksverwaltungsbehörde, liegen.
-(3) Die leitende Sachbearbeiterin oder der leitende Sachbearbeiter des mit den Aufgaben der Kinder- und Jugendhilfe betrauten Referates bei den Bezirksverwaltungsbehörden muss die Reifeprüfung an einer höheren allgemein bildenden oder die Reife- und Diplomprüfung an einer höheren berufsbildenden Schule erfolgreich abgelegt haben, fachlich entsprechend ausgebildet und persönlich geeignet sein. Sie oder er muss überdies im Bereich der Jugendwohlfahrt oder Kinder- und Jugendhilfe in einer Bezirksverwaltungsbehörde mindestens drei Jahre einschlägig tätig gewesen sein.
+(2) Die Leiterin oder der Leiter der im Amt der Burgenländischen Landesregierung mit den Aufgaben der Kinder- und Jugendhilfe betrauten Organisationseinheit muss ein abgeschlossenes Universitätsstudium oder Fachhochschulstudium auf dem Gebiet der Rechtswissenschaft, der Sozialen Arbeit oder einer anderen einschlägigen sozial- oder humanwissenschaftlichen Fachrichtung verfügen. Mit juristischen Angelegenheiten im Rahmen der Fachaufsicht sowie mit Aufgaben der Rechtsvertretung in Unterhalts- und Abstammungsangelegenheiten dürfen nur rechtskundige Personen betraut werden.
+(3) Die leitende Sozialarbeiterin oder der leitende Sozialarbeiter in der Fachaufsicht des Amtes der Burgenländischen Landesregierung muss über eine abgeschlossene Ausbildung in Sozialer Arbeit (Akademie für Sozialarbeit oder Fachhochschulstudiengang Soziale Arbeit) sowie über eine mindestens fünfjährige Berufserfahrung verfügen und persönlich geeignet sein. Sie oder er muss überdies im Bereich der öffentlichen Kinder- und Jugendhilfe mindestens drei Jahre einschlägig tätig gewesen sein.
+(3a) Die Fachaufsicht und Fachberatung im Amt der Burgenländischen Landesregierung muss von Personen, welche über eine abgeschlossene Ausbildung in Sozialer Arbeit (Akademie für Sozialarbeit oder Fachhochschulstudiengang Soziale Arbeit) und über eine mindestens fünfjährige einschlägige Berufserfahrung verfügen, vollzogen werden. In begründeten Ausnahmefällen kann von den fachlichen Qualifikationskriterien für die Wahrnehmung der Fachaufsicht und Fachberatung nach eingehender Prüfung durch das Amt der Burgenländischen Landesregierung abgewichen werden.
 (4) Mit Aufgaben der Sozialarbeit dürfen nur folgende Personen betraut werden:
 - 1. Absolventinnen und Absolventen einer in der Republik Österreich gültigen Ausbildung für Sozialarbeit;
 - 2. Absolventinnen und Absolventen einer anerkannten gleichwertigen Ausbildung, die in einem anderen Staat erworben wurde.
-(5) Die Heranziehung sonstiger geeigneter Fachkräfte mit besonderen Kenntnissen, wie zB Absolventinnen und Absolventen von Ausbildungen auf dem Gebiet der Pädagogik, Familienpädagogik, Sozialpädagogik, Psychologie, Familienarbeit oder Erziehungswissenschaften, ist möglich.
-(6) Die Landesregierung hat den Studentinnen und Studenten von Fachhochschulstudienlehrgängen für Soziale Arbeit Möglichkeiten der praktischen Ausbildung zu ermöglichen.
-(7) Die Landesregierung hat die Weiterbildung des Fachpersonals sicherzustellen. Dabei hat sie die Erfordernisse der praktischen Arbeit zu berücksichtigen und entsprechende Veranstaltungen anzubieten. Sie kann den betroffenen Personenkreis zur Teilnahme an Fortbildungsveranstaltungen verpflichten.
-(8) Supervision ist sowohl in Gruppen als auch bei Bedarf einzeln in ausreichendem Ausmaß sicherzustellen.
+(5) Für die Leistungen im Rahmen der Unterstützung der Erziehung ist vorrangig Fachpersonal aus dem Bereich der Sozialen Arbeit und der Sozialpädagogik einzusetzen. Die Heranziehung sonstiger geeigneter Fachkräfte mit besonderen Kenntnissen, wie zB Absolventinnen und Absolventen von Ausbildungen auf dem Gebiet der Pädagogik, inklusiven Pädagogik, Erziehungs- und Bildungswissenschaft, Psychologie und Familienarbeit ist möglich.
+(6) Die Landesregierung hat den Studentinnen und Studenten von Fachhochschulstudienlehrgängen für Soziale Arbeit Möglichkeiten der praktischen Ausbildung zu gewähren.
+(7) Die Landesregierung hat eine regelmäßige, zumindest jährlich stattfindende Weiterbildung des Fachpersonals sicherzustellen. Dabei hat sie die Erfordernisse der praktischen Arbeit zu berücksichtigen und entsprechende Veranstaltungen anzubieten. Die betroffenen Personen sind zur Teilnahme an diesen Fortbildungsmaßnahmen verpflichtet.
+(8) Für das Personal der Bezirksverwaltungsbehörden ist Supervision in ausreichendem Ausmaß sicherzustellen. Die Teamsupervision hat verpflichtend zumindest einmal monatlich stattzufinden. Darüber hinaus ist bei Bedarf Einzelsupervision zu ermöglichen.
+(9) Im Referat Kinder- und Jugendhilfe des Amtes der Burgenländischen Landesregierung kann geeignetes Fachpersonal für den Bereich der Vergabe von Betreuungsplätzen und verwandter organisatorischer Aufgaben eingesetzt werden. Dieses Fachpersonal hat vorrangig eine abgeschlossene Ausbildung der Sozialarbeit oder Sozialpädagogik vorzuweisen und über Berufserfahrung im Bereich der Kinder- und Jugendhilfe zu verfügen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40024137","since":"2021-11-25","amended_by":"LGBl. Nr. 78/2021"} -->
+<!-- {"label":"§ 8","id":"LBG40029357","since":"2026-06-04","amended_by":"LGBl. Nr. 45/2026"} -->
 
 **§ 8**
 **Anerkennung von Ausbildungen**
@@ -140,8 +144,8 @@ Im Sinne dieses Gesetzes bedeuten die Begriffe:
 - 2. für die Ausübung zumindest eine nach Art. 11 lit. a der Richtlinie 2005/36/EG entsprechende Ausbildung absolviert wurde.
 Die einjährige Berufserfahrung darf nicht verlangt werden, wenn durch den Ausbildungsnachweis, über den die Antragstellerin oder der Antragsteller verfügt, ein reglementierter Ausbildungsnachweis belegt wird.
 (3) Folgende Personen fallen unter den Anwendungsbereich des Abs. 1 und 2, sofern sie unbeschränkten Zugang zum österreichischen Arbeitsmarkt haben:
-- 1. Unionsbürger, Staatsangehörige anderer Vertragsstaaten des EWR-Abkommens oder der Schweiz und deren begünstigte Angehörige,
-- 2. Staatsangehörige anderer Staaten, die Unionsbürgern aufgrund von Rechtsvorschriften und Verträgen im Rahmen der europäischen Integration oder aufgrund von Staatsverträgen hinsichtlich der Anerkennung von Berufsqualifikationen gleichgestellt sind.
+- 1. Unionsbürgerinnen und Unionsbürger, Staatsangehörige anderer Vertragsstaaten des EWR-Abkommens oder der Schweiz und deren begünstigte Angehörige,
+- 2. Staatsangehörige anderer Staaten, die Unionsbürgerinnen und Unionsbürgern aufgrund von Rechtsvorschriften und Verträgen im Rahmen der europäischen Integration oder aufgrund von Staatsverträgen hinsichtlich der Anerkennung von Berufsqualifikationen gleichgestellt sind.
 (4) Die in Abs. 1 und 2 genannte Ausbildung ist durch von den nach den Verwaltungsvorschriften des betreffenden Staates zuständigen Behörden ausgestellte Ausbildungs- oder Befähigungsnachweise nachzuweisen. Darin ist zu bescheinigen, dass die Antragstellerin oder der Antragsteller auf die Ausübung des betreffenden Berufes vorbereitet wurde. Die Ausbildung muss überwiegend in einem der in Abs. 1 genannten Staaten absolviert worden sein. Dies gilt nicht, wenn die betreffende Tätigkeit in einem nach Abs. 1 genannten Staat aufgrund einer von diesem anerkannten, in einem Drittstaat absolvierten Ausbildung zumindest drei Jahre lang vollzeitlich bzw. im Fall der Teilzeitbeschäftigung entsprechend länger ausgeübt wurde. Die Ausübung der Tätigkeit ist durch eine Bescheinigung des betreffenden Staates nachzuweisen.
 
 ## § 8a
@@ -197,13 +201,13 @@ Die Landesregierung kann der Antragstellerin oder dem Antragsteller die Absolvie
 In den Fällen des § 8a Abs. 2 und 4 bedarf es für die Anerkennung nicht der Absolvierung eines Anpassungslehrganges oder der Ablegung einer Ergänzungsprüfung, wenn die Antragstellerin oder der Antragsteller eine Ausbildung absolviert hat oder eine Prüfung abgelegt hat, die einem von der Europäischen Kommission nach Art. 49a Abs. 4 der Richtlinie 2005/36/EG festgelegten und von Österreich eingeführten gemeinsamen Ausbildungsrahmen oder einer Ausbildungsprüfung entspricht.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40024141","since":"2021-11-25","amended_by":"LGBl. Nr. 78/2021"} -->
+<!-- {"label":"§ 9","id":"LBG40029358","since":"2026-06-04","amended_by":"LGBl. Nr. 45/2026"} -->
 
 **§ 9**
 **Verschwiegenheitspflicht**
-(1) Die Mitarbeiterinnen und Mitarbeiter des Kinder- und Jugendhilfeträgers und der beauftragten privaten Kinder- und Jugendhilfeeinrichtungen sowie Pflegepersonen sind zur Verschwiegenheit über Tatsachen des Privat- und Familienlebens, die (werdende) Eltern oder sonst mit der Pflege und Erziehung betraute Personen, Familien, Kinder, Jugendliche und junge Erwachsene mittelbar oder unmittelbar betreffen und ausschließlich aus dieser Tätigkeit bekannt geworden sind, verpflichtet, sofern die Offenlegung nicht im überwiegenden berechtigten Interesse der betroffenen Kinder, Jugendlichen oder jungen Erwachsenen liegt.
-(2) Die Verschwiegenheitspflicht besteht auch nach Beendigung der Tätigkeit für den Kinder- und Jugendhilfeträger für die beauftragte private Kinder- und Jugendhilfeeinrichtung oder Pflegeperson weiter.
-(3) Die Verschwiegenheitspflicht besteht nicht gegenüber einem Kinder- und Jugendhilfeträger, den beauftragten privaten Kinder- und Jugendhilfeeinrichtungen, Pflegepersonen und der Kinder- und Jugendanwaltschaft.
+(1) Die Mitarbeiterinnen und Mitarbeiter des Kinder- und Jugendhilfeträgers und der beauftragten privaten Kinder- und Jugendhilfeeinrichtungen sowie Pflegepersonen und Krisenpflegepersonen sind zur Verschwiegenheit über Tatsachen des Privat- und Familienlebens, die (werdende) Eltern oder sonst mit der Pflege und Erziehung betraute Personen, Familien, Kinder, Jugendliche und junge Erwachsene mittelbar oder unmittelbar betreffen und ausschließlich aus dieser Tätigkeit bekannt geworden sind, verpflichtet, sofern die Offenlegung nicht im überwiegenden berechtigten Interesse der betroffenen Kinder, Jugendlichen oder jungen Erwachsenen liegt.
+(2) Die Verschwiegenheitspflicht besteht auch nach Beendigung der Tätigkeit für den Kinder- und Jugendhilfeträger für die beauftragte private Kinder- und Jugendhilfeeinrichtung, Pflegeperson oder Krisenpflegepersonen weiter.
+(3) Die Verschwiegenheitspflicht besteht nicht gegenüber einem Kinder- und Jugendhilfeträger, den beauftragten privaten Kinder- und Jugendhilfeeinrichtungen, Pflegepersonen, Krisenpflegepersonen und der Kinder- und Jugendanwaltschaft.
 (4) Die Verschwiegenheitspflicht besteht im Strafverfahren nicht gegenüber Auskunftsersuchen der Staatsanwaltschaften und ordentlichen Gerichte, die sich auf den konkreten Verdacht beziehen, dass Kinder und Jugendliche misshandelt, gequält, vernachlässigt oder sexuell missbraucht worden sind. Die Bestimmungen des § 51 Abs. 2 erster Satz und § 112 StPO sind sinngemäß anzuwenden.
 
 ## § 10
@@ -217,7 +221,7 @@ In den Fällen des § 8a Abs. 2 und 4 bedarf es für die Anerkennung nicht der A
 (4) Eltern oder sonst mit der Pflege und Erziehung betraute Personen und junge Erwachsene haben das Recht, Auskünfte über alle dem Kinder- und Jugendhilfeträger und den beauftragten privaten Kinder- und Jugendhilfeeinrichtungen bekannten Tatsachen ihres Privat- und Familienlebens zu erhalten, soweit durch die Erteilung der Auskunft nicht Interessen der betreuten Kinder und Jugendlichen oder überwiegende, berücksichtigungswürdige persönliche und berechtigte Interessen der Eltern oder sonst mit der Pflege und Erziehung betrauter Personen sowie anderer Personen gefährdet werden. Dieses Recht steht auch Personen zu, denen die Pflege und Erziehung aufgrund einer Erziehungshilfe ganz oder teilweise nicht mehr zukommt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40024143","since":"2021-11-25","amended_by":"LGBl. Nr. 78/2021"} -->
+<!-- {"label":"§ 11","id":"LBG40029359","since":"2026-06-04","amended_by":"LGBl. Nr. 45/2026"} -->
 
 **§ 11**
 **Verarbeitung personenbezogener Daten**
@@ -239,40 +243,41 @@ Sie sind weiters ermächtigt, zum Zweck der Eignungsbeurteilung ärztliche Attes
 - 1. Auskünfte nach der zentralen Gewaltschutzdatei gemäß § 58c Abs. 2 SPG
 sowie
 - 2. Auskünfte nach §§ 9 Abs. 1 Z 3 und 9a Abs. 2 Z 1 Strafregistergesetz 1968.
-(3b) Daten, die gemäß Abs. 1 und 2 verwendet werden, dürfen nur zu den in Abs. 1 bis 3 genannten Zwecken an andere Kinder- und Jugendhilfeträger, andere Kostenträger und Gerichte sowie zur Erteilung von Auskünften gemäß § 10 übermittelt werden.
+(3b) Daten, die gemäß Abs. 1 und 2 verwendet werden, dürfen nur zu den in Abs. 1 bis 3 genannten Zwecken an andere Kinder- und Jugendhilfeträger, andere Kostenträgerinnen und Kostenträger und Gerichte sowie zur Erteilung von Auskünften gemäß § 10 übermittelt werden.
 (4) Die Landesregierung und die Bezirksverwaltungsbehörden sind im Rahmen ihrer Zuständigkeit nach diesem Gesetz ermächtigt, die für die Vollziehung dieses Gesetzes erforderlichen personenbezogenen Daten gemeinsam zu verarbeiten. In diesem Fall obliegt die Erfüllung von Informations-, Auskunfts-, Berichtigungs-, Löschungs- und sonstigen Pflichten nach der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, zuletzt berichtigt durch ABl. Nr. L 74 vom 04.03.2021 S. 35, jedem Verantwortlichen hinsichtlich jener personenbezogenen Daten, die im Zusammenhang mit den von ihm wahrgenommenen Aufgaben verarbeitet werden. Nimmt eine betroffene Person ein Recht nach der DSGVO gegenüber einem gemäß dem zweiten Satz unzuständigen Verantwortlichen wahr, ist sie an den zuständigen Verantwortlichen zu verweisen.
-(5) Die privaten Kinder- und Jugendhilfeeinrichtungen sind ermächtigt, personenbezogene Daten nach Abs. 1 zu verwenden, soweit dies zur Erbringung von Leistungen im Sinne dieses Gesetzes im Einzelfall erforderlich ist.
+(5) Die privaten Kinder- und Jugendhilfeeinrichtungen, Pflegepersonen und Krisenpflegepersonal sind ermächtigt, personenbezogene Daten nach Abs. 1 zu verwenden, soweit dies zur Erbringung von Leistungen im Sinne dieses Gesetzes im Einzelfall erforderlich ist.
 (6) Die verarbeiteten personenbezogenen Daten dürfen nur so lange aufbewahrt werden, als es für die Zwecke, für die sie verarbeitet wurden, erforderlich ist. In anonymisierter Form dürfen die verarbeiteten personenbezogenen Daten zu Statistikzwecken unbegrenzt aufbewahrt werden.
 (7) Zur Sicherstellung kontinuierlicher Leistungen der Kinder- und Jugendhilfe, zur Nachvollziehbarkeit allfälliger - auch früherer - Vorgänge, zum Zwecke der Aufsicht sowie der Durchführung von Planung, Forschung und Steuerung darf die Verwendung der in Abs. 1 bis 3 sowie in § 40 B-KJHG 2013 genannten Daten in Form eines Informationsverbundsystems erfolgen. Der Zugriff auf besondere Kategorien personenbezogener Daten darf nur für die Leistung(en) möglich sein, für deren Leistungserbringung sie erfasst wurden. Diese Daten dürfen nur für den Zweck verwendet werden, für den sie aufgenommen wurden. Verantwortliche sind die Bezirksverwaltungsbehörden und die Landesregierung, Auftragsverarbeiter ist die Landesregierung. Zugriff und Veränderung der Daten sind zu protokollieren. Unrichtige Daten müssen richtiggestellt oder gänzlich gelöscht werden. Sensible Daten dürfen nur verschlüsselt übermittelt werden. Missbräuchlicher Zugriff durch Nichtbefugte ist durch geeignete technische und organisatorische Maßnahmen zu verhindern.
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"LBG40024164","since":"2021-11-25","amended_by":"LGBl. Nr. 78/2021"} -->
+<!-- {"label":"§ 11a","id":"LBG40029360","since":"2026-06-04","amended_by":"LGBl. Nr. 45/2026"} -->
 
 **§ 11a**
 **Verarbeitung personenbezogener Daten durch private Kinder- und Jugendhilfeeinrichtungen**
 (1) Beauftragte private Kinder- und Jugendhilfeeinrichtungen sind ermächtigt, folgende personenbezogenen Daten von Kindern, Jugendlichen und jungen Erwachsenen, mit ihnen verwandten oder verschwägerten Personen, Personen, die mit ihnen im gemeinsamen Haushalt leben, Bezugspersonen sowie ganz oder teilweise mit der Obsorge für die Kinder und Jugendlichen betrauten Personen zum Zweck der Zusammenarbeit, zur Dokumentation gemäß § 12 und zur Leistungsabrechnung zu verarbeiten, soweit dies im überwiegenden berechtigten Interesse der Kinder, Jugendlichen und jungen Erwachsenen erforderlich ist:
 - 1. Name, ehemalige Namen, Geburts- und andere Personenstandsdaten, Geburtsort, Geschlecht, Adresse, Telefonnummern, E-Mail-Adressen, Familienstand, Gesundheitsdaten, Ausbildung und Beschäftigung, Sozialversicherungsnummer, Staatsangehörigkeit, Art der Beziehung, besondere Kategorien personenbezogener Daten;
 - 2. Art, Umfang, Grund und Verlauf der Erziehungshilfe, der Hilfe für junge Erwachsene und der Sozialen Dienste, anlassbezogene Gutachten und Stellungnahmen.
-(2) Beauftragte private Kinder- und Jugendhilfeeinrichtungen sind ermächtigt - Name, Bearbeiter, Aktenzeichen des auftraggebenden Kinder- und Jugendhilfeträgers, Art, Anzahl, Dauer, Tarife und Kosten der erbrachten Leistungen als personenbezogene Daten und Daten vom Auftrag gebenden Kinder- und Jugendhilfeträger zur Leistungserbringung und Leistungsabrechnung zu verarbeiten.
+(2) Beauftragte private Kinder- und Jugendhilfeeinrichtungen sind ermächtigt - Name, Bearbeiterin und Bearbeiter, Aktenzeichen des auftraggebenden Kinder- und Jugendhilfeträgers, Art, Anzahl, Dauer, Tarife und Kosten der erbrachten Leistungen als personenbezogene Daten und Daten vom Auftrag gebenden Kinder- und Jugendhilfeträger zur Leistungserbringung und Leistungsabrechnung zu verarbeiten.
 (3) Beauftragte private Kinder- und Jugendhilfeeinrichtungen haben Datensicherheitsmaßnahmen zu treffen. Jedenfalls sind alle Datenverarbeitungen zu protokollieren. Besondere Kategorien personenbezogener und strafrechtlich relevanter Daten dürfen nur verschlüsselt übermittelt werden.
 (4) Beauftragte private Kinder- und Jugendhilfeeinrichtungen sind berechtigt, Daten gemäß Abs. 1 und 2 an den Kinder- und Jugendhilfeträger und an andere private Kinder- und Jugendhilfeeinrichtungen, Gerichte sowie Einrichtungen und Personen, die in der Begutachtung, Betreuung und Behandlung von Kindern und Jugendlichen tätig sind oder tätig werden sollen, im Einzelfall zu übermitteln, sofern dies im überwiegenden berechtigten Interesse der Kinder, Jugendlichen und jungen Erwachsenen erforderlich ist.
 (5) Die gemäß Abs. 1 und 2 verarbeiteten Daten dürfen Gerichten nur soweit übermittelt werden, als diese zur Durchführung der jeweiligen Verfahren erforderlich sind und das Kindeswohl oder Verschwiegenheitspflichten der Weitergabe der Daten nicht entgegenstehen.
+(6) Die Bestimmungen des Abs. 1 bis 5 gelten für Pflegepersonen und Krisenpflegepersonen sinngemäß.
 
 ## § 11b
-<!-- {"label":"§ 11b","id":"LBG40024165","since":"2021-11-25","amended_by":"LGBl. Nr. 78/2021"} -->
+<!-- {"label":"§ 11b","id":"LBG40029361","since":"2026-06-04","amended_by":"LGBl. Nr. 45/2026"} -->
 
 **§ 11b**
 **Aufbewahrung von Daten**
 (1) Die verarbeiteten Daten gemäß §§ 11 und 11a sowie die Dokumentation gemäß § 12 sind bis zehn Jahre nach Erreichung der Volljährigkeit des betroffenen Kindes oder Jugendlichen aufzubewahren. Vom oder vor dem Kinder- und Jugendhilfeträger beurkundete Niederschriften und Erklärungen in Abstammungs-, Unterhalts- und Kostenersatzangelegenheiten und Vereinbarungen über die Gewährung, Veränderung und Beendigung von Erziehungshilfen sind dauerhaft aufzubewahren.
 (2) Verarbeitete Daten und die Dokumentation über die Vermittlung von Adoptivkindern sind 50 Jahre ab rechtskräftiger Bewilligung der Adoption aufzubewahren.
-(3) Das Recht auf Löschung der personenbezogenen Daten der betroffenen Person gemäß Art. 17 DSGVO besteht erst nach Erreichung der in Abs. 1 und 2 genannten Fristen. Vor Löschung der Daten sind die betroffenen Personen gemäß Abs. 1 nach Möglichkeit und gemäß Art. 19 DSGVO auch die Empfänger von personenbezogenen Daten zu informieren, es sei denn, dies erweist sich als unmöglich oder ist mit einem unverhältnismäßigen Aufwand verbunden.
+(3) Das Recht auf Löschung der personenbezogenen Daten der betroffenen Person gemäß Art. 17 DSGVO besteht erst nach Erreichung der in Abs. 1 und 2 genannten Fristen. Vor Löschung der Daten sind die betroffenen Personen gemäß Abs. 1 nach Möglichkeit und gemäß Art. 19 DSGVO auch die Empfängerinnen und Empfänger von personenbezogenen Daten zu informieren, es sei denn, dies erweist sich als unmöglich oder ist mit einem unverhältnismäßigen Aufwand verbunden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40024144","since":"2021-11-25","amended_by":"LGBl. Nr. 78/2021"} -->
+<!-- {"label":"§ 12","id":"LBG40029362","since":"2026-06-04","amended_by":"LGBl. Nr. 45/2026"} -->
 
 **§ 12**
 **Dokumentation**
-(1) Die Organe der Kinder- und Jugendhilfe und die beauftragten privaten Kinder- und Jugendhilfeeinrichtungen haben über die erbrachten Leistungen eine schriftliche Dokumentation zur Qualitätssicherung und für Zwecke der Aufsicht zu führen.
+(1) Die Organe der Kinder- und Jugendhilfe und die beauftragten privaten Kinder- und Jugendhilfeeinrichtungen haben über die erbrachten Leistungen eine schriftliche Dokumentation zur Qualitätssicherung und für Zwecke der Aufsicht zu führen. Die Erstellung dieser Dokumentation soll automationsunterstützt erfolgen.
 (2) Die Dokumentation hat jedenfalls Angaben über betroffene Stellen, Leistungserbringerinnen und Leistungserbringer, verantwortliche und beigezogene Fachleute sowie Art, Umfang und Dauer der erbrachten Leistungen zu enthalten.
 (3) Die Dokumentation über Leistungen hat darüber hinaus jedenfalls Angaben zum Inhalt von Gefährdungsmitteilungen, Art und Umfang der festgestellten Gefährdung, Sozialanamnese und die aktuelle soziale Situation der betroffenen Kinder und Jugendlichen, Inhalte und Evaluierung des Hilfeplans sowie Daten von Auskunftspersonen zu enthalten.
 (4) Die Landesregierung und die beauftragten privaten Kinder- und Jugendhilfeeinrichtungen haben organisatorische Vorkehrungen zu treffen, die den Schutz der Geheimhaltungsinteressen der betroffenen Personen garantieren. Einsicht in die Dokumentation kann nur im Rahmen der Auskunftsrechte gemäß §§ 10 und 36 Abs. 7 gewährt werden.
@@ -282,7 +287,7 @@ sowie
 Die Dokumentation von beauftragen privaten Kinder- und Jugendhilfeeinrichtungen über erbrachte Leistungen ist nach Beendigung dieser Leistungen an die zuständige Bezirksverwaltungsbehörde zu übergeben und der dortigen Dokumentation anzuschließen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40024145","since":"2021-11-25","amended_by":"LGBl. Nr. 78/2021"} -->
+<!-- {"label":"§ 13","id":"LBG40029363","since":"2026-06-04","amended_by":"LGBl. Nr. 45/2026"} -->
 
 **3. Abschnitt**
 **Systemleistungen**
@@ -295,18 +300,19 @@ Die Dokumentation von beauftragen privaten Kinder- und Jugendhilfeeinrichtungen 
 - 2. Fachkräfte und sonstige geeignete Personen in der notwendigen Anzahl zur Verfügung stehen,
 - 3. geeignete Räumlichkeiten, insbesondere hinsichtlich Lage, Größe, Anzahl, Ausgestaltung und Ausstattung, sowie entsprechende Freiflächen zur Verfügung stehen,
 - 4. die wirtschaftlichen Voraussetzungen für die Errichtung und den Bestand der Einrichtung gesichert sind und Kostenabgeltungen nach diesem Landesgesetz wirtschaftlich, sparsam und zweckmäßig verwendet werden,
-- 5. für eine förderliche und altersgerechte Erziehung der Kinder und Jugendlichen vorgesorgt ist und
-- 6. ein Bedarf an einer solchen Einrichtung besteht.
+- 5. für eine förderliche und altersgerechte Erziehung der Kinder und Jugendlichen vorgesorgt ist,
+- 6. ein Bedarf an einer solchen Einrichtung besteht und
+- 7. ein Nachweis der gemeinnützigen Tätigkeit vorliegt.
 (3a) Der Bedarf gemäß Z 6 ist als gegeben anzusehen, wenn unter Bedachtnahme auf die örtlichen und regionalen Bedürfnisse eine Nachfrage nach einer solchen privaten Kinder- und Jugendhilfeeinrichtung besteht und die Nachfrage nicht durch bereits bestehende Einrichtungen befriedigt werden kann.
-(4) Über die Leistungserbringung durch geeignete private Kinder- und Jugendhilfeeinrichtungen können schriftliche Leistungsverträge abgeschlossen werden. Darin sind festzulegen:
+(4) Über die Leistungserbringung durch geeignete private Kinder- und Jugendhilfeeinrichtungen müssen schriftliche Leistungsverträge abgeschlossen werden. Darin sind festzulegen:
 - 1. Grundsätze, Art und Umfang sowie Bedingungen der Leistungserbringung;
 - 2. Höhe der Entgelte und die Grundlagen für deren Bemessung;
 - 3. Dauer des Leistungsvertrages.
-(5) Private Kinder- und Jugendhilfeeinrichtungen sowie deren Leistungserbringung unterliegen der Aufsicht der Landesregierung. Werden Mängel festgestellt, ist deren Behebung mittels Bescheid aufzutragen. Werden diese Mängel nicht fristgerecht behoben oder liegen die Eignungsvoraussetzungen nicht mehr vor, ist die Eignungsfeststellung mittels Bescheid zu widerrufen.
+(5) Private Kinder- und Jugendhilfeeinrichtungen sowie deren Leistungserbringung unterliegen der Aufsicht der Landesregierung. Werden Mängel festgestellt, ist deren Behebung mittels Bescheid aufzutragen. Werden diese Mängel nicht fristgerecht behoben, sind die Strafbestimmungen gemäß § 45 anzuwenden oder ist die Schließung per Bescheid anzuordnen.
 (6) Private Kinder- und Jugendhilfeeinrichtungen sind verpflichtet, im Rahmen des Eignungsfeststellungsverfahrens, der Aufsicht sowie der Leistungserbringung der Landesregierung und der Bezirksverwaltungsbehörde die erforderlichen Auskünfte zu erteilen, notwendige Dokumente vorzulegen, die Kontaktaufnahme mit den betreuten Kindern, Jugendlichen und jungen Erwachsenen zu ermöglichen und die Begehung der verwendeten Räumlichkeiten zuzulassen. Weiters ist Einschau in die Akten, Bilanzen sowie Gewinn- und Verlustrechnungen zu gewähren.
 (7) Private Kinder- und Jugendhilfeeinrichtungen sind verpflichtet, die Daten der betreuten Kinder, Jugendlichen und jungen Erwachsenen sowie des Personals in anonymisierter Form sowie auf die Einrichtung bezogene Daten und Verrechnungsdaten ohne unnötigen Aufschub vollständig und wahrheitsgemäß statistisch zu erfassen und Änderungen der Daten laufend zu aktualisieren.
 (8) Bei Einzelpersonen, die mit der Erbringung von Leistungen beauftragt werden, kann von einer Eignungsbeurteilung im Sinne des Abs. 3 abgesehen werden, wenn diese aufgrund der berufsrechtlichen Vorschriften vorliegt. Eine Strafregisterbescheinigung ist jedenfalls vorzulegen.
-(9) Die Eignungsfeststellung einer privaten Kinder- und Jugendhilfeeinrichtung erlischt, wenn die Einrichtung länger als sechs Monate nicht mehr betrieben wurde oder der Rechtsträger nicht mehr existiert. Die beabsichtigte gänzliche oder teilweise Einstellung des Betriebs ist der Landesregierung drei Monate vorher anzuzeigen.
+(9) Die Eignungsfeststellung einer privaten Kinder- und Jugendhilfeeinrichtung erlischt, wenn die Einrichtung länger als sechs Monate nicht mehr betrieben wurde oder länger als sechs Monate keine burgenländischen Kinder und Jugendlichen betreut wurden und die Einrichtung in diesem Zeitraum die Zuweisung eines Kindes oder eines Jugendlichen oder einer Jugendlichen aus dem Burgenland unbegründet abgelehnt hat oder die Rechtsträgerin oder der Rechtsträger nicht mehr existiert. Eine Ablehnung ist dann unbegründet, wenn die Einrichtung die Betreuung eines Kindes oder einer Jugendlichen oder eines Jugendlichen trotz fachlicher und infrastruktureller Voraussetzungen ablehnt. Die beabsichtigte gänzliche oder teilweise Einstellung des Betriebs ist der Landesregierung drei Monate vorher anzuzeigen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"LBG40024146","since":"2021-11-25","amended_by":"LGBl. Nr. 78/2021"} -->
@@ -360,7 +366,7 @@ Die Dokumentation von beauftragen privaten Kinder- und Jugendhilfeeinrichtungen 
 (3) Die Daten sind für das Berichtsjahr zusammenzufassen und in einem Kinder- und Jugendhilfebericht zu veröffentlichen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40024149","since":"2021-11-25","amended_by":"LGBl. Nr. 78/2021"} -->
+<!-- {"label":"§ 18","id":"LBG40029364","since":"2026-06-04","amended_by":"LGBl. Nr. 45/2026"} -->
 
 **4. Abschnitt**
 **Soziale Dienste**
@@ -373,7 +379,7 @@ Die Dokumentation von beauftragen privaten Kinder- und Jugendhilfeeinrichtungen 
 - 3. Hilfen für Familien, Kinder, Jugendliche und junge Erwachsene in Problem- und in Krisensituationen;
 - 4. teilstationäre Unterstützungsangebote für Familien, Kinder, Jugendliche und junge Erwachsene;
 - 5. Aus- und Fortbildung für Pflegepersonen, Krisenpflegepersonen, Adoptivwerberinnen und Adoptivwerber;
-- 6. stationäre Plätze zur Pflege und Erziehung von Kindern und Jugendlichen;
+- 6. stationäre Plätze zur Pflege und Erziehung von Kindern, Jugendlichen und jungen Erwachsenen;
 - 7. stationäre Plätze zur Krisenintervention;
 - 8. stationäre Betreuung von Eltern mit Kindern und Jugendlichen in Notsituationen;
 - 9. Sozialarbeit der Kinder- und Jugendhilfe an Schulen als Schulverbindungsdienst in Abstimmung mit der Schulverwaltung;
@@ -391,7 +397,7 @@ Die Dokumentation von beauftragen privaten Kinder- und Jugendhilfeeinrichtungen 
 (2) Die Bewilligung einer stationären oder teilstationären Einrichtung zur Pflege und Betreuung von Kindern und Jugendlichen ist erforderlich und von der Landesregierung auf Antrag zu erteilen, wenn die Eignung der Einrichtung (§ 20 Abs. 8) gegeben ist.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG40024150","since":"2021-11-25","amended_by":"LGBl. Nr. 78/2021"} -->
+<!-- {"label":"§ 20","id":"LBG40029365","since":"2026-06-04","amended_by":"LGBl. Nr. 45/2026"} -->
 
 **§ 20**
 **Voraussetzungen und Verfahren**
@@ -404,11 +410,13 @@ Die Dokumentation von beauftragen privaten Kinder- und Jugendhilfeeinrichtungen 
 - 6. ein fachlich fundiertes Konzept, das jedenfalls die Anzahl, Qualifikation und Funktion der Bediensteten und Art sowie Umfang der Betreuung, Pflege und Versorgung zu enthalten hat;
 - 7. die Anzahl der Kinder, Jugendlichen und jungen Erwachsenen, die gepflegt und betreut werden sollen;
 - 8. den Nachweis der fachlichen Eignung der Antragstellerin oder des Antragstellers für den Betrieb der beantragten Einrichtung;
-- 9. ein Gewaltpräventionskonzept sowie ein sexualpädagogisches Konzept.
+- 9. ein Gewaltpräventionskonzept sowie ein sexualpädagogisches Konzept;
+- 10. den Nachweis der gemeinnützigen Tätigkeit.
 (1a) Voraussetzung für die Feststellung der Eignung ist die Erfüllung der räumlichen, personellen, ausstattungsmäßigen, therapeutischen und organisatorischen Voraussetzungen gemäß der von der Landesregierung gemäß § 20 Abs. 8 zu erlassenden Verordnung.
 (2) Der Bedarf gemäß Abs. 1 Z 1 ist als gegeben anzusehen, wenn unter Bedachtnahme auf die regionalen Bedürfnisse eine Nachfrage nach einer sozialpädagogischen Einrichtung besteht und die Nachfrage nicht durch bereits bestehende Einrichtungen befriedigt werden kann.
 (3) Mindestens vier Kinder und Jugendliche müssen in einer stationären oder teilstationären Einrichtung betreut werden können. Nur in fachlich begründbaren Fällen kann die Mindestzahl von vier Kindern und Jugendlichen unterschritten werden.
 (4) Der Antrag gemäß Abs. 1 ist ohne mündliche Verhandlung zurückzuweisen, wenn trotz Erteilung eines Verbesserungsauftrages nicht fristgerecht die in Abs. 1 genannten Unterlagen erbracht werden. Ist auf Grund der vorgelegten Unterlagen ersichtlich, dass es für die Erteilung der Bewilligung an den Voraussetzungen mangelt, ist der Antrag abzuweisen.
+(4a) Bevor die Eignung der Einrichtung bescheidmäßig festgestellt werden kann, hat die Betreiberin oder der Betreiber den Nachweis über die Führung der Einrichtung bei Zufluss von Landesmitteln auf Grundlage einer Kostenvereinbarung gemäß § 22a zu erbringen.
 (5) In allen anderen Fällen hat der Erteilung der Bewilligung eine mündliche Verhandlung vorauszugehen, wenn dies von der Landesregierung im Sinne der Verfahrensökonomie für nötig erachtet wird. In diesem Fall sind zur mündlichen Verhandlung neben der Antragstellerin oder dem Antragsteller auch die erforderlichen Sachverständigen sowie die Standortgemeinde zu laden.
 (6) Änderungen einer bereits erteilten Bewilligung sind der Landesregierung unter Anschluss der damit in Zusammenhang stehenden Unterlagen anzuzeigen. Anzuzeigende Änderungen sind jedenfalls:
 - 1. Wechsel der Betreiberin oder des Betreibers;
@@ -416,10 +424,10 @@ Die Dokumentation von beauftragen privaten Kinder- und Jugendhilfeeinrichtungen 
 - 3. Ersatz der von der Bewilligung umfassten infrastrukturellen technischen Ausrüstung;
 - 4. Eine Einstellung des Betriebes durch die Betreiberin oder den Betreiber. Mit dieser Anzeige erlischt die Bewilligung.
 Liegen hinsichtlich Z 1 und 2 die persönlichen Voraussetzungen nicht vor, so hat die Behörde innerhalb von sechs Wochen den Wechsel zu untersagen.
-(7) Werden bei beantragten Änderungen einer bereits erteilten Bewilligung die Interessen der Kinder- und Jugendhilfe gefährdet, ist ein Bewilligungsverfahren durchzuführen. Änderungen gemäß Abs. 6 Z 1 bis 3 bleiben davon unberührt.
+(7) Werden bei beantragten Änderungen einer bereits erteilten Bewilligung die Interessen der Kinder- und Jugendhilfe gefährdet, ist ein Bewilligungsverfahren durchzuführen.
 (8) Die Landesregierung hat durch Verordnung die Mindestanforderungen hinsichtlich räumlicher, personeller, ausstattungsmäßiger, therapeutischer und organisatorischer Voraussetzungen festzulegen.
 (8a) Ebenso kann die Landesregierung durch Verordnung Leistungsbeschreibungen und auch Leistungsentgelte (insbesondere Tagsätze) für vom Kinder- und Jugendhilfeträger beauftragte Leistungen in Burgenländischen Kinder- und Jugendhilfeeinrichtungen regeln.
-(9) Die Aufnahme von Kindern und Jugendlichen aus anderen Bundesländern oder aus dem Ausland bedarf der vorherigen schriftlichen Zustimmung der Landesregierung, wenn die Anzahl der Kinder und Jugendlichen aus anderen Bundesländern oder aus dem Ausland in den im Burgenland gelegenen stationären Einrichtungen der jeweiligen Betreiberin oder des jeweiligen Betreibers zum Zeitpunkt der Aufnahme 15% der Gesamtzahl aller betreuten Kinder und Jugendlichen übersteigt. Die Zustimmung setzt ein begründetes Ersuchen des jeweiligen Kinder- und Jugendhilfeträgers des anderen Bundeslandes oder des ausländischen Staates voraus und ist zu erteilen, wenn die Kinder und Jugendlichen zu Personen mit einem Hauptwohnsitz in räumlicher Nähe zur Einrichtung eine Beziehung haben, die für die Entwicklung und Betreuung der Kinder und Jugendlichen wichtig ist. Darüber hinaus kann bei Vorliegen sonstiger wichtiger Gründe die Zustimmung im Einzelfall über begründeten Antrag des jeweiligen Kinder- und Jugendhilfeträgers des anderen Bundeslandes oder des anderen ausländischen Staates erteilt werden.
+(9) Die Aufnahme von Kindern und Jugendlichen aus anderen Bundesländern oder aus dem Ausland bedarf der vorherigen schriftlichen Zustimmung des Amtes der Landesregierung, wenn die Anzahl der Kinder und Jugendlichen aus anderen Bundesländern oder aus dem Ausland in den im Burgenland gelegenen stationären Einrichtungen der jeweiligen Betreiberin oder des jeweiligen Betreibers zum Zeitpunkt der Aufnahme 15% der Gesamtzahl aller betreuten Kinder und Jugendlichen übersteigt. Die Zustimmung setzt ein begründetes Ersuchen des jeweiligen Kinder- und Jugendhilfeträgers des anderen Bundeslandes oder des ausländischen Staates voraus und ist zu erteilen, wenn die Kinder und Jugendlichen zu Personen mit einem Hauptwohnsitz in räumlicher Nähe zur Einrichtung eine Beziehung haben, die für die Entwicklung und Betreuung der Kinder und Jugendlichen wichtig ist. Darüber hinaus kann bei Vorliegen sonstiger wichtiger Gründe die Zustimmung im Einzelfall über begründeten Antrag des jeweiligen Kinder- und Jugendhilfeträgers des anderen Bundeslandes oder des anderen ausländischen Staates erteilt werden.
 
 ## § 21
 <!-- {"label":"§ 21","id":"LBG40024151","since":"2021-11-25","amended_by":"LGBl. Nr. 78/2021"} -->
@@ -428,6 +436,41 @@ Liegen hinsichtlich Z 1 und 2 die persönlichen Voraussetzungen nicht vor, so ha
 **Feststellung der Eignung, Betriebsaufnahme**
 (1) Die Eignung der Einrichtung ist mit Bescheid festzustellen und es sind im Hinblick auf den Zweck der Einrichtung die notwendigen fachlichen Auflagen vorzuschreiben. Die Bewilligung kann auch befristet und an Bedingungen geknüpft erteilt werden. Dies gilt auch für Änderungen bereits erteilter Errichtungs- und Betriebsbewilligungen.
 (2) Die Betriebsaufnahme der Einrichtung ist durch die Betreiberin oder den Betreiber der Behörde schriftlich unter Anschluss einer Bestätigung eines fachlich einschlägigen Sachverständigen über die Erfüllung der einzelnen im Bewilligungsbescheid vorgeschriebenen Bedingungen und Auflagen anzuzeigen. Die Verantwortung für die Richtigkeit der Bestätigungen trägt die Ausstellerin oder der Aussteller.
+
+## § 21a
+<!-- {"label":"§ 21a","id":"LBG40029376","since":"2026-06-04","amended_by":"LGBl. Nr. 45/2026"} -->
+
+**§ 21a**
+**Vorläufige Inbetriebnahme einer teilstationären oder stationären Einrichtung zur Sicherstellung der Versorgung in dringenden Bedarfsfällen**
+(1) Eine teilstationäre oder stationäre Einrichtung kann in dringenden Fällen auf Antrag der Betreiberin oder des Betreibers vorläufig für den Betrieb bewilligt werden, wenn
+- 1. ein akuter Versorgungsbedarf besteht, der nicht durch bestehende Einrichtungen gedeckt werden kann,
+- 2. die grundlegende fachliche, personelle und räumliche Eignung der Einrichtung gegeben ist und ein zeitlich begrenzter Übergangsbescheid gemäß § 21b erteilt wird.
+(2) Der vorläufige Betrieb ist befristet zu bewilligen und darf maximal sechs Monate andauern. Er kann auf begründeten Antrag einmalig höchstens um drei Monate verlängert werden.
+
+## § 21b
+<!-- {"label":"§ 21b","id":"LBG40029377","since":"2026-06-04","amended_by":"LGBl. Nr. 45/2026"} -->
+
+**§ 21b**
+**Übergangsbescheid**
+(1) Die Landesregierung erteilt in dringenden Fällen auf Antrag der Betreiberin oder des Betreibers einen Übergangsbescheid zur vorläufigen Inbetriebnahme einer teilstationären oder stationären Einrichtung, in dem folgende Punkte festzulegen sind
+- 1. der zeitliche Geltungsbereich,
+- 2. konkrete Auflagen zur Sicherstellung des Kindeswohls,
+- 3. Fristen zur Vorlage noch fehlender Unterlagen
+- 4. Maßnahmen der fachlichen und organisatorischen Aufsicht.
+(2) Wird innerhalb der festgelegten Frist keine Bewilligung gemäß § 19 Abs 2 erteilt, endet der vorläufige Betrieb automatisch, ohne dass es der Ausstellung eines weiteren Bescheides bedarf.
+(3) Bei Gefahr in Verzug oder bei Gefährdung des Kindeswohls ist die Landesregierung berechtigt, den vorläufigen Betrieb unverzüglich bescheidmäßig zu untersagen.
+(4) Die vorläufig betriebene teilstationäre oder stationäre Einrichtung wird in angemessenen Abständen durch die Landesregierung überprüft.
+
+## § 21c
+<!-- {"label":"§ 21c","id":"LBG40029378","since":"2026-06-04","amended_by":"LGBl. Nr. 45/2026"} -->
+
+**§ 21c**
+**Änderung der Eignung oder Rechtsform der Einrichtung**
+(1) Eine wesentliche Änderung der fachlichen oder konzeptionellen Ausrichtung einer stationären Einrichtung bedarf der vorherigen schriftlichen Anzeige.
+(2) Die Änderung gemäß Abs. 1 darf erst umgesetzt werden, nachdem die fortbestehende Eignung durch die Landesregierung bescheidmäßig festgestellt wurde. Bei der Feststellung ist insbesondere zu prüfen, ob das fachliche Konzept, die personelle Ausstattung und Qualifikation sowie die räumlichen und organisatorischen Voraussetzungen den gesetzlichen Anforderungen entsprechen.
+(3) Wird durch eine Änderung die Einrichtung oder das Betreuungsangebot in seinen Wesenszügen verändert, kann die Landesregierung die Erteilung einer neuen Bewilligung oder die Anpassung bestehender Auflagen verlangen.
+(4) Änderungen ohne vorangegangene Anzeige oder ohne vorangegangene Feststellung der Eignung gelten als wesentliche Abweichung von der Bewilligung und der Betrieb der Einrichtung oder des Betreuungsangebotes kann mit sofortiger Wirkung durch die Landesregierung untersagt werden.
+(5) Eine Änderung der Rechtsform der Betreiberin oder des Betreibers ist dem Amt der Burgenländischen Landesregierung unter Anschluss der erforderlichen Unterlagen, insbesondere durch Vorlage entsprechender Rechtsakte und Strafregisterbescheinigungen, anzuzeigen. Bestehen keine Bedenken hinsichtlich der Eignung der neuen Betreiberin oder des neuen Betreibers, hat das Amt der Burgenländischen Landesregierung die Änderung schriftlich zur Kenntnis zu nehmen. Damit gehen alle aus der Betriebsbewilligung sich ergebenden Rechte und Pflichten auf die Rechtsnachfolgerin oder den Rechtsnachfolger über. Im Falle der Ablehnung oder der Notwendigkeit der Vorschreibung neuer Auflagen ist ein Bescheid zu erlassen.
 
 ## § 22
 <!-- {"label":"§ 22","id":"LBG40014900","since":"2013-12-01"} -->
@@ -439,14 +482,42 @@ Liegen hinsichtlich Z 1 und 2 die persönlichen Voraussetzungen nicht vor, so ha
 (3) Leistungserbringerinnen und Leistungserbringer sind verpflichtet, im Rahmen des Bewilligungsverfahrens, der Aufsicht und der Leistungserbringung dem Kinder- und Jugendhilfeträger die erforderlichen Auskünfte zu erteilen, notwendige Dokumente vorzulegen sowie die Kontaktaufnahme mit den betreuten Kindern und Jugendlichen und die Besichtigung der Räumlichkeiten zuzulassen.
 (4) Wird eine stationäre oder teilstationäre Einrichtung ohne die erforderliche Bewilligung betrieben, hat die Aufsichtsbehörde unverzüglich die Verbringung der dort betreuten Kinder und Jugendlichen zu veranlassen.
 
+## § 22a
+<!-- {"label":"§ 22a","id":"LBG40029379","since":"2026-06-04","amended_by":"LGBl. Nr. 45/2026"} -->
+
+**§ 22a**
+**Kostenvereinbarungen**
+(1) Zwischen den Betreiberinnen und Betreibern von Kinder- und Jugendeinrichtungen und der Landesregierung sind Kostenvereinbarungen, insbesondere zur Abgeltung von Personal- und Sachkosten für den Betrieb einer Kinder- und Jugendhilfeeinrichtung, abzuschließen.
+(2) Die Landesregierung kann nähere Bestimmungen für den Abschluss von Kostenvereinbarungen durch Richtlinien festlegen. Die Richtlinien sind im Landesamtsblatt zu veröffentlichen.
+(3) Auf den Abschluss einer Kostenvereinbarung besteht kein Rechtsanspruch.
+
+## § 22b
+<!-- {"label":"§ 22b","id":"LBG40029380","since":"2026-06-04","amended_by":"LGBl. Nr. 45/2026"} -->
+
+**§ 22b**
+**Schließung der Einrichtung**
+(1) Die Betreiberin oder der Betreiber einer teilstationären oder stationären Einrichtung hat die beabsichtige dauerhafte Einstellung des Betriebes der Landesregierung mindestens sechs Monate vor dem vorgesehenen Schließungszeitpunkt schriftlich anzuzeigen.
+(2) Die Anzeige gemäß Abs. 1 hat insbesondere zu enthalten:
+- 1. die Gründe der Schließung,
+- 2. ein Konzept zur Sicherstellung der Weiterbetreuung der betroffenen Kinder und Jugendlichen,
+- 3. Angaben zu geplanten Überleitungen in andere geeignete Betreuungsformen.
+(3) Die Landesregierung kann den Betrieb einer Einrichtung ganz oder teilweise untersagen oder deren Schließung anordnen, wenn
+- 1. die Voraussetzungen für die Bewilligung nicht mehr vorliegen,
+- 2. die Beseitigung festgestellter Mängel nicht oder nicht fristgerecht erfolgt ist oder Auflagen nicht erfüllt werden,
+- 3. die Ausübung der Aufsicht der Landesregierung wiederholt nicht ermöglicht wurde, oder
+- 4. das Kindeswohl erheblich gefährdet ist.
+(4) Die Betriebsbewilligung erlischt, wenn über einen Zeitraum von zumindest sechs Monaten kein Kind oder keine Jugendliche oder kein Jugendlicher mit bisherigem Hauptwohnsitz im Burgenland in der Einrichtung betreut wird und die Einrichtung in diesem Zeitraum die Zuweisung eines Kindes oder eines Jugendlichen oder einer Jugendlichen mit bisherigem Hauptwohnsitz im Burgenland unbegründet abgelehnt hat. Eine Ablehnung ist dann unbegründet, wenn die Einrichtung die Betreuung eines Kindes oder einer Jugendlichen oder eines Jugendlichen trotz fachlicher und infrastruktureller Voraussetzungen ablehnt.
+(5) Vor der Anordnung der Schließung ist der Betreiberin oder dem Betreiber eine angemessene Frist zur Mängelbehebung einzuräumen, sofern nicht eine unmittelbare Gefährdung vorliegt.
+(6) Im Fall einer Schließung sind von der Landesregierung geeignete Maßnahmen zu treffen, um kontinuierliche Betreuung und Unterbringung der betroffenen Kinder und Jugendlichen sicherzustellen.
+
 ## § 23
-<!-- {"label":"§ 23","id":"LBG40024484","since":"2022-02-03","amended_by":"LGBl. Nr. 7/2022"} -->
+<!-- {"label":"§ 23","id":"LBG40029366","since":"2026-06-04","amended_by":"LGBl. Nr. 45/2026"} -->
 
 **6. Abschnitt**
 **Pflege- und Betreuungsverhältnisse**
 **§ 23**
 **Pflegeverhältnisse im Rahmen der vollen Erziehung**
-(1) Der Kinder- und Jugendhilfeträger kann im Rahmen der vollen Erziehung (§ 32) geeignete Pflegepersonen mit der Ausübung der Pflege und Erziehung beauftragen. Die Beurteilung der Eignung von Pflegepersonen sowie die Aufsicht sind dem Kinder- und Jugendhilfeträger vorbehalten. Mit der Aus- und Fortbildung und fachlichen Begleitung von Pflegepersonen, der Erstellung von Berichten sowie der Vermittlung von Pflegeverhältnissen können private Kinder- und Jugendhilfeeinrichtungen beauftragt werden.
+(1) Der Kinder- und Jugendhilfeträger kann im Rahmen der vollen Erziehung (§ 32) geeignete Pflegepersonen mit der Ausübung der Pflege und Erziehung beauftragen. Die Beurteilung der Eignung von Pflegepersonen sowie die Aufsicht sind dem Kinder- und Jugendhilfeträger vorbehalten. Mit der Aus- und Fortbildung und fachlichen Begleitung von Pflegepersonen sowie der Erstellung von Berichten können private Einrichtungen beauftragt werden.
 (2) Bei der Eignungsbeurteilung von Pflegepersonen ist im Hinblick auf die geplante Art und Dauer des Pflegeverhältnisses und unter Berücksichtigung der individuellen Bedürfnisse des Pflegekindes zu prüfen, ob die Pflegepersonen eine förderliche Pflege und Erziehung gewährleisten können. Dabei sind insbesondere die geistige und körperliche Gesundheit, die Erziehungseinstellung, die Erziehungsfähigkeit, das Alter und die Zuverlässigkeit der Pflegepersonen sowie die Belastbarkeit des Familiensystems in Betracht zu ziehen.
 (3) Pflegepersonen haben im Rahmen der Eignungsbeurteilung an einer Ausbildung für Adoptivwerberinnen und Adoptivwerber sowie Pflegepersonen teilzunehmen und regelmäßig Fortbildungen zu besuchen. Der Kinder- und Jugendhilfeträger kann bei nahen Angehörigen von dieser Verpflichtung absehen, wenn unter Berücksichtigung der spezifischen Situation fachliche Gründe nicht entgegenstehen.
 (4) Pflegepersonen sind verpflichtet, im Rahmen der Eignungsbeurteilung, der Leistungserbringung und der Pflegeaufsicht der Bezirksverwaltungsbehörde die erforderlichen Auskünfte zu erteilen, notwendige Dokumente vorzulegen sowie die Kontaktaufnahme mit den betreuten Kindern und Jugendlichen und die Besichtigung von Räumlichkeiten zuzulassen. Die Behebung von Mängeln ist mit Bescheid aufzutragen. Liegen die Eignungsvoraussetzungen nicht mehr vor, ist die Bewilligung zu widerrufen.
@@ -454,20 +525,21 @@ Liegen hinsichtlich Z 1 und 2 die persönlichen Voraussetzungen nicht vor, so ha
 (6) Für die Vermittlung von Pflegeplätzen und für Beratungshilfen darf kein Entgelt eingehoben und angenommen werden.
 (7) Werbung in den Medien für die Vermittlung bestimmter beschriebener Kinder ist verboten.
 (8) Die Landesregierung kann durch Verordnung die Mindestanforderungen hinsichtlich der Eignungskriterien für Pflegepersonen und Krisenpflegepersonen, möglicher Anstellungsmodalitäten und entsprechender Qualifizierungsmaßnahmen sowie räumlicher, personeller und organisatorischer Voraussetzungen festlegen.
-(9) Nach Maßgabe der im Landesbudget hierfür vorgesehenen Mittel kann zwischen geeigneten Pflegepersonen und der Pflegeservice Burgenland GmbH ein entgeltlicher Vertrag über die volle Erziehung (§ 32 Bgld. KJHG) eines burgenländischen Pflegekindes abgeschlossen werden. Krisenpflegepersonen sind ausschließlich im Rahmen eines Anstellungsvertrags mit der Pflegeservice Burgenland GmbH mit der vollen Erziehung zu betrauen.
+(9) Nach Maßgabe der im Landesbudget hierfür vorgesehenen Mittel kann zwischen geeigneten Pflegepersonen und der Pflegeservice Burgenland GmbH ein entgeltlicher Vertrag über die volle Erziehung (§ 32) eines burgenländischen Pflegekindes abgeschlossen werden. Krisenpflegepersonen sind ausschließlich im Rahmen eines Anstellungsvertrags mit der Pflegeservice Burgenland GmbH mit der vollen Erziehung zu betrauen.
 (10) Die Pflegeservice Burgenland GmbH setzt im Rahmen des geschlossenen Anstellungsverhältnisses die von der fallführenden burgenländischen Bezirksverwaltungsbehörde namhaft gemachte Pflegeperson oder Pflegepersonen mit der Ausübung der nicht nur vorübergehenden Pflege und Erziehung eines von dieser Bezirksverwaltungsbehörde bestimmten Pflegekindes oder von Pflegekindern ein.
 (11) Krisenpflegeeltern nehmen im Rahmen des mit der Pflegeservice Burgenland GmbH geschlossenen Anstellungsverhältnisses Pflegekinder für den Zeitraum der Gefährdungsabklärung zur vorübergehenden Ausübung der Pflege und Erziehung auf.
 (12) Neben der Pflegeaufsicht über die Pflegeverhältnisse (§ 23c) der Bezirksverwaltungsbehörde als Kinder- und Jugendhilfeträger hat die Landesregierung gegenüber der Pflegeservice Burgenland GmbH in Bezug auf die Anstellungsverhältnisse von Pflegepersonen und Krisenpflegepersonen ein Aufsichts- sowie ein Weisungsrecht.
 (13) Das Land hat der Pflegeservice Burgenland GmbH die Aufwendungen für die aus den Anstellungsverhältnissen von Pflegepersonen und Krisenpflegepersonen unter Einrechnung allfällig geleisteter Vorschüsse in dem Ausmaß abzudecken, in dem diese die Erträge der Gesellschaft übersteigen.
 
 ## § 23a
-<!-- {"label":"§ 23a","id":"LBG40024166","since":"2021-11-25","amended_by":"LGBl. Nr. 78/2021"} -->
+<!-- {"label":"§ 23a","id":"LBG40029367","since":"2026-06-04","amended_by":"LGBl. Nr. 45/2026"} -->
 
 **§ 23a**
 **Anzahl der Pflegekinder**
-(1) Auf einem Pflegeplatz gemäß § 4 Abs. 1 Z 8 dürfen höchstens vier Pflegekinder auf unbestimmte Dauer untergebracht werden, auf einem Krisenpflegeplatz gemäß § 4 Abs. 1 Z 8a dürfen höchstens zwei Kinder für bis zu sechs Monate, in begründeten Ausnahmefällen darüber hinaus, untergebracht werden.
-(2) Die Gesamtzahl der zu betreuenden Kinder und Jugendlichen (leibliche Kinder, Adoptiv- und Pflegekinder) darf vier nicht übersteigen. Soll eine Geschwisterreihe aufgenommen werden, fallen die in Abs. 1 genannten zahlenmäßigen Begrenzungen weg.
-(3) Befinden sich auf einem Pflegeplatz Jugendliche (leibliche Kinder, Adoptivkinder), die der Betreuung durch die Pflegepersonen nicht mehr bedürfen, so sind diese bei der Berechnung der Höchstzahl nicht mehr zu berücksichtigen.
+(1) Auf einem Pflegeplatz gemäß § 4 Abs. 1 Z 8 dürfen höchstens drei Pflegekinder untergebracht werden; die Gesamtzahl der zu betreuenden Kinder und Jugendlichen (leibliche Kinder, Stief-, Adoptiv- und Pflegekinder) darf drei nicht übersteigen.
+(2) Soll eine Geschwisterreihe aufgenommen werden, können die in Abs. 1 genannten zahlenmäßigen Begrenzungen entfallen. Bei der Entscheidung ist auf die Belastbarkeit der Pflegepersonen und den physischen, psychischen, geistigen und sozialen Entwicklungsstand der bereits in diesem Pflegeverhältnis lebenden Kinder und Jugendlichen sowie der unterzubringenden Pflegekinder Rücksicht zu nehmen. In diesem Fall darf in Anbetracht der Gesamtzahl der zu betreuenden Kinder und Jugendlichen (leibliche Kinder, Stief-, Adoptiv- und Pflegekinder) die Erfüllung der Aufgaben als Pflegeperson nicht gefährdet sein, und die Gesamtzahl der zu betreuenden Kinder und Jugendlichen (leibliche Kinder, Stief, Adoptiv- und Pflegekinder) die Zahl Fünf keinesfalls überschreiten.
+(3) Auf einem Krisenpflegeplatz dürfen höchstens zwei Pflegekinder untergebracht werden. Die Gesamtzahl der zu betreuenden Kinder und Jugendlichen (leibliche Kinder, Stief-, Adoptiv- und Pflegekinder) darf drei nicht übersteigen. Soll eine Geschwisterreihe von mehr als zwei Pflegekindern aufgenommen werden oder liegt eine besondere Eignung der Krisenpflegeperson vor, welche auch eine Betreuung von mehr als drei Kindern und Jugendlichen rechtfertigt, gilt Abs. 2 sinngemäß. Die Dauer der Betreuung von Pflegekindern auf einem Krisenpflegeplatz ist auf sechs Monate befristet; eine Verlängerung in fachlich begründeten Ausnahmefällen ist einmalig für weitere sechs Monate zulässig.
+(4) Befinden sich auf einem Pflegeplatz oder Krisenpflegeplatz Jugendliche oder junge Erwachsene (leibliche Kinder, Stief-, Adoptiv- und Pflegekinder), die der Betreuung durch die Pflegepersonen oder Krisenpflegepersonen nicht mehr bedürfen, so sind diese bei der Berechnung der Höchstzahl nicht mehr zu berücksichtigen.
 
 ## § 23b
 <!-- {"label":"§ 23b","id":"LBG40024167","since":"2021-11-25","amended_by":"LGBl. Nr. 78/2021"} -->
@@ -487,16 +559,16 @@ Liegen hinsichtlich Z 1 und 2 die persönlichen Voraussetzungen nicht vor, so ha
 (3) Außergewöhnliche Umstände, die das Pflegekind oder das Krisenpflegekind betreffen, vor allem jede Änderung seines gewöhnlichen Aufenthaltes, sind von den Pflegepersonen und Krisenpflegepersonen unverzüglich dem Kinder- und Jugendhilfeträger mitzuteilen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40024485","since":"2022-02-03","amended_by":"LGBl. Nr. 7/2022"} -->
+<!-- {"label":"§ 24","id":"LBG40029368","since":"2026-06-04","amended_by":"LGBl. Nr. 45/2026"} -->
 
 **§ 24**
 **Pflegekindergeld**
 (1) Die Bezirksverwaltungsbehörde als Kinder- und Jugendhilfeträger gewährt Pflegepersonen die im Rahmen der vollen Erziehung (§ 32) ein Pflegekind betreuen, zur Abgeltung des mit der Pflege und Erziehung verbundenen Aufwandes ein pauschaliertes Pflegekindergeld.
 (2) Die Landesregierung hat durch Verordnung die Höhe des Pflegekindergeldes festzulegen. Die Höhe des Pflegekindergeldes ist so festzusetzen (Richtsätze), dass für Jugendliche ab dem 14. Lebensjahr im Hinblick auf den altersgemäß steigenden Betreuungsaufwand ein monatlicher Zuschlag von 10% zum Pflegekindergeld zu leisten ist.
 (3) Im Einzelfall ist auf Antrag der Pflegeperson ein über den monatlichen Sachaufwand hinausgehender Sonderbedarf für ihr Pflegekind bescheidmäßig zu gewähren, wenn das Wohl des Pflegekindes besondere Betreuungsmaßnahmen oder durch sonstige Bedürfnisse erhöhte Aufwendungen erfordert. Der Sonderbedarf wird vom Kinder- und Jugendhilfeträger erst nach schriftlichem Antrag und vor Inanspruchnahme der Leistung unter Bekanntgabe der voraussichtlichen Kosten genehmigt. Die tatsächliche Inanspruchnahme der Leistung ist dem Kinder- und Jugendhilfeträger vor Gewährung des Sonderbedarfs durch Vorlage der entsprechenden Belege nachzuweisen.
-(4) Die Kosten für eine sozialversicherungsrechtliche Absicherung von Pflegepersonen sollen vom Kinder- und Jugendhilfeträger über deren Antrag übernommen werden, wenn keine anderweitige Möglichkeit zur sozialversicherungsrechtlichen Absicherung besteht.
+(Anm.: entfallen mit LGBl. Nr. 45/2026)
 (5) Nahen Angehörigen kann im Rahmen der vollen Erziehung unter Berücksichtigung ihrer sozialen Verhältnisse und allfälliger Unterhaltspflichten ein Pflegebeitrag in Höhe des Pflegekindergeldes gewährt werden.
-(6) Die Landesregierung kann durch Verordnung nähere Regelungen über die Auszahlung und Aliquotierung des Pflegekindergeldes und des Sonderpflegekindergeldes festlegen.
+(6) Die Landesregierung kann durch Verordnung nähere Regelungen über die Auszahlung und Aliquotierung des Pflegekindergeldes, der Erstausstattung und des Sonderbedarfes festlegen.
 
 ## § 25
 <!-- {"label":"§ 25","id":"LBG40024154","since":"2021-11-25","amended_by":"LGBl. Nr. 78/2021"} -->
@@ -511,21 +583,22 @@ Liegen hinsichtlich Z 1 und 2 die persönlichen Voraussetzungen nicht vor, so ha
 (6) Pflegepersonen sind verpflichtet, im Rahmen des Bewilligungsverfahrens und der Pflegeaufsicht der Bezirksverwaltungsbehörde die erforderlichen Auskünfte zu erteilen, notwendige Dokumente vorzulegen sowie die Kontaktaufnahme mit den betreuten Kindern und Jugendlichen und die Besichtigung von Räumlichkeiten zuzulassen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40024155","since":"2021-11-25","amended_by":"LGBl. Nr. 78/2021"} -->
+<!-- {"label":"§ 26","id":"LBG40029369","since":"2026-06-04","amended_by":"LGBl. Nr. 45/2026"} -->
 
 **§ 26**
 **Tagesbetreuung**
 (1) Tagesbetreuung ist die Übernahme eines Kindes oder einer oder eines Jugendlichen unter 14 Jahren von anderen als von nahen Verwandten oder anderen mit Pflege und Erziehung betrauten Personen zur regelmäßigen und gewerbsmäßigen Betreuung für einen Teil des Tages. Die Betreuung erfolgt grundsätzlich als individuelle Betreuung im Haushalt einer geeigneten Person (Tagesmutter oder Tagesvater). Die Betreuung kann auch in Räumlichkeiten der Kinderbildungs- und Betreuungseinrichtungen gemäß § 15 Burgenländisches Kinderbildungs- und -betreuungsgesetz 2009 - Bgld. KBBG 2009, LGBl. Nr. 7/2009, in der Fassung des Gesetzes LGBl. Nr. 31/2021, stattfinden.
-(2) Tagesmütter oder Tagesväter bedürfen hiezu einer Bewilligung durch die Bezirksverwaltungsbehörde. Diese Bewilligung ist über Antrag befristet auf ein Jahr zu erteilen, wenn die Antragstellerin oder der Antragsteller die Voraussetzungen gemäß Abs. 4 erfüllt. Die Bewilligung wird unter Berücksichtigung der persönlichen und sachlichen Betreuungsvoraussetzungen für eine bestimmte Anzahl von Kindern erteilt. Es dürfen jedoch grundsätzlich nicht mehr als vier Tageskinder gleichzeitig betreut werden.
+(2) Tagesmütter oder Tagesväter bedürfen hiezu einer Bewilligung durch die Bezirksverwaltungsbehörde. Diese Bewilligung ist über Antrag befristet auf ein Jahr zu erteilen, wenn die Antragstellerin oder der Antragsteller die Voraussetzungen gemäß Abs. 4 erfüllt. Die Bewilligung wird unter Berücksichtigung der persönlichen und sachlichen Betreuungsvoraussetzungen für eine bestimmte Anzahl von Kindern erteilt. Es dürfen jedoch grundsätzlich nicht mehr als vier Kinder und Jugendliche gleichzeitig betreut werden.
 (3) Eine Verlängerung der Bewilligung um jeweils drei Jahre ist über Antrag möglich, wenn die gebotenen Voraussetzungen nach Abs. 4 weiter vorhanden sind und der Nachweis über insgesamt 20 Stunden an jährlicher Fortbildung und Supervision beigebracht wird.
 (4) Persönliche und sachliche Betreuungsvoraussetzungen sind:
-- 1. der Nachweis einer erfolgreichen Absolvierung einer vom Land Burgenland anerkannten Grundausbildung oder eine fachlich einschlägige Berufsausbildung (zB Kindergartenpädagogik, Sozialpädagogik etc.) oder eine mindestens dreijährige einschlägige Berufspraxis. Dieser Nachweis ist bei der erstmaligen Antragstellung zu erbringen. Nimmt die Bewilligungswerberin oder der Bewilligungswerber gerade an einer anerkannten Grundausbildung teil, kann die Bewilligung einmalig für die Dauer der restlichen Ausbildung, jedoch maximal auf ein Jahr erteilt werden, wenn durch eine sozialarbeiterische Stellungnahme die persönlichen Betreuungsvoraussetzungen positiv beurteilt werden;
+- 1. der Nachweis einer erfolgreichen Absolvierung einer Grundausbildung für Tageseltern oder der Abschluss einer fachlich einschlägigen Berufsausbildung (zB Kindergartenpädagogik, Sozialpädagogik etc.). Die Grundausbildung hat aus mindestens 300 Unterrichtseinheiten zu bestehen und sich an den bundesweit empfohlenen Ausbildungsstandards für Tageseltern zu orientieren. Dieser Nachweis ist bei der erstmaligen Antragstellung zu erbringen. Nimmt die Bewilligungswerberin oder der Bewilligungswerber gerade an einer anerkannten Grundausbildung teil, kann die Bewilligung einmalig für die Dauer der restlichen Ausbildung, jedoch maximal auf ein Jahr erteilt werden, wenn durch eine sozialarbeiterische Stellungnahme die persönlichen Betreuungsvoraussetzungen positiv beurteilt werden;
 - 2. geistige und körperliche Gesundheit, eine positive Erziehungseinstellung, Erziehungsfähigkeit, Zuverlässigkeit und ein stabiles familiäres Umfeld; diesbezüglich ist eine sozialarbeiterische Stellungnahme einzuholen;
 - 3. räumliche und ausstattungsmäßige Gegebenheiten, die für die spezifischen Notwendigkeiten der betreuten Tageskinder entsprechend geeignet sind. Dazu zählen ua. geeignete Platzverhältnisse zum Erledigen von Schulaufgaben, zum Spielen und zum Ausruhen. Die Beurteilung der sachlichen Betreuungsvoraussetzungen erfolgt im Einzelfall mittels sozialarbeiterischer Stellungnahme.
 (5) Die Aufsicht über die Tagesbetreuung obliegt den Bezirksverwaltungsbehörden.
 (6) Eine Bewilligung nach Abs. 2 ist zu widerrufen, wenn
 - 1. eine der erforderlichen Voraussetzungen nicht mehr gegeben ist,
 - 2. die Ausübung der Aufsicht über die Tagesbetreuung wiederholt verweigert wird.
+(7) Die Landesregierung kann durch Verordnung nähere Bestimmungen über die persönlichen und sachlichen Betreuungsvoraussetzungen gemäß Abs. 4 Z 1 bis 3 festlegen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"LBG40014905","since":"2013-12-01"} -->
@@ -590,14 +663,14 @@ Liegen hinsichtlich Z 1 und 2 die persönlichen Voraussetzungen nicht vor, so ha
 (2) Volle Erziehung umfasst insbesondere die Betreuung bei nahen Angehörigen, Pflegepersonen und in stationären Einrichtungen. Speziell bei Säuglingen und Kleinkindern hat die Betreuung bei nahen Angehörigen und Pflegepersonen Vorrang gegenüber anderen Formen der Betreuung, sofern nicht das Kindeswohl anderes erfordert.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40024159","since":"2021-11-25","amended_by":"LGBl. Nr. 78/2021"} -->
+<!-- {"label":"§ 33","id":"LBG40029370","since":"2026-06-04","amended_by":"LGBl. Nr. 45/2026"} -->
 
 **§ 33**
 **Erziehungshilfen aufgrund einer Vereinbarung**
 (1) Die Gewährung von Erziehungshilfen, mit denen die Eltern oder sonst mit der Pflege und Erziehung betraute Personen einverstanden sind, erfolgt aufgrund einer schriftlichen Vereinbarung zwischen diesen und der Bezirksverwaltungsbehörde.
 (2) Die Vereinbarung muss den Umfang der Einschränkung der Obsorge, die vereinbarte Hilfe und deren voraussichtliche Dauer beinhalten.
 (3) Der Abschluss, die Abänderung und die Aufkündigung dieser Vereinbarung bedürfen der Schriftform.
-(4) Vor Abschluss und Änderung der Vereinbarung sind die betroffenen mindestens zehnjährigen Kinder und Jugendlichen jedenfalls persönlich, die noch nicht zehnjährigen Kinder möglichst persönlich, erforderlichenfalls aber in anderer geeigneter Weise, zu hören. Im Übrigen gilt hinsichtlich der Beteiligung der Betroffenen § 30.
+(4) Vor Abschluss und Änderung der Vereinbarung sind die betroffenen mindestens zehnjährigen Kinder und Jugendlichen jedenfalls persönlich, die noch nicht zehnjährigen Kinder möglichst persönlich, erforderlichenfalls aber in anderer geeigneter Weise, zu hören. Im Übrigen gelten hinsichtlich der Beteiligung der Betroffenen die Bestimmungen des § 30 sinngemäß.
 
 ## § 34
 <!-- {"label":"§ 34","id":"LBG40014912","since":"2013-12-01"} -->
@@ -693,14 +766,14 @@ Die Burgenländische Kinder- und Jugendanwaltschaft hat bei der Wahrnehmung ihre
 Die Kosten für die Gewährung von Erziehungshilfen und Hilfen für junge Erwachsene sind zunächst vom Land Burgenland zu tragen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"LBG40014920","since":"2013-12-01"} -->
+<!-- {"label":"§ 42","id":"LBG40029371","since":"2026-06-04","amended_by":"LGBl. Nr. 45/2026"} -->
 
 **§ 42**
 **Kostentragung und Kostenersatz**
 (1) Die Kosten der vollen Erziehung von Kindern, Jugendlichen sowie jungen Erwachsenen haben die Unterhaltspflichtigen nach bürgerlichem Recht zu tragen, gegebenenfalls rückwirkend für drei Jahre zu ersetzen, soweit sie nach ihren Lebensverhältnissen dazu imstande sind. Die Unterhaltspflichtigen haben die Kosten auch insoweit zu ersetzen, als sie nach ihren Lebensverhältnissen zur Zeit der Durchführung der vollen Erziehung dazu imstande gewesen sind.
 (2) Für die Inanspruchnahme mobiler, ambulanter und teilstationärer Dienste (§ 18), die von (werdenden) Eltern, Familien, Kindern und Jugendlichen nach eigenem Ermessen in Anspruch genommen werden, sind die Kosten selbst zu tragen.
 (3) Forderungen von Kindern und Jugendlichen und jungen Erwachsenen auf wiederkehrende Leistungen, die der Deckung des Unterhaltsbedarfs dienen, gehen bis zur Höhe der Ersatzforderung auf den die volle Erziehung gewährenden Kinder- und Jugendhilfeträger kraft Gesetzes über.
-(4) Soweit die Kosten nicht nach Abs. 1 gedeckt sind, werden sie vom Land nach den §§ 6 bis 13 in Verbindung mit den §§ 56 und 57 Burgenländisches Sozialhilfegesetz 2000, LGBl. Nr. 5/2000, über die Hilfen zur Sicherung des Lebensbedarfes getragen.
+(4) Soweit die Kosten nicht nach Abs. 1 gedeckt sind, werden sie vom Land nach den §§ 9 bis 12 in Verbindung mit den §§ 32 und 34 Burgenländisches Sozialhilfegesetz 2024 - Bgld. SHG 2024, LGBl. Nr. 30/2024, in der Fassung des Gesetzes LGBl. Nr. 108/2025, über die Hilfen zur Sicherung des Lebensbedarfes getragen.
 
 ## § 43
 <!-- {"label":"§ 43","id":"LBG40020577","since":"2018-01-01","amended_by":"LGBl. Nr. 4/2019"} -->
@@ -716,7 +789,7 @@ Die Kosten für die Gewährung von Erziehungshilfen und Hilfen für junge Erwach
 Alle Eingaben, Amtshandlungen und schriftlichen Ausfertigungen in den Angelegenheiten dieses Gesetzes sind von den landesrechtlichen Gebühren und Verwaltungsabgaben befreit.
 
 ## § 45
-<!-- {"label":"§ 45","id":"LBG40014923","since":"2013-12-01"} -->
+<!-- {"label":"§ 45","id":"LBG40029372","since":"2026-06-04","amended_by":"LGBl. Nr. 45/2026"} -->
 
 **11. Abschnitt**
 **Strafbestimmungen**
@@ -724,14 +797,20 @@ Alle Eingaben, Amtshandlungen und schriftlichen Ausfertigungen in den Angelegenh
 **Strafbestimmungen**
 (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung bildet oder nach einer anderen Verwaltungsstrafbestimmung mit strengerer Strafe bedroht ist, ist sie als Verwaltungsübertretung mit Geldstrafen nach diesem Gesetz zu ahnden.
 (2) Mit einer Geldstrafe bis zu 3 000 Euro ist zu bestrafen, wer
-- 1. Leistungen der Kinder- und Jugendhilfe als private Kinder- und Jugendhilfeeinrichtung ohne die erforderliche Eignungsbeurteilung erbringt;
-- 2. die Tätigkeit der Organe der Landesregierung im Rahmen der Aufsicht über private Kinder- und Jugendhilfeeinrichtungen behindert;
-- 3. die Verschwiegenheitspflicht verletzt;
-- 4. unbefugt oder entgeltlich ein Pflegeverhältnis vermittelt;
-- 5. ein Pflegekind ohne die erforderliche Eignungsbeurteilung in Pflege und Erziehung übernimmt;
-- 6. den mit der Pflegeaufsicht betrauten Organen den Zutritt in die Aufenthaltsräume des Kindes oder Jugendlichen verweigert oder die Ermittlungen der Organe behindert;
-- 7. Werbung in den Medien für die Vermittlung bestimmter beschriebener Kinder beauftragt;
-- 8. Bescheidauflagen trotz Setzung einer Nachfrist durch die Behörde nicht erfüllt.
+- 1. unbefugt oder entgeltlich ein Pflegeverhältnis vermittelt oder trotz Widerrufs der Pflegebewilligung ein Pflegeverhältnis begründet, vermittelt oder aufrechterhält;
+- 2. ein Pflegekind ohne die erforderliche Bewilligung in Pflege und Erziehung übernimmt;
+- 3. als Pflegeperson oder Krisenpflegeperson gegen die Bestimmungen zur Höchstzahl zu betreuender Kinder und Jugendlicher gemäß § 23a verstößt;
+- 4. den mit der Pflegeaufsicht betrauten Organen den Zutritt in die Aufenthaltsräume des Kindes oder Jugendlichen verweigert oder die Ermittlungen der Organe behindert;
+- 5. als Pflegeperson oder Krisenpflegeperson die Mitteilung über wichtige Ereignisse, die das Pflegekind betreffen, unterlässt oder der Informationspflicht entsprechend der Pflegevollmacht nicht nachkommt;
+- 6. Werbung in den Medien für die Vermittlung bestimmter beschriebener Kinder beauftragt;
+- 7. gegen Auflagen, Bedingungen und Befristungen in Bescheiden, die auf Grund dieses Gesetzes oder gemäß der Bgld. Kinder- und Jugendhilfeeinrichtungsverordnung - Bgld. KJHEV, LGBl. Nr. 65/2019 in der geltenden Fassung, erlassen wurden, verstößt oder diese nicht vollständig oder nicht fristgerecht erfüllt;
+- 8. als (ehemalige) Trägerin oder (ehemaliger) Träger einer privaten Kinder- und Jugendhilfeeinrichtung oder als (ehemalige) Mitarbeiterin oder (ehemaliger) Mitarbeiter einer privaten Kinder- und Jugendhilfeeinrichtung, als (ehemalige) Pflegeperson oder (ehemalige) Krisenpflegeperson gegen die Bestimmungen zur Verschwiegenheit gemäß § 9, die Verarbeitung personenbezogener Daten gemäß § 11a sowie der Aufbewahrung von Daten gemäß § 11b verstößt;
+- 9. die Tätigkeit der Organe der Landesregierung im Rahmen der Aufsicht über private Kinder- und Jugendhilfeeinrichtungen behindert;
+- 10. als Trägerin oder Träger einer privaten Kinder- und Jugendhilfeeinrichtung die Voraussetzungen zur Eignung und zum Betrieb gemäß § 20 nicht oder nicht mehr erfüllt;
+- 11. der Verpflichtung der nachweislichen Verzichtsabgabe bei Nichterfüllung der gemeinnützigen Tätigkeit gemäß § 52 Abs. 4a bis zum 1. Jänner 2028 nicht nachkommt;
+- 12. als Trägerin oder Träger einer privaten Kinder- und Jugendhilfeeinrichtung gemäß der Bgld. Kinder- und Jugendhilfeeinrichtungsverordnung - Bgld. KJHEV, LGBl. Nr. 65/2019 in der geltenden Fassung, vorgeschriebenen Betreuungsschlüssel über eine Dauer von mehr als drei Monaten nicht einhält;
+- 13. als Trägerin oder Träger einer privaten Kinder- und Jugendhilfeeinrichtung Meldepflichten, die in diesem Gesetz oder in der Bgld. Kinder- und Jugendhilfeeinrichtungsverordnung - Bgld. KJHEV, LGBl. Nr. 65/2019 in der geltenden Fassung, verletzt, insbesondere indem eine Meldung nicht, nicht vollständig, nicht richtig oder nicht rechtzeitig erstattet wurde;
+- 14. als Trägerin oder Träger einer privaten Kinder- und Jugendhilfeeinrichtung Kinder und Jugendliche aus anderen Bundesländern oder aus dem Ausland ohne vorherige schriftliche Zustimmung der Landesregierung aufnimmt und der Anteil dieser Kinder und Jugendlichen aus anderen Bundesländern oder aus dem Ausland 15% der Gesamtzahl aller betreuten Kinder und Jugendlichen überschreitet.
 (3) Mit einer Geldstrafe bis zu 10 000 Euro ist zu bestrafen, wer
 - 1. eine stationäre oder teilstationäre Einrichtung ohne die erforderliche Bewilligung betreibt;
 - 2. unbefugt oder entgeltlich die Vermittlung von Kindern und Jugendlichen zur Adoption durchführt.
@@ -759,7 +838,7 @@ Alle Eingaben, Amtshandlungen und schriftlichen Ausfertigungen in den Angelegenh
 (2) Verweise in diesem Gesetz auf landesrechtliche Regelungen sind - sofern keine besonderen Anordnungen getroffen wurden - als Verweise auf die jeweils geltende Fassung zu verstehen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"LBG40026321","since":"2025-03-28","amended_by":"LGBl. Nr. 16/2024"} -->
+<!-- {"label":"§ 47","id":"LBG40029373","since":"2026-06-04","amended_by":"LGBl. Nr. 45/2026"} -->
 
 **§ 47**
 **Umsetzungshinweise**
@@ -771,14 +850,14 @@ Durch dieses Gesetz werden folgende Rechtsakte der Europäischen Gemeinschaft um
 - 5. (Anm.: entfallen mit LGBl. Nr. 16/2024)
 - 6. Richtlinie 2011/36/EU zur Verhütung und Bekämpfung des Menschenhandels und zum Schutz seiner Opfer sowie zur Ersetzung des Rahmenbeschlusses 2002/629/JI, ABl. Nr. L 101 vom 15.04.2011 S. 1;
 - 7. Richtlinie 2011/51/EU zur Änderung der Richtlinie 2003/109/EG zur Erweiterung des Anwendungsbereichs auf Personen, die internationalen Schutz genießen, ABl. Nr. L 132 vom 19.05.2011 S. 1;
-- 8. Richtlinie 2011/98/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaats aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. Nr. L 343 vom 23.12.2011 S. 1;
-- 9. Richtlinie 2013/55/EU zur Änderung der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen und der Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems („IMI-Verordnung“)“, ABl. Nr. L 354 vom 28.12.2013 S. 132;
-- 10. Richtlinie 2011/93/EU zur Bekämpfung des sexuellen Missbrauchs und der sexuellen Ausbeutung von Kindern sowie der Kinderpornografie sowie zur Ersetzung des Rahmenbeschlusses 2004/68/JI des Rates, ABl. Nr. L 335 vom 17.12.2011 S. 1, in der Fassung der Berichtigung, ABl. Nr. L 018 vom 21.01.2012 S. 7 (2011/93);
-- 11. Richtlinie 2011/95/EU über Normen für die Anerkennung von Drittstaatsangehörigen oder Staatenlosen als Personen mit Anspruch auf internationalen Schutz, für einen einheitlichen Status für Flüchtlinge oder für Personen mit Anrecht auf subsidiären Schutz und für den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 337 vom 20.12.2011 S. 9, in der Fassung der Berichtigung, ABl. Nr. L 167 vom 30.06.2017 S. 58 (2011/95/EU);
-- 12. Richtlinie 2021/1883/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangenhörigen zur Ausübung einer hoch qualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG des Rates, ABl. Nr. L 382 vom 28.10.2021 S. 1.
+- 8. Richtlinie 2013/55/EU zur Änderung der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen und der Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems („IMI-Verordnung“)“, ABl. Nr. L 354 vom 28.12.2013 S. 132;
+- 9. Richtlinie 2011/93/EU zur Bekämpfung des sexuellen Missbrauchs und der sexuellen Ausbeutung von Kindern sowie der Kinderpornografie sowie zur Ersetzung des Rahmenbeschlusses 2004/68/JI des Rates, ABl. Nr. L 335 vom 17.12.2011 S. 1, in der Fassung der Berichtigung, ABl. Nr. L 018 vom 21.01.2012 S. 7 (2011/93);
+- 10. Richtlinie 2011/95/EU über Normen für die Anerkennung von Drittstaatsangehörigen oder Staatenlosen als Personen mit Anspruch auf internationalen Schutz, für einen einheitlichen Status für Flüchtlinge oder für Personen mit Anrecht auf subsidiären Schutz und für den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 337 vom 20.12.2011 S. 9, in der Fassung der Berichtigung, ABl. Nr. L 167 vom 30.06.2017 S. 58 (2011/95/EU);
+- 11. Richtlinie 2021/1883/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangenhörigen zur Ausübung einer hoch qualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG des Rates, ABl. Nr. L 382 vom 28.10.2021 S. 1;
+- 12. Richtlinie 2024/1233/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaates aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. L 2024/1233, 30.04.2024.
 
 ## § 48
-<!-- {"label":"§ 48","id":"LBG40020579","since":"2019-02-01","amended_by":"LGBl. Nr. 4/2019"} -->
+<!-- {"label":"§ 48","id":"LBG40029374","since":"2026-06-04","amended_by":"LGBl. Nr. 45/2026"} -->
 
 **§ 48**
 **Übergangsbestimmungen**
@@ -786,11 +865,14 @@ Durch dieses Gesetz werden folgende Rechtsakte der Europäischen Gemeinschaft um
 (2) Bewilligungen nach § 17 Abs. 1, § 22a Abs. 2 und § 23 Abs. 1 Burgenländisches Jugendwohlfahrtsgesetz, LGBl. Nr. 32/1992, in der Fassung des Gesetzes LGBl. Nr. 75/2009, gelten als Bewilligungen nach diesem Gesetz. Die Aufsicht über deren ordnungsgemäße Ausübung richtet sich nach den Vorschriften dieses Gesetzes. Werden im Zuge der Aufsicht Abweichungen von den nunmehr geltenden Bestimmungen in inhaltlicher oder organisatorischer Hinsicht festgestellt, kann die Behörde mit Bescheid ergänzende Auflagen vorschreiben.
 (3) Anerkennungen von Einrichtungen der freien Jugendwohlfahrt gemäß § 9 Abs. 2 Burgenländisches Jugendwohlfahrtsgesetz, LGBl. Nr. 32/1992, in der Fassung des Gesetzes LGBl. Nr. 75/2009, und Errichtungs- und Betriebsbewilligungen gemäß § 19 Abs. 2 Burgenländisches Kinder- und Jugendhilfegesetz - Bgld. KJHG, LGBl. Nr. 62/2013, in der Fassung des Gesetzes LGBl. Nr. 40/2018, bleiben aufrecht und gelten als Bewilligungen nach diesem Gesetz.
 (4) Verträge mit Heimen und sonstigen Einrichtungen sowie Einrichtungen der freien Jugendwohlfahrt gemäß §§ 23 und 9 Burgenländisches Jugendwohlfahrtsgesetz, LGBl. Nr. 32/1992, in der Fassung des Gesetzes LGBl. Nr. 75/2009, sowie Verträge im Rahmen der Erbringung von Hilfen zur Erziehung, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes bestanden haben, bleiben bestehen und gelten als Leistungsverträge im Sinne dieses Gesetzes.
-(5) Der zum Zeitpunkt des Inkrafttretens dieses Gesetzes, LGBl. Nr. 62/2013, gemäß § 11 Abs. 1 Burgenländisches Jugendwohlfahrtsgesetz, LGBl. Nr. 32/1992, in der Fassung des Gesetzes LGBl. Nr. 75/2009, bestellte und im Amt befindliche Kinder- und Jugendanwalt gilt bis zum Ende der Dauer, für die er bestellt ist, als gemäß § 39 Abs. 1 bestellt.
-(6) Personen, welche gemäß § 7 Abs. 4 Z 3 Burgenländisches Kinder- und Jugendhilfegesetz - Bgld. KJHG, LGBl. Nr. 62/2013, in der Fassung des Gesetzes LGBl. Nr. 40/2018, mit Aufgaben der Sozialarbeit betraut waren, dürfen ihre bisherige Tätigkeit auch nach Entfall der Z 3 fortsetzen.
+(Anm.: entfallen mit LGBl. Nr. 45/2026)
+(6) Personen, welche gemäß § 7 Abs. 5 Burgenländisches Kinder- und Jugendhilfegesetz - Bgld. KJHG, LGBl. Nr. 62/2013, in der Fassung des Gesetzes LGBl. Nr. 40/2018, mit Aufgaben der Sozialarbeit betraut waren, dürfen ihre bisherige Tätigkeit fortsetzen.
+(7) Die gemeinnützige Tätigkeit aller Kinder- und Jugendhilfeeinrichtungen im Burgenland ist bis spätestens 1. Jänner 2030 umzusetzen und der Landesregierung nachzuweisen.
+(8) Ab dem 1. Jänner 2027 sind gemäß § 22a Kostenvereinbarungen für alle neu besetzten Plätze zwischen dem Land Burgenland und der Kinder- und Jugendhilfeeinrichtung abzuschließen.
+(9) Bewilligungen und Bescheide erlöschen sofern die Voraussetzung gemäß § 20 Abs. 1 Z 10 zum Zeitpunkt des Inkrafttretens des Gesetzes, LGBl. Nr. 45/2026, oder spätestens bis zum 1. Jänner 2030 nicht erfüllt wird. Der Verzicht auf die Erfüllung der Voraussetzung für die gemeinnützige Tätigkeit gemäß § 20 Abs. 1 Z 10 ist von Seiten der Betreiberin oder des Betreibers nachweislich bis zum 1. Jänner 2028 abzugeben. Das Land hat sicherzustellen, dass nach Ablauf der Frist der Bedarf an geeigneten Unterbringungsplätzen zur Versorgung der betroffenen Kinder und Jugendlichen auf Grund von allfälligen Betriebseinstellungen wegen des Fehlens der Voraussetzungen des § 20 Abs. 1 Z 10 gedeckt ist.
 
 ## § 49
-<!-- {"label":"§ 49","id":"LBG40028465","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
+<!-- {"label":"§ 49","id":"LBG40029375","since":"2026-06-04","amended_by":"LGBl. Nr. 45/2026"} -->
 
 **§ 49**
 **Inkrafttreten**
@@ -805,6 +887,7 @@ Durch dieses Gesetz werden folgende Rechtsakte der Europäischen Gemeinschaft um
 (9) § 23 Abs. 9, 10, 11, 12 und 13 sowie § 24 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 7/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (10) § 47 in der Fassung des Gesetzes LGBl. Nr. 16/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (11) Das Inhaltsverzeichnis, § 8a Abs. 6 und § 39 Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 58/2025 treten mit 1. September 2025 in Kraft.
+(12) Das Inhaltsverzeichnis, § 1 Abs. 5, § 4 Z 4, 7 und 10, § 5 Abs. 2 und 3, § 6 Abs. 3, § 7 Abs. 2, 3, 3a, 5 bis 9, § 8 Abs. 3, § 9 Abs. 1, 2 und 3, § 11 Abs. 3b und 5, § 11a Abs. 2 und 6, § 11b Abs. 3, § 12 Abs. 1, § 13 Abs. 3 bis 5 und 9, § 18 Abs. 2, § 20 Abs. 1, 4a, 7 und 9, §§ 21a bis 21c, 22a, 22b, 23 Abs. 1 und 9, §§ 23a, 24 Abs. 6, § 26 Abs. 2, 4 und 7, § 33 Abs. 4, § 42 Abs. 4, § 45 Abs. 2, § 47 Z 8 bis 12 und § 48 Abs. 6, 7 bis 9 in der Fassung des Gesetzes LGBl. Nr. 45/2026 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfallen § 24 Abs. 4 sowie § 48 Abs. 5.
 
 ## § 50
 <!-- {"label":"§ 50","id":"LBG40014928","since":"2013-12-01"} -->
