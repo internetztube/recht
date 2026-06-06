@@ -13,14 +13,14 @@ language_status: "official"
 # Börsegesetz 2018
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40270462","since":"2025-07-25","amended_by":"BGBl. I Nr. 48/2025"} -->
+<!-- {"label":"§ 1","id":"NOR40276880","since":"2026-06-06","amended_by":"BGBl. I Nr. 27/2026"} -->
 
 **1. Hauptstück**
 **Marktinfrastruktur**
 **1. Abschnitt**
 **Begriffsbestimmungen**
 § 1. Für die Zwecke dieses Hauptstückes gelten folgende Begriffsbestimmungen:
-- 1. Wertpapierbörsen: inländische Märkte im Sinne der Richtlinie 2001/34/EG, an denen Finanzinstrumente gemäß § 1 Z 7 des Wertpapieraufsichtsgesetzes 2018 – WAG 2018, BGBl. I Nr. 107/2017, gehandelt werden. An einer Wertpapierbörse können auch ausländische Zahlungsmittel, Münzen und Edelmetalle gehandelt und die damit in Verbindung stehenden Hilfsgeschäfte getätigt werden; § 44 des Emissionszertifikategesetzes 2011 – EZG 2011, BGBl. I Nr. 118/2011, bleibt unberührt.
+- 1. Wertpapierbörsen: inländische Märkte, an denen Finanzinstrumente gemäß § 1 Z 7 des Wertpapieraufsichtsgesetzes 2018 – WAG 2018, BGBl. I Nr. 107/2017, gehandelt werden und zugleich auch ausländische Zahlungsmittel, Münzen und Edelmetalle gehandelt und die damit in Verbindung stehenden Hilfsgeschäfte getätigt werden können; § 44 des Emissionszertifikategesetzes 2011 – EZG 2011, BGBl. I Nr. 118/2011, bleibt unberührt.
 - 2. geregelter Markt: ein geregelter Markt im Sinne von Artikel 4 Absatz 1 Nummer 21 der Richtlinie 2014/65/EU;
 - 3. Allgemeine Warenbörsen: Börsen, an denen alle zum börsemäßigen Handel geeigneten Waren, die nicht ausdrücklich den geregelten Märkten oder den landwirtschaftlichen Produktenbörsen zum Handel zugewiesen sind, gehandelt sowie die mit dem Warenhandel in Verbindung stehenden Hilfsgeschäfte getätigt werden.
 - 4. Finanzinstrument: ein Finanzinstrument gemäß § 1 Z 7 WAG 2018.
@@ -51,10 +51,10 @@ die Begriffsbestimmung „Herkunftsmitgliedstaat“ gilt für Schuldtitel, die a
 - 19. Börsemitglieder: Personen, die gemäß § 29 Zugang zu geregelten Märkten oder MTF haben.
 - 20. Börsebesucher: diejenigen physischen Personen, die zur Erteilung von Aufträgen und zum Abschluss von Geschäften für Börsemitglieder an der Börse oder im Handelssystem berechtigt und vom Börseunternehmen als Börsebesucher zugelassen sind.
 - 21. Betreiber: eine Person im Sinne der Richtlinie 2003/87/EG über ein System für den Handel mit Treibhausgasemissionszertifikaten in der Gemeinschaft und zur Änderung der Richtlinie 96/61/EG, ABl. Nr. L 275 vom 25.10.2003 S. 32, zuletzt geändert durch den Beschluss (EU) 2015/1814, ABl. Nr. L 264 vom 09.10.2015 S. 1.
-- 22. vorgeschriebene Informationen: alle Angaben, die ein Emittent oder jede andere Person, die ohne Zustimmung des Emittenten die Zulassung von dessen Wertpapieren zum Handel an einem geregelten Markt beantragt hat, gemäß § 119 Abs. 7 veröffentlichen muss sowie die Angabe des gemäß Z 14 lit. a sublit. bb, lit. b, lit. c oder lit. d gewählten Herkunftsmitgliedstaats sowie die Angabe gemäß den §§ 126 und 128.
+- 22. vorgeschriebene Informationen: alle Angaben, die ein Emittent oder jede andere Person, die ohne Zustimmung des Emittenten die Zulassung von dessen Wertpapieren zum Handel an einem geregelten Markt beantragt hat, gemäß § 119 Abs. 7 veröffentlichen muss sowie die Angabe des gemäß Z 14 lit. a sublit. bb, lit. b, lit. c oder lit. d gewählten Herkunftsmitgliedstaats sowie die Angabe gemäß § 128.
 - 23. Zusammenführung sich deckender Kundenaufträge: ein Geschäft, bei dem zwischen Käufer und Verkäufer einer Transaktion ein Vermittler zwischengeschaltet ist, der während der gesamten Ausführung der Transaktion zu keiner Zeit einem Marktrisiko ausgesetzt ist, vorausgesetzt, dass sowohl Kaufgeschäft als auch Verkaufsgeschäft gleichzeitig ausgeführt werden und die Transaktion zu einem Preis abgeschlossen wird, bei dem der Vermittler abgesehen von einer vorab offengelegten Provision, Gebühr oder sonstigen Vergütung weder Gewinn noch Verlust macht.
 - 24. Kleine und mittlere Unternehmen (KMU): für die Zwecke dieses Bundesgesetzes Unternehmen, deren durchschnittliche Marktkapitalisierung auf der Grundlage der Notierungen zum Jahresende in den letzten drei Kalenderjahren weniger als 200 Millionen EUR betrug.
-- 25. KMU-Wachstumsmarkt: ein gemäß § 82 als KMU-Wachstumsmarkt registriertes MTF.
+- 25. KMU-Wachstumsmarkt: ein gemäß § 82 als KMU-Wachstumsmarkt registriertes MTF oder MTF-Segment.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40203493","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
@@ -549,7 +549,7 @@ Die Regelung der in Z 2 und 3 genannten Voraussetzungen kann unterbleiben oder e
 (3) Für Anzeigen, Maßnahmen und Bewilligungen nach den §§ 48 und 58 betreffend das die Wiener Börse leitende und verwaltende Börseunternehmen ist die FMA im Einvernehmen mit der Bundesministerin für Digitalisierung und Wirtschaftsstandort zuständig.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40195560","since":"2018-01-03"} -->
+<!-- {"label":"§ 38","id":"NOR40276882","since":"2026-06-06","amended_by":"BGBl. I Nr. 27/2026"} -->
 
 **Zulassungsverfahren zum und Widerrufsverfahren vom Amtlichen Handel**
 § 38. (1) Das Börseunternehmen entscheidet über Anträge auf Zulassung von Finanzinstrumenten sowie von Emissionsprogrammen, in deren Rahmen Nichtdividendenwerte emittiert werden, und über Anträge auf Widerruf der Zulassung zum Amtlichen Handel.
@@ -557,8 +557,8 @@ Die Regelung der in Z 2 und 3 genannten Voraussetzungen kann unterbleiben oder e
 - 1. gegen die Versagung der Zulassung,
 - 2. gegen den Widerruf der Zulassung (Abs. 4),
 - 3. gegen die Versagung des Widerrufs der Zulassung (Abs. 6).
-(3) Die Zulassung darf nicht erfolgen, wenn die Erfordernisse gemäß Abs. 5, § 40 bis § 42, § 45, § 57 und § 119 Abs. 4 nicht vorliegen.
-(4) Das Börseunternehmen hat die Zulassung zu widerrufen, wenn ein Zulassungserfordernis gemäß Abs. 3 nachträglich wegfällt, wenn sie durch unrichtige Angaben oder durch täuschende Handlungen herbeigeführt oder sonstwie erschlichen wurde, oder wenn der Emittent seine Pflichten gemäß den § 1, § 2 Abs. 2, § 24 Abs. 1 und 5 bis 7, §§ 119 bis 126, §§ 130 bis 135 und § 140 nicht erfüllt. Wenn dadurch der Anlegerschutz nicht verletzt wird, kann der Emittent bei nachträglichem Wegfall eines Zulassungserfordernisses oder bei Verletzung der gesetzlichen Pflichten des Emittenten unter Setzung einer angemessenen Nachfrist zur Herstellung des gesetzlichen Zustandes aufgefordert werden; in diesem Fall ist die Zulassung erst nach erfolglosem Fristablauf zu widerrufen.
+(3) Die Zulassung darf nicht erfolgen, wenn die Erfordernisse gemäß Abs. 5, §§ 39a bis 42, § 45, § 57 und § 119 Abs. 4 nicht vorliegen.
+(4) Das Börseunternehmen hat die Zulassung zu widerrufen, wenn ein Zulassungserfordernis gemäß Abs. 3 nachträglich wegfällt, wenn sie durch unrichtige Angaben oder durch täuschende Handlungen herbeigeführt oder sonstwie erschlichen wurde, oder wenn der Emittent seine Pflichten gemäß den § 1, § 2 Abs. 2, § 24 Abs. 1 und 5 bis 7, §§ 119 bis 125, §§ 130 bis 135 und § 140 nicht erfüllt. Wenn dadurch der Anlegerschutz nicht verletzt wird, kann der Emittent bei nachträglichem Wegfall eines Zulassungserfordernisses oder bei Verletzung der gesetzlichen Pflichten des Emittenten unter Setzung einer angemessenen Nachfrist zur Herstellung des gesetzlichen Zustandes aufgefordert werden; in diesem Fall ist die Zulassung erst nach erfolglosem Fristablauf zu widerrufen.
 (5) Die Zulassung von Wertpapieren, die nicht entweder in Form einer bei einem Zentralverwahrer hinterlegten Sammelurkunde verbrieft oder die nicht bei einem Zentralverwahrer registriert sind, ist unzulässig.
 (6) Die Zulassung von Finanzinstrumenten zum Amtlichen Handel ist auf Antrag des Emittenten zu widerrufen, wenn der Anlegerschutz nicht gefährdet wird. Der Antrag ist nur zulässig, wenn zum Zeitpunkt des Antrages die amtliche Notierung der Finanzinstrumente zumindest drei Jahre gedauert hat. Im Fall des Abs. 8 Z 2 beträgt die Frist ein Jahr.
 (7) Der Emittent darf den Antrag gemäß Abs. 6 auf Widerruf der Zulassung von Beteiligungspapieren gemäß § 1 Z 4 des Übernahmegesetzes – ÜbG, BGBl. I Nr. 127/1998, nur stellen, wenn die Hauptversammlung mit einer Mehrheit, die mindestens drei Viertel der abgegebenen Stimmen umfasst, einen entsprechenden Beschluss gefasst hat oder, wenn dies Aktionäre verlangen, die gemeinsam über mindestens drei Viertel des stimmberechtigten Grundkapitals verfügen; die Erfüllung dieser Voraussetzung ist notariell zu bestätigen (§ 89c Notariatsordnung – NO, RGBl. Nr. 75/1871).
@@ -587,8 +587,21 @@ Das Börseunternehmen hat dabei den jeweiligen Emittenten und die FMA von der Zu
 (9) Erlangt die FMA Kenntnis von Gründen, die den Widerruf der Zulassung eines Finanzinstruments zum Amtlichen Handel oder zu einem sonstigen inländischen geregelten Markt rechtfertigen, so hat sie das Börseunternehmen darüber zu informieren und mit der Überprüfung der vorliegenden Gründe für den Widerruf zu beauftragen und diese Entscheidung unverzüglich auf der Internetseite zu veröffentlichen. Kommt das Börseunternehmen im Zuge dieser Überprüfung zum Ergebnis, dass ein Grund für einen Widerruf vorliegt, so ist Abs. 8 anzuwenden.
 (10) Erhält die FMA von einer zuständigen Behörde eines anderen Mitgliedstaates Informationen, die zum Widerruf der Zulassung eines Finanzinstruments vom Handel an einem inländischen geregelten Markt führen können, so hat die FMA das Börseunternehmen darüber unverzüglich zu informieren. Das Börseunternehmen hat die FMA im Hinblick auf die Einleitung des Verfahrens gemäß § 38 Abs. 4 zu verständigen.
 
+## § 39a
+<!-- {"label":"§ 39a","id":"NOR40276901","since":"2026-06-06","amended_by":"BGBl. I Nr. 27/2026"} -->
+
+**Besondere Bedingungen für die Zulassung von Aktien zum Handel**
+§ 39a. (1) Die voraussichtliche Marktkapitalisierung des Unternehmens, für dessen Aktien die Zulassung zum Handel beantragt wird, oder, falls dies nicht beurteilt werden kann, das Eigenkapital dieses Unternehmens einschließlich Gewinn und Verlust aus dem letzten Geschäftsjahr hat sich auf mindestens eine Million Euro oder den Gegenwert in einer anderen Landeswährung als dem Euro zu belaufen.
+(2) Abs. 1 gilt nicht für die Zulassung von Aktien zum Handel, die mit bereits zum Handel zugelassenen Aktien fungibel sind.
+(3) Auf geregelten Märkten haben mindestens 10 vH des gezeichneten Kapitals, das von der Aktiengattung vertreten wird, für die die Zulassung zum Handel beantragt wurde, zum Zeitpunkt der Zulassung zum Handel im Streubesitz zu sein.
+(4) Abweichend von Abs. 3 ist auf geregelten Märkten zum Zeitpunkt der Zulassung mindestens eine der folgenden Anforderungen für einen Antrag auf Zulassung von Aktien zum Handel zu erfüllen:
+- 1. eine ausreichende Anzahl der Aktien wird vom Publikum gehalten;
+- 2. die Aktien werden von einer ausreichenden Anzahl von Anteilseignern gehalten;
+- 3. der Marktwert der vom Publikum gehaltenen Aktien stellt einen ausreichenden Anteil des gezeichneten Kapitals der betreffenden Aktiengattung dar.
+(5) Wird die Zulassung zum Handel für Aktien beantragt, die mit bereits zum Handel zugelassenen Aktien fungibel sind, so hat das Börseunternehmen zur Erfüllung der in Abs. 3 festgelegten Anforderung zu prüfen, ob eine ausreichende Streuung der Aktien im Publikum in Bezug auf alle ausgegebenen Aktien erreicht wurde und nicht nur in Bezug auf die Aktien, die mit bereits zum Handel zugelassenen Aktien fungibel sind.
+
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40276883","since":"2026-04-24","amended_by":"BGBl. I Nr. 27/2026"} -->
+<!-- {"label":"§ 40","id":"NOR40276902","since":"2026-06-06","amended_by":"BGBl. I Nr. 27/2026"} -->
 
 **Zulassungsvoraussetzungen zum Amtlichen Handel**
 § 40. (1) Die Voraussetzungen für die Zulassung von Wertpapieren und Emissionsprogrammen zum Amtlichen Handel sind:
@@ -604,21 +617,21 @@ Das Börseunternehmen hat dabei den jeweiligen Emittenten und die FMA von der Zu
 (3) Bei der Ausdehnung der Notierungsbewilligung auf weitere Wertpapiere derselben Gattung gelten die Voraussetzungen nach Abs. 1 Z 2 und 7 nicht.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40195563","since":"2018-01-03"} -->
+<!-- {"label":"§ 41","id":"NOR40276884","since":"2026-06-06","amended_by":"BGBl. I Nr. 27/2026"} -->
 
 § 41. (1) Für die Zulassung von Schuldverschreibungen, die ohne Beschränkung auf eine Zeichnungsfrist und einen bestimmten Höchstbetrag ständig ausgegeben werden, gilt die Beschränkung nach § 40 Abs. 1 Z 2 nicht.
 (2) Schuldverschreibungen einer internationalen Organisation mit öffentlich-rechtlicher Rechtspersönlichkeit müssen für die Zulassung zum Amtlichen Handel uneingeschränkt handelbar sein, der Zulassungsantrag muss sich auf alle Schuldverschreibungen einer Emission beziehen. Schuldverschreibungen des Bundes, der Länder und von Vertragsstaaten des EWR-Abkommens sind an jeder Wertpapierbörse zur amtlichen Notierung zugelassen.
-(3) Zertifikate, die Aktien vertreten, können zugelassen werden, wenn
-- 1. der Emittent der vertretenen Aktien die Erfordernisse gemäß § 40 Abs. 1 Z 1 bis 3 erfüllt,
+(3) Aktienzertifikate gemäß § 1 Z 9 WAG 2018 können zugelassen werden, wenn
+- 1. der Emittent der vertretenen Aktien die Erfordernisse gemäß § 40 Abs. 1 Z 1 und 2 erfüllt,
 - 2. die Zertifikate den Erfordernissen gemäß § 40 Abs. 1 Z 4 bis 8 entsprechen und
 - 3. der Emittent der Zertifikate Gewähr für die Erfüllung seiner Verpflichtung gegenüber den Zertifikatsinhabern bietet.
 (4) Nichtdividendenwerte, die im Rahmen eines zum Amtlichen Handel zugelassenen Emissionsprogramms innerhalb von zwölf Monaten ab Veröffentlichung des Prospekts ausgegeben werden, bedürfen keiner gesonderten Zulassung. Die amtliche Notierung erfolgt, sofern die Voraussetzungen des § 40 Abs. 1 Z 2 und 4 bis 8 gegeben sind und nachdem der Antragsteller dem Börseunternehmen die Emissionsbedingungen übermittelt hat.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40216208","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 42","id":"NOR40276885","since":"2026-06-06","amended_by":"BGBl. I Nr. 27/2026"} -->
 
 **Zulassungsantrag**
-§ 42. (1) Der Antrag auf Zulassung eines Wertpapiers oder eines Emissionsprogramms zum Amtlichen Handel ist beim Börseunternehmen vom Emittenten schriftlich einzubringen und von einem Börsemitglied mitzufertigen, sofern nicht der Emittent selbst Mitglied der betreffenden Börse ist.
+§ 42. (1) Der Antrag auf Zulassung eines Wertpapiers oder eines Emissionsprogramms zum Amtlichen Handel ist beim Börseunternehmen vom Emittenten schriftlich einzubringen.
 (2) Der Antrag muss Sitz und Firma des antragstellenden Emittenten, die Art und Stückelung der Wertpapiere sowie den Gesamtbetrag der zuzulassenden Emission durch Angabe des Nominales oder bei Fehlen eines solchen des voraussichtlichen Kurswertes und der Wertpapierstückzahl enthalten. Weiters sind die Börsen zu nennen, bei denen gleichzeitig oder innerhalb der letzten 30 Tage ein Zulassungsantrag gestellt wurde oder in naher Zukunft gestellt werden soll. Bei einem Antrag auf Zulassung eines Emissionsprogramms muss sich der Gesamtbetrag auf das im Prospekt vorgesehene maximale Emissionsvolumen sämtlicher potentieller Nichtdividendenwerte beziehen. Sind seit der Veröffentlichung des Prospekts mehr als 12 Monate vergangen oder überschreitet die Emission von Nichtdividendenwerte den beantragten Gesamtbetrag des Programms, muss ein neuer Antrag gestellt werden.
 (3) Dem Antrag sind anzuschließen:
 - 1. Ein Auszug aus dem Register, in dem der Emittent eingetragen ist, der nicht älter als vier Wochen sein darf;
@@ -626,8 +639,7 @@ Das Börseunternehmen hat dabei den jeweiligen Emittenten und die FMA von der Zu
 - 3. Bewilligungsurkunden, wenn die Gründung des Emittenten, die Ausübung seiner Geschäftstätigkeit oder die Ausgabe der Wertpapiere einer staatlichen Genehmigung bedarf;
 - 4. der Nachweis von sonst für die Wertpapierausgabe erforderlichen Rechtsgrundlagen;
 - 5. der Nachweis über die Eintragung der Emission in ein Register, wenn dies zu ihrer Rechtsgültigkeit erforderlich ist;
-  - 6. a) bei der erstmaligen Zulassung von Aktien zum Amtlichen Handel die Jahresabschlüsse mit Bestätigungsvermerk der Abschlussprüfer und Lageberichte für die letzten drei vollen Geschäftsjahre; falls der Emittent nicht volle drei Jahre in dieser Rechtsform bestanden hat, der Nachweis der Gesamtrechtsnachfolge und der Bilanzkontinuität insbesondere unter Vorlage der entsprechenden Umwandlungsberichte und Prüfungen;
-  - b) in allen anderen Fällen der Jahresabschluss mit Bestätigung der Abschlussprüfer und der Lagebericht für das letzte volle Geschäftsjahr;
+- 6. der Jahresabschluss mit Bestätigung der Abschlussprüfer und der Lagebericht für das letzte volle Geschäftsjahr;
 - 7. der gemäß § 46 gebilligte Prospekt oder der sonst gemäß der Richtlinie 2003/71/EG gebilligte Prospekt samt Bestätigung der FMA über die gemäß Art. 24 ff der Verordnung (EU) 2017/1129 erfolgte Notifizierung;
 - 8. im Fall der Verbriefung der zur Zulassung beantragten Wertpapiere oder Zertifikate in einer Sammelurkunde die Erklärung des Emittenten, bei welcher Wertpapiersammelbank gemäß § 1 Abs. 3 des Depotgesetzes die Sammelurkunde hinterlegt ist.
 (4) Das Börseunternehmen hat über Zulassungsanträge gemäß Abs. 1 innerhalb von zehn Wochen nach deren Einlangen zu entscheiden. In diese Frist sind jedoch jene Zeiträume nicht einzurechnen, die für die Einholung einer Auskunft vom Emittenten gemäß § 45 Abs. 1 oder deren Veröffentlichung gemäß § 45 Abs. 2 erforderlich sind oder durch eine Behebung von Formgebrechen gemäß § 13 Abs. 3 AVG 1991 verursacht werden.
@@ -1019,13 +1031,13 @@ zu erkennen;
 (8) Die Meldepflichten gemäß Abs. 3 bis 6 gelten auch für den Fall, dass die Entscheidung über die Aussetzung des Handels mit einem Finanzinstrument oder mit Derivaten gemäß § 1 Z 7 lit. d bis j WAG 2018, die mit dem betreffenden Finanzinstrument verbunden sind oder sich darauf beziehen, oder über deren Ausschluss oder Aussetzung vom Handel von der FMA gemäß § 93 Abs. 2 Z 7 und Z 12 getroffen wird.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40275953","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
+<!-- {"label":"§ 82","id":"NOR40276886","since":"2026-06-06","amended_by":"BGBl. I Nr. 27/2026"} -->
 
 **3. Unterabschnitt**
 **Besonderheiten MTF**
 **KMU-Wachstumsmarkt**
-§ 82. (1) Der Betreiber eines MTF, dessen Herkunftsmitgliedstaat gemäß § 1 Z 14 Österreich ist, kann die Registrierung des MTF als KMU-Wachstumsmarkt bei der FMA beantragen. Für die Registrierung bedarf es eines schriftlichen Antrags.
-(2) Die Registrierung eines MTF als KMU-Wachstumsmarkt hat von der FMA zu erfolgen, wenn das MTF wirksamen Regeln, Systemen und Verfahren unterliegt, durch die sichergestellt wird, dass die folgenden Anforderungen eingehalten werden:
+§ 82. (1) Der Betreiber eines MTF, dessen Herkunftsmitgliedstaat gemäß § 1 Z 14 Österreich ist, kann die Registrierung des MTF oder eines Segments davon als KMU-Wachstumsmarkt bei der FMA beantragen. Für die Registrierung bedarf es eines schriftlichen Antrags.
+(2) Die FMA hat ein MTF zu registrieren, wenn das MTF wirksamen Regeln, Systemen und Verfahren unterliegt, durch die sichergestellt wird, dass die folgenden Anforderungen eingehalten werden:
 - 1. Bei mindestens 50 vH der Emittenten, deren Finanzinstrumente zum Handel auf dem MTF zugelassen sind, handelt es sich zum Zeitpunkt der Registrierung des MTF als KMU-Wachstumsmarkt und in jedem folgenden Kalenderjahr um kleine und mittlere Unternehmen.
 - 2. Für die ursprüngliche und laufende Zulassung der Finanzinstrumente von Emittenten zum Handel auf dem Markt wurden geeignete Kriterien festgelegt.
 - 3. Über die ursprüngliche Zulassung von Finanzinstrumenten zum Handel auf dem Markt wurden ausreichende Informationen veröffentlicht, so dass Anleger in der Lage sind, eine informierte Entscheidung darüber zu treffen, ob sie in das Finanzinstrument investieren wollen. Diese Informationen liegen entweder in Form eines Zulassungsdokuments oder eines Prospekts vor, falls die in der Verordnung (EU) 2017/1129 festgelegten Anforderungen im Hinblick auf ein öffentliches Angebot im Zusammenhang mit der ursprünglichen Zulassung des Finanzinstruments zum Handel auf dem MTF Anwendung finden.
@@ -1033,12 +1045,19 @@ zu erkennen;
 - 5. Die in Art. 3 Abs. 1 Nummer 21 der Verordnung (EU) Nr. 596/2014 definierten Emittenten auf dem Markt und die in Art. 3 Abs. 1 Nummer 25 der Verordnung (EU) Nr. 596/2014 definierten Personen, die bei einem Emittenten Führungsaufgaben wahrnehmen, sowie die in Art. 3 Abs. 1 Nummer 26 der Verordnung (EU) Nr. 596/2014 definierten Personen, die in enger Beziehung zu diesen stehen, erfüllen die jeweiligen Anforderungen, die für sie gemäß der Verordnung (EU) Nr. 596/2014 gelten.
 - 6. Die gesetzlich vorgeschriebenen Informationen in Bezug auf die Emittenten gemäß § 1 Z 22 auf dem Markt werden gespeichert und öffentlich verbreitet.
 - 7. Es bestehen wirksame Systeme und Kontrollen, durch die ein Marktmissbrauch an dem betreffenden Markt gemäß der Verordnung (EU) Nr. 596/2014 erkannt und verhindert werden soll.
-(3) Die Einhaltung anderer Verpflichtungen gemäß diesem Bundesgesetz im Zusammenhang mit dem Betrieb von MTF durch den Betreiber des MTF wird durch die Anforderungen von Abs. 2 nicht berührt. Der Betreiber des MTF kann darüber hinaus zusätzliche Anforderungen festlegen.
-(4) Die FMA kann die Registrierung eines MTF als KMU-Wachstumsmarkt unter den folgenden Umständen aufheben:
-- 1. Der Betreiber des MTF beantragt die Aufhebung;
-- 2. die Anforderungen von Abs. 2 in Zusammenhang mit dem MTF werden nicht mehr erfüllt.
-(5) Die FMA hat ESMA schnellstmöglich über die Registrierung oder die Aufhebung einer Registrierung eines MTF als KMU-Wachstumsmarkt in Kenntnis zu setzen.
-(6) Das Finanzinstrument eines Emittenten, das zum Handel auf einem KMU-Wachstumsmarkt zugelassen ist, kann nur dann auch auf einem anderen KMU-Wachstumsmarkt gehandelt werden, wenn der Emittent darüber unterrichtet wurde und keine Einwände erhoben hat. In einem solchen Fall entstehen dem Emittenten im Hinblick auf diesen anderen KMU-Wachstumsmarkt keine Verpflichtungen in Bezug auf die Unternehmensführung und -kontrolle oder erstmalige, laufende oder punktuelle Veröffentlichungen.
+(2a) Die FMA hat ein Segment eines MTF zu registrieren, wenn das betreffende Segment wirksamen Regeln, Systemen und Verfahren unterliegt, mit denen sichergestellt wird, dass die folgenden Bedingungen erfüllt sind:
+- 1. Das als KMU-Wachstumsmarkt registrierte Segment des MTF ist eindeutig von den anderen Marktsegmenten, die von der Wertpapierfirma oder dem Marktbetreiber des MTF betrieben werden, getrennt, was unter anderem durch einen anderen Namen, ein anderes Regelwerk, eine andere Marketingstrategie und eine andere Medienpräsenz sowie durch eine spezifische Zuweisung der Handelsplatz-Identifikationsnummer für das als KMU-Wachstumsmarkt registrierte Segment zum Ausdruck kommt;
+- 2. die in dem betreffenden KMU-Wachstumsmarktsegment getätigten Geschäfte sind klar von anderem Marktgeschehen innerhalb der anderen Segmente des MTF zu unterscheiden;
+- 3. auf Ersuchen der FMA legt das MTF ein umfassendes Verzeichnis der in dem betreffenden KMU-Wachstumsmarktsegment notierten Instrumente sowie alle von der zuständigen Behörde gegebenenfalls angeforderten Informationen über die Funktionsweise des KMU-Wachstumsmarktsegments vor.
+(3) Die Einhaltung der in den Abs. 2 und 2a festgelegten Bedingungen durch den Betreiber des MTF oder eines Segments davon berührt nicht die Einhaltung anderer Verpflichtungen im Zusammenhang mit dem Betrieb von einem MTF gemäß diesem Bundesgesetz durch diesen Betreiber des MTF. Unbeschadet des Abs. 6 kann der Betreiber des MTF oder eines Segments davon zusätzliche Anforderungen festlegen.
+(4) Die FMA kann die Registrierung eines MTF oder eines Segments davon als KMU-Wachstumsmarkt unter den folgenden Umständen aufheben:
+- 1. Der Betreiber des MTF oder eines Segments davon beantragt die Aufhebung seiner Registrierung;
+- 2. die Anforderungen der Abs. 2 oder 2a im Zusammenhang mit dem MTF oder einem Segment davon werden nicht mehr erfüllt.
+(5) Die FMA hat ESMA schnellstmöglich über die Registrierung oder die Aufhebung einer Registrierung eines MTF oder eines Segments davon als KMU-Wachstumsmarkt in Kenntnis zu setzen.
+(6) Das Finanzinstrument eines Emittenten, das zum Handel auf einem KMU-Wachstumsmarkt zugelassen ist, darf nur dann auch auf einem anderen Handelsplatz gehandelt werden, wenn der Emittent unterrichtet wurde und keine Einwände erhoben hat. Ist der andere Handelsplatz
+- 1. ein anderer KMU-Wachstumsmarkt oder ein Segment eines KMU-Wachstumsmarkts, so entstehen dem Emittenten im Hinblick auf diesen anderen KMU-Wachstumsmarkt keine Verpflichtungen in Bezug auf die Unternehmensführung und -kontrolle oder erstmalige, laufende oder punktuelle Veröffentlichungen.
+- 2. kein KMU-Wachstumsmarkt, so ist der Emittent im Hinblick auf den anderen Handelsplatz über etwaige Verpflichtungen in Bezug auf die Unternehmensführung und -kontrolle oder erstmalige, laufende oder punktuelle Veröffentlichungen, denen er unterliegen wird, zu unterrichten.
+(6a) Registrierungen dürfen weder aufgehoben noch verweigert werden, nur weil die in Abs. 2 Z 1 festgelegte Anforderung vorübergehend nicht erfüllt ist.
 (7) Betreiber eines MTF haben die Informationen gemäß Abs. 2 Z 3, 4 und 6 gleichzeitig mit der Veröffentlichung zum Zwecke der Zugänglichmachung über das zentrale europäische Zugangsportal (European Single Access Point – ESAP) an die FMA zu übermitteln. Die FMA ist für diese Informationen ESAP-Sammelstelle gemäß Art. 2 Nr. 2 der Verordnung (EU) 2023/2859.
 (8) Die Informationen gemäß Abs. 2 Z 3, 4 und 6 haben folgende Anforderungen zu erfüllen:
 - 1. Sie sind in einem datenextrahierbaren Format gemäß Art. 2 Nr. 3 der Verordnung (EU) 2023/2859 oder, sofern nach Unionsrecht, insbesondere nach den gemäß Art. 87a Abs. 7 der Richtlinie 2014/65/EU erlassenen technischen Durchführungsstandards, vorgeschrieben, in einem maschinenlesbaren Format gemäß Art. 2 Nr. 4 der Verordnung (EU) 2023/2859 zu übermitteln und
@@ -1293,14 +1312,14 @@ hat auf alle mit diesen Geschäften verbundenen Vergütungen, wie insbesondere P
 oder gegen die daran anknüpfenden Verpflichtungen gemäß der aufgrund der Verordnung (EU) Nr. 600/2014 oder der Richtlinien 2014/65/EU erlassenen delegierten Rechtsakte und Durchführungsverordnungen verstößt, begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 5 Millionen Euro oder bis zum Zweifachen des aus dem Verstoß gezogenen Nutzens, soweit sich dieser beziffern lässt, zu bestrafen.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40275955","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
+<!-- {"label":"§ 107","id":"NOR40276887","since":"2026-06-06","amended_by":"BGBl. I Nr. 27/2026"} -->
 
 § 107. (1) Wer
 - 1. entgegen den Verfügungen des Börseunternehmens oder entgegen den Anordnungen der Aufsichtsbehörden über den Entfall von Börseversammlungen oder die Schließung von Börsen Börseversammlungen abhält oder an ihnen teilnimmt,
 - 2. eine Anzeigepflicht gemäß § 48 Abs. 1 und 2 oder eine Vorlagepflicht gemäß § 27 nicht oder nicht rechtzeitig erfüllt,
 - 3.
   - a) als Emittent seine Verpflichtung zur Veröffentlichung, Übermittlung oder Mitteilung
-    - aa) gemäß § 119 Abs. 1, 7 bis 9 oder 12, § 122, § 123 Abs. 1 oder 4, § 123a, § 126 oder § 127 oder
+    - aa) gemäß § 119 Abs. 1, 7 bis 9 oder 12, § 122, § 123 Abs. 1 oder 4, § 123a, § 127 oder
     - bb) gemäß einer aufgrund von § 119 Abs. 2, 6, 7 oder 9 oder § 123 Abs. 3 oder 6 erlassenen Verordnung der FMA
 nicht oder nicht rechtzeitig erfüllt oder
   - b) seine Verpflichtungen zur Veröffentlichung, Übermittlung oder Mitteilung gemäß § 119 Abs. 4 oder gemäß einer aufgrund von § 119 Abs. 5 zweiter und dritter Satz erlassenen Verordnung der FMA verletzt,
@@ -1484,7 +1503,7 @@ Finanzinstrumente, die bis zum Zeitpunkt des Inkrafttretens des Bundesgesetzes B
 - 3. für die Zwecke des Abs. 1 Z 10 eine indikative Liste der Hilfsmittel zu erstellen, die nicht als elektronische Hilfsmittel anzusehen sind, und dabei Anhang I der Richtlinie (EU) 2015/1535, ABl. Nr. L 241 vom 17.9.2015 S. 1, Rechnung zu tragen.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR40234475","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
+<!-- {"label":"§ 119","id":"NOR40276888","since":"2026-06-06","amended_by":"BGBl. I Nr. 27/2026"} -->
 
 **Allgemeine Pflichten der Emittenten**
 § 119. (1) Jeder Emittent hat für neu ausgegebene Aktien derselben Gattung wie die Aktien, die bereits an der Börse amtlich notieren, innerhalb eines Jahres nach der Emission die Einbeziehung dieser neu ausgegebenen Aktien in den Börsehandel zu beantragen. Bei Aktien, die im Zeitpunkt der Emission im Sinne des § 39 Abs. 3 nicht uneingeschränkt handelbar sind, läuft diese Frist ab dem Zeitpunkt der uneingeschränkten Handelbarkeit.
@@ -1496,7 +1515,7 @@ Finanzinstrumente, die bis zum Zeitpunkt des Inkrafttretens des Bundesgesetzes B
 - 3. geeignete organisatorische Maßnahmen zur Verhinderung einer missbräuchlichen Verwendung oder Weitergabe von Insiderinformationen zu treffen.
 (5) Die FMA hat den von der Europäischen Kommission gemäß Art. 27 Abs. 2 der Richtlinie 2004/109/EG erlassenen Komitologiebestimmungen entsprechend durch Verordnung festzulegen, unter welchen technischen Voraussetzungen ein gemäß § 124 veröffentlichter Jahresfinanzbericht einschließlich des Bestätigungsvermerks öffentlich zugänglich bleiben muss. Weiters ist sie ermächtigt, durch Verordnung Grundsätze für die Informationsweitergabe im Unternehmen gemäß Abs. 4 Z 2 sowie für organisatorische Maßnahmen gemäß Z 3 zu regeln. Diese Grundsätze haben unter Beachtung des 2. Hauptstücks des WAG 2018 der Möglichkeit der Entstehung von Sachverhalten gemäß den §§ 154 bis 156 und §§ 162 bis 164 entgegenzuwirken und zur Nachvollziehbarkeit solcher Sachverhalte beizutragen.
 (6) Jeder Emittent von Wertpapieren, die zum geregelten Markt zugelassen sind, hat die nach Art. 17 der Verordnung (EU) Nr. 596/2014 zu veröffentlichenden Tatsachen vor der Veröffentlichung der FMA und dem Börseunternehmen mitzuteilen. Die FMA ist ermächtigt, durch Verordnung die Art der Übermittlung dieser Mitteilung und derjenigen gemäß Art. 19 Abs. 1 und 2 der Verordnung (EU) Nr. 596/2014 zu regeln, wobei im Interesse der raschen Informationsübermittlung unter Berücksichtigung des jeweiligen Standes der Technik bestimmte Kommunikationstechniken vorgeschrieben werden können.
-(7) Die Veröffentlichung nach § 124, § 125 Abs. 1, § 126, § 128, § 135, § 138, § 139, Art. 17 und 19 der Verordnung (EU) Nr. 596/2014 sowie die Angabe des gemäß § 118 Abs. 1 Z 7 in Verbindung mit § 1 Z 14 lit. a sublit. bb, lit. b, lit. c oder lit. d gewählten Herkunftsmitgliedstaats ist über ein elektronisch betriebenes Informationsverbreitungssystem, das zumindest innerhalb der Europäischen Union verbreitet ist, vorzunehmen. Welche Informationsverbreitungssysteme diese Anforderungen erfüllen, wird durch Verordnung der FMA festgestellt.
+(7) Die Veröffentlichung nach § 124, § 125 Abs. 1, § 128, § 135, § 138, § 139, Art. 17 und 19 der Verordnung (EU) Nr. 596/2014 sowie die Angabe des gemäß § 118 Abs. 1 Z 7 in Verbindung mit § 1 Z 14 lit. a sublit. bb, lit. b, lit. c oder lit. d gewählten Herkunftsmitgliedstaats ist über ein elektronisch betriebenes Informationsverbreitungssystem, das zumindest innerhalb der Europäischen Union verbreitet ist, vorzunehmen. Welche Informationsverbreitungssysteme diese Anforderungen erfüllen, wird durch Verordnung der FMA festgestellt.
 (8) Der Emittent hat seinen gemäß § 118 Abs. 1 Z 7 in Verbindung mit § 1 Z 14 lit. a sublit. bb, lit. b, lit. c oder lit. d gewählten Herkunftsmitgliedstaat unter Einhaltung der §§ 122 und 123 bekanntzugeben. Außerdem hat der Emittent seinen Herkunftsmitgliedstaat der zuständigen Behörde seines Sitzstaates oder der zuständigen Behörde des gewählten Herkunftsmitgliedstaats und den zuständigen Behörden aller Aufnahmemitgliedstaaten mitzuteilen.
 (9) Jeder Emittent von Aktien und Zertifikaten hat den Bericht über die Einräumung von Aktienoptionen gemäß § 95 Abs. 6, § 98 Abs. 3, § 153 Abs. 4, § 159 Abs. 2 Z 3 und Abs. 3 und § 171 Abs. 1 letzter Satz AktG innerhalb der dort genannten Fristen gemäß Abs. 7 zu veröffentlichen. Ebenso hat er unverzüglich den Ermächtigungsbeschluss der Hauptversammlung nach § 65 Abs. 1 Z 4, 6 und 8 AktG sowie unmittelbar vor der Durchführung das darauf beruhende Rückkaufprogramm, insbesondere dessen Dauer, zu veröffentlichen; dasselbe gilt für die Veräußerung eigener Aktien mit Ausnahme von Veräußerungsvorgängen nach § 65 Abs. 1 Z 7 AktG; dabei sind auch die beim Rückkauf und bei der Veräußerung eigener Aktien durchgeführten Transaktionen an der Börse und außerhalb der Börse zu veröffentlichen. Die Veröffentlichungspflichten bezüglich der Einräumung von Aktienoptionen, Rückkaufprogrammen und die Veräußerung eigener Aktien gelten auch für Emittenten, die nicht dem AktG unterliegen, für die jedoch Österreich Herkunftsmitgliedstaat gemäß § 118 Abs. 1 Z 7 ist. Die FMA ist ermächtigt, im Einvernehmen mit dem Bundesminister für Justiz durch Verordnung den Inhalt und die Form der in diesem Absatz vorgesehenen Veröffentlichungen festzusetzen; dabei ist auf die berechtigten Interessen der Emittenten und der Anleger sowie auf die internationalen Standards entwickelter Kapitalmärkte Bedacht zu nehmen. Bei der Regelung der Veröffentlichung betreffend die durchgeführten Transaktionen, insbesondere bei der Regelung der Häufigkeit und der Fristen für diese Veröffentlichungen, ist überdies auf die Bedeutung der Transaktionen für den Handel in den betroffenen Aktien und Zertifikaten Bedacht zu nehmen.
 (10) Sind Tatsachen gemäß Abs. 9 zu veröffentlichen, ersetzt diese Veröffentlichung jene gemäß § 65 Abs. 1a zweiter Satz, § 95 Abs. 6, § 98 Abs. 3, § 153 Abs. 4, § 159 Abs. 2 Z 3, § 159 Abs. 3 und § 171 Abs. 1 letzter Satz AktG.
@@ -1504,7 +1523,7 @@ Finanzinstrumente, die bis zum Zeitpunkt des Inkrafttretens des Bundesgesetzes B
 (12) Die Veröffentlichungs- und Mitteilungspflichten gemäß den §§ 119 bis 136, 138 und 139 gelten für Emittenten, bezüglich derer Österreich Aufnahmemitgliedstaat ist, sowie bezüglich Aktionären solcher Emittenten gemäß § 130 und diesen gleichzustellenden Personen gemäß § 133 jedoch nur insoweit, als sie nicht über das in der Richtlinie 2004/109/EG Geforderte hinausgehen.
 (13) Von den Veröffentlichungs- und Mitteilungspflichten gemäß den §§ 119 bis 136, 138 und 139 gelten für Anteile, die von Organismen für gemeinsame Anlagen eines anderen als des geschlossenen Typs gemäß der Richtlinie 2009/65/EU (OGAW´s) ausgegeben werden, sowie für Anteile, die im Rahmen derartiger Organismen erworben oder veräußert werden, lediglich die Bestimmungen der §§ 130 bis 136, 138 und 139.
 (14) Vom Bund oder den regionalen Gebietskörperschaften begebene Wertpapiere, die zum Handel an einem geregelten Markt zugelassen sind, sind von der Anwendung des § 121 Abs. 2 bis 5 ausgenommen.
-(15) Der Emittent, dessen Finanzinstrumente zum Handel an einem KMUWachstumsmarkt zugelassen sind, hat in seine Insiderliste alle in Art. 18 Abs. 1 Buchstabe a der Verordnung (EU) Nr. 596/2014 genannten Personen nach den in Art. 18 Abs. 6 4. Unterabsatz der Verordnung (EU) Nr. 596/2014 genannten Standards aufzunehmen. Diese Liste ist der FMA auf Verlangen unverzüglich vorzulegen.
+(15) Der Emittent, dessen Finanzinstrumente zum Handel an einem KMUWachstumsmarkt zugelassen sind, hat in seine Insiderliste alle in Art. 18 Abs. 1 Buchstabe a der Verordnung (EU) Nr. 596/2014 genannten Personen aufzunehmen. Diese Liste ist der FMA auf Verlangen unverzüglich vorzulegen.
 
 ## § 120
 <!-- {"label":"§ 120","id":"NOR40195642","since":"2018-01-03"} -->
@@ -1543,18 +1562,19 @@ Die FMA hat den von der Europäischen Kommission gemäß Art. 27 Abs. 2 bis 2c d
 - 4. Jegliche Aufteilung der Kosten, die mit der Übermittlung derartiger Informationen durch elektronische Hilfsmittel einhergehen, ist vom Emittenten im Sinne des Grundsatzes der Gleichbehandlung gemäß Abs. 1 festzulegen.
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR40195644","since":"2018-01-03"} -->
+<!-- {"label":"§ 122","id":"NOR40276889","since":"2026-06-06","amended_by":"BGBl. I Nr. 27/2026"} -->
 
 **Sprach- und Drittlandsregelung**
-§ 122. (1) Sind Wertpapiere lediglich zum Handel an einem geregelten Markt in Österreich als Herkunftsmitgliedstaat zugelassen, so sind die vorgeschriebenen Informationen auf Deutsch zu veröffentlichen.
+§ 122. (1) Sind Wertpapiere lediglich zum Handel an einem geregelten Markt in Österreich als Herkunftsmitgliedstaat zugelassen, so sind die vorgeschriebenen Informationen auf Deutsch oder in einer in internationalen Finanzkreisen gebräuchlichen Sprache zu veröffentlichen.
 (2) Sind Wertpapiere sowohl an einem geregelten Markt in Österreich als Herkunftsmitgliedstaat als auch an einem geregelten Markt in einem oder mehreren Aufnahmemitgliedstaat(en) zum Handel zugelassen, so sind die vorgeschriebenen Informationen
 - 1. auf Deutsch und
 - 2. je nach Wahl des Emittenten entweder in einer Sprache, die von den zuständigen Behörden der betreffenden Aufnahmemitgliedstaaten akzeptiert wird oder in einer Sprache, die in internationalen Finanzkreisen gebräuchlich ist, zu veröffentlichen.
+Hat der Emittent gemäß Z 2 eine Veröffentlichung in einer in internationalen Finanzkreisen gebräuchlichen Sprache gewählt, kann er auf eine Veröffentlichung auf Deutsch gemäß Z 1 verzichten.
 (3) Sind Wertpapiere zum Handel an einem geregelten Markt in einem oder mehreren Aufnahmemitgliedstaaten, nicht jedoch im Herkunftsmitgliedstaat zugelassen, so sind die vorgeschriebenen Informationen je nach Wahl des Emittenten in einer von den zuständigen Behörden der betreffenden Aufnahmemitgliedstaaten akzeptierten Sprache oder in einer in internationalen Finanzkreisen gebräuchlichen Sprache zu veröffentlichen.
 (4) Werden Wertpapiere ohne Zustimmung des Emittenten zum Handel an einem geregelten Markt zugelassen, so gelten die Verpflichtungen nach Abs. 1 bis 3 nicht für den Emittenten, sondern für die Person, die die Zulassung ohne Zustimmung des Emittenten beantragt hat.
 (5) Aktionären und Personen im Sinne der §§ 130, 131 und 133 ist es gestattet, einem Emittenten vorgeschriebene Informationen lediglich in einer in internationalen Finanzkreisen gebräuchlichen Sprache mitzuteilen.
 (6) Abweichend von Abs. 1 bis 4 sind die vorgeschriebenen Informationen nach Wahl des Emittenten oder der Person, die die Zulassung ohne Einverständnis des Emittenten beantragt hat, entweder in einer von den zuständigen Behörden des Herkunftsmitgliedstaats und der Aufnahmemitgliedstaaten akzeptierten Sprache oder in einer in internationalen Finanzkreisen gebräuchlichen Sprache bekannt zu geben, wenn Wertpapiere mit einer Mindeststückelung von 100 000 Euro oder — im Falle von Schuldtiteln, die auf andere Währungen als Euro lauten — mit einer Mindeststückelung, die am Ausgabetag mindestens 100 000 Euro entspricht, zum Handel an einem geregelten Markt in einem oder mehreren Mitgliedstaaten zugelassen sind. Die Abweichung gemäß diesem Absatz gilt auch für Schuldtitel mit einer Mindeststückelung von 50 000 Euro oder — im Falle von auf andere Währungen als Euro lautenden Schuldtiteln — mit einer Mindeststückelung, die am Ausgabetag mindestens 50 000 Euro entspricht, die bereits vor dem 31. Dezember 2010 zum Handel an einem geregelten Markt in einem oder mehreren Mitgliedstaaten zugelassen wurden, solange derartige Schuldtitel aushaften.
-(7) Befindet sich der Sitz eines Emittenten in einem Drittland, kann die FMA als zuständige Behörde des Herkunftsmitgliedstaats diesen Emittenten von den Anforderungen der §§ 119 bis 121, § 124, § 125, § 126 und § 135, § 138, § 139 ausnehmen, sofern das Recht des betreffenden Drittlandes zumindest gleichwertige Anforderungen vorsieht oder der Emittent die Anforderungen der Rechtsvorschriften eines Drittlandes erfüllt, die die FMA als gleichwertig betrachtet. Die FMA hat anschließend ESMA über die erteilte Freistellung zu unterrichten. Die gemäß den Vorschriften des Drittlandes vorzulegenden Informationen sind jedoch gemäß § 123 zu hinterlegen und im Einklang mit den §§ 122 und 123 zu veröffentlichen. Abweichend davon werden Emittenten mit Sitz in einem Drittland von der Erstellung ihrer Jahresabschlüsse und Zwischenberichte gemäß den §§ 124, 125 und 126 vor dem Geschäftsjahr, das am oder nach dem 1. Jänner 2007 beginnt, ausgenommen, vorausgesetzt, die Emittenten stellen ihre Jahresabschlüsse gemäß den auf Grund der Verordnung (EG) Nr. 1606/2002 übernommenen International Financial Reporting Standards (IFRS) auf.
+(7) Befindet sich der Sitz eines Emittenten in einem Drittland, kann die FMA als zuständige Behörde des Herkunftsmitgliedstaats diesen Emittenten von den Anforderungen der §§ 119 bis 121, 124, 125, 135, 138 und 139 ausnehmen, sofern das Recht des betreffenden Drittlandes zumindest gleichwertige Anforderungen vorsieht oder der Emittent die Anforderungen der Rechtsvorschriften eines Drittlandes erfüllt, die die FMA als gleichwertig betrachtet. Die FMA hat anschließend ESMA über die erteilte Freistellung zu unterrichten. Die gemäß den Vorschriften des Drittlandes vorzulegenden Informationen sind jedoch gemäß § 123 zu hinterlegen und im Einklang mit den §§ 122 und 123 zu veröffentlichen.
 (8) Die FMA hat sicherzustellen, dass in einem Drittland veröffentlichte Informationen, die für die Öffentlichkeit in der Europäischen Union von Bedeutung sein können, zusätzlich gemäß den §§ 122 und 123 veröffentlicht werden. Dies gilt auch dann, wenn es sich bei den betreffenden Informationen nicht um vorgeschriebene Informationen gemäß § 118 Abs. 1 Z 9 handelt.
 (9) Unternehmen mit Sitz in einem Drittland, die eine Zulassung gemäß Art. 5 Abs. 1 der Richtlinie 2009/65/EG oder eine Zulassung im Hinblick auf die Verwaltung von Portfolios gemäß Abschnitt A Nummer 4 des Anhangs I der Richtlinie 2014/65/EU benötigen würden, wenn sie ihren Sitz oder – im Falle von Wertpapierfirmen – ihre Hauptverwaltung innerhalb der Gemeinschaft hätten, sind ebenfalls gemäß § 134 Abs. 2 und 3 davon befreit, ihre Beteiligungen mit den Beteiligungen ihrer Mutterunternehmen zusammenzurechnen, vorausgesetzt, sie erfüllen gleichwertige Voraussetzungen hinsichtlich ihrer Unabhängigkeit als Verwaltungsgesellschaften oder Wertpapierfirmen.
 (10) Die FMA hat den von der Europäischen Kommission gemäß Art. 27 Abs. 2 bis 2c der Richtlinie 2004/109/EG erlassenen Komitologiebestimmungen entsprechend durch Verordnung
@@ -1641,17 +1661,12 @@ Ist der Emittent von Aktien nicht verpflichtet, einen konsolidierten Abschluss z
 - 2. zu präzisieren, welcher Art die prüferische Durchsicht durch einen Abschlussprüfer ist;
 - 3. festzulegen, welche Angaben die verkürzte Bilanz, die verkürzte Gewinn- und Verlustrechnung sowie der erläuternde Anhang dazu mindestens enthalten müssen, wenn sie nicht nach Maßgabe der gemäß der Verordnung (EG) Nr. 1606/2002 übernommenen IFRS aufgestellt werden.
 
-## § 126
-<!-- {"label":"§ 126","id":"NOR40214230","since":"2019-07-01"} -->
-
-§ 126. Sofern die Geschäftsbedingungen des Börseunternehmens vorsehen, dass der geregelte Markt in mehr als ein Marktsegment aufgegliedert ist, stehen § 125 Abs. 1 bis 5 einer Anforderung nicht entgegen, durch die das Börseunternehmen vom Emittenten des Marktsegments mit den höchsten Anforderungen die Veröffentlichung von Quartalsberichten verlangt. Die Inhalte und Fristen sowie sonstige Veröffentlichungsanforderungen sind in den Allgemeinen Geschäftsbedingungen des Börseunternehmens anzugeben. Sie dürfen jedoch nicht strenger sein als jene gemäß International Accounting Standard 34 (IAS 34).
-
 ## § 127
-<!-- {"label":"§ 127","id":"NOR40195649","since":"2018-01-03"} -->
+<!-- {"label":"§ 127","id":"NOR40276890","since":"2026-06-06","amended_by":"BGBl. I Nr. 27/2026"} -->
 
 **Berichtsinhalt in Sonderfällen**
-§ 127. (1) Sind die Zahlenangaben gemäß den §§ 125 und 126 sowie der Verordnung der FMA gemäß § 125 Abs. 5 im Hinblick auf die Tätigkeit des Emittenten nicht geeignet, eine den tatsächlichen Verhältnissen entsprechende Beurteilung der Geschäftstätigkeit und der Ergebnisse der Gesellschaft zu geben, so ist der Zwischenbericht durch die entsprechenden Zahlenangaben zu ergänzen.
-(2) Kreditinstitute haben anstelle der Angaben gemäß den §§ 125 und 126 die in der Anlage angeführten Positionen anzugeben. Die Zahlenangaben sind auf Grund des letztvorliegenden Monatsausweises und Quartalsberichts gemäß § 74 BWG zu erstellen; wenn gleichzeitig mit dem Zwischenbericht ein Monatsausweis oder Quartalsbericht zu erstellen ist, so sind diese als Grundlage für den Zwischenbericht heranzuziehen.
+§ 127. (1) Sind die Zahlenangaben gemäß § 125 sowie der Verordnung der FMA gemäß § 125 Abs. 5 im Hinblick auf die Tätigkeit des Emittenten nicht geeignet, eine den tatsächlichen Verhältnissen entsprechende Beurteilung der Geschäftstätigkeit und der Ergebnisse der Gesellschaft zu geben, so ist der Zwischenbericht durch die entsprechenden Zahlenangaben zu ergänzen.
+(2) Kreditinstitute haben anstelle der Angaben gemäß § 125 die in der Anlage angeführten Positionen anzugeben. Die Zahlenangaben sind auf Grund des letztvorliegenden Monatsausweises und Quartalsberichts gemäß § 74 BWG zu erstellen; wenn gleichzeitig mit dem Zwischenbericht ein Monatsausweis oder Quartalsbericht zu erstellen ist, so sind diese als Grundlage für den Zwischenbericht heranzuziehen.
 (3) Versicherungsunternehmen haben anstelle der Umsatzerlöse und des Ergebnisses die Beitragseinnahmen in den einzelnen Versicherungszweigen sowie die Bestände in der Lebensversicherung anzugeben und in den Erläuterungen auch über die Ergebniskomponenten für Schäden, Kosten und Erträge aus Kapitalanlagen zu berichten.
 
 ## § 128
@@ -1661,15 +1676,15 @@ Ist der Emittent von Aktien nicht verpflichtet, einen konsolidierten Abschluss z
 § 128. Emittenten, die einen jährlichen Bericht gemäß § 243d UGB erstellen oder die einem Konzern angehören, der einen jährlichen konsolidierten Bericht gemäß § 267c UGB erstellt, haben diese Berichte über Zahlungen, die die Emittenten oder die Konzernunternehmen, die in der mineralgewinnenden Industrie oder auf dem Gebiet des Holzeinschlags in Primärwäldern tätig sind, an staatliche Stellen geleistet haben, spätestens sechs Monate nach Ende jedes Geschäftsjahres zu veröffentlichen und sicherzustellen, dass diese Berichte mindestens zehn Jahre lang öffentlich zugänglich bleiben.
 
 ## § 129
-<!-- {"label":"§ 129","id":"NOR40216211","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 129","id":"NOR40276891","since":"2026-06-06","amended_by":"BGBl. I Nr. 27/2026"} -->
 
 **Ausnahmen von der Berichtspflicht**
-§ 129. (1) Die §§ 124, 125 und 126 gelten nicht für die folgenden Emittenten:
+§ 129. (1) Die §§ 124 und 125 gelten nicht für die folgenden Emittenten:
 - 1. Zentralstaaten, regionale Gebietskörperschaften, internationale öffentlich-rechtliche Stellen, denen mindestens ein Mitgliedstaat angehört, die Europäische Zentralbank (EZB), die durch den EFSF-Rahmenvertrag eingerichtete Europäische Finanzstabilisierungsfazilität (EFSF) und jeden anderen Mechanismus, der geschaffen wurde, um die Finanzstabilität der Europäischen Währungsunion durch Bereitstellung vorübergehender finanzieller Unterstützung für Mitgliedstaaten, deren Währung der Euro ist, zu erhalten, und die nationalen Zentralbanken der Mitgliedstaaten unabhängig davon, ob sie Aktien oder andere Wertpapiere begeben und
 - 2. Emittenten, die ausschließlich zum Handel an einem geregelten Markt zugelassene Schuldtitel mit einer Mindeststückelung von 100 000 Euro oder – bei Schuldtiteln, die auf eine andere Währung als auf Euro lauten – mit einer Mindeststückelung, deren Wert am Ausgabetag mindestens 100 000 Euro entspricht, begeben.
 (2) § 125 Abs. 1 findet auf Kreditinstitute, deren Aktien nicht zum Handel an einem geregelten Markt zugelassen sind und die dauernd oder wiederholt ausschließlich Schuldtitel begeben haben, keine Anwendung, vorausgesetzt, dass der Gesamtnennbetrag der begebenen Schuldtitel 100 Millionen Euro nicht erreicht und kein Prospekt gemäß der Verordnung (EU) 2017/1129 veröffentlicht wurde.
 (3) § 125 Abs. 1 findet auf Emittenten, die am 31. Dezember 2003 bereits existierten und die an geregelten Märkten ausschließlich Schuldtitel begeben, die vom Herkunftsmitgliedstaat oder einer seiner Gebietskörperschaften unbedingt und unwiderruflich garantiert werden, keine Anwendung.
-(4) Abweichend von Abs. 1 Z 2 gelten §§ 124, 125 und 126 nicht für Emittenten, die ausschließlich Schuldtitel mit einer Mindeststückelung von 50 000 EUR oder – bei Schuldtiteln, die auf andere Währungen als Euro lauten – mit einer Mindeststückelung, die am Ausgabetag mindestens 50 000 Euro entspricht, begeben haben, die bereits vor dem 31. Dezember 2010 zum Handel an einem geregelten Markt in der Europäischen Union zugelassen wurden, solange derartige Schuldtitel aushaften.
+(4) Abweichend von Abs. 1 Z 2 gelten die §§ 124 und 125 nicht für Emittenten, die ausschließlich Schuldtitel mit einer Mindeststückelung von 50 000 EUR oder – bei Schuldtiteln, die auf andere Währungen als Euro lauten – mit einer Mindeststückelung, die am Ausgabetag mindestens 50 000 Euro entspricht, begeben haben, die bereits vor dem 31. Dezember 2010 zum Handel an einem geregelten Markt in der Europäischen Union zugelassen wurden, solange derartige Schuldtitel aushaften.
 
 ## § 130
 <!-- {"label":"§ 130","id":"NOR40195652","since":"2018-01-03"} -->
@@ -1940,7 +1955,7 @@ Liegen Gründe für eine anonyme Veröffentlichung gemäß Z 1 bis 4 vor und ist
 (3) Die FMA kann für die Übermittlung der Daten gemäß Abs. 1 und 2 durch Verordnung ein bestimmtes Format, zusätzlich beizufügende Metadaten und die Übermittlungsmodalitäten festlegen, wenn dies unter Berücksichtigung der unionsrechtlichen Vorgaben zweckmäßig erscheint. Die FMA ist als datenschutzrechtliche Verantwortliche gemäß Art. 4 Nr. 7 der Datenschutz-Grundverordnung im Zusammenhang mit den Aufgaben gemäß Abs. 1 und 2 zur Verarbeitung von personenbezogenen Daten im Sinne der Datenschutz-Grundverordnung ermächtigt.
 
 ## § 153
-<!-- {"label":"§ 153","id":"NOR40238338","since":"2021-11-01","amended_by":"BGBl. I Nr. 190/2021"} -->
+<!-- {"label":"§ 153","id":"NOR40276892","since":"2026-06-06","amended_by":"BGBl. I Nr. 27/2026"} -->
 
 **Befugnisse der zuständigen Behörde**
 § 153. (1) Zur Wahrnehmung ihrer Aufgaben gemäß der Verordnung (EU) Nr. 596/2014 hat die FMA unbeschadet ihrer Befugnisse nach den sonstigen Verfahrensbestimmungen folgende besonderen Aufsichts- und Ermittlungsbefugnisse zur Verfügung:
@@ -1949,7 +1964,7 @@ Liegen Gründe für eine anonyme Veröffentlichung gemäß Z 1 bis 4 vor und ist
 - 3. in Bezug auf Warenderivate gemäß Artikel 2 Abs. 1 Nummer 30 der Verordnung (EU) Nr. 600/2014, Informationen in genormten Formaten von Teilnehmern der entsprechenden Spotmärkte anzufordern, Meldungen über Geschäfte zu erhalten und direkt auf die Systeme der Händler zuzugreifen;
 - 4. an anderen Orten als den privaten Wohnräumen natürlicher Personen Prüfungen und Ermittlungen vor Ort durch eigene Prüfer, durch Personen, die in Amtshilfe für die FMA tätig werden, oder durch sonstige Sachverständige durchzuführen;
 - 5. eine Sache zwecks strafrechtlicher Verfolgung weiterzuverweisen;
-- 6. bestehende Aufzeichnungen von Telefongesprächen oder elektronischen Mitteilungen oder Datenverkehrsaufzeichnungen im Besitz von Wertpapierfirmen, Wertpapierdienstleistungsunternehmen gemäß § 4 WAG 2018, Kreditinstituten oder Finanzinstituten anzufordern;
+- 6. bestehende Aufzeichnungen von Telefongesprächen, elektronischen Mitteilungen oder Datenverkehrsaufzeichnungen im Besitz von Wertpapierfirmen, Wertpapierdienstleistungsunternehmen gemäß § 4 WAG 2018, Kreditinstituten oder Finanzinstituten sowie Referenzwert-Administratoren und beaufsichtigten Kontributoren anzufordern;
 - 7. das Einfrieren oder die Beschlagnahme von Vermögenswerten, sofern dies zur Sicherung des Verfalls erforderlich erscheint, wobei § 157 Abs. 3 erster Satz anzuwenden ist;
 - 8. den Handel mit den betreffenden Finanzinstrumenten gemäß Anhang I Abschnitt C der Richtlinie 2014/65/EU auszusetzen;
 - 9. die vorübergehende Einstellung von Handlungen zu verlangen, die gemäß der Auffassung der FMA gegen die Verordnung (EU) Nr. 596/2014 verstoßen;
@@ -1980,12 +1995,12 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 5 
 (2) Im Falle der vorsätzlichen Begehung der in Abs. 1 Z 1 und 3 bezeichneten Tat ist der Versuch strafbar.
 
 ## § 155
-<!-- {"label":"§ 155","id":"NOR40275959","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
+<!-- {"label":"§ 155","id":"NOR40276893","since":"2026-06-06","amended_by":"BGBl. I Nr. 27/2026"} -->
 
 **Andere Verwaltungsübertretungen**
 § 155. (1) Wer
 - 1. die organisatorischen Anforderungen oder Melde-, Unterrichtungs- oder Mitteilungsverpflichtungen zur Vorbeugung und Aufdeckung von Marktmissbrauch gemäß Art. 16 der Verordnung (EU) Nr. 596/2014 nicht erfüllt oder gegen daran anknüpfende Verpflichtungen gemäß der aufgrund Art. 16 Abs. 5 der Verordnung (EU) Nr. 596/2014 erlassenen technischen Regulierungsstandards verstößt,
-- 2. seine Verpflichtungen zur Veröffentlichung von Insiderinformationen gemäß Art. 17 der Verordnung (EU) Nr. 596/2014 nicht erfüllt oder gegen daran anknüpfende Verpflichtungen gemäß der aufgrund Art. 17 Abs. 10 der Verordnung (EU) Nr. 596/2014 erlassenen technischen Durchführungsstandards verstößt,
+- 2. seine Verpflichtungen zur Veröffentlichung von Insiderinformationen gemäß Art. 17 der Verordnung (EU) Nr. 596/2014 nicht erfüllt oder gegen daran anknüpfende Verpflichtungen gemäß der aufgrund Art. 17 Abs. 10 der Verordnung (EU) Nr. 596/2014 erlassenen technischen Durchführungsstandards oder bei gestreckten Vorgängen gegen vorgelagerte Geheimhaltungspflichten gemäß Art. 17 Abs. 1a der Verordnung (EU) Nr. 596/2014 verstößt,
 - 3. seine Verpflichtungen in Bezug auf Insiderlisten gemäß Art. 18 der Verordnung (EU) Nr. 596/2014 nicht erfüllt oder gegen daran anknüpfende Verpflichtungen gemäß der aufgrund Art. 18 Abs. 9 der Verordnung (EU) Nr. 596/2014 erlassenen technischen Durchführungsstandards verstößt,
 - 4. seine Verpflichtungen in Bezug auf Eigengeschäfte gemäß Art. 19 der Verordnung (EU) Nr. 596/2014 nicht erfüllt oder gegen daran anknüpfende Verpflichtungen gemäß der aufgrund Art. 19 Abs. 15 der Verordnung (EU) Nr. 596/2014 erlassenen technischen Durchführungsstandards verstößt,
 - 5. entgegen Art. 20 Abs. 1 der Verordnung (EU) Nr. 596/2014 oder der aufgrund Art. 20 Abs. 3 der Verordnung (EU) Nr. 596/2014 erlassenen technischen Durchführungsstandards Anlageempfehlungen oder andere Informationen, durch die eine Anlagestrategie empfohlen oder vorgeschlagen wird, erstellt oder verbreitet,
@@ -1994,11 +2009,11 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 5 
 - 8. gegen Art. 21a Abs. 1 der Verordnung (EU) Nr. 596/2014 verstößt, indem er die Informationen gemäß Art. 19 Abs. 3 der Verordnung (EU) Nr. 596/2014 nicht oder nicht in der vorgeschriebenen Weise gleichzeitig mit der Veröffentlichung dieser Informationen an die FMA übermittelt,
 begeht eine Verwaltungsübertretung und ist von der FMA hinsichtlich der Z 6 bis 8 mit einer Geldstrafe bis zu 60 000 Euro, hinsichtlich der Z 1 bis 5 mit einer Geldstrafe bis zum Dreifachen des aus dem Verstoß gezogenen Nutzens einschließlich eines vermiedenen Verlustes, soweit sich der Nutzen beziffern lässt oder hinsichtlich der Z 1 und 2 mit einer Geldstrafe bis zu 1 Million Euro oder hinsichtlich der Z 3 bis 5 mit einer Geldstrafe bis zu 500 000 Euro zu bestrafen.
 (Anm.: Abs. 2 aufgehoben durch Art. 2 Z 15, BGBl. I Nr. 98/2021)
-(3) Die FMA ist ermächtigt, mit Verordnung den in Art. 19 Abs. 8 der Verordnung (EU) Nr. 596/2014 festgelegten Schwellenwert auf Basis der Ermächtigung in Art. 19 Abs. 9 der Verordnung (EU) Nr. 596/2014 auf 20 000 Euro anzuheben, wenn dies der Verwaltungsvereinfachung dient und dem Informationsbedürfnis der Anleger zweckmäßig ist.
+(3) Die FMA ist ermächtigt, mit Verordnung den in Art. 19 Abs. 8 der Verordnung (EU) Nr. 596/2014 festgelegten Schwellenwert auf Basis der Ermächtigung in Art. 19 Abs. 9 der Verordnung (EU) Nr. 596/2014 auf 50 000 Euro anzuheben oder auf 10 000 Euro zu senken, wenn dies der Verwaltungsvereinfachung dient und dem Informationsbedürfnis der Anleger zweckmäßig ist.
 (4) Bei Aufschub der Veröffentlichung von Insiderinformationen gemäß Art. 17 Abs. 4 der Verordnung (EU) Nr. 569/2014 hat der Emittent die FMA unmittelbar nach Offenlegung der Insiderinformation über den Aufschub zu informieren und der FMA auf Verlangen schriftlich zu erläutern, inwieweit die Voraussetzungen für einen Aufschub erfüllt wurden.
 
 ## § 156
-<!-- {"label":"§ 156","id":"NOR40195678","since":"2018-01-03"} -->
+<!-- {"label":"§ 156","id":"NOR40276894","since":"2026-06-06","amended_by":"BGBl. I Nr. 27/2026"} -->
 
 **Strafbarkeit juristischer Personen**
 § 156. (1) Die FMA kann Geldstrafen gegen juristische Personen verhängen, wenn Personen, die entweder allein oder als Teil eines Organs der juristischen Person gehandelt haben und eine Führungsposition innerhalb der juristischen Person aufgrund
@@ -2008,13 +2023,18 @@ begeht eine Verwaltungsübertretung und ist von der FMA hinsichtlich der Z 6 bis
 innehaben, gegen die in den §§ 154 und 155 angeführten Verbote oder Verpflichtungen verstoßen haben.
 (2) Juristische Personen können wegen der in Abs. 1 genannten Verstöße auch verantwortlich gemacht werden, wenn mangelnde Überwachung oder Kontrolle durch eine in Abs. 1 genannte Person die Begehung dieser Verstöße durch eine für die juristische Person tätige Person ermöglicht hat.
 (3) Die Geldstrafe gemäß Abs. 1 und 2 beträgt
-- 1. im Falle von Verstößen gegen die in Art. 14 und 15 der Verordnung (EU) Nr. 596/2014 festgelegten Verbote oder Verpflichtungen bis zu 15 Millionen Euro oder 15 vH des jährlichen Gesamtnettoumsatzes gemäß Abs. 4 oder bis zum Dreifachen des aus dem Verstoß gezogenen Nutzens einschließlich eines vermiedenen Verlustes, soweit sich der Nutzen beziffern lässt,
-- 2. im Falle von Verstößen gegen Art. 16 und 17 der Verordnung (EU) Nr. 596/2014 bis zu 2 500 000 Euro oder 2 vH des jährlichen Gesamtnettoumsatzes gemäß Abs. 4 oder bis zum Dreifachen des aus dem Verstoß gezogenen Nutzens einschließlich eines vermiedenen Verlustes, soweit sich der Nutzen beziffern lässt,
-- 3. im Falle von Verstößen gegen Art. 18 bis 20 der Verordnung (EU) Nr. 596/2014 bis zu 1 Million Euro oder bis zum Dreifachen des aus dem Verstoß gezogenen Nutzens einschließlich eines vermiedenen Verlustes, soweit sich der Nutzen beziffern lässt.
-(4) Der jährliche Gesamtnettoumsatz gemäß Abs. 3 ist bei Kreditinstituten der Gesamtbetrag aller in Z 1 bis 7 der Anlage 2, Teil 2, zu § 43 BWG angeführten Erträge abzüglich der dort angeführten Aufwendungen; handelt es sich bei dem Unternehmen um eine Tochtergesellschaft, ist auf den jährlichen Gesamtnettoumsatz abzustellen, der im vorangegangenen Geschäftsjahr im konsolidierten Abschluss der Muttergesellschaft an der Spitze der Gruppe ausgewiesen ist. Bei sonstigen juristischen Personen ist der jährliche Gesamtumsatz maßgeblich. Soweit die FMA die Grundlagen für den Gesamtumsatz nicht ermitteln oder berechnen kann, hat sie diese zu schätzen. Dabei sind alle Umstände zu berücksichtigen, die für die Schätzung von Bedeutung sind.
+- 1. im Falle von Verstößen gegen die in Art. 14 und 15 der Verordnung (EU) Nr. 596/2014 festgelegten Verbote oder Verpflichtungen bis zu 15 vH des jährlichen Gesamtumsatzes gemäß Abs. 4 oder 15 Millionen Euro oder bis zum Dreifachen des aus dem Verstoß gezogenen Nutzens einschließlich eines vermiedenen Verlustes, soweit sich der Nutzen beziffern lässt, oder
+- 2. im Falle von Verstößen gegen Art. 16 der Verordnung (EU) Nr. 596/2014 bis zu 2 vH des jährlichen Gesamtumsatzes gemäß Abs. 4 oder 2,5 Millionen Euro oder bis zum Dreifachen des aus dem Verstoß gezogenen Nutzens einschließlich eines vermiedenen Verlustes, soweit sich der Nutzen beziffern lässt, oder
+- 3. im Falle von Verstößen gegen Art. 17 der Verordnung (EU) Nr. 596/2014 bis zu 2 vH des jährlichen Gesamtumsatzes gemäß Abs. 4 oder bis zum Dreifachen des aus dem Verstoß gezogenen Nutzens einschließlich eines vermiedenen Verlustes, soweit sich der Nutzen beziffern lässt, oder
+- 4. im Falle von Verstößen gegen Art. 18 und 19 der Verordnung (EU) Nr. 596/2014 bis zu 0,8 vH des jährlichen Gesamtumsatzes gemäß Abs. 4 oder bis zum Dreifachen des aus dem Verstoß gezogenen Nutzens einschließlich eines vermiedenen Verlustes, soweit sich der Nutzen beziffern lässt, oder
+- 5. im Falle von Verstößen gegen Art. 20 der Verordnung (EU) Nr. 596/2014 bis zu 0,8 vH des jährlichen Gesamtumsatzes gemäß Abs. 4 oder einer Million Euro oder bis zum Dreifachen des aus dem Verstoß gezogenen Nutzens einschließlich eines vermiedenen Verlustes, soweit sich der Nutzen beziffern lässt.
+(3a) Ist die FMA der Auffassung, dass die auf dem jährlichen Gesamtumsatz basierende Geldstrafe im Hinblick auf § 158 Abs. 1 Z 1, 2 und 4 bis 9 unverhältnismäßig niedrig wäre, so hat die FMA
+- 1. im Falle des Abs. 3 Z 3 eine Geldstrafe bis zu 2,5 Millionen Euro oder, wenn es sich bei der juristischen Person jedoch um ein KMU handelt, bis zu einer Million Euro zu verhängen, oder
+- 2. im Falle des Abs. 3 Z 4 eine Geldstrafe bis zu einer Million Euro oder, wenn es sich bei der juristischen Person jedoch um ein KMU handelt, bis zu 400 000 Euro zu verhängen.
+(4) Der jährliche Gesamtumsatz gemäß Abs. 3 ist bei Kreditinstituten der Gesamtbetrag aller in Z 1 bis 7 der Anlage 2 zu § 43 BWG angeführten Erträge abzüglich der dort angeführten Aufwendungen. Der jährliche Gesamtumsatz bei Versicherungsunternehmen ist die Summe der in § 146 Abs. 4 Z 1 bis 8 und 10 bis 11 VAG 2016 angeführten Erträge abzüglich der dort angeführten Aufwendungen. Handelt es sich bei dem Unternehmen um eine Tochtergesellschaft, ist auf den jährlichen Gesamtumsatz abzustellen, der im vorangegangenen Geschäftsjahr im konsolidierten Abschluss der Muttergesellschaft an der Spitze der Gruppe ausgewiesen ist. Bei sonstigen juristischen Personen ist der jährliche Gesamtumsatz maßgeblich. Soweit die FMA die Grundlagen für den Gesamtumsatz nicht ermitteln oder berechnen kann, hat sie diese zu schätzen. Dabei sind alle Umstände zu berücksichtigen, die für die Schätzung von Bedeutung sind.
 
 ## § 157
-<!-- {"label":"§ 157","id":"NOR40195679","since":"2018-01-03"} -->
+<!-- {"label":"§ 157","id":"NOR40276895","since":"2026-06-06","amended_by":"BGBl. I Nr. 27/2026"} -->
 
 **Andere verwaltungsrechtliche Maßnahmen**
 § 157. (1) Die FMA hat die Kommission und die ESMA detailliert über die in den §§ 154, 155 und 156 genannten Vorschriften sowie über spätere Änderungen dieser Vorschriften unverzüglich zu unterrichten.
@@ -2023,13 +2043,13 @@ innehaben, gegen die in den §§ 154 und 155 angeführten Verbote oder Verpflich
 - 2. die Anordnung, wonach infolge des Verstoßes erzielte Gewinne oder vermiedene Verluste für verfallen erklärt werden, sofern sich diese beziffern lassen;
 - 3. eine öffentliche Warnung betreffend die für den Verstoß verantwortliche Person und die Art des Verstoßes;
 - 4. den Entzug oder die Aussetzung der Zulassung eines Rechtsträgers gemäß § 26 WAG 2018, wenn andere Maßnahmen Verstöße gegen die §§ 154, 155 und 156 nicht mit hinreichender Wahrscheinlichkeit verhindern können;
-- 5. ein vorübergehendes Verbot für Personen, die in einem Rechtsträger gemäß § 26 WAG 2018 Führungsaufgaben wahrnehmen, oder für jedwede andere für den Verstoß verantwortliche natürliche Person, im Rechtsträger gemäß § 26 WAG 2018 Führungsaufgaben wahrzunehmen;
-- 6. bei wiederholten Verstößen gegen Art. 14 oder 15 der Verordnung (EU) Nr. 596/2014 ein dauerhaftes Verbot für Personen, die in einem Rechtsträger gemäß § 26 WAG 2018 Führungsaufgaben wahrnehmen, oder eine andere verantwortliche natürliche Person, im Rechtsträger gemäß § 26 WAG 2018 Führungsaufgaben wahrzunehmen;
-- 7. ein vorübergehendes Verbot für Personen, die in einem Rechtsträger gemäß § 26 WAG 2018 Führungsaufgaben wahrnehmen, oder eine andere verantwortliche natürliche Person, Eigengeschäfte zu tätigen.
+- 5. ein vorübergehendes Verbot für Personen, die in einem Rechtsträger gemäß § 26 WAG 2018 Führungsaufgaben wahrnehmen, oder für jedwede andere für den Verstoß verantwortliche natürliche Person, im Rechtsträger gemäß § 26 WAG 2018 sowie in Referenzwert-Administratoren oder in beaufsichtigten Kontributoren Führungsaufgaben wahrzunehmen;
+- 6. bei wiederholten Verstößen gegen Art. 14 oder 15 der Verordnung (EU) Nr. 596/2014 ein für mindestens zehn Jahre geltendes Verbot für Personen, die in einem Rechtsträger gemäß § 26 WAG 2018, einem Referenzwert-Administrator oder einem beaufsichtigten Kontributor Führungsaufgaben wahrnehmen, oder eine andere verantwortliche natürliche Person, im Rechtsträger gemäß § 26 WAG 2018 sowie in Referenzwert-Administratoren oder in beaufsichtigten Kontributoren Führungsaufgaben wahrzunehmen;
+- 7. ein vorübergehendes Verbot für Personen, die in einem Rechtsträger gemäß § 26 WAG 2018, einem Referenzwert-Administrator oder einem beaufsichtigten Kontributor Führungsaufgaben wahrnehmen, oder eine andere verantwortliche natürliche Person, Eigengeschäfte zu tätigen.
 (3) Lässt sich der Umfang eines erzielten Gewinns oder vermiedenen Verlustes nicht oder nur mit unverhältnismäßigem Aufwand ermitteln oder berechnen, so hat die FMA diesen zu schätzen. Die verfallenen Vermögenswerte wie auch die Geldstrafen gemäß § 154, § 155 und § 156 fließen dem Bund zu. Letzteres gilt nicht für Tathandlungen, die vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 76/2016 abgeschlossen worden sind.
 
 ## § 158
-<!-- {"label":"§ 158","id":"NOR40195680","since":"2018-01-03"} -->
+<!-- {"label":"§ 158","id":"NOR40276896","since":"2026-06-06","amended_by":"BGBl. I Nr. 27/2026"} -->
 
 **Wahrnehmung der Aufsichtsbefugnisse und Verhängung von Sanktionen**
 § 158. (1) Die FMA hat unbeschadet der sonstigen verwaltungsrechtlichen Bestimmungen bei der Festsetzung der Art der Sanktion oder Maßnahme wegen Verstößen gegen die Bestimmungen dieses Bundesgesetzes oder gegen auf Grund dieses Bundesgesetzes erlassene Verordnungen oder Bescheide sowie bei der Bemessung der Höhe einer Strafe insbesondere folgende Umstände zu berücksichtigen:
@@ -2039,8 +2059,9 @@ innehaben, gegen die in den §§ 154 und 155 angeführten Verbote oder Verpflich
 - 4. die Höhe der von der verantwortlichen natürlichen oder juristischen Person erzielten Gewinne oder verhinderten Verluste, sofern diese sich beziffern lassen;
 - 5. der Verlust, der Dritten durch den Verstoß zugefügt wurde, sofern sich dieser beziffern lässt;
 - 6. die Bereitschaft der verantwortlichen natürlichen oder juristischen Person zur Zusammenarbeit mit der FMA;
-- 7. frühere Verstöße der verantwortlichen natürlichen oder juristischen Person und
-- 8. nach dem Verstoß getroffene Maßnahmen der für den Verstoß verantwortlichen natürlichen oder juristischen Person zur Verhinderung einer Wiederholung dieses Verstoßes.
+- 7. frühere Verstöße der verantwortlichen natürlichen oder juristischen Person;
+- 8. Maßnahmen, die von der für den Verstoß verantwortlichen Person ergriffen wurden, um eine Wiederholung des Verstoßes zu verhindern, und
+- 9. den Nachteil, der der für den Verstoß verantwortlichen Person dadurch entsteht, dass für ein und dasselbe Verhalten sowohl strafrechtliche als auch verwaltungsrechtliche Verfahren und Strafen greifen.
 (2) Die FMA hat bei der Wahrnehmung ihrer Aufsichtsbefugnisse das AVG und bei der Verfolgung von Verwaltungsübertretungen nach diesem Bundesgesetz das VStG anzuwenden.
 
 ## § 159
@@ -2376,13 +2397,13 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe bis
 (5) Gibt es in einer Kette von Intermediären mehr als einen Intermediär, haben diese die Informationen gemäß den Abs. 1 und 4 unverzüglich von einem Intermediär zum nächsten weiterzuleiten, es sei denn, die Informationen können vom Intermediär direkt der Gesellschaft oder dem Aktionär oder einem vom Aktionär benannten Dritten übermittelt werden.
 
 ## § 181
-<!-- {"label":"§ 181","id":"NOR40216700","since":"2020-09-03","amended_by":"BGBl. I Nr. 64/2019"} -->
+<!-- {"label":"§ 181","id":"NOR40276897","since":"2026-06-06","amended_by":"BGBl. I Nr. 27/2026"} -->
 
 **Erleichterung der Ausübung von Aktionärsrechten**
 § 181. (1) Die Intermediäre haben die Ausübung der Rechte durch den Aktionär, einschließlich des Rechts auf Teilnahme an und Stimmabgabe in Hauptversammlungen, durch mindestens eine der folgenden Maßnahmen zu erleichtern:
 - 1. Der Intermediär trifft die erforderlichen Vorkehrungen, damit der Aktionär oder ein vom Aktionär benannter Dritter die Rechte selbst ausüben kann;
 - 2. der Intermediär übt die mit den Aktien verbundenen Rechte mit ausdrücklicher Genehmigung und gemäß den Anweisungen des Aktionärs zu dessen Gunsten aus.
-(2) Erhält der Intermediär eine Bestätigung gemäß § 126 Abs. 2 oder § 128 Abs. 4 Aktiengesetz, BGBl. Nr. 98/1965 in der Fassung BGBl. Nr. 63/2019, hat er sie unverzüglich dem Aktionär oder einem vom Aktionär benannten Dritten zu übermitteln. Gibt es in einer Kette von Intermediären mehr als einen Intermediär, haben diese die erhaltene Bestätigung unverzüglich von einem Intermediär zum nächsten weiterzuleiten, es sei denn, die Bestätigung kann direkt dem Aktionär oder einem vom Aktionär benannten Dritten übermittelt werden.
+(2) Erhält der Intermediär eine Bestätigung gemäß § 128 Abs. 4 AktG, hat er sie unverzüglich dem Aktionär oder einem vom Aktionär benannten Dritten zu übermitteln. Gibt es in einer Kette von Intermediären mehr als einen Intermediär, haben diese die erhaltene Bestätigung unverzüglich von einem Intermediär zum nächsten weiterzuleiten, es sei denn, die Bestätigung kann direkt dem Aktionär oder einem vom Aktionär benannten Dritten übermittelt werden.
 
 ## § 182
 <!-- {"label":"§ 182","id":"NOR40216701","since":"2019-06-10","amended_by":"BGBl. I Nr. 64/2019"} -->
@@ -2482,7 +2503,7 @@ Die Informationen nach diesem Absatz haben auf den Websites der Stimmrechtsberat
 begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von bis zu 25 000 Euro zu bestrafen. Eine Bestrafung gemäß der Z 6 hat zu entfallen, sofern von der in § 185 Abs. 1 vorgesehenen Möglichkeit der öffentlichen Erklärung, warum die Entscheidung gefallen ist, eine oder mehrere Anforderungen gemäß den Z 1 oder 2 nicht zu erfüllen, Gebrauch gemacht wurde.
 
 ## § 190
-<!-- {"label":"§ 190","id":"NOR40276301","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
+<!-- {"label":"§ 190","id":"NOR40276898","since":"2026-06-06","amended_by":"BGBl. I Nr. 27/2026"} -->
 
 **6. Hauptstück**
 **Schlussbestimmungen**
@@ -2511,7 +2532,8 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von
 - 18. Richtlinie (EU) 2017/828 zur Änderung der Richtlinie 2007/36/EG im Hinblick auf die Förderung der langfristigen Mitwirkung der Aktionäre, ABl. Nr. L 132 vom 20.05.2017 S. 1;
 - 19. Richtlinie (EU) 2023/2864 zur Änderung bestimmter Richtlinien in Bezug auf die Einrichtung und die Funktionsweise des zentralen europäischen Zugangsportals, ABl. Nr. L 2023/2864 vom 20.12.2023, in der Fassung der Berichtigung ABl. Nr. L 2024/90411 vom 15.07.2024;
 - 20. Richtlinie (EU) 2019/1024 über offene Daten und die Weiterverwendung von Informationen des öffentlichen Sektors, ABl. L 172 vom 26.06.2019, S. 56.
-- 21. Richtlinie (EU) 2022/2464 zur Änderung der Verordnung (EU) Nr. 537/2014 und der Richtlinien 2004/109/EG, 2006/43/EG und 2013/34/EU hinsichtlich der Nachhaltigkeitsberichterstattung von Unternehmen, ABl. Nr. L 322 vom 16.12.2022 S. 15.
+- 21. Richtlinie (EU) 2022/2464 zur Änderung der Verordnung (EU) Nr. 537/2014 und der Richtlinien 2004/109/EG, 2006/43/EG und 2013/34/EU hinsichtlich der Nachhaltigkeitsberichterstattung von Unternehmen, ABl. Nr. L 322 vom 16.12.2022 S. 15;
+- 22. Richtlinie (EU) 2024/2811 zur Änderung der Richtlinie 2014/65/EU zur Steigerung der Attraktivität der öffentlichen Kapitalmärkte in der Union für Unternehmen und zur Erleichterung des Kapitalzugangs für kleine und mittlere Unternehmen und zur Aufhebung der Richtlinie 2001/34/EG, ABl. Nr. L 2024/2811 vom 14.11.2024.
 (5) Soweit in diesem Bundesgesetz auf Verordnungen der Europäischen Union verwiesen wird, sind diese, sofern nichts Anderes angeordnet ist, in der nachfolgend genannten Fassung anzuwenden:
 - 1. Verordnung (EG) Nr. 45/2001 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten durch die Organe und Einrichtungen der Gemeinschaft und zum freien Datenverkehr, ABl. Nr. L 8 vom 12.01.2001 S. 1;
 - 2. Verordnung (EG) Nr. 1606/2002 betreffend die Anwendung internationaler Rechnungslegungsstandards, ABl. Nr. L 243 vom 19.07.2002 S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 297/2008, ABl. Nr. L 97 vom 09.04.2008 S. 62;
@@ -2530,12 +2552,13 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von
 - 15. Delegierte Verordnung (EU) 2017/565 zur Ergänzung der Richtlinie 2014/65/EU in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie, ABl. Nr. L 87 S. 1;
 - 16. Delegierte Verordnung (EU) 2017/567 zur Ergänzung der Verordnung (EU) Nr. 600/2014 im Hinblick auf Begriffsbestimmungen, Transparenz, Portfoliokomprimierung und Aufsichtsmaßnahmen zur Produktintervention und zu den Positionen, ABl. Nr. L 87 S. 90, in der Fassung der Berichtigung, ABl. Nr. L 251 vom 29.09.2017 S. 30;
 - 17. Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 74 vom 04.03.2021 S. 35;
-- 18. die Verordnung (EU) 2017/1129 über den Prospekt, der beim öffentlichen Angebot von Wertpapieren oder bei deren Zulassung zum Handel an einem geregelten Markt zu veröffentlichen ist und zur Aufhebung der Richtlinie 2003/71/EG, ABl. Nr. L 168 vom 30.06.2017 S. 12;
+- 18. Verordnung (EU) 2017/1129 über den Prospekt, der beim öffentlichen Angebot von Wertpapieren oder bei deren Zulassung zum Handel an einem geregelten Markt zu veröffentlichen ist und zur Aufhebung der Richtlinie 2003/71/EG, ABl. Nr. L 168 vom 30.06.2017 S. 12, in der Fassung der Verordnung (EU) 2024/2809, ABl. Nr. L 2024/2809 vom 14.11.2024;
 - 19. Verordnung (EU) 2018/1212 zur Festlegung von Mindestanforderungen zur Umsetzung der Bestimmungen der Richtlinie 2007/36/EG in Bezug auf die Identifizierung der Aktionäre, die Informationsübermittlung und die Erleichterung der Ausübung der Aktionärsrechte, ABl. Nr. L 223 vom 04.09.2018 S. 1;
 - 20. Verordnung (EU) 2022/2554 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011, ABl. Nr. L 333 vom 27.12.2022 S. 1;
 - 21. Verordnung (EU) 2023/2859 zur Einrichtung eines zentralen europäischen Zugangsportals für den zentralisierten Zugriff auf öffentlich verfügbare, für Finanzdienstleistungen, Kapitalmärkte und Nachhaltigkeit relevante Informationen, ABl. Nr. L 2023/2859 vom 20.12.2023, in der Fassung der Richtlinie (EU) 2024/1760, ABl. Nr. L 2024/1760 vom 05.07.2024;
 - 22. Verordnung (EU) 2023/2869 zur Änderung bestimmter Verordnungen in Bezug auf die Einrichtung und die Funktionsweise des zentralen europäischen Zugangsportals, ABl. Nr. L 2023/2869 vom 20.12.2023.
-- 23. Verordnung (EU) 2020/852 über die Einrichtung eines Rahmens zur Erleichterung nachhaltiger Investitionen und zur Änderung der Verordnung (EU) 2019/2088, ABl. Nr. L 198 vom 22.6.2020 S. 13.
+- 23. Verordnung (EU) 2020/852 über die Einrichtung eines Rahmens zur Erleichterung nachhaltiger Investitionen und zur Änderung der Verordnung (EU) 2019/2088, ABl. Nr. L 198 vom 22.6.2020 S. 13;
+- 24. Verordnung (EU) 2024/2809 zur Änderung der Verordnungen (EU) 2017/1129, (EU) Nr. 596/2014 und (EU) Nr. 600/2014 zur Steigerung der Attraktivität der öffentlichen Kapitalmärkte in der Union für Unternehmen und zur Erleichterung des Kapitalzugangs für kleine und mittlere Unternehmen in Österreich, ABl. Nr. L 2024/2809 vom 14.11.2024.
 (6) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 
 ## § 191
@@ -2549,7 +2572,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von
 § 192. Das Börseunternehmen hat auf Antrag eines Emittenten mit Bescheid die Umreihung von Wertpapieren vom Amtlichen Handel an jener Wertpapierbörse, an der nach seiner Satzung bestimmte Wertpapiere nicht (mehr) gehandelt werden dürfen, in den Amtlichen Handel einer anderen inländischen Wertpapierbörse, an der ein weiterer Handel nach der Satzung des die andere Börse leitenden und verwaltenden Börseunternehmens zulässig ist, auszusprechen. Der Umreihungsbescheid löst für sich allein keine Prospekt- oder sonstigen Publizitätspflichten des Emittenten aus.
 
 ## § 192a
-<!-- {"label":"§ 192a","id":"NOR40276302","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
+<!-- {"label":"§ 192a","id":"NOR40276899","since":"2026-06-06","amended_by":"BGBl. I Nr. 27/2026"} -->
 
 **Umsetzungshinweis**
 § 192a. (1) Mit dem Bundesgesetz BGBl. I Nr. 107/2017 wird die Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, zuletzt geändert durch die Richtlinie (EU) 2016/1034, ABl. Nr. L 175 vom 23.06.2016 S. 8, in der Fassung der Berichtigung, ABl. Nr. L 64 vom 10.03.2017 S. 116 und die delegierte Richtlinie (EU) 2017/593 zur Ergänzung der Richtlinie 2014/65/EU im Hinblick auf den Schutz der Finanzinstrumente und Gelder von Kunden, Produktüberwachungspflichten und Vorschriften für die Entrichtung beziehungsweise Gewährung oder Entgegennahme von Gebühren, Provisionen oder anderen monetären oder nicht-monetären Vorteilen, ABl. Nr. L 87 vom 31.03.2017 S. 500 umgesetzt.
@@ -2564,6 +2587,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von
 (10) Das Bundesgesetz BGBl. I Nr. 48/2025 dient der Umsetzung der Richtlinie (EU) 2024/790 zur Änderung der Richtlinie 2014/65/EU über Märkte für Finanzinstrumente, ABl. Nr. L 2024/790 vom 08.03.2024 und dem Wirksamwerden der Verordnung (EU) 2024/791 zur Änderung der Verordnung (EU) Nr. 600/2014 in Bezug auf die Erhöhung der Datentransparenz, die Beseitigung von Hindernissen für die Entstehung konsolidierter Datenticker, die Optimierung der Handelspflichten und das Verbot der Annahme von Rückvergütungen für die Weiterleitung von Wertpapieraufträgen, ABl. Nr. L 2024/791 vom 08.03.2024.
 (11) Das Bundesgesetz BGBl. I Nr. 5/2026 dient der Umsetzung der Richtlinie (EU) 2023/2864 und dem wirksamen Vollzug der Verordnung (EU) 2023/2859 sowie der Verordnung (EU) 2023/2869.
 (12) Das Bundesgesetz BGBl. I Nr. 6/2026 dient der Umsetzung der Richtlinie (EU) 2022/2464.
+(13) Das Bundesgesetz BGBl. I Nr. 27/2026 dient der Umsetzung der Richtlinie (EU) 2024/2811 sowie dem Wirksamwerden der Verordnung (EU) 2024/2809.
 
 ## § 193
 <!-- {"label":"§ 193","id":"NOR40216692","since":"2019-06-10","amended_by":"BGBl. I Nr. 64/2019"} -->
