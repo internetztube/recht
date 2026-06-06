@@ -44,7 +44,7 @@ language_status: "official"
 § 5. Die Gebühr ist auch dann zu entrichten, wenn die bei der in Betracht kommenden Tarifpost angegebenen Rechtsvorschriften zwar geändert wurden, die gebührenpflichtige Tätigkeit jedoch ihrem Wesen und Inhalt nach unverändert geblieben ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40271590","since":"2025-08-29","amended_by":"BGBl. II Nr. 187/2025"} -->
+<!-- {"label":"§ 6","id":"NOR40278286","since":"2026-06-06","amended_by":"BGBl. II Nr. 130/2026"} -->
 
 § 6. (1) Diese Verordnung tritt mit 1. Juli 2004 in Kraft. Sie ist auf zum Zeitpunkt ihres In-Kraft-Tretens anhängige Verwaltungsverfahren nicht anzuwenden.
 (2) Z 9, Z 51a, Z 52, Z 52a sowie die Z 73 bis 76 im 2. Teil 2. Abschnitt in der Fassung der Verordnung BGBl. II Nr. 234/2005 treten mit 10. August 2005 in Kraft.
@@ -73,9 +73,10 @@ language_status: "official"
 (22) Der 2. Teil 1. Hauptstück TP 1 und TP 5 sowie 2. Hauptstück 1. Abschnitt TP I.A.41., TP I.A.45. und TP I.A.46. sowie 3. Abschnitt TP III.D.6. und TP III.E.25. bis TP III.E.29. in der Fassung der Verordnung BGBl. II Nr. 337/2023 tritt mit 1. Dezember 2023 in Kraft.
 (23) Der 2. Teil 2. Hauptstück 3. Abschnitt TP III.A.16., TP III.B.7., TP III.B.8., TP III.C.20., TP III.C.24., TP III.M.2. und TP III.O.1. bis TP III.O.21. samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 388/2024 tritt mit 30. Dezember 2024 in Kraft. Der 2. Teil 2. Hauptstück 1. Abschnitt TP I.A.94. bis TP I.A.111. in der Fassung der Verordnung BGBl. II Nr. 388/2024 tritt mit 1. Jänner 2025 in Kraft. Der 2. Teil 2. Hauptstück 5. Abschnitt TP V.C.1. samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 388/2024 tritt mit 17. Jänner 2025 in Kraft.
 (24) Der 2. Teil samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 187/2025 tritt mit 1. September 2025 in Kraft. Der 2. Teil 2. Hauptstück 3. Abschnitt TP III.K.3. bis TP III.K.8. ist in der Fassung der Verordnung BGBl. II Nr. 388/2024 auf alle Amtshandlungen gemäß § 1 Abs. 1 weiterhin anzuwenden, die bis zum Ablauf des 31. Dezember 2025 vorgenommen werden.
+(25) Der 2. Teil 2. Hauptstück 3. Abschnitt TP III.A.10., TP III.H.5., TP III.H.6., TP III.H.9., TP III.H.13., TP III.H.15., TP III.H.17. und TP III.H.18. in der Fassung der Verordnung BGBl. II Nr. 130/2026 tritt mit 6. Juni 2026 in Kraft. Der 2. Teil 2. Hauptstück 3. Abschnitt TP III.H.14. und TP III.H.16. tritt mit Ablauf des 5. Juni 2026 außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40271592","since":"2025-09-01","amended_by":"BGBl. II Nr. 187/2025"} -->
+<!-- {"label":"Anl. 1","id":"NOR40278287","since":"2026-06-06","amended_by":"BGBl. II Nr. 130/2026"} -->
 
 **2. Teil**
 **Gebühren**
@@ -326,7 +327,7 @@ language_status: "official"
 | III.A.7. | Bewilligung für das Erreichen, Überschreiten oder Unterschreiten der Grenzen der Stimmrechte oder des Kapitals (§ 58 Abs. 1 Z 3 BörseG 2018) | 1 570 |
 | III.A.8. | Ausstellung eines Bescheides über die Nichtuntersagung des Erwerbs einer qualifizierten Beteiligung je interessiertem Erwerber (§ 48 Abs. 1 und 2 BörseG 2018) | 1 570 |
 | III.A.9. | Bestellung zum Börsesensal (§ 61 Abs. 2 BörseG 2018) | 1 250 |
-| III.A.10. | Registrierung eines MTF als KMU-Wachstumsmarkt (§ 82 Abs. 1 BörseG 2018) | 2 500 |
+| III.A.10. | Registrierung eines MTF oder eines Segments davon als KMU-Wachstumsmarkt (§ 82 Abs. 1 BörseG 2018) | 2 500 |
 | III.A.11. | Erteilung einer Zulassung für einen Datenbereitstellungsdienst gemäß Art. 27b Abs. 1 zweiter Unterabsatz der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84 | 10 000 |
 | III.A.12. | Erweiterung einer Zulassung für einen Datenbereitstellungsdienst gemäß Art. 27b Abs. 1 Unterabs. 2 der Verordnung (EU) Nr. 600/2014 | 3 750 |
 | III.A.13. | Feststellung über die Einhaltung der Bestimmungen für Datenbereitstellungsdienste durch eine Wertpapierfirma oder einen Marktbetreiber, die oder der einen Handelsplatz betreibt und die Erbringung von Datenbereitstellungsdiensten beabsichtigt, gemäß Art. 27b Abs. 1 zweiter Unterabsatz der Verordnung (EU) Nr. 600/2014 | 2 500 |
@@ -465,18 +466,20 @@ language_status: "official"
 | III.H.2. | Billigung eines einheitlichen Registrierungsformulars gemäß Art. 20 Abs. 2 und 4 in Verbindung mit Art. 9 Abs. 2 der Verordnung (EU) 2017/1129 | 4 375 |
 | III.H.3. | Billigung eines Registrierungsformulars als Einzeldokument gemäß Art. 20 Abs. 1, 2 und 4 in Verbindung mit Art. 10 der Verordnung (EU) 2017/1129 | 4 375 |
 | III.H.4. | Billigung einer Wertpapierbeschreibung gemäß Art. 20 Abs. 1, 2 und 4 in Verbindung mit Art. 10 der Verordnung (EU) 2017/1129 | 4 375 |
-| III.H.5. | Billigung eines vereinfachten Prospektes im Sinne von Art. 14 der Verordnung (EU) 2017/1129 gemäß Art. 20 Abs. 2 und 4 der Verordnung (EU) 2017/1129 | 5 625 |
-| III.H.6. | Billigung eines EU-Wachstumsprospektes im Sinne von Art. 15 der Verordnung (EU) 2017/1129 gemäß Art. 20 Abs. 2 und 4 der Verordnung (EU) 2017/1129 | 5 625 |
+| III.H.5. | Billigung eines EU-Folgeprospektes im Sinne von Art. 14a der Verordnung (EU) 2017/1129 gemäß Art. 20 Abs. 2 und 4 der Verordnung (EU) 2017/1129 | 5 625 |
+| III.H.6. | Billigung eines EU-Wachstumsemissionsprospektes im Sinne von Art. 15a der Verordnung (EU) 2017/1129 gemäß Art. 20 Abs. 2 und 4 der Verordnung (EU) 2017/1129 | 5 625 |
 | III.H.7. | Billigung eines vereinfachten Prospektes im Sinne von § 12 Abs. 3 des Kapitalmarktgesetzes 2019 – KMG 2019, BGBl. I Nr. 62/2019, gemäß § 12 Abs. 4 KMG 2019 in Verbindung mit Art. 20 Abs. 2 und 4 der Verordnung (EU) 2017/1129 | 5 000 |
 | III.H.8. | Billigung eines Nachtrages zum Registrierungsformular gemäß Art. 20 Abs. 2 und 4 in Verbindung mit Art. 10 Abs. 1 zweiter Unterabsatz der Verordnung (EU) 2017/1129, eines Nachtrages zum einheitlichen Registrierungsformular gemäß Art. 20 Abs. 2 und 4 in Verbindung mit Art. 9 Abs. 10 der Verordnung (EU) 2017/1129, eines Nachtrages zum Prospekt gemäß Art. 20 Abs. 2 und 4 in Verbindung mit Art. 23 Abs. 1 zweiter Unterabsatz der Verordnung (EU) 2017/1129 oder eines Nachtrags zum vereinfachten Prospekt im Sinne von § 12 Abs. 3 KMG 2019 gemäß § 12 Abs. 4 KMG 2019 in Verbindung mit Art. 20 Abs. 2 und 4 der Verordnung (EU) 2017/1129 | 940 |
-| III.H.9. | Billigung eines Prospektes, der von einem Emittenten nach den für ihn geltenden Rechtsvorschriften eines Staates, der nicht Staat des Europäischen Wirtschaftsraumes ist, erstellt worden ist, gemäß Art. 29 Abs. 1 in Verbindung mit Art. 28 zweiter Unterabsatz der Verordnung (EU) 2017/1129 | 10 950 |
+| III.H.9. | Hinterlegung eines Drittlandprospektes, der gemäß den nationalen Rechtsvorschriften eines Drittlands erstellt und gebilligt worden ist, gemäß Art. 29 Abs. 1 Buchstabe b der Verordnung (EU) 2017/1129 | 1 000 |
 | III.H.10. | Bewilligung der Nichtaufnahme bestimmter Angaben in einen Prospekt oder in Bestandteilen hiervon gemäß Art. 18 Abs. 1 der Verordnung (EU) 2017/1129 sowie in Verbindung mit § 12 Abs. 4 KMG 2019 in einen vereinfachten Prospekt im Sinne von § 12 Abs. 3 KMG 2019 je Ausnahme | 190 |
 | III.H.11. | Hinterlegung eines einheitlichen Registrierungsformulars gemäß Art. 9 Abs. 2 zweiter Unterabsatz der Verordnung (EU) 2017/1129 | 125 |
 | III.H.12. | Hinterlegung der Änderung eines einheitlichen Registrierungsformulars gemäß Art. 9 Abs. 7 der Verordnung (EU) 2017/1129 | 125 |
-| III.H.13. | Billigung eines speziellen Registrierungsformulars für einen vereinfachten Prospekt auf der Grundlage der vereinfachten Offenlegungsregelung für Sekundäremissionen im Sinne von Art. 6 Abs. 3 zweiter Unterabsatz erster und zweiter Satz und Art. 14 Abs. 1 zweiter Unterabsatz der Verordnung (EU) 2017/1129 gemäß Art. 20 Abs. 1, 2 und 4 in Verbindung mit Art. 10 der Verordnung (EU) 2017/1129 | 2 800 |
-| III.H.14. | Billigung eines speziellen Registrierungsformulars für einen EU-Wachstumsprospekt im Sinne von Art. 15 Abs. 1 zweiter Unterabsatz und Art. 6 Abs. 3 zweiter Unterabsatz erster und zweiter Satz der Verordnung (EU) 2017/1129 gemäß Art. 20 Abs. 1, 2 und 4 in Verbindung mit Art. 10 der Verordnung (EU) 2017/1129 | 2 800 |
-| III.H.15. | Billigung einer Wertpapierbeschreibung für einen vereinfachten Prospekt auf der Grundlage der vereinfachten Offenlegungsregelung für Sekundäremissionen im Sinne von Art. 14 Abs. 1 und Art. 6 Abs. 3 Unterabs. 2 erster und dritter Satz der Verordnung (EU) 2017/1129 gemäß Art. 20 Abs. 1, 2 und 4 in Verbindung mit Art. 10 der Verordnung (EU) 2017/1129 | 2 800 |
-| III.H.16. | Billigung einer speziellen Wertpapierbeschreibung für einen EU-Wachstumsprospekt im Sinne von Art. 15 Abs. 1 zweiter Unterabsatz und Art. 6 Abs. 3 zweiter Unterabsatz erster und dritter Satz der Verordnung (EU) 2017/1129 gemäß Art. 20 Abs. 1, 2 und 4 in Verbindung mit Art. 10 der Verordnung (EU) 2017/1129 | 2 800 |
+| III.H.13. | Billigung eines Registrierungsformulars als Einzeldokument für einen EU-Folgeprospekt im Sinne der Art. 14a in Verbindung mit Art. 6 Abs. 3 zweiter Unterabsatz erster und zweiter Satz der Verordnung (EU) 2017/1129 gemäß Art. 20 Abs. 2 und 4 der Verordnung (EU) 2017/1129 | 2 800 |
+| (Anm.: TP III.H.14 aufgehoben durch BGBl. II Nr. 130/2026) |
+| III.H.15. | Billigung einer Wertpapierbeschreibung als Einzeldokument für einen EU-Folgeprospekt im Sinne der Art. 14a in Verbindung mit Art. 6 Abs. 3 zweiter Unterabsatz erster und zweiter Satz der Verordnung (EU) 2017/1129 gemäß Art. 20 Abs. 2 und 4 der Verordnung (EU) 2017/1129 | 2 800 |
+| (Anm.: TP III.H.16 aufgehoben durch BGBl. II Nr. 130/2026) |
+| III.H.17. | Billigung eines Prospektes gemäß § 7 Abs. 1 KMG 2019 | 6 500 |
+| III.H.18. | Billigung eines Nachtrages zum Prospekt gemäß § 6 Abs. 1 in Verbindung mit § 7 Abs. 1 KMG 2019 | 940 |
 **CSDR (Central Securities Depositories Regulation) – Verordnung (EU) Nr. 909/2014**
 | Tarifpost | Gegenstand | Euro |
 | III.J.1. | Erteilung einer Zulassung für einen Zentralverwahrer gemäß Art. 17 der Verordnung (EU) Nr. 909/2014 zur Verbesserung der Wertpapierlieferungen und abrechnungen in der Europäischen Union und über Zentralverwahrer sowie zur Änderung der Richtlinien 98/26/EG und 2014/65/EU und der Verordnung (EU) Nr. 236/2012, ABl. Nr. L 257 vom 28.08.2014 S. 1 | 12 500 |
