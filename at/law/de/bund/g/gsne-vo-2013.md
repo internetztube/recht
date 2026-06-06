@@ -417,7 +417,7 @@ Für Drehkolbengaszähler welche als intelligentes Messgerät Verwendung finden,
 (6) Für den Netzbereich Vorarlberg werden folgende Ausgleichszahlungen festgelegt: Stadtwerke Bregenz GmbH zahlt an Vorarlberger Energienetze GmbH 1.106,8.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40269516","since":"2026-01-01","amended_by":"BGBl. II Nr. 102/2025"} -->
+<!-- {"label":"§ 18","id":"NOR40278291","since":"2026-06-06","amended_by":"BGBl. II Nr. 131/2026"} -->
 
 **Bestimmung von Entgelten für sonstige Leistungen**
 § 18. (1) Netzbetreiber sind berechtigt, für die Erbringung sonstiger Leistungen, die nicht durch die Entgelte gemäß § 72 Abs. 2 Z 1 bis 4 GWG 2011 abgegolten und vom Netzbenutzer unmittelbar verursacht sind, folgende Entgelte zu verrechnen:
@@ -425,7 +425,7 @@ Für Drehkolbengaszähler welche als intelligentes Messgerät Verwendung finden,
   - a) erste Mahnung 0 Euro;
   - b) jede weitere Mahnung 2 Euro;
   - c) letzte Mahnung gemäß § 127 Abs. 3 GWG 2011 6 Euro.
-- 2. Abschaltungen, Sperrungen und Trennung von Hausanschlüssen:
+- 2. Abschaltungen, Sperrungen und dauerhafte Trennung von Hausanschlüssen:
   - a) Abschaltung und Wiederherstellung des Netzzugangs gemäß § 127 Abs. 3 GWG 2011 vor Ort 30 Euro;
   - b) Sperrung oder Wiedereinschaltung aus sicherheitstechnischen Gründen 36 Euro;
   - c) Trennung der Anschlussleitung vom Verteilernetz auf unbefestigtem Untergrund samt Freispülung der getrennten Hausanschlussleitung 700 Euro;
@@ -475,7 +475,7 @@ Alle Rechnungen sind am 15. des dem Leistungserbringungsmonat folgenden Monats f
 (5) Die Multiplikatoren gemäß § 3 Abs. 9 Z 3 und Z 4 sind erstmals für day-ahead-Kapazitäten sowie für Rest of the Day- und Within Day-Produkte mit einem Laufzeitbeginn ab 1. Oktober 2017, 6 Uhr, anwendbar; bis zu diesem Zeitpunkt gilt der Multiplikator 1.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40273671","since":"2025-12-19","amended_by":"BGBl. II Nr. 306/2025"} -->
+<!-- {"label":"§ 21","id":"NOR40278292","since":"2026-06-06","amended_by":"BGBl. II Nr. 131/2026"} -->
 
 **Inkrafttreten**
 § 21. (1) Diese Verordnung tritt mit 1. Jänner 2013 in Kraft.
@@ -508,6 +508,7 @@ Alle Rechnungen sind am 15. des dem Leistungserbringungsmonat folgenden Monats f
 (28) § 10 Abs. 8 Z 1 bis 3, § 11 Abs. 2 und 3, § 12 Abs. 2, 4, 5 und 7, § 13 Abs. 1 bis 3, § 14 Abs. 7 Z 1 bis 3, § 17 Abs. 2 bis 6 sowie § 19 Z 1 bis 3, in der Fassung der Verordnung BGBl. II Nr. 369/2024, treten mit Beginn des Gastages 1. Jänner 2025 in Kraft.
 (29) § 3 Abs. 2 bis Abs. 3a, § 4 Abs. 2 Z 1 und 2, § 4 Abs. 2a, § 4 Abs. 6 Z 1 und 2, § 4 Abs. 7 Z 1 und 2, § 7 und § 18 Abs. 1 Z 1, 3 und 4, in der Fassung der GSNE-VO 2013 – 2. Novelle 2025, BGBl. II Nr. 102/2025, treten mit Beginn des Gastages 1. Jänner 2026 in Kraft. § 18 Abs. 1 Z 2, in der Fassung der GSNE-VO 2013 – 2. Novelle 2025, BGBl. II Nr. 102/2025, tritt mit dem der Kundmachung folgenden Gastag in Kraft.
 (30) § 7 Abs. 1 und 2, § 10 Abs. 8 Z 1 bis 3, § 11 Abs. 2 Z 1 bis 3, § 11 Abs. 3 Z 1 bis 8, § 12 Abs. 2, 4, 5 und 7, § 13 Abs. 2 Z 1 bis 4, § 13 Abs. 3, § 14 Abs. 7 Z 1 bis 3, § 17 Abs. 2 bis 6 sowie § 19 Z 1 bis 3, in der Fassung der Verordnung BGBl. II Nr. 306/2025, treten mit Beginn des Gastages 1. Jänner 2026 in Kraft.
+(31) § 3 Abs. 2 bis Abs. 3a, § 4 Abs. 2 Z 1 und 2, § 4 Abs. 2a, § 4 Abs. 6 Z 1 und 2 und § 7, in der Fassung der GSNE-VO 2013 – 2. Novelle 2026, BGBl. II Nr. 131/2026, treten mit Beginn des Gastages 1. Jänner 2027 in Kraft. § 18 Abs. 1 Z 2, in der Fassung der GSNE-VO 2013 – 2. Novelle 2026, BGBl. II Nr. 131/2026, tritt mit dem der Kundmachung folgenden Gastag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40223692","since":"2021-01-01","amended_by":"BGBl. II Nr. 254/2020"} -->
