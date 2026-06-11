@@ -160,7 +160,7 @@ das oder die von der FMA oder einer Behörde oder Stelle gemäß § 77 Abs. 5 Z 
 (Anm.: Z 76 aufgehoben durch BGBl. I Nr. 184/2013)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40275918","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
+<!-- {"label":"§ 3","id":"NOR40278033","since":"2026-06-11","amended_by":"BGBl. I Nr. 36/2026"} -->
 
 **Ausnahmen**
 § 3. (1) Die Bestimmungen dieses Bundesgesetzes und der Verordnung (EU) Nr. 575/2013 finden keine Anwendung auf
@@ -215,7 +215,7 @@ und für die nicht auf deren Antrag mit Bescheid der FMA festgestellt wurde, das
 - d) unabhängig von den Eigenmittelanforderungen gemäß lit. a und § 20 BMSVG die Eigenmittel der BV-Kasse zu keiner Zeit unter den gemäß Art. 13 Abs. 1 der Verordnung (EU) 2019/2033 zu ermittelnden Betrag absinken dürfen, wobei zur Ermittlung der Betriebsaufwendungen Anlage 1 zu § 40 BMSVG, Formblatt B, Position B.2. heranzuziehen ist;
 - e) § 5 Abs. 1 Z 9a, § 28a Abs. 5 Z 5, § 29 und § 42 Abs. 6 mit der Maßgabe anzuwenden sind, dass bei der Ermittlung der Bilanzsumme das der Veranlagungsgemeinschaft zugeordnete Vermögen nicht einzurechnen ist.
 (8) Für Kreditinstitute, die zum Betrieb des Investmentgeschäfts, des Immobilienfondsgeschäfts oder des Betrieblichen Vorsorgekassengeschäfts berechtigt sind, findet § 70 Abs. 1 Z 3 derart Anwendung, dass Vor-Ort-Prüfungen von der FMA durchzuführen sind; die Vor-Ort-Prüfung umfasst auch die jeweiligen Depotbanken im Hinblick auf die Einhaltung der Bestimmungen des InvFG 2011, ImmoInvFG oder BMSVG. § 70 Abs. 1a und 1b und § 79 Abs. 4 sind für diese Kreditinstitute nicht anwendbar. § 79 Abs. 4a ist mit der Maßgabe anwendbar, dass nur Satz eins bis drei und der letzte Satz gelten.
-(9) In Bezug auf die Einhaltung der § 39 Abs. 2b Z 11 und § 41 findet § 70 Abs. 1 Z 3 derart Anwendung, dass Vor-Ort-Prüfungen von der FMA durchzuführen sind. § 70 Abs. 1a und 1b sowie § 79 Abs. 4 sind diesbezüglich nicht anwendbar.
+(9) In Bezug auf die Einhaltung des § 33 einschließlich der auf Grund von § 33 Abs. 2 erlassenen Verordnung, des § 33a einschließlich der auf Grund von § 33a Abs. 2 erlassenen Verordnung, des § 39 Abs. 2b Z 11 und des § 41 ist § 70 Abs. 1 Z 3 derart anzuwenden, dass Vor-Ort-Prüfungen von der FMA durchzuführen sind. § 70 Abs. 1a und 1b sowie § 79 Abs. 4 sind diesbezüglich nicht anwendbar.
 (10) Für Kreditinstitute, die keine CRRKreditinstitute sind, sind hinsichtlich der Entgegennahme von Geldern aus notariellen Treuhandschaften gemäß § 109a Notariatsordnung, RGBl. Nr. 75/1871, der Durchführung des in diesem Zusammenhang stehenden Girogeschäfts sowie der Veranlagung dieser Gelder Teil 3 bis 8 der Verordnung (EU) Nr. 575/2013 sowie die §§ 22 bis 24d und § 39a nicht anzuwenden.
 (11) Die FMA hat der Europäische Bankaufsichtsbehörde (EBA) (Verordnung (EU) 1093/2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Aufsichtsbehörde), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/78/E der Kommission, ABl. Nr. L 331 vom 15.12.2010 S. 12) unter gleichzeitiger Verständigung des Bundesministers für Finanzen jene Bestimmungen dieses Bundesgesetzes mitzuteilen, die es Kreditinstituten, die keine CRRKreditinstitute sind, ermöglichen, Einlagen oder andere rückzahlbare Gelder des Publikums entgegenzunehmen. Diese Mitteilung der FMA hat insbesondere auch Angaben darüber zu enthalten, inwieweit die Bestimmungen dieses Bundesgesetzes und der Verordnung (EU) Nr. 575/2013 auf derartige Kreditinstitute anzuwenden sind.
 
@@ -1395,6 +1395,38 @@ durch Verordnung festzulegen. Sie hat dabei die Anforderungen von Z 2 und 3 des 
 (7) Die FMA wird für die Zwecke des Art. 36 der Richtlinie 2014/17/EU als Kontaktstelle benannt. Sie ist zur Zusammenarbeit und zum Informationsaustausch mit Kontaktstellen in anderen Mitgliedstaaten gemäß den Bestimmungen des § 77 Abs. 5 berechtigt.
 (__________
 Anm. 1: Art. 6 Z 3 des Verbraucherkreditrechts-Änderungsgesetzes 2026 – VerKRÄG 2026, BGBl. I Nr. 36/2026 lautet: „In § 33 Abs. 6 wird der Verweis „§ 2 Abs. 3 des Verbraucherkreditgesetzes – VKrG, BGB. I Nr. 28/2010“ durch den Verweis „§ 2 Abs. 3 des Verbraucherkreditgesetzes 2026 – VKrG 2026, BGBl. I Nr. 36/2026“ ersetzt.“. Diese Anordnung konnte nicht durchgeführt werden.)
+
+## § 33a
+<!-- {"label":"§ 33a","id":"NOR40278039","since":"2026-06-11","amended_by":"BGBl. I Nr. 36/2026"} -->
+
+**Besondere Vorschriften für Verbraucherkreditverträge**
+§ 33a. (1) Die Kreditinstitute
+- 1. haben angemessene und wirksame Vorkehrungen zu treffen und dauernd einzuhalten, um erhebliche, dauerhafte oder wiederholte Verstöße gegen die Bestimmungen des Verbraucherkreditgesetzes 2026 – VKrG 2026, BGBl. I Nr. 36/2026, hintanzuhalten, die nach ihrer Art oder ihrem Umfang die Interessen nicht nur einzelner Verbraucher gefährden können oder beeinträchtigen;
+- 2. haben dafür Sorge zu tragen, dass die mit dem Anbieten und Abschließen von Verbraucherkrediten, die in den Anwendungsbereich des VKrG 2026 fallen, befassten Mitarbeiter über angemessene Kenntnisse und Fähigkeiten in Bezug auf die Gestaltung, das Anbieten und das Abschließen von Kreditverträgen, die Kreditvermittlungstätigkeit und das Erbringen von Beratungsdienstleistungen sowie in Bezug auf die Verbraucherrechte in ihrem Geschäftsbereich verfügen und diese regelmäßig auf den aktuellen Stand bringen; beinhaltet der Abschluss eines Kreditvertrags damit verbundene Nebenleistungen, so sind angemessene Kenntnisse und Fähigkeiten für die Erbringung dieser Nebenleistungen erforderlich;
+- 3. haben sicherzustellen, dass ihre Vergütungspolitik für die in Z 2 genannten Mitarbeiter so ausgestaltet ist, dass sie der Einhaltung der Wohlverhaltensregeln bei der Vergabe von Verbraucherkrediten gemäß § 21 VKrG 2026 nicht entgegensteht;
+- 4. haben hinsichtlich der in Z 2 genannten Verbraucherkredite bei der Festlegung der Vergütungspolitik und praktiken zusätzlich zu den Anforderungen gemäß § 39b und entsprechend ihrer Größe, ihrer internen Organisation und der Art, dem Umfang und der Komplexität ihrer Tätigkeiten dafür Sorge zu tragen, dass
+  - a) für die für die Prüfung der Kreditwürdigkeit zuständigen Mitarbeiter die Vergütungspolitik an der Geschäftsstrategie, den Zielen, Werten und langfristigen Interessen des Kreditinstitutes ausgerichtet ist und Maßnahmen zur Vermeidung von Interessenkonflikten beinhaltet, wobei insbesondere vorzusehen ist, dass die Vergütung nicht von der Zahl oder dem Anteil der genehmigten Kreditanträge abhängt;
+  - b) für Mitarbeiter, die Beratungsdienstleistungen gemäß § 16 VKrG 2026 erbringen, die Struktur der Vergütung deren Fähigkeit nicht darin beeinträchtigt, im besten Interesse des Verbrauchers zu handeln und dass sie insbesondere nicht an Absatzziele gekoppelt ist;
+  - c) die Vergütungspolitik mit einem soliden und wirksamen Risikomanagement vereinbar und diesem förderlich ist und nicht zur Übernahme von Risiken, die über das vom Kreditinstitut tolerierte Maß hinausgehen, ermutigt;
+- 5. haben dafür Sorge zu tragen, dass Verbrauchern Verbraucherkredite nicht ohne deren vorherige Anforderung und ausdrückliche Zustimmung gewährt werden;
+- 6. haben über Verfahren und Strategien zur frühzeitigen Erkennung von Verbrauchern, die in finanzielle Schwierigkeiten geraten sind, zu verfügen;
+- 7. haben entsprechend den europäischen Gepflogenheiten angemessene Strategien und Verfahren bezüglich Zahlungsrückstände festzulegen und anzuwenden, bevor Zwangsvollstreckungsverfahren eingeleitet werden. Die Strategien und Verfahren haben den individuellen Umständen des Verbrauchers Rechnung zu tragen. Kreditinstitute sind, außer in begründeten Fällen, nicht verpflichtet, den Verbrauchern entsprechende Maßnahmen wiederholt anzubieten. Die Strategien und Verfahren können insbesondere Folgendes umfassen:
+  - a) eine vollständige oder anteilige Umschuldung eines Kreditvertrags;
+  - b) eine Änderung der geltenden Bedingungen eines Kreditvertrags, die unter anderem Folgendes umfassen kann:
+    - aa) eine Verlängerung der Laufzeit des Kreditvertrags;
+    - bb) eine Änderung der Art des Kreditvertrags;
+    - cc) einen Zahlungsaufschub für alle oder einen Teil der Rückzahlungsraten in einem bestimmten Zeitraum;
+    - dd) eine Herabsetzung des Sollzinssatzes;
+    - ee) ein Angebot einer Zahlungsunterbrechung;
+    - ff) anteilige Rückzahlungen;
+    - gg) Währungsumrechnungen;
+    - hh) einen Teilerlass und eine Schuldenkonsolidierung;
+Kreditinstitute sind nicht verpflichtet, bei einer Änderung der Bedingungen des Kreditvertrags eine Kreditwürdigkeitsprüfung gemäß § 17 VKrG 2026 durchzuführen, sofern der vom Verbraucher zu zahlende Gesamtbetrag durch die Änderung des Kreditvertrags nicht deutlich erhöht wird.
+(2) Die FMA
+- 1. hat die Mindestanforderungen an Kenntnisse und Fähigkeiten der Mitarbeiter gemäß Abs. 1 durch Verordnung festzulegen;
+- 2. hat die Erfüllung der in Abs. 1 festgelegten Anforderungen zu überwachen;
+- 3. ist befugt, von den Kreditinstituten die Vorlage aller für die Einhaltung der in Abs. 1 festgelegten Anforderungen erforderlichen Nachweise zu verlangen.
+(3) Vertrauliche Informationen, die die FMA bei der Wahrnehmung ihrer Aufgaben nach diesem Paragrafen erhält, dürfen nur in zusammengefasster oder allgemeiner Form weitergegeben werden; davon unberührt bleiben Fälle, die unter das Strafrecht fallen oder in anderen bundesgesetzlichen Bestimmungen vorgesehen sind. Der Austausch oder die Weitergabe dieser vertraulichen Informationen zwischen der FMA und den anderen gemäß der Richtlinie (EU) 2023/2225 zuständigen Behörden ist jedenfalls gestattet. Die Verschwiegenheitspflicht gilt auch für Personen, die für die FMA tätig sind oder waren, sowie für von ihr beauftragte Prüfer und Sachverständige.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40200732","since":"2018-06-01","amended_by":"BGBl. I Nr. 17/2018"} -->
@@ -2913,7 +2945,7 @@ berechtigt sind, verwendet werden; Kreditinstitute nach Z 2 dürfen Worte, die d
 (2) Die nach Abs. 1 zu zahlenden Zinsen sind an den Bund abzuführen.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40268767","since":"2025-03-18","amended_by":"BGBl. I Nr. 6/2025"} -->
+<!-- {"label":"§ 98","id":"NOR40278035","since":"2026-06-11","amended_by":"BGBl. I Nr. 36/2026"} -->
 
 § 98. (1) Wer
 - 1. Bankgeschäfte gemäß Art. 4 Abs. 1 Nr. 1 Buchstabe a der Verordnung (EU) Nr. 575/2013 ohne die erforderliche Berechtigung oder
@@ -2972,6 +3004,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 5 
 (Anm.: Z 9 aufgehoben durch Art. 1 Z 136, BGBl. I Nr. 98/2021)
 - 10. die gemäß Teil 8 der Verordnung (EU) Nr. 575/2013 vorgeschriebenen Informationen nicht offenlegt oder unvollständige oder falsche Angaben macht;
 - 11. die Pflichten zur Informationsweitergabe an Sicherungseinrichtungen gemäß § 93 verletzt;
+- 12. die Pflichten zu angemessenen und wirksamen Vorkehrungen gemäß § 33a Abs. 1 verletzt,
 begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 150 000 Euro, im Falle einer Verwaltungsübertretung gemäß Z 3 mit Freiheitsstrafe bis zu sechs Wochen oder mit einer Geldstrafe bis zu 150 000 Euro zu bestrafen.
 (5b) Wer als Verantwortlicher (§ 9 VStG) einer Zweigstelle eines Kreditinstituts gemäß § 9 Abs. 1
 - 1. die in §§ 74, 74a und 75 vorgesehenen Meldungen der FMA oder der Oesterreichischen Nationalbank wiederholt nicht innerhalb der vorgesehenen Fristen oder wiederholt nicht den gesetzlichen oder durch Verordnung festgelegten Formvorschriften entsprechend oder wiederholt unrichtig oder wiederholt unvollständig vorlegt;
@@ -3561,7 +3594,7 @@ haben dies binnen vier Wochen der FMA anzuzeigen. Die FMA hat in diesen Fällen 
 § 104. Die Worte „Bank“ und „öffentlich-rechtliche Kreditanstalt“ werden in allen Bundesgesetzlichen Regelungen durch die Worte „Kreditinstitut“ und „öffentlich-rechtliches Kreditinstitut“ ersetzt.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40276263","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
+<!-- {"label":"§ 105","id":"NOR40278036","since":"2026-06-11","amended_by":"BGBl. I Nr. 36/2026"} -->
 
 **Verweise und Verordnungen**
 § 105. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
@@ -3596,6 +3629,7 @@ haben dies binnen vier Wochen der FMA anzuzeigen. Die FMA hat in diesen Fällen 
 (26) Soweit in diesem Bundesgesetz auf die Verordnung (EU) 2023/2859 verwiesen wird, so ist, sofern nichts anderes angeordnet ist, die Verordnung (EU) 2023/2859 zur Einrichtung eines zentralen europäischen Zugangsportals für den zentralisierten Zugriff auf öffentlich verfügbare, für Finanzdienstleistungen, Kapitalmärkte und Nachhaltigkeit relevante Informationen, ABl. Nr. L 2023/2859 vom 20.12.2023, in der Fassung der Richtlinie (EU) 2024/1760, ABl. Nr. L 2024/1760 vom 05.07.2024, anzuwenden.
 (27) Soweit in diesem Bundesgesetz auf die Verordnung (EU) 2019/2088 verwiesen wird, so ist, sofern nichts anderes angeordnet ist, die Verordnung (EU) 2019/2088 über nachhaltigkeitsbezogene Offenlegungspflichten im Finanzdienstleistungssektor, ABl. Nr. L 17 vom 09.12.2019 S. 1, in der Fassung der Verordnung (EU) 2023/2869, ABl. Nr. L 2023/2869 vom 20.12.2023, anzuwenden;
 (28) Soweit in diesem Bundesgesetz auf die Richtlinie 2006/43/EG verwiesen wird, so ist, sofern nichts anderes angeordnet ist, die Richtlinie 2006/43/EG über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, zur Änderung der Richtlinien 78/660/EWG und 83/349/EWG des Rates und zur Aufhebung der Richtlinie 84/253/EWG des Rates, ABl. Nr. L 157 vom 09.06.2006 S. 87, in der Fassung der Richtlinie (EU) 2023/2864, ABl. Nr. L 2023/2864 vom 20.12.2023, anzuwenden.
+(29) Soweit in diesem Bundesgesetz auf die Richtlinie (EU) 2023/2225 verwiesen wird, so ist, sofern nichts anderes angeordnet ist, die Richtlinie (EU) 2023/2225 über Verbraucherkreditverträge und zur Aufhebung der Richtlinie (EU) 2008/48/EG, ABl. Nr. L 2023/2225 vom 30.10.2023, anzuwenden.
 
 ## § 106
 <!-- {"label":"§ 106","id":"NOR40195819","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
@@ -3628,7 +3662,7 @@ haben dies binnen vier Wochen der FMA anzuzeigen. Die FMA hat in diesen Fällen 
 (3) § 99b, § 99d Abs. 5 und § 103 Z 9a in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit Ablauf des 2. Jänner 2018 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40275923","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
+<!-- {"label":"§ 107","id":"NOR40278037","since":"2026-06-11","amended_by":"BGBl. I Nr. 36/2026"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3764,6 +3798,7 @@ haben dies binnen vier Wochen der FMA anzuzeigen. Die FMA hat in diesen Fällen 
 (118) § 38 Abs. 1 zweiter und dritter Satz, § 69b Abs. 1 Z 5 und 7, § 77 Abs. 1 Z 1, § 103c Z 6 und § 103g Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2025 treten mit 1. September 2025 in Kraft.
 (119) § 38 Abs. 2 Z 10 und 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2025 sind erstmals ab dem 1. Jänner 2026 anzuwenden.
 (120) § 3 Abs. 4a Z 2, § 21b Abs. 1, § 23i samt Überschrift, § 69a Abs. 6, § 105 Abs. 5 Z 1 und Abs. 20 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 treten mit Ablauf des Tages der Kundmachung in Kraft. § 30 Abs. 7b in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 tritt mit 1. Jänner 2025 in Kraft. Das Inhaltsverzeichnis hinsichtlich § 77d und § 77e samt Überschriften, § 77 Abs. 4, § 77e samt Überschrift, § 103z2, § 105 Abs. 26 und § 109 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 63 Abs. 4 Z 8 tritt mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 5/2026 außer Kraft. Die FMA hat der ESMA bis zum 9. Jänner 2030 mitzuteilen, dass sie Sammelstelle gemäß Art. 3 Abs. 2 der Verordnung (EU) 2023/2859 für die Erhebung freiwillig übermittelter, in der Verordnung (EU) Nr. 575/2013 und der Richtlinie 2013/36/EU angeführter Informationen ist.
+(121) Das Inhaltsverzeichnis hinsichtlich § 33a, § 3 Abs. 9, § 33 Abs. 6, § 33a samt Überschrift, § 98 Abs. 5a Z 12, § 105 Abs. 29 und § 109 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2026 treten mit Ablauf des Tages der Kundmachung in Kraft und sind ab dem 20. November 2026 anzuwenden.
 ______________
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
@@ -3780,7 +3815,7 @@ ______________
 - 6. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40275882","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
+<!-- {"label":"§ 109","id":"NOR40278038","since":"2026-06-11","amended_by":"BGBl. I Nr. 36/2026"} -->
 
 **Umsetzungshinweis**
 § 109. (1) Mit dem Bundesgesetz BGBl. I Nr. 98/2021 wird die Richtlinie (EU) 2019/878 zur Änderung der Richtlinie 2013/36/EU im Hinblick auf von der Anwendung ausgenommene Unternehmen, Finanzholdinggesellschaften, gemischte Finanzholdinggesellschaften, Vergütung, Aufsichtsmaßnahmen und -befugnisse und Kapitalerhaltungsmaßnahmen, ABl. Nr. L 150 vom 07.06.2019 S. 253, in der Fassung der Berichtigung ABl. Nr. 212 vom 3.7.2020 S 20, umgesetzt.
@@ -3788,6 +3823,7 @@ ______________
 (3) Das Bundesgesetz BGBl. I Nr. 112/2024 dient der Umsetzung der Richtlinie (EU) 2022/2556 zur Änderung der Richtlinien 2009/65/EG, 2009/138/EG, 2011/61/EU, 2013/36/EU, 2014/59/EU, 2014/65/EU, (EU) 2015/2366 und (EU) 2016/2341 hinsichtlich der digitalen operationalen Resilienz im Finanzsektor, ABl. Nr. L 333 vom 27.12.2022 S. 153.
 (4) Das Bundesgesetz BGBl. I Nr. 5/2026 dient dem Wirksamwerden der Verordnung (EU) 2023/2869 zur Änderung bestimmter Verordnungen in Bezug auf die Einrichtung und die Funktionsweise des zentralen europäischen Zugangsportals, ABl. Nr. L 2023/2869 vom 20.12.2023 und der Umsetzung der Richtlinie (EU) 2023/2864 zur Änderung bestimmter Richtlinien in Bezug auf die Einrichtung und die Funktionsweise des zentralen europäischen Zugangsportals, ABl. Nr. L 2023/2864 vom 20.12.2023, in der Fassung der Berichtigung ABl. Nr. L 2024/90411 vom 15.07.2024.
 (5) Das Bundesgesetz BGBl. I Nr. 6/2026 dient der Umsetzung der Richtlinie (EU) 2022/2464 zur Änderung der Verordnung (EU) 537/2014 und der Richtlinien 2004/109/EG, 2006/43/EG und 2013/34/EU hinsichtlich der Nachhaltigkeitsberichterstattung von Unternehmen, ABl. Nr. L 322 vom 16.12.2022 S. 15.
+(6) Mit dem Bundesgesetz BGBl. I Nr. 36/2026 wird die Richtlinie (EU) 2023/2225 über Verbraucherkreditverträge und zur Aufhebung der Richtlinie (EU) 2008/48/EG, ABl. Nr. L 2023/2225 vom 30.10.2023, hinsichtlich der aufsichtsrechtlichen Vorschriften für Kreditinstitute teilweise umgesetzt.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40230831","since":"2021-01-23"} -->
