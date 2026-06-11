@@ -575,7 +575,7 @@ Wenn und soweit der Heimträger solche Leistungen nicht erbringt, vermittelt ode
 § 41. Mit dem Inkrafttreten dieses Bundesgesetzes tritt der Art. 8 Z 6 der Vierten Verordnung zur Einführung handelsrechtlicher Vorschriften im Lande Österreich vom 24. Dezember 1938, deutsches RGBl. 1 Seite 1999, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 91/1976, außer Kraft. Diese Bestimmung ist jedoch auf Handelsgeschäfte, die vor diesem Zeitpunkt geschlossen worden sind, weiterhin anzuwenden.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR40274265","since":"2025-12-30","amended_by":"BGBl. I Nr. 110/2025"} -->
+<!-- {"label":"§ 41a","id":"NOR40278028","since":"2026-06-11","amended_by":"BGBl. I Nr. 36/2026"} -->
 
 § 41a. (1) Die §§ 3 Abs. 1, 16 Abs. 1 Z 1, 19 Z 2 und 26b sowie die §§ 12a, 26c und 31b bis 31f in der Fassung des Bundesgesetzes BGBl. Nr. 247/1993 treten mit demselben Zeitpunkt in Kraft wie das Abkommen über den Europäischen Wirtschaftsraum, die §§ 31b bis 31f jedoch frühestens mit 1. Mai 1994.
 (2) Die neuen Bestimmungen sind auf Verträge, die vor den im Abs. 1 genannten Zeitpunkten geschlossen worden sind, nicht anzuwenden.
@@ -621,6 +621,8 @@ Wenn und soweit der Heimträger solche Leistungen nicht erbringt, vermittelt ode
 (39) §§ 5a, 32 und 32a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2022 treten mit dem auf die Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft und sind in dieser Fassung auf Verträge anzuwenden, die nach der Kundmachung geschlossen werden.
 (40) § 29 Abs. 2 in der Fassung der Verbandsklagen-Richtlinie-Umsetzungs-Novelle, BGBl. I Nr. 85/2024, tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (41) § 6 Abs. 2 Z 4 in der Fassung des Zivilrechtlichen Indexierungs-Anpassungsgesetzes, BGBl. I Nr. 110/2025, tritt mit 1. Jänner 2026 in Kraft und ist in dieser Fassung auch auf Verträge anzuwenden, die vor diesem Zeitpunkt geschlossen wurden.
+(Anm.: Abs. 42 und 43 wurden nicht vergeben)
+(44) § 13a Abs. 1 in der Fassung des Verbraucherkreditrechts-Änderungsgesetzes 2026, BGBl. I Nr. 36/2026, tritt mit 20. November 2026 in Kraft und ist auf Verträge anzuwenden, die nach dem 19. November 2026 geschlossen werden.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40050352","since":"2004-07-01","amended_by":"BGBl. I Nr. 12/2004"} -->
