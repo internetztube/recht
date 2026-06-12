@@ -113,7 +113,7 @@ language_status: "official"
 (4) Der Gebührenschuldner hat die Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 an die Urkundsperson (§ 3 Abs. 5), bei den übrigen Schriften und Amtshandlungen an die Behörde, bei der die gebührenpflichtige Schrift anfällt oder von der die gebührenpflichtige Amtshandlung vorgenommen wird, zu entrichten. Die Urkundsperson oder die Behörde haben auf der gebührenpflichtigen Schrift einen Vermerk über die Höhe der entrichteten oder zu entrichtenden Gebühr anzubringen. Ist die Anbringung des Vermerkes auf der Schrift selbst nicht möglich, muss die Gebührenentrichtung aus dem Verwaltungsakt nachvollziehbar sein. Verbleibt die gebührenpflichtige Schrift nicht im Verwaltungsakt, hat der Vermerk außerdem die Bezeichnung der Behörde oder der Urkundsperson sowie das Datum, an dem diese den Vermerk angebracht hat, zu enthalten. Für die Urkundsperson sind hinsichtlich der Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 die Vorschriften des § 34 Abs. 1 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40273683","since":"2026-04-28","amended_by":"BGBl. I Nr. 97/2025"} -->
+<!-- {"label":"§ 14","id":"NOR40278450","since":"2026-06-12","amended_by":"BGBl. I Nr. 43/2026"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -247,13 +247,17 @@ Tarifpost
   - b) für begünstigte Drittstaatsangehörige im Sinne des § 2 Abs. 4 Z 11 des Fremdenpolizeigesetzes 2005 (FPG), BGBl. I Nr. 100/2005;
   - c) wenn der Einreisetitel gemäß Z 1 der Wahrung kultureller, außenpolitischer, entwicklungspolitischer, humanitärer oder sonstiger erheblicher öffentlicher Interessen dient oder dafür eine völkerrechtliche Verpflichtung besteht;
   - d) zur Verwendung als Diplomatenvisum oder Dienstvisum, sofern Gegenseitigkeit besteht.
-(2) Aufenthaltstitel
+(2) Aufenthaltstitel nach NAG
 - 1. Antrag auf Ausstellung einer Karte über einen
   - a) befristeten Aufenthaltstitel (§ 8 Abs. 1 Z 1 bis 6, 8 bis 12 Niederlassungs- und Aufenthaltsgesetz – NAG, BGBl. I Nr. 100/2005) 218 Euro
   - b) unbefristeten Aufenthaltstitel (§ 8 Abs. 1 Z 7 NAG) 275 Euro
   - c) Aufenthaltstitel „Artikel 50 EUV“ für Personen, die bei Antragstellung das 16. Lebensjahr noch nicht vollendet haben 39 Euro
   - d) Aufenthaltstitel „Artikel 50 EUV“ für Personen, die bei Antragstellung das 16. Lebensjahr vollendet haben 91 Euro
 - 2. Ausstellung einer Karte oder eines Bescheides über einen Aufenthaltstitel gemäß Z 1 lit. a und b von Amts wegen 218 Euro
+(2a) Aufenthaltstitel nach AsylG 2005
+- 1. Antrag auf Ausstellung einer Karte über einen
+  - a) Aufenthaltstitel gemäß Art. 24 der Verordnung (EU) 2024/1347 über Normen für die Anerkennung von Drittstaatsangehörigen oder Staatenlosen als Personen, denen internationaler Schutz gewährt wurde, für einen einheitlichen Schutz für Flüchtlinge oder für Personen mit Anspruch auf subsidiären Schutz und für den Inhalt des gewährten Schutzes, zur Änderung der Richtlinie 2003/109/EG und zur Aufhebung der Richtlinie 2011/95/EU, ABl. Nr. L 2024/1347 vom 22.5.2024, in Verbindung mit § 3 Abs. 1 oder § 8 Abs. 4 des Asylgesetzes 2005 – AsylG 2005, BGBl. I Nr. 100/2005, sowie gemäß § 54a oder §§ 55 bis 57 AsylG 2005 für Personen, die bei Antragstellung das 16. Lebensjahr noch nicht vollendet haben 39 Euro
+  - b) Aufenthaltstitel gemäß Art. 24 der Verordnung (EU) 2024/1347, jeweils in Verbindung mit § 3 Abs. 1 oder § 8 Abs. 4 AsylG 2005 sowie gemäß § 54a oder §§ 55 bis 57 AsylG 2005 für Personen, die bei Antragstellung das 16. Lebensjahr vollendet haben 91 Euro
 (3) Dokumentationen des unionsrechtlichen Aufenthaltsrechts
 - 1. Erledigungsgebühr
   - a) Anmeldebescheinigung (§ 9 Abs. 1 Z 1 NAG) oder einer Bescheinigung des Daueraufenthalts (§ 9 Abs. 2 Z 1 NAG) 44 Euro
@@ -270,15 +274,15 @@ Tarifpost
 - 1. Erledigungsgebühr
   - a) Karte für Geduldete (§ 46a FPG) 69 Euro
   - b) Identitätskarte für Fremde (§ 94a FPG) 113 Euro
-(6) Die Gebührenschuld für Anträge gemäß Abs. 1 Z 1, Abs. 2 Z 1 und Abs. 4 Z 1 entsteht mit der Überreichung des Antrages. Die Gebührenschuld für die Schriften gemäß Abs. 2 Z 2, Abs. 3 Z 1 und Abs. 5 Z 1 entsteht mit deren Hinausgabe.
-(7) Gebührenschuldner ist in den Fällen der Abs. 1 Z 1, Abs. 2 Z 1 und Abs. 4 Z 1 derjenige, in dessen Interesse der Antrag gestellt wird. § 13 Abs. 3 gilt sinngemäß. Gebührenschuldner in den Fällen des Abs. 2 Z 2, Abs. 3 Z 1 und Abs. 5 Z 1 ist derjenige, für den oder in dessen Interesse die Schrift ausgestellt wird. Wird die Gebühr für eine Schrift gemäß Abs. 2 durch den Arbeitgeber entrichtet, ist dieser nicht berechtigt, diese Gebühr von seinem Arbeitnehmer zurückzufordern.
+(6) Die Gebührenschuld für Anträge gemäß Abs. 1 Z 1, Abs. 2 Z 1, Abs. 2a Z 1 und Abs. 4 Z 1 entsteht mit der Überreichung des Antrages. Die Gebührenschuld für die Schriften gemäß Abs. 2 Z 2, Abs. 3 Z 1 und Abs. 5 Z 1 entsteht mit deren Hinausgabe.
+(7) Gebührenschuldner ist in den Fällen der Abs. 1 Z 1, Abs. 2 Z 1, Abs. 2a Z 1 und Abs. 4 Z 1 derjenige, in dessen Interesse der Antrag gestellt wird. § 13 Abs. 3 gilt sinngemäß. Gebührenschuldner in den Fällen des Abs. 2 Z 2, Abs. 3 Z 1 und Abs. 5 Z 1 ist derjenige, für den oder in dessen Interesse die Schrift ausgestellt wird. Wird die Gebühr für eine Schrift gemäß Abs. 2 durch den Arbeitgeber entrichtet, ist dieser nicht berechtigt, diese Gebühr von seinem Arbeitnehmer zurückzufordern.
 (8) Von der Gebührenpflicht
-- 1. des § 14 Tarifpost 6 befreit sind Anträge auf Ausstellung der in Abs. 1 bis 5 genannten Schriften sowie Ansuchen um Ausstellung einer Bestätigung über die Antragstellung der in Abs. 2 und 3 genannten Schriften. Der Bundesminister für Finanzen wird davon abweichend ermächtigt, mittels Verordnung Pauschalgebühren für das Ansuchen um Austausch eines gültigen Daueraufenthaltsdokumentes oder inländischen Einwanderungsdokumentes gegen ein neues Aufenthaltsdokument festzusetzen, soweit das Vereinigte Königreich Großbritannien und Nordirland Gebühren für den Austausch eines gültigen Daueraufenthaltsdokumentes oder inländischen Einwanderungsdokumentes gegen ein neues Aufenthaltsdokument für Staatsbürger festsetzt.
+- 1. des § 14 Tarifpost 6 befreit sind Anträge auf Ausstellung der in Abs. 1 bis 5 genannten Schriften sowie Ansuchen um Ausstellung einer Bestätigung über die Antragstellung der in Abs. 2, Abs. 2a und 3 genannten Schriften. Der Bundesminister für Finanzen wird davon abweichend ermächtigt, mittels Verordnung Pauschalgebühren für das Ansuchen um Austausch eines gültigen Daueraufenthaltsdokumentes oder inländischen Einwanderungsdokumentes gegen ein neues Aufenthaltsdokument festzusetzen, soweit das Vereinigte Königreich Großbritannien und Nordirland Gebühren für den Austausch eines gültigen Daueraufenthaltsdokumentes oder inländischen Einwanderungsdokumentes gegen ein neues Aufenthaltsdokument für Staatsbürger festsetzt.
 - 2. des § 14 Tarifpost 14 befreit sind die in Abs. 1 bis 5 genannten Schriften sowie Bestätigungen über die Antragstellung gemäß Artikel 18 Abs. 1 lit. b des Abkommens über den Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union und der Europäischen Atomgemeinschaft (Austrittsabkommen);
 - 3. befreit sind ausländische Schriften, die für Zwecke der Erteilung oder Ausstellung von den in Abs. 1 bis 5 genannten Schriften oder Bestätigungen zum amtlichen Gebrauch vorgelegt werden.
 (9) Von den Verwaltungsabgaben des Bundes befreit ist
-- 1. die Ausstellung der nach Abs. 1, Abs. 2 Z 1, Abs. 3 bis 5 beantragten Schriften und die Ausstellung der Schrift nach Abs. 2 Z 2 sowie die in diesen Verfahren vorgenommenen Amtshandlungen;
-- 2. die Bestätigung über die Antragstellung gemäß Artikel 18 Abs. 1 lit. b des Abkommens über den Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union und der Europäischen Atomgemeinschaft (Austrittsabkommen) sowie die Bestätigung über die Antragstellung der sonstigen in Abs. 2 und 3 genannten Schriften.
+- 1. die Ausstellung der nach Abs. 1, Abs. 2 Z 1, Abs. 2a Z 1, Abs. 3 bis 5 beantragten Schriften und die Ausstellung der Schrift nach Abs. 2 Z 2 sowie die in diesen Verfahren vorgenommenen Amtshandlungen;
+- 2. die Bestätigung über die Antragstellung gemäß Artikel 18 Abs. 1 lit. b des Abkommens über den Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union und der Europäischen Atomgemeinschaft (Austrittsabkommen) sowie die Bestätigung über die Antragstellung der sonstigen in Abs. 2, Abs. 2a und 3 genannten Schriften.
 (10) Erfolgt die Ausstellung einer Schrift nach Abs. 2 Z 2, Abs. 3 Z 1, Abs. 4 Z 1 lit. c oder Abs. 5 Z 1 durch eine Behörde eines Landes oder einer Gemeinde, steht dieser Gebietskörperschaft ein Pauschalbetrag zu. Dieser beträgt in den Fällen
 - 1. des Abs. 2 Z 2 je ausgestellter Karte oder ausgestelltem Bescheid 75 Euro,
 - 2. des Abs. 3 Z 1 lit. a je ausgestellter Bescheinigung 4 Euro,
