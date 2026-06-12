@@ -39,9 +39,9 @@ language_status: "official"
 § 4. Soweit dieses Bundesgesetz nicht ausdrücklich etwas anderes bestimmt, kommt für seinen Bereich dem Geschlecht und dem Familienstand keine rechtliche Bedeutung zu. Fremde, die einen Antrag auf Verleihung der Staatsbürgerschaft eingebracht haben, sind jedoch verpflichtet, in diesen Verfahren ihre familiären Verhältnisse, die Mittelpunkte ihrer Lebensinteressen sowie ihre persönlichen Lebensumstände darzulegen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40112643","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
+<!-- {"label":"§ 5","id":"NOR40278072","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
-§ 5. (1) Gelingt es dem Fremden nicht, eine behauptete und auf Grund der bisher vorliegenden Ergebnisse des Ermittlungsverfahrens zweifelhafte Minderjährigkeit, auf die er sich in einem Verfahren nach diesem Bundesgesetz beruft, durch unbedenkliche Urkunden oder sonstige geeignete und gleichwertige Bescheinigungsmittel nachzuweisen, kann die Behörde im Rahmen einer multifaktoriellen Untersuchungsmethodik zur Altersdiagnose (§ 2 Abs. 1 Z 25 AsylG 2005) auch die Vornahme radiologischer Untersuchungen, insbesondere Röntgenuntersuchungen, anordnen. Jede Untersuchungsmethode hat mit dem geringst möglichen Eingriff zu erfolgen. Die Mitwirkung des Fremden an einer radiologischen Untersuchung ist nicht mit Zwangsmittel durchsetzbar. Bestehen nach der Altersdiagnose weiterhin begründete Zweifel, so ist zu Gunsten des Fremden von seiner Minderjährigkeit auszugehen.
+§ 5. (1) Gelingt es dem Fremden nicht, eine behauptete und auf Grund der bisher vorliegenden Ergebnisse des Ermittlungsverfahrens zweifelhafte Minderjährigkeit, auf die er sich in einem Verfahren nach diesem Bundesgesetz beruft, durch unbedenkliche Urkunden oder sonstige geeignete und gleichwertige Bescheinigungsmittel nachzuweisen, kann die Behörde im Rahmen einer multifaktoriellen Untersuchungsmethodik zur Altersdiagnose (§ 2 Abs. 1 Z 23 des Niederlassungs- und Aufenthaltsgesetzes – NAG, BGBl. I Nr. 100/2005) auch die Vornahme radiologischer Untersuchungen, insbesondere Röntgenuntersuchungen, anordnen. Jede Untersuchungsmethode hat mit dem geringst möglichen Eingriff zu erfolgen. Die Mitwirkung des Fremden an einer radiologischen Untersuchung ist nicht mit Zwangsmittel durchsetzbar. Bestehen nach der Altersdiagnose weiterhin begründete Zweifel, so ist zu Gunsten des Fremden von seiner Minderjährigkeit auszugehen.
 (2) Gelingt es einem Fremden nicht, ein behauptetes Verwandtschaftsverhältnis, auf das er sich in einem Verfahren nach diesem Bundesgesetz beruft, durch unbedenkliche Urkunden oder sonstige geeignete und gleichwertige Bescheinigungsmittel nachzuweisen, so hat ihm die Behörde auf sein Verlangen und auf seine Kosten die Vornahme einer DNA-Analyse zu ermöglichen. Der Fremde ist über diese Möglichkeit zu belehren. Das mangelnde Verlangen des Fremden auf Vornahme einer DNA-Analyse ist keine Weigerung des Fremden, an der Klärung des Sachverhaltes mitzuwirken. Im weiteren Verfahren darf nur die Information über das Verwandtschaftsverhältnis verarbeitet werden; allenfalls darüber hinaus gehende Daten sind zu löschen.
 (3) Gelingt es dem Fremden nicht, seine Identität, auf die er sich in einem Verfahren nach diesem Bundesgesetz beruft, durch unbedenkliche Urkunden oder sonstige geeignete und gleichwertige Bescheinigungsmittel nachzuweisen, so kann die Behörde die Abnahme der Papillarlinienabdrücke der Finger anordnen. Die Weigerung des Fremden, an der Abnahme mitzuwirken, ist von der Behörde im Rahmen der Beweiswürdigung zu berücksichtigen.
 
@@ -100,7 +100,7 @@ Haben sie das 14. Lebensjahr bereits vollendet, so gelten die Abs. 2 und 3 sinng
 § 9. Der Aufenthalt von Fremden als Träger von Vorrechten und Befreiungen (§ 5 des Amtssitzgesetzes – ASG, BGBl. I Nr. 54/2021) gilt nicht als Niederlassung im Sinne dieses Bundesgesetzes.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40267492","since":"2026-01-01","amended_by":"BGBl. I Nr. 154/2024"} -->
+<!-- {"label":"§ 10","id":"NOR40278073","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Verleihung**
 § 10. (1) Die Staatsbürgerschaft darf einem Fremden, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, nur verliehen werden, wenn
@@ -115,8 +115,8 @@ Haben sie das 14. Lebensjahr bereits vollendet, so gelten die Abs. 2 und 3 sinng
 (1a) Eine gemäß Abs. 1 Z 2 oder 3 maßgebliche Verurteilung liegt nicht vor, wenn sie in Strafregisterauskünfte an die Behörde nicht aufgenommen werden darf. Eine gemäß Abs. 1 Z 2 oder 3 maßgebliche Verurteilung liegt vor, wenn sie wegen einer Jugendstraftat erfolgt.
 (1b) Nicht zu vertreten hat der Fremde seinen nicht gesicherten Lebensunterhalt insbesondere dann, wenn dieser auf einer Behinderung oder auf einer dauerhaften schwerwiegenden Krankheit beruht, wobei dies durch ein ärztliches Gutachten nachzuweisen ist.
 (2) Die Staatsbürgerschaft darf einem Fremden nicht verliehen werden, wenn
-- 1. bestimmte Tatsachen gemäß § 53 Abs. 2 Z 5, 8, 9 und Abs. 3 des Fremdenpolizeigesetzes 2005 (FPG), BGBl. I Nr. 100, vorliegen; § 53 Abs. 5 FPG gilt;
-- 2. er mehr als einmal wegen einer schwerwiegenden Verwaltungsübertretung mit besonderem Unrechtsgehalt, insbesondere wegen § 99 Abs. 1 bis 2 der Straßenverkehrsordnung 1960 (StVO), BGBl. Nr. 159, wegen § 37 Abs. 3 oder 4 des Führerscheingesetzes (FSG), BGBl. I Nr. 120/1997, § 366 Abs. 1 Z 1 i.V.m. Abs. 2 der Gewerbeordnung 1994 (GewO), BGBl. Nr. 194, wegen §§ 81 bis 83 des Sicherheitspolizeigesetzes (SPG), BGBl. Nr. 566/1991, oder wegen einer schwerwiegenden Übertretung des Fremdenpolizeigesetzes 2005, des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, des Grenzkontrollgesetzes (GrekoG), BGBl. Nr. 435/1996, oder des Ausländerbeschäftigungsgesetzes (AuslBG), BGBl. Nr. 218/1975, rechtskräftig bestraft worden ist; § 55 Abs. 1 des Verwaltungsstrafgesetzes (VStG), BGBl. Nr. 52/1991, gilt;
+- 1. bestimmte Tatsachen gemäß § 53 Abs. 2 Z 5, 7, 8 und Abs. 3 des Fremdenpolizeigesetzes 2005 (FPG), BGBl. I Nr. 100, vorliegen; § 53 Abs. 5 FPG gilt;
+- 2. er mehr als einmal wegen einer schwerwiegenden Verwaltungsübertretung mit besonderem Unrechtsgehalt, insbesondere wegen § 99 Abs. 1 bis 2 der Straßenverkehrsordnung 1960 (StVO), BGBl. Nr. 159, wegen § 37 Abs. 3 oder 4 des Führerscheingesetzes (FSG), BGBl. I Nr. 120/1997, § 366 Abs. 1 Z 1 i.V.m. Abs. 2 der Gewerbeordnung 1994 (GewO), BGBl. Nr. 194, wegen §§ 81 bis 83 des Sicherheitspolizeigesetzes (SPG), BGBl. Nr. 566/1991, oder wegen einer schwerwiegenden Übertretung des Fremdenpolizeigesetzes 2005, des NAG, des Grenzkontrollgesetzes (GrekoG), BGBl. Nr. 435/1996, oder des Ausländerbeschäftigungsgesetzes (AuslBG), BGBl. Nr. 218/1975, rechtskräftig bestraft worden ist; § 55 Abs. 1 des Verwaltungsstrafgesetzes (VStG), BGBl. Nr. 52/1991, gilt;
 - 3. gegen ihn ein Verfahren zur Aufenthaltsbeendigung anhängig ist;
 - 4. gegen ihn eine durchsetzbare Rückkehrentscheidung gemäß § 52 FPG oder ein aufrechtes Aufenthaltsverbot gemäß § 67 FPG besteht;
 - 5. gegen ihn eine Rückführungsentscheidung eines anderen EWR-Staates oder der Schweiz besteht;
@@ -167,7 +167,7 @@ Haben sie das 14. Lebensjahr bereits vollendet, so gelten die Abs. 2 und 3 sinng
 § 11. Bei Entscheidungen nach diesem Bundesgesetz ist das Gesamtverhalten des Fremden im Hinblick auf das allgemeine Wohl, die öffentlichen Interessen und das Ausmaß seiner Integration zu berücksichtigen. Zu dieser zählt insbesondere die Orientierung des Fremden am gesellschaftlichen, wirtschaftlichen und kulturellen Leben in Österreich sowie das Bekenntnis zu den Grundwerten eines europäischen demokratischen Staates und seiner Gesellschaft.
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR40205574","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 11a","id":"NOR40278074","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 § 11a. (1) Einem Fremden ist nach einem rechtmäßigen und ununterbrochenen Aufenthalt von mindestens sechs Jahren im Bundesgebiet und unter den Voraussetzungen des § 10 Abs. 1 Z 2 bis 8, Abs. 2 und 3 die Staatsbürgerschaft zu verleihen, wenn
 - 1. sein Ehegatte Staatsbürger ist und bei fünfjähriger aufrechter Ehe im gemeinsamen Haushalt mit ihm lebt;
@@ -193,7 +193,7 @@ Haben sie das 14. Lebensjahr bereits vollendet, so gelten die Abs. 2 und 3 sinng
   - b) eine mindestens dreijährige Ausübung eines Berufes im Bildungs-, Sozial- oder Gesundheitsbereich, sofern das daraus erzielte Einkommen durchgängig die monatliche Geringfügigkeitsgrenze gemäß § 5 Abs. 2 ASVG erreicht hat, oder
   - c) die Bekleidung einer Funktion in einem Interessenverband oder einer Interessenvertretung für mindestens drei Jahre hindurch.
 Die Tätigkeit des Fremden, mit der die nachhaltige persönliche Integration nachgewiesen werden soll, muss dem Allgemeinwohl in besonderer Weise dienen und einen integrationsrelevanten Mehrwert für seine Integration in Österreich darstellen. Dies ist vom Fremden und der jeweiligen Institution jeweils im Rahmen einer schriftlichen Stellungnahme ausführlich zu begründen.
-(7) Einem Fremden ist nach einem rechtmäßigen und ununterbrochenen Aufenthalt von mindestens zehn Jahren im Bundesgebiet und unter den Voraussetzungen des § 10 Abs. 1 Z 2 bis 8, Abs. 2 und 3 die Staatsbürgerschaft zu verleihen, wenn ihm der Status als Asylberechtigter zukommt, sofern das Bundesamt für Fremdenwesen und Asyl auf Anfrage mitteilt, dass weder ein Verfahren nach § 7 AsylG 2005 eingeleitet wurde noch die Voraussetzungen für die Einleitung eines solchen Verfahrens vorliegen.
+(7) Einem Fremden ist nach einem rechtmäßigen und ununterbrochenen Aufenthalt von mindestens zehn Jahren im Bundesgebiet und unter den Voraussetzungen des § 10 Abs. 1 Z 2 bis 8, Abs. 2 und 3 die Staatsbürgerschaft zu verleihen, wenn ihm die Flüchtlingseigenschaft zuerkannt wurde, sofern das Bundesamt für Fremdenwesen und Asyl auf Anfrage mitteilt, dass weder ein Verfahren zu deren Entzug eingeleitet wurde noch die Voraussetzungen für die Einleitung eines solchen Verfahrens vorliegen.
 
 ## § 11b
 <!-- {"label":"§ 11b","id":"NOR40154215","since":"2013-08-01","amended_by":"BGBl. I Nr. 136/2013"} -->
@@ -246,23 +246,23 @@ Vom Erfordernis der Niederlassung gemäß Z 1 ist abzusehen, wenn der Vater nach
 (2) Eine Person, die an Bord eines die Seeflagge der Republik führenden Schiffes oder eines Luftfahrzeuges mit österreichischer Staatszugehörigkeit geboren wurde, gilt bei der Anwendung des Abs. 1 Z 1 als im Gebiet der Republik geboren.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40205576","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 15","id":"NOR40278075","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 § 15. (1) Die Frist des rechtmäßigen und ununterbrochenen Aufenthalts nach diesem Bundesgesetz sowie der Lauf der Wohnsitzfristen nach den §§ 12 Z 1 lit. a und 14 Abs. 1 Z 2 werden unterbrochen
 - 1. durch eine durchsetzbare Rückkehrentscheidung gemäß § 52 FPG oder durch ein rechtskräftiges Aufenthaltsverbot gemäß § 67 FPG;
-- 2. durch einen mehr als sechsmonatigen Aufenthalt in einer Anstalt zum Vollzug von Freiheitsstrafen, in einer Anstalt für geistig abnorme Rechtsbrecher, einer Anstalt für entwöhnungsbedürftige Rechtsbrecher oder einer Anstalt für gefährliche Rückfallstäter des Inlandes oder diesen gleich zu wertenden Anstalten des Auslandes infolge Verurteilung wegen einer nach österreichischem Recht gerichtlich strafbaren Handlung; hierbei sind der Aufenthalt in einer Anstalt zum Vollzug von Freiheitsstrafen und die Zeit des Vollzuges einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme zusammenzurechnen;
-- 3. wenn sich der Fremde innerhalb dieser Frist insgesamt länger als 20 v.H. der Zeitspanne außerhalb des Bundesgebietes aufgehalten hat; in diesen Fällen beginnt die Frist ab der letzten rechtmäßigen Einreise neuerlich zu laufen oder
-- 4. wenn sich der Fremde im Fall des § 11a Abs. 7 als Asylwerber dem Verfahren gemäß § 24 Abs. 1 AsylG 2005 entzogen hat und das Verfahren eingestellt wurde.
+- 2. durch einen mehr als sechsmonatigen Aufenthalt in einer Anstalt zum Vollzug von Freiheitsstrafen, in einer Anstalt für geistig abnorme Rechtsbrecher, einer Anstalt für entwöhnungsbedürftige Rechtsbrecher oder einer Anstalt für gefährliche Rückfallstäter des Inlandes oder diesen gleich zu wertenden Anstalten des Auslandes infolge Verurteilung wegen einer nach österreichischem Recht gerichtlich strafbaren Handlung; hierbei sind der Aufenthalt in einer Anstalt zum Vollzug von Freiheitsstrafen und die Zeit des Vollzuges einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme zusammenzurechnen oder
+- 3. wenn sich der Fremde innerhalb dieser Frist insgesamt länger als 20 v.H. der Zeitspanne außerhalb des Bundesgebietes aufgehalten hat; in diesen Fällen beginnt die Frist ab der letzten rechtmäßigen Einreise neuerlich zu laufen.
+(Anm.: Z 4 aufgehoben durch Art. 7 Z 7, BGBl. I Nr. 39/2026)
 (2) Eine Unterbrechung des Fristenlaufes gemäß Abs. 1 Z 1 ist nicht zu beachten, wenn die Rückkehrentscheidung oder das Aufenthaltsverbot deshalb aufgehoben wurde, weil sich seine Erlassung in der Folge als unbegründet erwiesen hat.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40231596","since":"2021-05-01","amended_by":"BGBl. I Nr. 54/2021"} -->
+<!-- {"label":"§ 16","id":"NOR40278076","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 § 16. (1) Die Verleihung der Staatsbürgerschaft an einen Fremden ist unter den Voraussetzungen des § 10 Abs. 1 Z 2 bis 8, Abs. 2 und 3 auf seinen mit ihm im gemeinsamen Haushalt lebenden Ehegatten zu erstrecken, wenn
 - 1. sich dieser seit mindestens sechs Jahren rechtmäßig und ununterbrochen im Bundesgebiet aufhält;
 - 2. zum Zeitpunkt der Antragstellung
   - a) dieser rechtmäßig niedergelassen war (§ 2 Abs. 2 NAG) oder
-  - b) ihm zum Zeitpunkt der Antragstellung der Status des Asylberechtigten zugekommen ist oder
+  - b) ihm die Flüchtlingseigenschaft zugekommen ist oder
   - c) dieser Inhaber eines Lichtbildausweises (§ 5 ASG) ist;
 - 3. die eheliche Lebensgemeinschaft der Ehegatten nicht aufgehoben ist;
 - 4. er nicht infolge der Entziehung der Staatsbürgerschaft nach §§ 32 oder 33 Fremder ist und
@@ -680,21 +680,21 @@ und er dies der Behörde (§ 39) unter Bezugnahme auf dieses Bundesgesetz schrif
 (10) Die Behörde kann in Verfahren nach Abs. 1 bis 4 den Nationalfonds der Republik Österreich für Opfer des Nationalsozialismus zur Beurteilung der Nachvollziehbarkeit des Vorliegens der Voraussetzungen als Sachverständigen beiziehen. Zu diesem Zweck ist der Nationalfonds ermächtigt, personenbezogene Daten einschließlich besonderer Kategorien personenbezogener Daten gemäß Art. 9 Abs. 1 DSGVO dem Einschreiter und der Behörde zu übermitteln.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40154212","since":"2013-08-01","amended_by":"BGBl. I Nr. 136/2013"} -->
+<!-- {"label":"§ 59","id":"NOR40278077","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 § 59. (1) Ein Fremder, der der Behörde unter Bezugnahme auf dieses Bundesgesetz schriftlich anzeigt, Staatsbürger kraft Abstammung gemäß § 7 oder § 7a nur vermeintlich gewesen zu sein, weil eine Feststellung der Vaterschaft gemäß §§ 145 ff. ABGB nachträglich ergeben hat, dass ein Fall des § 7 oder § 7a nicht vorlag, erwirbt die Staatsbürgerschaft rückwirkend mit dem Tag der Geburt (§ 7) oder dem Tag der Legitimation (§ 7a). Dies hat die Behörde mit Bescheid festzustellen.
 (2) Ein Fall des Abs. 1 liegt nicht vor, wenn die Erschleichung der Staatsbürgerschaft beabsichtigt war. Darüber ist bescheidmäßig abzusprechen.
-(3) Bis zur Rechtskraft einer Entscheidung gemäß Abs. 1 oder 2 gilt der Aufenthalt des Fremden als rechtmäßige Niederlassung (§ 31 Abs. 1 Z 2 FPG). Liegt ein Fall des Abs. 2 vor, gelten die §§ 41a Abs. 8, 45 Abs. 10 und 48 Abs. 5 NAG.
+(3) Bis zur Rechtskraft einer Entscheidung gemäß Abs. 1 oder 2 gilt der Aufenthalt des Fremden als rechtmäßige Niederlassung (§ 31 Abs. 1 Z 2 FPG). Liegt ein Fall des Abs. 2 vor, gelten die §§ 41a Abs. 8 und 45 Abs. 10 NAG.
 (4) Eine Anzeige gemäß Abs. 1 kann auch bei der örtlich zuständigen Vertretungsbehörde im Ausland (§ 41 Abs. 2) eingebracht werden. Diese hat die Anzeige an die zuständige Behörde weiterzuleiten.
 (5) Anzeigen gemäß Abs. 1, Bescheide gemäß Abs. 2 und im Verfahren beizubringende Dokumente, insbesondere Zeugnisse, Personenstandsurkunden und Übersetzungen, sind gebührenfrei.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40154213","since":"2013-08-01","amended_by":"BGBl. I Nr. 136/2013"} -->
+<!-- {"label":"§ 60","id":"NOR40278078","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Abschnitt VII**
 **Schluss- und Übergangsbestimmungen**
 **Eingetragene Partnerschaften**
-§ 60. Die §§ 7a Abs. 2, 11a Abs. 1 Z 1 und 2 und Abs. 2 und 3, 13, 16, 52 Abs. 1 lit. c, 53 Z 2 lit. b und Z 3 lit. b, sind auf eingetragene Partnerschaften und eingetragene Partner sinngemäß anzuwenden.
+§ 60. Die §§ 7a, 11a Abs. 1 Z 1 und 2 und Abs. 2 und 3, 13, 16, 52 Abs. 1 lit. c, 53 Z 2 lit. b und Z 3 lit. b, sind auf eingetragene Partnerschaften und eingetragene Partner sinngemäß anzuwenden.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40154214","since":"2013-11-01","amended_by":"BGBl. I Nr. 136/2013"} -->
@@ -741,7 +741,7 @@ und er dies der Behörde (§ 39) unter Bezugnahme auf dieses Bundesgesetz schrif
 § 64. Wer sich unter Berufung auf eine gemäß § 63c Abs. 1 erschlichene Staatsbürgerschaft, Bestätigung oder Urkunde soziale Leistungen, insbesondere Leistungen einer Kranken-, Unfall- oder Pensionsversicherung oder Leistungen aus dem Titel der Sozialhilfe, in Anspruch genommen hat, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Wer soziale Leistungen in Anspruch genommen hat, deren Wert 3 000 Euro übersteigt, ist vom Gericht mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 
 ## § 64a
-<!-- {"label":"§ 64a","id":"NOR40272849","since":"2025-12-13","amended_by":"BGBl. I Nr. 87/2025"} -->
+<!-- {"label":"§ 64a","id":"NOR40278079","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 64a. (1) § 37 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
@@ -787,18 +787,19 @@ Die Anzeige ist binnen neun Monaten ab Inkrafttreten dieser Bestimmung schriftli
 (37) § 22 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt mit 1. Juli 2022 in Kraft und mit Ablauf des 30. Juni 2023 außer Kraft. Mit dem Außerkrafttreten des § 22 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt § 22 Abs. 1 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 24/2020 wieder in Kraft.
 (38) § 39a Abs. 5 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
 (39) § 41 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2025 tritt mit dem im Beschluss der Europäischen Kommission gemäß Art. 88 Abs. 1 der ETIASVerordnung festgelegten Tag in Kraft.
+(40) § 5 Abs. 1, § 10 Abs. 2 Z 1 und 2, § 11a Abs. 7, § 15 Abs. 1 Z 2 und 3, § 16 Abs. 1 Z 2 lit. b, § 59 Abs. 3, § 60 und § 66 Z 1 lit. b in der Fassung des Asyl- und Migrationspakt-Anpassungsgesetzes, BGBl. I Nr. 39/2026, treten mit 12. Juni 2026 in Kraft. Gleichzeitig tritt § 15 Abs. 1 Z 4 außer Kraft.
 (_________________
 Anm. 1: gemäß BGBl. II Nr. 340/2023: 5.12.2023
 Anm. 2: gemäß Art. 1 Durchführungsbeschluss (EU) 2023/201: 7.3.2023)
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40243225","since":"2022-05-01","amended_by":"BGBl. I Nr. 48/2022"} -->
+<!-- {"label":"§ 66","id":"NOR40278080","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Vollziehung**
 § 66. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. soweit sie dem Bund zukommt, hinsichtlich
   - a) des § 10 Abs. 6 die Bundesregierung;
-  - b) des § 7a Abs. 3, § 19 Abs. 3, § 27 Abs. 2 letzter Satz, § 28 Abs. 4 letzter Satz, § 29 Abs. 2 letzter Satz sowie § 53 Z 2 und 3 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Inneres;
+  - b) des § 7a Abs. 3, § 27 Abs. 2 letzter Satz, § 28 Abs. 4 letzter Satz, § 29 Abs. 2 letzter Satz sowie § 53 Z 2 und 3 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Inneres;
   - c) der §§ 39a Abs. 5, 41 Abs. 2, 53 Z 4, 56b Abs. 1 zweiter Satz sowie § 58c Abs. 8 der Bundesminister für Europa, Integration und Äußeres im Einvernehmen mit dem Bundesminister für Inneres;
 (Anm.: lit d aufgehoben durch BGBl. I Nr. 136/2013)
   - e) des § 58c Abs. 9 der Bundesminister für Finanzen;
