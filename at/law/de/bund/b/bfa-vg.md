@@ -13,36 +13,41 @@ language_status: "official"
 # BFA-Verfahrensgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40141915","since":"2014-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40278175","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **1. TEIL: ALLGEMEINER TEIL**
 **1. Hauptstück**
 **Anwendungsbereich und Begriffsbestimmungen**
 **Anwendungsbereich**
-§ 1. Dieses Bundesgesetz regelt die allgemeinen Bestimmungen, die für alle Fremden, die sich in einem Verfahren vor dem Bundesamt für Fremdenwesen und Asyl (Bundesamt), vor den Vertretungsbehörden gemäß dem 11. Hauptstück des Fremdenpolizeigesetzes 2005 (FPG), BGBl. I Nr. 100, oder einem Verfahren gemäß § 3 Abs. 2 Z 1 bis 6 vor dem Bundesverwaltungsgericht befinden, gelten. Weitere Verfahrensbestimmungen im Asylgesetz 2005 (AsylG 2005), BGBl. I Nr. 100, und dem FPG bleiben davon unberührt.
+§ 1. Dieses Bundesgesetz regelt die allgemeinen Bestimmungen, die für alle Fremden, die sich in einem Verfahren vor dem Bundesamt für Fremdenwesen und Asyl (Bundesamt), vor den Vertretungsbehörden gemäß dem 11. Hauptstück des Fremdenpolizeigesetzes 2005 (FPG), BGBl. I Nr. 100, oder einem Verfahren gemäß § 3 Abs. 2 Z 1 bis 9 vor dem Bundesverwaltungsgericht befinden, gelten. Weitere Verfahrensbestimmungen im Asylgesetz 2005 (AsylG 2005), BGBl. I Nr. 100, und dem FPG bleiben davon unberührt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40239013","since":"2023-03-07","amended_by":"BGBl. I Nr. 206/2021"} -->
+<!-- {"label":"§ 2","id":"NOR40278176","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Im Sinne dieses Bundesgesetzes ist ein rechtmäßiger Aufenthalt: der Aufenthalt eines Fremden im Bundesgebiet gemäß § 31 Abs. 1 und 4 FPG.
-(2) Im Übrigen gelten die § 2 Abs. 1 Z 1, 2, 8, 10, 11, 13 bis 17, 18, 20 bis 20b, 25 und 27 und Abs. 2 AsylG 2005 und § 2 Abs. 3 und 4 Z 1, 2, 2a, 4, 5, 7, 11, 15, 18, 24, 26 und 27 sowie Abs. 5 Z 3 FPG.
+(2) Im Übrigen gelten
+- 1. § 2 Abs. 1 Z 1, 2, 6, 8, 9, 12 bis 16, 18 und 20 sowie Abs. 2 AsylG 2005,
+- 2. § 2 Abs. 1 Z 23 des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, und
+- 3. § 2 Abs. 3 und Abs. 4 Z 1, 2, 2a, 4, 5, 7, 11, 15, 18, 24, 27, 28 und 30 bis 32 sowie Abs. 5 Z 3 FPG.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40171227","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 3","id":"NOR40278177","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **2. Hauptstück**
 **Zuständigkeiten**
 **Bundesamt für Fremdenwesen und Asyl**
 § 3. (1) Behörde im Inland nach diesem Bundesgesetz ist das Bundesamt mit bundesweiter Zuständigkeit.
-(2) Dem Bundesamt obliegt
-- 1. die Zuerkennung und die Aberkennung des Status des Asylberechtigten und des subsidiär Schutzberechtigten an Fremde in Österreich gemäß dem AsylG 2005,
-- 2. die Gewährung von Aufenthaltstiteln aus berücksichtigungswürdigen Gründen gemäß dem AsylG 2005,
-- 3. die Anordnung der Abschiebung, die Feststellung der Duldung und die Vollstreckung von Rückführungsentscheidungen von EWR-Staaten gemäß dem 7. Hauptstück des FPG,
-- 4. die Erlassung von aufenthaltsbeendenden Maßnahmen gemäß dem 8. Hauptstück des FPG,
-- 5. die Ausstellung von österreichischen Dokumenten für Fremde gemäß dem 11. Hauptstück des FPG,
-- 6. die Vorschreibung von Kosten gemäß § 53 und
-- 7. die Führung von Verfahren nach dem Grundversorgungsgesetz – Bund 2005 (GVG-B 2005), BGBl. Nr. 405/1991, mit Ausnahme von Verwaltungsstrafverfahren.
+(2) Dem Bundesamt obliegen
+- 1. die Führung von Verfahren und die Erlassung von Überstellungsentscheidungen gemäß der Asyl- und Migrationsmanagementverordnung,
+- 2. die Zuerkennung und der Entzug des internationalen Schutzes gegenüber Fremden in Österreich gemäß der Status- und der Verfahrensverordnung,
+- 3. die Erteilung und die Verlängerung von Aufenthaltstiteln gemäß dem AsylG 2005,
+- 4. die Anordnung der Schubhaft und des gelinderen Mittels nach dem FPG sowie die Anordnung der Haft und des gelinderen Mittes im Asylverfahren an der Grenze gemäß § 40a,
+- 5. die Anordnung der Abschiebung, die Duldung und die Vollstreckung von Rückführungsentscheidungen von EWRStaaten gemäß dem 7. Hauptstück des FPG,
+- 6. die Erlassung von aufenthaltsbeendenden Maßnahmen gemäß dem 8. Hauptstück des FPG und Art. 37 der Verfahrensverordnung,
+- 7. die Ausstellung von österreichischen Dokumenten für Fremde gemäß dem 11. Hauptstück des FPG,
+- 8. die Vorschreibung von Kosten gemäß § 53 und
+- 9. die Führung von Verfahren nach dem Grundversorgungsgesetz – Bund 2005 (GVG-B 2005), BGBl. Nr. 405/1991, mit Ausnahme von Verwaltungsstrafverfahren.
 (3) Das Bundesamt ist zur Vollstreckung der von ihm erlassenen Bescheide sowie der vom Bundesverwaltungsgericht ausgefertigten Erkenntnisse und Beschlüsse in den Angelegenheiten seines sachlichen Wirkungsbereichs zuständig. Es gilt das Verwaltungsvollstreckungsgesetz 1991 (VVG), BGBl. Nr. 53/1991. Die in diesem Bundesgesetz, im AsylG 2005 und im FPG eingeräumten besonderen Zwangsbefugnisse bleiben unberührt.
 
 ## § 4
@@ -56,11 +61,17 @@ den österreichischen Vertretungsbehörden.
 (2) Die örtliche Zuständigkeit zur Vornahme von Amtshandlungen gemäß Abs. 1 richtet sich im Ausland, sofern nicht anderes bestimmt ist, nach dem Wohnsitz des Fremden. Auf Weisung des Bundesministers für Europa, Integration und Äußeres kann jede Vertretungsbehörde tätig werden.
 (3) Hat der Fremde einen Wohnsitz im Bundesgebiet, richtet sich die örtliche Zuständigkeit im Ausland nach dem Aufenthalt des Fremden.
 
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR40278217","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
+
+**Sonstige Behörden im Sinne des Art. 4 Abs. 2 der Verfahrensverordnung**
+§ 4a. Sonstige Behörden im Sinne des Art. 4 Abs. 2 der Verfahrensverordnung sind die Landespolizeidirektionen, die nach § 3 Abs. 1 NAG zuständigen Behörden, die Vollzugsbehörden erster Instanz gemäß § 11 Abs. 1 des Strafvollzugsgesetzes (StVG), BGBl. Nr. 144/1969, und die Justizwache gemäß § 13a StVG.
+
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40171228","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 5","id":"NOR40278178","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Landespolizeidirektionen**
-§ 5. Der Vollzug der Anhaltung eines Fremden gemäß § 76 FPG, § 5 VVG oder § 40 und der Abschiebung eines Fremden gemäß § 46 FPG sowie das zur Verfügung stellen und die Überwachung des gelinderen Mittels gemäß § 77 Abs. 3 Z 1 und 2 FPG obliegt der Landespolizeidirektion, in deren Sprengel sich der Fremde aufhält. Für den Vollzug des Zwangsmittels der Haft gemäß § 5 VVG gelten §§ 78 und 79 FPG sinngemäß.
+§ 5. Der Vollzug der Anhaltung eines Fremden gemäß § 76 FPG, § 5 VVG, § 40 oder § 40a und der Abschiebung eines Fremden gemäß § 46 FPG sowie das zur Verfügung stellen und die Überwachung des gelinderen Mittels gemäß § 77 Abs. 3 Z 1 und 2 FPG obliegt der Landespolizeidirektion, in deren Sprengel sich der Fremde aufhält. Für den Vollzug des Zwangsmittels der Haft gemäß § 5 VVG gelten §§ 78 und 79 FPG sinngemäß.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40171229","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
@@ -69,7 +80,7 @@ den österreichischen Vertretungsbehörden.
 § 6. Die Organe des öffentlichen Sicherheitsdienstes haben das Bundesamt bei der Erfüllung seiner Aufgaben, insbesondere durch Wahrnehmung der ihnen gemäß §§ 36 bis 47 eingeräumten Aufgaben und Befugnisse, zu unterstützen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40148938","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 7","id":"NOR40278179","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Bundesverwaltungsgericht**
 § 7. (1) Das Bundesverwaltungsgericht entscheidet über
@@ -77,22 +88,22 @@ den österreichischen Vertretungsbehörden.
 - 2. Beschwerden gegen Bescheide der Vertretungsbehörden gemäß dem 11. Hauptstück des FPG,
 - 3. Beschwerden gegen Maßnahmen unmittelbarer Befehls- und Zwangsgewalt gemäß dem 1. Hauptstück des 2. Teiles des BFA-VG und gemäß dem 7. und 8. Hauptstück des FPG,
 - 4. Beschwerden wegen Verletzung der Entscheidungspflicht des Bundesamtes und
-- 5. Beschwerden gegen Bescheide des Bundesministers für Inneres in Verfahren gemäß §§ 3 Abs. 2 Z 1 bis 6 und 4 Abs. 1 Z 1 und 2.
+- 5. Beschwerden gegen Bescheide des Bundesministers für Inneres in Verfahren gemäß §§ 3 Abs. 2 Z 1 bis 9 und 4 Abs. 1 Z 1 und 2.
 (2) Das Bundesverwaltungsgericht hat jedenfalls in der Sache selbst zu entscheiden, wenn der Verwaltungsgerichtshof einer Revision oder der Verfassungsgerichtshof einer Beschwerde gegen ein Erkenntnis des Bundesverwaltungsgerichtes gemäß Abs. 1 stattgegeben hat.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40148939","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 8","id":"NOR40278180","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Revision**
-§ 8. Gegen Erkenntnisse oder Beschlüsse des Bundesverwaltungsgerichtes über Beschwerden gegen Bescheide des Bundesamtes steht dem Bundesminister für Inneres das Recht zu, beim Verwaltungsgerichtshof nach Zustellung des Erkenntnisses an das Bundesamt Revision zu erheben.
+§ 8. Gegen Erkenntnisse oder Beschlüsse des Bundesverwaltungsgerichtes über Beschwerden gegen Bescheide oder Maßnahmen unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt des Bundesamtes steht dem Bundesminister für Inneres das Recht zu, beim Verwaltungsgerichtshof nach Zustellung des Erkenntnisses an das Bundesamt Revision zu erheben.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40205469","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 9","id":"NOR40278181","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **3. Hauptstück**
 **Allgemeine Verfahrensbestimmungen**
 **Schutz des Privat- und Familienlebens**
-§ 9. (1) Wird durch eine Rückkehrentscheidung gemäß § 52 FPG, eine Anordnung zur Außerlandesbringung gemäß § 61 FPG, eine Ausweisung gemäß § 66 FPG oder ein Aufenthaltsverbot gemäß § 67 FPG in das Privat- oder Familienleben des Fremden eingegriffen, so ist die Erlassung der Entscheidung zulässig, wenn dies zur Erreichung der im Art. 8 Abs. 2 EMRK genannten Ziele dringend geboten ist.
+§ 9. (1) Wird durch eine aufenthaltsbeendende Maßnahme in das Privat- oder Familienleben des Fremden eingegriffen, so ist die Erlassung der Entscheidung zulässig, wenn dies zur Erreichung der im Art. 8 Abs. 2 EMRK genannten Ziele dringend geboten ist.
 (2) Bei der Beurteilung des Privat- und Familienlebens im Sinne des Art. 8 EMRK sind insbesondere zu berücksichtigen:
 - 1. die Art und Dauer des bisherigen Aufenthaltes und die Frage, ob der bisherige Aufenthalt des Fremden rechtswidrig war,
 - 2. das tatsächliche Bestehen eines Familienlebens,
@@ -103,65 +114,62 @@ den österreichischen Vertretungsbehörden.
 - 7. Verstöße gegen die öffentliche Ordnung, insbesondere im Bereich des Asyl-, Fremdenpolizei- und Einwanderungsrechts,
 - 8. die Frage, ob das Privat- und Familienleben des Fremden in einem Zeitpunkt entstand, in dem sich die Beteiligten ihres unsicheren Aufenthaltsstatus bewusst waren,
 - 9. die Frage, ob die Dauer des bisherigen Aufenthaltes des Fremden in den Behörden zurechenbaren überlangen Verzögerungen begründet ist.
-(3) Über die Zulässigkeit der Rückkehrentscheidung gemäß § 52 FPG ist jedenfalls begründet, insbesondere im Hinblick darauf, ob diese gemäß Abs. 1 auf Dauer unzulässig ist, abzusprechen. Die Unzulässigkeit einer Rückkehrentscheidung gemäß § 52 FPG ist nur dann auf Dauer, wenn die ansonsten drohende Verletzung des Privat- und Familienlebens auf Umständen beruht, die ihrem Wesen nach nicht bloß vorübergehend sind. Dies ist insbesondere dann der Fall, wenn die Rückkehrentscheidung gemäß § 52 FPG schon allein auf Grund des Privat- und Familienlebens im Hinblick auf österreichische Staatsbürger oder Personen, die über ein unionsrechtliches Aufenthaltsrecht oder ein unbefristetes Niederlassungsrecht (§ 45 oder §§ 51 ff Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005) verfügen, unzulässig wäre.
+(3) Über die Zulässigkeit der aufenthaltsbeendenden Maßnahme ist jedenfalls begründet, insbesondere im Hinblick darauf, ob diese gemäß Abs. 1 auf Dauer unzulässig ist, abzusprechen. Die Unzulässigkeit einer aufenthaltsbeendenden Maßnahme ist nur dann auf Dauer, wenn die ansonsten drohende Verletzung des Privat- und Familienlebens auf Umständen beruht, die ihrem Wesen nach nicht bloß vorübergehend sind. Dies ist insbesondere dann der Fall, wenn die aufenthaltsbeendende Maßnahme schon allein auf Grund des Privat- und Familienlebens im Hinblick auf österreichische Staatsbürger oder Personen, die über ein unionsrechtliches Aufenthaltsrecht oder ein unbefristetes Niederlassungsrecht (§ 45 oder §§ 51 ff NAG) verfügen, unzulässig wäre.
 (Anm.: Abs. 4 aufgehoben durch Art. 4 Z 5, BGBl. I Nr. 56/2018)
 (5) Gegen einen Drittstaatsangehörigen, der vor Verwirklichung des maßgeblichen Sachverhaltes bereits fünf Jahre, aber noch nicht acht Jahre ununterbrochen und rechtmäßig im Bundesgebiet niedergelassen war, darf mangels eigener Mittel zu seinem Unterhalt, mangels ausreichenden Krankenversicherungsschutzes, mangels eigener Unterkunft oder wegen der Möglichkeit der finanziellen Belastung einer Gebietskörperschaft eine Rückkehrentscheidung gemäß §§ 52 Abs. 4 iVm 53 FPG nicht erlassen werden. Dies gilt allerdings nur, wenn der Drittstaatsangehörige glaubhaft macht, die Mittel zu seinem Unterhalt und seinen Krankenversicherungsschutz durch Einsatz eigener Kräfte zu sichern oder eine andere eigene Unterkunft beizubringen, und dies nicht aussichtslos scheint.
 (6) Gegen einen Drittstaatsangehörigen, der vor Verwirklichung des maßgeblichen Sachverhaltes bereits acht Jahre ununterbrochen und rechtmäßig im Bundesgebiet niedergelassen war, darf eine Rückkehrentscheidung gemäß § 52 Abs. 4 FPG nur mehr erlassen werden, wenn die Voraussetzungen gemäß § 53 Abs. 3 FPG vorliegen. § 73 Strafgesetzbuch (StGB), BGBl. Nr. 60/1974 gilt.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40222987","since":"2023-07-01","amended_by":"BGBl. I Nr. 29/2020"} -->
+<!-- {"label":"§ 10","id":"NOR40278182","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Handlungsfähigkeit**
 § 10. (1) Für den Eintritt der Handlungsfähigkeit in Verfahren vor dem Bundesamt, vor den Vertretungsbehörden gemäß dem 11. Hauptstück des FPG und in einem Verfahren gemäß § 3 Abs. 2 Z 1 bis 6 vor dem Bundesverwaltungsgericht ist ungeachtet der Staatsangehörigkeit des Fremden österreichisches Recht maßgeblich.
 (2) In Verfahren vor dem Bundesamt und dem Bundesverwaltungsgericht ist jeder Elternteil für sich zur Vertretung des Kindes befugt. Widerstreiten die Erklärungen beider Elternteile bei ehelichen Kindern, ist die zeitlich frühere Erklärung relevant; ein Beschwerdeverzicht kann nicht gegen den erklärten Willen eines Elternteils abgegeben werden. Die Vertretung für das uneheliche Kind kommt bei widerstreitenden Erklärungen der Elternteile der Mutter zu, soweit nicht der Vater alleine mit der Obsorge betraut ist.
-(3) Ein mündiger Minderjähriger, dessen Interessen von seinem gesetzlichen Vertreter nicht wahrgenommen werden können, ist berechtigt einen Antrag auf internationalen Schutz zu stellen und einzubringen sowie Verfahrenshandlungen gemäß dem 8. Hauptstück des FPG zu seinem Vorteil zu setzen. Solche Fremde sind in die Erstaufnahmestelle zu verbringen (§ 43 BFA-VG). Gesetzlicher Vertreter für Verfahren vor dem Bundesamt und dem Bundesverwaltungsgericht ist ab Ankunft in der Erstaufnahmestelle der Rechtsberater (§ 49), nach Zulassung des Verfahrens und nach Zuweisung an eine Betreuungsstelle eines Bundeslandes der örtlich zuständige Kinder- und Jugendhilfeträger jenes Bundeslandes, in dem der Minderjährige einer Betreuungsstelle zugewiesen wurde. Widerspricht der Rechtsberater (§ 49) vor der ersten Einvernahme im Zulassungsverfahren einer erfolgten Befragung (§ 19 Abs. 1 AsylG 2005) eines mündigen Minderjährigen, ist diese im Beisein des Rechtsberaters zu wiederholen.
-(4) Wird gegen einen Minderjährigen, dessen Interessen von seinem gesetzlichen Vertreter nicht wahrgenommen werden können und der einen Antrag auf internationalen Schutz nicht eingebracht hat, ein Verfahren zur Aufenthaltsbeendigung gemäß dem 8. Hauptstück des FPG eingeleitet, so ist ab diesem Zeitpunkt für alle weiteren Verfahrenshandlungen vor dem Bundesamt und dem Bundesverwaltungsgericht der Kinder- und Jugendhilfeträger, in dessen Sprengel sich der Minderjährige aufhält, gesetzlicher Vertreter.
-(5) Entzieht sich der mündige Minderjährige dem Verfahren gemäß § 24 Abs. 1 AsylG 2005 oder lässt sich aus anderen Gründen nach Abs. 3 kein gesetzlicher Vertreter bestimmen, ist der Kinder- und Jugendhilfeträger, dem die gesetzliche Vertretung zuletzt zukam, gesetzlicher Vertreter bis nach Abs. 3 wieder ein gesetzlicher Vertreter bestimmt wurde. Hatte im bisherigen Verfahren nur der Rechtsberater (§ 49) die gesetzliche Vertretung inne, bleibt dieser gesetzlicher Vertreter, bis die gesetzliche Vertretung nach Abs. 3 erstmals einem Kinder- und Jugendhilfeträger zufällt.
-(6) Ein unmündiger Minderjähriger, dessen Interessen von seinem gesetzlichen Vertreter nicht wahrgenommen werden können, ist berechtigt einen Antrag auf internationalen Schutz zu stellen sowie Verfahrenshandlungen gemäß dem 8. Hauptstück des FPG zu seinem Vorteil zu setzen. Abweichend von § 17 Abs. 2 AsylG 2005 gilt der Antrag auf internationalen Schutz solcher Fremder als eingebracht, wenn die Antragstellung im Beisein des Rechtsberaters (§ 49) in der Erstaufnahmestelle (§ 4 BFA-Einrichtungsgesetz (BFA-G), BGBl. I Nr. 87/2012) bestätigt wird. Bei einem unmündigen Minderjährigen, dessen Interessen von seinen gesetzlichen Vertretern nicht wahrgenommen werden können, ist der Rechtsberater ab Ankunft in der Erstaufnahmestelle gesetzlicher Vertreter. Solche Fremde dürfen nur im Beisein des Rechtsberaters befragt (§ 19 Abs. 1 AsylG 2005) werden. Im Übrigen gelten die Abs. 3 und 5.
+(3) Ein unbegleiteter Minderjähriger ist berechtigt, einen Antrag auf internationalen Schutz zu stellen und einzureichen sowie Verfahrenshandlungen gemäß dem 8. Hauptstück des FPG zu seinem Vorteil zu setzen. Solche Fremde sind in die Erstaufnahmestelle zu verbringen (§ 43). Gesetzlicher Vertreter für Verfahren vor dem Bundesamt und dem Bundesverwaltungsgericht ist ab Ankunft in der Erstaufnahmestelle der Verfahrensvertreter (§ 49 Abs. 2) und nach Zuweisung an eine Betreuungsstelle eines Bundeslandes der örtlich zuständige Kinder- und Jugendhilfeträger jenes Bundeslandes, in dem der Minderjährige einer Betreuungsstelle zugewiesen wurde.
+(Anm.: Abs. 4 bis 6 aufgehoben durch Art. 4 Z 21, BGBl. I Nr. 39/2026)
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40214616","since":"2021-01-01","amended_by":"BGBl. I Nr. 53/2019"} -->
+<!-- {"label":"§ 11","id":"NOR40278183","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Zustellungen**
-§ 11. (1) Die Erstaufnahmestelle, in der sich der Asylwerber befindet oder die Unterkunft oder die Betreuungseinrichtung des Bundes, in der der Asylwerber oder Fremde versorgt wird, sind Abgabestelle für eine persönliche Zustellung nach dem Bundesgesetz über die Zustellung behördlicher Dokumente – ZustG, BGBl. Nr. 200/1982. Eine Kontaktstelle gemäß § 19a Abs. 2 Meldegesetz 1991 (MeldeG), BGBl. Nr. 9/1992, ist in Verfahren vor dem Bundesamt keine Abgabestelle im Sinne des ZustG.
-(2) Ladungen im Zulassungsverfahren sind nur dem Asylwerber persönlich und – soweit eine Vertretung nach § 10 vorliegt oder der Asylwerber zu dem Rechtsberater (§ 49) verwiesen wurde (§ 29 Abs. 4 AsylG 2005) – einem Rechtsberater (§ 49) zuzustellen. Hat der Asylwerber auch einen gewillkürten Vertreter, ist dieser vom Rechtsberater (§ 49) über Ladungen und den Stand des Verfahrens schnellstmöglich zu verständigen, wenn der Asylwerber dies wünscht.
+§ 11. (1) Die Organisationseinheit des Bundesamtes, in der sich der Antragsteller befindet oder die Unterkunft oder die Betreuungseinrichtung des Bundes, in der der Antragsteller oder Fremde versorgt wird, sind Abgabestelle für eine persönliche Zustellung nach dem Bundesgesetz über die Zustellung behördlicher Dokumente – ZustG, BGBl. Nr. 200/1982. Eine Kontaktstelle gemäß § 19a Abs. 2 Meldegesetz 1991 (MeldeG), BGBl. Nr. 9/1992, ist in Verfahren vor dem Bundesamt keine Abgabestelle im Sinne des ZustG.
+(2) Bis zur Verständigung gemäß § 29 Z 5 AsylG 2005, dass die Prüfung der Zulässigkeit des Antrags auf internationalen Schutz abgeschlossen ist, sind Ladungen nur dem Antragsteller persönlich und – soweit eine Vertretung nach § 10 vorliegt oder der Antragsteller an den Verfahrensvertreter (§ 49) verwiesen wurde – einem Verfahrensvertreter zuzustellen. Hat der Antragsteller auch einen gewillkürten Vertreter, ist dieser vom Verfahrensvertreter über Ladungen und den Stand des Verfahrens schnellstmöglich zu verständigen, wenn der Antragsteller dies wünscht.
 (3) Zustellungen an Fremde können, soweit sie nicht durch eigene Organe des Bundesamtes oder des Bundesverwaltungsgerichtes vorgenommen werden, durch Organe des öffentlichen Sicherheitsdienstes oder durch Organe der Betreuungseinrichtungen des Bundes (§ 1 Z 7 GVG-B) erfolgen. Eine allenfalls notwendige Hinterlegung hat diesfalls bei der nächsten Dienststelle der Landespolizeidirektion oder bei der Betreuungseinrichtung des Bundes zu erfolgen. § 17 Abs. 3 Satz 1 bis 3 ZustG gilt sinngemäß.
 (Anm.: Abs. 4 aufgehoben durch Art. 4 Z 4, BGBl. I Nr. 145/2017)
-(5) Ergeht eine Zustellung auf Grund der Angaben des Fremden zu seinem Alter an einen Rechtsberater (§ 49) oder Kinder- und Jugendhilfeträger (§ 10) als gesetzlichen Vertreter, so ist diese auch wirksam bewirkt, wenn der Fremde zum Zeitpunkt der Zustellung volljährig ist.
+(5) Ergeht eine Zustellung auf Grund der Angaben des Fremden zu seinem Alter an einen Verfahrensvertreter (§ 49) oder eine nach den zivilrechtlichen Bestimmungen berufene Stelle (§ 10) als gesetzlichen Vertreter, so ist diese auch wirksam bewirkt, wenn der Fremde zum Zeitpunkt der Zustellung volljährig ist.
 (6) Zustellungen an Fremde können durch Organe des öffentlichen Sicherheitsdienstes auch im Zuge der Erfüllung einer Meldeverpflichtung gemäß § 15a AsylG 2005, §§ 56 Abs. 2 Z 2, 71 Abs. 2 Z 2 oder 77 Abs. 3 Z 2 FPG oder § 13 Abs. 2 erfolgen. Kommt der Empfänger seiner Meldeverpflichtung nach Veranlassung der Zustellung nicht nach, ist das Dokument bei der Dienststelle der Landespolizeidirektion zu hinterlegen. § 17 Abs. 3 Satz 1 bis 3 ZustG gilt sinngemäß mit der Maßgabe, dass das hinterlegte Dokument von der Dienststelle der Landespolizeidirektion zur Abholung bereitzuhalten ist. Wurde eine Verletzung der Meldeverpflichtung dem Bundesamt vor Veranlassung der Zustellung mitgeteilt, ist die Zustellung durch Hinterlegung ohne vorhergehenden Zustellversuch vorzunehmen, solange der Fremde seiner Meldeverpflichtung nicht nachgekommen ist. § 23 ZustG gilt sinngemäß mit der Maßgabe, dass an die Stelle der zuständigen Geschäftsstelle des Zustelldienstes die Dienststelle der Landespolizeidirektion tritt und eine Hinterlegung beim Gemeindeamt nicht in Betracht kommt.
-(7) Ein Fremder, dessen faktischer Abschiebeschutz aufgehoben wird (§ 12a Abs. 2 AsylG 2005) oder dem ein faktischer Abschiebeschutz nicht zukommt (§ 12a Abs. 1 oder 3 AsylG 2005) und gegen den eine aufrechte aufenthaltsbeendende Maßnahme durchgesetzt wird, ist nachweislich darüber zu belehren, dass er sich für Zustellungen eines Zustellbevollmächtigten bedienen kann und dass er dem Bundesamt auch im Ausland seinen Aufenthaltsort und seine Anschrift bekannt zu geben und Änderungen so rasch wie möglich zu melden hat (§ 15 Abs. 1 Z 4 AsylG 2005). Darüber hinaus ist ihm die Postanschrift des Bundesamtes und des Bundesverwaltungsgerichtes mitzuteilen. Soweit möglich, ist ihm ein schriftliches Informationsblatt in einer ihm verständlichen Sprache auszufolgen. Zustellungen haben in diesen Fällen, soweit möglich, an der letzten dem Bundesamt oder dem Bundesverwaltungsgericht bekannten Zustelladresse zu erfolgen; liegt die Zustelladresse im Ausland, gilt die Zustellung mit Eintreffen der Entscheidung an dieser Adresse als bewirkt. § 24 AsylG 2005 gilt.
+(7) Ein Antragsteller, dem das Recht auf Verbleib gemäß Art. 10 oder 68 der Verfahrensverordnung nicht oder nicht mehr zukommt und gegen den eine aufrechte aufenthaltsbeendende Maßnahme durchgesetzt wird, ist nachweislich darüber zu belehren, dass er sich für Zustellungen eines Zustellbevollmächtigten bedienen kann und dass er dem Bundesamt auch im Ausland seinen Aufenthaltsort und seine Anschrift bekannt zu geben und Änderungen so rasch wie möglich zu melden hat (Art. 9 Abs. 2 lit. c der Verfahrensverordnung). Darüber hinaus ist ihm die Postanschrift des Bundesamtes und des Bundesverwaltungsgerichtes mitzuteilen. Soweit möglich, ist ihm ein schriftliches Informationsblatt in einer ihm verständlichen Sprache auszufolgen. Zustellungen haben in diesen Fällen, soweit möglich, an der letzten dem Bundesamt oder dem Bundesverwaltungsgericht bekannten Zustelladresse oder, wenn der Fremde durch einen Verfahrensvertreter oder Rechtsberater vertreten ist, an diesen zu erfolgen; liegt die Zustelladresse im Ausland, gilt die Zustellung mit Eintreffen der Entscheidung an dieser Adresse als bewirkt.
 (8) Hat der Fremde einen Zustellbevollmächtigten, so gilt die Zustellung eines Schubhaftbescheides auch in dem Zeitpunkt als vollzogen, in dem eine Ausfertigung dem Fremden tatsächlich zugekommen ist. Die Zustellung einer weiteren Ausfertigung an den Zustellungsbevollmächtigten ist in diesen Fällen unverzüglich zu veranlassen.
 (9) Der Drittstaatsangehörige, der einen Antrag auf Erteilung eines Aufenthaltstitels beim Bundesamt gestellt hat, hat dem Bundesamt eine Zustelladresse und im Fall ihrer Änderung während des Verfahrens die neue Zustelladresse unverzüglich bekannt zu geben. Ist die persönliche Zustellung einer Ladung oder einer Verfahrensanordnung zum wiederholten Mal nicht möglich, ist das Verfahren einzustellen, wenn der Drittstaatsangehörige bei Antragstellung über diesen Umstand belehrt wurde.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40141926","since":"2014-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40278184","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Bescheide**
-§ 12. (1) Die Entscheidungen des Bundesamtes und des Bundesverwaltungsgerichtes haben den Spruch und die Rechtsmittelbelehrung auch in einer dem Fremdenverständlichen Sprache oder in einer Sprache zu enthalten, bei der vernünftigerweise davon ausgegangen werden kann, dass er sie versteht. Eine unrichtige Übersetzung begründet lediglich das Recht, unter den Voraussetzungen des § 71 AVG wiedereingesetzt zu werden.
-(2) Wird der Antrag auf internationalen Schutz gemäß § 4 AsylG 2005 als unzulässig zurückgewiesen, so sind dem Bescheid des Bundesamtes eine in dieser Sprache gehaltene Übersetzung der maßgeblichen Gesetzesbestimmungen und eine auch in der Amtssprache des sicheren Drittstaates abgefasste Bestätigung beizufügen, dass der Antrag auf internationalen Schutz wegen des im sicheren Drittstaat bestehenden Schutzes nicht inhaltlich geprüft worden ist und dass der gegen den Bescheid des Bundesamtes eingebrachten Beschwerde eine aufschiebende Wirkung nicht zuerkannt wurde.
+§ 12. Die Bescheide des Bundesamtes haben den Spruch und die Rechtsmittelbelehrung auch in einer dem Fremden verständlichen Sprache oder in einer Sprache zu enthalten, bei der vernünftigerweise davon ausgegangen werden kann, dass er sie versteht. Eine unrichtige Übersetzung begründet lediglich das Recht, unter den Voraussetzungen des § 33 VwGVG wiedereingesetzt zu werden.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40180814","since":"2016-06-01","amended_by":"BGBl. I Nr. 24/2016"} -->
+<!-- {"label":"§ 12a","id":"NOR40278185","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Dolmetschleistungen unter Verwendung technischer Einrichtungen**
-§ 12a. Wenn einer Einvernahme oder Befragung ein Dolmetscher beizuziehen ist (§ 39a AVG), die Dolmetschleistung am Ort der Einvernahme aber nicht binnen angemessener Zeit zur Verfügung gestellt werden kann, so kann die Dolmetschleistung unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung erbracht und dokumentiert werden.
+§ 12a. Wenn einer Einvernahme oder Befragung außer in den in Art. 22 der Asyl- und Migrationsmanagementverordnung und in Art. 13 der Verfahrensverordnung genannten Fällen ein Dolmetscher beizuziehen ist (§ 39a AVG), die Dolmetschleistung am Ort der Einvernahme aber nicht binnen angemessener Zeit zur Verfügung gestellt werden kann, so kann die Dolmetschleistung unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung erbracht und dokumentiert werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40202904","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 13","id":"NOR40278186","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
-**Mitwirkung eines Fremden**
-§ 13. (1) Der Fremde hat am Verfahren vor dem Bundesamt mitzuwirken.
+**Kooperation eines Fremden**
+§ 13. (1) Unbeschadet der Asyl- und Migrationsmanagement-, der Verfahrens- und der Statusverordnung hat der Fremde am Verfahren vor dem Bundesamt mitzuwirken.
 (2) Verfügt ein Fremder lediglich über eine Hauptwohnsitzbestätigung gemäß § 19a MeldeG, so hat er sich beginnend mit dem ersten Werktag nach Ausstellung der Hauptwohnsitzbestätigung vierzehntätig bei der, der Kontaktstelle gemäß § 19a Abs. 1 Z 2 MeldeG nächstgelegenen Dienststelle einer Landespolizeidirektion zu melden; dies gilt nicht im Falle einer Verfahrensanordnung gemäß § 15a Abs. 2 AsylG 2005. Eine Verletzung dieser Meldeverpflichtung liegt nicht vor, wenn deren Erfüllung für den Fremden nachweislich nicht möglich oder nicht zumutbar war.
-(3) Gelingt es dem Fremden nicht, eine behauptete und auf Grund der bisher vorliegenden Ergebnisse des Ermittlungsverfahrens zweifelhafte Minderjährigkeit, auf die er sich in einem Verfahren vor dem Bundesamt oder dem Bundesverwaltungsgericht beruft, durch unbedenkliche Urkunden oder sonstige geeignete und gleichwertige Bescheinigungsmittel nachzuweisen, kann das Bundesamt oder das Bundesverwaltungsgericht im Rahmen einer multifaktoriellen Untersuchungsmethodik zur Altersdiagnose (§ 2 Abs. 1 Z 25 AsylG 2005) auch die Vornahme radiologischer Untersuchungen, insbesondere Röntgenuntersuchungen, anordnen. Jede Untersuchungsmethode hat mit dem geringst möglichen Eingriff zu erfolgen. Die Mitwirkung des Fremden an einer radiologischen Untersuchung ist nicht mit Zwangsmittel durchsetzbar. Bestehen nach der Altersdiagnose weiterhin begründete Zweifel, so ist zu Gunsten des Fremden von seiner Minderjährigkeit auszugehen.
+(3) Gelingt es dem Fremden nicht, eine behauptete und auf Grund der bisher vorliegenden Ergebnisse des Ermittlungsverfahrens zweifelhafte Minderjährigkeit, auf die er sich in einem Verfahren vor dem Bundesamt oder dem Bundesverwaltungsgericht beruft, durch unbedenkliche Urkunden oder sonstige geeignete und gleichwertige Bescheinigungsmittel nachzuweisen, kann das Bundesamt oder das Bundesverwaltungsgericht im Rahmen einer multifaktoriellen Untersuchungsmethodik zur Altersdiagnose (§ 2 Abs. 1 Z 23 NAG) auch die Vornahme radiologischer Untersuchungen, insbesondere Röntgenuntersuchungen, anordnen. Jede Untersuchungsmethode hat mit dem geringst möglichen Eingriff zu erfolgen. Die Mitwirkung des Fremden an einer radiologischen Untersuchung ist nicht mit Zwangsmittel durchsetzbar. Bestehen nach der Altersdiagnose weiterhin begründete Zweifel, so ist zu Gunsten des Fremden von seiner Minderjährigkeit auszugehen. Art. 25 der Verfahrensverordnung bleibt unberührt.
 (4) Gelingt es einem Fremden nicht, ein behauptetes Verwandtschaftsverhältnis, auf das er sich in einem Verfahren vor dem Bundesamt oder dem Bundesverwaltungsgericht oder in einem Verfahren gemäß § 35 AsylG 2005 beruft, durch unbedenkliche Urkunden oder sonstige geeignete und gleichwertige Bescheinigungsmittel nachzuweisen, so hat ihm das Bundesamt oder das Bundesverwaltungsgericht auf sein Verlangen und auf seine Kosten die Vornahme einer DNA-Analyse zu ermöglichen. Der Fremde ist über diese Möglichkeit zu belehren. Das mangelnde Verlangen des Fremden auf Vornahme einer DNA-Analyse ist keine Weigerung des Fremden, an der Klärung des Sachverhaltes mitzuwirken. Im weiteren Verfahren darf nur die Information über das Verwandtschaftsverhältnis verarbeitet werden; allenfalls darüber hinaus gehende Daten sind zu löschen. Das Bundesamt oder das Bundesverwaltungsgericht hat dem Fremden die Kosten der DNA-Analyse auf Antrag zu erstatten, wenn das behauptete Verwandtschaftsverhältnis durch das auf der DNA-Analyse beruhende Gutachten festgestellt wurde und sich der Fremde im Bundesgebiet aufhält.
-(5) Im Rahmen der Beurteilung der Glaubwürdigkeit des Vorbringens eines Fremden ist auf die Mitwirkung im Verfahren Bedacht zu nehmen.
-(6) Ein unbegleiteter mündiger Minderjähriger hat, soweit er auf Grund von nicht in seiner Person gelegenen Umständen nicht in der Lage ist, an sämtlichen Maßnahmen zur Suche nach Familienangehörigen im Herkunftsstaat, in einem Drittstaat oder Mitgliedstaat, unabhängig davon von wem diese geführt wird, mitzuwirken und die diesbezüglichen Ergebnisse dem Bundesamt unverzüglich vorzulegen. Die Verpflichtung zur Vorlage der Ergebnisse besteht insoweit nicht, als diese der Behörde nicht ohnehin zugänglich sind. Diese Mitwirkungspflicht besteht nicht, wenn die Suche nach dem Familienangehörigen nicht im Interesse des Kindeswohles gelegen ist. Unbegleitete unmündige Minderjährige sind auf deren Ersuchen von der Behörde bei der Suche nach deren Familienangehörigen zu unterstützen.
+(5) Im Rahmen der Beurteilung der Glaubwürdigkeit des Vorbringens eines Fremden ist unbeschadet der Verfahrensverordnung auf die Mitwirkung im Verfahren Bedacht zu nehmen.
+(6) Ein unbegleiteter Minderjähriger hat, soweit er dazu in der Lage ist, an sämtlichen Maßnahmen zur Suche nach Familienangehörigen im Herkunftsstaat, in einem Drittstaat oder Mitgliedstaat, unabhängig davon, von wem diese geführt wird, mitzuwirken; die diesbezüglichen Ergebnisse sind dem Bundesamt unverzüglich vorzulegen, soweit sie ihm nicht ohnehin zugänglich sind. Diese Mitwirkungspflicht besteht nicht, wenn die Suche nach dem Familienangehörigen nicht im Interesse des Kindeswohles gelegen ist.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40171234","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 14","id":"NOR40278187","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Grundsätze bei der Vollziehung**
-§ 14. Das Bundesamt, die Landespolizeidirektionen und die Organe des öffentlichen Sicherheitsdienstes haben die Art. 2, 3 und 8 EMRK bei der Erfüllung ihrer Aufgaben nach diesem Bundesgesetz, dem AsylG 2005 und dem 7., 8. und 11. Hauptstück des FPG besonders zu beachten.
+§ 14. Das Bundesamt, die Landespolizeidirektionen und die Organe des öffentlichen Sicherheitsdienstes haben die Art. 2, 3 und 8 EMRK bei der Erfüllung ihrer Aufgaben nach diesem Bundesgesetz, dem AsylG 2005, dem 7., 8. und 11. Hauptstück des FPG, der Asyl- und Migrationsmanagement-, der Verfahrens- und der Statusverordnung besonders zu beachten.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40148941","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
@@ -175,83 +183,51 @@ den österreichischen Vertretungsbehörden.
 (5) Für die Berechnung von Beginn, Lauf und Ende von Fristen (§ 33 AVG) gelten die Wochenend- und Feiertagsregelungen des Empfangsstaates.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40205472","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 16","id":"NOR40278188","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **5. Hauptstück**
 **Beschwerdeverfahren**
 **Beschwerdefrist und Wirkung von Beschwerden**
-§ 16. (1) Die Frist zur Erhebung einer Beschwerde gegen einen Bescheid des Bundesamtes in den Fällen des Abs. 2 und des § 7 Abs. 2 AsylG 2005, sofern der Status des Asylberechtigten aberkannt und die Aberkennung mit einer aufenthaltsbeendenden Maßnahme verbunden wurde, beträgt abweichend von § 7 Abs. 4 erster Satz des Verwaltungsgerichtsverfahrensgesetzes – VwGVG, BGBl. I Nr. 33/2013, zwei Wochen. Dies gilt nicht, wenn es sich bei dem Fremden im Zeitpunkt der Bescheiderlassung um einen unbegleiteten Minderjährigen (§ 2 Abs. 1 Z 17 NAG) handelt oder die aufenthaltsbeendende Maßnahme mit der Feststellung verbunden ist, dass die Zurückweisung, Zurückschiebung oder Abschiebung des Fremden unzulässig ist.
-(2) Einer Beschwerde gegen eine Entscheidung, mit der
-- 1. ein Antrag auf internationalen Schutz zurückgewiesen wird und diese mit einer aufenthaltsbeendenden Maßnahme verbunden ist,
-- 2. ein Antrag auf internationalen Schutz zurückgewiesen wird und eine durchsetzbare Rückkehrentscheidung bereits besteht oder
-- 3. eine Anordnung zur Außerlandesbringung gemäß § 61 Abs. 1 Z 2 FPG erlassen wird,
-sowie einem diesbezüglichen Vorlageantrag kommt die aufschiebende Wirkung nicht zu, es sei denn, sie wird vom Bundesverwaltungsgericht zuerkannt.
-(3) Wird gegen eine zurückweisende oder abweisende Entscheidung im Familienverfahren gemäß dem 4. Abschnitt des 4. Hauptstückes des AsylG 2005 auch nur von einem betroffenen Familienmitglied Beschwerde erhoben, gilt diese auch als Beschwerde gegen die die anderen Familienangehörigen (§ 2 Z 22 AsylG 2005) betreffenden Entscheidungen; keine dieser Entscheidungen ist dann der Rechtskraft zugänglich.
-(4) Kommt einer Beschwerde gegen eine Entscheidung, mit der ein Antrag auf internationalen Schutz zurückgewiesen oder abgewiesen wurde, oder mit der eine Anordnung zur Außerlandesbringung gemäß § 61 Abs. 1 Z 2 FPG erlassen wurde, die aufschiebende Wirkung nicht zu, ist diese durchsetzbar. Mit der Durchführung der mit einer solchen Entscheidung verbundenen aufenthaltsbeendenden Maßnahme oder der die bereits bestehende Rückkehrentscheidung umsetzenden Abschiebung ist bis zum Ende der Rechtsmittelfrist, wird ein Rechtsmittel ergriffen bis zum Ablauf des siebenten Tages ab Einlangen der Beschwerdevorlage, zuzuwarten. Das Bundesverwaltungsgericht hat das Bundesamt unverzüglich vom Einlangen der Beschwerdevorlage und von der Gewährung der aufschiebenden Wirkung in Kenntnis zu setzen.
-(5) Eine Beschwerde gegen eine Entscheidung über einen Antrag auf Erteilung eines Aufenthaltstitels nach dem 7. Hauptstück des AsylG 2005 oder ein diesbezüglicher Vorlageantrag begründet kein Aufenthalts- oder Bleiberecht. § 58 Abs. 13 AsylG 2005 gilt.
-(6) Die §§ 13 Abs. 2 bis 5 und 22 VwGVG sind in den Fällen der Abs. 2 bis 4 nicht anwendbar.
-
-## § 17
-<!-- {"label":"§ 17","id":"NOR40198452","since":"2017-11-01"} -->
-
-**Zuerkennung der aufschiebenden Wirkung einer Beschwerde**
-§ 17. (1) Das Bundesverwaltungsgericht hat der Beschwerde gegen eine Entscheidung, mit der ein Antrag auf internationalen Schutz zurückgewiesen wird und
-- 1. diese Zurückweisung mit einer aufenthaltsbeendenden Maßnahme verbunden ist oder
-- 2. eine durchsetzbare Rückkehrentscheidung bereits besteht
-sowie der Beschwerde gegen eine Anordnung zur Außerlandesbringung gemäß § 61 Abs. 1 Z 2 FPG jeweils binnen einer Woche ab Vorlage der Beschwerde von Amts wegen durch Beschluss die aufschiebende Wirkung zuzuerkennen, wenn anzunehmen ist, dass eine Zurückweisung, Zurückschiebung oder Abschiebung des Fremden in den Staat, in den die aufenthaltsbeendende Maßnahme lautet, eine reale Gefahr einer Verletzung von Art. 2 EMRK, Art. 3 EMRK, Art. 8 EMRK oder der Protokolle Nr. 6 oder Nr. 13 zur Konvention bedeuten würde oder für ihn als Zivilperson eine ernsthafte Bedrohung des Lebens oder der Unversehrtheit infolge willkürlicher Gewalt im Rahmen eines internationalen oder innerstaatlichen Konfliktes mit sich bringen würde. In der Beschwerde gegen den in der Hauptsache ergangenen Bescheid sind die Gründe, auf die sich die Behauptung des Vorliegens einer realen Gefahr oder einer ernsthaften Bedrohung des Lebens oder der Unversehrtheit gemäß Satz 1 stützt, genau zu bezeichnen. § 38 VwGG gilt.
-(2) Über eine Beschwerde gegen eine zurückweisende Entscheidung nach Abs. 1 oder gegen eine Anordnung zur Außerlandesbringung gemäß § 61 Abs. 1 Z 2 FPG hat das Bundesverwaltungsgericht binnen acht Wochen zu entscheiden.
-(3) Bei der Entscheidung, ob einer Beschwerde gegen eine Anordnung zur Außerlandesbringung die aufschiebende Wirkung zuerkannt wird, ist auch auf die unionsrechtlichen Grundsätze der Art. 26 Abs. 2 und 27 Abs. 1 der Dublin-Verordnung und die Notwendigkeit der effektiven Umsetzung des Unionsrechtes Bedacht zu nehmen.
-(4) Ein Ablauf der Frist nach Abs. 1 steht der Zuerkennung der aufschiebenden Wirkung nicht entgegen.
+§ 16. (1) Abweichend von § 7 Abs. 4 des Verwaltungsgerichtsverfahrensgesetzes (VwGVG), BGBl. I Nr. 33/2013, beträgt die Frist zur Erhebung einer Beschwerde gegen einen Bescheid des Bundesamtes in den Fällen des Art. 67 Abs. 7 lit. a der Verfahrensverordnung zehn Tage; dies gilt auch für eine Beschwerde gegen die mit dem Bescheid allenfalls verbundenen Spruchpunkte.
+(2) Die Frist zur Erhebung einer Beschwerde gegen
+- 1. einen Bescheid, mit dem ein Antrag auf internationalen Schutz, zu dessen Prüfung Österreich nicht zuständig ist, gemäß § 5 Abs. 1 Z 1 AsylG 2005 oder wegen entschiedener Sache gemäß § 68 AVG zurückgewiesen wird,
+- 2. einen Bescheid über den Entzug der Flüchtlingseigenschaft in den Fällen des § 7 Abs. 1 AsylG 2005,
+- 3. eine Überstellungsentscheidung gemäß Art. 42 der Asyl- und Migrationsmanagementverordnung (§ 5 Abs. 1 Z 2 AsylG 2005) und
+- 4. die mit diesen Entscheidungen allenfalls verbundenen Spruchpunkte
+beträgt abweichend von § 7 Abs. 4 VwGVG zwei Wochen, wenn die Entscheidung in den Fällen der Z 1 und 2 jeweils mit einer aufenthaltsbeendenden Maßnahme verbunden ist. Z 1 gilt auch, wenn von der Verbindung mit einer aufenthaltsbeendenden Maßnahme auf Grund des § 59 Abs. 3 FPG abgesehen wurde. Kürzere Beschwerdefristen gemäß Abs. 1 bleiben unberührt.
+(3) Wird gegen eine ablehnende Entscheidung im Familienverfahren gemäß dem 4. Abschnitt des 4. Hauptstückes des AsylG 2005 auch nur von einem betroffenen Familienangehörigen Beschwerde erhoben, gilt diese auch als Beschwerde gegen die die anderen Familienangehörigen betreffenden Entscheidungen; keine dieser Entscheidungen ist dann der Rechtskraft zugänglich.
+(Anm.: Abs. 4 bis 6 aufgehoben durch Art. 4 Z 37, BGBl. I Nr. 39/2026)
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40205473","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 18","id":"NOR40278189","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
-**Aberkennung der aufschiebenden Wirkung einer Beschwerde**
-§ 18. (1) Einer Beschwerde gegen eine abweisende Entscheidung über einen Antrag auf internationalen Schutz kann das Bundesamt die aufschiebende Wirkung aberkennen, wenn
-- 1. der Asylwerber aus einem sicheren Herkunftsstaat (§ 19) stammt,
-- 2. schwerwiegende Gründe die Annahme rechtfertigen, dass der Asylwerber eine Gefahr für die öffentliche Sicherheit oder Ordnung darstellt,
-- 3. der Asylwerber das Bundesamt durch falsche Angaben oder Dokumente oder durch Verschweigen wichtiger Informationen oder durch Zurückhalten von Dokumenten über seine Identität oder seine Staatsangehörigkeit zu täuschen versucht hat,
-- 4. der Asylwerber Verfolgungsgründe nicht vorgebracht hat,
-- 5. das Vorbringen des Asylwerbers zu seiner Bedrohungssituation offensichtlich nicht den Tatsachen entspricht,
-- 6. gegen den Asylwerber vor Stellung des Antrags auf internationalen Schutz eine durchsetzbare Rückkehrentscheidung, eine durchsetzbare Ausweisung oder ein durchsetzbares Aufenthaltsverbot erlassen worden ist, oder
-- 7. der Asylwerber sich weigert, trotz Verpflichtung seine Fingerabdrücke abnehmen zu lassen.
-Hat das Bundesamt die aufschiebende Wirkung nicht aberkannt, so ist Abs. 2 auf diese Fälle nicht anwendbar. Hat das Bundesamt die aufschiebende Wirkung aberkannt, gilt dies als Aberkennung der aufschiebenden Wirkung einer Beschwerde gegen eine mit der abweisenden Entscheidung über einen Antrag auf internationalen Schutz verbundenen Rückkehrentscheidung.
-(2) Die aufschiebende Wirkung einer Beschwerde gegen eine Rückkehrentscheidung ist vom Bundesamt abzuerkennen, wenn
+**Aufschiebende Wirkung**
+§ 18. (1) Eine Beschwerde gegen eine Entscheidung des Bundesamtes hat in den Fällen, in denen der Beschwerdeführer nicht zum Verbleib berechtigt ist (Art. 68 Abs. 3 der Verfahrensverordnung), keine aufschiebende Wirkung. Ein Antrag auf Verbleib (Art. 68 Abs. 4 erster Satz der Verfahrensverordnung) gilt zugleich als Antrag, einer solchen Beschwerde die aufschiebende Wirkung zuzuerkennen. Art. 68 Abs. 5 lit. d der Verfahrensverordnung ist in den Fällen des Art. 68 Abs. 6 jener Verordnung nicht anzuwenden.
+(2) Ein Antrag auf Verbleib ist gemeinsam mit der Beschwerde gemäß Abs. 1 erster Satz beim Bundesamt einzubringen. Das Bundesamt hat ihn gemeinsam mit der Beschwerde dem Bundesverwaltungsgericht vorzulegen; es ist im darüber zu führenden Verfahren belangte Behörde (Art. 133 Abs. 6 Z 2 BVG) und hat das Recht, gegen die Entscheidung des Bundesverwaltungsgerichtes über den Antrag auf Verbleib Revision zu erheben. Das Bundesverwaltungsgericht hat über den Antrag auf Verbleib binnen zehn Tagen ab Einlangen mit Beschluss zu entscheiden.
+(3) Für Anträge auf Aussetzung des Vollzugs der Überstellungsentscheidung (Art. 43 der Asyl- und Migrationsmanagementverordnung) gilt Abs. 2 mit Ausnahme des letzten Satzes mit der Maßgabe, dass der Antrag gemeinsam mit der Beschwerde gegen die Überstellungsentscheidung einzubringen ist. Wurde ein erster solcher Antrag rechtzeitig eingebracht, so gilt zudem Art. 68 Abs. 5 lit. d der Verfahrensverordnung mit der Maßgabe, dass an die Stelle des Antrags auf Verbleib der Antrag auf Aussetzung der Überstellungsentscheidung tritt.
+(4) Die aufschiebende Wirkung einer Beschwerde gegen eine nicht unter Abs. 1 fallende Rückkehrentscheidung ist vom Bundesamt abzuerkennen, wenn
 - 1. die sofortige Ausreise des Drittstaatsangehörigen im Interesse der öffentlichen Ordnung oder Sicherheit erforderlich ist,
 - 2. der Drittstaatsangehörige einem Einreiseverbot zuwider in das Bundesgebiet zurückgekehrt ist oder
 - 3. Fluchtgefahr besteht.
-(3) Bei EWR-Bürgern, Schweizer Bürgern und begünstigten Drittstaatsangehörigen kann die aufschiebende Wirkung einer Beschwerde gegen ein Aufenthaltsverbot aberkannt werden, wenn deren sofortige Ausreise oder die sofortige Durchsetzbarkeit im Interesse der öffentlichen Ordnung oder Sicherheit erforderlich ist.
-(4) Der Beschwerde gegen eine Ausweisung gemäß § 66 FPG darf die aufschiebende Wirkung nicht aberkannt werden.
-(5) Das Bundesverwaltungsgericht hat der Beschwerde, der die aufschiebende Wirkung vom Bundesamt aberkannt wurde, binnen einer Woche ab Vorlage der Beschwerde von Amts wegen die aufschiebende Wirkung zuzuerkennen, wenn anzunehmen ist, dass eine Zurückweisung, Zurückschiebung oder Abschiebung des Fremden in seinen Herkunftsstaat eine reale Gefahr einer Verletzung von Art. 2 EMRK, Art. 3 EMRK, Art. 8 EMRK oder der Protokolle Nr. 6 oder Nr. 13 zur Konvention bedeuten würde oder für ihn als Zivilperson eine ernsthafte Bedrohung des Lebens oder der Unversehrtheit infolge willkürlicher Gewalt im Rahmen eines internationalen oder innerstaatlichen Konfliktes mit sich bringen würde. In der Beschwerde gegen den in der Hauptsache ergangenen Bescheid sind die Gründe, auf die sich die Behauptung des Vorliegens einer realen Gefahr oder einer ernsthaften Bedrohung des Lebens oder der Unversehrtheit gemäß Satz 1 stützt, genau zu bezeichnen. § 38 VwGG gilt.
-(6) Ein Ablauf der Frist nach Abs. 5 steht der Zuerkennung der aufschiebenden Wirkung nicht entgegen.
-(7) Die §§ 13 Abs. 2 bis 5 und 22 VwGVG sind in den Fällen der Abs. 1 bis 6 nicht anwendbar.
+(5) Bei EWR-Bürgern, Schweizer Bürgern und begünstigten Drittstaatsangehörigen kann die aufschiebende Wirkung einer Beschwerde gegen ein Aufenthaltsverbot aberkannt werden, wenn deren sofortige Ausreise oder die sofortige Durchsetzbarkeit im Interesse der öffentlichen Ordnung oder Sicherheit erforderlich ist.
+(6) Der Beschwerde gegen eine Ausweisung gemäß § 66 FPG darf die aufschiebende Wirkung nicht aberkannt werden.
+(7) Der Beschwerde gegen eine Aberkennungsentscheidung gemäß Abs. 4 oder 5 ist trotz Vorliegens einer dafür maßgeblichen Voraussetzung stattzugeben, wenn anzunehmen ist, dass die Abschiebung gegen § 50 Abs. 1 oder 2 FPG oder Art. 8 EMRK verstoßen würde. Mit der Abschiebung ist bis zum Ablauf der Beschwerdefrist, wird gegen die Aberkennungsentscheidung rechtzeitig Beschwerde erhoben, bis zur Entscheidung des Bundesverwaltungsgerichtes über die Beschwerde zuzuwarten. Das Bundesverwaltungsgericht hat über eine solche Beschwerde binnen zehn Tagen zu entscheiden.
+(8) Die §§ 13 Abs. 2 bis 4 und 22 VwGVG sind in den Fällen der Abs. 1 bis 7 nicht anwendbar.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40227016","since":"2021-01-01","amended_by":"BGBl. I Nr. 145/2020"} -->
+<!-- {"label":"§ 19","id":"NOR40278190","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
-**Sichere Herkunftsstaaten**
-§ 19. (1) Sichere Herkunftsstaaten sind die Mitgliedstaaten (§ 2 Abs. 1 Z 18 AsylG 2005).
-(2) Wird über begründeten Vorschlag eines Drittels der Mitgliedstaaten, des Europäischen Parlaments oder der Kommission durch den Rat mit einer Mehrheit von vier Fünftel seiner Mitglieder festgestellt, dass die eindeutige Gefahr einer schwerwiegenden Verletzung von in Artikel 6 Abs. 1 EUV genannten Grundsätzen durch einen Mitgliedstaat besteht (Art. 7 Abs. 1 EUV), ist Beschwerden gegen Entscheidungen über Anträge von Asylwerbern aus diesem Herkunftsstaat die aufschiebende Wirkung nicht abzuerkennen.
-(3) Kommt es – nachdem ein Verfahren nach Art. 7 Abs. 1 EUV eingeleitet worden ist – zu keiner Feststellung nach Art. 7 Abs. 2 EUV oder werden alle in diesem Zusammenhang verhängten Maßnahmen (Art. 7 Abs. 3 EUV) aufgehoben (Art. 7 Abs. 4 EUV), kann Beschwerden gegen Entscheidungen über Anträge von Asylwerbern aus diesem Herkunftsstaat die aufschiebende Wirkung wieder aberkannt werden.
-(4) Weitere sichere Herkunftsstaaten sind
-- 1. Australien;
-- 2. Island;
-- 3. Kanada;
-- 4. Liechtenstein;
-- 5. Neuseeland;
-- 6. Norwegen;
-- 7. die Schweiz;
-- 8. das Vereinigte Königreich Großbritannien und Nordirland.
-(5) Die Bundesregierung ist ermächtigt, mit Verordnung festzulegen, dass
-- 1. Beschwerden von Asylwerbern, die aus einem in Abs. 4 genannten Herkunftsstaat stammen, die aufschiebende Wirkung nicht mehr aberkannt werden kann und
-- 2. andere als in Abs. 4 genannte Staaten als sichere Herkunftsstaaten gelten.
-Dabei ist vor allem auf das Bestehen oder Fehlen von staatlicher Verfolgung, Schutz vor privater Verfolgung und Rechtsschutz gegen erlittene Verletzungen von Menschenrechten Bedacht zu nehmen.
+**Sichere Herkunftsländer und sichere Drittstaaten**
+§ 19. (1) Sichere Herkunftsländer sind die Mitgliedstaaten (§ 2 Abs. 1 Z 12 AsylG 2005).
+(2) Die Bundesregierung ist – gegebenenfalls unter Berücksichtigung der Art. 59 Abs. 2 und 61 Abs. 2 der Verfahrensverordnung – ermächtigt, mit Verordnung festzulegen, dass
+- 1. andere als nach Art. 62 der Verfahrensverordnung benannte Staaten als sichere Herkunftsländer gelten oder
+- 2. andere als nach Art. 60 der Verfahrensverordnung benannte Staaten als sichere Drittstaaten gelten.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40148946","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 20","id":"NOR40278191","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Vorbringen in der Beschwerde**
-§ 20. (1) In einer Beschwerde gegen eine Entscheidung des Bundesamtes dürfen neue Tatsachen und Beweismittel nur vorgebracht werden,
+§ 20. (1) Unbeschadet der Verfahrensverordnung sowie der Asyl- und Migrationsmanagementverordnung dürfen in einer Beschwerde gegen eine Entscheidung des Bundesamtes neue Tatsachen und Beweismittel nur vorgebracht werden,
 - 1. wenn sich der Sachverhalt, der der Entscheidung zu Grunde gelegt wurde, nach der Entscheidung des Bundesamtes maßgeblich geändert hat;
 - 2. wenn das Verfahren vor dem Bundesamt mangelhaft war;
 - 3. wenn diese dem Fremden bis zum Zeitpunkt der Entscheidung des Bundesamtes nicht zugänglich waren oder
@@ -260,31 +236,34 @@ Dabei ist vor allem auf das Bestehen oder Fehlen von staatlicher Verfolgung, Sch
 (3) Abs. 1 ist auf Beschwerden gegen Entscheidungen des Bundesamtes auf Grund eines Antrages auf Erteilung eines Aufenthaltstitels gemäß dem 7. Hauptstück des AsylG 2005 nicht anzuwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40198455","since":"2018-06-01","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 21","id":"NOR40278192","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Verfahren vor dem Bundesverwaltungsgericht**
 § 21. (1) Zu Verhandlungen vor dem Bundesverwaltungsgericht ist das Bundesamt zu laden; diesem kommt das Recht zu, Anträge und Fragen zu stellen.
-(2) Das Bundesverwaltungsgericht erkennt über Beschwerden gegen Entscheidungen, mit denen ein Antrag im Zulassungsverfahren zurückgewiesen wurde, binnen acht Wochen, soweit der Beschwerde die aufschiebende Wirkung nicht zuerkannt wurde.
+(2) Das Bundesverwaltungsgericht erkennt über Beschwerden gegen Entscheidungen, mit denen ein Antrag auf internationalen Schutz gemäß § 5 Abs. 1 Z 1 AsylG 2005 zurückgewiesen oder als unzulässig abgelehnt wurde, oder gegen Überstellungsentscheidungen binnen acht Wochen.
 (2a) Das Bundesverwaltungsgericht erkennt binnen drei Monaten über Beschwerden gegen Entscheidungen, mit denen
-- 1. der Status des Asylberechtigten aberkannt wurde (§ 7 AsylG 2005), ohne den Status des subsidiär Schutzberechtigten zuzuerkennen,
-- 2. der Status des subsidiär Schutzberechtigten aberkannt wurde (§ 9 AsylG 2005), oder
-- 3. bei Fremden, deren Aufenthalt im Bundesgebiet gemäß § 46a Abs. 1 Z 2 FPG geduldet war, die Zulässigkeit der Abschiebung festgestellt wurde.
-Diese Frist kann überschritten werden, sofern dies zur angemessenen und vollständigen Prüfung der Beschwerde erforderlich ist. Diesfalls gilt die Entscheidungsfrist nach § 34 Abs. 1 VwGVG. Abweichend von Satz 1 erkennt das Bundesverwaltungsgericht binnen zwei Monaten über Beschwerden gegen Entscheidungen, mit denen der Status des Asylberechtigten gemäß § 7 Abs. 2 AsylG 2005 aberkannt wurde, ohne den Status des subsidiär Schutzberechtigten zuzuerkennen.
+- 1. die Flüchtlingseigenschaft entzogen wurde (§ 7 AsylG 2005), ohne den Status subsidiären Schutzes zuzuerkennen,
+- 2. der Status subsidiären Schutzes entzogen wurde (§ 9 AsylG 2005), oder
+- 3. gegen Fremde, deren Aufenthalt im Bundesgebiet gemäß § 46a Abs. 1 Z 2 FPG geduldet war, eine Rückkehrentscheidung erlassen oder die Zulässigkeit der Abschiebung festgestellt wurde.
+Diese Frist kann überschritten werden, sofern dies zur angemessenen und vollständigen Prüfung der Beschwerde erforderlich ist. Diesfalls gilt die Entscheidungsfrist nach § 34 Abs. 1 VwGVG. Abweichend von Satz 1 erkennt das Bundesverwaltungsgericht binnen zwei Monaten über Beschwerden gegen Entscheidungen, mit denen die Flüchtlingseigenschaft wegen eines Ausschlussgrundes (Art. 14 Abs. 1 lit. b der Statusverordnung) entzogen wurde, ohne den Status subsidiären Schutzes zuzuerkennen.
 (Anm.: Abs. 2b mit Ablauf des 31.5.2018 außer Kraft getreten)
-(3) Ist der Beschwerde gegen die Entscheidung des Bundesamtes im Zulassungsverfahren stattzugeben, ist das Verfahren zugelassen. Der Beschwerde gegen die Entscheidung im Zulassungsverfahren ist auch stattzugeben, wenn der vorliegende Sachverhalt so mangelhaft ist, dass die Durchführung oder Wiederholung einer mündlichen Verhandlung unvermeidlich erscheint.
-(4) In Verfahren gegen eine Entscheidung im Flughafenverfahren (§ 33 AsylG 2005) hat das Bundesverwaltungsgericht, wenn der Sachverhalt hinreichend festgestellt wurde oder die Feststellung des maßgeblichen Sachverhaltes durch das Bundesverwaltungsgericht selbst im Interesse der Raschheit gelegen oder mit einer erheblichen Kostenersparnis verbunden ist, eine Entscheidung in der Sache zu treffen.
+(3) Die Entscheidungsfrist gemäß § 34 Abs. 1 VwGVG für Beschwerden gegen Entscheidungen, mit denen ein Antrag auf internationalen Schutz als unbegründet abgelehnt wurde, kann unter Einhaltung der Verfahrensschritte gemäß Art. 35 Abs. 7 lit. a, b und c der Verfahrensverordnung um bis zu 15 Monate überschritten werden, wenn aufgrund einer vorübergehenden ungewissen Lage im Herkunftsland hinreichend begründet angenommen werden kann, dass innerhalb dieser Frist nicht über die Beschwerde entschieden werden kann.
+(4) In Verfahren gegen eine Entscheidung im Asylverfahren an der Grenze (Art. 43 bis 54 der Verfahrensverordnung und §§ 31 bis 33 AsylG 2005) hat das Bundesverwaltungsgericht, wenn der Sachverhalt hinreichend festgestellt wurde oder die Feststellung des maßgeblichen Sachverhaltes durch das Bundesverwaltungsgericht selbst im Interesse der Raschheit gelegen oder mit einer erheblichen Kostenersparnis verbunden ist, eine Entscheidung in der Sache zu treffen.
 (5) Wird gegen eine aufenthaltsbeendende Maßnahme Beschwerde beim Bundesverwaltungsgericht erhoben und hält sich der Fremde zum Zeitpunkt der Erlassung der Beschwerdeentscheidung nicht mehr im Bundesgebiet auf, so hat das Bundesverwaltungsgericht festzustellen, ob die aufenthaltsbeendende Maßnahme zum Zeitpunkt der Erlassung rechtmäßig war. War die aufenthaltsbeendende Maßnahme nicht rechtmäßig, ist die Wiedereinreise unter einem zu gestatten.
 (6) Über Beschwerden gegen Bescheide gemäß § 51 FPG, mit denen die Zulässigkeit der Abschiebung in einen bestimmten Staat festgestellt wurde, ist binnen einer Woche zu entscheiden, es sei denn, die Anhaltung des Fremden hätte vorher geendet.
-(6a) Unbeschadet des Abs. 7 kann das Bundesverwaltungsgericht über die Zuerkennung der aufschiebenden Wirkung einer Beschwerde, der diese von Gesetz wegen nicht zukommt (§ 17) oder der diese vom Bundesamt aberkannt wurde (§ 18), und über Beschwerden gegen zurückweisende Entscheidungen im Zulassungsverfahren ohne Abhaltung einer mündlichen Verhandlung entscheiden.
+(6a) Unbeschadet des Abs. 7 kann das Bundesverwaltungsgericht über die Zuerkennung der aufschiebenden Wirkung einer Beschwerde, der diese aufgrund unmittelbar anwendbarer Vorschriften des Unionsrechts nicht zukommt (Art. 43 Abs. 3 der Asyl- und Migrationsmanagementverordnung oder Art. 68 Abs. 3 der Verfahrensverordnung) oder der diese vom Bundesamt aberkannt wurde (§ 18 Abs. 4), ohne Abhaltung einer mündlichen Verhandlung entscheiden.
 (7) Eine mündliche Verhandlung kann unterbleiben, wenn der Sachverhalt aus der Aktenlage in Verbindung mit der Beschwerde geklärt erscheint oder sich aus den bisherigen Ermittlungen zweifelsfrei ergibt, dass das Vorbringen nicht den Tatsachen entspricht. Im Übrigen gilt § 24 VwGVG.
+(8) Die ausdrückliche Rücknahme eines Antrags auf internationalen Schutz während des Beschwerdeverfahrens gilt als Zurückziehung der Beschwerde.
+(9) Das Beschwerdeverfahren ist einzustellen, wenn der Antragsteller ein Verhalten im Sinne des Art. 41 Abs. 1 lit. c bis e der Verfahrensverordnung setzt und eine Entscheidung ohne eine allenfalls weitere Verhandlung nicht erfolgen kann. Ein eingestelltes Beschwerdeverfahren ist von Amts wegen fortzusetzen, sobald die Feststellung des maßgeblichen Sachverhaltes wieder möglich ist. Mit Fortsetzung des Verfahrens beginnt die Entscheidungsfrist neu zu laufen. Nach Ablauf von zwei Jahren nach Einstellung des Verfahrens ist eine Fortsetzung nicht mehr zulässig.
+(10) Bei freiwilliger Abreise des Antragstellers in das Herkunftsland ist das Beschwerdeverfahren mit seiner Ausreise einzustellen, es sei denn, der Sachverhalt ist entscheidungsreif. Ein eingestelltes Beschwerdeverfahren ist von Amts wegen fortzusetzen, wenn sich der Fremde nach Einstellung nicht rechtmäßig im Bundesgebiet aufhält oder einen Antrag auf internationalen Schutz stellt. Mit Fortsetzung des Beschwerdeverfahrens beginnt die Entscheidungsfrist neu zu laufen. Nach Ablauf von zwei Jahren nach Einstellung des Verfahrens ist eine Fortsetzung nicht mehr zulässig.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40148948","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 22","id":"NOR40278193","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
-**Überprüfung der Aufhebung des faktischen Abschiebeschutzes**
-§ 22. (1) Eine Entscheidung des Bundesamtes, mit der der faktische Abschiebeschutz eines Fremden aufgehoben wurde (§ 12a Abs. 2 AsylG 2005), ist vom Bundesverwaltungsgericht unverzüglich einer Überprüfung zu unterziehen. Das Verfahren ist ohne Abhaltung einer mündlichen Verhandlung zu entscheiden. § 20 gilt sinngemäß. § 28 Abs. 3 2. Satz VwGVG ist nicht anzuwenden.
-(2) Die Aufhebung des Abschiebeschutzes gemäß § 12a Abs. 2 AsylG 2005 und eine aufrechte Rückkehrentscheidung gemäß § 52 FPG oder eine Ausweisung gemäß § 66 FPG sind mit der Erlassung der Entscheidung gemäß § 12a Abs. 2 AsylG 2005 durchsetzbar. Mit der Durchführung der die Rückkehrentscheidung oder Ausweisung umsetzenden Abschiebung gemäß § 46 FPG ist bis zum Ablauf des dritten Arbeitstages ab Einlangen der gemäß § 22 Abs. 10 AsylG 2005 zu übermittelnden Verwaltungsakten bei der zuständigen Gerichtsabteilung des Bundesverwaltungsgerichtes zuzuwarten. Das Bundesverwaltungsgericht hat das Bundesamt unverzüglich vom Einlangen der Verwaltungsakten bei der zuständigen Gerichtsabteilung und von der im Rahmen der Überprüfung gemäß Abs. 1 getroffenen Entscheidung über die Rechtmäßigkeit der Aufhebung des Abschiebeschutzes zu verständigen.
-(3) Über die Rechtmäßigkeit der Aufhebung des Abschiebeschutzes im Rahmen der Überprüfung gemäß Abs. 1 hat das Bundesverwaltungsgericht binnen acht Wochen zu entscheiden.
+**Überprüfung der Aufhebung des Rechts auf Verbleib**
+§ 22. (1) Eine Entscheidung des Bundesamtes, mit der das Recht auf Verbleib eines Fremden aufgehoben wurde (§ 12 Abs. 1 AsylG 2005), ist vom Bundesverwaltungsgericht unverzüglich einer Überprüfung zu unterziehen. Das Verfahren ist ohne Abhaltung einer mündlichen Verhandlung zu entscheiden. § 20 gilt sinngemäß. § 28 Abs. 3 2. Satz VwGVG ist nicht anzuwenden.
+(2) Mit der Abschiebung ist bis zum Ablauf des dritten Arbeitstages ab Einlangen der gemäß § 22 Abs. 6 AsylG 2005 zu übermittelnden Verwaltungsakten bei der zuständigen Gerichtsabteilung des Bundesverwaltungsgerichtes zuzuwarten. Das Bundesverwaltungsgericht hat das Bundesamt unverzüglich vom Einlangen der Verwaltungsakten bei der zuständigen Gerichtsabteilung und von der im Rahmen der Überprüfung gemäß Abs. 1 getroffenen Entscheidung über die Rechtmäßigkeit der Aufhebung des Rechts auf Verbleib zu verständigen.
+(3) Über die Rechtmäßigkeit der Aufhebung des Rechts auf Verbleib im Rahmen der Überprüfung gemäß Abs. 1 hat das Bundesverwaltungsgericht binnen acht Wochen zu entscheiden.
 
 ## § 22a
 <!-- {"label":"§ 22a","id":"NOR40171261","since":"2015-06-19","amended_by":"BGBl. I Nr. 70/2015"} -->
@@ -333,32 +312,34 @@ notwendig und verhältnismäßig ist.
 Abweichend von Z 3 sind Informationen betreffend ohne Befristung erworbene Rechte, die für die Einreise, den Aufenthalt oder die Unzulässigkeit der Abschiebung maßgeblich sind, 20 Jahre nach Erreichen des 80. Lebensjahres des Betroffenen zu löschen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40271252","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 24","id":"NOR40278194","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Erkennungsdienstliche Behandlung**
-§ 24. (1) Das Bundesamt ist ermächtigt, einen Fremden, der das 14. Lebensjahr vollendet hat, zum Zweck der Feststellung seiner Identität erkennungsdienstlich zu behandeln, wenn
-- 1. er einen Antrag auf internationalen Schutz stellt,
-- 2. ihm der Status des Asylberechtigten oder subsidiär Schutzberechtigten gemäß § 3a AsylG 2005 zuerkannt werden soll,
+§ 24. (1) Das Bundesamt ist unbeschadet der Eurodac-Verordnung, der Screening-Verordnung und der Verordnung (EU) 2024/1350 zur Schaffung eines Unionsrahmens für Neuansiedlung und Aufnahme aus humanitären Gründen sowie zur Änderung der Verordnung (EU) 2021/1147, ABl. Nr. L 2024/1350 vom 22.05.2024, ermächtigt, einen Fremden, der das 14. Lebensjahr vollendet hat, zum Zweck der Feststellung seiner Identität erkennungsdienstlich zu behandeln, wenn
+- 1. er einen Antrag auf internationalen Schutz gemäß Art. 3 Z 7 der Statusverordnung stellt,
+- 2. ihm die Flüchtlingseigenschaft gemäß Art. 13 der Statusverordnung oder der Status subsidiären Schutzes gemäß Art. 18 jener Verordnung zuerkannt werden soll,
 - 3. ihm ein Aufenthaltstitel gemäß den Bestimmungen des AsylG 2005 erteilt werden soll,
 - 4. er sich in Schubhaft befindet,
 - 5. er nach diesem Bundesgesetz festgenommen wurde,
-- 6. gegen ihn eine aufenthaltsbeendende Maßnahme erlassen wurde,
+- 6. gegen ihn eine aufenthaltsbeendende Maßnahme erlassen werden soll,
 - 7. der Verdacht besteht, es sei gegen ihn unter anderem Namen ein noch geltendes Einreise- oder Aufenthaltsverbot erlassen worden,
-- 8. ihm ein Fremdenpass oder ein Konventionsreisepass ausgestellt werden soll, oder
-- 9. die Feststellung seiner Identität anders nicht möglich ist.
+- 8. ihm ein Fremdenpass oder ein Konventionsreisepass ausgestellt werden soll,
+- 9. ihm Rückehrhilfe gemäß § 52a gewährt werden soll oder
+- 10. die Feststellung seiner Identität anders nicht möglich ist.
 (2) Die erkennungsdienstliche Behandlung und Personenfeststellung kann auch von Organen des öffentlichen Sicherheitsdienstes durchgeführt werden. Sie schreiten in diesem Fall für das Bundesamt ein.
 (3) Die Vertretungsbehörden sind ermächtigt, Fremde in den Fällen des Abs. 1 Z 8 erkennungsdienstlich zu behandeln.
 (3a) Zur Durchführung der erkennungsdienstlichen Behandlung dürfen nur geeignete und besonders geschulte Bedienstete, welche einer gesetzlichen Pflicht zur Geheimhaltung unterliegen, ermächtigt werden. Die erkennungsdienstliche Behandlung hat unter Achtung der Menschenwürde und mit möglichster Schonung der Person zu erfolgen.
 (4) Die §§ 64 Abs. 1 bis 5, 65 Abs. 4 und Abs. 6 sowie 73 Abs. 7 des Sicherheitspolizeigesetzes (SPG), BGBl. Nr. 566/1991, gelten mit der Maßgabe, dass an die Stelle der Sicherheitsbehörden die nach diesem Bundesgesetz zuständigen Behörden treten. Eine Personenfeststellung kann in den Fällen des Abs. 1 Z 1 bis 5 und 8 vorgenommen werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40141939","since":"2014-01-01"} -->
+<!-- {"label":"§ 25","id":"NOR40278195","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Aufforderung zur erkennungsdienstlichen Behandlung**
 § 25. (1) Das Bundesamt hat einen Fremden, den es einer erkennungsdienstlichen Behandlung zu unterziehen hat, dazu aufzufordern und ihn über den Grund der erkennungsdienstlichen Behandlung zu informieren. Ihm ist ein schriftliches Informationsblatt darüber auszufolgen, das in einer ihm verständlichen Sprache oder einer Sprache, bei der vernünftigerweise davon ausgegangen werden kann, dass er sie versteht, abgefasst ist. Der Betroffene hat an der erkennungsdienstlichen Behandlung mitzuwirken.
 (2) Kommt der Betroffene im Fall des § 24 Abs. 1 Z 4 und 5 der Aufforderung nicht nach, sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, den Betroffenen zur Durchführung der erkennungsdienstlichen Behandlung vor das Bundesamt oder zu einer vom Bundesamt zu bestimmenden Dienststelle einer Landespolizeidirektion vorzuführen; die Anhaltung zu diesem Zweck ist nur solange zulässig, als eine erfolgreiche Durchführung der erkennungsdienstlichen Behandlung unter Beachtung von § 78 SPG nicht aussichtslos erscheint.
 (3) Kommt der Betroffene außer in den Fällen des § 24 Abs. 1 Z 8 der Aufforderung nicht nach, ist ihm, sofern er sich nicht in Haft befindet, die Verpflichtung zur Mitwirkung mit Bescheid aufzuerlegen. Der Bescheid kann mit einer Ladung (§ 19 AVG) zur erkennungsdienstlichen Behandlung verbunden werden. § 78 SPG gilt.
-(4) Erkennungsdienstliche Daten Fremder, die eine Sicherheitsbehörde nach dem SPG rechtmäßig verarbeitet, dürfen in den Fällen des § 24 Abs. 1 Z 1 bis 8 vom Bundesamt ermittelt werden und nach den Bestimmungen dieses Bundesgesetzes weiterverarbeitet werden. Der Fremde ist über diese Ermittlung in einer den Umständen entsprechenden Art in Kenntnis zu setzen.
+(4) Hinsichtlich der Pflicht zur Mitwirkung an der Erfassung biometrischer Daten gemäß Art. 13 Abs. 1 der Eurodac-Verordnung gilt Abs. 3 sinngemäß. Dies gilt auch für Minderjährige, die das sechste, aber noch nicht das 14. Lebensjahr vollendet haben.
+(5) Erkennungsdienstliche Daten Fremder, die eine Sicherheitsbehörde nach dem SPG oder FPG rechtmäßig verarbeitet, dürfen in den Fällen des § 24 Abs. 1 Z 1 bis 8 vom Bundesamt ermittelt werden und nach den Bestimmungen dieses Bundesgesetzes weiterverarbeitet werden. Der Fremde ist über diese Ermittlung in einer den Umständen entsprechenden Art in Kenntnis zu setzen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40202907","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
@@ -373,7 +354,7 @@ Abweichend von Z 3 sind Informationen betreffend ohne Befristung erworbene Recht
 (7) Für in dem Zentralen Fremdenregister verarbeitete Daten gilt § 23 Abs. 6.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40239018","since":"2023-03-07","amended_by":"BGBl. I Nr. 206/2021"} -->
+<!-- {"label":"§ 27","id":"NOR40278196","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Datenverarbeitung im Rahmen des Zentralen Fremdenregisters**
 § 27. (1) Im Zentralen Fremdenregister dürfen folgende personenbezogene Daten von Fremden gemeinsam verarbeitet werden:
@@ -398,28 +379,28 @@ Abweichend von Z 3 sind Informationen betreffend ohne Befristung erworbene Recht
 - 17. Ergebnisse einer multifaktoriellen Untersuchung zur Altersdiagnose,
 - 18. Ergebnisse einer DNA-Analyse zum Nachweis eines Verwandtschaftsverhältnisses,
 - 19. die Sozialversicherungsnummer,
-- 20. Auflagen, Gebietsbeschränkungen, Anordnungen der Unterkunftnahme oder Wohnsitzbeschränkungen nach §§ 46a Abs. 2, 52a, 56, 57, 71 oder 77 FPG, §§ 12 Abs. 2, 15b oder 15c AsylG 2005 und
+- 20. Auflagen, Aufenthaltsbeschränkungen, Anordnungen der Unterkunftnahme oder Wohnsitzbeschränkungen nach §§ 46a Abs. 2, 52a, 56, 57, 71 oder 77 FPG, §§ 15b, 15c oder 15d AsylG 2005 und
 - 21. das bereichsspezifische Personenkennzeichen (bPK).
-Darüber hinaus dürfen im Zentralen Fremdenregister Daten gemäß Art. 4 Abs. 1 der Verordnung SISRückkehr sowie Daten gemäß Art. 20 Abs. 2 der Verordnung SISGrenze, soweit sie nicht bereits unter Z 1 bis 21 fallen, gemeinsam verarbeitet werden.
+Darüber hinaus dürfen im Zentralen Fremdenregister Daten gemäß Art. 4 Abs. 1 der Verordnung SISRückkehr sowie Daten gemäß Art. 20 Abs. 2 der Verordnung SISGrenze sowie Daten gemäß Art. 17 Abs. 1 und Abs. 2, 19 Abs. 1, 21 Abs. 1, 22 Abs. 2 und 3, 23 Abs. 2 und 3, 24 Abs. 2 und 3 sowie 26 Abs. 2 der Eurodac-Verordnung oder gemäß Art. 17 der Screening-Verordnung, soweit sie nicht bereits unter Z 1 bis 21 fallen, gemeinsam verarbeitet werden.
 (2) Abfragen aus dem Fremdenregister sind nur zulässig, wenn der Fremde zumindest nach dem Namen, einer ihm zugeordneten Zahl, seinem Lichtbild oder einem Papillarlinienabdruck bestimmt wird. Für Zwecke des § 32 Abs. 2 dürfen als Anfragekriterium auch Daten zur Gültigkeit von Einreise- und Aufenthaltstiteln verwendet werden. Soweit nicht ein Papillarlinienabdruck als Auswahlkriterium verwendet wird, dürfen Papillarlinienabdrücke und die Unterschrift nur beauskunftet werden, wenn dies eine notwendige Voraussetzung für die Erfüllung einer behördlichen Aufgabe darstellt.
 (3) Personenbezogene Daten dritter Personen dürfen nur verarbeitet werden, wenn deren Auswählbarkeit aus der Gesamtmenge der gespeicherten Daten nicht vorgesehen ist. Dies steht einer Beauskunftung der Gesamtzahl der diese dritte Person betreffenden Datensätze samt einem Hinweis auf den jeweiligen Verantwortlichen dieser Verarbeitungen nicht entgegen, soweit dies nur im Rahmen der Verarbeitung der Daten eines Fremden erfolgt, auf den sich eine Amtshandlung unmittelbar bezieht.
 (4) Alphanumerische Daten, Lichtbilder, Papillarlinienabdrücke und Unterschriften sind physisch getrennt zu verarbeiten.
 (5) Protokolldaten über tatsächlich durchgeführte Verarbeitungsvorgänge, wie insbesondere Änderungen, Abfragen und Übermittlungen, sind drei Jahre lang aufzubewahren.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40214617","since":"2021-01-01","amended_by":"BGBl. I Nr. 53/2019"} -->
+<!-- {"label":"§ 28","id":"NOR40278197","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Zentrale Verfahrensdatei**
-§ 28. (1) Das Bundesamt ist ermächtigt, die von ihm ermittelten Informationen zum Verfahrensstand (Verfahrensdaten), insbesondere über Anträge, Entscheidungen, Rechtsmittel, Abschiebungen und freiwillige Rückkehren, einschließlich der für die Erlassung eines Bescheides gemäß § 2 Abs. 1c oder 1e GVGB 2005 erforderlichen Angaben, zu verarbeiten (Zentrale Verfahrensdatei).
+§ 28. (1) Das Bundesamt ist ermächtigt, die von ihm ermittelten Informationen zum Verfahrensstand (Verfahrensdaten), insbesondere über Anträge, Entscheidungen, Rechtsmittel, das Ergebnis von nach der Screening-Verordnung vorgenommenen Prüfungen, das Ergebnis der Prüfung der Notwendigkeit besonderer Verfahrensgarantien gemäß Art. 20 der Verfahrensverordnung, Abschiebungen und freiwillige Rückkehren, einschließlich der für die Erlassung eines Bescheides gemäß § 2 Abs. 1c oder 1e GVGB 2005 erforderlichen Angaben, zu verarbeiten (Zentrale Verfahrensdatei).
 (2) Der Bundesminister für Inneres übt die Funktion des Auftragsverarbeiters gemäß Art. 4 Z 8 in Verbindung mit Art. 28 Abs. 1 DSGVO aus. Er ist in dieser Funktion verpflichtet, die Datenschutzpflichten gemäß Art. 28 Abs. 3 lit. a bis h DSGVO wahrzunehmen. Zudem ist er berechtigt, weitere Auftragsverarbeiter in Anspruch zu nehmen.
 (3) Das Bundesamt ist ermächtigt, von den Behörden nach dem NAG sowie von den Landespolizeidirektionen verarbeitete Verfahrensdaten zu ermitteln, wenn dies zur Erfüllung seiner Aufgaben unbedingt erforderlich ist.
 (4) Abfragen aus der Zentralen Verfahrensdatei sind nur zulässig, wenn der Fremde zumindest nach dem Namen, einer ihm zugeordneten Zahl oder einem Papillarlinienabdruck bestimmt wird. Soweit nicht ein Papillarlinienabdruck als Auswahlkriterium verwendet wird, dürfen Papillarlinienabdrücke und die Unterschrift nur beauskunftet werden, wenn dies eine notwendige Voraussetzung für die Erfüllung einer behördlichen Aufgabe darstellt.
-(4a) Die Bundesagentur für Betreuungs- und Unterstützungsleistungen Gesellschaft mit beschränkter Haftung (§ 1 Abs. 1 BBU-Errichtungsgesetz, BGBl. I Nr. 53/2019) ist ermächtigt, personenbezogene Daten gemäß Abs. 1 in die Zentrale Verfahrensdatei einzutragen und wird insoweit als Auftragsverarbeiter gemäß Art. 4 Z 8 DSGVO tätig. Sie ist in dieser Funktion verpflichtet, die Datenschutzpflichten gemäß Art. 28 Abs. 3 lit. a bis h DSGVO wahrzunehmen, und ist bei der Vornahme solcher Eintragungen an die Weisungen des Bundesamtes als datenschutzrechtlich Verantwortlicher (Art. 4 Z 7 iVm Art. 26 Abs. 1 DSGVO) gebunden.
+(4a) Die Bundesagentur für Betreuungs- und Unterstützungsleistungen Gesellschaft mit beschränkter Haftung gemäß § 1 Abs. 1 des BBUErrichtungsgesetzes (BBUG), BGBl. I Nr. 53/2019 (Bundesagentur), ist ermächtigt, personenbezogene Daten gemäß Abs. 1 in die Zentrale Verfahrensdatei einzutragen und wird insoweit als Auftragsverarbeiter gemäß Art. 4 Z 8 DSGVO tätig. Sie ist in dieser Funktion verpflichtet, die Datenschutzpflichten gemäß Art. 28 Abs. 3 lit. a bis h DSGVO wahrzunehmen, und ist bei der Vornahme solcher Eintragungen an die Weisungen des Bundesamtes als datenschutzrechtlich Verantwortlicher (Art. 4 Z 7 iVm Art. 26 Abs. 1 DSGVO) gebunden.
 (5) Für in der Zentralen Verfahrensdatei verarbeitete personenbezogene Daten gilt § 23 Abs. 6. Löschungspflichten nach anderen bundes- oder landesgesetzlichen Vorschriften bleiben unberührt.
 (6) Protokolldaten über tatsächlich durchgeführte Verarbeitungsvorgänge, wie insbesondere Änderungen, Abfragen und Übermittlungen, sind drei Jahre lang aufzubewahren.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40244840","since":"2022-07-01","amended_by":"BGBl. I Nr. 83/2022"} -->
+<!-- {"label":"§ 29","id":"NOR40278198","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Übermittlung personenbezogener Daten**
 § 29. (1) Die gemäß §§ 27 Abs. 1 sowie 28 verarbeiteten personenbezogenen Daten dürfen folgenden Empfängern übermittelt werden, soweit diese sie zur Erfüllung der ihnen übertragenen Aufgaben benötigen:
@@ -429,8 +410,8 @@ Darüber hinaus dürfen im Zentralen Fremdenregister Daten gemäß Art. 4 Abs. 1
 - 4. den Verwaltungsgerichten der Länder und dem Bundesverwaltungsgericht,
 - 5. dem Amt des Hochkommissärs der Vereinten Nationen für Flüchtlinge in Österreich,
 - 5a. der Volksanwaltschaft (Art. 148a ff BVG),
-- 6. den Vertragsparteien eines Abkommens zur Bestimmung des für die Prüfung eines Asylantrages oder eines Antrages auf internationalen Schutz zuständigen Staates oder den Behörden der Staaten, die die Dublin-Verordnung anzuwenden haben,
-- 7. den für die Vollziehung der Genfer Flüchtlingskonvention zuständigen ausländischen Behörden, wenn die Feststellung der Identität sowie die Asylgewährung ohne eine Übermittlung an diese Behörden nicht möglich und gewährleistet ist, dass solche Daten nicht Behörden jenes Staates zugänglich werden, in dem der Asylwerber oder der Flüchtling behauptet, Verfolgung befürchten zu müssen,
+- 6. den Vertragsparteien eines Abkommens zur Bestimmung des für die Prüfung eines Asylantrages oder eines Antrages auf internationalen Schutz zuständigen Staates oder den Behörden der Staaten, die die Asyl- und Migrationsmanagementverordnung anzuwenden haben,
+- 7. den für die Vollziehung der Genfer Flüchtlingskonvention zuständigen ausländischen Behörden, wenn die Feststellung der Identität sowie die Entscheidung über den Antrag auf internationalen Schutz ohne eine Übermittlung an diese Behörden nicht möglich sind und gewährleistet ist, dass solche Daten nicht Behörden jenes Staates zugänglich werden, in dem der Antragsteller oder der Flüchtling behauptet, Verfolgung befürchten zu müssen,
 - 8. den österreichischen Vertretungsbehörden,
 - 9. den Behörden nach dem NAG,
 - 10. den Staatsbürgerschaftsbehörden,
@@ -438,13 +419,12 @@ Darüber hinaus dürfen im Zentralen Fremdenregister Daten gemäß Art. 4 Abs. 1
 - 12. den mit der Vollziehung des Ausländerbeschäftigungsgesetzes betrauten Behörden,
 - 13. den Finanzstrafbehörden,
 - 14. den Kinder- und Jugendhilfeträgern,
-- 15. den Rechtsberatern, soweit die Durchführung der Rechtsberatung (§§ 49 bis 52) noch nicht gemäß § 2 Abs. 1 Z 2 BBU-Errichtungsgesetz von der Bundesagentur für Betreuungs- und Unterstützungsleistungen Gesellschaft mit beschränkter Haftung wahrgenommen wird,
-- 16. den Rückkehrberatern, soweit die Durchführung der Rückkehrberatung und Rückkehrhilfe (§ 52a) noch nicht gemäß § 2 Abs. 1 Z 3 BBU-Errichtungsgesetz von der Bundesagentur für Betreuungs- und Unterstützungsleistungen Gesellschaft mit beschränkter Haftung wahrgenommen wird,
-- 17. den Abgabenbehörden,
-- 18. den Dolmetschern für Zwecke der Erbringung einer Dolmetschleistung nach § 12a,
-- 19. dem Bundesminister für Inneres,
-- 20. den mit der systematischen Überwachung von Abschiebungen (§ 46 Abs. 6 FPG) betrauten Stellen,
-- 21. der Bundesagentur für Betreuungs- und Unterstützungsleistungen Gesellschaft mit beschränkter Haftung, soweit diese ihre Aufgaben gemäß § 2 Abs. 1 BBU-Errichtungsgesetz wahrnimmt.
+- 15. den Gewerbebehörden,
+- 16. den Abgabenbehörden,
+- 17. den Dolmetschern für Zwecke der Erbringung einer Dolmetschleistung nach § 12a,
+- 18. dem Bundesminister für Inneres,
+- 19. den mit der systematischen Überwachung von Abschiebungen (§ 46 Abs. 6 FPG) betrauten Stellen,
+- 20. der Bundesagentur.
 Im Übrigen sind Übermittlungen nur zulässig, wenn dafür eine ausdrückliche gesetzliche Ermächtigung besteht.
 (2) Die gemäß § 27 Abs. 1 Z 1 bis 11, 19 und 21 und gemäß § 28 verarbeiteten personenbezogenen Daten dürfen folgenden Empfängern übermittelt werden, soweit diese sie zur Erfüllung der ihnen übertragenen Aufgaben benötigen:
 - 1. Organen des Bundes und der Länder, die Aufgaben zur Erfüllung der Grundversorgungsvereinbarung vollziehen,
@@ -457,32 +437,31 @@ Im Übrigen sind Übermittlungen nur zulässig, wenn dafür eine ausdrückliche 
 (4) Zur Erfüllung der sich aus Art. 11, 15 Abs. 2 und 3, 26 Abs. 1 bis 3 und 27 Abs. 1 der Richtlinie 2001/55/EG über Mindestnormen für die Gewährung vorübergehenden Schutzes im Falle eines Massenzustroms von Vertriebenen und Maßnahmen zur Förderung einer ausgewogenen Verteilung der Belastungen, die mit der Aufnahme dieser Personen und den Folgen dieser Aufnahme verbunden sind, auf die Mitgliedstaaten, ABl. L 212 vom 7.8.2001 S. 12, ergebenden Aufgaben dürfen den Mitgliedstaaten und der Europäischen Kommission die gemäß § 27 Abs. 1 Z 1 bis 11, 13 und 14 verarbeiteten personenbezogenen Daten sowie die Geschäftsfallzahl (IFA-Zahl) übermittelt werden. Abweichend von § 27 Abs. 2 erster Satz sind zu diesem Zweck auch Abfragen aus dem Zentralen Fremdenregister zulässig, wenn der Fremde danach bestimmt wird, welcher Aufenthaltsstatus ihm zukommt.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40202911","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 30","id":"NOR40278199","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Mitteilungspflichten der Behörden**
 § 30. (1) Die Sicherheitsbehörden haben dem Bundesamt die bei ihnen erarbeiteten erkennungsdienstlichen Daten von Fremden zu übermitteln, von denen das Bundesamt im Rahmen einer erkennungsdienstlichen Behandlung gemäß § 24 unterschiedliche Daten derselben Art ermittelt hat.
 (2) Die Sicherheitsbehörden haben dem Bundesamt und – soweit ein Beschwerdeverfahren anhängig ist – dem Bundesverwaltungsgericht den Verdacht der Begehung einer strafbaren Handlung durch Fremde unter Mitteilung der wesentlichen Umstände mitzuteilen.
-(3) Die Vertretungsbehörden (§ 35 Abs. 1 und 2 AsylG 2005) haben dem Bundesamt alle Amtshandlungen in Bezug auf Personen mitzuteilen, über die sie Kenntnis von einem im Bundesgebiet anhängigen Verfahren wegen eines Antrages auf internationalen Schutz haben.
+(Anm.: Abs. 3 aufgehoben durch Art. 4 Z 78, BGBl. I Nr. 39/2026)
 (4) Die Behörden des Bundes, der Länder und Gemeinden, die Geschäftsstellen des Arbeitsmarktservice, der Österreichische Integrationsfonds sowie die Träger der Sozialversicherung, die rechtmäßig über Daten verfügen, sind ermächtigt und auf Anfrage verpflichtet, diese Daten dem Bundesamt zu übermitteln, sofern dieses die Daten zur Durchführung einer Maßnahme oder eines Verfahrens vor dem Bundesamt benötigt. Dies gilt auch für die Übermittlung von den in § 27 Abs. 1 Z 1 bis 6 und Z 19 genannten Datenarten an den Österreichischen Integrationsfonds, sofern dieser sie für die Durchführung von Maßnahmen der Integrationshilfe (§ 68 AsylG 2005) benötigt. Eine Verweigerung der Auskunft ist nicht zulässig. Die Daten sind unverzüglich zu löschen, wenn sie für die Erfüllung des konkreten Zwecks nicht mehr benötigt werden.
 (5) Im Fall von Strafverfahren gegen Fremde wegen vorsätzlich begangener Straftaten sowie Auslieferungs- und Übergabeverfahren haben
 - 1. das Strafgericht über die Verhängung und die Aufhebung der Untersuchungs-, Auslieferungs- oder Übergabehaft sowie über die rechtskräftige Entscheidung im Straf-, Auslieferungs- oder Übergabeverfahren unter Anschluss der das Verfahren abschließenden Entscheidung,
 - 2. die Staatsanwaltschaft über die Einbringung der Anklage, den Rücktritt von der Verfolgung und die Einstellung des Ermittlungsverfahrens und
 - 3. die Justizanstalt über den Antritt und die Entlassung aus der Freiheitsstrafe
 das Bundesamt zum frühestmöglichen Zeitpunkt zu verständigen. Nach Maßgabe der technischen Möglichkeiten hat diese Mitteilung durch elektronische Übermittlung dieser Daten an das Bundesamt zu erfolgen (§ 15b Abs. 1 StVG). Dem Bundesamt obliegt die Weiterleitung der Information an eine allenfalls zuständige weitere Instanz.
-(6) Die Staatsbürgerschaftsbehörden haben dem Bundesamt die Verleihung der Staatsbürgerschaft an einen Fremden sowie den Verlust der Staatsbürgerschaft gemäß § 26 StbG mitzuteilen.
+(6) Die Staatsbürgerschaftsbehörden haben dem Bundesamt die Verleihung der Staatsbürgerschaft an einen Fremden sowie den Verlust der Staatsbürgerschaft mitzuteilen.
 (7) Die Personenstandsbehörden haben Anträge auf Eheschließung oder auf Begründung einer eingetragenen Partnerschaft von Drittstaatsangehörigen, die nicht begünstigte Drittstaatsangehörige sind, dem Bundesamt mitzuteilen.
 (8) Die Bezirksverwaltungsbehörden haben Anträge auf Namensänderung und die Zivilgerichte Anträge auf Adoptionen von Fremden dem Bundesamt mitzuteilen.
 (9) Die Führerscheinbehörden haben dem Bundesamt die Ausstellung eines Führerscheines an einen Fremden mitzuteilen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40202912","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 31","id":"NOR40278200","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Verständigungspflichten**
 § 31. (1) Eine Mitteilung gemäß § 30 Abs. 5 hat das Bundesamt dem Bundesverwaltungsgericht zu übermitteln, soweit das Verfahren vor diesem anhängig ist.
 (2) Das Bundesamt und in den Fällen der Z 2 das Bundesverwaltungsgericht, wenn das Verfahren vor diesem anhängig ist, haben die zuständige Landespolizeidirektion zu verständigen:
 - 1. von der Verletzung einer Meldeverpflichtung gemäß § 15a AsylG 2005,
-- 2. von der Verletzung einer Meldeverpflichtung gemäß § 13 Abs. 2, wenn gegen den Asylwerber ein Verfahren zur Erlassung einer aufenthaltsbeendenden Maßnahme gemäß § 27 AsylG 2005 eingeleitet wurde und
-- 3. von der Begehung einer strafbaren Handlung gemäß dem FPG.
+- 2. von der Begehung einer strafbaren Handlung gemäß dem FPG.
 (3) Der Bundesminister für Inneres ist verpflichtet, die Staatsbürgerschaftsbehörden über außer Kraft getretene Rückkehrentscheidungen und Aufenthaltsverbote in Kenntnis zu setzen. Dafür hat er ihnen aus Anlass einer Einschränkung gemäß § 26 Abs. 4 den Grunddatensatz des Fremden und die Daten der außer Kraft getretenen Entscheidung zu übermitteln.
 (4) Angaben im Zusammenhang mit aufenthaltsbeendenden Maßnahmen sind der zuständigen Behörde für die Durchführung des Verwaltungsstrafverfahrens nach dem Ausländerbeschäftigungsgesetz (AuslBG), BGBl. Nr. 218/1975, (§ 28 AuslBG) zur Verfügung zu stellen.
 
@@ -495,21 +474,20 @@ das Bundesamt zum frühestmöglichen Zeitpunkt zu verständigen. Nach Maßgabe d
 (3) Der Bundesminister für Inneres hat nach einem Jahr nach Aufnahme der in Abs. 2 vorgesehenen Maßnahmen diese einer Zweckmäßigkeitsprüfung zu unterziehen und dem Datenschutzrat darüber zu berichten.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40239016","since":"2023-03-07","amended_by":"BGBl. I Nr. 206/2021"} -->
+<!-- {"label":"§ 33","id":"NOR40278201","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Internationaler Datenverkehr**
 § 33. (1) Sofern die Bundesregierung gemäß Art. 66 Abs. 2 B-VG zum Abschluss von Staatsverträgen ermächtigt ist, kann sie unter der Voraussetzung, dass Gegenseitigkeit gewährt wird, zwischenstaatliche Vereinbarungen über das Übermitteln von Daten gemäß §§ 27 oder 28 an bestimmte Empfänger abschließen. Hierbei ist die Übermittlung dieser Daten dem Bundesminister für Inneres vorzubehalten und vorzusehen, dass die Löschung übermittelter Daten unter denselben inhaltlichen Voraussetzungen wie im Inland erfolgt und dass Staatsangehörige der Vertragsstaaten vom Geltungsbereich dieser Vereinbarungen ausgenommen sind.
 (2) Personenbezogene Daten von Fremden, die auf Grund einer gemäß Abs. 1 abgeschlossenen Vereinbarung aus dem Ausland übermittelt wurden, dürfen in der Zentralen Verfahrensdatei (§ 28) und im Zentralen Fremdenregister (§ 26) nach Maßgabe der DSGVO verarbeitet werden.
 (3) Die Übermittlung personenbezogener Daten eines Fremden an den Herkunftsstaat oder einen sonstigen Drittstaat ist gemäß Art. 49 Abs. 1 lit. d DSGVO zulässig, soweit es sich um Daten handelt, die zur Beschaffung einer Bewilligung gemäß § 46 Abs. 2a FPG oder zur Überprüfung der Erfüllung einer Verpflichtung gemäß § 46 Abs. 2 oder 2b FPG erforderlich sind.
-(4) Die Übermittlung personenbezogener Daten eines Asylwerbers an den Herkunftsstaat ist, unbeschadet Abs. 5, nicht zulässig. Daten, die zur Beschaffung einer Bewilligung gemäß § 46 Abs. 2a FPG oder zur Überprüfung der Erfüllung einer Verpflichtung gemäß § 46 Abs. 2 oder 2b FPG erforderlich sind, dürfen jedoch gemäß Art. 49 Abs. 1 lit. d DSGVO übermittelt werden, wenn der Antrag – wenn auch nicht rechtskräftig – ab- oder zurückgewiesen worden ist oder dem Asylwerber ein faktischer Abschiebeschutz nicht zukommt. Der Umstand, dass ein Antrag auf internationalen Schutz gestellt wurde, darf bei einer solchen Übermittlung keinesfalls hervorkommen.
-(5) Die Übermittlung personenbezogener Daten an den Herkunftsstaat für Zwecke der Sicherheitspolizei und der Strafrechtspflege ist jedoch zulässig, wenn
-- 1. dieser ein sicherer Herkunftsstaat ist,
-- 2. bei Vorliegen der Voraussetzungen des § 27 Abs. 3 Z 2 bis 4 AsylG 2005 ein Verfahren zur Erlassung einer aufenthaltsbeendenden Maßnahme eingeleitet wurde oder
-- 3. der Antrag auf internationalen Schutz – wenn auch nicht rechtskräftig – zurück- oder sowohl in Hinblick auf die Zuerkennung des Status des Asylberechtigten als auch des Status des subsidiär Schutzberechtigten abgewiesen wurde.
+(4) Die Übermittlung personenbezogener Daten eines Antragstellers an das Herkunftsland oder einen sonstigen Drittstaat ist, unbeschadet Abs. 5, nicht zulässig. Daten, die zur Beschaffung einer Bewilligung gemäß § 46 Abs. 2a FPG oder zur Überprüfung der Erfüllung einer Verpflichtung gemäß § 46 Abs. 2 oder 2b FPG erforderlich sind, dürfen jedoch gemäß Art. 49 Abs. 1 lit. d DSGVO übermittelt werden, wenn der Antrag – wenn auch nicht rechtskräftig – abgelehnt oder gemäß § 5 Abs. 1 Z 1 AsylG 2005 zurückgewiesen worden ist oder dem Antragsteller das Recht auf Verbleib im Bundesgebiet gemäß Art. 10 der Verfahrensverordnung nicht oder nicht mehr zukommt. Der Umstand, dass ein Antrag auf internationalen Schutz gestellt wurde, darf bei einer solchen Übermittlung keinesfalls hervorkommen.
+(5) Die Übermittlung personenbezogener Daten an das Herkunftsland ist außerdem für Zwecke der Sicherheitspolizei und der Strafrechtspflege zulässig, wenn
+- 1. dieses ein sicheres Herkunftsland ist oder
+- 2. der Antrag auf internationalen Schutz – wenn auch nicht rechtskräftig – als unzulässig oder sowohl in Hinblick auf die Zuerkennung der Flüchtlingseigenschaft als auch des Status subsidiären Schutzes als unbegründet abgelehnt wurde.
 Der Umstand, dass ein Antrag auf internationalen Schutz gestellt wurde, darf bei einer solchen Übermittlung keinesfalls hervorkommen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40205477","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 34","id":"NOR40278202","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **2. TEIL: BESONDERER TEIL**
 **1. Hauptstück:**
@@ -524,19 +502,15 @@ Der Umstand, dass ein Antrag auf internationalen Schutz gestellt wurde, darf bei
 - 1. der Fremde ohne ausreichende Entschuldigung einer ihm zu eigenen Handen zugestellten Ladung, in der dieses Zwangsmittel angedroht war, nicht Folge geleistet hat oder
 - 2. der Aufenthalt des Fremden nicht festgestellt werden konnte.
 (3) Ein Festnahmeauftrag kann gegen einen Fremden auch dann erlassen werden,
-- 1. wenn die Voraussetzungen zur Verhängung der Schubhaft nach § 76 FPG oder zur Anordnung gelinderer Mittel gemäß § 77 Abs. 1 FPG vorliegen und nicht aus anderen Gründen die Vorführung vor das Bundesamt erfolgt;
+- 1. wenn die Voraussetzungen zur Verhängung der Schubhaft nach § 76 FPG oder der Haft im Asylverfahren an der Grenze nach § 40a Abs. 1 oder zur Anordnung gelinderer Mittel gemäß § 77 Abs. 1 FPG oder § 40a vorliegen und nicht aus anderen Gründen die Vorführung vor das Bundesamt erfolgt;
 - 2. wenn er seiner Verpflichtung zur Ausreise (§§ 52 Abs. 8 und 70 Abs. 1 FPG) nicht nachgekommen ist;
 - 3. wenn gegen den Fremden ein Auftrag zur Abschiebung (§ 46 FPG) erlassen werden soll oder
 - 4. wenn eine aufgrund eines Bescheides gemäß § 46 Abs. 2b FPG erlassene Vollstreckungsverfügung nicht vollzogen werden konnte oder der Fremde ohne ausreichende Entschuldigung einer ihm zu eigenen Handen zugestellten Ladung gemäß § 46 Abs. 2b FPG, in der dieses Zwangsmittel angedroht war, zur Befragung zur Klärung seiner Identität und Herkunft, insbesondere zum Zweck der Einholung einer Bewilligung gemäß § 46 Abs. 2a FPG bei der zuständigen ausländischen Behörde durch die Behörde, nicht Folge geleistet hat.
-(4) Das Bundesamt kann die Festnahme eines Asylwerbers anordnen, wenn er sich dem Verfahren entzogen hat (§ 24 Abs. 1 AsylG 2005).
-(5) Der Festnahmeauftrag ergeht in Ausübung verwaltungsbehördlicher Befehlsgewalt; er ist aktenkundig zu machen. Die Anhaltung auf Grund eines Festnahmeauftrages darf 72 Stunden nicht übersteigen und ist nach Durchführung der erforderlichen Verfahrenshandlungen zu beenden.
-(6) In den Fällen der Abs. 1 bis 4 ist dem Beteiligten auf sein Verlangen sogleich oder binnen der nächsten 24 Stunden eine Durchschrift des Festnahmeauftrages zuzustellen.
-(7) Die Anhaltung eines Fremden, gegen den ein Festnahmeauftrag erlassen wurde, ist dem Bundesamt unverzüglich anzuzeigen. Dieses hat mitzuteilen, ob der Fremde in eine Erstaufnahmestelle oder Regionaldirektion vorzuführen ist.
-(8) Ein Festnahmeauftrag ist zu widerrufen, wenn
-- 1. das Verfahren zur Zuerkennung des Status des Asylberechtigten eingestellt wurde und die Fortsetzung des Verfahrens nicht mehr zulässig ist (§ 24 Abs. 2 AsylG 2005) oder
-- 2. der Asylwerber aus eigenem dem Bundesamt oder dem Bundesverwaltungsgericht seinen Aufenthaltsort bekannt gibt und nicht auf Grund bestimmter Tatsachen anzunehmen ist, er werde sich wieder dem Verfahren entziehen.
-(Anm.: Z 3 aufgehoben durch BGBl. I Nr. 70/2015)
-(9) Das Bundesamt hat die Erlassung und den Widerruf eines Festnahmeauftrags den Landespolizeidirektionen bekannt zu geben.
+(4) Der Festnahmeauftrag ergeht in Ausübung verwaltungsbehördlicher Befehlsgewalt; er ist aktenkundig zu machen. Die Anhaltung auf Grund eines Festnahmeauftrages darf 72 Stunden nicht übersteigen und ist nach Durchführung der erforderlichen Verfahrenshandlungen zu beenden.
+(5) In den Fällen der Abs. 1 bis 4 ist dem Beteiligten auf sein Verlangen sogleich oder binnen der nächsten 24 Stunden eine Durchschrift des Festnahmeauftrages zuzustellen.
+(6) Die Anhaltung eines Fremden, gegen den ein Festnahmeauftrag erlassen wurde, ist dem Bundesamt unverzüglich anzuzeigen. Dieses hat mitzuteilen, ob der Fremde in eine Erstaufnahmestelle oder Regionaldirektion vorzuführen ist.
+(7) Ein Festnahmeauftrag ist zu widerrufen, wenn der Antragsteller aus eigenem dem Bundesamt oder dem Bundesverwaltungsgericht seinen Aufenthaltsort bekannt gibt und nicht auf Grund bestimmter Tatsachen anzunehmen ist, er werde sich wieder dem Verfahren entziehen.
+(8) Das Bundesamt hat die Erlassung und den Widerruf eines Festnahmeauftrags den Landespolizeidirektionen bekannt zu geben.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40141949","since":"2014-01-01"} -->
@@ -546,10 +520,10 @@ Der Umstand, dass ein Antrag auf internationalen Schutz gestellt wurde, darf bei
 (2) Der Auftrag gemäß Abs. 1 ergeht in Ausübung verwaltungsbehördlicher Befehlsgewalt. Die erfolgte Durchsuchung ist vom einschreitenden Organ des öffentlichen Sicherheitsdienstes dem Betroffenen auf Verlangen so bald wie möglich, jedenfalls binnen 24 Stunden, schriftlich zu bestätigen.
 
 ## § 35a
-<!-- {"label":"§ 35a","id":"NOR40205485","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 35a","id":"NOR40278203","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Auftrag zur Auswertung von Datenträgern**
-§ 35a. (1) Das Bundesamt kann die Auswertung von sichergestellten Datenträgern eines Asylwerbers anordnen, sofern die Voraussetzungen des § 39a vorliegen und eine Auswertung nicht bereits erfolgt ist.
+§ 35a. (1) Das Bundesamt kann die Auswertung von sichergestellten Datenträgern eines Antragstellers anordnen, sofern die Voraussetzungen des § 39a vorliegen und eine Auswertung nicht bereits erfolgt ist.
 (2) Der Auftrag zur Auswertung von sichergestellten Datenträgern ergeht in Ausübung verwaltungsbehördlicher Befehlsgewalt; er ist aktenkundig zu machen.
 
 ## § 36
@@ -572,7 +546,7 @@ Der Umstand, dass ein Antrag auf internationalen Schutz gestellt wurde, darf bei
 (2) In den Fällen des Abs. 1 ist dem Beteiligten auf sein Verlangen sogleich oder binnen der nächsten 24 Stunden eine Bescheinigung über das Betreten und die Gründe des Betretens zuzustellen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40205478","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 38","id":"NOR40278204","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Durchsuchen von Personen**
 § 38. (1) Die Organe des öffentlichen Sicherheitsdienstes sind zum Zwecke der Sicherstellung von Beweismitteln und Bargeld (§ 39) ermächtigt, die Kleidung und die mitgeführten Behältnisse eines Fremden zu durchsuchen, wenn
@@ -581,17 +555,18 @@ Der Umstand, dass ein Antrag auf internationalen Schutz gestellt wurde, darf bei
 - 3. dieser einen Antrag gemäß § 42 Abs. 1 stellt oder
 - 4. dieser einen Antrag auf internationalen Schutz einbringt,
 soweit in den Fällen der Z 3 und 4 nicht ausgeschlossen werden kann, dass der Fremde Gegenstände und Dokumente, die Aufschluss über seine Identität, seine Staatsangehörigkeit, seine Reiseroute oder seine Fluchtgründe geben können, oder Bargeld mit sich führt und auch nicht auf Aufforderung vorlegt. Vor einer Durchsuchung ist der Fremde aufzufordern, alle mitgeführten Beweismittel und das mitgeführte Bargeld freiwillig herauszugeben.
-(2) Darüber hinaus sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, die Kleidung und mitgeführten Behältnisse eines Asylwerbers zu durchsuchen, wenn auf Grund bestimmter Tatsachen in Verbindung mit einer Einvernahme anzunehmen ist, dass der Asylwerber Dokumente und Gegenstände mit sich führt, zu deren Herausgabe er gemäß § 15 Abs. 1 Z 5 AsylG 2005 verpflichtet ist, oder er Datenträger mit sich führt, die als Beweismittel gemäß § 39 sichergestellt werden sollen, und diese auch über Aufforderung nicht freiwillig heraus gibt.
+(2) Darüber hinaus sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, die Kleidung und mitgeführten Behältnisse eines Antragstellers zu durchsuchen, wenn auf Grund bestimmter Tatsachen in Verbindung mit einer Einvernahme anzunehmen ist, dass der Antragsteller Dokumente und Gegenstände mit sich führt, zu deren Herausgabe er gemäß Art. 9 Abs. 2 lit. f der Verfahrensverordnung verpflichtet ist, oder er Datenträger mit sich führt, die als Beweismittel gemäß § 39 sichergestellt werden sollen, und diese auch über Aufforderung nicht freiwillig heraus gibt.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40205479","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 39","id":"NOR40278205","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Sicherstellen von Beweismitteln und Bargeld**
-§ 39. (1) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, Gegenstände und Dokumente, die für ein Verfahren vor dem Bundesamt oder für eine Abschiebung gemäß § 46 FPG als Beweismittel benötigt werden, vorläufig sicherzustellen. Im Falle einer Anordnung gemäß § 43 Abs. 1 sind die Organe des öffentlichen Sicherheitsdienstes auch ermächtigt, jenen Teil des mitgeführten Bargeldes, der einen dem Fremden jedenfalls zu belassenden Betrag von 120 Euro oder EuroGegenwert, nicht aber einen Höchstbetrag von 840 Euro oder EuroGegenwert überschreitet, sicherzustellen. Wird Bargeld sichergestellt, so ist der Fremde nachweislich über die Beitragspflicht, den Anspruch auf Ausfolgung eines allfälligen Differenzbetrages und das Recht, dessen Feststellung zu beantragen, sowie die Rechtsfolge des Verfalls gemäß § 2 Abs. 1b bis 1e GVGB 2005 zu informieren.
+§ 39. (1) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, Gegenstände und Dokumente, die für ein Verfahren vor dem Bundesamt oder für eine Abschiebung gemäß § 46 FPG als Beweismittel benötigt werden, vorläufig sicherzustellen. Im Falle einer Anordnung gemäß § 43 Abs. 1 sind die Organe des öffentlichen Sicherheitsdienstes auch ermächtigt, jenen Teil des mitgeführten Bargeldes, der einen dem Fremden jedenfalls zu belassenden Betrag von 120 Euro oder EuroGegenwert, nicht aber einen Höchstbetrag von 840 Euro oder EuroGegenwert überschreitet, sicherzustellen, wobei die Verhältnismäßigkeit und die besonderen Bedürfnisse gemäß § 2a Abs. 1 GVGB 2005 zu beachten sind. Wird Bargeld sichergestellt, so ist der Fremde nachweislich über die Beitragspflicht, den Anspruch auf Ausfolgung eines allfälligen Differenzbetrages und das Recht, dessen Feststellung zu beantragen, sowie die Rechtsfolge des Verfalls gemäß § 2 Abs. 1c bis 1f GVGB 2005 zu informieren.
 (1a) Ist im Rahmen der Sicherstellung von Bargeld in Fremdwährung die Ermittlung des Euro-Gegenwertes oder die Ausfolgung der in Abs. 1 genannten Beträge für die Organe des öffentlichen Sicherheitsdienstes mit einem unverhältnismäßigen Aufwand verbunden, so ist das mitgeführte Bargeld zur Gänze sicherzustellen und dem Bundesamt zu übermitteln. Das Bundesamt hat dem Fremden den ihm zu belassenden Betrag sowie einen über den Höchstbetrag allenfalls hinausgehenden Restbetrag ohne unnötigen Aufschub von Amts wegen auszufolgen.
-(1b) Ist der Fremde auch für einen oder mehrere unterhaltsberechtigte Familienangehörige beitragspflichtig (§ 2 Abs. 1b GVG-B 2005), so erhöhen sich die in Abs. 1 genannten Beträge für diesen um 100 vH für jeden unterhaltsberechtigten Familienangehörigen. Dies gilt hinsichtlich des in Abs. 1 genannten, dem Fremden jedenfalls zu belassenden Betrags nur, wenn dieser nicht bereits im Rahmen einer Sicherstellung des vom unterhaltsberechtigten Familienangehörigen mitgeführten Bargeldes gemäß Abs. 1 berücksichtigt wurde. Unterhaltspflichten und Unterhaltsberechtigungen bestimmen sich für Zwecke dieses Bundesgesetzes nach österreichischem Recht.
+(1b) Ist der Fremde auch für einen oder mehrere unterhaltsberechtigte Familienangehörige beitragspflichtig (§ 2 Abs. 1c GVG-B 2005), so erhöhen sich die in Abs. 1 genannten Beträge für diesen um 100 vH für jeden unterhaltsberechtigten Familienangehörigen. Dies gilt hinsichtlich des in Abs. 1 genannten, dem Fremden jedenfalls zu belassenden Betrags nur, wenn dieser nicht bereits im Rahmen einer Sicherstellung des vom unterhaltsberechtigten Familienangehörigen mitgeführten Bargeldes gemäß Abs. 1 berücksichtigt wurde. Unterhaltspflichten und Unterhaltsberechtigungen bestimmen sich für Zwecke dieses Bundesgesetzes nach österreichischem Recht.
+(1c) Der Bundesminister für Inneres ist ermächtigt, mit Verordnung die in Abs. 1 genannten Beträge entsprechend der Änderung des von der Bundesanstalt Statistik Österreich veröffentlichten aktuellen Verbraucherpreisindex anzupassen.
 (2) Als Beweismittel gelten auch Gegenstände oder Dokumente, die im Zuge der Vollziehung einer Rückkehrentscheidung, einer Ausweisung oder eines Aufenthaltsverbotes, insbesondere zur Erlangung eines Ersatzreisedokuments für die Abschiebung, benötigt werden.
-(3) Über eine Sicherstellung gemäß Abs. 1 und 1a ist dem Betroffenen eine schriftliche Bestätigung auszufolgen, aus der, wenn Bargeld sichergestellt wird, die Höhe des sichergestellten Betrages hervorgehen muss. Die Beweismittel sind dem Bundesamt zu übergeben und von diesem, sobald sie nicht mehr für Verfahren oder für eine Abschiebung benötigt werden, dem Betroffenen zurückzustellen, es sei denn, sie wären nach einem anderen Bundesgesetz sicherzustellen. Im Falle der Sicherstellung von Datenträgern sind nicht diese, sondern die Ergebnisse der Auswertung samt Sicherungskopie (§ 39a) dem Bundesamt zu übermitteln. Im Falle der Sicherstellung von Bargeld sind dem Bundesamt der sichergestellte Bargeldbetrag und eine Kopie der dem Asylwerber ausgefolgten Bestätigung zu übermitteln.
+(3) Über eine Sicherstellung gemäß Abs. 1 und 1a ist dem Betroffenen eine schriftliche Bestätigung auszufolgen, aus der, wenn Bargeld sichergestellt wird, die Höhe des sichergestellten Betrages hervorgehen muss. Die Beweismittel sind dem Bundesamt zu übergeben und von diesem, sobald sie nicht mehr für Verfahren oder für eine Abschiebung benötigt werden, dem Betroffenen zurückzustellen, es sei denn, sie wären nach einem anderen Bundesgesetz sicherzustellen. Im Falle der Sicherstellung von Datenträgern sind nicht diese, sondern die Ergebnisse der Auswertung samt Sicherungskopie (§ 39a) dem Bundesamt zu übermitteln. Im Falle der Sicherstellung von Bargeld sind dem Bundesamt der sichergestellte Bargeldbetrag und eine Kopie der dem Antragsteller ausgefolgten Bestätigung zu übermitteln.
 
 ## § 39a
 <!-- {"label":"§ 39a","id":"NOR40205486","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
@@ -602,23 +577,35 @@ soweit in den Fällen der Z 3 und 4 nicht ausgeschlossen werden kann, dass der F
 (3) Die Datenträger sind dem Fremden unverzüglich zurückzustellen, sobald sie für die Auswertung nicht mehr erforderlich sind. § 23 gilt.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40205480","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 40","id":"NOR40278206","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Festnahme**
 § 40. (1) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, einen Fremden zum Zweck der Vorführung vor das Bundesamt festzunehmen,
 - 1. gegen den ein Festnahmeauftrag (§ 34) besteht,
 - 2. wenn dieser Auflagen gemäß §§ 56 Abs. 2 oder 71 Abs. 2 FPG verletzt oder
 - 3. der sich nicht rechtmäßig im Bundesgebiet aufhält und nicht in den Anwendungsbereich des 6. Hauptstückes des FPG fällt.
-(2) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, Asylwerber oder Fremde, die einen Antrag auf internationalen Schutz gestellt haben, zum Zwecke der Vorführung vor das Bundesamt festzunehmen, wenn
+(2) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, Antragsteller oder Fremde, die einen Antrag auf internationalen Schutz gestellt haben, zum Zwecke der Vorführung vor das Bundesamt festzunehmen, wenn
 - 1. dieser Fremde nicht zum Aufenthalt im Bundesgebiet berechtigt ist,
 - 2. gegen diesen eine durchsetzbare – wenn auch nicht rechtskräftige – aufenthaltsbeendende Maßnahme gemäß dem 8. Hauptstück des FPG erlassen wurde,
-- 3. gegen diesen nach § 27 AsylG 2005 ein Verfahren zur Erlassung einer aufenthaltsbeendenden Maßnahme eingeleitet wurde,
+(Anm.: Z 3 aufgehoben durch Art. 4 Z 95, BGBl. I Nr. 39/2026)
 - 4. gegen diesen vor Stellung des Antrages auf internationalen Schutz eine durchsetzbare aufenthaltsbeendende Maßnahme gemäß dem 8. Hauptstück des FPG erlassen wurde oder
-- 5. auf Grund des Ergebnisses der Befragung, der Durchsuchung und der erkennungsdienstlichen Behandlung anzunehmen ist, dass der Antrag des Fremden auf internationalen Schutz mangels Zuständigkeit Österreichs zur Prüfung zurückgewiesen werden wird.
+- 5. auf Grund des Ergebnisses der Befragung, der Durchsuchung und der erkennungsdienstlichen Behandlung anzunehmen ist, dass der Antrag des Fremden auf internationalen Schutz mangels Zuständigkeit Österreichs zur Prüfung gemäß § 5 Abs. 1 Z 1 AsylG 2005 zurückgewiesen werden oder gegen ihn eine Überstellungsentscheidung nach Art. 42 der Asyl- und Migrationsmanagementverordnung ergehen wird.
 (3) In den Fällen der Abs. 1 und 2 kann die Festnahme unterbleiben, wenn gewährleistet ist, dass der Fremde das Bundesgebiet unverzüglich über eine Außengrenze verlässt.
 (4) Das Bundesamt ist ohne unnötigen Aufschub über die erfolgte Festnahme zu verständigen. Die Anhaltung eines Fremden ist in den Fällen der Abs. 1 Z 2 und 3 und Abs. 2 bis zu 48 Stunden und in den Fällen des Abs. 1 Z 1 bis zu 72 Stunden zulässig; darüber hinaus ist Freiheitsentziehung nur gemäß § 77 Abs. 5 FPG oder in Schubhaft gemäß § 76 FPG möglich. Dem festgenommenen Fremden ist die Vornahme der Festnahme über sein Verlangen schriftlich zu bestätigen.
 (5) Stellt ein Fremder während einer Anhaltung auf Grund eines Festnahmeauftrags gemäß § 34 Abs. 3 Z 1 oder 3 einen Antrag auf internationalen Schutz, kann diese aufrechterhalten werden, wenn Gründe zur Annahme bestehen, dass der Antrag zur Verzögerung der Vollstreckung einer aufenthaltsbeendenden Maßnahme gestellt wurde. Das Vorliegen der Voraussetzungen ist mit Aktenvermerk festzuhalten; dieser ist dem Fremden zur Kenntnis zu bringen. § 11 Abs. 8 und § 12 Abs. 1 gelten dabei sinngemäß.
-(6) Während der Zulässigkeit der Sicherung der Zurückweisung im Flughafenverfahren sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, zu verhindern, dass ein zurückgewiesener Asylwerber in das Bundesgebiet einreist, soweit es ihm nicht gestattet ist.
+(6) Während der Zulässigkeit der Sicherung der Zurückweisung im Asylverfahren an der Grenze und im Rückkehrverfahren an der Grenze sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, zu verhindern, dass ein zurückgewiesener Antragsteller in das Bundesgebiet einreist, soweit es ihm nicht gestattet ist.
+
+## § 40a
+<!-- {"label":"§ 40a","id":"NOR40278218","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
+
+**Haft im Asylverfahren an der Grenze**
+§ 40a. (1) Fremde können festgenommen und angehalten werden, um im Rahmen des Asylverfahrens an der Grenze (Art. 43 bis 54 der Verfahrensverordnung) über das Recht des Antragstellers auf Einreise in das Hoheitsgebiet zu entscheiden, sofern Fluchtgefahr vorliegt und die Festnahme und die Aufrechterhaltung der Anhaltung verhältnismäßig sind. Die Dauer der Anhaltung darf die Entscheidungsfrist gemäß § 33 Abs. 1 und 3 AsylG 2005 nicht überschreiten. Die §§ 76 Abs. 1a, 78, 80 Abs. 6, 81 Abs. 1 Z 2 und 3 FPG und § 22a gelten.
+(2) Eine Fluchtgefahr im Sinne des Abs. 1 liegt vor, wenn bestimmte Tatsachen die Annahme rechtfertigen, dass der Fremde sich dem Asylverfahren an der Grenze entziehen wird. Dabei ist insbesondere zu berücksichtigen,
+- 1. ob Umstände gemäß § 76 Abs. 3 FPG mit Ausnahme der Z 7 und 8 vorliegen;
+- 2. ob der Fremde seiner Verpflichtung aus dem gelinderen Mittel gemäß Abs. 3 nicht nachkommt;
+- 3. ob Mitwirkungspflichten gemäß Art. 9 der Verfahrensverordnung verletzt wurden.
+(3) Es ist ein gelinderes Mittel anzuwenden, wenn Grund zur Annahme besteht, dass der Zweck der Festnahme und Anhaltung gemäß Abs. 1 durch Anwendung eines gelinderen Mittels erreicht werden kann. § 77 FPG gilt mit der Maßgabe, dass an die Stelle der Schubhaft die Festnahme und Anhaltung gemäß Abs. 1 tritt.
+(4) Die Haft ist schriftlich mit Bescheid vom Bundesamt anzuordnen; dieser ist gemäß § 57 AVG zu erlassen, es sei denn, der Fremde befände sich bei Einleitung des Verfahrens zu seiner Erlassung aus anderem Grund nicht bloß kurzfristig in Haft. Nicht vollstreckte Bescheide gemäß dem ersten Satz gelten 14 Tage nach ihrer Erlassung als widerrufen.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40141955","since":"2014-01-01"} -->
@@ -628,24 +615,28 @@ soweit in den Fällen der Z 3 und 4 nicht ausgeschlossen werden kann, dass der F
 (2) Auf Verlangen eines solchen Festgenommenen ist die konsularische Vertretung seines Heimatstaates unverzüglich von seiner Anhaltung zu unterrichten. § 36 Abs. 4 VStG und § 47 SPG gelten.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40205481","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 42","id":"NOR40278207","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
-**Antragstellung bei einer Sicherheitsbehörde oder bei Organen des öffentlichen Sicherheitsdienstes, Befragung und Befugnis zur erkennungsdienstlichen Behandlung**
-§ 42. (1) Stellt ein Fremder einen Antrag auf internationalen Schutz bei einer Sicherheitsbehörde oder einem Organ des öffentlichen Sicherheitsdienstes, haben die Organe des öffentlichen Sicherheitsdienstes eine erste Befragung gemäß § 19 Abs. 1 AsylG 2005 durchzuführen und den Fremden erkennungsdienstlich zu behandeln, sofern dies nicht bereits erfolgt ist und dieser das 14. Lebensjahr vollendet hat.
-(2) Nach Durchführung der in Abs. 1 genannten Maßnahmen haben die Organe des öffentlichen Sicherheitsdienstes dem Bundesamt das Protokoll der Befragung sowie einen Bericht, aus dem sich Zeit, Ort und Umstände der Antragstellung, Angaben über Hinweise auf die Staatsangehörigkeit und die Reiseroute, insbesondere den Ort des Grenzübertritts, sowie das Ergebnis der erkennungsdienstlichen Behandlung (Abs. 1) und gegebenenfalls einer Durchsuchung (§ 38) ergeben, zu übermitteln und eine Anordnung zur weiteren Vorgangsweise beim Bundesamt einzuholen.
+**Antragstellung bei einer Sicherheitsbehörde oder bei Organen des öffentlichen Sicherheitsdienstes, Informationserhebung und Befugnis zur erkennungsdienstlichen Behandlung**
+§ 42. (1) Stellt ein Fremder einen Antrag auf internationalen Schutz bei einer Sicherheitsbehörde oder einem Organ des öffentlichen Sicherheitsdienstes, haben die Organe des öffentlichen Sicherheitsdienstes den Fremden erkennungsdienstlich zu behandeln, sofern dies nicht bereits erfolgt ist und dieser das 14. Lebensjahr vollendet hat. (Anm. 1)
+(2) Ein Bericht über das Ergebnis der nach Abs. 1 getroffenen Maßnahmen und einer allfälligen Durchsuchung nach § 38 sowie – wenn vorhanden – das Überprüfungsformular nach Art. 17 der Screening-Verordnung sind unverzüglich dem Bundesamt zu übermitteln. Anlässlich dieser Übermittlung ist eine Anordnung zur weiteren Vorgangsweise (§ 43) beim Bundesamt einzuholen.
+(3) Nach Abs. 1 und 2 ist auch vorzugehen, wenn eine andere Behörde oder das Bundesamt die Sicherheitsbehörde von einem bei ihr oder ihm direkt gestellten Antrag auf internationalen Schutz gemäß Art. 27 Abs. 3 der Verfahrensverordnung oder § 6 Abs. 1 AVG unterrichtet oder den Antragsteller an die Sicherheitsbehörde verweist.
+(_____________
+Anm. 1: Art. 4 Z 100 des Asyl- und Migrationspakt-Anpassungsgesetzes – AMPAG, BGBl. I Nr. 39/2026 lautet: „In § 42 Abs. 1 [...] wird die Wortfolge „sofern dies noch nicht erfolgt ist und dieser das 14. Lebensjahr vollendet hat“ durch die Wortfolge „die in Art. 27 Abs. 1 und 4 der Verfahrensverordnung genannten Informationen zu erheben und gegebenenfalls die in Art. 16 Abs. 4 der Asyl- und Migrationsmanagementverordnung erforderlichen Maßnahmen zu setzen“ ersetzt.“. Diese Anordnung konnte nicht eingearbeitet werden.)
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40205482","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 43","id":"NOR40278208","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Anordnung zur weiteren Vorgangsweise**
 § 43. (1) Das Bundesamt hat auf Basis der gemäß § 42 übermittelten Information unverzüglich anzuordnen, dass
-- 1. im Falle eines zum Aufenthalt berechtigten Fremden dieser aufzufordern ist, sich binnen vierzehn Tagen in einer Erstaufnahmestelle oder Regionaldirektion einzufinden oder
+- 1. im Falle eines zum Aufenthalt berechtigten Fremden dieser aufzufordern ist, sich binnen einundzwanzig Tagen in einer Erstaufnahmestelle oder Regionaldirektion einzufinden oder
 - 2. im Falle eines nicht zum Aufenthalt berechtigten Fremden
   - a. dieser zur weiteren Verfahrensführung einer Erstaufnahmestelle, einer Regionaldirektion oder einer Außenstelle vorzuführen ist oder
-  - b. sofern die Vorführung zur weiteren Verfahrensführung nicht erforderlich ist, diesem die kostenlose Anreise in eine bestimmte Betreuungseinrichtung des Bundes zu ermöglichen ist; darüber ist der Fremde in geeigneter Weise zu informieren. § 2 Abs. 1a GVG-B 2005 gilt sinngemäß.
+  - b. sofern die Vorführung zur weiteren Verfahrensführung nicht erforderlich ist, diesem die kostenlose Anreise in eine bestimmte Betreuungseinrichtung des Bundes zu ermöglichen ist; darüber ist der Fremde in geeigneter Weise zu informieren. § 2 Abs. 1b GVG-B 2005 gilt sinngemäß.
+Für Antragsteller im Sinne des § 17 Abs. 3 AsylG 2005 gilt Z 2 lit. b mit der Maßgabe, dass dem Antragsteller die Anreise zu einer bestimmten Organisationseinheit des Bundesamtes, bei der er den Antrag auf internationalen Schutz persönlich einzureichen hat, zu ermöglichen ist.
 (2) Das Bundesamt kann von einer Anordnung gemäß Abs. 1 Z 1 oder 2 absehen, wenn
-- 1. der betreffende Fremde in Schub-, Straf-, Untersuchungs-, oder einer sonstigen Haft angehalten wird oder
-- 2. auf Grund besonderer, nicht vorhersehbarer Umstände die Versorgung des Asylwerbers in einer Betreuungseinrichtung des Bundes nicht möglich ist.
+- 1. der Antragsteller in Schub-, Straf-, Untersuchungs-, oder einer sonstigen Haft angehalten wird oder
+- 2. auf Grund besonderer, nicht vorhersehbarer Umstände die Versorgung des Antragstellers in einer Betreuungseinrichtung des Bundes nicht möglich ist.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40171271","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
@@ -661,61 +652,77 @@ soweit in den Fällen der Z 3 und 4 nicht ausgeschlossen werden kann, dass der F
 (2) Die Befugnisse der §§ 38, 39 und 42 stehen auch dazu ermächtigten Organen der Landespolizeidirektionen (Abs. 1) zu. Für diese Organe gilt die Verordnung des Bundesministers für Inneres, mit der Richtlinien für das Einschreiten der Organe des öffentlichen Sicherheitsdienstes erlassen werden – RLV, BGBl. Nr. 266/1993. § 47 Abs. 2 gilt für diese Organe sinngemäß.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40141960","since":"2014-01-01"} -->
+<!-- {"label":"§ 46","id":"NOR40278209","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Abnahme von Karten**
-§ 46. Die Organe des öffentlichen Sicherheitsdienstes und die Sicherheitsbehörden (§ 4 SPG) sind ermächtigt, Karten gemäß §§ 50 bis 52 AsylG 2005 jedermann abzunehmen, wenn
+§ 46. Die Organe des öffentlichen Sicherheitsdienstes und die Sicherheitsbehörden (§ 4 SPG) sind ermächtigt, Verfahrenskarten gemäß § 50 AsylG 2005 sowie Aufenthaltstitel nach dem 7. Hauptstück des AsylG 2005 oder nach Art. 24 der Statusverordnung jedermann abzunehmen, wenn
 - 1. die Karten entzogen wurden (§ 53 Abs. 1 AsylG 2005);
 - 2. diese zurückzustellen sind (§ 53 Abs. 2 AsylG 2005) oder
 - 3. diese von Personen, für die die Karten nicht ausgestellt wurden, innegehabt werden, es sei denn, es handelt sich um gesetzliche Vertreter von Minderjährigen.
 Abgenommene Karten sind dem Bundesamt vorzulegen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40205483","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 47","id":"NOR40278210","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Ausübung unmittelbarer Zwangsgewalt**
 § 47. (1) Zur Durchsetzung der Befugnisse nach diesem Hauptstück sind die Organe des öffentlichen Sicherheitsdienstes zur Ausübung von unmittelbarer Zwangsgewalt ermächtigt; die Organe des öffentlichen Sicherheitsdienstes haben den Betroffenen die Ausübung unmittelbarer Zwangsgewalt anzudrohen und anzukündigen. Sie haben deren Ausübung zu beenden, sobald der angestrebte Erfolg erreicht wurde, sich zeigt, dass er auf diesem Wege nicht erreicht werden kann oder der angestrebte Erfolg außer Verhältnis zu dem für die Durchsetzung erforderlichen Eingriff steht. Eine Gefährdung des Lebens oder eine nachhaltige Gefährdung der Gesundheit ist jedenfalls unzulässig.
-(2) Wäre zur Durchsetzung einer Befugnis gemäß §§ 38 Abs. 1 Z 3 und 4 und Abs. 2, 39 Abs. 1 sowie 42 Abs. 1 die Überwindung eines Widerstands des Betroffenen erforderlich, haben die ermächtigten Organe des Bundesamtes (§ 2 Abs. 5 BFA-G) ein Organ des öffentlichen Sicherheitsdienstes um die Vornahme der Amtshandlung zu ersuchen.
+(2) Wäre zur Durchsetzung einer Befugnis gemäß §§ 38 Abs. 1 Z 3 und 4 und Abs. 2, 39 Abs. 1 sowie 42 Abs. 1 die Überwindung eines Widerstands des Betroffenen erforderlich, haben die ermächtigten Organe des Bundesamtes (§ 2 Abs. 6 BFA-G) ein Organ des öffentlichen Sicherheitsdienstes um die Vornahme der Amtshandlung zu ersuchen.
+
+## § 48
+<!-- {"label":"§ 48","id":"NOR40278219","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
+
+**Dokumentationspflicht bei Missachtungen von Anordnungen der Unterkunftnahme und Aufenthaltsbeschränkungen**
+§ 48. Im Fall, dass Organe des öffentlichen Sicherheitsdienstes im Rahmen ihrer Befugnisausübung Missachtungen von Anordnungen der Unterkunftnahme gemäß § 15b AsylG 2005 oder Aufenthaltsbeschränkungen gemäß § 15d AsylG 2005 wahrnehmen, haben sie diese zu dokumentieren und dem Bundesamt mitzuteilen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40214619","since":"2021-01-01","amended_by":"BGBl. I Nr. 53/2019"} -->
+<!-- {"label":"§ 49","id":"NOR40278211","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **2. Hauptstück**
 **Rechtsberatung**
-**Rechtsberatung vor dem Bundesamt**
-§ 49. (1) Fremden kann in offenen Verfahren im Zuständigkeitsbereich des Bundesamtes (§ 3 Abs. 2) eine kostenlose Rechtsberatung nach Maßgabe der faktischen Möglichkeiten gewährt werden. Die Rechtsberatung von Asylwerbern umfasst die Unterstützung bei der Beischaffung eines Dolmetschers und die Beratung über ihr Asylverfahren und ihre Aussichten auf Zuerkennung des Status des Asylberechtigten oder des subsidiär Schutzberechtigten. Auf eine Rechtsberatung besteht, ausgenommen in den Fällen des § 10 Abs. 3, 5 und 6 sowie des § 29 Abs. 4 AsylG 2005, kein Rechtsanspruch. Erfolgt keine Rechtsberatung, so sind dem Fremden auf sein Verlangen rechts- und verfahrenstechnische Auskünfte kostenlos zu erteilen.
-(2) Die Rechtsberatung und, soweit eine solche nicht gewährt wird, die Erteilung rechts- und verfahrenstechnischer Auskünfte, haben nur in den Amtsstunden des Bundesamtes zu erfolgen.
-(3) Bei unbegleiteten minderjährigen Asylwerbern hat der Rechtsberater als gesetzlicher Vertreter im Zulassungsverfahren bei jeder Befragung und jeder Einvernahme teilzunehmen.
+**Rechtsauskunft und Verfahrensvertretung vor dem Bundesamt**
+§ 49. (1) Ein Ersuchen um Rechtsauskunft gemäß Art. 21 Abs. 2 der Asyl- und Migrationsmanagementverordnung oder Art. 15 Abs. 2 der Verfahrensverordnung ist an das Bundesamt zu richten. Die Erteilung der Rechtsauskunft hat grundsätzlich während der Amtsstunden des Bundesamtes zu erfolgen.
+(2) Unbegleiteten Minderjährigen, die einen Antrag auf internationalen Schutz gestellt haben, ist spätestens bei der Registrierung des Antrags (Art. 27 der Verfahrensverordnung, § 17 AsylG 2005) mitzuteilen, dass ihnen nach Maßgabe des Art. 23 der Asyl- und Migrationsmanagementverordnung und des Art. 23 der Verfahrensverordnung kostenlos ein Vertreter im weiteren Verfahren (Verfahrensvertreter) beigegeben wird.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40264675","since":"2025-07-01","amended_by":"BGBl. I Nr. 134/2024"} -->
+<!-- {"label":"§ 52","id":"NOR40278174","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
-**Rechtsberatung vor dem Bundesverwaltungsgericht**
-§ 52. (1) Das Bundesamt hat den Fremden oder Asylwerber bei Erlassung einer Entscheidung, ausgenommen Entscheidungen nach § 53 BFA-VG, §§ 19, 76 bis 78 AVG, §§ 46 Abs. 2 bis 2b, 60 Abs. 1 und 2, 69 Abs. 2, 88 bis 94 FPG und nach dem VVG, oder einer Aktenvorlage gemäß § 16 Abs. 2 VwGVG, schriftlich darüber zu informieren, dass ihm kostenlos ein Rechtsberater amtswegig zur Seite gestellt wird. Zugleich hat das Bundesamt den bestellten Rechtsberater oder die Bundesagentur für Betreuungs- und Unterstützungsleistungen Gesellschaft mit beschränkter Haftung davon in Kenntnis zu setzen.
-(2) Rechtsberater unterstützen und beraten Fremde oder Asylwerber jedenfalls beim Einbringen einer Beschwerde und im Beschwerdeverfahren gemäß Abs. 1 vor dem Bundesverwaltungsgericht, sowie bei der Beischaffung eines Dolmetschers. Rechtsberater haben ihre Beratungstätigkeit gesetzmäßig und nach bestem Wissen durchzuführen und den Beratenen die Erfolgsaussicht ihres Vorbringens oder ihrer Beschwerde darzulegen. Auf deren Ersuchen haben sie die betreffenden Fremden oder Asylwerber auch im Verfahren, einschließlich einer mündlichen Verhandlung, zu vertreten. Im Fall der Erlassung eines Schubhaftbescheides bezieht sich die Beratung und Vertretung durch den Rechtsberater auch auf die unmittelbar vorangegangene Festnahme und Anhaltung nach diesem Bundesgesetz.
+**Rechtsberatung und -vertretung vor dem Bundesverwaltungsgericht**
+§ 52. (1) Über seine Informationspflichten gemäß Art. 19 Abs. 1 lit. l der Asyl- und Migrationsmanagementverordnung und Art. 8 Abs. 2 lit. d der Verfahrensverordnung hinaus hat das Bundesamt den Fremden oder Antragsteller bei Erlassung einer Entscheidung nach § 3 Abs. 2 Z 3 bis 6 oder 9 oder nach dem VVG schriftlich darüber zu informieren, dass ihm die Möglichkeit offensteht, auf Ersuchen kostenlose Rechtsberatung im Beschwerdeverfahren in Anspruch zu nehmen. Zugleich hat es ihn an die Bundesagentur zu verweisen. Ein Ersuchen um Rechtsberatung in einer Angelegenheit gemäß dem ersten Satz ist an die Bundesagentur zu richten.
+(2) Abs. 1 gilt nicht bei Entscheidungen gemäß §§ 46 Abs. 2 bis 2b, 60 Abs. 1 und 2 sowie 69 Abs. 2 FPG.
+(3) Rechtsberater unterstützen und beraten Fremde oder Antragsteller jedenfalls beim Einbringen einer Beschwerde und im Beschwerdeverfahren gemäß Abs. 1 vor dem Bundesverwaltungsgericht, sowie bei der Beischaffung eines Dolmetschers. Rechtsberater haben ihre Beratungstätigkeit gesetzmäßig und nach bestem Wissen durchzuführen und den Beratenen die Erfolgsaussicht ihres Vorbringens oder ihrer Beschwerde darzulegen. Auf deren Ersuchen haben sie die betreffenden Fremden oder Antragsteller auch im Verfahren, einschließlich einer mündlichen Verhandlung, zu vertreten. Im Fall der Erlassung eines Schubhaftbescheides bezieht sich die Beratung und Vertretung durch den Rechtsberater auch auf die unmittelbar vorangegangene Festnahme und Anhaltung nach diesem Bundesgesetz, in den Fällen des § 18 Abs. 1 oder 3 auch auf den Antrag auf Verbleib oder auf Aussetzung des Vollzugs der Überstellungsentscheidung.(Anm. 1)
+(__________
+Anm. 1: Art. 4 Z 113 des Asyl- und Migrationspakt-Anpassungsgesetzes – AMPAG, BGBl. I Nr. 39/2026 lautet: „In § 52 Abs. 3 (neu) wird im ersten und im zweiten Satz jeweils das Wort „Asylwerber“ durch das Wort „Antragsteller“ ersetzt;[...].“. Offensichtlich gemeint ist „im ersten und im dritten Satz…“, vgl. Parlamentarische Materialien – Textgegenüberstellung S. 101.)
 
 ## § 52a
-<!-- {"label":"§ 52a","id":"NOR40227017","since":"2021-01-01","amended_by":"BGBl. I Nr. 145/2020"} -->
+<!-- {"label":"§ 52a","id":"NOR40278212","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
-**Rückkehrberatung und Rückkehrhilfe**
-§ 52a. (1) Einem Fremden kann in jedem Stadium seines Verfahrens Rückkehrberatung gewährt werden. Die Rückkehrberatung umfasst die Abklärung der Perspektiven während und nach Abschluss des Verfahrens. Die Rückkehrhilfe umfasst jedenfalls die notwendigen Kosten der Rückreise (§ 12 Abs. 2 GVG-B 2005).
-(2) Ein Rückkehrberatungsgespräch ist verpflichtend in Anspruch zu nehmen, wenn
+**Rückkehrberatung, Rückkehrhilfe und Reintegrationsunterstützung**
+§ 52a. (1) Ein im Bundesgebiet aufhältiger Fremder kann unabhängig von seinem Aufenthaltsstatus Rückkehrberatung durch die Rückkehrberatungsstellen der Bundesagentur in Anspruch nehmen. Die Rückkehrberatung umfasst die Abklärung der Perspektiven, Pflichten und Folgen allfälliger Pflichtverletzungen vor, während und nach Abschluss des Verfahrens.
+(2) Ein Fremder, der ein Rückkehrberatungsgespräch gemäß Abs. 3 in Anspruch nimmt, hat gegenüber der Rückkehrberatungsstelle eine Erklärung über seine Rückkehrbereitschaft abzugeben; in den übrigen Fällen (Abs. 4 oder 5) kann er eine solche Erklärung abgeben. Mit dem Fremden kann hierüber eine Niederschrift aufgenommen werden, die nähere Angaben über den weiteren Ablauf, allfällige Mitwirkungspflichten und den zeitlichen Rahmen der freiwilligen Ausreise enthalten kann.
+(3) Ein Rückkehrberatungsgespräch ist verpflichtend in Anspruch zu nehmen, wenn
 - 1. gegen einen unrechtmäßig aufhältigen Drittstaatsangehörigen eine Rückkehrentscheidung – wenn auch nicht rechtskräftig – erlassen wird,
-- 2. gegen einen rechtmäßig aufhältigen Drittstaatsangehörigen eine Rückkehrentscheidung durchsetzbar oder rechtskräftig wird,
-- 3. einem Asylwerber eine Mitteilung nach § 29 Abs. 3 Z 4 bis 6 AsylG 2005 ausgefolgt wird oder
-- 4. gegen einen Asylwerber eine Rückkehrentscheidung durchführbar oder rechtskräftig wird.
+- 2. gegen einen rechtmäßig aufhältigen Drittstaatsangehörigen eine Rückkehrentscheidung durchsetzbar wird,
+- 3. gegen einen unrechtmäßig aufhältigen Drittstaatsangehörigen eine Rückkehrentscheidung durchsetzbar wird oder
+- 4. gegen einen Antragsteller eine Rückkehrentscheidung durchsetzbar wird.
 Wenn das Asylverfahren beschleunigt geführt wird (§ 27a AsylG 2005) oder beabsichtigt ist, gegen den Asylwerber oder Fremden eine Rückkehrentscheidung zu erlassen, so kann eine Rückkehrberatung bereits in einem früheren Verfahrensstadium mit Verfahrensanordnung angeordnet werden. Darüber hinaus sind Rückkehrberatungsstellen ermächtigt, Fremden, gegen die eine Rückkehrentscheidung – wenn auch nicht rechtskräftig – erlassen wurde, weitere Rückkehrberatungsgespräche anzubieten. Fremde sind im Falle eines nachweislich angebotenen Rückkehrberatungsgesprächs verpflichtet, dieses in Anspruch zu nehmen.
-(2a) Das Bundesamt hat ein Informationsblatt zur Rückkehrberatung zu erstellen. Dieses ist beim Bundesamt und beim Bundesverwaltungsgericht bereitzuhalten. Wird in den Fällen des Abs. 2 Z 2 oder 4 die Rückkehrentscheidung aufgrund eines Beschlusses gemäß § 18 Abs. 5 durchführbar oder aufgrund der Entscheidung des Bundesverwaltungsgerichtes im Beschwerdeverfahren durchsetzbar, so hat das Bundesverwaltungsgericht dem Fremden das Informationsblatt gemeinsam mit dieser Entscheidung zuzustellen.
-(3) Die zuständige Rückkehrberatungsstelle hat auf Nachfrage der zuständigen Landespolizeidirektion im Verwaltungsstrafverfahren nach § 120 Abs. 1b FPG, dem Bundesamt oder dem Bundesverwaltungsgericht darüber Auskunft zu geben, ob und mit welchem Ergebnis ein Rückkehrberatungsgespräch stattgefunden hat.
-(4) Entschließt sich der Fremde dazu, die ihm angebotene Rückkehrhilfe anzunehmen und auszureisen, kann ihm vor der Ausreise finanzielle Unterstützung gewährt werden (§ 12 GVG-B 2005).
+(4) Eine Rückkehrberatung kann bei Bedarf bereits in einem früheren Verfahrensstadium mit Verfahrensanordnung angeordnet werden, wenn
+- 1. das Asylverfahren beschleunigt geführt wird (Art. 42 der Verfahrensverordnung),
+- 2. beabsichtigt ist, gegen den Antragsteller oder Fremden eine aufenthaltsbeendende Maßnahme zu erlassen, oder
+- 3. ein Verfahren zum Entzug des internationalen Schutzes nach Kapitel IV der Verfahrensverordnung eingeleitet wird.
+(5) Das Bundesamt und die Rückkehrberatungsstellen sind ermächtigt, Fremden, gegen die eine Rückkehrentscheidung – wenn auch nicht rechtskräftig – erlassen wurde, weitere Rückkehrberatungsgespräche anzubieten. Fremde sind im Falle eines nachweislich angebotenen Rückkehrberatungsgesprächs verpflichtet, dieses in Anspruch zu nehmen.
+(6) Fremde haben ein verpflichtendes Rückkehrberatungsgespräch (Abs. 3, 4 oder 5) unverzüglich, längstens binnen zehn Tagen ab Entstehen der Verpflichtung in Anspruch zu nehmen. Wird bei Erlassung einer Rückkehrentscheidung eine Frist für die freiwillige Ausreise nicht eingeräumt, so ist das Rückehrberatungsgespräch spätestens am nächsten Werktag in Anspruch zu nehmen. Das Bundesamt hat die Rückkehrberatungsstellen von allen nach dem ersten oder zweiten Satz bestehenden Verpflichtungen, einschließlich des Verpflichtungsgrundes, in Kenntnis zu setzen.
+(7) Das Bundesamt hat ein Informationsblatt zur Verpflichtung zur Rückkehrberatung zu erstellen. Dieses ist beim Bundesamt und beim Bundesverwaltungsgericht bereitzuhalten. Wird in den Fällen des Abs. 3 Z 2 bis 4 die Rückkehrentscheidung aufgrund einer Entscheidung des Bundesverwaltungsgerichtes durchsetzbar, so hat das Bundesverwaltungsgericht dem Fremden das Informationsblatt gemeinsam mit dieser Entscheidung zuzustellen. In den übrigen Fällen ist das Informationsblatt vom Bundesamt auszufolgen.
+(8) Die zuständige Rückkehrberatungsstelle hat das Bundesamt, in den Fällen des Abs. 7 dritter Satz das Bundesverwaltungsgericht darüber zu informieren, ob und gegebenenfalls mit welchem Inhalt und Ergebnis ein Rückkehrberatungsgespräch stattgefunden hat. Das Ergebnis eines Rückkehrberatungsgespräches umfasst alle verfahrensrelevanten Informationen für den Rückkehrprozess, jedenfalls die Information und Begründung über die Rückkehrwilligkeit oder -unwilligkeit und die weitere Vorgehensweise. Hat ein zur Ausreise verpflichteter Fremder im Rahmen einer verpflichtenden Rückkehrberatung erklärt, nicht rückkehrbereit zu sein (Abs. 2 erster Satz), oder eine verpflichtende Rückkehrberatung nicht oder nicht fristgerecht (Abs. 6) in Anspruch genommen, so ist davon die zuständige Landespolizeidirektion in Kenntnis zu setzen, soweit dies für die Einleitung eines Verwaltungsstrafverfahrens nach § 120 Abs. 1b FPG erforderlich ist.
+(9) Einem zur dauerhaften freiwilligen Rückkehr in das Herkunftsland oder einen sonst in Betracht kommenden Zielstaat bereiten, im Bundesgebiet aufhältigen Fremden kann unabhängig von seinem Aufenthaltsstatus Rückkehrhilfe gewährt werden. Die Rückkehrhilfe kann die organisatorische Unterstützung der Ausreise und bei Bedürftigkeit finanzielle Unterstützung, wie beispielsweise Übernahme der Reisekosten und sonstige Geld- oder Sachleistungen umfassen, wobei finanzielle Unterstützung nur einmalig gewährt werden kann. Im besonderen Bedarfsfall kann eingeschränkte Rückkehrhilfe auch bei zwangsweiser Außerlandesbringung gewährt werden.
+(10) Einem Fremden kann bei dauerhafter Rückkehr in das Herkunftsland oder einen sonst in Betracht kommenden Zielstaat Reintegrationsunterstützung durch das Bundesamt gewährt werden.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40171276","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 53","id":"NOR40278213","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **3. Hauptstück**
 **Kosten**
 **Kostenersatz**
-§ 53. (1) Es sind folgende Kosten, die dem Bund entstehen, von dem Fremden – soweit dem nicht Art. 30 Dublin-Verordnung entgegensteht – zu ersetzen:
+§ 53. (1) Es sind folgende Kosten, die dem Bund entstehen, von dem Fremden – soweit dem nicht Art. 47 der Asyl- und Migrationsmanagementverordnung entgegensteht – zu ersetzen:
 - 1. Kosten, die bei der Durchsetzung einer aufenthaltsbeendenden Maßnahme nach dem 8. Hauptstück des FPG entstehen,
 - 2. Dolmetschkosten im Rahmen von Verfahrenshandlungen gemäß dem 7. und 8. Hauptstück des FPG.
 (2) Wer einen Fremden entgegen § 3 Abs. 1 AuslBG beschäftigt, hat im Fall der Erlassung einer Rückkehrentscheidung gemäß §§ 52 iVm 53 Abs. 1 und 2 Z 7 FPG gegen diesen Fremden, die Kosten gemäß Abs. 1 zu ersetzen. Der Hauptauftragnehmer und alle Unterauftragnehmer haften solidarisch, soweit sie wissentlich die Beschäftigung des Fremden durch einen Unterauftragnehmer entgegen § 3 Abs. 1 AuslBG geduldet haben oder der Hauptauftragnehmer seiner Überwachungspflicht gemäß § 26 Abs. 6 AuslBG nicht nachgekommen ist.
@@ -732,13 +739,13 @@ Wenn das Asylverfahren beschleunigt geführt wird (§ 27a AsylG 2005) oder beabs
 § 54. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen in männlicher Form angeführt sind, beziehen sie sich auf Männer und Frauen in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40141969","since":"2014-01-01"} -->
+<!-- {"label":"§ 55","id":"NOR40278214","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Verweisungen**
-§ 55. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+§ 55. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze oder auf unmittelbar anwendbare Vorschriften des Unionsrechts verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40271253","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 56","id":"NOR40278215","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Inkrafttreten**
 § 56. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2014 in Kraft.
@@ -760,6 +767,7 @@ Wenn das Asylverfahren beschleunigt geführt wird (§ 27a AsylG 2005) oder beabs
 (17) § 10 Abs. 3 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2020 tritt mit 1. Juli 2022 in Kraft und mit Ablauf des 30. Juni 2023 außer Kraft. Mit dem Außerkrafttreten des § 10 Abs. 3 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2020 tritt § 10 Abs. 3 und 6 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 29/2020 wieder in Kraft. § 29 Abs. 4 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (18) § 52 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2019 tritt mit 1. Juli 2025 wieder in Kraft. Zugleich tritt § 52 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2024 in Kraft.
 (19) § 24 Abs. 3a in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
+(20) § 1, § 2 Abs. 2, § 3 Abs. 2, § 4a samt Überschrift, § 5, § 7 Abs. 1 Z 5, § 8, § 9 Abs. 1 und 3, § 10 Abs. 3, § 11 Abs. 1, 2, 5 und 7, § 12, § 12a, die Überschrift des § 13 und dessen Abs. 1, 3, 5 und 6, § 14, § 16, die §§ 18 und 19 samt Überschriften, § 20 Abs. 1, § 21 Abs. 2, 2a, 3, 4, 6a und 8 bis 10, § 22 samt Überschrift, § 24 Abs. 1, § 25 Abs. 4 und 5, der Schlussteil sowie die Z 20 des § 27 Abs. 1, § 28 Abs. 1 und 4a, § 29 Abs. 1 Z 6, 7, 15 bis 20, § 30 Abs. 6, § 31 Abs. 2 Z 2, § 33 Abs. 4 und 5, § 34 Abs. 3 bis 8, § 35a Abs. 1, § 38 Abs. 2, § 39 Abs. 1, 1b, 1c und 3, § 40 Abs. 2 und 6, die §§ 40a und 42 samt Überschriften, § 43, § 46, § 47 Abs. 2, die §§ 48 bis 52a samt Überschriften, § 53 Abs. 1, § 55 und § 58 Abs. 7 bis 10 sowie die Änderungen des Inhaltsverzeichnisses in der Fassung des Asyl- und Migrationspakt-Anpassungsgesetzes, BGBl. I Nr. 39/2026, treten mit 12. Juni 2026 in Kraft. Gleichzeitig treten § 10 Abs. 4 bis 6, § 17 samt Überschrift, § 30 Abs. 3 und § 40 Abs. 2 Z 3 in der Fassung vor Inkrafttreten des genannten Bundesgesetzes außer Kraft.
 (___________
 Anm. 1: Als Zeitpunkt wurde der 7.3.2023 festgelegt, vgl. Durchführungsbeschluss (EU) 2023/201 der Europäischen Kommission.)
 
@@ -774,7 +782,7 @@ Anm. 1: Als Zeitpunkt wurde der 7.3.2023 festgelegt, vgl. Durchführungsbeschlus
 - 4. im Übrigen der Bundesminister für Inneres.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40214623","since":"2021-01-01","amended_by":"BGBl. I Nr. 53/2019"} -->
+<!-- {"label":"§ 58","id":"NOR40278216","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Übergangsbestimmungen**
 § 58. (1) Fremdenpolizeibehörden nach dem FPG in der Fassung vor dem Bundesgesetz BGBl. I Nr. 87/2012 bleiben für Daten, die in ihrem Auftrag im Zentralen Fremdenregisters gemäß § 101 FPG in der Fassung vor dem Bundesgesetz BGBl. I Nr. 87/2012 verarbeitet werden, auch ab 1. Jänner 2014 Auftraggeber gemäß § 4 Z 4 Datenschutzgesetz 2000 (DSG 2000), mit der Maßgabe, dass das dem jeweiligen Datum zugrundeliegende Verfahren vor dem 1. Jänner 2014 rechtskräftig abgeschlossen ist. Ist ab dem 1. Jänner 2014 eine Änderung Berichtigung oder Löschung dieser Daten von Amts wegen oder auf Antrag vorzunehmen, so trifft diese Verpflichtung die Behörden nach diesem Bundesgesetz und dem FPG in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2013 als neue Auftraggeber gemäß § 4 Z 4 DSG 2000. Die Frist gemäß § 27 Abs. 4 DSG 2000 beginnt mit Eingang des Antrages bei der nunmehr zuständigen Behörde.
@@ -783,3 +791,7 @@ Anm. 1: Als Zeitpunkt wurde der 7.3.2023 festgelegt, vgl. Durchführungsbeschlus
 (4) Ab dem 20. Juli 2015 vom Bundesamt erlassene Bescheide und ab dem 20. Juli 2015 vom Bundesverwaltungsgericht ausgefertigte Erkenntnisse oder Beschlüsse sind gemäß § 3 Abs. 3 in der Fassung des Bundesgesetzes BGBl I Nr. 70/2015 vom Bundesamt zu vollstrecken. Die Vollstreckung der vor dem 20. Juli 2015 erlassenen Bescheide und ausgefertigten Erkenntnisse oder Beschlüsse richtet sich nach der Rechtslage vor Inkrafttreten des Bundesgesetzes BGBl I Nr. 70/2015.
 (5) § 21 Abs. 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2017 gilt für Beschwerdeverfahren, die mit Ablauf des 31. Mai 2018 bereits anhängig waren, auch nach dem 31. Mai 2018 weiter.
 (6) Rechtsberatung sowie Rückkehrberatung und Rückkehrhilfe, die nach den Bestimmungen dieses Bundesgesetzes in der Fassung vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 53/2019 gewährt wurden, gelten als Rechtsberatung sowie Rückkehrberatung und Rückkehrhilfe nach diesem Bundesgesetz in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2019.
+(7) Entscheidungen auf Grund dieses Bundesgesetzes, die nach der Rechtslage vor Inkrafttreten des Asyl- und Migrationspakt-Anpassungsgesetzes ergangen sind, behalten ihre Gültigkeit und begründen in Verfahren, die in derselben Sache nach dem 12. Juni 2026 anhängig werden, den Zurückweisungs- oder Ablehnungstatbestand der entschiedenen Sache (§ 68 AVG oder Art. 38 Abs. 2 der Verfahrensverordnung).
+(8) Alle Asylverfahren, deren verfahrenseinleitender Antrag vor dem 12. Juni 2026 eingebracht worden ist, und alle vor diesem Stichtag eingeleiteten Aberkennungsverfahren sind vom Bundesamt oder vom Bundesverwaltungsgericht nach der Rechtslage vor Inkrafttreten des Asyl- und Migrationspakt-Anpassungsgesetzes mit der Maßgabe zu Ende zu führen, dass § 12 in der Fassung jenes Bundesgesetzes auch in solchen Verfahren anzuwenden ist, die inhaltlichen Voraussetzungen der Zuerkennung und des Entzugs des internationalen Schutzes sich nach der Statusverordnung richten, bei Nichtzuerkennung oder Entzug des Status subsidiären Schutzes auch die Erteilung eines Aufenthaltstitels gemäß § 54a AsylG 2005 in der Fassung jenes Bundesgesetzes zu prüfen und die Befreiung von Gebühren, Verwaltungsabgaben und Barauslagen nach § 70 AsylG 2005 in der Fassung jenes Bundesgesetzes zu beurteilen ist.
+(9) § 46 in der Fassung des Asyl- und Migrationspakt-Anpassungsgesetzes ist auf Karten im Sinne des § 75 Abs. 37 erster Satz AsylG 2005 sinngemäß anzuwenden.
+(10) An die Stelle der Rechtsberatung vor dem Bundesamt, die vor Inkrafttreten des Asyl- und Migrationspakt-Anpassungsgesetzes angeboten wurde, tritt ab dem 12. Juni 2026 die Rechtsauskunft im Sinne des III. Abschnittes des II. Kapitels der Verfahrensverordnung. Rechtsberatung vor dem Bundesverwaltungsgericht, Rückkehrberatung und Rückkehrhilfe, die vor dem 12. Juni 2026 angeboten, gewährt oder in Anspruch genommen wurden, gelten ab diesem Tag als Rechtsberatung vor dem Bundesverwaltungsgericht, Rückkehrberatung und Rückkehrhilfe nach diesem Bundesgesetz in der Fassung des Asyl- und Migrationspakt-Anpassungsgesetzes.
