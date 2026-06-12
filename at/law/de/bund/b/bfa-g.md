@@ -19,15 +19,16 @@ language_status: "official"
 § 1. Das Bundesamt für Fremdenwesen und Asyl (Bundesamt) besteht als eine dem Bundesminister für Inneres unmittelbar nachgeordnete Behörde mit bundesweiter Zuständigkeit.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40205488","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40278113","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Organisation**
-§ 2. (1) An der Spitze des Bundesamtes steht der Direktor. Im Fall seiner Verhinderung sind die Aufgaben von einem seiner beiden Stellvertreter wahrzunehmen.
-(2) Das Bundesamt hat seinen Sitz in Wien und jeweils eine Regionaldirektion in jedem Bundesland. Darüber hinaus kann der Direktor des Bundesamtes Außenstellen der Regionaldirektionen einrichten, um alle anfallenden Verfahren in verwaltungsökonomischer Weise und ohne unnötigen Verzug durchführen und abschließen zu können.
-(3) Die Zahl der Organisationseinheiten im Bundesamt, in den Regionaldirektionen und in den Außenstellen sowie die Aufteilung der Geschäfte in diesen, sind in einer vom Direktor zu erlassenden Geschäftseinteilung im Interesse einer raschen und zweckmäßigen Geschäftsbehandlung festzulegen.
-(4) Der Direktor hat durch Ausbildung und berufsbegleitende Fortbildung der Mitarbeiter des Bundesamtes deren Qualifikation sicherzustellen.
-(5) Der Direktor des Bundesamtes kann Bedienstete zur Ausübung von gemäß §§ 38 Abs. 1 Z 3 und 4 und Abs. 2, 39 Abs. 1 und 42 Abs. 1 BFA-Verfahrensgesetzes (BFA-VG), BGBl. I Nr. 87/2012 vorgesehener Befehls- und Zwangsgewalt ermächtigen, sofern diese dafür geeignet und besonders geschult sind. Für diese Organe gilt die Verordnung des Bundesministers für Inneres, mit der Richtlinien für das Einschreiten der Organe des öffentlichen Sicherheitsdienstes erlassen werden – RLV, BGBl. Nr. 266/1993.
-(6) Die Organe des öffentlichen Sicherheitsdienstes haben das Bundesamt bei der Erfüllung seiner Aufgaben, insbesondere durch Wahrnehmung der ihnen gemäß §§ 36 bis 47 BFA-VG eingeräumten Aufgaben und Befugnisse, zu unterstützen.
+§ 2. (1) An der Spitze des Bundesamtes steht der Direktor. Im Fall seiner Verhinderung sind die Aufgaben von seinem Stellvertreter wahrzunehmen.
+(2) Das Bundesamt hat seinen Sitz in Wien. Es kann in jedem Bundesland eine Regionaldirektion eingerichtet werden. Darüber hinaus kann der Direktor des Bundesamtes Außenstellen der Regionaldirektionen einrichten, um alle anfallenden Verfahren in verwaltungsökonomischer Weise und ohne unnötigen Verzug durchführen und abschließen zu können.
+(3) Die Zahl der Organisationseinheiten im Bundesamt, in den Regionaldirektionen und in den Außenstellen sowie die Aufteilung der Geschäfte in diesen, sind in einer vom Direktor zu erlassenden Geschäftseinteilung im Interesse einer raschen und zweckmäßigen Geschäftsbehandlung festzulegen. Die formale Behandlung der vom Bundesamt zu besorgenden Geschäfte ist vom Direktor in der Kanzleiordnung (Büroordnung) festzulegen.
+(4) Der Direktor hat festzulegen, wem die Genehmigung von Entscheidungen im Rahmen der Geschäftseinteilung zukommt, in welchen Angelegenheiten die Genehmigung dem Behördenleiter vorbehalten ist und wem die Genehmigung im Falle der Verhinderung obliegt (Geschäftsordnung). Hierbei kann im Interesse einer raschen Geschäftsbehandlung auch vorgesehen werden, dass der von der Geschäftsordnung Ermächtigte andere besonders geeignete Bedienstete mit der Genehmigung bestimmter Angelegenheiten betrauen kann.
+(5) Der Direktor hat durch Ausbildung und berufsbegleitende Fortbildung der Mitarbeiter des Bundesamtes deren Qualifikation und die Umsetzung diesbezüglicher Qualitätssicherungsmaßnahmen sicherzustellen. Die Mitarbeiter des Bundesamtes sind zur Teilnahme an Ausbildungs- und regelmäßigen Fortbildungsmaßnahmen verpflichtet.
+(6) Der Direktor des Bundesamtes kann Bedienstete zur Ausübung von gemäß §§ 38 Abs. 1 Z 3 und 4 und Abs. 2, 39 Abs. 1 und 42 Abs. 1 des BFA-Verfahrensgesetzes (BFA-VG), BGBl. I Nr. 87/2012 vorgesehener Befehls- und Zwangsgewalt ermächtigen, sofern diese dafür geeignet und besonders geschult sind. Für diese Organe gilt die Verordnung des Bundesministers für Inneres, mit der Richtlinien für das Einschreiten der Organe des öffentlichen Sicherheitsdienstes erlassen werden – RLV, BGBl. Nr. 266/1993.
+(7) Die Organe des öffentlichen Sicherheitsdienstes haben das Bundesamt bei der Erfüllung seiner Aufgaben, insbesondere durch Wahrnehmung der ihnen gemäß §§ 36 bis 47 BFA-VG eingeräumten Aufgaben und Befugnisse, zu unterstützen.
 
 ## § 2a
 <!-- {"label":"§ 2a","id":"NOR40148935","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
@@ -39,7 +40,7 @@ language_status: "official"
 (4) Die zugewiesenen Bediensteten der Länder und der Gemeinde Wien bleiben hinsichtlich ihrer dienst- und besoldungsrechtlichen Stellung jeweils Bedienstete des zuweisenden Bundeslandes oder der zuweisenden Gemeinde Wien. Die Diensthoheit der Länder (Art. 21 Abs. 3 B-VG) oder der Gemeinde Wien über die dem Bund zugewiesenen Bediensteten bleibt unberührt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40141908","since":"2014-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40278114","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Zuständigkeiten**
 § 3. (1) Dem Bundesamt obliegt
@@ -47,7 +48,7 @@ language_status: "official"
 - 2. die Vollziehung des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100,
 - 3. die Vollziehung des 7., 8. und 11. Hauptstückes des Fremdenpolizeigesetzes 2005 (FPG), BGBl. I Nr. 100 und
 - 4. die Vollziehung des Grundversorgungsgesetzes – Bund 2005, BGBl. I Nr. 100.
-(2) Das Bundesamt ist – bezogen auf Einzelfälle – die für einen Informationsaustausch mit jenen Staaten zuständige Behörde, mit denen die Dublin-Verordnung (§ 2 Abs. 1 Z 8 AsylG 2005) oder ein Vertrag über die Zuständigkeit zur Prüfung eines Asylantrages oder eines Antrages auf internationalen Schutz anwendbar ist.
+(2) Das Bundesamt ist – bezogen auf Einzelfälle – die für einen Informationsaustausch mit jenen Staaten zuständige Behörde, mit denen die Asyl- und Migrationsmanagementverordnung (§ 2 Abs. 1 Z 6 AsylG 2005) oder ein Vertrag über die Zuständigkeit zur Prüfung eines Asylantrages oder eines Antrages auf internationalen Schutz anwendbar ist.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40141909","since":"2014-01-01"} -->
@@ -56,13 +57,13 @@ language_status: "official"
 § 4. Der Bundesminister für Inneres ist ermächtigt, mit Verordnung Erstaufnahmestellen einzurichten. Diese sind Teil des Bundesamtes.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40171013","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 5","id":"NOR40278115","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Staatendokumentation**
 § 5. (1) Das Bundesamt hat eine Staatendokumentation zu führen, in der für das Verfahren vor dem Bundesamtrelevante Tatsachen zur Situation in den betreffenden Staaten samt den Quellen festzuhalten sind.
 (2) Zweck der Staatendokumentation ist insbesondere die Sammlung von Tatsachen, die relevant sind
 - 1. für die Beurteilung, ob Tatsachen vorliegen, die auf die Gefahr von Verfolgung im Sinne des AsylG 2005 in einem bestimmten Staat schließen lassen;
-- 2. für die Beurteilung der Glaubwürdigkeit der Angaben von Asylwerbern und Fremden und
+- 2. für die Beurteilung der Glaubwürdigkeit der Angaben von Antragstellern und Fremden und
 - 3. für die Entscheidung, ob ein bestimmter Staat sicher im Sinne der §§ 4 oder 4a AsylG 2005 oder im Sinne der des § 19 BFA-VG ist.
 Die gesammelten Tatsachen sind länderspezifisch zusammenzufassen, nach objektiven Kriterien wissenschaftlich aufzuarbeiten (allgemeine Analyse) und in allgemeiner Form zu dokumentieren. Die Dokumentation ist in Bezug auf Fakten, die nicht oder nicht mehr den Tatsachen entsprechen, zu berichtigen. Eine allenfalls auf diese Tatsachen aufbauende Analyse ist richtig zu stellen.
 (3) Das Bundesverwaltungsgericht, die Gerichtshöfe des öffentlichen Rechts und der Bundesminister für Justiz sind berechtigt, das Bundesamt im Rahmen der Staatendokumentation um die Sammlung von verfügbaren Informationen und die Auswertung von vorhandenen oder zu sammelnden Informationen zu einer bestimmten Frage im Wege der Amtshilfe zu ersuchen. Das Bundesamt hat diesem Ersuchen zu entsprechen.
@@ -103,7 +104,7 @@ unentgeltlich zur Verfügung. Andere Behörden oder Personen haben für die Ausk
 § 7. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40205489","since":"2018-08-15","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 8","id":"NOR40278116","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Inkrafttreten**
 § 8. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2014 in Kraft.
@@ -111,6 +112,7 @@ unentgeltlich zur Verfügung. Andere Behörden oder Personen haben für die Ausk
 (3) Die Anordnungen des Bundesgesetzes BGBl. I Nr. 68/2013 sind so zu verstehen, dass sie sich auf jene Fassung dieses Bundesgesetzes beziehen, die es durch das Fremdenbehördenneustrukturierungsgesetz – FNG, BGBl. I Nr. 87/2012, erhalten würde.
 (4) Die § 2 Abs. 5 und 6 sowie § 5 Abs. 2 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2015 treten mit 20. Juli 2015 in Kraft.
 (5) Die §§ 2 Abs. 5 und 5a samt Überschrift sowie der Eintrag im Inhaltsverzeichnis zu § 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018 treten mit 1. September 2018 in Kraft.
+(6) Die §§ 2 Abs. 1 bis 7, 3 Abs. 2 und 5 Abs. 2 Z 2 in der Fassung des Asyl- und Migrationspakt-Anpassungsgesetzes, BGBl. I Nr. 39/2026, treten mit 12. Juni 2026 in Kraft.
 
 ## § 9a
 <!-- {"label":"§ 9a","id":"NOR40148936","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->

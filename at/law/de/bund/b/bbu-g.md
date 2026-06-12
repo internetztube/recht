@@ -26,19 +26,20 @@ language_status: "official"
 (6) Der Sitz der Bundesagentur ist Wien. Das Geschäftsjahr ist das Kalenderjahr. Die Bundesagentur ist berechtigt, ihrer Firma das Bundeswappen beizusetzen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40215343","since":"2019-06-20"} -->
+<!-- {"label":"§ 2","id":"NOR40278082","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Aufgaben der Bundesagentur**
 § 2. (1) Die Aufgaben der Bundesagentur sind
-- 1. die Durchführung der Versorgung gemäß Art. 6 und 7 der Vereinbarung zwischen dem Bund und den Ländern gemäß Art. 15a B-VG über gemeinsame Maßnahmen zur vorübergehenden Grundversorgung für hilfs- und schutzbedürftige Fremde (Asylwerber, Asylberechtigte, Vertriebene und andere aus rechtlichen oder faktischen Gründen nicht abschiebbare Menschen) in Österreich (Grundversorgungsvereinbarung – Art. 15a B-VG), BGBl. I Nr. 80/2004, soweit diese dem Bund obliegt,
+- 1. die Durchführung der Versorgung gemäß Art. 6 und 7 der Vereinbarung zwischen dem Bund und den Ländern gemäß Art. 15a B-VG über gemeinsame Maßnahmen zur vorübergehenden Grundversorgung für hilfs- und schutzbedürftige Fremde (Asylwerber, Asylberechtigte, Vertriebene und andere aus rechtlichen oder faktischen Gründen nicht abschiebbare Menschen) in Österreich (Grundversorgungsvereinbarung – Art. 15a B-VG), BGBl. I Nr. 80/2004, soweit diese dem Bund obliegt, und die Beurteilung besonderer Bedürfnisse von nicht in Haft befindlichen Antragstellern gemäß § 2b des Grundversorgungsgesetzes – Bund 2005 (GVGB 2005), BGBl. Nr. 405/1991,
 - 2. die Durchführung der Rechtsberatung
-  - a) vor dem Bundesamt gemäß § 49 BFA-Verfahrensgesetz (BFA-VG), BGBl. I Nr. 87/2012, sowie
-  - b) vor dem Bundesverwaltungsgericht gemäß § 52 BFA-VG,
+  - a) vor dem Bundesamt gemäß § 49 BFA-Verfahrensgesetz (BFA-VG), BGBl. I Nr. 87/2012, (Rechtsauskunft und Verfahrensvertretung) sowie
+  - b) vor dem Bundesverwaltungsgericht gemäß § 52 BFA-VG (Rechtsberatung und -vertretung),
 - 3. die Durchführung der Rückkehrberatung und Rückkehrhilfe gemäß § 52a BFA-VG,
-- 4. die Zurverfügungstellung von Menschenrechtsbeobachtern zum Zweck der systematischen Überwachung von Abschiebungen gemäß § 46 Abs. 6 Fremdenpolizeigesetz 2005 (FPG), BGBl. I Nr. 100/2005, sowie
-- 5. die Zurverfügungstellung von Dolmetschern und Übersetzern im Rahmen von Verfahren nach § 3 Abs. 2 Z 1 bis 4 und 7 BFA-VG vor den Behörden und dem Bundesverwaltungsgericht
+- 4. die Zurverfügungstellung von Menschenrechtsbeobachtern zum Zweck der systematischen Überwachung von Abschiebungen gemäß § 46 Abs. 6 Fremdenpolizeigesetz 2005 (FPG), BGBl. I Nr. 100/2005,
+- 5. die Zurverfügungstellung von Dolmetschern und Übersetzern im Rahmen von Verfahren nach § 3 Abs. 2 Z 1 bis 4 und 7 BFA-VG vor den Behörden und dem Bundesverwaltungsgericht sowie
+- 6. die Unterstützung von unbegleiteten minderjährigen Fremden gemäß Art. 13 der Screening-Verordnung (§ 1 Z 13 GVGB 2005), Art. 14 der Eurodac-Verordnung (§ 2 Abs. 4 Z 31 FPG) und Art. 23 der Verfahrensverordnung (§ 1 Z 10 GVGB 2005), wenn oder soweit eine solche Unterstützung von der nach den zivilrechtlichen Bestimmungen mit der Obsorge betrauten Stelle in Ausnahmefällen nicht geleistet wird,
 jeweils in Erfüllung eines mildtätigen und gemeinnützigen Zwecks.
-(2) Für die Aufgaben gemäß Abs. 1 besteht Betriebspflicht. Die Bundesagentur darf sich zur Erfüllung der Aufgabe gemäß Abs. 1 Z 1 Dritter bedienen, soweit sie diese Aufgabe aufgrund außergewöhnlicher Umstände nicht aus Eigenem im erforderlichen Umfang erfüllen kann. Durch die Bundesagentur beauftragte Dritte haben der Bundesagentur über Aufforderung oder bei sonstiger Notwendigkeit zu berichten und sind an deren Weisungen gebunden.
+(2) Für die Aufgaben gemäß Abs. 1 besteht Betriebspflicht. Die Bundesagentur darf sich zur Erfüllung der Aufgabe gemäß Abs. 1 Z 1 Dritter bedienen, soweit sie diese Aufgabe aufgrund außergewöhnlicher Umstände nicht aus Eigenem im erforderlichen Umfang erfüllen kann. Durch die Bundesagentur beauftragte Dritte haben der Bundesagentur über Aufforderung oder bei sonstiger Notwendigkeit zu berichten und sind an deren Weisungen gebunden. Dem zur Erfüllung der Aufgabe gemäß Abs. 1 Z 1 herangezogenen Personal der Bundesagentur obliegt es auch, die Aufgabe gemäß Abs. 1 Z 6 zu erfüllen.
 (3) Die Bundesagentur hat die Aufgaben
 - 1. gemäß Abs. 1 Z 1 ab dem 1. Juli 2020 (Anm. 1);
 - 2. gemäß Abs. 1 Z 2 ab dem 1. Jänner 2021;
@@ -115,13 +116,13 @@ Anm. 1 verschoben auf 1. Dezember 2020, vgl. BGBl. II Nr. 211/2020)
 (7) Ein erweiterter Kündigungs- und Entlassungsschutz nach anderen bundesgesetzlichen Bestimmungen und die Mitwirkungsrechte des Betriebsrates in personellen Angelegenheiten nach Abschnitt 3 des 3. Hauptstücks des II. Teils des Arbeitsverfassungsgesetzes (ArbVG), BGBl. Nr. 22/1974 bleiben unberührt.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40264660","since":"2024-07-23","amended_by":"BGBl. I Nr. 134/2024"} -->
+<!-- {"label":"§ 10","id":"NOR40278083","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Aufsichtsrat**
 § 10. (1) Der Aufsichtsrat der Bundesagentur besteht aus zwölf Mitgliedern und setzt sich wie folgt zusammen:
 - 1. fünf Mitglieder, einschließlich des Vorsitzenden und dessen Stellvertreters, die vom Bundesminister für Inneres bestellt werden,
 - 2. ein Mitglied, das vom Bundesminister für Finanzen bestellt wird,
-- 3. zwei Mitglieder, das von der Bundesministerin für Justiz bestellt wird,
+- 3. zwei Mitglieder, die von der Bundesministerin für Justiz bestellt werden,
 - 4. vier von der innerbetrieblichen Interessenvertretung der Bundesagentur entsandte Mitglieder.
 Eines der Mitglieder nach Z 1 und eines der Mitglieder nach Z 3 muss über entsprechendes Fachwissen im Bereich des Asyl- und Fremdenrechts oder des Gesellschaftsrechts verfügen und darf nicht dem Bundesministerium für Inneres, dem Bundesministerium für Justiz oder einer nachgeordneten Dienststelle eines dieser Bundesministerien angehören.
 (2) Die Mitglieder des Aufsichtsrates sind zur Eintragung im Firmenbuch anzumelden. Der Aufsichtsrat beschließt mit einfacher Mehrheit der bei der Sitzung abgegebenen Stimmen. Der Vorhabensbericht gemäß § 12 Abs. 5 bedarf jedenfalls der Zustimmung der vom Bundesminister für Inneres und vom Bundesminister für Finanzen und, soweit es Leistungen gemäß § 2 Abs. 1 Z 2 lit. a und b und Z 5 an das Bundesverwaltungsgericht betrifft, von der Bundesministerin für Justiz bestellten Mitglieder. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden, bei dessen Verhinderung die Stimme des Stellvertreters den Ausschlag. Hinsichtlich der Teilnahme an den Sitzungen des Aufsichtsrates oder seiner Ausschüsse kommen der Bereichsleitung Rechtsberatung, soweit Belange der Rechtsberatung (§ 2 Abs. 1 Z 2) betroffen sind, dieselben Rechte und Pflichten zu wie der Geschäftsführung.
@@ -164,18 +165,18 @@ Das nach Z 6 vorzuschlagende Mitglied muss in einem rechtswissenschaftlichen Fac
 § 11. Die Erklärung über die Errichtung der Bundesagentur ist vom Bundesminister für Inneres für den Bund abzugeben.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40264663","since":"2024-07-23","amended_by":"BGBl. I Nr. 134/2024"} -->
+<!-- {"label":"§ 12","id":"NOR40278084","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Grundsätze der Unternehmensführung**
 § 12. (1) Die Bundesagentur ist nach den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu führen.
 (2) Der Bundesminister für Inneres als Gesellschaftervertreter hat mit Beschluss für die Geschäftsführung verbindliche allgemeine Grundsätze der Geschäftspolitik und der Unternehmensführung festzulegen. Diese haben jedenfalls Vorgaben hinsichtlich der von der Bundesagentur verfolgten Strategien und Unternehmensziele zu enthalten. Soweit bei Festlegung dieser Grundsätze Belange der Rechtsberatung vor dem Bundesverwaltungsgericht (§ 2 Abs. 1 Z 2 lit. b) betroffen sind, ist vor Beschlussfassung das Einvernehmen mit der Bundesministerin für Justiz herzustellen.
 (3) Die Geschäftsführung hat spätestens innerhalb von sechs Monaten ab dem Tag der Beschlussfassung gemäß Abs. 2 ein Unternehmenskonzept zu erstellen und dem Bundesminister für Inneres als Gesellschaftervertreter zur Genehmigung vorzulegen. Dieses Konzept hat den in Abs. 2 genannten Grundsätzen Rechnung zu tragen; insbesondere hat es die von der Bundesagentur angestrebten Unternehmensziele, die von ihr verfolgten Strategien, die der Bundesagentur zugrundeliegende Organisation sowie die Pläne für den Personal- und Sachmitteleinsatz und die Finanzierung zu enthalten.
-(4) Fasst der Bundesminister für Inneres als Gesellschaftervertreter einen Beschluss über die Änderung der in Abs. 2 genannten Grundsätze, so ist die Geschäftsführung verpflichtet, innerhalb von sechs Monaten ab dem Tag dieser Beschlussfassung das Unternehmenskonzept (Abs. 3) entsprechend anzupassen und diesem zur neuerlichen Genehmigung vorzulegen. Soweit durch Änderung der in Abs. 2 genannten Grundsätze Belange der Rechtsberatung vor dem Bundesverwaltungsgericht (§ 2 Abs. 1 Z 2 lit. b) betroffen sind, ist vor einer Beschlussfassung gemäß Satz 1 das Einvernehmen mit der Bundesministerin für Justiz herzustellen.
+(4) Fasst der Bundesminister für Inneres als Gesellschaftervertreter einen Beschluss über die Änderung der in Abs. 2 genannten Grundsätze, so ist die Geschäftsführung verpflichtet, innerhalb von sechs Monaten ab dem Tag dieser Beschlussfassung das Unternehmenskonzept (Abs. 3) entsprechend anzupassen und diesem zur neuerlichen Genehmigung vorzulegen. Soweit durch Änderung der in Abs. 2 genannten Grundsätze Belange der Rechtsberatung und -vertretung vor dem Bundesverwaltungsgericht (§ 2 Abs. 1 Z 2 lit. b) betroffen sind, ist vor einer Beschlussfassung gemäß Satz 1 das Einvernehmen mit der Bundesministerin für Justiz herzustellen.
 (5) Die Geschäftsführung hat jährlich für das folgende Jahr und darüber hinaus für mindestens drei darauffolgende Kalenderjahre einen Vorhabensbericht inklusive eines Finanz-, Kosten- und Personalplans unter Beachtung der Grundsätze der Wirkungsorientierung und, soweit Belange der Rechtsberatung (§ 2 Abs. 1 Z 2) betroffen sind, im Einvernehmen mit der Bereichsleitung Rechtsberatung zu erstellen. Der Vorhabensbericht ist nach Genehmigung des Aufsichtsrates dem Bundesminister für Inneres bis spätestens sechs Wochen vor Beginn des nächsten Kalenderjahres zur Genehmigung vorzulegen. Sofern der Bundesminister für Inneres die Genehmigung des Vorhabensberichts nicht innerhalb von sechs Wochen ab Vorlage verweigert, gilt dieser als genehmigt. Der Vorhabensbericht kann auch in zwei Teilberichten erstellt und zur Genehmigung vorgelegt werden, wobei sich diesfalls einer der Teilberichte ausschließlich auf Leistungen gemäß § 2 Abs. 1 Z 2 lit. a und b und Z 5 an das Bundesverwaltungsgericht zu beziehen hat.
 (6) Die Tätigkeiten der Bundesagentur unterliegen nicht den Bestimmungen der Gewerbeordnung 1994 (GewO 1994), BGBl. Nr. 194/1994.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40271260","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 13","id":"NOR40278085","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **4. Abschnitt**
 **Besondere Bestimmungen zu den Aufgaben der Bundesagentur**
@@ -193,7 +194,7 @@ Das nach Z 6 vorzuschlagende Mitglied muss in einem rechtswissenschaftlichen Fac
 - 1. über eine ausreichende Anzahl an Rechtsberatern zur flächendeckenden Rechtsberatung im Bundesgebiet verfügt,
 - 2. regelmäßige Fortbildungsmaßnahmen für die von ihr beschäftigten Rechtsberater gewährleistet,
 - 3. über die organisatorischen Möglichkeiten verfügt, die notwendig sind, ein Rechtsberatungssystem zu administrieren.
-(5) Einem Asylwerber oder Fremden darf nicht von demselben Beschäftigten der Bundesagentur Rechtsberatung (§§ 49 bis 52 BFA-VG) und Rückkehrberatung oder Rückkehrhilfe (§ 52a BFA-VG) gewährt werden.
+(5) Einem Antragsteller oder Fremden darf nicht von demselben Beschäftigten der Bundesagentur Rechtsberatung (§§ 49 bis 52 BFA-VG) und Rückkehrberatung oder Rückkehrhilfe (§ 52a BFA-VG) gewährt werden.
 (6) Für die Rechtsberatung richtet die Bundesagentur einen eigenen Geschäftsbereich ein (Geschäftsbereich Rechtsberatung). Diesem steht eine fachlich weisungsfreie und jeweils nach Maßgabe des Vorhabensberichtes (§ 12 Abs. 5) mit Budget- und Personalhoheit ausgestattete Bereichsleitung (Bereichsleitung Rechtsberatung) vor. § 17a bleibt davon unberührt.
 (7) Die Fachaufsicht über die Beschäftigten des Geschäftsbereichs Rechtsberatung obliegt ausschließlich der Bereichsleitung Rechtsberatung. Generelle fachliche Weisungen sind schriftlich zu erteilen und innerhalb des Geschäftsbereichs auf geeignete Weise bekanntzumachen. Fachliche Weisungen an einzelne Rechtsberater sind nicht zulässig.
 (8) Die Dienstaufsicht über die Beschäftigten des Geschäftsbereichs Rechtsberatung übt die Bereichsleitung Rechtsberatung im Namen der Geschäftsführung aus. Über allgemeine Richtlinien, die den Dienstbetrieb betreffen, ist von der Geschäftsführung das Einvernehmen mit der Bereichsleitung Rechtsberatung herzustellen. Generelle Dienstanweisungen und Dienstanweisungen an einzelne Rechtsberater sind schriftlich zu erteilen. Ergehen letztere wegen Gefahr in Verzug vorerst mündlich, sind sie unverzüglich schriftlich zu dokumentieren.
@@ -313,12 +314,12 @@ Das nach Z 6 vorzuschlagende Mitglied muss in einem rechtswissenschaftlichen Fac
 (2) Die Pflicht zur Geheimhaltung besteht auch nach Beendigung der Tätigkeit für die Bundesagentur.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40215366","since":"2019-06-20"} -->
+<!-- {"label":"§ 25","id":"NOR40278086","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **6. Abschnitt**
 **Sonstige Regelungen**
 **Verarbeitung personenbezogener Daten**
-§ 25. (1) Die Bundesagentur ist ermächtigt, personenbezogene Daten von Fremden gemäß § 27 Abs. 1 Z 1 bis 11, 13 und 15 bis 20 sowie §§ 28 Abs. 1 BFA-VG und 8 Abs. 1 Grundversorgungsgesetz – Bund 2005 (GVG-B 2005), BGBl. I Nr. 100/2005, zu verarbeiten, soweit dies zur Wahrnehmung ihrer Aufgaben gemäß § 2 Abs. 1 erforderlich ist. Alphanumerische Daten, Lichtbilder und Unterschriften sind dabei getrennt zu verarbeiten.
+§ 25. (1) Die Bundesagentur ist ermächtigt, personenbezogene Daten von Fremden gemäß § 27 Abs. 1 Z 1 bis 11, 13 und 15 bis 20 sowie §§ 28 Abs. 1 BFA-VG und 8 Abs. 1 GVGB 2005 zu verarbeiten, soweit dies zur Wahrnehmung ihrer Aufgaben gemäß § 2 Abs. 1 erforderlich ist. Alphanumerische Daten, Lichtbilder und Unterschriften sind dabei getrennt zu verarbeiten.
 (2) Gemäß Abs. 1 verarbeitete Daten dürfen, soweit es sich dabei um besondere Kategorien personenbezogener Daten (Art. 9 Abs. 1 DSGVO) handelt, nur von geeigneten und besonders geschulten Personen abgefragt werden.
 (3) Gemäß Abs. 1 verarbeitete Daten sind unverzüglich zu löschen, sofern sie zur Wahrnehmung der in § 2 Abs. 1 festgelegten Aufgaben nicht mehr erforderlich sind.
 
@@ -358,12 +359,13 @@ Das nach Z 6 vorzuschlagende Mitglied muss in einem rechtswissenschaftlichen Fac
 § 30. Soweit personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sich diese auf alle Geschlechter in gleicher Weise.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40271262","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 31","id":"NOR40278087","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Inkrafttreten**
 § 31. (1) Dieses Bundesgesetz tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (2) Die Einträge im Inhaltsverzeichnis zu den §§ 10a, 13a und 17a sowie die §§ 7 Abs. 1, 8, 9, 10 Abs. 1 und 2, 10a, 12 Abs. 2, 4 und 5, 13 Abs. 1 und 6 bis 10, 13a, 15 Abs. 1, 16 Abs. 4, 17a, 24 Abs. 1, 28 Abs. 4 und 32 in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2024 treten mit Ablauf des Tages der Kundmachung in Kraft. Die §§ 2 Abs. 1 Z 2, 3 Abs. 3 Z 2, 7 Abs. 2, 13 Abs. 2 bis 5 und 28 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2019 treten mit 1. Juli 2025 wieder in Kraft.
 (3) Das Inhaltsverzeichnis, § 13 Abs. 1 und Abs. 3 Z 3 und § 24 samt Überschrift in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
+(4) § 2 Abs. 1 und 2, § 10 Abs. 1 Z 3, § 12 Abs. 4, § 13 Abs. 5 und § 25 Abs. 1 in der Fassung des Asyl- und Migrationspakt-Anpassungsgesetzes, BGBl. I Nr. 39/2026, treten mit 12. Juni 2026 in Kraft.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40264674","since":"2024-07-23","amended_by":"BGBl. I Nr. 134/2024"} -->
