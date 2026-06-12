@@ -68,7 +68,7 @@ language_status: "official"
 (3) Das Lichtbild gemäß Abs. 1 Z 3 hat den Normen nach Art. 13 der Verordnung (EG) Nr. 810/2009 über einen Visakodex der Gemeinschaft, ABl. Nr. L 243 vom 15.09.2009 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 610/2013, ABl. Nr. L 182 vom 29.06.2013 S. 1, zu entsprechen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40129657","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
+<!-- {"label":"§ 7","id":"NOR40277206","since":"2026-06-12","amended_by":"BGBl. II Nr. 88/2026"} -->
 
 **Weitere Urkunden und Nachweise für Visa zum Zweck der Arbeitssuche**
 § 7. Zusätzlich zu den in § 6 genannten Urkunden und Nachweisen sind dem Antrag auf Erteilung eines Visums gemäß § 24a Abs. 1 FPG weitere Urkunden und Nachweise gemäß § 12 iVm Anlage A Ausländerbeschäftigungsgesetz (AuslBG), BGBl. Nr. 218/1975, anzuschließen:
@@ -83,7 +83,7 @@ language_status: "official"
 - 4. zum Nachweis einer Forschungs- oder Innovationstätigkeit:
   - a) Nachweis wissenschaftlicher Publikationen unter Angabe des Titels und der Fundstelle,
   - b) Bestätigung einer Universität oder einer öffentlichen oder privaten Forschungseinrichtung, dass der Antragsteller in der Forschung und Entwicklung oder in der wissenschaftlichen, einschließlich der forschungsgeleiteten akademischen Lehre tätig war, oder
-  - c) Nachweis einer Patentanmeldung mittels Auszug aus dem nationalen oder regionalem Patentregister;
+  - c) Nachweis einer Patentanmeldung mittels Auszuges aus dem nationalen oder regionalen Patentregister;
 - 5. zum Nachweis anerkannter Auszeichnungen und Preise eine die Verleihung bestätigende Urkunde;
 - 6. zum Nachweis von Berufserfahrung:
   - a) Dienstzeugnis und
@@ -211,13 +211,19 @@ language_status: "official"
 § 17. Reisedokumente für die Rückführung von Drittstaatsangehörigen werden nach dem Muster der Empfehlung des Rates vom 30. November 1994 bezüglich der Einführung eines Standardreisedokuments für die Rückführung von Staatsangehörigen dritter Länder, ABl. Nr. C 274 vom 19.9.1996 S. 18, ausgestellt.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40129665","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
+<!-- {"label":"§ 18","id":"NOR40277208","since":"2026-06-12","amended_by":"BGBl. II Nr. 88/2026"} -->
 
 **Pflichten und Information der Beförderungsunternehmer**
-§ 18. (1) Die vom Beförderungsunternehmer bekannt zu gebenden Daten (§ 111 Abs. 2 FPG) können in Form von Fotokopien der Dokumente oder unter Verwendung eines dem Beförderungsunternehmer zur Verfügung gestellten Formulars übermittelt werden.
-(1a) Die vom Beförderungsunternehmer bei Abschluss der passagierbezogenen Formalitäten vorab zu übermittelnden Daten gemäß § 111 Abs. 3 FPG sind an eine vom Bundesministerium für Inneres bekannt zu gebende Zustelladresse zu übermitteln.
+§ 18. (1) Die vom Beförderungsunternehmer bei Abschluss der passagierbezogenen Abfertigungsmodalitäten sämtlicher Beförderungsgäste vorab zu übermittelnden Daten gemäß § 111 Abs. 2 FPG sind mittels Datenextraktion von Reisedokumenten oder durch manuelle Eingabe unter Verwendung sicherer Kommunikationskanäle zu übermitteln oder, wenn dies dem Beförderungsunternehmer nicht möglich ist, nach Maßgabe der technischen Möglichkeiten gegen unbefugte Offenlegung, missbräuchliche Verwendung oder Verlust der personenbezogenen Daten in gesicherter Weise unter Verwendung eines ihm hiefür in elektronischer Form über die Webseite des Bundesministeriums für Inneres zur Verfügung gestellten Formulars an eine vom Bundesministerium für Inneres bekannt zu gebende Zustelladresse zu übermitteln.
 (2) Der Bundesminister für Inneres gibt einem Beförderungsunternehmer auf Anfrage jene Staaten bekannt, deren Staatsangehörige für die Einreise nach Österreich eine Berechtigung benötigen.
-(3) Die Behörde hat über Verlangen des Beförderungsunternehmers über die Zurückweisung eines Fremden den internationalen Gepflogenheiten entsprechend ein Dokument auszustellen und dem Beförderungsunternehmer zu übergeben.
+(3) Die Behörde hat über Verlangen des Beförderungsunternehmers über die Zurückweisung eines Fremden, den internationalen Gepflogenheiten entsprechend, ein Dokument auszustellen und dem Beförderungsunternehmer zu übergeben.
+
+## § 18a
+<!-- {"label":"§ 18a","id":"NOR40277210","since":"2026-06-12","amended_by":"BGBl. II Nr. 88/2026"} -->
+
+**Überprüfungsorte für die Durchführung der Überprüfung gemäß der Screening-Verordnung**
+§ 18a. (1) Überprüfungsorte gemäß § 2 Abs. 4 Z 36 FPG sind die in der Anlage C angeführten Dienststellen der Landespolizeidirektionen, die vom Bundesminister für Inneres als Überprüfungsorte bezeichnet werden.
+(2) Die Auswahl der Überprüfungsorte hat sich nach den örtlichen, organisatorischen und infrastrukturellen Erfordernissen sowie nach dem zu erwartenden Aufkommen an zu überprüfenden Personen zu richten.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40172703","since":"2015-07-20","amended_by":"BGBl. II Nr. 201/2015"} -->
@@ -263,13 +269,47 @@ außer Kraft.
 (16) § 18 Abs. 1 tritt zwei Jahre nach dem im Durchführungsrechtsakt der Europäischen Kommission gemäß Art. 34 der Verordnung (EU) 2025/12 über die Erhebung und Übermittlung vorab übermittelter Fluggastdaten zur Verbesserung und Erleichterung der Kontrollen an den Außengrenzen, zur Änderung der Verordnungen (EU) 2018/1726 und (EU) 2019/817 sowie zur Aufhebung der Richtlinie 2004/82/EG des Rates, ABl. Nr. L 2025/12 vom 08.01.2025, festgelegten Tag außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40129669","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
+<!-- {"label":"Anl. 1","id":"NOR40277211","since":"2026-06-12","amended_by":"BGBl. II Nr. 88/2026"} -->
 
 **Anlage A**
-/Dokumente/Bundesnormen/NOR40129669/hauptdokument.img1is.png
+(Anm.: Anlage A als PDF dokumentiert)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40114143","since":"2010-01-01","amended_by":"BGBl. II Nr. 497/2009"} -->
+<!-- {"label":"Anl. 2","id":"NOR40277212","since":"2026-06-12","amended_by":"BGBl. II Nr. 88/2026"} -->
 
 **Anlage B**
-/Dokumente/Bundesnormen/NOR40114143/hauptdokument.img1is.png
+(Anm.: Anlage B als PDF dokumentiert)
+
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"NOR40277213","since":"2026-06-12","amended_by":"BGBl. II Nr. 88/2026"} -->
+
+**Anlage C**
+Folgende Dienststellen der Landespolizeidirektionen werden als Überprüfungsorte im Sinne dieser Verordnung bestimmt:
+Landespolizeidirektion Burgenland
+- 1. Competence Center (CC)-Eisenstadt
+- 2. Polizeiinspektion (PI) Nickelsdorf Fremdenpolizei
+- 3. PI Heiligenkreuz Fremden- und Grenzpolizei (FGP)
+Landespolizeidirektion Kärnten
+- 4. PI Klagenfurt FGP
+- 5. PI Kärnten West FGP
+Landespolizeidirektion Niederösterreich
+- 6. PI Schwechat FGP
+- 7. Stadtpolizeikommando (SPK) Schwechat
+- 8. Polizeianhaltezentrum (PAZ) St. Pölten
+Landespolizeidirektion Oberösterreich
+- 9. PI Wels FGP
+Landespolizeidirektion Salzburg
+- 10. PI Salzburg-Fremdenpolizei
+Landespolizeidirektion Steiermark
+- 11. PI Graz Paulustor FGP
+- 12. PI Spielfeld FGP
+- 13. PI Leoben FGP
+Landespolizeidirektion Tirol
+- 14. PI Innsbruck FGP
+- 15. PI Brenner FGP
+Landespolizeidirektion Vorarlberg
+- 16. PI Dornbirn FGP
+Landespolizeidirektion Wien
+- 17. PAZ Hernalser Gürtel
+- 18. PAZ Roßauer Lände
+- 19. Familienunterkunft Zinnergasse
