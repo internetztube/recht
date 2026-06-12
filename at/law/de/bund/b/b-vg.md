@@ -1860,7 +1860,7 @@ Artikel 147. (1) Der Verfassungsgerichtshof besteht aus einem Präsidenten, eine
 Artikel 148. Die näheren Bestimmungen über die Organisation und das Verfahren des Verfassungsgerichtshofes werden durch ein besonderes Bundesgesetz und auf Grund dieses durch eine vom Verfassungsgerichtshof zu beschließende Geschäftsordnung geregelt.
 
 ## Art. 148a
-<!-- {"label":"Art. 148a","id":"NOR40197305","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"Art. 148a","id":"NOR40277962","since":"2026-06-12","amended_by":"BGBl. I Nr. 41/2026"} -->
 
 **Neuntes Hauptstück**
 **Volksanwaltschaft**
@@ -1868,23 +1868,25 @@ Artikel 148a. (1) Jedermann kann sich bei der Volksanwaltschaft wegen behauptete
 (2) Die Volksanwaltschaft ist berechtigt, von ihr vermutete Missstände in der Verwaltung des Bundes einschließlich dessen Tätigkeit als Träger von Privatrechten, insbesondere von ihr vermutete Verletzungen in Menschenrechten, von Amts wegen zu prüfen.
 (3) Zum Schutz und zur Förderung der Menschenrechte obliegt es der Volksanwaltschaft und den von ihr eingesetzten Kommissionen (Art. 148h Abs. 3), im Bereich der Verwaltung des Bundes einschließlich dessen Tätigkeit als Träger von Privatrechten
 - 1. den Ort einer Freiheitsentziehung zu besuchen und zu überprüfen,
-- 2. das Verhalten der zur Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt ermächtigten Organe zu beobachten und begleitend zu überprüfen sowie
-- 3. für Menschen mit Behinderungen bestimmte Einrichtungen und Programme zu überprüfen beziehungsweise zu besuchen.
+- 2. das Verhalten der zur Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt ermächtigten Organe zu beobachten und begleitend zu überprüfen,
+- 3. für Menschen mit Behinderungen bestimmte Einrichtungen und Programme zu überprüfen beziehungsweise zu besuchen sowie
+- 4. als unabhängiger Überwachungsmechanismus nach Maßgabe des Rechts der Europäischen Union weitere bundesgesetzlich vorgesehene Zuständigkeiten auszuüben.
 (4) Unbeschadet des Abs. 1 kann sich jedermann wegen behaupteter Säumnis eines Gerichtes mit der Vornahme einer Verfahrenshandlung bei der Volksanwaltschaft beschweren, sofern er davon betroffen ist. Abs. 2 gilt sinngemäß.
 (5) Der Volksanwaltschaft obliegt ferner die Mitwirkung an der Erledigung der an den Nationalrat gerichteten Petitionen und Bürgerinitiativen. Näheres bestimmt das Bundesgesetz über die Geschäftsordnung des Nationalrates.
-(6) Die Volksanwaltschaft ist in Ausübung ihres Amtes unabhängig.
+(6) Der Volksanwaltschaft und der von ihr eingerichteten Rentenkommission (Art. 148h Abs. 4) obliegt die Mitwirkung an der Erledigung von Anträgen auf Heimopferrentenleistungen oder auf Feststellung des Vorliegens von Voraussetzungen dafür.
+(7) Die Volksanwaltschaft ist in Ausübung ihres Amtes unabhängig.
 
 ## Art. 148b
-<!-- {"label":"Art. 148b","id":"NOR40260258","since":"2025-09-01","amended_by":"BGBl. I Nr. 5/2024"} -->
+<!-- {"label":"Art. 148b","id":"NOR40277963","since":"2026-06-12","amended_by":"BGBl. I Nr. 41/2026"} -->
 
 Artikel 148b. (1) Alle Organe des Bundes, der Länder, der Gemeinden und der Gemeindeverbände sowie der sonstigen Selbstverwaltungskörper haben die Volksanwaltschaft bei der Besorgung ihrer Aufgaben zu unterstützen, ihr Akteneinsicht zu gewähren und auf Verlangen die erforderlichen Auskünfte zu erteilen. Gegenüber der Volksanwaltschaft besteht keine Verpflichtung zur Geheimhaltung.
 (2) Die Volksanwaltschaft unterliegt der Verpflichtung zur Geheimhaltung im gleichen Umfang wie das Organ, an das die Volksanwaltschaft in Erfüllung ihrer Aufgaben herangetreten ist. Bei der Erstattung der Berichte an den Nationalrat und an den Bundesrat ist die Volksanwaltschaft zur Geheimhaltung nur insoweit verpflichtet, als dies im Interesse der nationalen Sicherheit oder der umfassenden Landesverteidigung oder zur Wahrung überwiegender berechtigter Interessen eines anderen erforderlich ist.
-(3) Die Abs. 1 und 2 gelten sinngemäß auch für die Mitglieder der Kommissionen und die Mitglieder und Ersatzmitglieder des Menschenrechtsbeirats.
+(3) Die Abs. 1 und 2 gelten sinngemäß auch für die Mitglieder der Kommissionen (Art. 148h Abs. 3 und 4) und die Mitglieder und Ersatzmitglieder des Menschenrechtsbeirats.
 
 ## Art. 148c
-<!-- {"label":"Art. 148c","id":"NOR40135022","since":"2012-07-01","amended_by":"BGBl. I Nr. 1/2012"} -->
+<!-- {"label":"Art. 148c","id":"NOR40277964","since":"2026-06-12","amended_by":"BGBl. I Nr. 41/2026"} -->
 
-Artikel 148c. Die Volksanwaltschaft kann den mit den obersten Verwaltungsgeschäften des Bundes betrauten Organen Empfehlungen für die in einem bestimmten Fall oder aus Anlass eines bestimmten Falles zu treffenden Maßnahmen erteilen. In Angelegenheiten der Selbstverwaltung oder der Verwaltung durch weisungsfreie Behörden kann die Volksanwaltschaft dem zuständigen Organ der Selbstverwaltung oder der weisungsfreien Behörde Empfehlungen erteilen; derartige Empfehlungen sind auch dem obersten Verwaltungsorgan des Bundes zur Kenntnis zu bringen. Das betreffende Organ hat binnen einer bundesgesetzlich zu bestimmenden Frist entweder diesen Empfehlungen zu entsprechen und dies der Volksanwaltschaft mitzuteilen oder schriftlich zu begründen, warum der Empfehlung nicht entsprochen wurde. Die Volksanwaltschaft kann in einem bestimmten Fall oder aus Anlass eines bestimmten Falles einen auf die Beseitigung der Säumnis eines Gerichtes (Art. 148a Abs. 4) gerichteten Fristsetzungsantrag stellen sowie Maßnahmen der Dienstaufsicht anregen.
+Artikel 148c. Die Volksanwaltschaft kann den mit den obersten Verwaltungsgeschäften des Bundes betrauten Organen jährlich, in einem bestimmten Fall oder aus Anlass eines bestimmten Falles Empfehlungen für die zu treffenden Maßnahmen erteilen. In Angelegenheiten der Selbstverwaltung oder der Verwaltung durch weisungsfreie Behörden kann die Volksanwaltschaft dem zuständigen Organ der Selbstverwaltung oder der weisungsfreien Behörde Empfehlungen erteilen; derartige Empfehlungen sind auch dem obersten Verwaltungsorgan des Bundes zur Kenntnis zu bringen. Das betreffende Organ hat binnen einer bundesgesetzlich zu bestimmenden Frist entweder diesen Empfehlungen zu entsprechen und dies der Volksanwaltschaft mitzuteilen oder schriftlich zu begründen, warum der Empfehlung nicht entsprochen wurde. Die Volksanwaltschaft kann in einem bestimmten Fall oder aus Anlass eines bestimmten Falles einen auf die Beseitigung der Säumnis eines Gerichtes (Art. 148a Abs. 4) gerichteten Fristsetzungsantrag stellen sowie Maßnahmen der Dienstaufsicht anregen.
 
 ## Art. 148d
 <!-- {"label":"Art. 148d","id":"NOR40135023","since":"2012-07-01","amended_by":"BGBl. I Nr. 1/2012"} -->
@@ -1913,19 +1915,20 @@ Artikel 148g. (1) Die Volksanwaltschaft hat ihren Sitz in Wien. Sie besteht aus 
 (6) Jedes Mitglied der Volksanwaltschaft ist hinsichtlich der Verantwortlichkeit gemäß Art. 142 den Mitgliedern der Bundesregierung gleichgestellt.
 
 ## Art. 148h
-<!-- {"label":"Art. 148h","id":"NOR40135025","since":"2012-07-01","amended_by":"BGBl. I Nr. 1/2012"} -->
+<!-- {"label":"Art. 148h","id":"NOR40277965","since":"2026-06-12","amended_by":"BGBl. I Nr. 41/2026"} -->
 
 Artikel 148h. (1) Die Beamten der Volksanwaltschaft ernennt auf Vorschlag und unter Gegenzeichnung des Vorsitzenden der Volksanwaltschaft der Bundespräsident; das Gleiche gilt für die Verleihung von Amtstiteln. Der Bundespräsident kann jedoch den Vorsitzenden der Volksanwaltschaft ermächtigen, Beamte bestimmter Kategorien zu ernennen. Die Hilfskräfte ernennt der Vorsitzende der Volksanwaltschaft. Der Vorsitzende der Volksanwaltschaft ist insoweit oberstes Verwaltungsorgan und übt diese Befugnisse allein aus.
 (2) Die Diensthoheit des Bundes gegenüber den bei der Volksanwaltschaft Bediensteten wird vom Vorsitzenden der Volksanwaltschaft ausgeübt.
 (3) Zur Besorgung der Aufgaben nach Art. 148a Abs. 3 hat die Volksanwaltschaft Kommissionen einzusetzen und einen Menschenrechtsbeirat zu ihrer Beratung einzurichten. Der Menschenrechtsbeirat besteht aus einem Vorsitzenden, einem stellvertretenden Vorsitzenden und sonstigen Mitgliedern und Ersatzmitgliedern, die von der Volksanwaltschaft ernannt werden. Inwieweit die Volksanwaltschaft bei der Ernennung der Mitglieder und Ersatzmitglieder des Menschenrechtsbeirats an Vorschläge anderer Stellen gebunden ist, wird bundesgesetzlich bestimmt. Der Vorsitzende, der stellvertretende Vorsitzende und die sonstigen Mitglieder des Menschenrechtsbeirats sind in Ausübung ihrer Tätigkeit an keine Weisungen gebunden.
-(4) Die Volksanwaltschaft beschließt eine Geschäftsordnung und eine Geschäftsverteilung, in der insbesondere zu bestimmen ist, welche Aufgaben von den Mitgliedern der Volksanwaltschaft selbständig wahrzunehmen sind. Die Beschlussfassung über die Geschäftsordnung und die Geschäftsverteilung erfordert Einstimmigkeit der Mitglieder der Volksanwaltschaft.
+(4) Zur Besorgung der Aufgabe nach Art. 148a Abs. 6 hat die Volksanwaltschaft eine weisungsfreie Rentenkommission einzurichten. Dieser haben jedenfalls Vertreter von Opferhilfeorganisationen anzugehören.
+(5) Die Volksanwaltschaft beschließt eine Geschäftsordnung und eine Geschäftsverteilung, in der insbesondere zu bestimmen ist, welche Aufgaben von den Mitgliedern der Volksanwaltschaft selbständig wahrzunehmen sind. Die Beschlussfassung über die Geschäftsordnung und die Geschäftsverteilung erfordert Einstimmigkeit der Mitglieder der Volksanwaltschaft.
 
 ## Art. 148i
-<!-- {"label":"Art. 148i","id":"NOR40139710","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
+<!-- {"label":"Art. 148i","id":"NOR40277966","since":"2026-06-12","amended_by":"BGBl. I Nr. 41/2026"} -->
 
 Artikel 148i. (1) Durch Landesverfassungsgesetz können die Länder die Volksanwaltschaft auch für den Bereich der Verwaltung des betreffenden Landes für zuständig erklären; diesfalls ist Art. 148f sinngemäß anzuwenden.
 (2) Schaffen die Länder für den Bereich der Landesverwaltung Einrichtungen mit gleichartigen Aufgaben wie die Volksanwaltschaft, kann durch Landesverfassungsgesetz eine dem Art. 148f entsprechende Regelung getroffen werden.
-(3) Ein Land, das hinsichtlich der Aufgaben nach Art. 148a Abs. 3 von der Ermächtigung des Abs. 1 nicht Gebrauch macht, hat durch Landesverfassungsgesetz eine Einrichtung mit den Aufgaben nach Art. 148a Abs. 3 gleichartigen Aufgaben für den Bereich der Landesverwaltung zu schaffen und zur Besorgung dieser Aufgaben den Art. 148c und Art. 148d entsprechende Regelungen zu treffen.
+(3) Ein Land, das hinsichtlich der Aufgaben nach Art. 148a Abs. 3 Z 1 bis 3 von der Ermächtigung des Abs. 1 nicht Gebrauch macht, hat durch Landesverfassungsgesetz eine Einrichtung mit den Aufgaben nach Art. 148a Abs. 3 Z 1 bis 3 gleichartigen Aufgaben für den Bereich der Landesverwaltung zu schaffen und zur Besorgung dieser Aufgaben den Art. 148c und Art. 148d entsprechende Regelungen zu treffen.
 
 ## Art. 148j
 <!-- {"label":"Art. 148j","id":"NOR40262610","since":"2024-07-15","amended_by":"BGBl. I Nr. 68/2024"} -->
@@ -1953,7 +1956,7 @@ Artikel 150. (1) Der Übergang zu der durch dieses Gesetz eingeführten bundesst
 (2) Gesetze, die erst einer neuen Fassung bundesverfassungsgesetzlicher Bestimmungen entsprechen, dürfen von der Kundmachung des die Änderung bewirkenden Bundesverfassungsgesetzes an erlassen werden. Sie dürfen jedoch nicht vor dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen in Kraft treten, soweit sie nicht lediglich Maßnahmen vorsehen, die für ihre mit dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen beginnende Vollziehung erforderlich sind.
 
 ## Art. 151
-<!-- {"label":"Art. 151","id":"NOR40264122","since":"2024-07-19","amended_by":"BGBl. I Nr. 89/2024"} -->
+<!-- {"label":"Art. 151","id":"NOR40277967","since":"2026-06-12","amended_by":"BGBl. I Nr. 41/2026"} -->
 
 Artikel 151. (1) Die Art. 78d und 118 Abs. 8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr. 565/1991 treten mit 1. Jänner 1992 in Kraft. Am 1. Jänner 1992 vorhandene Wachkörper bleiben in ihrem Bestand unberührt; diese Bestimmung tritt mit 1. Jänner 1992 in Kraft.
 (2) Die Art. 10 Abs. 1 Z 7, 52a, 78a bis 78c, Art. 102 Abs. 2, die Bezeichnungsänderungen im dritten Hauptstück und in Art. 102 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr. 565/1991 treten mit 1. Mai 1993 in Kraft.
@@ -2098,6 +2101,9 @@ Art. 51a in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2003 ist bis zum Abla
 (70) Art. 30a, Art. 30b Abs. 1, Art. 128 und Art. 148j in der Fassung des Bundesverfassungsgesetzes BGBl. I Nr. 68/2024 treten mit 15. Juli 2024 in Kraft.
 (71) Art. 134 Abs. 9 und 10 und Art. 147 Abs. 5, 9 und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2024 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
 (72) Art. 15 Abs. 5 in der Fassung des Bundesverfassungsgesetzes BGBl. I Nr. 89/2024 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesverfassungsgesetzes in Kraft.
+(73) Für das Inkrafttreten der durch Art. 1 des Bundesgesetzes BGBl. I Nr. 41/2026 geänderten Bestimmungen gilt Folgendes:
+- 1. Die Absatzbezeichnung des Art. 15 Abs. 5 tritt mit 19. Juli 2024 in Kraft.
+- 2. Art. 148a Abs. 3, 6 und 7, Art. 148b Abs. 3, Art. 148c, Art. 148h Abs. 4 und 5 und Art. 148i Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2026 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
 (____________________
 Anm. 1: Die Vereinbarung tritt mit 1.1.2020 in Kraft, vgl. BGBl. I Nr. 106/2019.)
 
