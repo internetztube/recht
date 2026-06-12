@@ -13,14 +13,14 @@ language_status: "official"
 # Ausländerbeschäftigungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40252041","since":"2023-04-21","amended_by":"BGBl. I Nr. 43/2023"} -->
+<!-- {"label":"§ 1","id":"NOR40278040","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Abschnitt I**
 **Allgemeine Bestimmungen**
 **Geltungsbereich**
 § 1. (1) Dieses Bundesgesetz regelt die Beschäftigung von Ausländern (§ 2) im Bundesgebiet.
 (2) Die Bestimmungen dieses Bundesgesetzes sind nicht anzuwenden auf
-- a) Ausländer, denen der Status eines Asylberechtigten (§ 3 des Asylgesetzes 2005 – AsylG 2005, BGBl. I Nr. 100/2005) oder der Status eines subsidiär Schutzberechtigten (§ 8 AsylG 2005) zuerkannt wurde;
+- a) Ausländer, denen in Österreich internationaler Schutz zuerkannt wurde;
 - b) Ausländer hinsichtlich ihrer wissenschaftlichen, pädagogischen, kulturellen und sozialen Tätigkeiten an Unterrichtsanstalten oder an Instituten wissenschaftlichen, kulturellen oder sozialen Charakters, die auf Grund eines zwischenstaatlichen Kulturabkommens errichtet wurden;
 - c) Ausländer hinsichtlich ihrer Tätigkeiten in diplomatischen oder berufskonsularischen Vertretungen oder Vertretungen bei Internationalen Organisationen einschließlich der Bediensteten dieser Ausländer und Ausländer hinsichtlich ihrer Tätigkeiten als Angestellte Internationaler Einrichtungen oder Internationaler Nichtregierungsorganisationen einschließlich Quasi-Internationaler Organisationen im Sinne des Amtssitzgesetzes, BGBl. I Nr. 54/2021, die Vorrechte und Befreiungen genießen.
 - d) Ausländer hinsichtlich ihrer seelsorgerischen Tätigkeiten im Rahmen von gesetzlich anerkannten Kirchen und Religionsgesellschaften;
@@ -104,13 +104,16 @@ ohne Beschäftigungsbewilligung beschäftigt werden. Die Beschäftigung ist vom 
 (10) Die Anzeigebestätigung gemäß Abs. 5 ist zu widerrufen, wenn der Antragsteller anläßlich der Anzeige des Volontariates oder des Ferial- oder Berufspraktikums über wesentliche Tatsachen wissentlich falsche Angaben gemacht oder solche Tatsachen verschwiegen hat oder wenn der Ausländer Tätigkeiten verrichtet, die nicht einem Volontariat gemäß Abs. 5 oder Abs. 9 oder dem von der Bildungseinrichtung vorgeschriebenen Ferial- oder Berufspraktikum entsprechen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40272196","since":"2025-12-01","amended_by":"BGBl. I Nr. 70/2025"} -->
+<!-- {"label":"§ 4","id":"NOR40278168","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Abschnitt II**
 **Beschäftigungsbewilligung**
 **Voraussetzungen**
 § 4. (1) Einem Arbeitgeber ist auf Antrag eine Beschäftigungsbewilligung für den im Antrag angegebenen Ausländer zu erteilen, wenn die Lage und Entwicklung des Arbeitsmarktes die Beschäftigung zulässt (Arbeitsmarktprüfung), wichtige öffentliche und gesamtwirtschaftliche Interessen nicht entgegenstehen und
-- 1. der Ausländer über ein Aufenthaltsrecht nach dem NAG oder dem Fremdenpolizeigesetz 2005 (FPG), BGBl. I Nr. 100, verfügt, das die Ausübung einer Beschäftigung nicht ausschließt, oder seit drei Monaten zum Asylverfahren zugelassen ist und über einen faktischen Abschiebeschutz oder ein Aufenthaltsrecht gemäß den §§ 12 oder 13 AsylG 2005 verfügt oder über ein Aufenthaltsrecht gemäß § 54 Abs. 1 Z 2 oder 3 AsylG 2005 verfügt oder gemäß § 46a FPG geduldet ist und zuletzt gemäß § 1 Abs. 2 lit. a vom Anwendungsbereich dieses Bundesgesetzes ausgenommen war,
+- 1. der Ausländer
+  - a) über ein Aufenthaltsrecht nach dem NAG oder dem Fremdenpolizeigesetz 2005 (FPG), BGBl. I Nr. 100/2005, verfügt, das die Ausübung einer Beschäftigung nicht ausschließt, oder
+  - b) Antragsteller im Sinne des Art. 3 Z 13 der Verordnung (EU) 2024/1348 zur Einführung eines gemeinsamen Verfahrens für internationalen Schutz in der Union und zur Aufhebung der Richtlinie 2013/32/EU, ABl. Nr. L 2024/1348 vom 22.05.2024 (Verfahrensverordnung), ist, sein Antrag auf internationalen Schutz seit drei Monaten gemäß Art. 27 dieser Verordnung registriert ist und ihm gemäß Art. 10 dieser Verordnung ein Recht auf Verbleib zukommt, es sei denn der Antrag wird in einem beschleunigten Verfahren gemäß Art. 42 Abs. 1 lit. a bis f dieser Verordnung geprüft, oder
+  - c) über ein Aufenthaltsrecht gemäß § 54 Abs. 1 Z 2 oder 3 AsylG 2005 verfügt,
 - 2. die Gewähr gegeben erscheint, dass der Arbeitgeber die Lohn- und Arbeitsbedingungen einschließlich der sozialversicherungsrechtlichen Vorschriften einhält,
 - 3. keine wichtigen Gründe in der Person des Ausländers vorliegen, wie wiederholte Verstöße infolge Ausübung einer Beschäftigung ohne Beschäftigungsbewilligung während der letzten zwölf Monate,
 - 4. die Beschäftigung, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, nicht bereits begonnen hat,
@@ -224,12 +227,15 @@ festlegen. Er hat dabei die allgemeine Lage und Entwicklung des Arbeitsmarktes, 
 (3) Die Beschäftigungsbewilligung kann, sofern es im Hinblick auf die Lage und Entwicklung des Arbeitsmarktes oder wichtige öffentliche oder gesamtwirtschaftliche Interessen zweckdienlich ist, mit weiteren Auflagen, insbesondere zur Durchführung und Unterstützung von Maßnahmen arbeitsmarktpolitischer oder berufsfördernder Art, verbunden werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40193153","since":"2017-10-01","amended_by":"BGBl. I Nr. 66/2017"} -->
+<!-- {"label":"§ 9","id":"NOR40278041","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Widerruf**
-§ 9. (1) Die Beschäftigungsbewilligung ist zu widerrufen, wenn der Antragsteller im Antrag auf Erteilung der Beschäftigungsbewilligung über wesentliche Tatsachen wissentlich falsche Angaben gemacht oder solche Tatsachen verschwiegen hat. Im Fall der Beschäftigung einer Saisonarbeitskraft oder eines Erntehelfers (§ 5) ist die Beschäftigungsbewilligung auch dann zu widerrufen, wenn die vom oder über den Arbeitgeber zur Verfügung gestellte Unterkunft entgegen § 4 Abs. 1 Z 11 nicht ortsüblich ist und der Arbeitgeber nicht binnen einer Frist von zwei Wochen eine ortsübliche Unterkunft zur Verfügung gestellt hat.
+§ 9. (1) Die Beschäftigungsbewilligung ist zu widerrufen, wenn
+- 1. der Antragsteller im Antrag auf Erteilung der Beschäftigungsbewilligung über wesentliche Tatsachen wissentlich falsche Angaben gemacht oder solche Tatsachen verschwiegen hat,
+- 2. im Fall der Beschäftigung einer Saisonarbeitskraft oder eines Erntehelfers (§ 5) die vom oder über den Arbeitgeber zur Verfügung gestellte Unterkunft entgegen § 4 Abs. 1 Z 11 nicht ortsüblich ist und der Arbeitgeber nicht binnen einer Frist von zwei Wochen eine ortsübliche Unterkunft zur Verfügung gestellt hat oder
+- 3. im Fall der Beschäftigung eines Ausländers, der einen Antrag auf internationalen Schutz gestellt hat, dieser Antrag in einem beschleunigten Verfahren gemäß Art. 42 Abs. 1 lit. a bis f der Verfahrensverordnung geprüft wird.
 (2) Die Beschäftigungsbewilligung kann widerrufen werden, wenn
-- a) sich die Voraussetzungen, unter denen sie erteilt wurde (§ 4 Abs. 1 bis 3), wesentlich geändert haben oder die im Sinne des § 4 Abs. 1 erklärten Umstände nicht mehr zutreffen,
+- a) sich die Voraussetzungen, unter denen sie erteilt wurde (§ 4 Abs. 1 bis 3), wesentlich geändert haben oder die im Sinne des § 4 Abs. 1 erklärten Umstände nicht mehr zutreffen, es sei denn der Ausländer hat nach Art. 68 der Verfahrensverordnung ein Recht auf Verbleib oder ihm ist der weitere Verbleib gestattet,
 - b) sonstige wichtige Gründe in der Person des Ausländers vorliegen oder
 - c) die bei ihrer Erteilung festgesetzten Auflagen (§ 8) nicht erfüllt werden.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 25/2011)
@@ -749,13 +755,13 @@ beschäftigt.
 § 33a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 33b
-<!-- {"label":"§ 33b","id":"NOR40033786","since":"2003-01-01","amended_by":"BGBl. I Nr. 126/2002"} -->
+<!-- {"label":"§ 33b","id":"NOR40278042","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Sprachliche Gleichbehandlung**
-§ 33b. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
+§ 33b. Soweit personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sich diese auf alle Geschlechter in gleicher Weise.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40272851","since":"2025-12-13","amended_by":"BGBl. I Nr. 87/2025"} -->
+<!-- {"label":"§ 34","id":"NOR40278169","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Wirksamkeitsbeginn**
 § 34. (1) § 32 Abs. 1 tritt mit 1. August 1990, die übrigen Bestimmungen (Anm.: in der Fassung des Bundesgesetzes BGBl. Nr. 450/1990) treten mit 1. Oktober 1990 in Kraft.
@@ -820,6 +826,7 @@ beschäftigt.
 (60) § 20e Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2024 treten mit 1. Oktober 2024 in Kraft.
 (61) Die §§ 2 Abs. 7, 4 Abs. 5, 12e samt Überschrift, 20d Abs. 1 samt Überschrift und Abs. 6 sowie § 32 Abs. 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2025 treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
 (62) § 5 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2025 tritt sechs Monate nach dem im Beschluss der Europäischen Kommission gemäß Art. 88 Abs. 1 der ETIASVerordnung festgelegten Tag in Kraft. Erlässt die Europäische Kommission gemäß Art. 83 Abs. 1 der ETIASVerordnung einen delegierten Rechtsakt nach Art. 89 der ETIASVerordnung, verlängert sich dieser Zeitraum von sechs Monaten um die im delegierten Rechtsakt jeweils angeführte Dauer.
+(63) Die §§ 1 Abs. 2 lit. a, 4 Abs. 1 Z 1, 9 Abs. 1 und 2 lit. a und 33b in der Fassung des Bundesgesetzes BGBl. I Nr. 39/2026 treten mit 12. Juni 2026 in Kraft.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40223617","since":"2020-07-01","amended_by":"BGBl. I Nr. 98/2020"} -->
