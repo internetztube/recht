@@ -21,11 +21,11 @@ language_status: "official"
 § 1. Dieses Bundesgesetz legt fest, unter welchen Voraussetzungen menschliche Organe zu Transplantationszwecken entnommen und verwendet werden dürfen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40144651","since":"2012-12-14"} -->
+<!-- {"label":"§ 2","id":"NOR40277941","since":"2026-06-12","amended_by":"BGBl. I Nr. 42/2026"} -->
 
 **Geltungsbereich**
 § 2. (1) Dieses Bundesgesetz gilt für die Spende, Testung, Charakterisierung, Bereitstellung, Konservierung, den Transport und die Transplantation von Organen, die zur Transplantation in den menschlichen Körper bestimmt sind.
-(2) Dieses Bundesgesetz gilt nicht für die Verwendung von Organen zu Forschungszwecken, sofern diese nicht zur Transplantation in den menschlichen Körper bestimmt sind.
+(2) Dieses Bundesgesetz gilt nicht für die Verwendung von Organen zu Forschungszwecken, sofern diese nicht zur Transplantation in den menschlichen Körper bestimmt sind oder waren.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40144652","since":"2012-12-14"} -->
@@ -50,7 +50,7 @@ language_status: "official"
 - 16. „Verfahrensanweisung“ eine schriftliche Anweisung, die die Schritte eines spezifischen Verfahrens beschreibt, einschließlich der zu verwendenden Materialien und Methoden und des erwarteten Endergebnisses.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40203869","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 4","id":"NOR40277942","since":"2026-06-12","amended_by":"BGBl. I Nr. 42/2026"} -->
 
 **2. Abschnitt**
 **Grundsätze der Organspende**
@@ -58,8 +58,8 @@ language_status: "official"
 § 4. (1) Organe dürfen nur freiwillig und unentgeltlich gespendet werden.
 (2) Es ist verboten, Spenderinnen/Spendern von Organen oder dritten Personen für eine Spende einen finanziellen Gewinn oder vergleichbaren Vorteil zukommen zu lassen oder zu versprechen. Rechtsgeschäfte, die gegen dieses Verbot verstoßen, sind nichtig.
 (3) Abs. 1 und 2 stehen der Gewährung einer angemessenen Entschädigung lebender Spenderinnen/Spender für Verdienstentgang und anderer Ausgaben, die durch die Spende und die damit verbundenen medizinischen Maßnahmen verursacht werden, und der Gewährung von Schadenersatz im Fall des Eintritts eines Schadens in Folge der Spende und der sonstigen damit in Zusammenhang stehenden medizinischen Maßnahmen nicht entgegen.
-(4) Werbungen für den Bedarf an Organen oder deren Verfügbarkeit dürfen keine Bezugnahme auf finanziellen Gewinn oder vergleichbare Vorteile enthalten.
-(5) Organe dürfen nicht Gegenstand von Rechtsgeschäften sein, die auf Gewinn gerichtet sind.
+(4) Werbungen für den Bedarf an Organen oder deren Verfügbarkeit dürfen keine Bezugnahme auf finanziellen Gewinn oder vergleichbare Vorteile enthalten. Werbungen für Organe als Gegenstand eines Rechtsgeschäfts, das auf Gewinn gerichtet ist, oder für Dienstleistungen im Zusammenhang mit der auf Gewinn gerichteten Vermittlung von Organen sind unzulässig.
+(5) Organe oder deren Vermittlung dürfen nicht Gegenstand von Rechtsgeschäften sein, die auf Gewinn gerichtet sind. Rechtsgeschäfte, die gegen dieses Verbot verstoßen, sind nichtig.
 (6) Angaben über die Person von Spenderin/Spender oder Empfängerin/Empfänger sind vom Auskunftsrecht gemäß Art. 15 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, ausgenommen.
 
 ## § 5
@@ -163,43 +163,43 @@ zu enthalten.
 § 13. Alle an der Transplantationskette Beteiligten haben sicherzustellen, dass jede Bereitstellung und jede Transplantation eines Organs lückenlos nachvollziehbar ist.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40144663","since":"2012-12-14"} -->
+<!-- {"label":"§ 14","id":"NOR40277943","since":"2026-06-12","amended_by":"BGBl. I Nr. 42/2026"} -->
 
 **Organvigilanz**
 § 14. (1) Schwerwiegende Zwischenfälle, die sich auf die Qualität und Sicherheit von Organen auswirken und auf die Bereitstellung, Charakterisierung, Konservierung oder den Transport der Organe zurückgeführt werden können und schwerwiegende unerwünschte Reaktionen, die während oder nach der Transplantation beobachtet und auf die Bereitstellung, Charakterisierung, Konservierung oder den Transport der Organe zurückgeführt werden können, sind unverzüglich der Stiftung Eurotransplant International und, gegebenenfalls sofern bekannt, dem jeweiligen Transplantationszentrum zu melden. Daneben sind die genannten schwerwiegenden Zwischenfälle und schwerwiegenden unerwünschten Reaktionen binnen dreier Werktage der Gesundheit Österreich GmbH zu melden.
 (2) Die bei Auftreten eines schwerwiegenden Zwischenfalls oder einer schwerwiegenden unerwünschten Reaktion getroffenen Maßnahmen sind binnen dreier Werktage der Gesundheit Österreich GmbH zu melden.
-(3) Die Gesundheit Österreich GmbH hat bei Vorliegen eines schwerwiegenden Zwischenfalles oder einer schwerwiegenden unerwünschten Reaktion erforderlichenfalls den jeweiligen Landeshauptmann zu benachrichtigen, der im Rahmen der sanitären Aufsicht gemäß den §§ 60 ff des Bundesgesetzes über Krankenanstalten und Kuranstalten, BGBl. Nr. 1/1957, entsprechende Maßnahmen zu veranlassen hat.
-(4) Der Bundesminister für Gesundheit kann durch Verordnung nähere Bestimmungen über das bei der Meldung schwerwiegender Zwischenfälle und schwerwiegender unerwünschter Reaktionen einzuhaltende Verfahren sowie Art und Umfang derartiger Meldungen erlassen.
+(3) Die Gesundheit Österreich GmbH hat bei Vorliegen eines schwerwiegenden Zwischenfalles oder einer schwerwiegenden unerwünschten Reaktion erforderlichenfalls die jeweilige Landeshauptfrau/den jeweiligen Landeshauptmann zu benachrichtigen, die/der im Rahmen der sanitären Aufsicht gemäß den §§ 60 ff des Bundesgesetzes über Krankenanstalten und Kuranstalten, BGBl. Nr. 1/1957, entsprechende Maßnahmen zu veranlassen hat.
+(4) Die/der für das Gesundheitswesen zuständige Bundesministerin/Bundesminister kann durch Verordnung nähere Bestimmungen über das bei der Meldung schwerwiegender Zwischenfälle und schwerwiegender unerwünschter Reaktionen einzuhaltende Verfahren sowie Art und Umfang derartiger Meldungen erlassen.
 (5) Die Gesundheit Österreich GmbH und das Bundesamt für Sicherheit im Gesundheitswesen haben einen Austausch der Informationen nach den Abs. 1 bis 4 und der Informationen aus den Gewebevigilanzmeldungen nach dem Gewebesicherheitsgesetz, BGBl. I Nr. 49/2008, sicherzustellen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40144664","since":"2012-12-14"} -->
+<!-- {"label":"§ 15","id":"NOR40277944","since":"2026-06-12","amended_by":"BGBl. I Nr. 42/2026"} -->
 
 **Aufzeichnungen und Berichte**
-§ 15. (1) Entnahmeeinheiten und Transplantationszentren haben der Gesundheit Österreich GmbH quartalsweise in anonymisierter Form Berichte über die Anzahl der potentiellen und diagnostizierten verstorbenen Spenderinnen/Spender, Anzahl der Spenderinnen/Spender sowie Art und Menge der bereitgestellten und transplantierten oder entsorgten Organe der vorangegangenen Monate zu übermitteln. Diese Daten sind auf Verlangen dem Bundesminister für Gesundheit und dem jeweiligen Landeshauptmann umgehend zu übermitteln.
+§ 15. (1) Entnahmeeinheiten und Transplantationszentren haben der Gesundheit Österreich GmbH quartalsweise in anonymisierter Form Berichte über die Anzahl der potentiellen und diagnostizierten verstorbenen Spenderinnen/Spender, Anzahl der Spenderinnen/Spender sowie Art und Menge der bereitgestellten und transplantierten oder entsorgten Organe der vorangegangenen Monate zu übermitteln. Diese Daten sind auf Verlangen der/dem für das Gesundheitswesen zuständigen Bundesministerin/Bundesminister und der/dem jeweiligen Landeshauptfrau/Landeshauptmann umgehend zu übermitteln.
 (2) Die Gesundheit Österreich GmbH hat bis spätestens 31. Mai des Folgejahres einen Jahresbericht über die Tätigkeit sämtlicher Entnahmeeinheiten und Transplantationszentren zu veröffentlichen, der insbesondere die Anzahl der präsumtiven und diagnostizierten Lebendspenderinnen/Lebendspender und Totspenderinnen/Totspender sowie Art und Menge der bereitgestellten und transplantierten oder entsorgten Organe zu enthalten hat.
-(3) Die Gesundheit Österreich GmbH hat im Wege des Bundesministeriums für Gesundheit der Europäischen Kommission bis zum 27. August 2013 und danach alle drei Jahre einen Bericht über die Tätigkeit der Entnahmeeinheiten und Transplantationszentren im Rahmen dieses Bundesgesetzes zu übermitteln.
+(3) Die Gesundheit Österreich GmbH hat im Wege der/des für das Gesundheitswesen zuständigen Bundesministerin/Bundesministers der Europäischen Kommission bis zum 27. August 2013 und danach alle drei Jahre einen Bericht über die Tätigkeit der Entnahmeeinheiten und Transplantationszentren im Rahmen dieses Bundesgesetzes zu übermitteln.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40144665","since":"2012-12-14"} -->
+<!-- {"label":"§ 16","id":"NOR40277945","since":"2026-06-12","amended_by":"BGBl. I Nr. 42/2026"} -->
 
 **Automationsunterstützter Datenverkehr**
 § 16. Die Gesundheit Österreich GmbH ist ermächtigt, im oder für den automationsunterstützten Datenverkehr Daten gemäß § 14 zu sammeln und diese zu übermitteln an
-- 1. das Bundesministerium für Gesundheit,
+- 1. die/den für das Gesundheitswesen zuständige/n Bundesministerin/Bundesminister,
 - 2. die Europäische Kommission,
 - 3. zuständige Behörden anderer Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum und
 - 4. die Stiftung Eurotransplant International.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40144666","since":"2012-12-14"} -->
+<!-- {"label":"§ 17","id":"NOR40277946","since":"2026-06-12","amended_by":"BGBl. I Nr. 42/2026"} -->
 
 **6. Abschnitt**
 **Internationaler Organaustausch**
 § 17. (1) Transplantationszentren dürfen Organe aus Drittstaaten zum Zweck der Transplantation nur einführen, wenn das Organ zur/zum Spenderin/Spender zurückverfolgt werden kann und sichergestellt ist, dass Qualitäts- und Sicherheitsstandards eingehalten werden, die jenen dieses Bundesgesetzes zumindest gleichwertig sind.
-(2) Der Bundesminister für Gesundheit kann durch Verordnung nähere Bestimmungen über die Charakterisierung von Organen und Spenderinnen/Spendern sowie der zur Gewährleistung der Rückverfolgbarkeit erforderlichen Informationen im Hinblick auf den internationalen Austausch von Organen erlassen, sofern dies im Interesse der Qualität und Sicherheit von Organen erforderlich ist.
+(2) Die/der für das Gesundheitswesen zuständige Bundesministerin/Bundesminister kann durch Verordnung nähere Bestimmungen über die Charakterisierung von Organen und Spenderinnen/Spendern sowie der zur Gewährleistung der Rückverfolgbarkeit erforderlichen Informationen im Hinblick auf den internationalen Austausch von Organen erlassen, sofern dies im Interesse der Qualität und Sicherheit von Organen erforderlich ist.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40144667","since":"2012-12-14"} -->
+<!-- {"label":"§ 18","id":"NOR40277947","since":"2026-06-12","amended_by":"BGBl. I Nr. 42/2026"} -->
 
 **7. Abschnitt**
 **Verwaltungsstrafbestimmungen**
@@ -211,11 +211,11 @@ zu enthalten.
 - 5. gegen die Verschwiegenheitspflicht nach § 12 Abs. 4 verstößt,
 - 6. den Meldeverpflichtungen nach § 14 Abs. 1 und 2 nicht nachkommt oder
 - 7. als Entnahmeeinheit oder Transplantationszentrum gegen die Berichtspflicht nach § 15 Abs. 1 verstößt,
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung erfüllt, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 7 270 Euro zu bestrafen.
+begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 7 270 Euro zu bestrafen.
 (2) Wer
 - 1. Spenderinnen/Spendern von Organen oder dritten Personen entgegen § 4 Abs. 2 einen finanziellen Gewinn oder vergleichbaren Vorteil zukommen lässt oder verspricht,
-- 2. für den Bedarf an Organen oder deren Verfügbarkeit entgegen § 4 Abs. 4 wirbt, einen finanziellen Gewinn oder vergleichbaren Vorteil in Aussicht stellt oder erzielt,
-- 3. entgegen § 4 Abs. 5 Rechtsgeschäfte abschließt, die Organe zum Gegenstand haben und auf Gewinn gerichtet sind,
+- 2. für den Bedarf an Organen oder deren Verfügbarkeit entgegen § 4 Abs. 4 wirbt, einen finanziellen Gewinn oder vergleichbaren Vorteil in Aussicht stellt oder erzielt, oder für Organe als Gegenstand eines Rechtsgeschäfts, das auf Gewinn gerichtet ist, oder für Dienstleistungen im Zusammenhang mit der auf Gewinn gerichteten Vermittlung von Organen wirbt,
+- 3. entgegen § 4 Abs. 5 Rechtsgeschäfte abschließt, die Organe oder deren Vermittlung zum Gegenstand haben und auf Gewinn gerichtet sind,
 - 4. entgegen § 5 Abs. 1 eine Entnahme vornimmt, obwohl eine Erklärung vorliegt, mit der die/der Verstorbene/Verstorbene oder, vor deren/dessen Tod, ihr/sein gesetzlicher Vertreter eine Organspende ausdrücklich abgelehnt hat,
 - 5. entgegen § 5 Abs. 1 eine die Pietät verletzende Verunstaltung einer Leiche herbeiführt,
 - 6. gegen § 5 Abs. 3 verstößt,
@@ -225,7 +225,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 - 10. entgegen § 8 Abs. 5 eine Entnahme durchführt, obwohl dadurch ein ernstes Risiko für das Leben oder die Gesundheit der/des Spenderin/Spenders besteht,
 - 11. gegen § 13 verstößt oder
 - 12. entgegen § 17 Abs. 1 Organe aus Drittstaaten zum Zweck der Transplantation einführt, ohne dass das Organ zur/zum Spenderin/Spender zurückverfolgt werden kann oder sichergestellt ist, dass Qualitäts- und Sicherheitsstandards eingehalten wurden, die jenen dieses Bundesgesetzes zumindest gleichwertig sind,
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung erfüllt, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 36 340 Euro zu bestrafen. Gleiches gilt, wenn aus einer Tat gemäß Abs. 1 eine schwerwiegende Gefahr für Leben und Gesundheit entstanden oder die/der Täterin/Täter bereits zweimal nach Abs. 1 bestraft worden ist.
+begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 36 340 Euro zu bestrafen. Gleiches gilt, wenn aus einer Tat gemäß Abs. 1 eine schwerwiegende Gefahr für Leben und Gesundheit entstanden oder die/der Täterin/Täter bereits zweimal nach Abs. 1 bestraft worden ist.
 (3) In den Fällen des Abs. 2 ist auch der Versuch strafbar.
 
 ## § 19
@@ -240,10 +240,15 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 
 § 19a. Die § 4 Abs. 6, § 6 Abs. 2, 5, 6, und 11 sowie § 7 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
 
-## § 20
-<!-- {"label":"§ 20","id":"NOR40144669","since":"2012-12-14"} -->
+## § 19b
+<!-- {"label":"§ 19b","id":"NOR40277949","since":"2026-06-12","amended_by":"BGBl. I Nr. 42/2026"} -->
 
-§ 20. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Gesundheit betraut.
+§ 19b. § 2 Abs. 2, § 4 Abs. 4 und 5, § 14 Abs. 3 und 4, § 15 Abs. 1 und 3, § 16 Z 1, § 17 Abs. 2, § 18 Abs. 1 und 2 sowie § 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2026 treten mit dem der Kundmachung folgenden Tag in Kraft.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40277948","since":"2026-06-12","amended_by":"BGBl. I Nr. 42/2026"} -->
+
+§ 20. Mit der Vollziehung dieses Bundesgesetzes ist die/der für das Gesundheitswesen zuständige Bundesministerin/Bundesminister betraut.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40144670","since":"2012-12-14"} -->
