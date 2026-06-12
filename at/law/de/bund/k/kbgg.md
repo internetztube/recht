@@ -25,7 +25,7 @@ language_status: "official"
 Der Bezug von pauschalem Kinderbetreuungsgeld als Konto schließt einen Bezug von Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens aus und umgekehrt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40272465","since":"2025-11-01","amended_by":"BGBl. I Nr. 64/2025"} -->
+<!-- {"label":"§ 2","id":"NOR40280958","since":"2026-06-12","amended_by":"BGBl. I Nr. 84/2026"} -->
 
 **Abschnitt 2**
 **Pauschales Kinderbetreuungsgeld als Konto**
@@ -38,7 +38,7 @@ Der Bezug von pauschalem Kinderbetreuungsgeld als Konto schließt einen Bezug vo
 - 5. der Elternteil und das Kind sich nach §§ 8 und 9 des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, oder nach § 54 des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100/2005 idF BGBl. I Nr. 87/2012, rechtmäßig in Österreich aufhalten, es sei denn, es handelt sich
   - a) um österreichische Staatsbürger oder
   - b) Personen, denen Asyl nach dem Asylgesetz 2005 (AsylG 2005), BGBl. I Nr. 100, gewährt wurde, oder
-  - c) Personen, denen der Status des subsidiär Schutzberechtigten nach dem Asylgesetz 2005 zuerkannt wurde und für die kein Anspruch auf Leistungen aus der Grundversorgung oder Mindestsicherung besteht und die unselbständig oder selbständig erwerbstätig sind, oder
+  - c) Personen, denen der Status subsidiären Schutzes zuerkannt wurde, oder
   - d) Personen, denen der Status der Vertriebenen nach § 62 Abs. 1 Asylgesetz in Verbindung mit der Verordnung der Bundesregierung über ein vorübergehendes Aufenthaltsrecht für aus der Ukraine Vertriebene (Vertriebenen-VO), BGBl. II Nr. 92/2022, zuerkannt wurde und die unselbständig oder selbständig erwerbstätig oder nachweislich beim Arbeitsmarktservice vorgemerkt sind. Vom Zusatzerfordernis der Erwerbstätigkeit und der Vormerkung beim Arbeitsmarktservice ausgenommen sind Personen bis zur Vollendung ihres 18. Lebensjahres und ab Vollendung ihres 65. Lebensjahres, Personen, deren Kind erheblich behindert (§ 8 Abs. 5 Familienlastenausgleichsgesetz 1967) ist, sowie Personen, bei denen aus besonders berücksichtigungswürdigen Gründen keine Vormerkung beim Arbeitsmarktservice erfolgt.
 Für nachgeborene Kinder wird das Kinderbetreuungsgeld rückwirkend gewährt. Gleiches gilt für Adoptiv- und Pflegekinder, rückwirkend bis zur Begründung des Mittelpunktes der Lebensinteressen im Bundesgebiet durch den Elternteil und das Kind. Als nachgeborene Kinder gelten jene Kinder, die nach dem Zeitpunkt der Erteilung des Aufenthaltstitels oder der Zuerkennung des Status des Asylberechtigten oder des subsidiär Schutzberechtigten an den zusammenführenden Fremden geboren werden.
 (2) Für ein Kind ist ein gleichzeitiger Bezug von Kinderbetreuungsgeld durch beide Elternteile ausgeschlossen.
