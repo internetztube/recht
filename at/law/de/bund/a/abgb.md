@@ -885,6 +885,19 @@ Eine Äußerung nach Z 1 ist in jedem Fall zu berücksichtigen, wenn der darin a
 **Aufgaben des Kinder- und Jugendhilfeträgers**
 § 207. Wird ein minderjähriges Kind im Inland gefunden und sind dessen Eltern unbekannt, so ist kraft Gesetzes der Kinder- und Jugendhilfeträger mit der Obsorge betraut. Dies gilt für den Bereich der Vermögensverwaltung und der Vertretung auch, wenn ein Kind im Inland geboren wird und dessen unverheiratete Mutter minderjährig ist.
 
+## § 207a
+<!-- {"label":"§ 207a","id":"NOR40277957","since":"2026-06-12","amended_by":"BGBl. I Nr. 40/2026"} -->
+
+§ 207a. (1) Wird ein Kind, das das 18. Lebensjahr noch nicht vollendet hat und das
+- 1. nicht zum Aufenthalt im Inland berechtigt ist oder einen Antrag auf internationalen Schutz gestellt oder ein vorübergehendes Aufenthaltsrecht für Vertriebene hat und
+- 2. nicht von einer volljährigen mit der Obsorge betrauten Person begleitet wird,
+im Inland angetroffen (unbegleiteter Minderjähriger), so ist kraft Gesetzes der Kinder- und Jugendhilfeträger mit der Obsorge betraut.
+(2) Durch die Obsorge des Kinder- und Jugendhilfeträgers nach Abs. 1 wird die Obsorge der Eltern bzw. anderer Personen in Bezug auf den unbegleiteten Minderjährigen nicht berührt. Der Kinder- und Jugendhilfeträger hat die Obsorge in jenem Umfang auszuüben, in dem die Eltern bzw. andere mit der Obsorge betraute Personen dazu nicht in der Lage sind.
+(3) Hält der Kinder- und Jugendhilfeträger das Kind insbesondere aufgrund der vorliegenden Urkunden, seines körperlichen Erscheinungsbildes, eines Gesprächs mit diesem und seiner psychischen Reife sowie von allenfalls bereits vorliegenden Ergebnissen der Altersdiagnosen durch andere Behörden oder Gerichte für volljährig, so hat er es darüber möglichst verständlich zu informieren. Behauptet das Kind ungeachtet dessen, dass es minderjährig sei, so hat er – außer im Fall des Abs. 4 – die gerichtliche Entscheidung darüber zu beantragen, ob die Obsorge nach Abs. 1 besteht. Ebenso hat der Kinder- und Jugendhilfeträger vorzugehen, wenn aus seiner Sicht Zweifel an der Minderjährigkeit bestehen. Bis zur gerichtlichen Entscheidung hat der Kinder- und Jugendhilfeträger, wenn nicht ein Fall des Abs. 4 vorliegt, von der Minderjährigkeit des Kindes auszugehen. Das Kind ist berechtigt, selbst einen Antrag auf Feststellung der Obsorge bei Gericht zu stellen. Über seine gerichtlichen Antrags- bzw. Anregungsrechte hat der Kinder- und Jugendhilfeträger das Kind möglichst verständlich zu informieren.
+(4) Der Kinder- und Jugendhilfeträger hat keine gerichtliche Entscheidung nach Abs. 3 zu beantragen, wenn das Kind die Minderjährigkeit in offenkundig rechtsmissbräuchlicher Absicht behauptet.
+(5) Ist für das Gericht weder die Volljährigkeit noch die Minderjährigkeit eindeutig feststellbar, so ist davon auszugehen, dass das Kind das 18. Lebensjahr noch nicht vollendet hat.
+(6) Vertretungshandlungen, die der Kinder- und Jugendhilfeträger vor einer gerichtlichen Entscheidung nach Abs. 3 gesetzt hat, bleiben auch dann wirksam, wenn das Gericht feststellt, dass die Obsorge des Kinder- und Jugendhilfeträgers nicht besteht.
+
 ## § 208
 <!-- {"label":"§ 208","id":"NOR40193002","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
 
@@ -913,9 +926,11 @@ Eine Äußerung nach Z 1 ist in jedem Fall zu berücksichtigen, wenn der darin a
 (2) Eine einstweilige Verfügung nach den §§ 382b, 382c und 382d EO sowie deren Vollzug kann der Kinder- und Jugendhilfeträger als Vertreter des Minderjährigen beantragen, wenn der sonstige gesetzliche Vertreter einen erforderlichen Antrag nicht unverzüglich gestellt hat; § 208 Abs. 4 gilt hiefür entsprechend.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40193006","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 212","id":"NOR40277956","since":"2026-06-12","amended_by":"BGBl. I Nr. 40/2026"} -->
 
-§ 212. Sofern nicht anderes angeordnet ist, fallen die Aufgaben dem Bundesland als Kinder- und Jugendhilfeträger zu, in dem das minderjährige Kind seinen gewöhnlichen Aufenthalt, mangels eines solchen im Inland seinen Aufenthalt hat. Fehlt ein Aufenthalt im Inland, so ist, sofern das minderjährige Kind österreichischer Staatsbürger ist, für im Inland zu besorgende Aufgaben das Bundesland als Kinder- und Jugendhilfeträger zuständig, in dem der Minderjährige seinen letzten Aufenthalt gehabt hat, dann dasjenige, in dem ein Elternteil seinen Aufenthalt hat oder zuletzt gehabt hat. Wechselt das minderjährige Kind seinen Aufenthalt in ein anderes Bundesland, so kann der Kinder- und Jugendhilfeträger seine Aufgaben dem anderen mit dessen Zustimmung übertragen. Hievon ist das Gericht zu verständigen, wenn es mit den Angelegenheiten des minderjährigen Kindes bereits befasst war.
+§ 212. (1) Sofern nicht anderes angeordnet ist, fallen die Aufgaben dem Bundesland als Kinder- und Jugendhilfeträger zu, in dem das minderjährige Kind seinen gewöhnlichen Aufenthalt, mangels eines solchen im Inland seinen Aufenthalt hat. Fehlt ein Aufenthalt im Inland, so ist, sofern das minderjährige Kind österreichischer Staatsbürger ist, für im Inland zu besorgende Aufgaben das Bundesland als Kinder- und Jugendhilfeträger zuständig, in dem der Minderjährige seinen letzten Aufenthalt gehabt hat, dann dasjenige, in dem ein Elternteil seinen Aufenthalt hat oder zuletzt gehabt hat.
+(2) Verlegt das minderjährige Kind seinen Aufenthalt in ein anderes Bundesland, so kann der Kinder- und Jugendhilfeträger seine Aufgaben dem anderen mit dessen Zustimmung übertragen. Verlegt ein unbegleiteter Minderjähriger nach § 207a seinen Aufenthalt nicht nur für kurze Zeit in ein anderes Bundesland, so geht die Zuständigkeit auf den Kinder- und Jugendhilfeträger des Bundeslands über, in dem sich das Kind aufhält.
+(3) Von einem Zuständigkeitswechsel nach Abs. 2 ist das Gericht zu verständigen, wenn es mit Angelegenheiten des Kindes bereits befasst war.
 
 ## § 213
 <!-- {"label":"§ 213","id":"NOR40193007","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
@@ -1011,6 +1026,16 @@ Eine Äußerung nach Z 1 ist in jedem Fall zu berücksichtigen, wenn der darin a
 
 **Änderungen in der Obsorge**
 § 225. Die Obsorge des Kinder- und Jugendhilfeträgers (§ 207) endet, sofern der Umstand, der die Eltern von der Ausübung der Obsorge ausgeschlossen hat, weggefallen ist; im ersten Fall des § 207 bedarf es hiezu jedoch der Übertragung der Obsorge an die Eltern durch das Gericht.
+
+## § 225a
+<!-- {"label":"§ 225a","id":"NOR40277958","since":"2026-06-12","amended_by":"BGBl. I Nr. 40/2026"} -->
+
+§ 225a. (1) Die Obsorge des Kinder- und Jugendhilfeträgers nach § 207a endet, wenn
+- 1. das Kind an eine andere mit der Obsorge betraute Person übergeben wird;
+- 2. sich das Kind nicht nur vorübergehend im Ausland aufhält und der Aufenthaltsort dem Kinder- und Jugendhilfeträger bekannt ist oder
+- 3. der Kinder- und Jugendhilfeträger konkrete Anhaltspunkte dafür hat, dass sich das Kind im Ausland aufhält und die Sicherheitsbehörden um die Ermittlung des Aufenthaltsortes des Kindes ersucht hat.
+(2) Die Obsorge des Kinder- und Jugendhilfeträgers nach § 207a endet nicht, weil das minderjährige Kind einen Aufenthaltstitel erhält.
+(3) Der Kinder- und Jugendhilfeträger hat die Übergabe nach Abs. 1 Z 1 zu verweigern, wenn er Zweifel hat, dass sie dem Kindeswohl entspricht. In diesem Fall hat er unverzüglich, jedenfalls innerhalb von acht Tagen, die Übertragung der alleinigen Obsorge an ihn oder eine geeignete dritte Person bei Gericht zu beantragen.
 
 ## § 226
 <!-- {"label":"§ 226","id":"NOR40146840","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
@@ -8351,7 +8376,7 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 § 1502. Der Verjährung kann weder im voraus entsagt, noch kann eine längere Verjährungsfrist, als durch die Gesetze bestimmt ist, bedungen werden.
 
 ## § 1503
-<!-- {"label":"§ 1503","id":"NOR40273791","since":"2025-12-30","amended_by":"BGBl. I Nr. 111/2025"} -->
+<!-- {"label":"§ 1503","id":"NOR40277959","since":"2026-06-12","amended_by":"BGBl. I Nr. 40/2026"} -->
 
 **Fünftes Hauptstück**
 **Inkrafttreten und Übergangsbestimmungen ab 1. Februar 2013**
@@ -8437,6 +8462,7 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 - 1. Der Geltungsbereich einer derartigen abweichenden Regelung kann nach dem Zeitpunkt der Kundmachung des Kollektivvertrags nach § 14 Abs. 3 ArbVG nicht mehr ausgedehnt werden.
 - 2. Befristet vereinbarte abweichende Regelungen können durch Kollektivvertrag rechtswirksam auch nach dem 30. Juni 2025 verlängert werden.
 - 3. Sieht ein Kollektivvertrag rechtswirksam kürzere Kündigungsfristen und abweichende Kündigungstermine vor, können innerhalb desselben fachlichen und persönlichen Geltungsbereichs durch dieselben Kollektivvertragsparteien oder deren Rechtsnachfolger auch nach dem 30. Juni 2025 abweichende Regelungen von § 1159 Abs. 2 und 4 festgelegt werden; diese dürfen jedoch für den Dienstnehmer nicht ungünstiger sein als die vorherige Regelung.
+(31) Die §§ 207a, 212 und 225a in der Fassung des Bundesgesetzes BGBl. I Nr. 40/2026 treten mit 12. Juni 2026 in Kraft und sind auf minderjährige Kinder anzuwenden, die nach dem 11. Juni 2026 im Inland angetroffen werden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40065249","since":"2005-06-10"} -->
@@ -8448,15 +8474,12 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 - 2. § 4 Abs. 4 des Gesetzes vom 23. März 1885, RGBl. Nr. 48/1885, in der Fassung des Art. 16 der Kundmachung des Reichsstatthalters in Österreich, wodurch die Vierte Verordnung zur Einführung handelsrechtlicher Vorschriften im Lande Österreich vom 24. Dezember 1938 verlautbart wird, GBlÖ Nr. 86/1939, ist nicht mehr anzuwenden, wenn eine Sache vom Inhaber eines Pfandleihergewerbes nach dem 31. Mai 2005 übernommen wurde.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR40045310","since":"2003-10-29"} -->
+<!-- {"label":"Art. 3","id":"NOR40277960","since":"2026-06-12"} -->
 
-**Artikel III**
-**Außergerichtliche Streitbeilegung**
-**(Anm.: aus BGBl. I Nr. 91/2003, zu § 364, JGS Nr. 946/1811)**
-- 1. Ein Nachbar hat vor der Einbringung einer Klage im Zusammenhang mit dem Entzug von Licht oder Luft durch fremde Bäume oder Pflanzen (§ 364 Abs. 3 ABGB) zur gütlichen Einigung eine Schlichtungsstelle zu befassen, einen Antrag nach § 433 Abs. 1 ZPO zu stellen oder – sofern der Eigentümer der Bäume oder Pflanzen damit einverstanden ist – den Streit einem Mediator zu unterbreiten. Die Klage ist nur zulässig, wenn nicht längstens innerhalb von drei Monaten ab Einleitung des Schlichtungsverfahrens, ab Einlangen des Antrags bei Gericht oder ab Beginn der Mediation eine gütliche Einigung erzielt worden ist.
-- 2. Als Schlichtungsstelle im Sinn der Z 1 kommt nur eine von einer Notariatskammer, einer Rechtsanwaltskammer oder einer sonstigen Körperschaft öffentlichen Rechts eingerichtete Schlichtungsstelle, als Mediator nur ein Mediator im Sinn des Zivilrechts-Mediations-Gesetzes, BGBl. I Nr. 29/2003, in der jeweils geltenden Fassung, in Betracht.
-- 3. Sofern die Beteiligten nichts anderes vereinbaren, hat die Kosten der Schlichtung, des gerichtlichen Vergleichs oder der Mediation zunächst der Nachbar zu tragen, der die gütliche Einigung angestrebt hat. Wenn keine gütliche Einigung erzielt werden kann, sind diese Kosten im Rechtsstreit wie vorprozessuale Kosten zu behandeln.
-- 4. Der Kläger hat der Klage eine Bestätigung der Schlichtungsstelle, des Gerichts oder des Mediators darüber anzuschließen, dass keine gütliche Einigung erzielt werden konnte.
+**Artikel 3**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 40/2026, zu den §§ 207a, 212 und 225a, JGS Nr. 946/1811)**
+Mit Artikel 1 dieses Bundesgesetzes wird Art. 27 Richtlinie (EU) 2024/1346 zur Festlegung von Normen für die Aufnahme von Personen, die internationalen Schutz beantragen, ABl. Nr. L 2024/1346 vom 22.05.2024 („Aufnahmerichtlinie“), umgesetzt.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR40237223","since":"2021-09-10"} -->
