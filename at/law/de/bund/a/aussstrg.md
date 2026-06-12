@@ -1055,6 +1055,13 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 § 107a. (1) In Verfahren über einen Antrag des Kinder- und Jugendhilfeträgers nach § 211 Abs. 1 zweiter Satz ABGB hat das Gericht auf Antrag des Kindes oder der Person, in deren Obsorge eingegriffen wurde, unverzüglich, tunlichst binnen vier Wochen, auszusprechen, ob die Maßnahme des Kinder- und Jugendhilfeträgers unzulässig oder vorläufig zulässig ist. Ein solcher Antrag muss binnen vier Wochen nach Beginn der Maßnahme gestellt werden. Erklärt das Gericht die Maßnahme für unzulässig, so kommt dieser Entscheidung vorläufige Verbindlichkeit und Vollstreckbarkeit zu, sofern das Gericht diese nicht ausschließt; im Übrigen gilt § 44 sinngemäß. Die Frist für den Rekurs, mit dem die Unzulässigerklärung der Maßnahme angefochten wird, beträgt drei Tage. Gegen die vorläufige Zulässigerklärung ist ein Rechtsmittel nicht zulässig.
 (2) Hat der Kinder- und Jugendhilfeträger die Maßnahme beendet, so hat das Gericht auf Antrag des Kindes oder der Person, in deren Obsorge eingegriffen wurde, auszusprechen, ob die Maßnahme unzulässig war. Ein solcher Antrag muss binnen drei Monaten nach Beendigung der Maßnahme gestellt werden.
 
+## § 107b
+<!-- {"label":"§ 107b","id":"NOR40277953","since":"2026-06-12","amended_by":"BGBl. I Nr. 40/2026"} -->
+
+**Besondere Entscheidungen in Verfahren für unbegleitete Minderjährige**
+§ 107b. (1) In Verfahren über einen Antrag nach § 207a Abs. 3 ABGB hat das Gericht auszusprechen, ob die Obsorge des Kinder- und Jugendhilfeträgers für den unbegleiteten Minderjährigen besteht.
+(2) Von der rechtskräftigen Entscheidung in einem solchen Verfahren ist das Bundesamt für Fremdenwesen und Asyl zu verständigen.
+
 ## § 108
 <!-- {"label":"§ 108","id":"NOR40147056","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
 
@@ -2142,6 +2149,12 @@ Der Beglaubigungsvermerk ist entsprechend dem Antrag entweder auf der Papierurku
 
 **Inkrafttreten und Übergangsbestimmung zum Bundesgesetz BGBl. I Nr. 74/2025**
 § 207t. § 128 Abs. 3 Z 1 in der Fassung des Erwachsenenschutz-Anpassungsgesetz 2025, BGBl. I Nr. 74/2025, tritt mit Ablauf des Tages seiner Kundmachung im Bundesgesetzblatt in Kraft und ist auch auf alle zu diesem Zeitpunkt bereits eingerichteten gerichtlichen Erwachsenenvertretungen anzuwenden.
+
+## § 207u
+<!-- {"label":"§ 207u","id":"NOR40277954","since":"2026-06-12","amended_by":"BGBl. I Nr. 40/2026"} -->
+
+**Inkrafttreten und Übergangsbestimmung zum Bundesgesetz BGBl. I Nr. 40/2026**
+§ 207u. § 107b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 40/2026, tritt mit 12. Juni 2026 in Kraft und ist auf Verfahren anzuwenden, die nach dem 11. Juni 2026 anhängig werden.
 
 ## § 208
 <!-- {"label":"§ 208","id":"NOR40046836","since":"2005-01-01"} -->
