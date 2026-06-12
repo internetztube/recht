@@ -146,10 +146,10 @@ soweit es sich um Fälle gemäß § 1 Abs. 2 handelt
 (3) Die Kosten dieses Bundesgesetzes sind vom Detailbudget 21.03.04 des jeweiligen Bundesfinanzgesetzes zu leisten.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40250786","since":"2023-01-01","amended_by":"BGBl. I Nr. 12/2023"} -->
+<!-- {"label":"§ 15","id":"NOR40278014","since":"2026-06-12","amended_by":"BGBl. I Nr. 41/2026"} -->
 
 **Rentenkommission**
-§ 15. (Verfassungsbestimmung) (1) (Verfassungsbestimmung) Die Volksanwaltschaft richtet eine weisungsfreie Rentenkommission ein. Die Rentenkommission ist bei Anträgen, bei denen noch keine Entschädigungsleistung erbracht wurde, zu befassen und hat erforderlichenfalls auf Grundlage eines von ihr zu veranlassenden Clearings nach sorgfältiger Einzelfallprüfung einen Vorschlag für eine nachvollziehbar begründete, schlüssige schriftliche Empfehlung des Kollegiums der Volksanwaltschaft für den Entscheidungsträger zu erstatten. Eine Befassung der Rentenkommission und Volksanwaltschaft kann, sofern es nicht § 5 Abs. 7 erfordert, entfallen, sofern die Voraussetzungen einer Eigenpension, des Regelpensionsalters, eines Leistungsbezuges oder einer Angehörigeneigenschaft gemäß § 1 Abs. 3 noch nicht vorliegen und der Antrag daher aus diesen Gründen abzuweisen ist. Über materielle Entscheidungen der Entscheidungsträger nach § 1 Abs. 1 bis 4 und § 5 Abs. 7 ist die Rentenkommission und die Volksanwaltschaft im Nachhinein schriftlich zu informieren.
+§ 15. (1) Die Volksanwaltschaft richtet eine weisungsfreie Rentenkommission ein. Die Rentenkommission ist bei Anträgen, bei denen noch keine Entschädigungsleistung erbracht wurde, zu befassen und hat erforderlichenfalls auf Grundlage eines von ihr zu veranlassenden Clearings nach sorgfältiger Einzelfallprüfung einen Vorschlag für eine nachvollziehbar begründete, schlüssige schriftliche Empfehlung des Kollegiums der Volksanwaltschaft für den Entscheidungsträger zu erstatten. Eine Befassung der Rentenkommission und Volksanwaltschaft kann, sofern es nicht § 5 Abs. 7 erfordert, entfallen, sofern die Voraussetzungen einer Eigenpension, des Regelpensionsalters, eines Leistungsbezuges oder einer Angehörigeneigenschaft gemäß § 1 Abs. 3 noch nicht vorliegen und der Antrag daher aus diesen Gründen abzuweisen ist. Über materielle Entscheidungen der Entscheidungsträger nach § 1 Abs. 1 bis 4 und § 5 Abs. 7 ist die Rentenkommission und die Volksanwaltschaft im Nachhinein schriftlich zu informieren.
 (2) Die Rentenkommission und die Volksanwaltschaft haben sich mit den im Clearing festgestellten Umständen (Gewaltausübung, Verletzungen) der Straftat zu befassen. Die Rentenkommission kann eigene Erhebungen durchführen oder die Clearingstellen mit weiteren Sachverhaltsabklärungen betrauen. Für die von der Volksanwaltschaft, der Rentenkommission und den befassten Clearingstellen zu erhebenden, übermittelnden und verarbeitenden personenbezogenen Daten gelten die Bestimmungen der §§ 11 und 12.
 (3) Der Rentenkommission unter der Leitung der Volksanwaltschaft haben jedenfalls Vertreter von Opferhilfeorganisationen anzugehören. Die Rentenkommission entscheidet aufgrund von Richtlinien. Die Volksanwaltschaft erlässt diese Richtlinien sowie eine Geschäftsordnung und führt die Bürogeschäfte der Rentenkommission.
 (4) Anträge nach diesem Bundesgesetz können auch direkt bei der Kommission eingebracht werden.
@@ -220,7 +220,7 @@ soweit es sich um Fälle gemäß § 1 Abs. 2 handelt
 § 19f. Abweichend von den Bestimmungen dieses Bundesgesetzes ist die Anpassung der Rentenleistung für das Jahr 2022 mit dem Faktor 1,030 vorzunehmen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40250788","since":"2023-02-25","amended_by":"BGBl. I Nr. 12/2023"} -->
+<!-- {"label":"§ 20","id":"NOR40278015","since":"2026-06-12","amended_by":"BGBl. I Nr. 41/2026"} -->
 
 **Inkrafttreten**
 § 20. (1) (Verfassungsbestimmung) § 2 Abs. 3 und § 15 samt Überschrift dieses Bundesgesetzes treten mit 1. Juli 2017 in Kraft.
@@ -232,3 +232,4 @@ soweit es sich um Fälle gemäß § 1 Abs. 2 handelt
 „(7) (Verfassungsbestimmung) § 15 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2018 tritt mit 1. Juli 2017 in Kraft.
 (8) § 1 Abs. 1 und 3a, § 11 Abs. 1 und § 19b Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2023 treten mit 1. Jänner 2023 in Kraft.
 (9) (Verfassungsbestimmung) § 15 Abs. 1 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2023 tritt mit 1. Jänner 2023 in Kraft.
+(10) (Verfassungsbestimmung) § 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2026 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
