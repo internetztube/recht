@@ -101,6 +101,7 @@ Laktose ist ein natürlicher Bestandteil der Milch, der normalerweise aus Molke 
 (2) Erzeugnisse, die nicht den Bestimmungen dieser Verordnung, jedoch den Bestimmungen der Verordnung über Kondensmilch- und Milchpulverarten, BGBl. II Nr. 129/1997, entsprechen, dürfen bis zum 16. Juli 2004 in Verkehr gebracht werden.
 (3) Erzeugnisse, die nicht dieser Verordnung entsprechen, aber vor dem 17. Juli 2004 entsprechend den Bestimmungen der Verordnung über Kondensmilch- und Milchpulverarten, BGBl. II Nr. 129/1997, etikettiert wurden, dürfen bis zum vollständigen Abbau der Bestände in Verkehr belassen werden.
 (4) § 2 Abs. 4 und 5, § 3 Abs. 1, 2 und 6, § 6 Abs. 5 und § 7 in der Fassung der Verordnung BGBl. II Nr. 53/2026 treten mit 14. Juni 2026 in Kraft.
+(5) Erzeugnisse, die nicht den Anforderungen dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 53/2026 entsprechen und vor dem 14. Juni 2026 gekennzeichnet wurden, dürfen bis zum vollständigen Abbau der Bestände in Verkehr gebracht werden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40276616","since":"2026-06-14","amended_by":"BGBl. II Nr. 53/2026"} -->
