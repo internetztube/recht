@@ -48,7 +48,7 @@ Trockenmilch mit einem Gehalt an Fett von mehr als 1,5 Gewichtsprozent und wenig
 Trockenmilch mit einem Gehalt an Fett von höchstens 1,5 Gewichtsprozent.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40096872","since":"2008-02-28","amended_by":"BGBl. II Nr. 76/2008"} -->
+<!-- {"label":"§ 2","id":"NOR40276613","since":"2026-06-14","amended_by":"BGBl. II Nr. 53/2026"} -->
 
 **Behandlung bei der Herstellung**
 § 2. (1) Bei der Herstellung von Erzeugnissen gemäß § 1 Z 1 lit. b darf Laktose in einer Menge von bis zu 0,03% des Enderzeugnisses zugesetzt werden.
@@ -63,16 +63,21 @@ Milchretentat ist das Erzeugnis, das durch Konzentrieren von Milcheiweiß mit Hi
 Milchpermeat ist das Erzeugnis, das durch Entzug von Milcheiweiß und Milchfett aus Milch, teilentrahmter Milch oder Magermilch mit Hilfe der Ultrafiltration entsteht.
 - 3. Laktose
 Laktose ist ein natürlicher Bestandteil der Milch, der normalerweise aus Molke gewonnen wird, mit einem wasserfreien Laktosegehalt von mindestens 99,0 Massenprozent der Trockenmasse. Sie kann wasserfrei sein oder ein Molekül Kristallwasser enthalten oder eine Mischung aus beidem sein.
+(4) Bei der Herstellung von Erzeugnissen gemäß § 1 darf der Laktosegehalt durch Umwandlung von Laktose in Glukose und Galaktose verringert werden. Ein Inverkehrbringen der auf diese Weise behandelten Erzeugnisse ist nur zulässig, sofern der Laktosegehalt unter 0,1 Gewichtsprozent des Fertigerzeugnisses liegt.
+(5) Bei der Herstellung von Erzeugnissen gemäß § 1 dürfen folgende Zusätze verwendet werden:
+- 1. Lebensmittelenzyme gemäß der Verordnung (EG) Nr. 1332/2008 über Lebensmittelenzyme, ABl. Nr. L 354 vom 31.12.2008 S. 7, in der Fassung der Verordnung (EU) Nr. 1056/2012, ABl. Nr. L 313 vom 13.11.2012 S. 9,
+- 2. Lebensmittelzusatzstoffe gemäß der Verordnung (EG) Nr. 1333/2008 über Lebensmittelzusatzstoffe, ABl. Nr. L 354 vom 31.12.2008 S. 16, zuletzt geändert durch die Verordnung (EU) Nr. 2024/2608, ABl. Nr. L 2024/2608 vom 08.10.2024.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40049463","since":"2004-01-23"} -->
+<!-- {"label":"§ 3","id":"NOR40276614","since":"2026-06-14","amended_by":"BGBl. II Nr. 53/2026"} -->
 
 **Kennzeichnungsbestimmungen**
-§ 3. (1) Unbeschadet der Bestimmungen der Lebensmittelkennzeichnungsverordnung 1993 – LMKV, BGBl. Nr. 72, in der jeweils geltenden Fassung, sowie des § 4 sind die in § 1 vorgesehenen Bezeichnungen den dort genannten Erzeugnissen vorbehalten und als Sachbezeichnungen zu verwenden.
-(2) Mit Ausnahme von „Kondensmagermilch oder kondensierte Magermilch“, „gezuckerte Kondensmagermilch oder gezuckerte kondensierte Magermilch“ und „Magermilchpulver“ ist der Gehalt an Milchfett anzugeben, ausgedrückt in Prozent des Enderzeugnisses, sowie bei Erzeugnissen gemäß § 1 Z 1 der von der Milch stammende entfettete Trockenmassenanteil. Diese Angabe ist in der Nähe der Sachbezeichnung anzubringen.
+§ 3. (1) Unbeschadet der Bestimmungen der Verordnung (EU) Nr. 1169/2011 betreffend die Information der Verbraucher über Lebensmittel, ABl. Nr. L 304 vom 22.11.2011 S. 18, zuletzt geändert durch die Delegierte Verordnung (EU) Nr. 2024/2512, ABl. Nr. L 2024/2512 vom 25.09.2024, sowie des § 4 sind die in § 1 vorgesehenen Bezeichnungen den dort genannten Erzeugnissen vorbehalten und als rechtlich vorgeschriebene Bezeichnungen gemäß Art. 17 Abs. 1 der genannten Verordnung zu verwenden.
+(2) Mit Ausnahme von „Kondensmagermilch oder kondensierte Magermilch“, „gezuckerte Kondensmagermilch oder gezuckerte kondensierte Magermilch“ und „Magermilchpulver“ ist der Gehalt an Milchfett anzugeben, ausgedrückt in Prozent des Enderzeugnisses, sowie bei Erzeugnissen gemäß § 1 Z 1 der von der Milch stammende entfettete Trockenmassenanteil. Diese Angabe ist in der Nähe der rechtlich vorgeschriebenen Bezeichnung anzubringen.
 (3) Bei Erzeugnissen gemäß § 1 Z 2 sind die Empfehlungen für das Verdünnungs- bzw. Rekonstitutionsverfahren anzugeben, einschließlich der Angabe des Fettgehalts des auf diese Weise verdünnten oder rekonstituierten Erzeugnisses.
 (4) Bei Erzeugnissen gemäß § 1 Z 2 ist anzugeben, dass das Erzeugnis „nicht als Nahrung für Säuglinge unter 12 Monaten bestimmt“ ist.
 (5) Bei Erzeugnissen unter 20 g je Einheit mit einer äußeren Umhüllung können die nach Abs. 2 bis 4 erforderlichen Angaben nur auf der äußeren Umhüllung vermerkt werden.
+(6) Bei Erzeugnissen gemäß § 2 Abs. 4 ist die Angabe „laktosefrei“ an gut sichtbarer Stelle und in deutlich lesbarer und unverwischbarer Form zusätzlich zur Nährwertkennzeichnung gemäß den Bestimmungen der Verordnung (EU) Nr. 1169/2011 auf der Verpackung des Erzeugnisses anzugeben. Die Angabe „Laktosegehalt: unter 0,1 Gramm je 100 Gramm“ oder eine inhaltsgleiche Angabe kann erfolgen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40049464","since":"2004-01-23"} -->
@@ -89,7 +94,7 @@ Laktose ist ein natürlicher Bestandteil der Milch, der normalerweise aus Molke 
 (2) Für die Prüfung der Zusammensetzung von Erzeugnissen gemäß § 1, welche nach den Kriterien des Anhangs I der Richtlinie 79/1067/EWG der Kommission vom 13. November 1979 zur Festlegung gemeinschaftlicher Analysemethoden zur Prüfung bestimmter Sorten eingedickter Milch und Trockenmilch für die menschliche Ernährung, ABl. Nr. L 327 vom 24. Dezember 1979, zu erfolgen hat, sind jene Analysemethoden anzuwenden, die im Anhang II dieser Richtlinie beschrieben sind.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40276615","since":"2026-03-17","amended_by":"BGBl. II Nr. 53/2026"} -->
+<!-- {"label":"§ 6","id":"NOR40276617","since":"2026-06-14","amended_by":"BGBl. II Nr. 53/2026"} -->
 
 **Schlussbestimmungen**
 § 6. (1) Mit In-Kraft-Treten dieser Verordnung tritt die Verordnung über Kondensmilch- und Milchpulverarten, BGBl. II Nr. 129/1997, außer Kraft.
@@ -98,6 +103,9 @@ Laktose ist ein natürlicher Bestandteil der Milch, der normalerweise aus Molke 
 (4) § 2 Abs. 4 und 5, § 3 Abs. 1, 2 und 6, § 6 Abs. 5 und § 7 in der Fassung der Verordnung BGBl. II Nr. 53/2026 treten mit 14. Juni 2026 in Kraft.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40096873","since":"2008-02-28","amended_by":"BGBl. II Nr. 76/2008"} -->
+<!-- {"label":"§ 7","id":"NOR40276616","since":"2026-06-14","amended_by":"BGBl. II Nr. 53/2026"} -->
 
-§ 7. Durch diese Verordnung wird die Richtlinie 2001/114/EG über bestimmte Sorten eingedickter Milch und Trockenmilch für die menschliche Ernährung, ABl. Nr. L 15 vom 17. Jänner 2002, in der Fassung der Richtlinie 2007/61/EG zur Änderung der Richtlinie 2001/114/EG über bestimmte Sorten eingedickter Milch und Trockenmilch für die menschliche Ernährung, ABl. Nr. L 258 vom 4. Oktober 2007, in österreichisches Recht umgesetzt.
+§ 7. Durch diese Verordnung werden folgende Richtlinien der Europäischen Union in österreichisches Recht umgesetzt:
+- 1. Richtlinie 2001/114/EG über bestimmte Sorten eingedickter Milch und Trockenmilch für die menschliche Ernährung, ABl. Nr. L 15 vom 17.01.2002.
+- 2. Richtlinie 2007/61/EG zur Änderung der Richtlinie 2001/114/EG über bestimmte Sorten eingedickter Milch und Trockenmilch für die menschliche Ernährung, ABl. Nr. L 258 vom 04.10.2007.
+- 3. Richtlinie (EU) 2024/1438 zur Änderung der Richtlinien des Rates 2001/110/EG über Honig, 2001/112/EG über Fruchtsäfte und bestimmte gleichartige Erzeugnisse für die menschliche Ernährung, 2001/113/EG über Konfitüren, Gelees, Marmeladen und Maronenkrem für die menschliche Ernährung und 2001/114/EG über bestimmte Sorten eingedickter Milch und Trockenmilch für die menschliche Ernährung, ABl. Nr. L 2024/1438 vom 24.05.2024.
