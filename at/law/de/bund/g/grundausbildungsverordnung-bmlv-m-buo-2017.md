@@ -118,7 +118,7 @@ Das Anforderungsniveau der Prüfungsfächer ergibt sich aus den Lehrinhalten der
 (6) Der gültige Nachweis über die Kenntnisse der Fremdsprache Englisch im Zuge einer Zuordnungsprüfung nach der jeweils geltenden Prüfungsordnung für Sprachprüfungen im Österreichischen Bundesheer mit der Zuordnung zur Englischausbildung von höher als 1B gilt als erfolgreich abgelegte Teilprüfung des Prüfungsfaches Englisch nach § 4 Abs. 3 Z 7.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40234331","since":"2021-05-26","amended_by":"BGBl. II Nr. 232/2021"} -->
+<!-- {"label":"§ 7","id":"NOR40278538","since":"2026-06-17","amended_by":"BGBl. II Nr. 140/2026"} -->
 
 **In- und Außerkrafttreten**
 § 7. (1) Diese Verordnung tritt mit 1. Jänner 2017 in Kraft.
@@ -127,6 +127,7 @@ Das Anforderungsniveau der Prüfungsfächer ergibt sich aus den Lehrinhalten der
 - 2. die Grundausbildungsverordnung M BUO 2 2012, BGBl. II Nr. 374/2011.
 (3) Der Titel, die Promulgationsklausel und die Anlage 1, jeweils in der Fassung der Verordnung BGBl. II Nr. 73/2019, treten mit 1. April 2019 in Kraft.
 (4) Die Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 232/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(5) Mit Ablauf des 30. Juni 2026 tritt § 3 Abs. 4 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40234332","since":"2021-05-26","amended_by":"BGBl. II Nr. 232/2021"} -->
