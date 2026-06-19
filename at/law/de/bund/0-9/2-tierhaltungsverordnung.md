@@ -62,17 +62,17 @@ language_status: "official"
 (8) Futter- und Wassergefäße sowie Badegelegenheiten sind so aufzustellen, dass die Verunreinigung durch Exkremente hintangehalten wird.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40061190","since":"2005-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40278562","since":"2026-06-19","amended_by":"BGBl. II Nr. 144/2026"} -->
 
 **Besondere Anforderungen an die Haltung von Reptilien**
 § 5. (1) Für die Haltung von Reptilien gelten die in der Anlage 3 enthaltenen Mindestanforderungen sowie die folgenden Absätze.
 (2) Vor dem Kauf eines Reptils müssen Kenntnisse über die Biologie der betreffenden Art und die sich daraus ergebenden Haltungsanforderungen erworben sowie ein Terrarium für seine artgemäße Haltung vorbereitet werden. Entsprechende Fachliteratur ist als Quelle für die laufende Weiterbildung über die Reptilienhaltung zu studieren.
 (3) Dem Erwerb von Nachzuchten ist grundsätzlich der Vorzug zu geben.
 (4) Eine, den natürlichen Verhältnissen entsprechende Klimatisierung der Gehege ist in Form einer, entsprechend den artspezifischen Bedürfnissen, in der Regel ein Temperaturgefälle im Haltungssystem und eine Nachtabsenkung der Umgebungstemperatur, mittels Licht und Wärmequellen einzurichten. Die Spannbreite dieser Minimal- und Maximaltemperatur sowie die Vorzugstemperatur für die gehaltene Tierart sind einzuhalten.
-(5) Für frische Luft ist durch Be- und Entlüftung zu sorgen. Zugluft ist zu vermeiden. Je nach Produktionsform muss die Terrarienseitenwand oder der Terrariendeckel Gitternetzteile aufweisen.
+(5) Für frische Luft ist durch Be- und Entlüftung in artspezifisch erforderlichem Ausmaß zu sorgen. Zugluft ist zu vermeiden. Je nach Produktionsform muss die Terrarienseitenwand oder der Terrariendeckel Gitternetzteile aufweisen.
 (6) Reptilien, die nicht in der Lage sind eine konstante Körpertemperatur aufrecht zu erhalten, ist eine ihren artspezifischen Bedürfnissen entsprechende Wärmequelle, vorzugsweise durch eine Koppelung von Licht mit Strahlungswärme bereitzustellen.
 (7) Es dürfen nur sachgerecht angebrachte und geeignete Lampen und Leuchtstoffröhren verwendet werden. Geeignete Geräte zur Messung von Temperatur und Luftfeuchtigkeit müssen vorhanden sein.
-(8) Luft- und Bodensubstratfeuchtigkeit sowie Umweltfaktoren müssen den natürlichen jahreszeitlichen Verhältnissen der Herkunftsbiotope angepasst sein. Die Parameter Makroklima und Mikroklima der Herkunftsbiotope, wobei das Mikroklima mitunter erheblich vom Makroklima abweichen kann, ist zu berücksichtigen.
+(8) Luft- und Bodensubstratfeuchtigkeit sowie sonstige Umweltfaktoren, wie beispielsweise Beleuchtungsdauer und Temperatur, müssen den natürlichen jahreszeitlichen Verhältnissen der Herkunftsbiotope angepasst sein. Die Parameter Makroklima und Mikroklima der Herkunftsbiotope, wobei das Mikroklima mitunter erheblich vom Makroklima abweichen kann, ist zu berücksichtigen.
 (9) Eine, der jeweiligen Art adäquate Ernährung ist zu gewährleisten. Das eingesetzte Futter muss einen den Ernährungsbedürfnissen entsprechenden Gehalt an Vitaminen, Mineralien, essentiellen Aminosäuren und Ballaststoffen aufweisen. Ist es notwendig Wirbeltiere zu verfüttern, so sind nach Möglichkeit frisch tote Futtertiere zu verwenden. Insekten sind möglichst lebend zu verfüttern. Für die Möglichkeiten einer artgemäßen Wasseraufnahme ist zu sorgen.
 (10) Die Gehegegestaltung und Infrastruktur des künstlichen Lebensraumes muss sich an den Bedürfnissen der gehaltenen Art wie zum Beispiel Graben, Wühlen, Klettern, Schwimmen oder das Aufsuchen unterschiedlicher Klimaparameter orientieren. Der Einsatz scharfkantiger, verletzender oder Haut reizender Stoffe ist verboten. Zu den wichtigsten Mindestausstattungen für Arten bei denen dies erforderlich oder möglich ist, gehören:
 - 1. geeignetes Bodensubstrat in genügender Höhe,
@@ -97,13 +97,13 @@ language_status: "official"
 (5) Gehege müssen über ausreichend große Lüftungsflächen verfügen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40074592","since":"2006-01-28","amended_by":"BGBl. II Nr. 26/2006"} -->
+<!-- {"label":"§ 7","id":"NOR40278563","since":"2026-06-19","amended_by":"BGBl. II Nr. 144/2026"} -->
 
 **Besondere Anforderungen an die Haltung von Fischen**
 § 7. (1) Für die Haltung von Fischen gelten die in der Anlage 5 enthaltenen Mindestanforderungen sowie die folgenden Absätze.
 (2) Für die tiergerechte Haltung von Fischen sind die artspezifischen Bedürfnisse in Bezug auf die Herkunftsgewässer (Anlage 5) zu ermitteln.
 (3) Bei Meerwasserarten muss der künstlich zu schaffende Lebensraum Aquarium die gleichen physikalischen und chemischen Parameter aufweisen wie die Heimatgewässer.
-(4) Bei Süßwasserarten müssen die Variationsbreiten jene Parameter aufweisen, wie sie auch in Flüssen und Seen der Heimatgewässer im Jahresverlauf zu beobachten sind.
+(4) Bei Süßwasserarten müssen die Variationsbreiten jene physikalischen und chemischen Parameter aufweisen, wie sie auch in Flüssen und Seen der Heimatgewässer im Jahresverlauf zu beobachten sind.
 (5) Werden verschiedene Arten gemeinsam gehalten, ist darauf zu achten, dass die Fische hinsichtlich der Ansprüche an die Wasserqualität und Temperatur sowie ihres Sozialverhaltens zueinander passen und dass die Einrichtung den Bedürfnissen aller gemeinsam gehaltenen Arten Rechnung trägt.
 (Anm.: Abs. 6 aufgehoben durch BGBl. II Nr. 26/2006)
 
@@ -155,7 +155,7 @@ language_status: "official"
 § 10. Alle in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40263046","since":"2024-07-06","amended_by":"BGBl. II Nr. 193/2024"} -->
+<!-- {"label":"§ 11","id":"NOR40278564","since":"2026-06-19","amended_by":"BGBl. II Nr. 144/2026"} -->
 
 **In-Kraft-Treten**
 § 11. (1) Diese Verordnung tritt am 1. Jänner 2005 jedoch nicht vor dem Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt, in Kraft.
@@ -163,16 +163,17 @@ language_status: "official"
 (3) § 2 Abs. 9 sowie die Anlagen 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 68/2016 treten mit 1. April 2016 in Kraft.
 (4) § 9 Z 12 sowie Punkt 3. der Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 341/2018 treten mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
 (5) Die Punkte 1.2., 1.9., 1.10., 3.1. und 4.2. der Anlage 1, Punkt 9.2.4. und 11.2.1. der Anlage 2 sowie Punkt 4.2.3. der Anlage 3 in der Fassung der Verordnung BGBl. II Nr. 193/2024 treten mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft, gleichzeitig tritt Punkt 4.2.8. der Anlage 3 außer Kraft.
+(6) Das Inhaltsverzeichnis, § 5 Abs. 5, § 5 Abs. 8, § 7 Abs. 4, § 12 Abs. 1 sowie die Punkte 3.1., 3.4., 5., 7.10.5., 7.10.6. der Anlage 1, Punkt 11.2.1. der Anlage 2, die Punkte 1.1., 1.2.10., 1.2.14., die Überschrift des Punkts 1.2.30., die Überschrift des Punkts 2.2.36. sowie die Überschrift des Punkts 2.2.53. der Anlage 3 in der Fassung der Verordnung BGBl. II Nr. 144/2026 treten mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft, gleichzeitig tritt Punkt 3.1. Abs. 5 letzter Satz der Anlage 1 außer Kraft. § 2a und § 2b in der Fassung der Verordnung BGBl. II Nr. 144/2026 treten mit 1. Juli 2026 in Kraft.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40180425","since":"2016-03-25","amended_by":"BGBl. II Nr. 68/2016"} -->
+<!-- {"label":"§ 12","id":"NOR40278565","since":"2026-06-19","amended_by":"BGBl. II Nr. 144/2026"} -->
 
 **Übergangsbestimmungen**
-§ 12. (1) Ensteht auf Grund dieser Verordnung eine Bewilligungs- oder Anzeigepflicht oder ein Haltungsverbot, so findet § 44 Abs. 8 und 9 TSchG Anwendung.
+§ 12. (1) Entsteht auf Grund dieser Verordnung eine Bewilligungs- oder Anzeigepflicht oder ein Haltungsverbot, so findet § 44 Abs. 8 und 9 TSchG Anwendung.
 (2) Vom Tierhalter/Von der Tierhalterin bereits vor Inkrafttreten der Verordnung BGBl. II Nr. 68/2016 verwendete Boxen für den Transport und die Unterbringung von Schlittenhunden, die den Vorgaben von Anlage 1 Punkt 1.8. Abs. 2 lit. b) nicht entsprechen, dürfen bis zum 31. Dezember 2016 weiter verwendet werden. Vom Tierhalter/Von der Tierhalterin vor Inkrafttreten der Verordnung BGBl. II Nr. 68/2016 verwendete Haltungseinrichtungen für Tauben haben jedenfalls ab 1. Jänner 2017 Anlage 2 Punkt 3 der Verordnung BGBl. II Nr. 68/2016 zu entsprechen.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40263047","since":"2024-07-06","amended_by":"BGBl. II Nr. 193/2024"} -->
+<!-- {"label":"Anl. 1","id":"NOR40278566","since":"2026-06-19","amended_by":"BGBl. II Nr. 144/2026"} -->
 
 **Anlage 1**
 **Mindestanforderungen an die Haltung von Säugetieren**
@@ -294,7 +295,7 @@ language_status: "official"
 (2) Die Käfige müssen rechteckig sein. Und je nach Tierart hinsichtlich ihrer Größe mindestens die in 3.2. bis 3.9. festgelegten Abmessungen aufweisen.
 (3) Gitterkäfige müssen querverdrahtet sein und aus korrosionsbeständigem und nicht reflektierendem Material bestehen. Die Gitterweite muss so gewählt werden, dass ein Hängenbleiben der darin lebenden Tiere ausgeschlossen ist.
 (4) Glasbecken dürfen nur dann Verwendung finden, wenn sie über ausreichend dimensionierte, seitlich angebrachte Belüftungsöffnungen verfügen und oben nicht dicht geschlossen sind.
-(5) Die Haltungseinrichtung muss dreidimensional strukturiert sein. Kleinnagern sind Rückzugsmöglichkeiten in Form von Häuschen, Papprollen, Rohren, Wurzeln oder zuvor heißgebrühter Korkeiche anzubieten. Nagern muss Nagematerial in Form von Holz, Ästen und dergleichen immer zur Verfügung stehen.
+(5) Die Haltungseinrichtung muss dreidimensional strukturiert sein. Kleinnagern sind Rückzugsmöglichkeiten in Form von Häuschen, Papprollen, Rohren, Wurzeln oder zuvor heißgebrühter Korkeiche anzubieten.
 (6) Boden und Einstreu müssen ständig in sauberem und trockenem Zustand gehalten werden. Die Einstreu muss so beschaffen sein, dass der gesamte Boden gleichmäßig rutschsicher bedeckt ist. Das verwendete Material muss saugfähig und gesundheitlich unbedenklich sein.
 (7) Katzenstreu darf nicht als Einstreu verwendet werden.
 (8) Wasser muss in Trinkwasserqualität in Hängeflaschen oder standfesten, offenen Gefäßen stets verfügbar sein. Wasser- und Futtergefäße sind so anzuordnen, dass sie nicht verschmutzt werden können. Futter und Wasser sind täglich frisch zu verabreichen.
@@ -315,7 +316,7 @@ language_status: "official"
 (2) Zwerghamsterarten wie Dsungarische-, Campbell-, Roborowski-Zwerghamster dürfen auch paarweise gehalten werden.
 (3) Die Käfiggröße muss mindestens 60 x 30 x 40 cm (Länge x Breite x Höhe) betragen.
 (4) Den Tieren ist Einstreu aus grabefähigem Substrat in einer Mindesthöhe von 5 cm anzubieten.
-(5) Wird den Tieren ein Laufrad oder eine ähnliche Vorrichtung zur Verfügung gestellt, so muss diese verletzungssicher sein.
+(5) Wird den Tieren ein Laufrad oder eine ähnliche Vorrichtung zur Verfügung gestellt, so muss diese verletzungssicher und an ihre Größe angepasst sein.
 **3.5. Mindestanforderungen für die Haltung von Hausmäusen (Mus musculus):**
 (1) Die Tiere sind paarweise oder in Gruppen zu halten.
 (2) Die Käfiggröße muss pro Paar mindestens 80 x 30 x 30 cm (Länge x Breite x Höhe) betragen, wobei der Gitterabstand nicht über 8 mm betragen darf. Für jedes weitere adulte Tier sind 20% der Bodenfläche hinzuzurechnen
@@ -349,17 +350,23 @@ language_status: "official"
 (2) Das Außengehege muss teilweise überdacht und beschattet sein.
 (3) Das Außengehege muss ausreichende Beschäftigungsmöglichkeiten, Klettermöglichkeiten, Versteckmöglichkeiten und Grabemöglichkeiten aufweisen.
 (4) Das Außengehege muss über eine ausreichende Anzahl gut isolierter und der Körpergröße der Tiere angepasster Schlafboxen verfügen.
-**5. Mindestanforderung für die Haltung von Ratten (Rattus) und Mäusen (Mus) als Futtertiere zum Zwecke der Verfütterung in Tierheimen, Zoos sowie Tierhaltungen im Rahmen gewerblicher Tätigkeiten**
+**5. Mindestanforderungen für die kurzfristige (maximal 28 Tage) Haltung von Ratten (Rattus) und Mäusen (Mus) als Futtertiere zum Zwecke der Verfütterung**
 **5.1. Allgemeine Bestimmungen:**
-Abweichend von den Grundsätzen der Tierhaltung gemäß § 13 TSchG dürfen Ratten und Mäuse als Futtertiere unter den unten angeführten Mindestanforderungen gehalten werden, wenn zusätzlich sichergestellt ist, dass
+Ratten und Mäuse dürfen als Futtertiere unter den unten angeführten Mindestanforderungen gehalten werden, wenn zusätzlich sichergestellt ist, dass
 - 1. die Tiere nicht einzeln gehalten werden und
-- 2. eine staubfreie Einstreu verwendet wird und
+- 2. eine geeignete staubfreie Einstreu verwendet wird, welche sauber zu halten ist und in einer grabfähigen Höhe verfügbar ist und
 - 3. den Tieren im ausreichenden Maße Beschäftigungsmöglichkeiten, Nistmaterial und Versteckmöglichkeiten angeboten werden.
 **5.2. Käfiggrößen:**
-Die Käfiggrößen haben folgende Maße aufzuweisen:
-| Tierart | Mindestgrundfläche des Käfigs in cm2 | Mindesthöhe des Käfigs in cm | Mindestplatzbedarf pro Tier in cm2 |
-| Maus (Mus) | 350 | 14 | 115 cm2 |
-| Ratte (Rattus) | 600 | 18 | 300 cm2 |
+Die in den nachstehenden Tabellen angeführten Größen der Käfige sind Mindestmaße. Die Anzahl der Tiere stellt die maximal zulässige Besatzdichte in diesen Käfigen dar.
+| Maus |
+| Anzahl Tiere mit Gewicht 20 g | Anzahl Tiere mit Gewicht 21 – 30 g | Anzahl Tiere mit Gewicht 30 g |
+| Grundfläche 360 cm², Höhe 14 cm | 5 | 4 | 3 |
+| Grundfläche 810 cm², Höhe 15 cm | 12 | 10 | 7 |
+| Grundfläche 1815 cm², Höhe 20 cm | 28 | 22 | 16 |
+| Ratte |
+| Anzahl Tiere mit Gewicht 250 g | Anzahl Tiere mit Gewicht 251 – 500 g | Anzahl Tiere mit Gewicht 500 g |
+| Grundfläche 810 cm², Höhe 18 cm | 3 | 2 | nicht zulässig |
+| Grundfläche 1815 cm², Höhe 20 cm | 9 | 4 | 3 |
 **6. Mindestanforderungen für die Haltung von Miniaturschweinen**
 siehe 1. Tierhaltungsverordnung
 **7. Mindestanforderungen für die Haltung von Wildtieren**
@@ -812,7 +819,7 @@ Für jedes weitere erwachsene Tier sind zusätzlich 10% der Fläche vorzusehen.
 - 2. Schlafbox oder Höhle: 4 m2 pro Tier
 - 3. Für nicht winterharte Arten sind Innengehege von 100 m2 pro Paar (für jedes weitere Tier zusätzlich 10 m2) mit einer Mindesttemperatur von 12°C vorzusehen.
 (2) Die Gehegeeinrichtung ist mit einem Naturboden und befestigten Bodenteilen auszustatten. Badebecken sind bei der Tüpfelhyäne verpflichtend einzurichten. Ausreichend Versteck- und Rückzugsmöglichkeiten müssen vorhanden sein. Ein Wasser- oder Trockengraben als Gehegebegrenzung ist möglich. Die Gehegeumzäunung muss gegen Unterwühlen gesichert werden.
-(3) Die Tiere werden paar- oder gruppenweise gehalten. Geeignete Abtrennmöglichkeiten, vor allem für die Nacht, sind vorzusehen.
+(3) Die Tiere sind paar- oder gruppenweise zu halten. Geeignete Abtrennmöglichkeiten, vor allem für die Nacht, sind vorzusehen.
 (4) Als Nahrung ist Fleisch mit Knochen anzubieten. Dem Erdwolf als Termitenfresser ist tierisches Eiweiß in Form von Hackfleisch, Hundekuchen-Mehl, etc., pflanzlichen Produkten und Mineral- und Vitaminzusätzen in stark zerkleinerter Breiform anzubieten. Die Zugabe von Erde, Torf, Sand oder ähnlichen Ballaststoffen zu den Futtermitteln ist erforderlich.
 **7.10.6. Hundeartige (Canidae)**
 (1) Die Gehege haben folgende Maße aufzuweisen:
@@ -825,7 +832,7 @@ Für jedes weitere erwachsene Tier sind zusätzlich 10% der Fläche vorzusehen.
 *) Bei diesen Arten (Löffelhunde, Waldhunde, Steppenfüchse, Fennek) sind sowohl Innen- und Außenanlagen erforderlich. Innenanlagen haben einen Raumbedarf von mindestens 50% der Mindestanforderungen der Außenanlage. Ein ganzjähriger Zugang zur Außenanlage ist zumindest tagsüber zu gewährleisten. Wetterschutz-Boxen sind einzurichten.
 (2) Winterharte Arten dürfen ganzjährig im Freien gehalten werden. Als Deckung zum Schutz gegen Witterungsverhältnisse, wie Regen, Schnee, Wind, Sonneneinstrahlung und Hitze sind natürliche Deckungen und Unterstände (Wetterschutz-Boxen) einzurichten. Hunde tropischer Herkunft dürfen nach einer Eingewöhnung ganzjährig in Freigehegen gehalten werden, wenn sie Zugang zu geheizten Innenanlagen mit einer Mindesttemperatur von 18°C haben.
 (3) Die Gehegeeinrichtung muss einen gewachsenen Gehegeboden und Sandplätze umfassen. Eine Gliederung des Geheges in Nischen durch Sichtblenden wie Stämme, Felsen, Gebüsch müssen Rückzugsmöglichkeiten ermöglichen. Mehrere Wurf- und Schlafboxen sowie ein Badebecken für Waldhunde ist zur Verfügung zu stellen.
-(4) Wolf, Wildhund und Rothund werden in Rudeln, die meisten anderen Arten paarweise mit den Jungtieren gehalten.
+(4) Wolf, Wildhund und Rothund sind in Rudeln, die meisten anderen Arten paarweise mit den Jungtieren zu halten.
 (5) Als Futter sind Fleisch mit Knochen, frischgetötete ganze Futtertiere und für Mähnenwölfe und Waldhunde eine abwechslungsreiche Kost mit Fisch, Eiern, Obst und Gemüse anzubieten.
 **7.10.7. Katzen (Felidae)**
 **7.10.7.1. Kleinkatzen (Felini)**
@@ -1054,7 +1061,7 @@ Ein ganzjähriger Zugang zur Außenanlage ist zu gewährleisten.
 (5) Den Tieren sind pflanzliche Nahrung in Form von Heu, Grünfutter, Kraftfutter, Obst und Gemüse und Salzlecksteine anzubieten. Laub und Zweige sind ad libitum anzubieten.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40263048","since":"2024-07-06","amended_by":"BGBl. II Nr. 193/2024"} -->
+<!-- {"label":"Anl. 2","id":"NOR40278567","since":"2026-06-19","amended_by":"BGBl. II Nr. 144/2026"} -->
 
 **Anlage 2**
 **Mindestanforderungen an die Haltung von Vögeln**
@@ -1328,7 +1335,7 @@ für subtropische Arten: 10 m2.
 (1) Greifvögel und Eulen dürfen nur in Volieren gehalten werden, die dauernde Anbindehaltung ist verboten. Kommerzielle Wanderschauhaltungen mit Greifvögeln oder Eulen sind verboten.
 (2) Alle Einrichtungen für die Haltung von Greifvögeln und Eulen sind so zu gestalten, dass Schäden insbesondere Gefiederschäden, ausgeschlossen sind. Netz- und Drahtbespannungen der Volieren sind regelmäßig auf ausreichende Spannung zu kontrollieren und rechtzeitig so nachzuspannen, dass die Vögel nicht hängen bleiben können. Schutz vor Witterungseinflüssen, insbesondere vor Niederschlag und starker Sonneneinstrahlung muss bei jeder Haltung gegeben sein. Auf artspezifische Temperaturansprüche ist zu achten.
 (3) Es ist verboten Greifvögel und Eulen schädlichem Stress durch die Nähe des Menschen oder anderer Tiere auszusetzen. Verhaltensgerechte Rückzugsmöglichkeiten sind zu gewährleisten. Greifvögel und Eulen in Schauhaltungen müssen in ausreichend großem Abstand von den Betrachtern untergebracht werden. Absperrungen vor Gehegen sind erforderlich, wenn die Maße der Volieren die Mindestanforderungen nicht um mindestens 50% überschreiten.
-(4) Das Verabreichen lebender Wirbeltiere zur Ernährung ist verboten. Ausnahmen zur Verabreiochung lebender Futtertiere zum Beispiel bei der Vorbereitung auf die Auswilderung sind gesondert behördlich zu genehmigen.
+(4) Das Verabreichen lebender Wirbeltiere zur Ernährung ist verboten. Ausnahmen zur Verabreichung lebender Futtertiere zum Beispiel bei der Vorbereitung auf die Auswilderung sind gesondert behördlich zu genehmigen.
 (5) Das Futter muss den ernährungsphysiologischen Bedarf der Vögel in ihren verschiedenen Entwicklungsstadien decken. Die Nahrung muss abwechslungsreich sein und neben dem Muskelfleisch, Knochen, Haare und Federn zur Gewöllebildung enthalten. Nach Bedarf sind Vitamine und Mineralstoffe zuzufüttern.
 (6) Den Tieren muss jederzeit einwandfreies Wasser in einem flachen Gefäß zum Trinken und Baden zur Verfügung stehen.
 (7) Die Tiere sind paarweise oder in Gruppen zu halten. Ausgenommen sind unverträgliche, bereits vorhandene, nur auf Menschen geprägte, sowie kranke oder verletzte Vögel.
@@ -1711,14 +1718,14 @@ Außerhalb der Brutzeit Schwarmhaltung möglich.
 (5) Den Tieren sind Nektar und kleine Insekten, vor allem Drosophila-Arten, anzubieten. Das Futter muss täglich mindestens zweimal frisch zubereitet werden. Auf äußerste Sauberkeit aller Futtergefäße ist besonders zu achten.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40263049","since":"2024-07-06","amended_by":"BGBl. II Nr. 193/2024"} -->
+<!-- {"label":"Anl. 3","id":"NOR40278568","since":"2026-06-19","amended_by":"BGBl. II Nr. 144/2026"} -->
 
 **Anlage 3:**
 **Mindestanforderungen an die Haltung von Reptilien**
 **1. Mindestanforderungen an die Haltung von Schildkröten**
 **1. 1. Allgemeine Haltungsbedingungen**
 (1) Die Mindestanforderungen gelten für die Pflege erwachsener Tiere. Sie sind sinngemäß auf die Aufzucht junger Tiere anzuwenden, abweichenden Haltungsansprüchen ist jedoch Rechnung zu tragen.
-(2) Viele Schildkrötenarten werden sehr groß und erreichen bei guter Pflege ein hohes Alter von 25 bis 50 Jahre bei Wasserschildkröten, ein noch wesendlich höheres Alter bei Landschildkröten. Das ist bei der Anschaffung von Schildkröten zu berücksichtigen.
+(2) Viele Schildkrötenarten werden sehr groß und erreichen bei guter Pflege ein hohes Alter von 25 bis 50 Jahre bei Wasserschildkröten, ein noch wesentlich höheres Alter bei Landschildkröten. Das ist bei der Anschaffung von Schildkröten zu berücksichtigen.
 (3) Die Notwendigkeit eines natürlichen Lichteinfalls oder künstlicher Beleuchtung sind artgemäß zu berücksichtigen um den Tieren den Tag-Nacht-Rhythmus und die jahreszeitliche Schwankungen zwischen Kurztag und Langtag zu signalisieren. Notwendigen Ruhephasen, verbunden mit Lichtentzug und Temperaturabsenkung, im Extremfall Hibernation ist Rechnung zu tragen. Lokale Strahlungswärme ist für viele Schildkrötenarten zur Erreichung einer optimalen Körpertemperatur anzubieten.
 (4) Im saisonalen Hauptaktivitätszeitraum der Schildkröten muss die Tagestemperatur von Luft/ Wasser für die meisten Arten bei mindestens 23-bis 26 °C liegen.
 (5) Die nachfolgenden Angaben sind Mindestmaße die das Terrarium in denen die Tiere gehalten werden aufweisen muss.
@@ -1895,7 +1902,7 @@ Terrarium/Mindestmaße
 | jedes weitere Tier | 0,10 m² | 0,30 m² | 0,50 m² |
 Zimmerterrarium
 | Wasserteil: | Einrichtung: | ein Drittel des Terrariums als flacher Wasserteil; Ausstattung mit Schwimmpflanzen; Versteckplätze aus Pflanzen und Wurzeln; schattige Bereiche müssen vorhanden sein; Wärmestrahler über Landteil; UV-Strahler |
-| Bodengrund: | Mischung aus feines Sand, Erde und Rindenmulch; zum Eingraben geeignet |
+| Bodengrund: | Mischung aus feinem Sand, Erde und Rindenmulch; zum Eingraben geeignet |
 | Landteil: | Einrichtung: | Versteckplätze aus Wurzeln und Pflanzen; Sonnenplatz mit Wärmestrahler |
 | Bodengrund: | Sand-Erde-Gemisch |
 | Temperatur: | Sommer: 25-30 °C; unter dem Wärmestrahler 35-35°C; Winter: zwei- bis dreimonatige Winterruhe bei 10-15 °C |
@@ -1969,7 +1976,7 @@ Terrarium/Mindestmaße
 | 1-2 Tiere | 0,50 m² | 1,00 m² | 2,00 m² |
 | jedes weitere Tier | 0,20 m² | 0,40 m² | 0,50 m² |
 Zimmerterrarium;
-| Einrichtung: | trukturierung mit Pflanzen, Steinen und Ästen; Versteckplätze; Trinkmöglichkeit; HQI- und Wärmestrahler |
+| Einrichtung: | Strukturierung mit Pflanzen, Steinen und Ästen; Versteckplätze; Trinkmöglichkeit; HQI- und Wärmestrahler |
 | Bodengrund: | Lehmerde, Sand, zum Eingraben geeignet, stellenweise Schotter |
 | Temperatur: | tagsüber 25-30 °C; lokale Erwärmung durch Wärmestrahler mit Temperaturen von 35-45 °C; Nachtabsenkung um ca. 10 °C |
 | Beleuchtungsdauer: | je nach Jahreszeit täglich 6-14 Stunden; HQI-Strahler für hohe Beleuchtungsintensität; UV-Bestrahlung täglich |
@@ -2226,7 +2233,7 @@ Freilandterrarium
 | Einrichtung: | Bepflanzung mit einigen schattenspendenden Sträuchern oder Stauden; dazwischen fix verankerte Steinaufbauten mit Spalten als Versteckmöglichkeiten; beheizbares Schutzhaus oder Zugang in ein Glashaus oder einen Wintergarten; Wärmestrahler für kühle Tage; Trinkmöglichkeit |
 | Bodengrund: | schnell abtrocknender Lehm- oder Sandboden |
 | Temperatur | sollte nicht für längere Zeit unter 18 °C sinken |
-**1.2.30. Geochelone solcata (Sporenschildkröte)**
+**1.2.30. Centrochelys sulcata (Spornschildkröte)**
 Terrarium/Mindestmaße
 | Größe der Tiere | bis 10 cm | 10-25 cm | 25-40 cm | 40-55 cm | über 55cm |
 | 1-2 Tiere | 1,00 m² | 2,50 m² | 4,00 m² | 6,00 m² | 10,00 m² |
@@ -2866,7 +2873,7 @@ Terrarium/Ausstattung
 | Luftfeuchtigkeit: | 40-70 % |
 | Bodenfeuchtigkeit: | einen kleinen Teil des Bodengrundes permanent leicht feucht halten |
 Besondere Hinweise: Überwinterung: 3-4 Monate bei 10-15 ºC
-**2.2.36. Epicrates cenchria cenchria (Rebenbogenboa)**
+**2.2.36. Epicrates cenchria cenchria (Regenbogenboa)**
 Terrarium/Mindestmaße
 | Anzahl und Größe der Tiere | Grundfläche m² | Höhe m | zusätzliche Fläche für jedes weitere Tier m² |
 | 1-2 Tiere, bis 50 cm | 0,20 | 0,40 | 0,10 |
@@ -3110,7 +3117,7 @@ Terrarium/Ausstattung
 | Luftfeuchtigkeit: | 70-90 % |
 | Bodenfeuchtigkeit: | ca. die Hälfte des Bodengrundes permanent feucht halten |
 Besondere Hinweise: Winter: Verkürzung der Beleuchtungsdauer um 2-4 Stunden und Absenkung der Temperatur um 3-4 ºC für 6-8 Wochen
-**2.2.53. Morelia argus (Teppichpython)**
+**2.2.53. Morelia spilota (Teppichpython, Diamantpython)**
 Terrarium/Mindestmaße
 | Anzahl und Größe der Tiere | Grundfläche m² | Höhe m | zusätzliche Fläche für jedes weitere Tier m² |
 | 1-2 Tiere, bis 100 cm | 0,50 | 0,60 | 0,20 |
