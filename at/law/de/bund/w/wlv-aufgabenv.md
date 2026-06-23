@@ -13,16 +13,16 @@ language_status: "official"
 # WLV-Aufgabenverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12132770","since":"1979-12-21"} -->
+<!-- {"label":"§ 1","id":"NOR40278595","since":"2026-06-23","amended_by":"BGBl. II Nr. 148/2026"} -->
 
 **I. ABSCHNITT**
 **Aufgabenbereich der Dienststellen**
-§ 1. Der Gebietsbauleitung obliegen innerhalb ihres örtlichen Zuständigkeitsbereich folgende Aufgaben:
+§ 1. Der Gebietsbauleitung obliegen innerhalb ihres örtlichen Zuständigkeitsbereichs folgende Aufgaben:
 - 1. Ausarbeitung des Arbeitsplanes für Gefahrenzonenplanung, Projektierung, Verbauungstätigkeit und Betreuungsdienst;
 - 2. Ausarbeitung von Gefahrenzonenplänen, Projekten und Kollaudierungsoperaten;
 - 3. Planung der kurz-, mittel- und langfristigen Verbauungstätigkeit, des Bedarfes an Personal, finanziellen Mitteln und Investitionen;
 - 4. Durchführung der Verbauungsmaßnahmen
-- 5. Durchführung der Überwachungs- und Erhebungstätigkeit in den Einzugsgebieten der Wildbäche und Lawinen einschließlich der Gewässeraufsicht;
+- 5. Durchführung der Überwachungs- und Erhebungstätigkeit in den Einzugsgebieten der Wildbäche und Lawinen einschließlich der Überwachung durchgeführter Maßnahmen und der Obsorge für die Erhaltung der im Zusammenhang mit diesen Maßnahmen errichteten Anlagen;
 - 6. Wahrnehmung des Anhörungsrechtes bei gemäß § 100 Abs. 1 des Forstgesetzes 1975 vorgesehenen Maßnahmen;
 - 7. Bewirtschaftung von Bannwäldern in den Fällen und unter den Voraussetzungen des § 100 Abs. 2 des Forstgesetzes 1975;
 - 8. Vertretung des öffentlichen Interesses am Schutz vor Wildbächen und Lawinen in den im § 101 Abs. 5 des Forstgesetzes 1975 näher bezeichneten Verfahren;
@@ -48,11 +48,11 @@ language_status: "official"
 - 10. Abwicklung des Geschäftsverkehrs im Rahmen der Durchführung der Aufgaben der Sektion.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12132772","since":"1979-12-21"} -->
+<!-- {"label":"§ 3","id":"NOR40278596","since":"2026-06-23","amended_by":"BGBl. II Nr. 148/2026"} -->
 
 **II. ABSCHNITT**
 **Aufgaben des Bundesministeriums für Land- und Forstwirtschaft**
-§ 3. Dem Bundesministerium für Land- und Forstwirtschaft sind folgende Aufgaben vorgehalten:
+§ 3. (1) Dem Bundesministerium für Land- und Forstwirtschaft sind folgende Aufgaben vorgehalten:
 - 1. Koordinierung aller Aufgaben der Wildbach- und Lawinenverbauung;
 - 2. Planungen besonderer oder grundsätzlicher Art;
 - 3. Verwaltung der finanziellen Mittel einschließlich derer Zuweisung;
@@ -64,3 +64,6 @@ language_status: "official"
 - 9. Beratungstätigkeit;
 - 10. Erlassung von Richtlinien;
 - 11. Mitwirkung bei Einsätzen gemäß § 1 Z 12 und § 2 Z 9 im Falle des Vorliegens besonderer Umstände.
+(2) Das Bundesministerium kann sich bei der Erfüllung der Aufgaben gemäß Abs. 1 nachstehender, jeweils einer Sektion im Sinne des § 2 zugeordneter Kompetenzzentren bedienen:
+- 1. Strategischer Fachzentren, insbesondere für die Fachgebiete Geologie, Schnee und Lawinen, Wildbachprozesse, Naturgefahreninformation und Wissensmanagement, Monitoring sowie Schutzwald;
+- 2. Zentraler Dienste, insbesondere für die Fachgebiete digitale Infrastruktur sowie Rechnungswesen und Lohnverrechnung.
