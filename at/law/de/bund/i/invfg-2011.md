@@ -32,7 +32,7 @@ language_status: "official"
 (3) Ein OGAW kann sich aus verschiedenen Teilfonds zusammensetzen; für die Zwecke des 2. Teiles 3. Hauptstück 3. Abschnitt gilt jeder Teilfonds eines OGAW als eigener OGAW. Für die Zwecke des 2. Teiles 3. Hauptstück 6. Abschnitt und 4. Hauptstück schließt ein OGAW die dazugehörigen Teilfonds ein. Für jeden Teilfonds ist ein eigenes KID gemäß § 134 zu erstellen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40245902","since":"2022-08-01","amended_by":"BGBl. I Nr. 112/2022"} -->
+<!-- {"label":"§ 3","id":"NOR40270790","since":"2026-06-25","amended_by":"BGBl. I Nr. 49/2025"} -->
 
 **Begriffsbestimmungen**
 § 3. (1) Auf den Inhalt der in diesem Bundesgesetz verwendeten Begriffe sind, soweit in diesem Bundesgesetz nicht eigene Begriffsbestimmungen festgelegt sind, die Begriffsbestimmungen des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, des Kapitalmarktgesetzes 2019 – KMG 2019, BGBl. I Nr. 62/2019, sowie der Verordnung (EU) Nr. 583/2010, der Verordnung (EU) Nr. 584/2010 und der Verordnung (EU) Nr. 575/2013 anzuwenden.
@@ -84,7 +84,8 @@ nach Maßgabe von § 69 mit Ausnahme der in § 73 genannten Techniken und Instru
 - 33. Kundeninformationsdokument (KID): Dokument mit wesentlichen Anlegerinformationen gemäß Art. 3 der Verordnung (EU) Nr. 583/2010;
 - 34. Finanzinstrument: ein Finanzinstrument gemäß § 1 Z 7 WAG 2018;
 - 35. Nachhaltigkeitsrisiko: ein Nachhaltigkeitsrisiko im Sinne von Art. 2 Nummer 22 der Verordnung (EU) 2019/2088, ABl. Nr. L 17 vom 09.12.2019 S. 1, in der Fassung der Verordnung (EU) 2020/852, ABl. Nr. L 198 vom 22.06.2020 S. 13;
-- 36. Nachhaltigkeitsfaktoren: Nachhaltigkeitsfaktoren im Sinne von Art. 2 Nummer 24 der Verordnung (EU) 2019/2088.
+- 36. Nachhaltigkeitsfaktoren: Nachhaltigkeitsfaktoren im Sinne von Art. 2 Nr. 24 der Verordnung (EU) 2019/2088;
+- 37. zentrale Gegenpartei oder CCP (central counterparty): eine CCP gemäß Art. 2 Nr. 1 der Verordnung (EU) 648/2012.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40130753","since":"2011-09-01"} -->
@@ -1127,17 +1128,17 @@ erworben werden.
 (6) Anlagen eines OGAW in indexbasierten Derivaten werden bei den Anlagegrenzen der §§ 74 und 76 nicht berücksichtigt. Ist ein Derivat in ein Wertpapier oder ein Geldmarktinstrument eingebettet, so muss es hinsichtlich der Einhaltung der Vorschriften der Abs. 1 bis 5 berücksichtigt werden.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40239162","since":"2022-07-08","amended_by":"BGBl. I Nr. 199/2021"} -->
+<!-- {"label":"§ 74","id":"NOR40270794","since":"2026-06-25","amended_by":"BGBl. I Nr. 49/2025"} -->
 
 **Quantitative Beschränkungen zur Vermeidung einer Emittentenkonzentration**
-§ 74. (1) Wertpapiere oder Geldmarktinstrumente desselben Emittenten dürfen nur bis zu 10 vH des Fondsvermögens erworben werden, wobei der Gesamtwert der Wertpapiere und Geldmarktinstrumente von Emittenten, in deren Wertpapieren und/oder Geldmarktinstrumenten mehr als 5 vH des Fondsvermögens angelegt sind, 40 vH des Fondsvermögens nicht übersteigen dürfen. Diese Begrenzung findet keine Anwendung auf Sichteinlagen, kündbare Einlagen und auf Geschäfte mit OTC-Derivaten, die mit Kreditinstituten oder mit Finanzinstituten gemäß Art. 4 Abs. 1 Nummer 26 der Verordnung (EU) Nr. 575/2013 getätigt werden, die einer Aufsicht unterliegen. Optionsscheine sind dem Aussteller des Wertpapiers zuzurechnen, auf das die Option ausgeübt werden kann. Wertpapiere und Geldmarktinstrumente im Sinne von Abs. 4 und 5 sind bei der Anlagegrenze von 40 vH nicht zu berücksichtigen. Weites dürfen nur bis zu 20 vH des Fondsvermögens in Sichteinlagen und kündbare Einlagen bei ein und demselben Kreditinstitut angelegt werden.
-(2) Das Ausfallrisiko bei Geschäften eines OGAW mit OTC-Derivaten darf folgende Sätze nicht überschreiten:
+§ 74. (1) Wertpapiere oder Geldmarktinstrumente desselben Emittenten dürfen nur bis zu 10 vH des Fondsvermögens erworben werden, wobei der Gesamtwert der Wertpapiere und Geldmarktinstrumente von Emittenten, in deren Wertpapieren und/oder Geldmarktinstrumenten mehr als 5 vH des Fondsvermögens angelegt sind, 40 vH des Fondsvermögens nicht übersteigen dürfen. Diese Begrenzung findet keine Anwendung auf Sichteinlagen, kündbare Einlagen und auf Derivatgeschäfte, die mit Kreditinstituten oder mit Finanzinstituten gemäß Art. 4 Abs. 1 Nr. 26 der Verordnung (EU) Nr. 575/2013 getätigt werden, die einer Aufsicht unterliegen. Optionsscheine sind dem Aussteller des Wertpapiers zuzurechnen, auf das die Option ausgeübt werden kann. Wertpapiere und Geldmarktinstrumente im Sinne von Abs. 4 und 5 sind bei der Anlagegrenze von 40 vH nicht zu berücksichtigen. Weites dürfen nur bis zu 20 vH des Fondsvermögens in Sichteinlagen und kündbare Einlagen bei ein und demselben Kreditinstitut angelegt werden.
+(2) Die Risikoposition gegenüber einer Gegenpartei des OGAW bei Derivatgeschäften, die nicht durch eine gemäß Art. 14 der Verordnung (EU) Nr. 648/2012 zugelassene oder gemäß Art. 25 der Verordnung (EU) Nr. 648/2012 anerkannte CCP zentral gecleart werden, darf jeweils folgende Sätze nicht überschreiten:
 - 1. wenn die Gegenpartei ein Kreditinstitut im Sinne des § 72 ist, 10 vH des Fondsvermögens,
 - 2. ansonsten 5 vH des Fondsvermögens.
 (3) Ungeachtet der Einzelobergrenzen gemäß Abs. 1 und 2 dürfen nachstehende liquide Finanzanlagen für das Fondsvermögen nicht in Kombination erworben werden, wenn dies zu einer Anlage von mehr als 20 vH des Fondsvermögens bei ein und desselben Unternehmens führen würde, und zwar:
 - 1. von diesem Unternehmen begebene Wertpapiere oder Geldmarktinstrumente,
 - 2. Sichteinlagen und kündbare Einlagen bei diesem Unternehmen oder
-- 3. von diesem Unternehmen erworbene OTC-Derivate.
+- 3. Risikopositionen, die aus Derivatgeschäften mit diesem Unternehmen erwachsen, die nicht durch eine gemäß Art. 14 der Verordnung (EU) Nr. 648/2012 zugelassene oder gemäß Art. 25 der Verordnung (EU) Nr. 648/2012 anerkannte CCP zentral gecleart werden.
 (4) Abweichend von Abs. 1 dürfen
 - 1. Schuldverschreibungen, die von einem Kreditinstitut, das seinen Sitz in einem EWRVertragsstaat hat und auf Grund gesetzlicher Vorschriften zum Schutz der Inhaber dieser Schuldverschreibungen einer besonderen öffentlichen Aufsicht unterliegt, vor dem 8. Juli 2022 ausgegeben wurden, wobei die Erlöse aus der Emission dieser Schuldverschreibungen in Vermögenswerten anzulegen sind, die während der gesamten Laufzeit der Schuldverschreibungen die sich daraus ergebenden Verbindlichkeiten ausreichend decken und vorrangig für die beim Ausfall des Emittenten fällig werdende Rückzahlung des Kapitals und der Zinsen bestimmt sind, und
 - 2. Schuldverschreibungen gemäß Art. 3 Nummer 1 der Richtlinie (EU) 2019/2162 über die Emission gedeckter Schuldverschreibungen und die öffentliche Aufsicht über gedeckte Schuldverschreibungen und zur Änderung der Richtlinien 2009/65/EG und 2014/59/EG, ABl. Nr. L 328 vom 18.12.2019, S. 29,
@@ -2802,7 +2803,7 @@ Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 - 4. Die Herausgabeansprüche gemäß Z 3 verjähren mit Ablauf des 31. Dezember 2032.
 
 ## § 196
-<!-- {"label":"§ 196","id":"NOR40276367","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
+<!-- {"label":"§ 196","id":"NOR40275945","since":"2026-06-25","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Verweise und Verordnungen**
 § 196. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden, außer es ist ausdrücklich anderes angeordnet.
@@ -2843,7 +2844,7 @@ Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 (4) Soweit in anderen Bundesgesetzen auf Bestimmungen des InvFG 1993 verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## § 196a
-<!-- {"label":"§ 196a","id":"NOR40276298","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
+<!-- {"label":"§ 196a","id":"NOR40276269","since":"2026-06-25","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **Umsetzungshinweis**
 § 196a. (1) Mit dem Bundesgesetz BGBl. I Nr. 77/2011 werden
