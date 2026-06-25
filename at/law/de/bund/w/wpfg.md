@@ -71,8 +71,9 @@ besteht;
 - 32. EUMutterinvestmentholdinggesellschaft: eine EU-Mutterinvestmentholdinggesellschaft gemäß Art. 4 Abs. 1 Nr. 57 der Verordnung (EU) 2019/2033;
 - 33. gemischte EUMutterfinanzholdinggesellschaft: eine gemischte EUMutterfinanzholdinggesellschaft gemäß Art. 4 Abs. 1 Nr. 58 der Verordnung (EU) 2019/2033;
 - 34. Zulassung: die Konzession einer Wertpapierfirma gemäß § 3 Abs. 5 WAG 2018;
-- 35. Satzung: entsprechend der Rechtsform des Unternehmens die Satzung, der Gesellschafts- oder der Genossenschaftsvertrag.
-(Anm.: Z 36 und 37 treten mit 25.6.2026 in Kraft)
+- 35. Satzung: entsprechend der Rechtsform des Unternehmens die Satzung, der Gesellschafts- oder der Genossenschaftsvertrag;
+- 36. zentrale Gegenpartei oder CCP (central counterparty): eine CCP gemäß Art. 2 Nr. 1 der Verordnung (EU) Nr. 648/2012;
+- 37. qualifizierte zentrale Gegenpartei oder qualifizierte ZGP: eine qualifizierte zentrale Gegenpartei gemäß Art. 4 Abs. 1 Nr. 88 der Verordnung (EU) Nr. 575/2013.
 - 38. ESAP: das zentrale europäische Zugangsportal (European Single Access Point), das gemäß der Verordnung (EU) 2023/2859 eingerichtet wird;
 - 39. ESAP-Sammelstelle: eine Sammelstelle im Sinne des Art. 2 Nr. 2 der Verordnung (EU) 2023/2859.
 
@@ -755,7 +756,7 @@ innehaben, gegen die in Abs. 1 angeführten Verpflichtungen verstoßen haben.
 - 8. Verordnung (EU) Nr. 1093/2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/78/EG, ABl. Nr. L 331 vom 15.12.2010 S. 12, in der Fassung der Verordnung (EU) 2019/2175, ABl. Nr. L 334 vom 27.12.2019 S. 1;
 - 9. Verordnung (EU) Nr. 1095/2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Wertpapier- und Marktaufsichtsbehörde), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/77/EG, ABl. Nr. L 331 vom 15.12.2010 S. 84, in der Fassung der Verordnung (EU) 2021/23, ABl. Nr. L 22 vom 22.01.2021 S. 1;
 - 10. Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 74 vom 04.03.2021 S. 35;
-- 11. Verordnung (EU) Nr. 648/2012 über OTC-Derivate, zentrale Gegenparteien und Transaktionsregister, ABl. Nr. L 201 vom 27.07.2012 S. 1, in der Fassung der Verordnung (EU) 2021/168, ABl. Nr. L 49 vom 12.02.2021 S. 6;
+- 11. Verordnung (EU) Nr. 648/2012 über OTC-Derivate, zentrale Gegenparteien und Transaktionsregister, ABl. Nr. L 201 vom 27.07.2012 S. 1, in der Fassung der Verordnung (EU) 2024/2987, ABl. Nr. L 2024/2987 vom 04.12.2024.
 - 12. Verordnung (EU) 2023/2859 zur Einrichtung eines zentralen europäischen Zugangsportals für den zentralisierten Zugriff auf öffentlich verfügbare, für Finanzdienstleistungen, Kapitalmärkte und Nachhaltigkeit relevante Informationen, ABl. Nr. L 2023/2859 vom 20.12.2023, in der Fassung der Richtlinie (EU) 2024/1760, ABl. Nr. L 2024/1760 vom 05.07.2024;
 - 13. Richtlinie (EU) 2023/2864 zur Änderung bestimmter Richtlinien in Bezug auf die Einrichtung und die Funktionsweise des zentralen europäischen Zugangsportals, ABl. Nr. L 2023/2864 vom 20.12.2023, in der Fassung der Berichtigung ABl. Nr. L 2024/90411 vom 15.07.2024.
 (3) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
@@ -766,7 +767,7 @@ innehaben, gegen die in Abs. 1 angeführten Verpflichtungen verstoßen haben.
 **Umsetzungshinweis**
 § 54. (1) Mit dem Bundesgesetz BGBl. I Nr. 237/2022 wird die Richtlinie (EU) 2019/2034 über die Beaufsichtigung von Wertpapierfirmen und zur Änderung der Richtlinien 2002/87/EG, 2009/65/EG, 2011/61/EU, 2013/36/EU, 2014/59/EU und 2014/65/EU, ABl. Nr. L 314 vom 05.12.2019 S. 64, in der Fassung der Berichtigung ABl. Nr. L 214 vom 17.06.2021 S. 74 umgesetzt.
 (2) Dieses Bundesgesetz dient dem Wirksamwerden der Verordnung (EU) 2019/2033 über Aufsichtsanforderungen an Wertpapierfirmen und zur Änderung der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 575/2013, (EU) Nr. 600/2014 und (EU) Nr. 806/2014, ABl. Nr. L 314 vom 05.12.2019 S. 1, in der Fassung der Berichtigung ABl. Nr. L 261 vom 22.07.2021 S. 60.
-(Anm.: Abs. 3 tritt mit 25.6.2026 in Kraft)
+(3) Das Bundesgesetz BGBl. I Nr. 49/2025 dient der Umsetzung der Richtlinie (EU) 2024/2994 zur Änderung der Richtlinien 2009/65/EG, 2013/36/EU und (EU) 2019/2034 hinsichtlich der Behandlung des Konzentrationsrisikos, das aus Risikopositionen gegenüber zentralen Gegenparteien erwächst, und des Ausfallrisikos bei zentral geclearten Derivategeschäften, ABl. Nr. L 2024/2994 vom 04.12.2024.
 (4) Das Bundesgesetz BGBl. I Nr. 5/2026 dient der Umsetzung der Richtlinie (EU) 2023/2864 und dem wirksamen Vollzug der Verordnung (EU) 2023/2859.
 
 ## § 55
