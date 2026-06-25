@@ -140,7 +140,7 @@ Beträgt der Apothekeneinstandspreis der Arzneispezialitäten
 § 10c. Für die Umsätze der hausapothekenführenden Ärztinnen/Ärzte mit den begünstigten Beziehern ab dem Jahr 2016 gelten die §§ 3a Abs. 3 und 10 Abs. 4 mit der Maßgabe, dass der Sondernachlass 3,85 vH beträgt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40274755","since":"2025-12-30","amended_by":"BGBl. II Nr. 323/2025"} -->
+<!-- {"label":"§ 11","id":"NOR40278660","since":"2026-06-25","amended_by":"BGBl. II Nr. 155/2026"} -->
 
 § 11. (1) Die Anlage B in der Fassung der Verordnung BGBl. Nr. 34/1993 tritt mit 1. Februar 1993 in Kraft.
 (2) Die Anlage B in der Fassung der Verordnung BGBl. Nr. 399/1993 tritt mit 1. Juli 1993 in Kraft.
@@ -213,6 +213,7 @@ Beträgt der Apothekeneinstandspreis der Arzneispezialitäten
 (69) Die Anlage B in der Fassung der Verordnung BGBl. II Nr. 395/2024 tritt mit 1. Jänner 2025 in Kraft.
 (70) Die Anlage B in der Fassung der Verordnung BGBl. II Nr. 125/2025 tritt mit 1. Juli 2025 in Kraft.
 (71) Die Anlage B in der Fassung der Verordnung BGBl. II Nr. 323/2025 tritt mit 1. Jänner 2026 in Kraft.
+(72) Die Anlage B in der Fassung der Verordnung BGBl. II Nr. 155/2026 tritt mit 1. Juli 2026 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40259366","since":"2024-01-01","amended_by":"BGBl. II Nr. 432/2023"} -->
