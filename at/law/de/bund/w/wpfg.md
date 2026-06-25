@@ -29,7 +29,7 @@ language_status: "official"
 (3) Abweichend von Abs. 2 sind die §§ 7 bis 31, 33 bis 35 und 38 bis 51 auf die in Art. 1 Abs. 2 und Abs. 5 der Verordnung (EU) 2019/2033 genannten Wertpapierfirmen nicht anzuwenden; stattdessen werden die genannten Wertpapierfirmen gemäß Bankwesengesetz – BWG, BGBl. Nr. 532/1993, beaufsichtigt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40275830","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
+<!-- {"label":"§ 2","id":"NOR40275817","since":"2026-06-25","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes gelten folgende Begriffsbestimmungen:
@@ -246,12 +246,12 @@ und die Wertpapierfirma keine Kundengelder oder Finanzinstrumente gemäß § 1 Z
 (7) Abweichend von Abs. 6 ist der vorliegende Abschnitt auf Tochterunternehmen, die in eine Beaufsichtigung auf konsolidierter Basis einbezogen sind und ihren Sitz in Drittländern haben, nicht anzuwenden, sofern das Mutterunternehmen im Inland der FMA gegenüber nachweisen kann, dass die Anwendung des vorliegenden Abschnitts gemäß den gesetzlichen Bestimmungen des Drittlands rechtswidrig wäre.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40250271","since":"2023-02-01"} -->
+<!-- {"label":"§ 16","id":"NOR40270440","since":"2026-06-25","amended_by":"BGBl. I Nr. 49/2025"} -->
 
 **Interne Unternehmensführung**
 § 16. (1) Wertpapierfirmen haben über solide Regelungen für die Unternehmensführung zu verfügen. Dazu zählen:
 - 1. Eine klare Organisationsstruktur mit genau definierten, transparenten und widerspruchsfreien Zuständigkeiten;
-- 2. wirksame Verfahren zur Ermittlung, Steuerung, Überwachung und Meldung der Risiken, denen die Wertpapierfirmen tatsächlich oder potenziell ausgesetzt sind, oder der Risiken, die sie für andere tatsächlich oder potenziell darstellen;
+- 2. wirksame Verfahren zur Ermittlung, Steuerung, Überwachung und Meldung der Risiken, denen die Wertpapierfirmen tatsächlich oder potenziell ausgesetzt sind, oder der Risiken, die sie für andere tatsächlich oder potenziell darstellen, einschließlich des Konzentrationsrisikos, das aus Risikopositionen gegenüber zentralen Gegenparteien erwächst, unter Berücksichtigung der in Art. 7a der Verordnung (EU) Nr. 648/2012 festgelegten Bedingungen;
 - 3. angemessene interne Kontrollmechanismen, einschließlich solider Verwaltungs- und Rechnungslegungsverfahren;
 - 4. eine geschlechtsneutrale Vergütungspolitik und praxis, die mit einem soliden und wirksamen Risikomanagement vereinbar und diesem förderlich ist.
 (2) Bei der Festlegung der in Abs. 1 genannten Regelungen sind die in den §§ 18 bis 23 festgelegten Kriterien zu berücksichtigen.
@@ -289,19 +289,21 @@ und die Wertpapierfirma keine Kundengelder oder Finanzinstrumente gemäß § 1 Z
 (5) Wertpapierfirmen haben sicherzustellen, dass der Aufsichtsrat oder das sonst nach Gesetz oder Satzung zuständige Aufsichtsorgan und der Risikoausschuss – sofern ein solcher eingerichtet wurde – Zugang zu Informationen über die Risiken, denen die Wertpapierfirma ausgesetzt ist oder ausgesetzt sein könnte, haben.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40250275","since":"2023-02-01"} -->
+<!-- {"label":"§ 20","id":"NOR40270441","since":"2026-06-25","amended_by":"BGBl. I Nr. 49/2025"} -->
 
 **Behandlung von Risiken**
 § 20. (1) Die FMA hat zu überwachen, dass die Wertpapierfirmen über solide Strategien, Grundsätze, Verfahren und Systeme zur Ermittlung, Messung, Steuerung und Überwachung folgender Risiken verfügen:
 - 1. Wesentliche Ursachen und Auswirkungen von Risiken für den Kunden sowie alle wesentlichen Auswirkungen auf die Eigenmittel;
 - 2. wesentliche Ursachen und Auswirkungen von Risiken für den Markt sowie alle wesentlichen Auswirkungen auf die Eigenmittel;
 - 3. wesentliche Ursachen und Auswirkungen von Risiken für die Wertpapierfirma, insbesondere solchen, durch die die verfügbaren Eigenmittel aufgebraucht werden könnten;
-- 4. das Liquiditätsrisiko über eine geeignete Auswahl von Zeiträumen, die auch nur einen Geschäftstag betragen können, damit die Wertpapierfirma stets über eine angemessene Menge liquider Mittel verfügt, unter anderem, um gegen die wesentlichen Ursachen der gemäß Z 1 bis 3 genannten Risiken vorzugehen.
+- 4. das Liquiditätsrisiko über eine geeignete Auswahl von Zeiträumen, die auch nur einen Geschäftstag betragen können, damit die Wertpapierfirma stets über eine angemessene Menge liquider Mittel verfügt, unter anderem, um gegen die wesentlichen Ursachen der gemäß Z 1 bis 3 genannten Risiken vorzugehen;
+- 5. wesentliche Ursachen und Auswirkungen des Konzentrationsrisikos, das aus Risikopositionen gegenüber zentralen Gegenparteien erwächst, sowie alle wesentlichen Auswirkungen auf die Eigenmittel.
 (2) Die Strategien, Grundsätze, Verfahren und Systeme haben der Komplexität, dem Risikoprofil und dem Tätigkeitsbereich der Wertpapierfirma sowie der von der Geschäftsleitung festgelegten Risikotoleranz zu entsprechen und die Bedeutung der Wertpapierfirma in jedem Mitgliedstaat, in dem sie tätig ist, widerzuspiegeln.
 (3) Für die Zwecke von Abs. 1 Z 1 und Abs. 2 hat die FMA der risikoreduzierenden Wirkung der Trennung von gehaltenen Kundengeldern Rechnung zu tragen.
 (4) Für die Zwecke von Abs. 1 Z 1 können die Wertpapierfirmen eine Berufshaftpflichtversicherung als wirksames Instrument ihres Risikomanagements abschließen.
 (5) Für die Zwecke von Abs. 1 Z 3 zählen zu den wesentlichen Ursachen von Risiken für die Wertpapierfirma gegebenenfalls wesentliche Änderungen beim Buchwert der Vermögenswerte, einschließlich aller Forderungen an vertraglich gebundene Vermittler, Ausfälle von Kunden oder Gegenparteien, Positionen in Finanzinstrumenten, Fremdwährungen und Waren sowie Verpflichtungen gegenüber Altersversorgungssystemen mit im Voraus festgelegten Leistungen.
 (6) Die Wertpapierfirmen haben allen wesentlichen Auswirkungen auf die Eigenmittel gebührend Rechnung zu tragen, soweit solche Risiken nicht angemessen durch die gemäß Art. 11 der Verordnung (EU) 2019/2033 berechneten Eigenmittelanforderungen erfasst werden.
+(6a) Für die Zwecke von Abs. 1 Z 5 hat das Leitungsorgan konkrete Pläne und quantifizierbare Ziele im Einklang mit den in Art. 7a der Verordnung (EU) Nr. 648/2012 festgelegten Anforderungen auszuarbeiten, um das Konzentrationsrisiko zu überwachen und zu bewältigen, das aus Risikopositionen gegenüber zentralen Gegenparteien erwächst, die Dienstleistungen anbieten, die für die Europäische Union oder mindestens einen ihrer Mitgliedstaaten von wesentlicher Systemrelevanz sind.
 (7) Die FMA hat eine Wertpapierfirma im Falle einer notwendigen Abwicklung oder Einstellung ihrer Tätigkeiten unter Berücksichtigung der Tragfähigkeit und Nachhaltigkeit ihrer Geschäftsmodelle und strategien zu verpflichten, den zeitlichen Erfordernissen und dem Bedarf der Erhaltung der Eigenmittel und liquiden Mittel, die während des gesamten Prozesses des Marktaustritts zu erwarten sind, angemessen Rechnung zu tragen.
 (8) Abweichend von § 15 Abs. 1 ist Abs. 1 Z 1, 3 und 4 auf Wertpapierfirmen, die die Bedingungen für die Einstufung als kleine und nicht-verflochtene Wertpapierfirmen gemäß Art. 12 Abs. 1 der Verordnung (EU) 2019/2033 erfüllen, anzuwenden.
 
@@ -337,7 +339,7 @@ und die Wertpapierfirma keine Kundengelder oder Finanzinstrumente gemäß § 1 Z
 (4) Die FMA hat die in den Abs. 2 und 3 genannten Angaben an die EBA weiterzuleiten.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40250280","since":"2023-02-01"} -->
+<!-- {"label":"§ 25","id":"NOR40270442","since":"2026-06-25","amended_by":"BGBl. I Nr. 49/2025"} -->
 
 **5. Abschnitt**
 **Aufsichtliches Überprüfungs- und Bewertungsverfahren**
@@ -351,6 +353,7 @@ und die Wertpapierfirma keine Kundengelder oder Finanzinstrumente gemäß § 1 Z
 - 6. das Zinsrisiko, dem die Wertpapierfirma bei Geschäften des Anlagebuchs ausgesetzt ist;
 - 7. die Regelungen zur Unternehmensführung der Wertpapierfirma und die Fähigkeit der Mitglieder des Aufsichtsrats zur Erfüllung ihrer Pflichten.
 (2) Für die Zwecke von Abs. 1 hat die FMA zu berücksichtigen, ob die Wertpapierfirma eine Berufshaftpflichtversicherung mit entsprechender Deckung abgeschlossen hat.
+(2a) Für die Zwecke der in § 20 genannten Risiken hat die FMA Entwicklungen der Praxis der Wertpapierfirmen in Bezug auf die Steuerung ihres Konzentrationsrisikos, das aus Risikopositionen gegenüber zentralen Gegenparteien erwächst, einschließlich der gemäß § 20 ausgearbeiteten Pläne, sowie die Fortschritte bei der Anpassung der Geschäftsmodelle der Wertpapierfirmen an die in Art. 7a der Verordnung (EU) Nr. 648/2012 festgelegten Anforderungen zu bewerten und zu überwachen.
 (3) Die FMA hat unter Berücksichtigung der Größe, der Art, des Umfangs und der Komplexität der Geschäfte der betreffenden Wertpapierfirma sowie gegebenenfalls ihrer Systemrelevanz die Häufigkeit und Intensität der Überprüfung und Bewertung gemäß Abs. 1 festzulegen und dabei dem Grundsatz der Verhältnismäßigkeit sowie den Vorschriften und dem Berechtigungsumfang hinsichtlich des Haltens von Kundengeldern Rechnung zu tragen.
 (4) Die FMA hat im Einzelfall zu entscheiden, ob und in welcher Form die Überprüfung und Bewertung einer Wertpapierfirma, die die in Art. 12 Abs. 1 der Verordnung (EU) 2019/2033 genannten Bedingungen für die Einstufung als kleine und nicht-verflochtene Wertpapierfirma erfüllt, durchgeführt wird, sofern dies aufgrund der Größe, der Art, des Umfangs und der Komplexität der Geschäfte sowie des Konzessionsgegenstands der betreffenden Wertpapierfirma notwendig ist.
 (5) Die FMA kann durch Verordnung unter Bedachtnahme auf die Art, den Umfang, den Risikogehalt und die Komplexität der Geschäfte der Wertpapierfirma sowie den Anlegerschutz nähere Kriterien für die Beurteilung der Notwendigkeit eines Überprüfungs- und Bewertungsverfahrens gemäß Abs. 4 festlegen. Dabei hat sie auch
@@ -391,11 +394,11 @@ zu verlangen.
 (2) Liegen der FMA Nachweise vor, dass eine Wertpapierfirma innerhalb der nächsten zwölf Monate voraussichtlich gegen dieses Bundesgesetz oder die Verordnung (EU) 2019/2033 verstoßen wird, kann die FMA Maßnahmen gemäß Abs. 1 treffen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40250283","since":"2023-02-01"} -->
+<!-- {"label":"§ 28","id":"NOR40270443","since":"2026-06-25","amended_by":"BGBl. I Nr. 49/2025"} -->
 
 **Aufsichtsbefugnisse**
 § 28. (1) Die FMA kann, wenn erforderlich, im Rahmen ihrer Aufsichtstätigkeit und zur Wahrnehmung ihrer Aufgaben in wirksamer und verhältnismäßiger Weise in die Tätigkeiten von Wertpapierfirmen eingreifen.
-(2) Für die Zwecke des § 25, § 26 Abs. 4 bis 6 und § 27 sowie der Anwendung der Verordnung (EU) 2019/2033 ist die FMA befugt,
+(2) Für die Zwecke des § 20, § 25, § 26 Abs. 4 bis 6 und § 27 sowie der Anwendung der Verordnung (EU) 2019/2033 ist die FMA befugt,
 - 1. von Wertpapierfirmen zu verlangen, unter den in § 29 festgelegten Bedingungen zusätzliche Eigenmittel zu halten, die über die Anforderungen in Art. 11 der Verordnung (EU) 2019/2033 hinausgehen, oder die Anforderungen an Eigenmittel und liquide Aktiva im Falle wesentlicher Änderungen der Geschäftstätigkeiten dieser Wertpapierfirmen anzupassen;
 - 2. eine Verstärkung der gemäß den §§ 14 und 16 eingeführten Regelungen, Verfahren, Mechanismen und Strategien zu verlangen;
 - 3. von Wertpapierfirmen zu verlangen, binnen eines Jahres einen Plan vorzulegen, aus dem hervorgeht, wie die Aufsichtsanforderungen dieses Bundesgesetzes und der Verordnung (EU) 2019/2033 wieder erfüllt werden sollen, eine Frist für die Durchführung dieses Plans zu setzen und Nachbesserungen hinsichtlich seines Anwendungsbereichs und Zeitrahmens zu verlangen;
@@ -408,7 +411,8 @@ zu verlangen.
 - 10. zusätzliche oder häufigere Meldungen vorzuschreiben, als in diesem Bundesgesetz und der Verordnung (EU) 2019/2033 vorgesehen, auch zur Kapital- und Liquiditätslage;
 - 11. gemäß § 31 zusätzliche Liquiditätsanforderungen vorzuschreiben;
 - 12. ergänzende Informationen zu verlangen;
-- 13. von Wertpapierfirmen zu verlangen, dass sie die Risiken für die Sicherheit der Netzwerke und Informationssysteme, die die Wertpapierfirmen zur Gewährleistung der Vertraulichkeit, Integrität und Verfügbarkeit ihrer Verfahren, Daten und Vermögenswerte einsetzen, verringern.
+- 13. von Wertpapierfirmen zu verlangen, dass sie die Risiken für die Sicherheit der Netzwerke und Informationssysteme, die die Wertpapierfirmen zur Gewährleistung der Vertraulichkeit, Integrität und Verfügbarkeit ihrer Verfahren, Daten und Vermögenswerte einsetzen, verringern;
+- 14. von Wertpapierfirmen zu verlangen, ihre Risikopositionen gegenüber einer zentralen Gegenpartei zu verringern oder Risikopositionen über ihre Clearingkonten gemäß Art. 7a der Verordnung (EU) Nr. 648/2012 neu zuzuweisen, wenn die FMA der Auffassung ist, dass ein Risiko einer übermäßigen Konzentration, das aus Risikopositionen gegenüber dieser zentralen Gegenpartei erwächst, besteht.
 (3) Für die Zwecke von Abs. 2 Z 10 darf die FMA Wertpapierfirmen zusätzliche oder häufigere Meldungen nur dann vorschreiben, wenn die verlangten Angaben nicht schon an anderer Stelle vorhanden sind und eine der folgenden Voraussetzungen erfüllt ist:
 - 1. Einer der in § 27 Abs. 1 oder 2 genannten Fälle trifft zu;
 - 2. die FMA hält es für erforderlich, Nachweise gemäß § 27 Abs. 2 einzuholen;
@@ -736,7 +740,7 @@ innehaben, gegen die in Abs. 1 angeführten Verpflichtungen verstoßen haben.
 - 2. (zu § 47) Wertpapierfirmen haben die Meldungen gemäß § 47 und den Art. 54 und 55 der Verordnung (EU) 2019/2033, welche Meldezeiträume zwischen dem Inkrafttreten der Verordnung (EU) 2019/2033 und des Bundesgesetzes BGBl. I Nr. 237/2022 betreffen, abweichend von den auf Grund des Art. 54 Abs. 3 Buchstabe b der Verordnung (EU) 2019/2033 und § 47 Abs. 3 festgelegten Meldefristen binnen eines Monats zu übermitteln, wobei die Frist im Falle der Meldungen gemäß § 47 mit Inkrafttreten der auf Grund von § 47 Abs. 3 erlassenen Verordnung und im Falle der Meldungen gemäß Art. 54 und 55 der Verordnung (EU) 2019/2033 mit Inkrafttreten des Bundesgesetzes BGBl. I Nr. 237/2022 zu laufen beginnt.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40275836","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
+<!-- {"label":"§ 53","id":"NOR40275835","since":"2026-06-25","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Verweise und Verordnungen**
 § 53. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts Anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
@@ -757,7 +761,7 @@ innehaben, gegen die in Abs. 1 angeführten Verpflichtungen verstoßen haben.
 (3) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40275838","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
+<!-- {"label":"§ 54","id":"NOR40275837","since":"2026-06-25","amended_by":"BGBl. I Nr. 5/2026"} -->
 
 **Umsetzungshinweis**
 § 54. (1) Mit dem Bundesgesetz BGBl. I Nr. 237/2022 wird die Richtlinie (EU) 2019/2034 über die Beaufsichtigung von Wertpapierfirmen und zur Änderung der Richtlinien 2002/87/EG, 2009/65/EG, 2011/61/EU, 2013/36/EU, 2014/59/EU und 2014/65/EU, ABl. Nr. L 314 vom 05.12.2019 S. 64, in der Fassung der Berichtigung ABl. Nr. L 214 vom 17.06.2021 S. 74 umgesetzt.
