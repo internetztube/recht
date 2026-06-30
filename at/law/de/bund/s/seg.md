@@ -419,13 +419,14 @@ Kann die Erklärung nicht vorgelegt werden, so hat das Gericht gemäß § 19 FBG
 § 44. Die Mitglieder des Verwaltungsrats und die geschäftsführenden Direktoren haben in der Weise zu zeichnen, dass sie zu der Firma der Gesellschaft oder zur Benennung des Verwaltungsrats oder der geschäftsführenden Direktoren ihre Namensunterschrift hinzufügen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40194117","since":"2018-01-01","amended_by":"BGBl. I Nr. 104/2017"} -->
+<!-- {"label":"§ 45","id":"NOR40277163","since":"2026-06-30","amended_by":"BGBl. I Nr. 25/2026"} -->
 
 **Zusammensetzung des Verwaltungsrats**
 § 45. (1) Der Verwaltungsrat besteht aus drei natürlichen Personen. Die Satzung kann eine höhere Zahl, höchstens jedoch zehn, festsetzen.
 (2) Eine Vereinbarung gemäß Art. 4 der Richtlinie 2001/86/EG oder gesetzliche Vorschriften über die Beteiligung der Arbeitnehmervertreter bleiben unberührt.
-(3) § 86 Abs. 2 Z 1 und 2 sowie Abs. 3 bis 9 AktG sind sinngemäß anzuwenden.
-(Anm.: Abs. 4 und 5 aufgehoben durch BGBl. I Nr. 59/2005)
+(3) § 86 Abs. 2 Z 1 und 2 sowie Abs. 3 bis 6 und 7 bis 9 AktG sind sinngemäß anzuwenden.
+(4) In einer börsenotierten Gesellschaft hat der Verwaltungsrat zu mindestens 40 Prozent aus Frauen und zu mindestens 40 Prozent aus Männern zu bestehen. Die genaue Anzahl der Verwaltungsratsmitglieder, bei der die Zielvorgabe als erfüllt gilt, entspricht der Anzahl, die dem Anteil von 40 Prozent am nächsten kommt, 49 Prozent aber nicht überschreitet.
+(5) In einer börsenotierten Gesellschaft kann der Verwaltungsrat individuelle quantitative Zielvorgaben zur Verbesserung der ausgewogenen Vertretung der Geschlechter unter den geschäftsführenden Direktoren festlegen.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40108907","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
