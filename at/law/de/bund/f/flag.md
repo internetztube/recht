@@ -72,7 +72,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (Anm.: Abs. 3 aufgehoben durch § 50a Abs. 7 idF BGBl. Nr. 511/1994)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40280890","since":"2026-06-12","amended_by":"BGBl. I Nr. 84/2026"} -->
+<!-- {"label":"§ 3","id":"NOR40280891","since":"2026-06-30","amended_by":"BGBl. I Nr. 84/2026"} -->
 
 § 3. (1) Personen, die nicht österreichische Staatsbürger sind, haben nur dann Anspruch auf Familienbeihilfe, wenn sie sich nach §§ 8 und 9 des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, oder nach § 54 des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100/2005 idF BGBl. I Nr. 87/2012, rechtmäßig in Österreich aufhalten.
 (2) Anspruch auf Familienbeihilfe besteht für Kinder, die nicht österreichische Staatsbürger sind, sofern sie sich nach §§ 8 und 9 NAG oder nach § 54 AsylG 2005 rechtmäßig in Österreich aufhalten.
@@ -80,7 +80,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (4) Abweichend von Abs. 1 haben Personen, denen der Status subsidiären Schutzes zuerkannt wurde, Anspruch auf Familienbeihilfe, sofern sie keine Leistungen aus der Grundversorgung erhalten. Anspruch besteht auch für Kinder, denen der Status subsidiären Schutzes zuerkannt wurde, sofern sie keine Leistungen aus der Grundversorgung erhalten. Ausgenommen vom Ausschluss des Anspruchs auf Familienbeihilfe sind Personen, deren Kind gemäß § 8 Abs. 5 erheblich behindert ist.
 (5) In den Fällen des Abs. 2, Abs. 3 letzter Satz und Abs. 4 letzter Satz wird für nachgeborene Kinder die Familienbeihilfe rückwirkend gewährt. Gleiches gilt für Adoptiv- und Pflegekinder, rückwirkend bis zur Begründung des Mittelpunktes der Lebensinteressen im Bundesgebiet (§ 2 Abs. 8) durch den Elternteil und das Kind. Als nachgeborene Kinder gelten jene Kinder, die nach dem Zeitpunkt der Erteilung des Aufenthaltstitels oder der Zuerkennung des Status des Asylberechtigten oder subsidiär Schutzberechtigten an den zusammenführenden Fremden geboren werden.
 (6) Personen, denen aufgrund der Verordnung der Bundesregierung über ein vorübergehendes Aufenthaltsrecht für aus der Ukraine Vertriebene (Vertriebenen-VO), BGBl. II Nr. 92/2022, zuletzt geändert durch die Verordnung BGBl. II Nr. 27/2023, ein vorübergehendes Aufenthaltsrecht zukommt, haben Anspruch auf Familienbeihilfe, sofern sie in Österreich unselbständig oder selbständig erwerbstätig oder nachweislich bei einer regionalen Geschäftsstelle des Arbeitsmarktservice vorgemerkt sind. Anspruch besteht auch für Kinder, denen ein solches vorübergehendes Aufenthaltsrecht zukommt. Vom Zusatzerfordernis der Erwerbstätigkeit und der Vormerkung beim Arbeitsmarktservice ausgenommen sind Personen bis zur Vollendung ihres 18. Lebensjahres und ab Vollendung ihres 65. Lebensjahres, Personen, deren Kind erheblich behindert (§ 8 Abs. 5) ist, sowie Personen, bei denen aus besonders berücksichtigungswürdigen Gründen keine Vormerkung beim Arbeitsmarktservice erfolgt.
-(7) Personen, denen aufgrund der Vertriebenen-VO gemäß § 62 Abs. 1 Asylgesetz 2005 ein vorübergehendes Aufenthaltsrecht zukommt, haben zumindest für die Zeit des bewaffneten Konflikts in der Ukraine den Mittelpunkt ihrer Lebensinteressen nach § 2 Abs. 8 im Bundesgebiet.
+(7) Personen, denen aufgrund der VertriebenenVO ein vorübergehendes Aufenthaltsrecht zukommt, haben den Mittelpunkt ihrer Lebensinteressen nach § 2 Abs. 8 im Bundesgebiet.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40249599","since":"2023-03-01","amended_by":"BGBl. I Nr. 226/2022"} -->
