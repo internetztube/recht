@@ -613,7 +613,7 @@ sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (24) § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2009 tritt mit 1. Jänner 2010 in Kraft und ist auf Geburten nach dem 30. September 2009 anzuwenden.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40279731","since":"2026-01-01","amended_by":"BGBl. I Nr. 62/2026"} -->
+<!-- {"label":"§ 50","id":"NOR40279732","since":"2026-06-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 § 50. (1) §§ 24a Abs. 1, 25 Abs. 2 und 3, 31 Abs. 4, 32 Abs. 1 und 3, 36 Abs. 2, 37 Abs. 1, 38 Abs. 2 und 3, 42 und 43 samt Überschriften sowie 45 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2011 treten mit 1. Jänner 2012 in Kraft.
 (2) §§ 8 Abs. 1 Z 2, 8b Abs. 1 Z 1 und 2, 24 Abs 1 Z 2 und Abs. 2 sowie 24a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2011 treten mit 1. Jänner 2012 in Kraft und sind für Geburten nach dem 31. Dezember 2011 anzuwenden.
@@ -643,7 +643,7 @@ sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (26) Für Geburten ab dem 1. Jänner 2021 bis 31. Dezember 2021 ist § 24a Abs. 3 COVID19 bedingt ausnahmsweise mit der Maßgabe anzuwenden, dass die maßgeblichen Einkünfte aus dem zum Zeitpunkt der Antragstellung geltenden Einkommensteuerbescheid für das Kalenderjahr 2019 heranzuziehen sind, wenn sich dadurch für den Elternteil ein höherer Tagsatz ergibt.
 (27) § 9 Abs. 3 und § 24 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 221/2021 treten mit 1. Jänner 2022 in Kraft.
 (28) § 31 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2022 tritt mit 1. Mai 2022 in Kraft.
-(29) Aus der Ukraine Vertriebene (§ 62 Asylgesetz 2005) haben während ihres Aufenthaltes im Bundesgebiet im Sinne der VertriebenenVO zumindest für die Zeit des bewaffneten Konflikts in der Ukraine den Mittelpunkt ihrer Lebensinteressen nach § 2 Abs. 1 Z 4 im Bundesgebiet.
+(Anm.: Abs. 29 mit 30.6.2026 außer Kraft getreten)
 (30) § 2 Abs. 1 Z 5 lit. c und d sowie § 50 Abs. 29 und 30 in der Fassung BGBl. I Nr. 154/2022 treten rückwirkend mit 12. März 2022 in Kraft und mit dem Tag der Beendigung des Aufenthaltsrechtes nach § 4 VertriebenenVO, spätestens jedoch mit 30. Juni 2026, außer Kraft.
 (31) § 3 Abs. 1a, § 24a Abs. 2a und § 24d Abs. 1 in der Fassung BGBl. I Nr. 174/2022 treten mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft; die Anpassung hat erstmals für Bezugszeiträume ab 1. Jänner 2023 zu erfolgen.
 (32) § 2 Abs. 7 bis 8 und § 24e in der Fassung BGBl. I Nr. 174/2022 treten mit 1. Jänner 2023 in Kraft und sind für Geburten nach dem 31. Dezember 2022 anzuwenden.
