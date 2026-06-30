@@ -1781,7 +1781,7 @@ Die in diesem Absatz genannten Angaben haben gegebenenfalls Informationen über 
 (6) Unternehmen, die Angaben zur Wertschöpfungskette machen, ohne Angaben von angefragten Unternehmen im Sinn des Abs. 1 einzuschließen, kommen damit ihrer Verpflichtung nach § 243b Abs. 4 nach.
 
 ## § 243c
-<!-- {"label":"§ 243c","id":"NOR40275563","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
+<!-- {"label":"§ 243c","id":"NOR40276907","since":"2026-06-30","amended_by":"BGBl. I Nr. 26/2026"} -->
 
 **Corporate Governance-Bericht**
 § 243c. (1) Eine Aktiengesellschaft, deren Aktien zum Handel auf einem geregelten Markt im Sinn des § 1 Z 2 BörseG 2018 zugelassen sind oder die ausschließlich andere Wertpapiere als Aktien auf einem solchen Markt emittiert und deren Aktien mit Wissen der Gesellschaft über ein multilaterales Handelssystem im Sinn des § 1 Z 24 WAG 2018 gehandelt werden, hat einen Corporate Governance-Bericht aufzustellen, der zumindest die folgenden Angaben enthält:
@@ -1792,6 +1792,7 @@ Die in diesem Absatz genannten Angaben haben gegebenenfalls Informationen über 
 (2) In diesem Bericht sind anzugeben:
 - 1. die Zusammensetzung und die Arbeitsweise des Vorstands und des Aufsichtsrats sowie seiner Ausschüsse;
 - 2. welche Maßnahmen zur Förderung von Frauen im Vorstand, im Aufsichtsrat und in leitenden Stellungen (§ 80 AktG) der Gesellschaft gesetzt wurden;
+- 2a. soweit es sich um eine börsenotierte Gesellschaft (§ 3 AktG) handelt, Informationen über die Fortschritte im Hinblick auf eine ausgewogenere Vertretung von Frauen und Männern in ihren Leitungsorganen;
 - 3. soweit es sich auch ohne Anwendung des § 221 Abs. 3 zweiter Satz um eine große Aktiengesellschaft handelt, eine Beschreibung des Diversitätskonzepts, das im Zusammenhang mit der Besetzung des Vorstands und des Aufsichtsrats der Gesellschaft in Bezug auf das Geschlecht sowie andere Aspekte wie beispielsweise Alter, Behinderungen oder Bildungs- und Berufshintergrund verfolgt wird, der Ziele dieses Diversitätskonzepts sowie der Art und Weise der Umsetzung dieses Konzepts und der Ergebnisse im Berichtszeitraum; wird kein derartiges Konzept angewendet, so ist dies zu begründen. Unternehmen, die der Pflicht zur Nachhaltigkeitsberichterstattung nach § 243b unterliegen, können diese Angaben in die Nachhaltigkeitsberichterstattung aufnehmen und im Corporate Governance-Bericht darauf verweisen.
 
 ## § 243d
@@ -2459,14 +2460,15 @@ Die Aufforderung ist zu begründen. Zur Abgabe einer Erklärung ist eine angemes
 (7) Die den gesetzlichen Vertretern in den § 277 Abs. 1 und 6 und § 280 Abs. 1 und 2 auferlegten Pflichten treffen auch die Gesellschaft. Kommt die Gesellschaft diesen Pflichten durch ihre Organe nicht nach, so ist gleichzeitig auch mit der Verhängung von Zwangsstrafen unter sinngemäßer Anwendung der Abs. 1 bis 6 auch gegen die Gesellschaft vorzugehen.
 
 ## § 284
-<!-- {"label":"§ 284","id":"NOR40275585","since":"2026-04-01","amended_by":"BGBl. I Nr. 6/2026"} -->
+<!-- {"label":"§ 284","id":"NOR40276908","since":"2026-06-30","amended_by":"BGBl. I Nr. 26/2026"} -->
 
 **Zwangsstrafen wegen sonstiger Verstöße gegen Bestimmungen über die Unternehmensberichterstattung**
 § 284. (1) Das Gericht hat folgende Personen zur Befolgung nachstehender Bestimmungen durch Zwangsstrafen bis zu 7 000 Euro, bei einer kleinen Kapitalgesellschaft bis zu 3 600 Euro anzuhalten:
-- 1. die gesetzlichen Vertreter der Gesellschaft und die Gesellschaft selbst zur Befolgung des § 222 Abs. 1, des § 243b, des § 244 Abs. 1 bis 3, des § 247 Abs. 3, des § 249 Abs. 3, des § 265 Abs. 2, des § 267a, des § 270 Abs. 1 sechster Satz in Verbindung mit dem siebenten Satz und Abs. 4 dritter Satz, des § 272 Abs. 1 bis 3, des § 277 Abs. 4, des § 280 Abs. 3 und des § 281 Abs. 1 bis 3;
+- 1. die gesetzlichen Vertreter der Gesellschaft und die Gesellschaft selbst zur Befolgung des § 222 Abs. 1, des § 243b, des § 243c Abs. 2 Z 2a, des § 244 Abs. 1 bis 3, des § 247 Abs. 3, des § 249 Abs. 3, des § 265 Abs. 2, des § 267a, des § 270 Abs. 1 sechster Satz in Verbindung mit dem siebenten Satz und Abs. 4 dritter Satz, des § 272 Abs. 1 bis 3, des § 277 Abs. 4, des § 280 Abs. 3 und des § 281 Abs. 1 bis 3;
 - 2. die Aufsichtsratsmitglieder zur Befolgung des § 270 Abs. 1 zweiter und sechster Satz;
 - 3. im Fall einer inländischen Zweigniederlassung einer ausländischen Kapitalgesellschaft die für diese im Inland vertretungsbefugten Personen zur Befolgung des § 280a.
 (2) § 24 Abs. 2 bis 5 FBG ist mit der Maßgabe anzuwenden, dass sich der Strafrahmen nach Abs. 1 richtet, und im Fall des § 24 Abs. 5 FBG bei einer mittelgroßen (§ 221 Abs. 2) Kapitalgesellschaft bis 20 000 Euro und bei einer großen (§ 221 Abs. 3) Kapitalgesellschaft bis 50 000 Euro reicht.
+(2a) Abweichend von Abs. 2 ist bei Zwangsstrafen zur Befolgung des § 243c Abs. 2 Z 2a § 24 Abs. 4 FBG nicht anzuwenden.
 (3) Die Strafbarkeit verjährt fünf Jahre nach dem Zeitpunkt, zu dem gegenüber dem Gericht die Einreichung nach dem Gesetz spätestens hätte vorgenommen oder eine Erklärung hätte abgegeben werden müssen. Die Verjährung wird durch die Einleitung eines Strafverfahrens gegen den mutmaßlichen Verletzer unterbrochen; die Unterbrechungswirkung erstreckt sich auch auf die Gesellschaft. Mit jeder Unterbrechung beginnt die Frist neu zu laufen; sie endet jedoch jedenfalls zehn Jahre nach Beendigung der Rechtsverletzung. Die Dauer des Gerichtsverfahrens wird in die Frist nicht eingerechnet.
 (4) Den bestraften Personen sind auch allenfalls angefallene Verfahrenskosten, die vorläufig aus Amtsgeldern getragen wurden, zur Zahlung aufzutragen. Gesellschaften mit Sitz im Inland haften für die über ihre Vertreter nach Abs. 1 verhängten Geldstrafen und allfällige Verfahrenskosten zur ungeteilten Hand.
 
