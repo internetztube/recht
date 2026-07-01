@@ -881,25 +881,24 @@ gelegenen Gründen abweichend von Abs. 2 eine Meldepflicht verfügen, sofern dad
 <!-- {"label":"§ 66","id":"NOR40274382","since":"2026-07-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Gehalt des Richters**
-§ 66.
-(1) Das Gehalt der Richterin oder des Richters wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
+§ 66. (1) Das Gehalt der Richterin oder des Richters wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
 | in der Gehaltsstufe | in der Gehaltsgruppe |
 | R 1a | R 1b | R 1c | R 2 | R 3 |
 | Euro |
-| 1 | 5 117,6 | 5 117,6 | 5 117,6 | -- | -- |
-| 2 | 5 583,6 | 5 583,6 | 5 583,6 | -- | -- |
-| 3 | 6 285,9 | 6 285,9 | 6 285,9 | -- | -- |
-| 4 | 6 963,3 | 6 963,3 | 7 172,9 | 8 030,4 | -- |
-| 5 | 7 640,4 | 7 766,7 | 8 090,2 | 8 538,1 | 10 739,3 |
-| 6 | 8 275,8 | 8 478,4 | 8 901,9 | 9 350,2 | 11 331,6 |
-| 7 | 8 799,2 | 9 003,2 | 9 544,6 | 10 161,8 | 12 279,4 |
-| 8 | 9 232,2 | 9 434,7 | 10 020,4 | 10 933,3 | 13 566,4 |
-| 9 | 9 384,8 | 9 587,4 | 10 179,9 | 11 213,5 | 14 121,6 |
+| 1 | 5 286,5 | 5 286,5 | 5 286,5 | -- | -- |
+| 2 | 5 767,9 | 5 767,9 | 5 767,9 | -- | -- |
+| 3 | 6 493,3 | 6 493,3 | 6 493,3 | -- | -- |
+| 4 | 7 193,1 | 7 193,1 | 7 409,6 | 8 295,4 | -- |
+| 5 | 7 892,5 | 8 023,0 | 8 357,2 | 8 819,9 | 11 093,7 |
+| 6 | 8 548,9 | 8 758,2 | 9 195,7 | 9 658,8 | 11 705,5 |
+| 7 | 9 089,6 | 9 300,3 | 9 859,6 | 10 497,1 | 12 684,6 |
+| 8 | 9 536,9 | 9 746,0 | 10 351,1 | 11 294,1 | 14 014,1 |
+| 9 | 9 694,5 | 9 903,8 | 10 515,8 | 11 583,5 | 14 587,6 |
 Ein festes Gehalt gebührt:
-- 1. der Präsidentin oder dem Präsidenten des Oberlandesgerichtes im Ausmaß von 15 553,7 €,
-- 2. der Vizepräsidentin oder dem Vizepräsidenten des Obersten Gerichtshofes im Ausmaß von 15 498,4 €,
-- 3. der Präsidentin oder dem Präsidenten des Obersten Gerichtshofes im Ausmaß von 17 052,5 €,
-- 4. der Präsidentin oder dem Präsidenten des Bundesverwaltungsgerichts und des Bundesfinanzgerichts im Ausmaß von 14 120,3 €.
+- 1. der Präsidentin oder dem Präsidenten des Oberlandesgerichtes im Ausmaß von 16 067,0 €,
+- 2. der Vizepräsidentin oder dem Vizepräsidenten des Obersten Gerichtshofes im Ausmaß von 16 009,8 €,
+- 3. der Präsidentin oder dem Präsidenten des Obersten Gerichtshofes im Ausmaß von 17 615,2 €,
+- 4. der Präsidentin oder dem Präsidenten des Bundesverwaltungsgerichts und des Bundesfinanzgerichts im Ausmaß von 14 586,3 €.
 (2) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach dem für die Vorrückung in höhere Bezüge maßgebenden Besoldungsdienstalter. Für die Vorrückungen ist § 8 Abs. 1 und 2 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, dass anstelle eines zweijährigen Zeitraumes ein vierjähriger Zeitraum erforderlich ist.
 (3) Mit dem Gehalt sind alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten. Ausgenommen sind bei Richterinnen und Richtern der für Strafsachen zuständigen Gerichtshöfe erster Instanz und des Bundesverwaltungsgerichts Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft.
 (4) Die Richterin oder der Richter der Gehaltsgruppe R 1a oder R 1b erreicht die Gehaltsstufe 4 nur dann, wenn sie oder er mindestens eine ihrem oder seinem Besoldungsdienstalter entsprechende Durchschnittsleistung erbringt.
@@ -919,7 +918,7 @@ Ein festes Gehalt gebührt:
 (Anm.: Abs. 9 aufgehoben durch BGBl. I Nr. 140/2011)
 (10) Durch die Ernennung einer Richterin oder eines Richters zur Richterin oder zum Richter einer anderen Gehaltsgruppe ändert sich das Besoldungsdienstalter nicht. Bei einer Ernennung zur Richterin oder zum Richter der Gehaltsgruppe R 3 wird das Besoldungsdienstalter jedoch mit 17 Jahren und sechs Monaten im Zeitpunkt des Wirksamwerdens der Ernennung festgesetzt, wenn ihr oder sein Besoldungsdienstalter diese Dauer nicht überschreitet. In diesem Fall wird bei späterer Ernennung auf eine nicht der Gehaltsgruppe R 3 zugeordnete Planstelle das Besoldungsdienstalter wieder mit dem vor Wirksamwerden der Ernennung auf die Planstelle der Gehaltsgruppe R 3 erreichten Ausmaß festgesetzt, wobei die seitdem vergangene für die Vorrückung wirksame Zeit entsprechend zu berücksichtigen ist.
 (Anm.: Abs. 11 aufgehoben durch BGBl. I Nr. 65/2015)
-(12) Der Präsidentin oder dem Präsidenten eines Gerichtshofes erster Instanz gebührt statt des Gehalts nach Abs. 1 ein Gehalt im Ausmaß von 10 468,7 €. Dieses Gehalt erhöht sich ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten auf das Ausmaß von 11 213,5 €.
+(12) Der Präsidentin oder dem Präsidenten eines Gerichtshofes erster Instanz gebührt statt des Gehalts nach Abs. 1 ein Gehalt im Ausmaß von 10 814,2 €. Dieses Gehalt erhöht sich ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten auf das Ausmaß von 11 583,5 €.
 (13) 4,15% des Monatsbezugs gelten als Abgeltung für zeitliche Mehrleistungen, für die ein Zuschlag im Sinne des § 68 Abs. 2 des Einkommensteuergesetzes 1988 – EStG 1988, BGBl. Nr. 400/1988, gebührt, ohne dass es eines Nachweises der konkret erbrachten Überstunden bedarf.
 
 ## § 67
@@ -2454,21 +2453,20 @@ und
 <!-- {"label":"§ 190","id":"NOR40274383","since":"2026-07-01","amended_by":"BGBl. I Nr. 100/2025"} -->
 
 **Gehalt des Staatsanwaltes**
-§ 190.
+§ 190. (1) Das Gehalt der Staatsanwältin oder des Staatsanwalts wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
 | in der Gehaltsstufe | in der Gehaltsgruppe |
 | St 1 | St 2 | St 3 |
 | Euro |
-| 1 | 5 428,3 | -- | -- |
-| 2 | 5 894,6 | -- | -- |
-| 3 | 6 598,2 | -- | -- |
-| 4 | 7 274,1 | 8 030,4 | -- |
-| 5 | 7 952,6 | 8 538,1 | 10 739,3 |
-| 6 | 8 586,9 | 9 350,2 | 11 331,6 |
-| 7 | 9 111,4 | 10 161,8 | 12 279,4 |
-| 8 | 9 544,6 | 10 933,3 | 13 566,4 |
-| 9 | 9 696,9 | 11 213,5 | 14 121,6 |
-Ein festes Gehalt gebührt der Leiterin oder dem Leiter der Generalprokuratur im Ausmaß von 15 823,0 €.
-(2) Es haben Anspruch auf ein Gehalt der
+| 1 | 5 607,4 | -- | -- |
+| 2 | 6 089,1 | -- | -- |
+| 3 | 6 815,9 | -- | -- |
+| 4 | 7 514,1 | 8 295,4 | -- |
+| 5 | 8 215,0 | 8 819,9 | 11 093,7 |
+| 6 | 8 870,3 | 9 658,8 | 11 705,5 |
+| 7 | 9 412,1 | 10 497,1 | 12 684,6 |
+| 8 | 9 859,6 | 11 294,1 | 14 014,1 |
+| 9 | 10 016,9 | 11 583,5 | 14 587,6 |
+Ein festes Gehalt gebührt der Leiterin oder dem Leiter der Generalprokuratur im Ausmaß von 16 345,2 €.(2) Es haben Anspruch auf ein Gehalt der
 - 1. Gehaltsgruppe St 1:
   - a) Staatsanwälte für den Sprengel der Oberstaatsanwaltschaft (Sprengelstaatsanwälte),
   - b) Staatsanwälte,
@@ -2492,14 +2490,14 @@ Ein festes Gehalt gebührt der Leiterin oder dem Leiter der Generalprokuratur im
 (Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 65/2015)
 (7) Als monatliches Gehalt gebühren abweichend von der Tabelle in Abs. 1
 - 1. der Leiterin oder dem Leiter der Oberstaatsanwaltschaft
-  - a) bis zu einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 12 635,0 €
-  - b) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 14 121,6 €
+  - a) bis zu einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 13 052,0 €
+  - b) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 14 587,6 €
 - 2. der Ersten Stellvertreterin oder dem Ersten Stellvertreter der Leiterin oder des Leiters der Oberstaatsanwaltschaft
-  - a) bis zu einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 10 468,7 €
-  - b) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 11 213,5 €
+  - a) bis zu einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 10 814,2 €
+  - b) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 11 583,5 €
 - 3. der Leiterin oder dem Leiter der Staatsanwaltschaft
-  - a) bis zu einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 10 468,7 €
-  - b) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 11 213,5 €.
+  - a) bis zu einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 10 814,2 €
+  - b) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 11 583,5 €.
 (8) 4,15% des Monatsbezugs gelten als Abgeltung für zeitliche Mehrleistungen, für die ein Zuschlag im Sinne des § 68 Abs. 2 des Einkommensteuergesetzes 1988 – EStG 1988, BGBl. Nr. 400/1988, gebührt, ohne dass es eines Nachweises der konkret erbrachten Überstunden bedarf.
 
 ## § 192
