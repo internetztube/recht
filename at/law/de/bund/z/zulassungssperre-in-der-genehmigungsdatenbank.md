@@ -59,7 +59,7 @@ language_status: "official"
 - 4. bei einer Erhöhung der Sitzplatzanzahl bei einem Kraftfahrzeug der Klasse N1 auf mehr als drei Sitzplätze.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40276465","since":"2026-03-01","amended_by":"BGBl. II Nr. 37/2026"} -->
+<!-- {"label":"§ 6","id":"NOR40276468","since":"2026-07-01","amended_by":"BGBl. II Nr. 37/2026"} -->
 
 § 6. (1) Bei folgenden Vorgängen sind die Genehmigungsdaten oder Typendaten der Kraftfahrzeuge der in § 1 Z 1 bis 6 genannten Fahrzeugklassen durch die nach § 2 Z 4 Zuständigen in der Genehmigungsdatenbank mit einer Zulassungssperre zu versehen:
 - 1. bei Ausfuhrlieferungen gemäß § 3 Abs. 2 Z 1 NoVAG 1991, wenn die Zulassungssperre nicht bereits gemäß § 4 Z 1 erfolgt ist,
@@ -75,9 +75,9 @@ language_status: "official"
 § 7. Unter Eigenimport ist jedes Verbringen eines Kraftfahrzeuges aus dem übrigen Gemeinschaftsgebiet oder einem Drittland in das Inland durch eine andere Person als einen Fahrzeughändler zu verstehen. Ein Händler-Eigenimport liegt vor, wenn das Kraftfahrzeug durch jeden anderen Fahrzeughändler als den Erzeuger des Fahrzeuges oder Fahrgestelles oder dessen gemäß § 29 Abs. 2 KFG 1967 Bevollmächtigten aus dem übrigen Gemeinschaftsgebiet oder einem Drittland in das Inland geliefert wird.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40235218","since":"2021-07-01","amended_by":"BGBl. II Nr. 272/2021"} -->
+<!-- {"label":"§ 8","id":"NOR40276466","since":"2026-07-01","amended_by":"BGBl. II Nr. 37/2026"} -->
 
-§ 8. Eine Freischaltung einer gemäß § 3, § 4, § 5 oder § 6 Abs. 1 vorgenommenen Zulassungssperre eines Kraftfahrzeuges in der Genehmigungsdatenbank kann nur durch die zuständige Finanzbehörde erfolgen.
+§ 8. Eine Freischaltung einer gemäß § 3, § 4, § 5 oder § 6 Abs. 1 vorgenommenen Zulassungssperre eines Kraftfahrzeuges in der Genehmigungsdatenbank kann nur durch die nach § 2 Z 1 Zuständigen, wenn diese gemäß § 11 Abs. 5 NoVAG 1991 als Parteienvertreter befugt wurden, sowie die nach § 2 Z 4 Zuständigen erfolgen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40235219","since":"2021-07-01","amended_by":"BGBl. II Nr. 272/2021"} -->
