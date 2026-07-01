@@ -386,7 +386,7 @@ In den Verfahren gemäß den §§ 20a bis 20d sind alle Schriftsätze der Partei
 Für die Mitglieder des Landesverwaltungsgerichtes gelten - bei voller Wahrung ihrer Unabhängigkeit - die Bestimmungen des Dienst-, Besoldungs- und Pensionsrechts der Landesbeamtinnen und Landesbeamten sinngemäß, soweit in diesem Landesgesetz nicht anderes bestimmt ist.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40028138","since":"2025-05-24","amended_by":"LGBl. Nr. 35/2025"} -->
+<!-- {"label":"§ 24","id":"LBG40029543","since":"2026-07-01","amended_by":"LGBl. Nr. 50/2026"} -->
 
 **§ 24**
 **Anwendbarkeit des Burgenländischen Landesbeamten-Besoldungsrechtsgesetzes 2001**
@@ -398,20 +398,20 @@ Für die Mitglieder des Landesverwaltungsgerichtes gelten - bei voller Wahrung i
 (4) Das Gehalt der Mitglieder des Landesverwaltungsgerichtes wird durch die Verwendungsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
 | in der Gehaltsstufe | in der Verwendungsgruppe R |
 | Euro |
-| 1 | 5.684,90 |
-| 2 | 5.684,90 |
-| 3 | 6.100,60 |
-| 4 | 6.765,60 |
-| 5 | 7.555,60 |
-| 6 | 8.232,10 |
-| 7 | 8.680,60 |
-| 8 | 9.050,00 |
-| 9 | 9.180,30 |
+| 1 | 5.872,50 |
+| 2 | 5.872,50 |
+| 3 | 6.301,90 |
+| 4 | 6.988,90 |
+| 5 | 7.804,90 |
+| 6 | 8.503,80 |
+| 7 | 8.967,10 |
+| 8 | 9.348,70 |
+| 9 | 9.483,20 |
 (5) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach dem für die Vorrückung in höhere Bezüge maßgebenden Besoldungsdienstalter. Für die Vorrückungen ist § 8 Abs. 1 und 2 LBBG 2001 mit der Maßgabe anzuwenden, dass anstelle eines zweijährigen Zeitraumes ein vierjähriger Zeitraum erforderlich ist.
 (6) Mit dem Gehalt sind alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten.
-(7) Der Präsidentin oder dem Präsidenten des Landesverwaltungsgerichtes gebührt eine ruhegenussfähige Dienstzulage im Ausmaß von 2.819,50 Euro.
-(8) Der Vizepräsidentin oder dem Vizepräsidenten des Landesverwaltungsgerichtes gebührt eine ruhegenussfähige Dienstzulage im Ausmaß von 1 279,70 Euro.
-(9) Den Mitgliedern des Landesverwaltungsgerichtes gebührt eine Aufwandsentschädigung in der Höhe von 45,00 Euro.
+(7) Der Präsidentin oder dem Präsidenten des Landesverwaltungsgerichtes gebührt eine ruhegenussfähige Dienstzulage im Ausmaß von 2 912,50 Euro.
+(8) Der Vizepräsidentin oder dem Vizepräsidenten des Landesverwaltungsgerichtes gebührt eine ruhegenussfähige Dienstzulage im Ausmaß von 1 321,90 Euro.
+(9) Den Mitgliedern des Landesverwaltungsgerichtes gebührt eine Aufwandsentschädigung in der Höhe von 46,50 Euro.
 (10) Wird eine Beamtin oder ein Beamter einer anderen Besoldungsgruppe zum Mitglied des Landesverwaltungsgerichtes ernannt, so bestimmen sich seine Gehaltsstufe und sein Vorrückungstermin nach der Zeit, die für seine Vorrückung als Mitglied des Landesverwaltungsgerichtes nach den Abs. 4 und 5 maßgebend gewesen wäre.
 (11) Die §§ 33 und 41 bis 50 LBBG 2001 sind nicht anzuwenden.
 (12) Ein Mitglied des Landesverwaltungsgerichtes, dem nach seiner Amtsenthebung eine Verwendung in einer anderen Dienststelle des Landes zugewiesen wird, hat Anspruch auf Ernennung zur Beamtin oder zum Beamten der Verwendungsgruppe A. Im Falle einer Amtsenthebung gemäß § 22 Abs. 1 Z 3 gebührt keine Ergänzungszulage gemäß § 12 LBBG 2001.
@@ -570,6 +570,24 @@ Für die Mitglieder des Landesverwaltungsgerichtes sind folgende Verwendungsbeze
 (6) Als Identifikationsdaten im Sinne des Abs. 1 sowie des Abs. 2 Z 2 gelten der Vor- und Familien- oder Nachname, das Geburtsdatum, allfällige akademische Grade, Standesbezeichnungen und Titel.
 (7) Über Beschwerden von Personen wegen behaupteter Verletzung ihrer Rechte nach der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG - Datenschutz - Grundverordnung, ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 74 vom 04.03.2021 S. 35, durch das Landesverwaltungsgericht in Ausübung seiner gerichtlichen Zuständigkeiten (Art. 130 Abs. 2a des Bundes-Verfassungsgesetzes - B-VG, BGBl. Nr. 1/1930, in der Fassung BGBl. I Nr. 5/2024) entscheidet das Landesverwaltungsgericht durch Senat. § 85 Abs. 3 bis 5 erster Satz Gerichtsorganisationsgesetz - GOG, RGBl. Nr. 217/1896, in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2023, gilt sinngemäß.
 
+## § 37a
+<!-- {"label":"§ 37a","id":"LBG40029547","since":"2026-07-01","amended_by":"LGBl. Nr. 50/2026"} -->
+
+**§ 37a**
+**Bezugsanpassung für die Jahre 2027 und 2028**
+(1) Die in diesem Landesgesetz zum Ablauf des 31. Juli 2027 angeführten Gehälter sowie die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage gemäß § 25a iVm § 120a LBBG 2001 erhöhen sich für Zeiten ab 1. August 2027 abhängig von der Betragshöhe um einen festen Eurobetrag. Dabei erhöhen sich
+- 1. Beträge bis zu 3 010,00 Euro um 58,30 Euro,
+- 2. Beträge von mehr als 3 010,00 Euro bis 6 163,00 Euro um 40,40 Euro und
+- 3. Beträge von mehr als 6 163,00 Euro um 20,60 Euro.
+Die in Eurobeträgen ausgedrückten Zulagen und Vergütungen, mit Ausnahme der Kinderzulage, erhöhen sich für Zeiten ab 1. August 2027 um 1,0%.
+(2) Die gemäß Abs. 1 erster und zweiter Satz erhöhten Gehälter sowie die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage gemäß § 25a iVm § 120a LBBG 2001 erhöhen sich für Zeiten ab 1. September 2028 abhängig von der Betragshöhe um einen festen Eurobetrag. Dabei erhöhen sich
+- 1. Beträge bis zu 3 068,30 Euro um 59,20 Euro,
+- 2. Beträge von mehr als 3 068,30 Euro bis 4 311,00 Euro um 45,20 Euro,
+- 3. Beträge von mehr als 4 311,00 Euro bis 6 203,40 Euro um 33,20 Euro und
+- 4. Beträge von mehr als 6 203,40 Euro um 21,20 Euro.
+Die gemäß Abs. 1 erhöhten, in Eurobeträgen ausgedrückten Zulagen und Vergütungen, mit Ausnahme der Kinderzulage, erhöhen sich für Zeiten ab 1. September 2028 um 1,0%.
+(3) Die Gehälter sowie die Zulagen und Vergütungen werden nach der Erhöhung gemäß Abs. 1 und 2 jeweils kaufmännisch auf ganze 10 Cent gerundet. Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage gemäß § 25a iVm § 120a LBBG 2001 werden nach der Erhöhung gemäß Abs. 1 und 2 jeweils kaufmännisch auf ganze Cent gerundet.
+
 ## § 38
 <!-- {"label":"§ 38","id":"LBG40014698","since":"2014-01-01"} -->
 
@@ -586,7 +604,7 @@ Für die Mitglieder des Landesverwaltungsgerichtes sind folgende Verwendungsbeze
 Mit diesem Gesetz wird die Richtlinie 2022/2041/EU über angemessene Mindestlöhne in der Europäischen Union, ABl. Nr. L 275 vom 25.10.2022 S. 33, umgesetzt.
 
 ## § 39
-<!-- {"label":"§ 39","id":"LBG40028390","since":"2025-09-01","amended_by":"LGBl. Nr. 58/2025"} -->
+<!-- {"label":"§ 39","id":"LBG40029544","since":"2026-07-01","amended_by":"LGBl. Nr. 50/2026"} -->
 
 **§ 39**
 **Inkrafttreten, Außerkrafttreten**
@@ -620,3 +638,4 @@ Mit diesem Gesetz wird die Richtlinie 2022/2041/EU über angemessene Mindestlöh
 (20) Das Inhaltsverzeichnis und § 38a in der Fassung des Gesetzes LGBl. Nr. 104/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (21) § 24 Abs. 4, 7, 8 und 9 in der Fassung des Gesetzes LGBl. Nr. 35/2025 treten rückwirkend mit 1. Jänner 2025 und § 24 Abs. 12 mit dem der Kundmachung folgenden Tag in Kraft.
 (22) § 19 Abs. 2, § 28 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 58/2025 treten mit 1. September 2025 in Kraft.
+(23) Das Inhaltsverzeichnis, § 24 Abs. 4, 7 bis 9 und § 37a in der Fassung des Gesetzes LGBl. Nr. 50/2026 treten mit 1. Juli 2026 in Kraft.
