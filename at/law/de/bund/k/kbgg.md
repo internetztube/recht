@@ -25,7 +25,7 @@ language_status: "official"
 Der Bezug von pauschalem Kinderbetreuungsgeld als Konto schließt einen Bezug von Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens aus und umgekehrt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40280958","since":"2026-06-12","amended_by":"BGBl. I Nr. 84/2026"} -->
+<!-- {"label":"§ 2","id":"NOR40280960","since":"2026-07-01","amended_by":"BGBl. I Nr. 84/2026"} -->
 
 **Abschnitt 2**
 **Pauschales Kinderbetreuungsgeld als Konto**
@@ -664,3 +664,9 @@ sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (47) § 3 Abs. 1a, § 24a Abs. 2a, § 24d Abs. 1 zweiter bis vierter Satz sowie § 33 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2025 kommen für die Kalenderjahre 2026 und 2027 nicht zur Anwendung.
 (48) § 2 Abs. 1 Z 5 lit. d, § 6 Abs. 2 und § 50 Abs. 30 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2025 treten mit 1. November 2025 in Kraft. § 2 Abs. 1 Z 5 lit. d ist auf Bezugszeiträume ab dem 1. November 2025 anzuwenden.
 (49) § 50 Abs. 38 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2025 tritt mit 1. Jänner 2026 in Kraft.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR40280962","since":"2026-07-01","amended_by":"BGBl. I Nr. 84/2026"} -->
+
+§ 51. (Anm.: Abs. 1 und 2 treten mit 30.7.2026 in Kraft)
+(3) Personen, denen aufgrund der Vertriebenen-Verordnung ein vorübergehendes Aufenthaltsrecht zukommt, haben während ihres Aufenthaltes im Bundesgebiet im Sinne der Vertriebenen-Verordnung den Mittelpunkt ihrer Lebensinteressen nach § 2 Abs. 1 Z 4 im Bundesgebiet.
