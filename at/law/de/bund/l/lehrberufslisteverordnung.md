@@ -28,7 +28,7 @@ language_status: "official"
 § 3. In der Anlage 3 werden die Lehrberufe festgelegt, die außerhalb des Berufsausbildungsgesetzes auf Grund anderer Rechtsvorschriften des Bundes oder der Länder eingerichtet sind und die mit auf Grund des Berufsausbildungsgesetzes eingerichteten Lehrberufen verwandt sind. Weiters wird festgelegt, in welchem Ausmaß die in jenen Lehrberufen zurückgelegte Lehrzeit auf die Dauer eines gemäß dem Berufsausbildungsgesetz eingerichteten Lehrberuf angerechnet wird.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40270231","since":"2025-07-08","amended_by":"BGBl. II Nr. 133/2025"} -->
+<!-- {"label":"§ 4","id":"NOR40279496","since":"2026-07-01","amended_by":"BGBl. II Nr. 205/2026"} -->
 
 § 4. (1) Diese Verordnung tritt mit 1. Mai 2020 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Handel, Gewerbe und Industrie vom 14. Mai 1975, BGBl. Nr. 268/1975, mit der die Lehrberufsliste erlassen wird, zuletzt geändert durch die Verordnung BGBl. II Nr. 186/2019, außer Kraft. In bestehende Lehrverhältnisse wird dadurch nicht eingegriffen.
@@ -49,9 +49,20 @@ language_status: "official"
   - b) im Übrigen mit 1. Juli 2025
 in Kraft.
 - 2. Die Anlage 2 in der Fassung der genannten Verordnung tritt 1. Juli 2025 in Kraft.
+(15) Die Verordnung, mit der Ausbildungsvorschriften für weitere Lehrberufe erlassen werden, BGBl. Nr. 431/1972, in der Fassung der Verordnung BGBl. II Nr. 148/2011, tritt mit Ablauf des 30. Juni 2026 außer Kraft.
+(16) Lehrlinge, die am 30. Juni 2026 im Lehrberuf Obst- und Gemüsekonservierer ausgebildet werden, können bis zum Ende der vereinbarten Lehrzeit ohne Lehrzeitunterbrechung weiter ausgebildet werden.
+(17) Die Verordnung, mit der die Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Obst- und Gemüsekonservierer erlassen wird, BGBl. Nr. 210/1976, tritt mit Ablauf des 30. Juni Mai 2026 außer Kraft.
+(18) Lehrlinge, die am 30. Juni 2026 im Lehrberuf Obst- und Gemüsekonservierer ausgebildet werden, können innerhalb eines Jahres nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung gemäß der in § 3 angeführten Prüfungsordnung antreten.
+(19) Für das Inkrafttreten der Verordnung BGBl. II Nr. 205/2026 gilt Folgendes:
+- 1. § 4 tritt mit 1. Juli 2026 in Kraft
+- 2. Die Anlagen 1 und 2 in der Fassung der genannten Verordnung tritt
+  - a) hinsichtlich der Z 3, 5, 6, 13, 14, 16, 17, 18, 19, 23 und 24 mit 1. Jänner 2027,
+  - b) im Übrigen mit 1. Juli 2026
+in Kraft.
+- 2. Die Anlage 2 in der Fassung der genannten Verordnung tritt 1. Juli 2026 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40270399","since":"2025-07-08","amended_by":"BGBl. II Nr. 133/2025"} -->
+<!-- {"label":"Anl. 1","id":"NOR40279497","since":"2026-07-01","amended_by":"BGBl. II Nr. 205/2026"} -->
 
 **Anlage 1 (Lehrberufsliste zu § 1)**
 | Lehrberuf | Lehrzeit in Jahren | Verwandter Lehrberuf | Anrechnung der Lehrzeit auf den verwandten Lehrberuf |
@@ -94,7 +105,7 @@ in Kraft.
 | Steuerassistenz | 1. | voll |
 | Versicherungskaufmann/ Versicherungskauffrau | 1. | voll |
 | Verwaltungsassistent/ Verwaltungsassistentin | 1. | voll |
-| Assistent in der Sicherheitsverwaltung/ Assistentin in der Sicherheitsverwaltung (Ausbildungsversuch) | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
+| Assistent in der Sicherheitsverwaltung/ Assistentin in der Sicherheitsverwaltung | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
 | Bahnreise- und Mobilitätsservice | 1. | voll |
 | Bankkaufmann/Bankkauffrau | 1. 2. | voll voll |
 | Betriebsdienstleister/Betriebsdienstleisterin | 1. | voll |
@@ -135,7 +146,7 @@ in Kraft.
 | Hörgeräteakustiker/Hörgeräteakustikerin | 1. | voll |
 | Bäckerei | 3 | Backtechnologie | 1. 2. 3. | voll voll halb |
 | Konditorei (Zuckerbäckerei) | 1. 2. | voll halb |
-| Backtechnologie (Ausbildungsversuch) | 3,5 | Bäckerei | 1. 2. 3. | voll voll voll |
+| Backtechnologie | 3,5 | Bäckerei | 1. 2. 3. | voll voll voll |
 | Konditorei (Zuckerbäckerei) | 1. 2. | voll halb |
 | Bahnreise- und Mobilitätsservice (Ausbildungsversuch) | 3,5 | Archiv-, Bibliotheks- und Informationsassistent/ Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
 | Assistent in der Sicherheitsverwaltung/ Assistentin in der Sicherheitsverwaltung | 1. | voll |
@@ -348,7 +359,8 @@ in Kraft.
 | Steuerassistenz | 1. | voll |
 | Versicherungskaufmann/ Versicherungskauffrau | 1. | voll |
 | Verwaltungsassistent/ Verwaltungsassistentin | 1. | voll |
-| Bildhauerei | 3 | Steinmetz/Steinmetzin | 1. | voll |
+| Bildhauerei | 3 | Präparation | 1. | voll |
+| Steinmetz/Steinmetzin | 1. | voll |
 | Steinmetztechnik | 1. | voll |
 | Binnenschifffahrt | 3 | – | – |
 | Blechblasinstrumenten-erzeugung | 3 | – | – |
@@ -759,7 +771,7 @@ in Kraft.
 | Konstrukteur/Konstrukteurin –Stahlbaubautechnik | 1. | voll |
 | Konstrukteur/Konstrukteurin –Schwerpunkt Werkzeugbautechnik | 1. | voll |
 | Labortechnik | 1. | voll |
-| Eventkaufmann/ Eventkauffrau (Ausbildungsversuch) | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. 2. | voll voll |
+| Eventkaufmann/ Eventkauffrau | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. 2. | voll voll |
 | Assistent in der Sicherheitsverwaltung/ Assistentin in der Sicherheitsverwaltung | 1. 2. | voll voll |
 | Bahnreise- und Mobilitätsservice | 1. | voll |
 | Bankkaufmann/Bankkauffrau | 1. 2. | voll voll |
@@ -841,8 +853,7 @@ in Kraft.
 | – Schwerpunkt Produktion | 1. | voll |
 | Zimmerei | 1. | voll |
 | Zimmereitechnik | 1. | voll |
-| Fertigungsmesstechnik (Ausbildungsversuch) | 4 | Karosseriebautechnik | 1. | voll |
-| Lebensmitteltechnik | 1. | voll |
+| Fertigungsmesstechnik (Ausbildungsversuch) | 4 | Lebensmitteltechnik | 1. | voll |
 | Metalltechnik | 1. | voll |
 | Prozesstechnik | 1. | voll |
 | Werkstofftechnik | 1. | voll |
@@ -984,29 +995,18 @@ in Kraft.
 | Systemgastronomiefachkraft | 1. | voll |
 | Gerberei | 3 | Chemieverfahrenstechnik | 1. | voll |
 | Abwassertechnik | 1. | voll |
-| Präparator/Präparatorin | 1. | voll |
+| Präparation | 1. | voll |
 | Gießereitechnik – Eisen- und Stahlguss – Nichteisenmetallguss | 4 | Metalltechnik | 1. | voll |
 | Konstrukteur/Konstrukteurin – Maschinenbautechnik – Metallbautechnik – Stahlbautechnik – Werkzeugbautechnik | 1. 1. 1. 1. | voll voll voll voll |
 | Metallgießer/Metallgießerin | 1. 2. 3. | voll voll voll |
 | Metallurgie und Umformtechnik | 1. | voll |
 | Tischlereitechnik – Schwerpunkt Modell- und Formenbau | 1. | voll |
-| Glasbautechnik | 3 bzw. 4 | Glasbläser und Glasinstrumentenerzeuger/Glasbläserin und Glasinstrumentenerzeugerin | 1. | voll |
-| Glasmacherei | 1. | voll |
+| Glasbautechnik | 3 bzw. 4 | Glasformung und Glasveredelung | 1. | voll |
 | Glas-Verfahrenstechnik | 1. | voll |
-| Hohlglasveredler – Gravur Hohlglasveredlerin – Gravur | 1. | voll |
-| Hohlglasveredler – Kugeln Hohlglasveredlerin – Kugeln | 1. | voll |
-| Glasbläser und Glasinstrumentenerzeuger/Glasbläserin und Glasinstrumentenerzeugerin | 3 | Glasbautechnik | 1. | voll |
-| Glasmacherei | 1. | voll |
-| Hohlglasveredler – Gravur Hohlglasveredlerin – Gravur | 1. | voll |
-| Hohlglasveredler – Kugeln Hohlglasveredlerin – Kugeln | 1. | voll |
-| Glasmacherei | 3 | Glasbautechnik | 1. | voll |
-| Glasbläser und Glasinstrumentenerzeuger/Glasbläserin und Glasinstrumentenerzeugerin | 1. | voll |
+| Glasformung und Glasveredelung | 3 | Glasbautechnik | 1. | voll |
 | Glas-Verfahrenstechnik | 1. | voll |
-| Hohlglasveredler – Glasmalerei Hohlglasveredlerin – Glasmalerei | 1. | voll |
-| Hohlglasveredler – Gravur Hohlglasveredler – Gravur | 1. | voll |
-| Hohlglasveredler – Kugeln Hohlglasveredler – Kugeln | 1. | voll |
 | Glas-Verfahrenstechnik | 3,5 | Glasbautechnik | 1. | voll |
-| Glasmacherei | 1. | voll |
+| Glasformung und Glasveredelung | 1. | voll |
 | Lebensmitteltechnik | 1. | voll |
 | Metallbearbeitung | 1. | voll |
 | Metalltechnik | 1. | voll |
@@ -1100,20 +1100,6 @@ in Kraft.
 | Zimmerei | 1. | voll |
 | Zimmereitechnik | 1. | voll |
 | Hörgeräteakustiker/ Hörgeräteakustikerin | 3 | Augenoptik | 1. | voll |
-| Hohlglasveredler/ Hohlglasveredlerin – Glasmalerei | 3 | Glasmacherei | 1. | voll |
-| Hohlglasveredler/Hohlglasveredlerin – Gravur | 1. 2. 3. | voll voll voll |
-| Hohlglasveredler/Hohlglasveredlerin – Kugeln | 1. 2. 3. | voll voll voll |
-| Kerammaler/Kerammalerin | 1. | voll |
-| Hohlglasveredler/ Hohlglasveredlerin – Gravur | 3 | Glasbautechnik | 1. | voll |
-| Glasbläser und Glasinstrumentenerzeuger/Glasbläserin und Glasinstrumentenerzeugerin | 1. | voll |
-| Glasmacherei | 1. | voll |
-| Hohlglasveredler/Hohlglasveredlerin – Glasmalerei | 1. 2. 3. | voll voll voll |
-| Hohlglasveredler/Hohlglasveredlerin – Kugeln | 1. 2. 3. | voll voll voll |
-| Hohlglasveredler/ Hohlglasveredlerin – Kugeln | 3 | Glasbautechnik | 1. | voll |
-| Glasbläser und Glasinstrumentenerzeuger/Glasbläserin und Glasinstrumentenerzeugerin | 1. | voll |
-| Glasmacherei | 1. | voll |
-| Hohlglasveredler/Hohlglasveredlerin – Glasmalerei | 1. 2. 3. | voll voll voll |
-| Hohlglasveredler/Hohlglasveredlerin – Gravur | 1. 2. 3. | voll voll voll |
 | Holzblasinstrumentenerzeugung | 3 | – | – |
 | Holztechnik | 3 bzw. 3,5 bzw. 4 | Fertigteilhausbau | 1. | voll |
 | Forsttechnik | 1. | voll |
@@ -1284,7 +1270,7 @@ in Kraft.
 | Versicherungskaufmann/ Versicherungskauffrau | 1. 2. | voll voll |
 | Verwaltungsassistent/Verwaltungsassistentin | 1. 2. | voll voll |
 | Waffen- und Munitionshändler/Waffen- und Munitionshändlerin | 1. | voll |
-| Industriekaufmann/ Industriekauffrau (Ausbildungsversuch) | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. 2. | voll voll |
+| Industriekaufmann/ Industriekauffrau | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. 2. | voll voll |
 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. 2. | voll voll |
 | Bahnreise- und Mobilitätsservice | 1. | voll |
 | Bankkaufmann/Bankkauffrau | 1. | voll |
@@ -1391,7 +1377,7 @@ in Kraft.
 | Keramiker/Keramikerin | 3 | Hafner/Hafnerin | 1. | voll |
 | Ofenbau- und Verlegetechnik | 1. | voll |
 | Platten- und Fliesenleger/Platten- und Fliesenlegerin | 1. | voll |
-| Kerammaler/ Kerammalerin | 2 | Hohlglasveredler/Hohlglasveredlerin – Glasmalerei | 1. | voll |
+| Kerammaler/ Kerammalerin | 2 | Glasformung und Glasveredelung – Schwerpunkt Glasmalerei | 1. | voll |
 | Klavierbau | 3,5 | – | – |
 | Klimagärtnerin/ Klimagärtner (Ausbildungsversuch) | 3 | Friedhofs- und Ziergärtner/ Friedhofs- und Ziergärtnerin | 1. 2. | voll voll |
 | Garten- und Grünflächengestaltung | 1. 2. 3. | voll voll voll |
@@ -1463,7 +1449,6 @@ in Kraft.
 | Hufschmied/Hufschmiedin | 1. | voll |
 | Installations- und Gebäudetechnik | 1. | voll |
 | Kälteanlagentechnik | 1. | voll |
-| Karosseriebautechnik | 1. | voll |
 | Land- und Baumaschinentechnik | 1. | voll |
 | 2. | voll |
 | Metalltechnik | 1. 2. | voll voll |
@@ -1487,7 +1472,6 @@ in Kraft.
 | Hufschmied/ Hufschmiedin | 1. | voll |
 | Installations- und Gebäudetechnik | 1. | voll |
 | Kälteanlagentechnik | 1. | voll |
-| Karosseriebautechnik | 1. | voll |
 | Land- und Baumaschinentechnik | 1. 2. | voll voll |
 | Metalltechnik | 1. 2. | voll voll |
 | Mechatronik | 1. | voll |
@@ -1588,7 +1572,6 @@ in Kraft.
 | Milchtechnologie | 1. 2. | voll voll |
 | Metallbearbeitung | 1. | voll |
 | Metalltechnik | 1. | voll |
-| Obst- und Gemüsekonservierer/ Obst- und Gemüsekonserviererin | 1. | voll |
 | Prozesstechnik | 1. | voll |
 | Verfahrenstechnik für die Getreidewirtschaft | 1. | voll |
 | Lebzelter und Wachszieher/Lebzelterin und Wachszieherin | 2 | Konditorei (Zuckerbäckerei) | 1. 2. | voll ½ |
@@ -1710,7 +1693,6 @@ in Kraft.
 | Gleisbautechnik | 1. | voll |
 | Installations- und Gebäudetechnik | 1. | voll |
 | Kälteanlagentechnik | 1. | voll |
-| Karosseriebautechnik | 1. | voll |
 | Konstrukteur/Konstrukteurin |
 | – Installations- und Gebäudetechnik | 1. | voll |
 | – Maschinenbautechnik | 1. 2. | voll voll |
@@ -1749,7 +1731,6 @@ in Kraft.
 | Miedererzeuger/ Miedererzeugerin | 3 | Orthopädietechnik | 1. | voll |
 | Milchtechnologie | 3 | Brau- und Getränketechnik | 1. | voll |
 | Lebensmitteltechnik | 1. 2. | voll voll |
-| Obst- und Gemüsekonservierer Obst- und Gemüsekonserviererin | 1. | voll |
 | Mobilitätsservice | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. | voll |
 | Bahnreise- und Mobilitätsservice | 1. 2. 3. | voll voll voll |
@@ -1788,8 +1769,6 @@ in Kraft.
 | Oberteilherrichter/ Oberteilherrichterin | 2 | Orthopädieschuhmacher/ Orthopädieschuhmacherin | 1. 2. | voll voll |
 | Schuhmacher/Schuhmacherin | 1. 2. | voll voll |
 | Schuhfertigung | 1. | voll |
-| Obst- und Gemüsekonservierer/ Obst- und Gemüsekonserviererin | 2 | Milchtechnologie | 1. | voll |
-| Lebensmitteltechnik | 1. | voll |
 | Ofenbau- und Verlegetechnik | 4 | Hafner/Hafnerin | 1. 2. 3. | voll voll voll |
 | Keramiker/Keramikerin – Schwerpunkt Gebrauchskeramik – Schwerpunkt Baukeramik – Schwerpunkt Industriekeramik | 1. 1. 1. | voll voll voll |
 | Platten- und Fliesenleger/ Platten- und Fliesenlegerin | 1. 2. 3. | voll voll voll |
@@ -1900,8 +1879,9 @@ in Kraft.
 | Keramiker/in – Schwerpunkt Gebrauchskeramik – Schwerpunkt Baukeramik – Schwerpunkt Industriekeramik | 1. 1. 1. | voll voll voll |
 | Ofenbau- und Verlegetechnik | 1. 2. | voll voll |
 | Polsterer/Polsterin | 3 | Tapezierer und Dekorateur/Tapeziererin und Dekorateurin | 1. 2. | voll voll |
-| Präparator | 3 | Gerberei | 1. | voll |
-| Schädlingsbekämpfer | 1. | voll |
+| Präparation | 3 | Bildhauerei | 1. | voll |
+| Gerberei | 1. | voll |
+| Schädingsbekämpfer/ Schädlingsbekämpferin | 1. | voll |
 | Prozesstechnik | Abwassertechnik | 1. | voll |
 | 3,5 | Brau- und Getränketechnik | 1 | voll |
 | Chemieverfahrenstechnik | 1. 2. | voll voll |
@@ -1992,7 +1972,7 @@ in Kraft.
 | Schädlingsbekämpfer | 3 | Chemieverfahrenstechnik | 1. | voll |
 | Abwassertechnik | 1. | voll |
 | Labortechnik | 1. | voll |
-| Präparator | 1. | voll |
+| Präparation | 1. | voll |
 | Schuhfertigung | 3 | Oberteilherrichter/Oberteilherrichterin | 1. 2. | voll voll |
 | Orthopädieschuhmacher | 1. 2. | voll voll |
 | Schuhmacher/Schuhmacherin | 1. 2. | voll 1. Hälfte voll |
@@ -2273,8 +2253,8 @@ in Kraft.
 | Tiefbau | 1. 2. 3. | voll voll voll |
 | Transportbetontechnik | 1. | voll |
 | Tierärztliche Ordinationsassistenz | 3 | Bürokaufmann/Bürokauffrau | 1. | voll |
-| Tierpfleger/Tierpflegerin | 1. | voll |
-| Tierpfleger | 3 | Tierärztliche Ordinationsassistenz | 1. | voll |
+| Tierpflege | 1. | voll |
+| Tierpflege | 3 | Tierärztliche Ordinationsassistenz | 1. | voll |
 | Tischlerei | 3 | Bootbauer/ Bootbauerin | 1. | voll |
 | Fassbinder/ Fassbinderin | 1. | voll |
 | Fertigteilhausbau | 1. | voll |
@@ -2439,7 +2419,6 @@ in Kraft.
 | Waffenmechaniker/ Waffenmechanikerin | 3 | Büchsenmacher/Büchsenmacherin | 1. 2. 3. | voll voll voll |
 | Konstrukteur/Konstrukteurin – Schwerpunkt Maschinenbautechnik | 1. 2. | voll voll |
 | Wagner | 3 | Fassbinder/Fassbinderin | 1. | voll |
-| Karosseriebautechnik | 1. | voll |
 | Land- und Baumaschinentechnik | 1. | voll |
 | Skibautechnik | 1. | voll |
 | Tischlerei | 1. | voll |
@@ -2479,7 +2458,7 @@ in Kraft.
 | Zimmerei | 1. 2. 3. | voll voll voll |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40270319","since":"2025-07-01","amended_by":"BGBl. II Nr. 133/2025"} -->
+<!-- {"label":"Anl. 2","id":"NOR40279498","since":"2026-07-01","amended_by":"BGBl. II Nr. 205/2026"} -->
 
 **Anlage 2 (zu § 2)**
 **Ersatz von Lehrabschlussprüfungen**
@@ -2546,8 +2525,6 @@ in Kraft.
 | Immobilienkaufmann/Immobilienkauffrau | Bürokaufmann/Bürokauffrau |
 | Industriekaufmann/Industriekauffrau | Bürokaufmann/Bürokauffrau |
 | Kanzleiassistent/Kanzleiassistentin | Bürokaufmann/Bürokauffrau |
-| Karosseriebautechnik | Metalltechnik – Hauptmodul Fahrzeugbautechnik |
-| Karosseriebautechnik | Lackiertechnik |
 | Konstrukteur/Konstrukteurin | Technischer Zeichner/Technische Zeichnerin |
 | Kosmetik (Kosmetologie) / Fußpflege (Podologie) | Fußpflege (Podologie) |
 | Kosmetik (Kosmetologie) / Fußpflege (Podologie) | Kosmetik (Kosmetologie) |
