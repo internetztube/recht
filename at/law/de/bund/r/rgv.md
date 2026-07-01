@@ -805,7 +805,7 @@ verbunden sind, haben Lehrer abweichend von den Bestimmungen dieses Bundesgesetz
 § 76. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40274594","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
+<!-- {"label":"§ 77","id":"NOR40278457","since":"2026-07-01","amended_by":"BGBl. I Nr. 43/2026"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 77. (1) § 21 Abs. 1 und § 25c Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 256/1993 treten mit 1. Juli 1993 in Kraft.
@@ -896,6 +896,7 @@ Mit Ablauf des 31. Juli 1999 tritt § 62 samt Überschrift in der bis zu diesem 
 (45) § 7 Abs. 4, 5 und 6, § 10 Abs. 3 bis 5, § 11 Abs. 1 und § 13 Abs. 1, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2024, treten mit 1. Jänner 2025 in Kraft.
 (46) § 10 Abs. 3 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2025, treten mit 1. Juli 2025 in Kraft. Auf Reisebewegungen auf Grund vor dem 1. Juli 2025 erteilter Dienstaufträge ist § 10 in der bis zum 30. Juni 2025 geltenden Fassung weiterhin anzuwenden.
 (47) § 2 Abs. 5, § 20 Abs. 4, § 21 Abs. 1, § 25c Abs. 4, § 40, § 49a Abs. 1 Schlussteil, § 67 Abs. 2 und § 68 Abs. 1 in der Fassung der Dienstrechts-Novelle 2025, BGBl. I Nr. 100/2025, treten mit 1. April 2025 in Kraft.
+(48) § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2026 tritt mit 1. August 2026 in Kraft.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12107159","since":"1993-04-21","amended_by":"BGBl. Nr. 256/1993"} -->
