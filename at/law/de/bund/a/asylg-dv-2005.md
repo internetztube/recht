@@ -12,36 +12,24 @@ language_status: "official"
 
 # Asylgesetz-Durchführungsverordnung 2005
 
-## § 1
-<!-- {"label":"§ 1","id":"NOR40242897","since":"2022-03-12"} -->
+## § 2
+<!-- {"label":"§ 2","id":"NOR40278838","since":"2026-07-01","amended_by":"BGBl. II Nr. 160/2026"} -->
 
 **1. Abschnitt**
-**Asylverfahren und Karten für Asylwerber, subsidiär Schutzberechtigte und Vertriebene**
-**Befragungsformular im Familienverfahren bei Berufsvertretungsbehörden**
-§ 1. (1) Das Befragungsformular im Familienverfahren bei Berufsvertretungsbehörden hat hinsichtlich Gestaltung und Text der Anlage A zu entsprechen. Es ist jeweils zweisprachig, und zwar mit Ausfüllhilfe, Leittexten und Erklärungen in Deutsch und jedenfalls einer der in Abs. 2 genannten Sprachen, aufzulegen. Die Berufsvertretungsbehörde hat auf dem Befragungsformular das Datum der Antragstellung zu vermerken.
-(2) Das Befragungsformular ist jedenfalls in Albanisch, Arabisch, Armenisch, Englisch, Farsi, Französisch, Georgisch, Kurdisch, Pashtu, Portugiesisch, Punjabi, Russisch, Serbisch, Somalisch, Spanisch, Türkisch und Urdu bereitzuhalten.
-(Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 492/2013)
-
-## § 2
-<!-- {"label":"§ 2","id":"NOR40242898","since":"2022-03-12","amended_by":"BGBl. II Nr. 93/2022"} -->
-
-**Verfahrenskarte, Aufenthaltsberechtigungskarte, Karte für subsidiär Schutzberechtigte, Karte für Asylberechtigte und Aufenthaltsrecht für Vertriebene gemäß § 62 AsylG 2005**
-§ 2. (1) Verfahrenskarten werden als Karten auf Kunststoffbasis nach den Mustern der Anlage B ausgestellt. Die Verfahrenskarten enthalten neben den in § 50 AsylG 2005 bezeichneten Daten eine Kartennummer, die Staatsangehörigkeit sowie die Unterschrift des jeweiligen Inhabers. Ist der Inhaber nur örtlich beschränkt geduldet, ist das Gebiet, in dem er geduldet ist, auf der Karte zu vermerken.
-(2) Aufenthaltsberechtigungskarten werden als Karten auf Kunststoffbasis nach dem Muster der Anlage C ausgestellt. Die Aufenthaltsberechtigungskarten enthalten neben den in § 51 AsylG 2005 bezeichneten Daten eine Kartennummer.
-(3) Karten für subsidiär Schutzberechtigte werden als Karten auf Kunststoffbasis nach dem Muster der Anlage D ausgestellt. Die Karten für subsidiär Schutzberechtigte enthalten neben den in § 52 AsylG 2005 bezeichneten Daten eine Kartennummer.
-(3a) Karten für Asylberechtigte werden als Karten auf Kunststoffbasis nach dem Muster der Anlage G ausgestellt. Die Karten für Asylberechtigte enthalten neben den in § 51a AsylG 2005 bezeichneten Daten eine Kartennummer.
-(4) Die Karten gemäß Abs. 1 bis 3a sind 86 x 54 mm groß. Auf der Vorderseite der Karten gemäß Abs. 1 bis 3a ist eine Kartennummer, die sich aus der Aktenzahl des Verfahrens (IFA-Zahl) und einer die jeweilige Karte individualisierenden Zahl zusammensetzt, anzubringen.
-(5) Der „Ausweis für Vertriebene“ gemäß § 62 Abs. 4 AsylG 2005 wird als Karte nach Maßgabe der Verordnung (EG) Nr. 1030/2002 zur einheitlichen Gestaltung des Aufenthaltstitels für Drittstaatsangehörige, ABl. Nr. L 157 vom 15.6.2002 S. 1, in der Fassung der Änderung durch die Verordnung (EU) 2017/1954, ABl. Nr. L 286 vom 1.11.2017 S. 9, erteilt und nach dem Muster der Anlage E ausgestellt. Der Ausweis gemäß Satz 1 gilt als Bestätigung über den geduldeten Aufenthalt gemäß § 62 Abs. 1 AsylG 2005. Im Übrigen gelten §§ 3 Abs. 3 und 5 mit der Maßgabe, dass das Lichtbild den Antragsteller zweifelsfrei erkennen lassen muss, jedoch älter als sechs Monate sein darf.
+**Karten für Antragsteller und Vertriebene**
+**Verfahrenskarte für Antragsteller gemäß § 50 AsylG 2005 in Verbindung mit Art. 29 Abs. 4 der Verfahrensverordnung und Aufenthaltsrecht für Vertriebene gemäß § 62 AsylG 2005**
+§ 2. (1) Die „Verfahrenskarte für Antragsteller“ gemäß § 50 AsylG 2005 wird als Karte auf Kunststoffbasis nach Maßgabe des Art. 29 Abs. 4 der Verfahrensverordnung nach dem Muster der Anlage C ausgestellt. § 5 gilt mit der Maßgabe, dass das Lichtbild den Antragsteller zweifelsfrei erkennen lassen muss, jedoch älter als sechs Monate sein darf.
+(2) Der „Ausweis für Vertriebene“ gemäß § 62 Abs. 4 AsylG 2005 wird als Karte nach Maßgabe der Verordnung (EG) Nr. 1030/2002 zur einheitlichen Gestaltung des Aufenthaltstitels für Drittstaatsangehörige, ABl. Nr. L 157 vom 15.6.2002 S. 1, in der Fassung der Änderung durch die Verordnung (EU) 2017/1954, ABl. Nr. L 286 vom 1.11.2017 S. 9, erteilt und nach dem Muster der Anlage A ausgestellt. Der Ausweis gemäß Satz 1 gilt als Bestätigung über den geduldeten Aufenthalt gemäß § 62 Abs. 1 AsylG 2005. Im Übrigen gelten § 3 Abs. 3 und § 5 mit der Maßgabe, dass das Lichtbild den Fremden zweifelsfrei erkennen lassen muss, jedoch älter als sechs Monate sein darf.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40221031","since":"2020-02-28","amended_by":"BGBl. II Nr. 40/2020"} -->
+<!-- {"label":"§ 3","id":"NOR40278839","since":"2026-07-01","amended_by":"BGBl. II Nr. 160/2026"} -->
 
 **2. Abschnitt**
-**Aufenthaltstitel aus berücksichtigungswürdigen Gründen**
+**Aufenthaltstitel aus berücksichtigungswürdigen Gründen und bei Gewährung von internationalem Schutz**
 **Form und Inhalt der Aufenthaltstitel**
-§ 3. (1) Aufenthaltstitel (§ 54 Abs. 1 AsylG 2005) werden als Karte nach Maßgabe der Verordnung (EG) Nr. 1030/2002 zur einheitlichen Gestaltung des Aufenthaltstitels für Drittstaatsangehörige, ABl. Nr. L 157 vom 15.06.2002 S. 1 in der Fassung der Änderung durch die Verordnung (EU) 2017/1954, ABl. Nr. L 286 vom 1.11.2017 S. 9, erteilt und sind nach dem Muster der Anlage E auszustellen.
-(2) Ein Aufenthaltstitel aus berücksichtigungswürdigen Gründen kann erteilt werden als:
-- 1. „Aufenthaltsberechtigungskarte plus“,
+§ 3. (1) Aufenthaltstitel (§§ 54 Abs. 1, 54a Abs. 1 AsylG 2005 und Art. 24 der Statusverordnung) werden als Karte nach Maßgabe der Verordnung (EG) Nr. 1030/2002 zur einheitlichen Gestaltung des Aufenthaltstitels für Drittstaatsangehörige, ABl. Nr. L 157 vom 15.06.2002 S. 1 in der Fassung der Änderung durch die Verordnung (EU) 2017/1954, ABl. Nr. L 286 vom 1.11.2017 S. 9, erteilt und sind nach dem Muster der Anlage A auszustellen.
+(2) Ein Aufenthaltstitel aus berücksichtigungswürdigen Gründen (§ 54 oder § 54a AsylG 2005) kann erteilt werden als:
+- 1. „Aufenthaltsberechtigung plus“,
 - 2. „Aufenthaltsberechtigung“ oder
 - 3. „Aufenthaltsberechtigung besonderer Schutz“.
 (3) Der Bezeichnung des Aufenthaltstitels ist eine entsprechende Information über den Zugang zum Arbeitsmarkt beizufügen.
@@ -57,24 +45,24 @@ language_status: "official"
 (2) Beabsichtigt die Behörde den Antrag nach Abs. 1 zurück- oder abzuweisen, so hat die Behörde darüber im verfahrensabschließenden Bescheid abzusprechen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40221032","since":"2020-02-28","amended_by":"BGBl. II Nr. 40/2020"} -->
+<!-- {"label":"§ 5","id":"NOR40278840","since":"2026-07-01","amended_by":"BGBl. II Nr. 160/2026"} -->
 
 **Lichtbild**
 § 5. (1) Das Lichtbild muss farbig sein und den Anforderungen der Verordnung (EG) Nr. 1030/2002 zur einheitlichen Gestaltung des Aufenthaltstitels für Drittstaatsangehörige, ABl. Nr. L 157 vom 15.06.2002 S. 1 in der Fassung der Änderung durch die Verordnung (EU) 2017/1954, ABl. Nr. L 286 vom 1.11.2017 S. 9, insbesondere den geforderten Aufnahmemodalitäten und Qualitätsmerkmalen, entsprechen.
-(2) Das Lichtbild darf nicht älter als sechs Monate sein und muss den Antragsteller zweifelsfrei erkennen lassen. Es ist in der Größe von 45 Millimeter x 35 Millimeter im Hochformat abzugeben. Für das Lichtbild darf nur glattes und glänzendes Papier ohne Oberflächenstruktur verwendet werden. Das Lichtbild darf keine Beschädigung, Verunreinigungen oder unnatürliche Farben aufweisen.
-(3) Das Lichtbild darf ausschließlich die Person des Antragstellers zeigen, weitere Personen oder Gegenstände im Lichtbild sind unzulässig. Der Hintergrund muss einfärbig hell sein und darf keine Muster aufweisen.
+(2) Das Lichtbild darf nicht älter als sechs Monate sein und muss den Fremden zweifelsfrei erkennen lassen. Es ist in der Größe von 45 Millimeter x 35 Millimeter im Hochformat abzugeben. Für das Lichtbild darf nur glattes und glänzendes Papier ohne Oberflächenstruktur verwendet werden. Das Lichtbild darf keine Beschädigung, Verunreinigungen oder unnatürliche Farben aufweisen.
+(3) Das Lichtbild darf ausschließlich die Person des Fremden zeigen, weitere Personen oder Gegenstände im Lichtbild sind unzulässig. Der Hintergrund muss einfärbig hell sein und darf keine Muster aufweisen.
 (4) Der Kopf der Person soll etwa zwei Drittel des Bildes einnehmen. Der Augenabstand muss zumindest 8 Millimeter betragen. Das Lichtbild muss die Person in einer Frontalaufnahme, mit unverdeckten Augen und neutralem Gesichtsausdruck zeigen, die Hauttöne sind möglichst natürlich wiederzugeben. Eine Darstellung der Person mit geneigtem oder gedrehtem Kopf ist unzulässig. Das Tragen von Kopfbedeckungen ist nur aus medizinischen oder religiösen Gründen zulässig.
 (5) Das Gesicht muss gleichmäßig ausgeleuchtet und in allen Bereichen scharf abgebildet, kontrastreich und klar sein. Schattenbildung im Gesicht und Reflexionen sind zu vermeiden. Bei Brillenträgern müssen die Augen klar und deutlich erkennbar sein.
 (6) Soweit dies der Entwicklungsstand der Person oder körperliche Gegebenheiten indizieren, sind Abweichungen von Abs. 4 zulässig.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40160343","since":"2014-01-01","amended_by":"BGBl. II Nr. 492/2013"} -->
+<!-- {"label":"§ 6","id":"NOR40278841","since":"2026-07-01","amended_by":"BGBl. II Nr. 160/2026"} -->
 
 **Papillarlinienabdrücke**
-§ 6. (1) Fremde, die einen Aufenthaltstitel beantragen, haben bei der Abnahme der Papillarlinienabdrücke mitzuwirken.
+§ 6. (1) Fremde, denen ein Aufenthaltstitel ausgestellt werden soll, haben bei der Abnahme der Papillarlinienabdrücke mitzuwirken.
 (2) Es sind die flachen Abdrücke aller Finger der rechten und linken Hand abzunehmen, soweit nicht die Abs. 3 bis 5 zur Anwendung gelangen.
 (3) Stehen der Erfassung der Papillarlinienabdrücke aller Finger beider Hände nicht bloß für einen kurzen Zeitraum oder dauerhaft Hinderungsgründe entgegen, ist der Aufenthaltstitel ohne dieses biometrische Merkmal auszustellen.
-(4) Ist ein Hinderungsgrund gemäß Abs. 3 für die Behörde nicht offenkundig, hat der Antragsteller diesen auf Verlangen der Behörde durch amtsärztliches Gutachten glaubhaft zu machen.
+(4) Ist ein Hinderungsgrund gemäß Abs. 3 für die Behörde nicht offenkundig, hat der Fremde diesen auf Verlangen der Behörde durch amtsärztliches Gutachten glaubhaft zu machen.
 (5) Bei Minderjährigen, die das sechste Lebensjahr noch nicht vollendet haben, ist von der Abnahme der Papillarlinien Abstand zu nehmen.
 
 ## § 7
@@ -87,27 +75,27 @@ language_status: "official"
 (4) Urkunden und Nachweise sind auf Verlangen der Behörde nach den jeweils geltenden Vorschriften in beglaubigter Form vorzulegen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40196724","since":"2017-11-01","amended_by":"BGBl. II Nr. 230/2017"} -->
+<!-- {"label":"§ 8","id":"NOR40278842","since":"2026-07-01","amended_by":"BGBl. II Nr. 160/2026"} -->
 
 **Urkunden und Nachweise für Aufenthaltstitel**
 § 8. (1) Folgende Urkunden und Nachweise sind – unbeschadet weiterer Urkunden und Nachweise nach den Abs. 2 und 3 – im amtswegigen Verfahren zur Erteilung eines Aufenthaltstitels (§ 3) beizubringen oder dem Antrag auf Ausstellung eines Aufenthaltstitels (§ 3) anzuschließen:
 - 1. gültiges Reisedokument (§ 2 Abs. 1 Z 2 und 3 NAG);
 - 2. Geburtsurkunde oder ein dieser gleichzuhaltendes Dokument;
-- 3. Lichtbild des Antragstellers gemäß § 5;
+- 3. Lichtbild des Fremden gemäß § 5;
 - 4. erforderlichenfalls Heiratsurkunde, Urkunde über die Ehescheidung, Partnerschaftsurkunde, Urkunde über die Auflösung der eingetragenen Partnerschaft, Urkunde über die Annahme an Kindesstatt, Nachweis oder Urkunde über das Verwandtschaftsverhältnis, Sterbeurkunde.
 (2) Zusätzlich zu den in Abs. 1 genannten Urkunden und Nachweisen sind dem Antrag auf Erteilung eines Aufenthaltstitels gemäß § 56 AsylG 2005 weitere Urkunden und Nachweise anzuschließen:
 - 1. Nachweis des Rechtsanspruchs auf eine ortsübliche Unterkunft, insbesondere Miet- oder Untermietverträge, bestandsrechtliche Vorverträge oder Eigentumsnachweise;
 - 2. Nachweis über einen in Österreich leistungspflichtigen und alle Risiken abdeckenden Krankenversicherungsschutz, insbesondere durch eine entsprechende Versicherungspolizze, sofern kein Fall der gesetzlichen Pflichtversicherung bestehen wird oder besteht;
 - 3. Nachweis des gesicherten Lebensunterhalts, insbesondere Lohnzettel, Lohnbestätigungen, Dienstverträge, arbeitsrechtliche Vorverträge, Bestätigungen über Pensions-, Renten- oder sonstige Versicherungsleistungen, Nachweise über das Investitionskapital, Nachweis eigenen Vermögens in ausreichender Höhe oder in den bundesgesetzlich vorgesehenen Fällen eine Haftungserklärung oder Patenschaftserklärung.
 (3) Ein Nachweis über die Duldung ist zusätzlich zu den in Abs. 1 genannten Urkunden und Nachweisen dem Antrag auf Ausstellung eines Aufenthaltstitels gemäß § 57 Abs. 1 Z 1 AsylG 2005 anzuschließen.
-(4) Beruft sich der Antragsteller betreffend Abs. 2 Z 1, 2 oder 3 auf Leistungen oder die Leistungsfähigkeit eines verpflichteten Dritten, so ist darüber jeweils ein Nachweis anzuschließen.
+(4) Beruft sich der Fremde betreffend Abs. 2 Z 1, 2 oder 3 auf Leistungen oder die Leistungsfähigkeit eines verpflichteten Dritten, so ist darüber jeweils ein Nachweis anzuschließen.
 (5) Das Erfordernis der Vorlage des gültigen Reisedokumentes (Abs. 1 Z 1) entfällt bei einem Kind binnen sechs Monaten nach der Geburt, sofern das Kind noch nicht über ein gültiges Reisedokument verfügt (§ 2 Abs. 1 Z 2 und 3 NAG).
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40160346","since":"2014-01-01","amended_by":"BGBl. II Nr. 492/2013"} -->
+<!-- {"label":"§ 9","id":"NOR40278843","since":"2026-07-01","amended_by":"BGBl. II Nr. 160/2026"} -->
 
 **Form und Inhalt der Bestätigungen über die rechtzeitige Stellung eines Verlängerungsantrages gemäß § 59 AsylG 2005**
-§ 9. Bestätigungen über die rechtzeitige Stellung eines Verlängerungsantrages gemäß § 59 AsylG 2005 sind nach dem Muster der Anlage F in Form einer Vignette auszustellen.
+§ 9. Bestätigungen über die rechtzeitige Stellung eines Verlängerungsantrages gemäß § 59 AsylG 2005 sind nach dem Muster der Anlage B in Form einer Vignette auszustellen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40221033","since":"2020-02-28","amended_by":"BGBl. II Nr. 40/2020"} -->
@@ -118,16 +106,17 @@ language_status: "official"
 § 10. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf alle Geschlechter in gleicher Weise.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40221034","since":"2020-02-28","amended_by":"BGBl. II Nr. 40/2020"} -->
+<!-- {"label":"§ 11","id":"NOR40278844","since":"2026-07-01","amended_by":"BGBl. II Nr. 160/2026"} -->
 
 **Übergangsbestimmungen**
 § 11. (1) Vor dem 1. Jänner 2014 ausgestellte Karten für Asylwerber und subsidiär Schutzberechtigte (§§ 50 bis 52 AsylG 2005) gelten innerhalb der Gültigkeitsdauer und ihres Berechtigungsumfanges weiter.
 (2) Aufenthaltstitel gemäß § 3 Abs. 1 können im Zeitraum vom 1. Jänner 2014 bis zum Ablauf des 31. Dezember 2014 auch nach dem Muster der Anlage G ausgestellt werden.
 (3) Bestätigungen über die rechtzeitige Stellung eines Verlängerungsantrages gemäß § 9 können im Zeitraum vom 1. September 2018 bis zum Ablauf des 31. Dezember 2019 auch nach dem Muster der Anlage F in der Fassung vor der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 228/2018, ausgestellt werden.
 (4) Aufenthaltstitel gemäß § 3 Abs. 1 können bis zum Ablauf des 9. Juli 2020 auch nach dem Muster der Anlage E in der Fassung vor der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 40/2020, ausgestellt werden.
+(5) Vor dem 12. Juni 2026 ausgestellte Verfahrenskarten, Aufenthaltsberechtigungskarten sowie Karten für subsidiär Schutzberechtigte und Asylberechtigte gelten innerhalb der Gültigkeitsdauer und ihren Berechtigungsumfanges weiter.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40242899","since":"2022-03-12","amended_by":"BGBl. II Nr. 93/2022"} -->
+<!-- {"label":"§ 12","id":"NOR40278845","since":"2026-07-01","amended_by":"BGBl. II Nr. 160/2026"} -->
 
 **In-Kraft-Treten**
 § 12. (1) Diese Verordnung tritt mit 1. Jänner 2006 in Kraft.
@@ -141,56 +130,21 @@ language_status: "official"
 (9) § 11 Abs. 3 sowie die Anlage F in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 228/2018, treten mit 1. September 2018 in Kraft.
 (10) Die §§ 3 Abs. 1, 5 Abs. 1, 10 und 11 sowie die Anlage E in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 40/2020, treten mit Ablauf des Tages der Kundmachung in Kraft.
 (10) Die Überschrift des Abschnitts 1 und § 2 samt Überschrift in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 93/2022, treten mit Ablauf des Tages der Kundmachung in Kraft.
+(11) Die Promulgationsklausel, die Überschriften des 1. und des 2. Abschnittes, die §§ 2 samt Überschrift, 3 Abs. 1 und 2, 5 Abs. 2 und 3, 6 Abs. 1 und 4, 8 Abs. 1 Z 3 und Abs. 4, 9, 11 Abs. 5 und die Anlagen A bis C in der Fassung der Verordnung BGBl. II Nr. 160/2026 treten mit Ablauf des Tages der Kundmachung in Kraft. Gleichzeitig treten § 1 samt Überschrift und die Anlagen A bis D und G in der Fassung der Verordnung BGBl. II Nr. 230/2017 außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40196726","since":"2017-11-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40278846","since":"2026-07-01","amended_by":"BGBl. II Nr. 160/2026"} -->
 
 **Anlage A**
-(Anm.: Anlage A ist als PDF dokumentiert.)
+/Dokumente/Bundesnormen/NOR40278846/hauptdokument.img1is.png
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40172709","since":"2015-07-20"} -->
+<!-- {"label":"Anl. 2","id":"NOR40278847","since":"2026-07-01","amended_by":"BGBl. II Nr. 160/2026"} -->
 
 **Anlage B**
-**Verfahrenskarte während des Zulassungsverfahrens mit Gebietsbeschränkung**
-**Vorderseite und Rückseite**
-/Dokumente/Bundesnormen/NOR40172709/hauptdokument.img1is.jpg
-**Verfahrenskarte während des Zulassungsverfahrens ohne Gebietsbeschränkung**
-**Vorderseite und Rückseite**
-/Dokumente/Bundesnormen/NOR40172709/hauptdokument.img2is.jpg
+/Dokumente/Bundesnormen/NOR40278847/hauptdokument.img1is.png
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40181559","since":"2016-06-04"} -->
+<!-- {"label":"Anl. 3","id":"NOR40278848","since":"2026-07-01","amended_by":"BGBl. II Nr. 160/2026"} -->
 
-**Anlage C**
-**Aufenthaltsberechtigungskarte**
-**Vorderseite und Rückseite**
-/Dokumente/Bundesnormen/NOR40181559/hauptdokument.img1is.png
-
-## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40181560","since":"2016-06-04"} -->
-
-**Anlage D**
-**Karte für subsidiär Schutzberechtigte**
-**Vorderseite und Rückseite**
-/Dokumente/Bundesnormen/NOR40181560/hauptdokument.img1is.png
-
-## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40221036","since":"2020-02-28","amended_by":"BGBl. II Nr. 40/2020"} -->
-
-**Anlage E**
-/Dokumente/Bundesnormen/NOR40221036/hauptdokument.img1is.png
-
-## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40207182","since":"2018-09-01","amended_by":"BGBl. II Nr. 228/2018"} -->
-
-**Anlage F**
-/Dokumente/Bundesnormen/NOR40207182/hauptdokument.img1is.png
-
-## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR40181561","since":"2016-06-04"} -->
-
-**Anlage G**
-**Karte für Asylberechtige**
-**Vorderseite und Rückseite**
-/Dokumente/Bundesnormen/NOR40181561/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40278848/hauptdokument.img1is.png
