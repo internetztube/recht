@@ -63,12 +63,12 @@ language_status: "official"
 (4) Gastgewerbetreibende, die regelmäßig warme Speisen verabreichen oder verkaufen, haben überdies von außen lesbar neben oder in der Nähe der Eingangstür ein Preisverzeichnis anzubringen, in dem die Preise der angebotenen Speisen verzeichnet sind.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40187732","since":"2016-12-31","amended_by":"BGBl. I Nr. 99/2016"} -->
+<!-- {"label":"§ 7","id":"NOR40278458","since":"2026-07-01","amended_by":"BGBl. I Nr. 43/2026"} -->
 
-§ 7. Werden Preise für der Beherbergung dienende Unterkünfte angegeben, so gilt für diese § 13 Abs. 1. Die Preise werden vom Gastgewerbetreibenden frei festgelegt und dürfen nicht durch Preisbindungs- oder Bestpreisklauseln durch Buchungsplattformbetreiber eingeschränkt werden. Derartige Klauseln in Verträgen zwischen Gastgewerbetreibenden und Buchungsplattformbetreibern sind absolut nichtig. Weiters sind die Standardzimmerpreiskategorien im Eingangsbereich einsehbar zur Verfügung zu stellen.
+§ 7. Werden Preise für der Beherbergung dienende Unterkünfte angegeben, so gilt für diese § 13 Abs. 1. Die Preise werden vom Gastgewerbetreibenden frei festgelegt und dürfen nicht durch Preisbindungs- oder Bestpreisklauseln durch Buchungsplattformbetreiber eingeschränkt werden. Derartige Klauseln in Verträgen zwischen Gastgewerbetreibenden und Buchungsplattformbetreibern sind absolut nichtig.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40132483","since":"2011-11-22","amended_by":"BGBl. I Nr. 100/2011"} -->
+<!-- {"label":"§ 9","id":"NOR40278459","since":"2026-07-01","amended_by":"BGBl. I Nr. 43/2026"} -->
 
 **Inhalt der Auszeichnung**
 § 9. (1) Die Preise sind einschließlich der Umsatzsteuer sowie aller sonstigen Abgaben und Zuschläge auszuzeichnen (Bruttopreise).
@@ -76,6 +76,7 @@ language_status: "official"
 (3) Werden zusätzlich Teile des Preises oder der Preis in ausländischer Währung angegeben, so ist der gemäß Abs. 1 und 2 auszuzeichnende Preis mindestens in gleicher Schriftgröße und Auffälligkeit zu schreiben.
 (4) Wird zusätzlich der Nettopreis angegeben, so ist der Bruttopreis in dessen unmittelbarer Nähe auszuzeichnen.
 (5) Die Auszeichnung der Preise für Flugreisen hat nach Art. 23 der Verordnung (EG) Nr. 1008/2008 über gemeinsame Vorschriften für die Durchführung von Luftverkehrsdiensten in der Gemeinschaft, ABl. Nr. L 293 vom 31.10.2008 S. 3, zu erfolgen.
+(6) Tourismusabgaben können gesondert ausgewiesen werden oder im Bruttopreis inkludiert werden.
 
 ## § 9a
 <!-- {"label":"§ 9a","id":"NOR40245445","since":"2022-07-20","amended_by":"BGBl. I Nr. 110/2022"} -->
@@ -92,11 +93,11 @@ language_status: "official"
 (3) Unternehmer, die Sachgüter anbieten, für deren Entsorgung sie gesondert Kosten verrechnen, haben auch diese in der in § 4 Abs. 1 bezeichneten Art auszuzeichnen.
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR40273257","since":"2025-12-30","amended_by":"BGBl. I Nr. 102/2025"} -->
+<!-- {"label":"§ 10a","id":"NOR40278460","since":"2026-07-01","amended_by":"BGBl. I Nr. 43/2026"} -->
 
 § 10a. (1) Bei Sachgütern, die nach Volumen, Gewicht, Länge oder Fläche angeboten werden, ist neben dem Verkaufspreis auch der Preis je Maßeinheit (Grundpreis) auszuzeichnen, sofern im Folgenden nicht anderes bestimmt ist.
 (2) Bei Sachgütern, die in Anwesenheit des Verbrauchers abgewogen oder abgemessen werden und die nicht vorher verpackt werden (in losem Zustand zum Verkauf angebotene Sachgüter), ist lediglich der Grundpreis auszuzeichnen.
-(3) Die Maßeinheit, auf die sich der Grundpreis bezieht, ist jeweils 1 Kilogramm, 1 Liter, 1 Meter, 1 Quadratmeter oder 1 Kubikmeter, sofern in einer Verordnung gemäß § 10c Abs. 3 nicht anderes bestimmt ist. Die Bezugsgrößen sind innerhalb einer Betriebsstätte bei den jeweiligen Produktgruppen einheitlich auszuweisen.
+(3) Die Maßeinheit, auf die sich der Grundpreis bezieht, ist jeweils 1 Kilogramm, 1 Liter, 1 Meter, 1 Quadratmeter oder 1 Kubikmeter, sofern in einer Verordnung gemäß § 10c Abs. 3 nicht anderes bestimmt ist. Die Bezugsgrößen sind innerhalb einer Betriebsstätte bei den jeweiligen Produktgruppen einheitlich auszuweisen. Liegen keine einheitlichen Informationen der Hersteller über die Bezugsgrößen vor, so ist das betroffene Sachgut von der Verpflichtung des zweiten Satzes ausgenommen.
 (4) Die Auszeichnung des Grundpreises kann entfallen, wenn dieser mit dem Verkaufspreis übereinstimmt.
 (5) Bei Sachgütern, bei denen das Abtropfgewicht anzugeben ist, ist der Grundpreis auf das angegebene Abtropfgewicht zu beziehen.
 
@@ -160,10 +161,11 @@ zu bezeichnen, bei denen der Grundpreis im Sinne des § 10a auszuzeichnen ist, w
 - 2. die in den §§ 4 und 6 bis 12 vorgesehene Preisauszeichnung für die Unternehmer eine übermäßige Erschwerung wäre und ein leichter und sicherer Preisvergleich nicht nennenswert beeinträchtigt wird.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40009462","since":"2002-01-01","amended_by":"BGBl. I Nr. 55/2000"} -->
+<!-- {"label":"§ 15","id":"NOR40278461","since":"2026-07-01","amended_by":"BGBl. I Nr. 43/2026"} -->
 
 **Strafbestimmungen**
-§ 15. (1) Wer seine Pflicht zur Preisauszeichnung gemäß den §§ 1, 2, 4 und 6 bis 13 oder den auf Grund dieses Bundesgesetzes erlassenen Verordnungen nicht erfüllt oder einen höheren als den ausgezeichneten Preis verlangt, annimmt oder sich versprechen läßt, begeht eine Verwaltungsübertretung und ist hiefür mit Geldstrafe bis 1 450 Euro zu bestrafen. Ebenso begeht eine Verwaltungsübertretung und ist zu bestrafen, wer bei Selbstbedienung im Falle einer Preisänderung bei einem Sachgut nach dessen Entnahme durch den Kunden einen höheren als den im Zeitpunkt der Entnahme ausgezeichneten Preis verlangt, annimmt oder sich versprechen läßt.
+§ 15. (1) Wer seine Pflicht zur Preisauszeichnung gemäß den §§ 1, 2, 4 und 6 bis 13 oder den auf Grund dieses Bundesgesetzes erlassenen Verordnungen nicht erfüllt oder einen höheren als den ausgezeichneten Preis verlangt, annimmt oder sich versprechen läßt, begeht eine Verwaltungsübertretung und ist hiefür mit Geldstrafe bis 2 500 Euro, maximal jedoch mit bis zu 10 000 Euro zu bestrafen. Wer diese Verwaltungsübertretung wiederholt begeht, ist mit einer Geldstrafe bis zu 3 750 Euro, maximal jedoch mit bis zu 15 000 Euro zu bestrafen. Ebenso begeht eine Verwaltungsübertretung und ist zu bestrafen, wer bei Selbstbedienung im Falle einer Preisänderung bei einem Sachgut nach dessen Entnahme durch den Kunden einen höheren als den im Zeitpunkt der Entnahme ausgezeichneten Preis verlangt, annimmt oder sich versprechen läßt.
+(1a) Stellt die Behörde eine Übertretung gemäß Abs. 1 fest, so hat die Behörde den Unternehmer schriftlich unter Angabe des festgestellten Sachverhalts aufzufordern, innerhalb einer angemessenen Frist den den Rechtsvorschriften und behördlichen Verfügungen entsprechenden Zustand herzustellen, damit von der Einleitung eines Strafverfahrens abgesehen werden kann. Im Übrigen bleibt die Bestimmung des § 33a Verwaltungsstrafgesetz (VStG), BGBl. Nr. 52/1991, in der jeweils geltenden Fassung, mit der Maßgabe, dass die Frist in § 33a Abs. 5 Z 2 VStG zwölf Monate beträgt, unberührt.
 (2) Wurde die Bestellung eines Geschäftsführers gemäß § 39 der Gewerbeordnung 1973 oder nach anderen Verwaltungsvorschriften angezeigt oder genehmigt, so ist der Geschäftsführer strafrechtlich verantwortlich und sind Geld- und Ersatzfreiheitsstrafen gegen ihn zu verhängen.
 (3) Der Unternehmer ist neben dem Geschäftsführer strafbar, wenn er die Verwaltungsübertretung wissentlich duldet oder wenn er bei der Auswahl des Geschäftsführers es an der erforderlichen Sorgfalt hat fehlen lassen.
 (4) Die Abs. 2 und 3 gelten sinngemäß für den Fall der Anzeige oder Genehmigung der Bestellung eines Filialgeschäftsführers hinsichtlich der Betriebsstätte, für die er verantwortlich ist.
@@ -177,7 +179,7 @@ zu bezeichnen, bei denen der Grundpreis im Sinne des § 10a auszuzeichnen ist, w
 (3) Die mit der Überwachung der Einhaltung der Preisauszeichnungspflicht beauftragten Organe dürfen Geschäftsräume während der Öffnungszeiten betreten, um die zur Erfüllung ihrer Aufgabe notwendigen Erhebungen durchzuführen. Dabei ist jede nicht unbedingt notwendige Störung oder Behinderung des Geschäftsbetriebes oder Betriebsablaufes zu vermeiden. Unternehmer sind verpflichtet, die mit der Überwachung der Einhaltung der Preisauszeichnungspflicht beauftragten Organe zu unterstützen, auf Verlangen die für ihre Aufgabenerfüllung erforderlichen Auskünfte zu erteilen und gegebenenfalls Unterlagen über die Einhaltung des § 9a bereitzuhalten.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40273260","since":"2025-12-30","amended_by":"BGBl. I Nr. 102/2025"} -->
+<!-- {"label":"§ 17","id":"NOR40278462","since":"2026-07-01","amended_by":"BGBl. I Nr. 43/2026"} -->
 
 **Inkrafttreten**
 § 17. (1) Dieses Bundesgesetz tritt mit dem ersten Tag des dritten Monats in Kraft, der auf seine Kundmachung folgt.
@@ -192,6 +194,7 @@ zu bezeichnen, bei denen der Grundpreis im Sinne des § 10a auszuzeichnen ist, w
 (10) § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2016 tritt mit Ablauf eines Monats nach der Kundmachung in Kraft. § 7 zweiter und dritter Satz sind auch auf Verträge anzuwenden, die vor diesem Zeitpunkt abgeschlossen wurden. Gleichzeitig tritt § 8 außer Kraft.
 (11) Die §§ 9a, 16, 21 und 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (12) § 3 Abs. 1, § 4 Abs. 1a, § 5, § 10a Abs. 3, § 10c Abs. 1 bis 4, § 14 sowie § 20 Z 1 und Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. I 102/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(13) § 7, § 9 Abs. 6 und § 10a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2026 treten mit dem der Kundmachung folgenden Tag in Kraft. § 15 Abs. 1 und Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2026 treten am 1. Juli 2026 in Kraft und sind auf Verwaltungsübertretungen anzuwenden, die ab dem der Kundmachung folgenden Tag begangen werden.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12078404","since":"1992-06-01"} -->
