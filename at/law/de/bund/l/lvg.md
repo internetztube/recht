@@ -431,11 +431,11 @@ an Dienstleistung entfallen.
 (6) Eine Betrauung mit der Funktion Praxisschulunterricht liegt vor, wenn die Landesvertragslehrperson für die Betreuung der (nicht im Dienstverhältnis als Lehrperson stehenden) Lehramtsstudierenden im Rahmen der Schulpraxis der Pädagogischen Hochschulen oder Universitäten im Umfang von mindestens zwei Halbtagen je Woche herangezogen wird. Sollten zu wenige Lehrpersonen zur Verfügung stehen, kann diese Dienstzulage auch für einen Halbtag je Woche gewährt werden, wobei der zustehende Betrag in diesen Fällen zu halbieren ist.
 (7) Die Anzahl der Vertragslehrpersonen, die an der Schule mit der Funktion Schülerberatung (Abs. 2), Berufsorientierungskoordination (Abs. 3) und Lerndesign Mittelschule (Abs. 4) betraut werden dürfen, ist unter Bedachtnahme auf die Zahl der zu betreuenden Schülerinnen und Schüler und auf mit entsprechenden Aufgaben betraute Lehrkräfte, die den Bestimmungen dieses Abschnittes nicht unterliegen, durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers festzulegen.
 (8) Die Dienstzulage gemäß Abs. 1 Z 1 beträgt für die Betreuung
-- 1. einer Landesvertragslehrperson in der Induktionsphase 131,2 €,
-- 2. von zwei Landesvertragslehrpersonen in der Induktionsphase 174,6 € und
-- 3. von drei Landesvertragslehrpersonen in der Induktionsphase 218,2 €.
-(9) Die Dienstzulage gemäß Abs. 1 Z 2 bis 6 beträgt jeweils 218,2 €.
-(10) Landesvertragslehrpersonen, auf die § 8 Abs. 17 Z 2 anzuwenden ist, gebührt eine Dienstzulage in Höhe von 436,3 €, ab einer Funktionsdauer von fünf Jahren in Höhe von 654,5 €.
+- 1. einer Landesvertragslehrperson in der Induktionsphase 135,5 €,
+- 2. von zwei Landesvertragslehrpersonen in der Induktionsphase 180,4 € und
+- 3. von drei Landesvertragslehrpersonen in der Induktionsphase 225,4 €.
+(9) Die Dienstzulage gemäß Abs. 1 Z 2 bis 6 beträgt jeweils 225,4 €.
+(10) Landesvertragslehrpersonen, auf die § 8 Abs. 17 Z 2 anzuwenden ist, gebührt eine Dienstzulage in Höhe von 450,7 €, ab einer Funktionsdauer von fünf Jahren in Höhe von 676,1 €.
 (10a) Einer Vertragslehrperson, die nach § 9 Abs. 4c oder 4d mit der Funktion Fachinspektion betraut ist, gebührt nach Maßgabe der eingerichteten Planstelle eine Dienstzulage und eine Vergütung. Für die Bemessung der Höhe der Dienstzulage und der Vergütung findet § 168 GehG Anwendung.
 (11) Bezüglich der Dienstzulagen gemäß Abs. 1 Z 1 bis 4 und gemäß Abs. 10 ist § 21 Abs. 1 VBG nicht anzuwenden. Wird die Landesvertragslehrperson nur mit einem Teil ihrer Unterrichtsverpflichtung in der Spezialfunktion „Sonder- und Heilpädagogik“ verwendet, so gebührt die Dienstzulage gemäß Abs. 1 Z 5 entsprechend dem Anteil der Verwendung im Bereich Sonder- und Heilpädagogik an der Unterrichtsverpflichtung.
 
