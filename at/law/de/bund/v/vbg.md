@@ -604,9 +604,9 @@ Der Wiedereingliederungsplan muss bei der Gestaltung der Wiedereingliederungstei
 § 22. (1) Für die Nebengebühren, den Fahrtkostenzuschuss, die ökologische und nachhaltige Mobilitätsförderung für kurze Wegstrecken, die Jubiläumszuwendung und die Vergütung für Nebentätigkeit gelten die einschlägigen Bestimmungen für die Bundesbeamten sinngemäß. Die Jubiläumszuwendung für den teilbeschäftigten Vertragsbediensteten ist jedoch nach jenem Teil des seiner Einstufung entsprechenden Monatsentgeltes zu bemessen, der seinem durchschnittlichen Beschäftigungsausmaß in seinem bisherigen Dienstverhältnis entspricht. Dem Übertritt oder der Versetzung in den Ruhestand im Sinne des § 20c GehG ist das Enden des Dienstverhältnisses gleichzuhalten, wenn zum Zeitpunkt des Endens die Anspruchsvoraussetzungen auf eine Pensionsleistung nach § 253 in Verbindung mit § 617 Abs. 11 ASVG erfüllt sind. Die §§ 15a, 16 und 17 GehG sind auf alle Fälle von Teilbeschäftigungen anzuwenden. § 20c Abs. 6 des Gehaltsgesetzes 1956 ist auf Vertragsbedienstete nicht anzuwenden.
 (2) Den Vertragsbediensteten des Entlohnungsschemas I und des Entlohnungsschemas II gebührt eine Verwaltungsdienstzulage. Sie beträgt
 | in der Entlohnungsgruppe | Entlohnungsstufe | Euro |
-| p 1 bis p 5, e, d, c, b | 225,1 € |
+| p 1 bis p 5, e, d, c, b | 232,5 € |
 | a | 1 bis 7 (2. Jahr 6. Monat) |
-| a | ab 7 (2. Jahr 7. Monat) | 286,7 € |
+| a | ab 7 (2. Jahr 7. Monat) | 296,2 € |
 (3) Ein Anspruch auf Verwaltungsdienstzulage besteht nicht für Zeiträume, für die ein Anspruch auf die Heeresdienstzulage nach § 85 besteht.
 (4) Für den Anspruch auf Omnibuslenkerzulage, Pflegedienstzulage und Pflegedienst-Chargenzulage gelten die einschlägigen gesetzlichen Bestimmungen für die Bundesbeamten sinngemäß mit der Maßgabe, daß Vertragsbediensteten des Krankenpflegefachdienstes und Hebammen bis zur Entlohnungsstufe 10 die niedrigere und ab der Entlohnungsstufe 11 die höhere Pflegedienstzulage gebührt.
 (Anm.: Abs. 5 mit Ablauf des 31.12.2003 außer Kraft getreten)
