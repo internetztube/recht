@@ -273,7 +273,7 @@ automationsunterstützt verarbeiten, soweit dies in den Fällen des § 38 DSG er
 (3) Gegen den Beschluss des Vollzugsgerichts nach § 16 Abs. 3 ist eine Beschwerde nur zulässig, wenn die Entscheidung von der Lösung einer Rechtsfrage abhängt, der zur Wahrung der Rechtseinheit, Rechtssicherheit oder Rechtsentwicklung erhebliche Bedeutung zukommt, insbesondere weil das Vollzugsgericht von der bisherigen höchstgerichtlichen Rechtsprechung in Strafvollzugssachen abweicht, eine solche Rechtsprechung fehlt oder uneinheitlich ist.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40156028","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
+<!-- {"label":"§ 17","id":"NOR40278452","since":"2026-07-01","amended_by":"BGBl. I Nr. 43/2026"} -->
 
 **Gerichtliches Verfahren**
 § 17. (1) Für Entscheidungen des Gerichts nach § 16 Abs. 2 gelten die folgenden Bestimmungen:
@@ -281,7 +281,7 @@ automationsunterstützt verarbeiten, soweit dies in den Fällen des § 38 DSG er
 - 2. Soweit der Sachverhalt im Hinblick auf den Gesundheitszustand oder die Wesensart des Verurteilten nicht genügend geklärt erscheint, sind vor der Entscheidung auch der in der Anstalt tätige Arzt, Psychotherapeut oder Psychologe und erforderlichenfalls auch andere ärztliche, psychotherapeutische oder psychologische Sachverständige zu hören.
 - 3. Für das Verfahren des Vollzugsgerichts gelten, soweit im Einzelnen nicht anderes angeordnet wird, die Bestimmungen der StPO sinngemäß. Der Verurteilte hat die Rechte des Beschuldigten. Der Beschluss ist dem Verurteilten stets selbst bekannt zu machen, eine Ausfertigung des Beschlusses jedoch auf sein Verlangen auch seinem Verteidiger zuzustellen, wodurch für diesen die Frist zur Erhebung einer Beschwerde (§ 88 Abs. 1 StPO) ausgelöst wird.
 - 4. Die Beschwerde gegen die Bewilligung einer der im § 16 Abs. 2 Z 1 bis 3a, 6, 9, 10 und 12 bezeichneten Maßnahmen hat aufschiebende Wirkung, es sei denn, sie richte sich gegen die Nichteinrechnung einer Zeit in die Strafzeit und wäre offenbar aussichtslos.
-(2) Im Verfahren nach den §§ 16 Abs. 3 und 16a hat das Gericht, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, folgende Bestimmungen sinngemäß anzuwenden:
+(2) Im Verfahren nach den §§ 16 Abs. 3 und 16a hat das Gericht, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sinngemäß die §§ 61 Abs. 2 erster Satz und zweiter Satz Z 4, 62 und 63 StPO sowie folgende Bestimmungen anzuwenden:
 - 1. im Beschwerdeverfahren nach den §§ 16 Abs. 3 Z 1 und 2 sowie 16a Abs. 1 Z 1 und 2 außer wegen eines Ordnungsstraferkenntnisses das AVG mit Ausnahme der §§ 2 bis 4, 38, 40 bis 44g, 51, 55, 57, 58a, 63 bis 66, 68 Abs. 2 bis 7, 73 Abs. 2 und 3 und 75 bis 80,
 - 2. im Beschwerdeverfahren nach den §§ 16 Abs. 3 Z 1 und 16a Abs. 1 Z 1 wegen eines Ordnungsstraferkenntnisses das AVG in dem in Z 1 genannten Umfang mit Ausnahme des § 11, und die §§ 1 bis 8, 19, 19a, 22, 25, 31, 32, 38, 44a Z 1 bis 3 und 5, 45, 51 Abs. 7, 52 und 55 VStG sowie die §§ 42 und 52 VwGVG, mit der Maßgabe dass der im § 52 Abs. 2 VwGVG genannte Mindestverfahrenskostenbeitrag entfällt,
 - 3. im Beschwerdeverfahren nach den §§ 16 Abs. 3 Z 3 und 16a Abs. 1 Z 3 jene Bestimmungen in Bundesgesetzen, die die säumige Vollzugsbehörde anzuwenden gehabt hätte.
@@ -617,64 +617,18 @@ automationsunterstützt verarbeiten, soweit dies in den Fällen des § 38 DSG er
 (3) Bei unbefriedigender Arbeitsleistung eines Strafgefangenen, die auf Bosheit, Mutwillen oder Trägheit zurückzuführen ist, ist die Arbeitsvergütung nach vorangegangener Ermahnung in einem der Leistungsminderung entsprechenden Ausmaß zu kürzen oder zu entziehen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40203097","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 52","id":"NOR40278453","since":"2026-07-01","amended_by":"BGBl. I Nr. 43/2026"} -->
 
 **Höhe der Arbeitsvergütung**
 § 52. (1) Die Höhe der Arbeitsvergütung beträgt für die geleistete Arbeitsstunde
-- a) für leichte Hilfsarbeiten 3,98 Euro (Anm. 1)
-- b) für schwere Hilfsarbeiten 4,48 Euro (Anm. 2)
-- c) für handwerksgemäße Arbeiten 4,98 Euro (Anm. 3)
-- d) für Facharbeiten 5,47 Euro (Anm. 4)
-- e) für Arbeiten eines Vorarbeiters 5,97 Euro (Anm. 5).
-(2) Erhöht sich nach dem 1. Jänner 2001 bis zum 1. März eines Kalenderjahres der von der Statistik Österreich errechnete Tariflohnindex gegenüber dem Stand zum 1. März 2000 in einem Ausmaß, dass eine entsprechende Erhöhung des im Abs. 1 lit. a genannten Betrages 4 Cent beträgt, so hat der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz durch Verordnung für das folgende Kalenderjahr die im Abs. 1 genannten Beträge entsprechend zu erhöhen.
+- a) für leichte Hilfsarbeiten 7,79 Euro
+- b) für schwere Hilfsarbeiten 8,77 Euro
+- c) für handwerksgemäße Arbeiten 9,74 Euro
+- d) für Facharbeiten 10,70 Euro
+- e) für Arbeiten eines Vorarbeiters 11,68 Euro.
+(2) Erhöht sich nach dem 1. Jänner 2027 bis zum 1. März eines Kalenderjahres der von der Statistik Österreich errechnete Tariflohnindex gegenüber dem Stand zum 1. März 2026 in einem Ausmaß, dass eine entsprechende Erhöhung des im Abs. 1 lit. a genannten Betrages 20 Cent beträgt, so hat die Bundesministerin für Justiz durch Verordnung für das folgende Kalenderjahr die im Abs. 1 genannten Beträge entsprechend zu erhöhen.
 (3) Die Arbeitsvergütung kann statt als Zeitvergütung als Stückvergütung gewährt werden, insoweit dadurch ein Anreiz zu Mehrleistung zu erwarten ist. Die Höhe der Stückvergütung ist auf der Grundlage der Zeitvergütung nach Abs. 1 vom Anstaltsleiter festzusetzen.
 (4) Zeiten, die ein Strafgefangener während seiner Arbeitszeit in therapeutischer Betreuung oder mit Gesprächen im Rahmen der sozialen Betreuung zubringt, gelten bis zu einem Höchstmaß von fünf Stunden pro Woche für die Gewährung der Arbeitsvergütung als Arbeitsstunden.
-(________________
-Anm. 1: gemäß BGBl. II Nr. 6/2018 für 2018: 5,93 €
-gemäß BGBl. II Nr. 328/2018 für 2019: 6,07 €
-gemäß BGBl. II Nr. 382/2019 für 2020: 6,26 €
-gemäß BGBl. II Nr. 593/2020 für 2021: 6,42 €
-gemäß BGBl. II Nr. 579/2021 für 2022: 6,53 €
-gemäß BGBl. II Nr. 479/2022 für 2023: 6,70 €
-gemäß BGBl. II Nr. 411/2023 für 2024: 7,14 €
-gemäß BGBl. II Nr. 397/2024 für 2025: 7,79 €
-gemäß BGBl. II Nr. 340/2025 für 2026: 8,15 €
-Anm. 2: für 2018: 6,67 €
-für 2019: 6,83 €
-für 2020: 7,04 €
-für 2021: 7,23 €
-für 2022: 7,35 €
-für 2023: 7,54 €
-für 2024: 8,04 €
-für 2025: 8,77 €
-für 2026: 9,17 €
-Anm. 3: für 2018: 7,42 €
-für 2019: 7,59 €
-für 2020: 7,83 €
-für 2021: 8,03 €
-für 2022: 8,17 €
-für 2023: 8,38 €
-für 2024: 8,94 €
-für 2025: 9,74 €
-für 2026: 10,19 €
-Anm. 4: für 2018: 8,15 €
-für 2019: 8,34 €
-für 2020: 8,60 €
-für 2021: 8,82 €
-für 2022: 8,97 €
-für 2023: 9,20 €
-für 2024: 9,82 €
-für 2025: 10,70 €
-für 2026: 11,20 €
-Anm. 5: für 2018: 8,89 €
-für 2019: 9,10 €
-für 2020: 9,38 €
-für 2021: 9,63 €
-für 2022: 9,79 €
-für 2023: 10,04 €
-für 2024: 10,71 €
-für 2025: 11,68 €
-für 2026: 12,22 €)
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12037101","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
@@ -2046,7 +2000,7 @@ Anm. 1: Art. 1 Z 79 der Strafvollzugsnovelle 2026, BGBl. I Nr. 91/2026 lautet: �
 (5) Die Untersuchung und Bestrafung der Verwaltungsübertretung steht der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, aber der Landespolizeidirektion zu.
 
 ## § 181
-<!-- {"label":"§ 181","id":"NOR40269749","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 181","id":"NOR40278454","since":"2026-07-01","amended_by":"BGBl. I Nr. 43/2026"} -->
 
 **Siebenter Teil**
 **Schlußbestimmungen**
@@ -2083,6 +2037,7 @@ Anm. 1: Art. 1 Z 79 der Strafvollzugsnovelle 2026, BGBl. I Nr. 91/2026 lautet: �
 (31) § 54 Abs. 2 und § 156b Abs. 3a und 3b in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2022 treten mit 1. Mai 2022 in Kraft.
 (32) Die §§ 3 Abs. 2, 5 Abs. 3 Z 3, 6 Abs. 1, 152 Abs. 2a, 157a bis 157k samt Überschriften, die Überschrift des § 158, § 158 Abs. 1 und 2, die §§ 161, 162 Abs. 2 und 3, die Überschrift des Dritten Abschnitts des Vierten Teils, die §§ 164 Abs. 1, 167a Abs. 1 und 3 sowie 178a Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 223/2022 treten mit 1. März 2023 in Kraft.
 (33) Der Titel, § 3 Abs. 2, § 101a samt Überschrift, § 102b Abs. 2a und 3, § 103 Abs. 2 Z 5 und Abs. 3 und 4, § 105 Abs. 1 bis 3, § 156b Abs. 4, § 156c Abs. 1 Z 1 und 2 lit. d und Abs. 1a sowie § 156d Abs. 4 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025 treten mit 1. September 2025 in Kraft. Die §§ 18c und 18d samt Überschriften, § 144 Abs. 3 und 4, § 145 Abs. 1, § 148 Abs. 2 und 3, § 152a Abs. 1, § 152b samt Überschrift, § 153 sowie § 156 Abs. 2 in der Fassung des genannten Bundesgesetzes treten mit 1. Jänner 2026 in Kraft.
+(34) § 17 Abs. 2 und § 52 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2026 treten mit 1. Juli 2026 in Kraft.
 
 ## § 181a
 <!-- {"label":"§ 181a","id":"NOR40156043","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
