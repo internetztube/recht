@@ -236,6 +236,7 @@ in die Zahnärzteliste eintragen lassen.
 - 2. Abschluss von Kollektivverträgen als gesetzliche Interessenvertretung auf Arbeitgeberseite;
 - 2a. Abschluss von verbindlichen Rahmenbedingungen für Berufshaftpflichtversicherungen gemäß § 26c Zahnärztegesetz (ZÄG), BGBl. I Nr. 126/2005;
 - 3. disziplinäre Verfolgung von Verletzungen der zahnärztlichen Berufspflichten und von Beeinträchtigungen des Ansehens der Zahnärzteschaft durch Zahnärzte/Zahnärztinnen einschließlich der Führung eines Disziplinarregisters;
+- 3a. Qualitätssicherung der zahnärztlichen Berufsausübung durch Durchführung qualitätssichernder Maßnahmen, soweit diese im überwiegenden Interesse der Angehörigen des zahnärztlichen Berufs gelegen sind (Selbstevaluierung gemäß § 22 Abs. 1 ZÄG);
 - 4. Verleihung von Fort- und Weiterbildungsdiplomen an Berufsangehörige und Anerkennung von im Inland oder Ausland absolvierten fachlichen Fort- und Weiterbildungen;
 - 5. Durchführung von Aus-, Weiter- und Fortbildungen für Zahnärztliche Assistenten/Assistentinnen;
 - 6. Überprüfung der für zahnärztliche Leistungen verrechneten Vergütungen einschließlich der in Dienstverträgen vereinbarten Entgelte und Erstattung von Gutachten über die Angemessenheit einer geforderten Vergütung für Gerichte oder Verwaltungsbehörden;
@@ -694,14 +695,6 @@ der Landeszahnärztekammer gewählt wurden.
 - 2. die Darstellung der aufgrund der Ergebnisse erarbeiteten und durchgeführten qualitätssichernden Maßnahmen der Struktur-, Prozess- und Ergebnisqualität, soweit für die Ergebnisse der Evaluierung und Kontrolle relevant, und
 - 3. die Entwicklung der Strukturen der zahnärztlichen Fortbildung
 dem/der Bundesminister/Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz, den Landeshauptmännern/Landeshauptfrauen und der Österreichischen Zahnärztekammer anonymisiert zur Verfügung zu stellen.
-
-## § 51
-<!-- {"label":"§ 51","id":"NOR40071883","since":"2006-01-01"} -->
-
-**Wissenschaftlicher Beirat für Qualitätssicherung**
-§ 51. (1) Die Einrichtung für Qualitätssicherung hat einen wissenschaftlichen Beirat einzurichten, der diese sowie die Organe der Österreichischen Zahnärztekammer in der Wahrnehmung ihrer gesetzlichen Aufgaben in der Qualitätssicherung berät.
-(2) Der wissenschaftliche Beirat ist paritätisch durch den/die Bundesminister/Bundesministerin für Gesundheit und Frauen und die Österreichische Zahnärztekammer mit Fachleuten zu besetzen, die über hinreichende Erfahrung auf dem Gebiet der Qualitätssicherung verfügen. Der/Die Bundesminister/Bundesministerin für Gesundheit und Frauen und die Österreichische Zahnärztekammer haben dabei jeweils zumindest eine Person zu bestimmen, die über Erfahrung auf dem Gebiet der Wahrnehmung von Patienteninteressen verfügt.
-(3) Der wissenschaftliche Beirat hat aus seinen Reihen mit absoluter Mehrheit einen/eine Vorsitzenden/Vorsitzende und in einem gesonderten Wahlgang einen/eine Stellvertreter/Stellvertreterin zu wählen. Fällt die Wahl des/der Vorsitzenden auf ein vom/von der Bundesminister/Bundesministerin für Gesundheit und Frauen nominiertes Mitglied, hat der/die Stellvertreter/Stellvertreterin aus dem Kreis der von der Österreichischen Zahnärztekammer nominierten Mitglieder gewählt zu werden und umgekehrt. Bei Abstimmungen mit Stimmengleichheit entscheidet die Stimme des/der Vorsitzenden.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40203423","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
