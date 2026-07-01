@@ -289,7 +289,7 @@ in die Zahnärzteliste eintragen lassen.
 - 9. Ausstellung von Bescheinigungen über die rechtmäßige Ausübung des zahnärztlichen Berufs in Österreich gemäß § 31 Abs. 4 ZÄG;
 - 10. Anerkennung von Berufsqualifikationen gemäß § 9 ZÄG;
 - 11. Durchführung von Verfahren betreffend die vorübergehende Dienstleistungserbringung gemäß § 31 ZÄG;
-- 12. Qualitätssicherung der zahnärztlichen Berufsausübung;
+(Anm.: Z 12 mit Ablauf des 30. Juni 2026 außer Kraft getreten)
 - 13. Ausstellung von Bescheinigungen gemäß § 42b Abs. 4 und § 42c Abs. 3 ZÄG.
 (2) Für die in den Angelegenheiten gemäß Abs. 1 durchzuführenden Verfahren
 - 1. ist das Allgemeine Verwaltungsverfahrensgesetz 1991 – AVG, BGBl. Nr. 51, anzuwenden und
@@ -297,7 +297,7 @@ in die Zahnärzteliste eintragen lassen.
 (3) Die Österreichische Zahnärztekammer kann auch ein Dienstleistungsunternehmen mit der Führung der Zahnärzteliste (Abs. 1 Z 1) beauftragen. In diesem Fall unterliegt auch der/die Dienstleister/Dienstleisterin der Verschwiegenheitspflicht gemäß § 4.
 (4) Weiters obliegt der Österreichischen Zahnärztekammer im übertragenen Wirkungsbereich die Erlassung folgender Vorschriften:
 - 1. Vorschriften über Form und Inhalt des Zahnärzte- und Dentistenausweises (Zahnärzteausweisverordnung);
-- 2. Vorschriften über die zahnärztliche Qualitätssicherung (Qualitätssicherungsverordnung);
+(Anm.: Z 2 mit Ablauf des 30. Juni 2026 außer Kraft getreten)
 - 3. Vorschriften über die Einhebung einer Bearbeitungsgebühr, die sich nach dem mit der Durchführung der Verfahren durchschnittlich verbundenen Personal- und Sachaufwand zu richten hat (Bearbeitungsgebührenverordnung);
 - 4. Vorschriften über die Prüfung ausreichender Kenntnisse der deutschen Sprache (Sprachprüfungsverordnung);
 - 5. Vorschriften über die hygienischen Anforderungen zahnärztlicher Ordinationsstätten (Hygieneverordnung).
