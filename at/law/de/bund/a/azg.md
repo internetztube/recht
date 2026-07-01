@@ -276,7 +276,7 @@ während der Nacht mindestens drei Stunden arbeiten.
 § 12d. Der Arbeitgeber hat sicherzustellen, dass Nachtarbeitnehmer über wichtige Betriebsgeschehnisse, die die Interessen der Nachtarbeitnehmer berühren, informiert werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40269385","since":"2025-05-31","amended_by":"BGBl. I Nr. 19/2025"} -->
+<!-- {"label":"§ 13","id":"NOR40280410","since":"2026-07-01","amended_by":"BGBl. I Nr. 58/2022"} -->
 
 **ABSCHNITT 4**
 **Sonderbestimmungen für Lenker von Kraftfahrzeugen**
@@ -286,7 +286,9 @@ während der Nacht mindestens drei Stunden arbeiten.
 § 13. (1) Im Sinne dieses Bundesgesetzes ist
 - 1. eine öffentliche Straße eine Straße mit öffentlichem Verkehr im Sinne des § 1 Abs. 1 der Straßenverkehrsordnung 1960, BGBl. Nr. 159;
 - 2. ein VO-Fahrzeug ein Kraftfahrzeug, das entweder
-  - a) zur Güterbeförderung dient und dessen zulässiges Gesamtgewicht, einschließlich Anhänger oder Sattelanhänger, 3,5 Tonnen übersteigt, oder
+  - a) zur Güterbeförderung dient und dessen zulässiges Gesamtgewicht, einschließlich Anhänger oder Sattelanhänger,
+    - aa) 3,5 Tonnen übersteigt oder
+    - bb) 2,5 Tonnen übersteigt und höchstens 3,5 Tonnen beträgt und das bei grenzüberschreitenden Güterbeförderungen oder bei Kabotagebeförderungen eingesetzt wird, oder“
   - b) zur Personenbeförderung dient und nach seiner Bauart und Ausstattung geeignet und dazu bestimmt ist, mehr als neun Personen einschließlich des Fahrers zu befördern,
 und das weder unter eine Ausnahme des Artikels 3 der Verordnung (EG) Nr. 561/2006 fällt noch aufgrund einer Verordnung gemäß § 15e Abs. 1 zur Gänze von der Anwendung der Verordnungen (EU) Nr. 165/2014 und (EG) Nr. 561/2006 freigestellt ist;
 - 3. ein sonstiges Fahrzeug jedes Kraftfahrzeug, das nicht unter die Z 2 fällt;
