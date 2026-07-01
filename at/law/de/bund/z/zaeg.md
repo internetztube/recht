@@ -440,16 +440,16 @@ nachkommt.
 (3) Weiters kann in Fällen des Abs. 1 Z 2 die Anzeige unterbleiben, wenn sich der Verdacht gegen einen/eine Angehörigen/Angehörige (§ 72 Strafgesetzbuch – StGB, BGBl. Nr. 60/1974) richtet, sofern dies das Wohl des Kindes oder Jugendlichen erfordert und eine Mitteilung an die Kinder- und Jugendhilfeträger und gegebenenfalls eine Einbeziehung einer Kinderschutzeinrichtung an einer Krankenanstalt erfolgt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40097417","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 22","id":"NOR40279024","since":"2026-07-01","amended_by":"BGBl. I Nr. 64/2026"} -->
 
 **Qualitätssicherung**
-§ 22. (1) Angehörige des zahnärztlichen Berufs haben regelmäßig eine umfassende Evaluierung der Qualität durchzuführen und die Ergebnisse der Österreichischen Zahnärztekammer zu übermitteln.
+§ 22. (1) Freiberuflich tätige Angehörige des zahnärztlichen Berufs mit Berufssitz in Österreich (§ 27) sowie Gruppenpraxen gemäß § 26 haben regelmäßig eine umfassende Evaluierung der Qualität durchzuführen und die Ergebnisse der Österreichischen Zahnärztekammer zu übermitteln (Selbstevaluierung).
 (2) Wenn
 - 1. die Evaluierung gemäß Abs. 1 aus Gründen, die der/die Berufsangehörige zu vertreten hat, unterbleibt,
 - 2. die Evaluierung oder Kontrolle eine unmittelbare Gefährdung der Gesundheit ergibt oder
 - 3. eine erste Evaluierung bis zum Ablauf des 31. Dezember 2009 unterbleibt, sofern der/die Berufsangehörige mindestens sechs Monate den zahnärztlichen Beruf ausgeübt hat,
-stellt dies als schwerwiegende Berufspflichtverletzung einen Kündigungsgrund gemäß § 343 Abs. 4 Allgemeines Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, dar.
-(3) Die Österreichische Zahnärztekammer hat nähere Vorschriften über den Inhalt und die Durchführung der Evaluierung gemäß Abs. 1 sowie über die Ermittlung, Übermittlung und Kontrolle der Evaluierungsergebnisse durch Verordnung festzulegen.
+stellt dies als schwerwiegende Berufspflichtverletzung einen Kündigungsgrund gemäß § 343 Abs. 4 Allgemeines Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, dar, sofern die fachspezifischen Qualitätsstandards im Hinblick auf Prozess- und Strukturqualität betroffen sind.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 201/2022)
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40070396","since":"2006-01-01"} -->
