@@ -30,7 +30,7 @@ language_status: "official"
 einschließlich der praktischen Vermittlung der entsprechenden Führungsfähigkeit in den in Frage kommenden Bereichen nach Z 1 und 2.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40189640","since":"2017-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40278537","since":"2026-07-01","amended_by":"BGBl. II Nr. 140/2026"} -->
 
 **Aufbau der Grundausbildung und Ausbildungsformen**
 § 3. (1) Die Grundausbildung umfasst
@@ -38,7 +38,7 @@ einschließlich der praktischen Vermittlung der entsprechenden Führungsfähigke
 - 2. den Lehrgang Kaderanwärterausbildung 3.
 (2) Der Lehrgang Kaderanwärterausbildung 2 dient der Vermittlung der Ziele nach § 2 Z 1. Er ist dem dienstlichen Bedarf entsprechend an der für die Verwendung der Unteroffiziersanwärterin oder des Unteroffiziersanwärters jeweils in Betracht kommenden Ausbildungsstätte nach Anlage 1 durchzuführen und hat die in der Anlage 2 enthaltenen Ausbildungsfächer (Lehr- und Stundenplan „Lehrgang Kaderanwärterausbildung 2“) zu umfassen. Dieser Lehrgang hat mit dem ersten Teil der Dienstprüfung abzuschließen.
 (3) Der Lehrgang Kaderanwärterausbildung 3 dient der Vermittlung der Ziele nach § 2 Z 2 und 3. Er ist dem dienstlichen Bedarf entsprechend durch die Heeresunteroffiziersakademie durchzuführen und hat die in der Anlage 3 enthaltenen Ausbildungsfächer (Lehr- und Stundenplan „Lehrgang Kaderanwärterausbildung 3“) zu umfassen. Dieser Lehrgang hat mit dem zweiten Teil der Dienstprüfung abzuschließen.
-(4) Zulassungsvoraussetzung zur Grundausbildung nach § 1 ist die positive Eignungsprüfung zum Ausbildungsdienst nach § 37 Abs. 1 des Wehrgesetzes 2001 (WG 2001), BGBl. I Nr. 146/2001, mit der Eignung zumindest zur Unteroffizierin oder zum Unteroffizier.
+(Anm.: Abs. 4 aufgehoben durch Art. 2 Z 1, BGBl. II 140/2026)
 (5) Zum Lehrgang Kaderanwärterausbildung 2 sind nur jene Unteroffiziersanwärterinnen und Unteroffiziersanwärter zuzulassen,
 - 1. die den Lehrgang Kaderanwärterausbildung 1 oder gleichwertige Ausbildungsabschnitte absolviert haben und
 - 2. die für die weitere Unteroffiziersausbildung erforderlichen Voraussetzungen für die jeweils in Betracht kommenden Waffengattung oder Fachrichtung erbringen.
