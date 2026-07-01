@@ -2434,17 +2434,14 @@ Diese Erklärung kann auch von einem gesetzlichen Vertreter des Unternehmens im 
 (4) In Fällen, in denen ein Unternehmen nach dem Unionsrecht verpflichtet ist, Teile seiner Nachhaltigkeitsberichterstattung durch eine akkreditierte unabhängige dritte Partei überprüfen zu lassen, muss der Bericht der akkreditierten unabhängigen dritten Partei entweder als Anlage zum Lagebericht oder auf andere öffentlich zugängliche Weise bereitgestellt werden.
 
 ## § 282
-<!-- {"label":"§ 282","id":"NOR40189006","since":"2016-12-06","amended_by":"BGBl. I Nr. 20/2017"} -->
+<!-- {"label":"§ 282","id":"NOR40275583","since":"2026-07-01","amended_by":"BGBl. I Nr. 6/2026"} -->
 
 **DRITTER TITEL**
 **Prüfungspflicht und Zwangsstrafen**
 **Prüfungspflicht des Firmenbuchgerichts**
 § 282. (1) Das Gericht hat zu prüfen, ob die gemäß §§ 277 bis 281 offenzulegenden Unterlagen vollzählig zum Firmenbuch eingereicht und ob, soweit Veröffentlichungen vorgeschrieben sind, diese veranlaßt worden sind.
 (2) Gibt die Prüfung gemäß Abs. 1 Anlaß zu der Annahme, daß von der Größe der Gesellschaft abhängige Vorschriften nicht hätten in Anspruch genommen werden dürfen, so kann das Gericht zu seiner Unterrichtung von der Gesellschaft innerhalb einer angemessenen Frist die Mitteilung der Bilanzsumme, der Umsatzerlöse gemäß § 189a Z 5 und der durchschnittlichen Zahl der Arbeitnehmer gemäß § 221 Abs. 6 verlangen. Unterläßt die Gesellschaft die fristgemäße Mitteilung, so gelten die Vorschriften als zu Unrecht in Anspruch genommen.
-(2a) Das Gericht kann eine Gesellschaft zu folgenden Erklärungen auffordern:
-- 1. ob sie oder eines ihrer Tochterunternehmen im Sinn des § 243d Abs. 2 in der mineralgewinnenden Industrie oder auf dem Gebiet des Holzeinschlages in Primärwäldern tätig ist;
-- 2. ob ihre übertragbaren Wertpapiere zum Handel an einem geregelten Markt im Sinne des § 189a Z 1 lit. a zugelassen sind.
-Die Aufforderung ist zu begründen. Zur Abgabe einer Erklärung ist eine angemessene Frist zu setzen. Gibt die Gesellschaft innerhalb der Frist keine Erklärung ab, so wird vermutet, dass die Gesellschaft bei Unterlassen einer Erklärung nach Z 1 in den Anwendungsbereich des § 243d beziehungsweise des § 267c und bei Unterlassen einer Erklärung nach Z 2 in den Anwendungsbereich des § 243b beziehungsweise des § 267a fällt.
+(Anm.: Abs. 2a aufgehoben durch Art. 2 Z 58, BGBl. I Nr. 6/2026)
 (3) Ist eine gebotene Veröffentlichung unterblieben, so hat das Gericht diese Tatsache ohne Durchführung eines Verbesserungsverfahrens auf Kosten der Gesellschaft bekanntzumachen, wenn dies ein Gesellschafter, Gläubiger, Betriebsrat (Zentralbetriebsrat) oder eine gesetzliche Interessenvertretung beantragt. Die Antragsberechtigung ist glaubhaft zu machen. Ein späterer Wegfall der Antragsberechtigung ist unschädlich. Der Antrag kann nicht zurückgenommen werden.
 
 ## § 283
