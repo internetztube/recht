@@ -13,7 +13,7 @@ language_status: "official"
 # Normverbrauchsabgabegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40273761","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
+<!-- {"label":"§ 1","id":"NOR40273764","since":"2026-07-01","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 **Steuerbare Vorgänge**
 § 1. Der Normverbrauchsabgabe unterliegen die folgenden Vorgänge:
@@ -174,24 +174,53 @@ Abweichend von Z 1 und 2 ist in jenen Fällen, in denen ein Fahrzeug im Inland o
 (4) Der Antrag kann binnen fünf Jahren ab der Verwirklichung des Vergütungstatbestandes in jenen Fällen, in denen der Antragsteller ein Unternehmer im Sinne des § 2 UStG 1994 ist, bei dem für die Erhebung der Umsatzsteuer des Antragstellers zuständigen Finanzamt gestellt werden, in allen anderen Fällen beim Finanzamt Österreich.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40224252","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
+<!-- {"label":"§ 12a","id":"NOR40273780","since":"2026-07-01","amended_by":"BGBl. I Nr. 98/2025"} -->
 
-§ 12a. (1) Wird ein Fahrzeug
-- – durch den Zulassungsbesitzer selbst nachweislich ins Ausland verbracht oder geliefert
-- – durch einen befugten Fahrzeughändler nachweislich ins Ausland verbracht oder geliefert
-- – nach Beendigung der gewerblichen Vermietung im Inland durch den Vermieter nachweislich ins Ausland verbracht oder geliefert,
-dann wird auf Antrag die Abgabe vom nachweisbaren gemeinen Wert zum Zeitpunkt der Beendigung der Zulassung zum Verkehr im Inland vergütet, wenn die Fahrgestellnummer (die Fahrzeugidentifizierungsnummer) bekanntgegeben wird und wenn das Fahrzeug im Zeitpunkt des Antrages in der Genehmigungsdatenbank gemäß § 30a KFG 1967 gesperrt und nicht im Inland zum Verkehr zugelassen ist. Die Höhe der Vergütung ist mit dem Betrag der tatsächlich für das Fahrzeug entrichteten Normverbrauchsabgabe begrenzt.
-(2) Der Antrag kann binnen fünf Jahren ab der Verwirklichung des Vergütungstatbestandes in jenen Fällen, in denen der Antragsteller ein Unternehmer im Sinne des § 2 UStG 1994 ist, bei dem für die Erhebung der Umsatzsteuer des Antragstellers zuständigen Finanzamt gestellt werden, in allen anderen Fällen beim Finanzamt Österreich.
-(Anm.: Abs. 3 aufgehoben durch Art. 62 Z 3, BGBl. I Nr. 104/2019)
+**Vergütung der Abgabe bei Verbringung ins Ausland**
+§ 12a. (1) Wird ein Fahrzeug, das vorübergehend im Inland verwendet wurde, nachweislich ins Ausland verbracht oder geliefert dann wird demjenigen, der das Fahrzeug verbringt oder liefert auf Antrag die Abgabe vom nachgewiesenen gemeinen Wert zum Zeitpunkt der Beendigung der Zulassung zum Verkehr im Inland vergütet. Als vorübergehende Verwendung im Inland gilt die ununterbrochene Zulassung zum Verkehr im Inland innerhalb eines Zeitraums von höchstens 48 Monaten ab dem Zeitpunkt der erstmaligen Zulassung zum Verkehr.
+(2) Ist das Fahrzeug zum Zeitpunkt der Beendigung der Zulassung zum Verkehr im Inland, nach den kraftfahrrechtlichen Bestimmungen auf Grund des technischen Zustandes im Inland nicht mehr zulassungsfähig, ist der gemeine Wert mit 0 Euro anzusetzen. Als gemeiner Wert bei der Lieferung ins Ausland gilt höchstens der Anschaffungspreis ohne eine allfällige Umsatzsteuer- und Normverbrauchsabgabe. Bei einem Vergütungsbetrag von mehr als 5.000 Euro, ist der gemeinen Wert zum Zeitpunkt der Beendigung der Zulassung zum Verkehr im Inland durch ein Gutachten nachzuweisen. Die Höhe der Vergütung ist mit dem Betrag der tatsächlich für das Fahrzeug entrichteten Normverbrauchsabgabe begrenzt.
+(3) Der Antrag kann binnen fünf Jahren ab der Verwirklichung des Vergütungstatbestandes, in jenen Fällen, in denen der Antragsteller ein Unternehmer im Sinne des § 2 UStG 1994 ist, bei dem für die Erhebung der Umsatzsteuer des Antragstellers zuständigen Finanzamt gestellt werden, in allen anderen Fällen beim Finanzamt Österreich.
+(4) Voraussetzungen für die Vergütung sind:
+  - – Das Fahrzeug ist im Zeitpunkt des Antrages nicht im Inland zum Verkehr zugelassen.
+  - – Die Bekanntgabe der Fahrgestellnummer (der Fahrzeugidentifizierungsnummer) und die Sperre des Fahrzeuges in der Genehmigungsdatenbank nach § 30a KFG 1967 im Zeitpunkt des Antrages.
+  - – Für das Fahrzeug wurde keine Verminderung oder Vergütung nach § 12b gewährt.
+(5) Sofern durch den Antragsteller nicht glaubhaft gemacht wird, dass für das Fahrzeug keine Vergütung gemäß § 6 Abs. 9 gewährt wurde, verringert sich der Vergütungsbetrag im ersten Monat ab der erstmaligen Zulassung im Inland um 16,67%. Für jeden weiteren Monat sinkt der Abzug um 0,35%.
+(6) Der Bundesminister für Finanzen wird ermächtigt durch Verordnung die technische Ausgestaltung und organisatorische Durchführung des Verfahrens der Vergütung näher zu regeln.
+
+## § 12b
+<!-- {"label":"§ 12b","id":"NOR40273775","since":"2026-07-01","amended_by":"BGBl. I Nr. 98/2025"} -->
+
+**Verminderung der Abgabe bei vorübergehender Verwendung**
+§ 12b. (1) Für ein Fahrzeug,
+- – das für einen ununterbrochenen Zeitraum von höchstens 48 Monaten einer im Inland ansässigen natürlichen oder juristischen Person von einer Person in einem anderen Mitgliedstaat der Europäischen Union oder in einem Staat der Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum überlassen wird,
+- – erstmalig im Inland zum Verkehr zugelassen wird und
+- – vorübergehend im Inland verwendet wird,
+wird die Abgabe auf jene Höhe vermindert, die sich für den Zeitraum der vorübergehenden Verwendung im Inland, unter Bedachtnahme des gemeinen Wertes zum Zeitpunkt der Beendigung der vorübergehenden Verwendung im Inland, ergeben würde.
+(2) Die Verminderung ist im Rahmen der Anmeldung der Abgabe geltend zu machen. Die Höhe der verminderten Abgabe wird pauschal – abhängig von der Überlassungsdauer in Monaten im Sinne des § 108 Abs. 2 BAO – durch Multiplikation der gemäß § 5 iVm § 6 berechneten Normverbrauchsabgabe mit den in der Anlage 1 angegebenen Prozentsätzen berechnet. Angefangene Monate gelten als ganze Monate.
+(3) Werden die Voraussetzungen für die Verminderung (Abs. 1) nicht mehr erfüllt und das Fahrzeug nicht ins Ausland gebracht oder die Überlassungsdauer verkürzt oder verlängert ist die verminderte Abgabe zu korrigieren.
+- 1. Werden die Voraussetzungen für die Anrechnung (Abs. 1) nicht mehr erfüllt oder die Überlassungsdauer verlängert, hat der Abgabenschuldner spätestens einen Monat nach dem Zeitpunkt, zu dem die Voraussetzungen für die Anrechnung nicht mehr erfüllt werden oder die Überlassungsdauer verlängert wird (Fälligkeitstag), eine Anmeldung einzureichen, in der er den gesamten noch nicht entrichteten Teil der Abgabe zuzüglich Zinsen selbst zu berechnen hat.
+- 2. Bei einer Verkürzung der Überlassungsdauer wird dem Abgabenschuldner die zu viel entrichtete Abgabe zuzüglich Zinsen auf Antrag vergütet.
+(4) Wird ein Fahrzeug, welches die Voraussetzungen für die Verminderung (Abs. 1) erfüllt hat nachweislich ins Ausland gebracht und ist im Inland nicht zum Verkehr zugelassen, ist die Abgabe für den Zeitraum der vorübergehenden Verwendung im Inland auf Grundlage des nachweisbaren gemeinen Wertes zum Zeitpunkt der Beendigung der Zulassung zum Verkehr im Inland zu ermitteln. Ergibt sich nach Anrechnung der bereits entrichteten Abgabe ein Unterschiedsbetrag, ist eine Korrektur vorzunehmen.
+- 1. Der Abgabenschuldner hat über die zu wenig entrichtete Abgabe zuzüglich Zinsen spätestens einen Monat nach dem Zeitpunkt, zu dem die Zulassung zum Verkehr im Inland beendet wurde (Fälligkeitstag), eine Anmeldung einzureichen, in der er den gesamten noch nicht entrichteten Teil der Abgabe zuzüglich Zinsen selbst zu berechnen hat.
+- 2. Die zu viel entrichteten Abgabe zuzüglich Zinsen wird dem Abgabenschuldner auf Antrag vergütet. Die Höhe der Vergütung ist mit der im Zeitpunkt der Anmeldung ermittelten Normverbrauchsabgabe begrenzt.
+Ist das Fahrzeug zum Zeitpunkt der Beendigung der Zulassung zum Verkehr im Inland, nach den kraftfahrrechtlichen Bestimmungen auf Grund des technischen Zustandes im Inland nicht mehr zulassungsfähig, ist der gemeine Wert mit 0 Euro anzusetzen.
+(5) Die Zinsen für die Korrektur der Verminderung und die Vergütung betragen pro Jahr 2 % über dem Basiszinssatz.
+(6) Ein Antrag auf Vergütung gemäß Abs. 3 Z 2 und Abs. 4 Z 2 kann binnen fünf Jahren ab der Verwirklichung des Vergütungstatbestandes, in jenen Fällen, in denen der Antragsteller ein Unternehmer im Sinne des § 2 UStG 1994 ist, bei dem für die Erhebung der Umsatzsteuer des Antragstellers zuständigen Finanzamt gestellt werden, in allen anderen Fällen beim Finanzamt Österreich.
+(7) Voraussetzungen für die Verminderung (Abs. 1) und Korrektur (Abs. 3 und 4) sind:
+  - – Die Vorlage von Unterlagen, aus denen die insgesamt vereinbarte Überlassungsdauer eindeutig hervorgeht. Wenn die Unterlagen nicht in deutscher oder englischer Sprache verfasst sind, ist eine Übersetzung in die deutsche Sprache beizufügen.
+  - – Die Vorlage einer schriftlichen Bestätigung des Abgabenschuldners, dass das Fahrzeug für die vorübergehende Verwendung im Inland bestimmt ist.
+  - – Die Bekanntgabe der Fahrgestellnummer (der Fahrzeugidentifizierungsnummer) und die Sperre des Fahrzeuges in der Genehmigungsdatenbank nach § 30a KFG 1967.
+(8) Der Bundesminister für Finanzen wird ermächtigt durch Verordnung die technische Ausgestaltung und organisatorische Durchführung des Verfahrens zur Anrechnung näher zu regeln.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40246202","since":"2022-09-01","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 13","id":"NOR40273781","since":"2026-07-01","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 **Mitwirkung anderer Behörden**
-§ 13. (1) Bei der Zulassung zum Verkehr im Inland hat die Zulassungsstelle zu überprüfen, ob gegen die Zulassung steuerliche Bedenken bestehen. Liegen derartige steuerliche Bedenken vor, so hat der Zulassungswerber nachzuweisen, dass die Normverbrauchsabgabe entrichtet worden ist und keine Vergütung gemäß § 12 oder § 12a stattgefunden hat.
+§ 13. (1) Bei der Zulassung zum Verkehr im Inland hat die Zulassungsstelle zu überprüfen, ob gegen die Zulassung steuerliche Bedenken bestehen. Liegen derartige steuerliche Bedenken vor, so hat der Zulassungswerber nachzuweisen, dass die Normverbrauchsabgabe entrichtet worden ist und keine Vergütung gemäß § 12, § 12a oder § 12b stattgefunden hat.
 (2) Kann der Zulassungswerber die steuerlichen Bedenken nicht ausräumen, so hat er den Betrag in Höhe der voraussichtlichen Normverbrauchsabgabe zu entrichten. Wird das Fahrzeug nicht im Inland zum Verkehr zugelassen, so ist die entrichtete Normverbrauchsabgabe zu erstatten.
 Ist der Vorgang gemäß § 3 Abs. 4 Z 3 befreit, darf eine Zulassung nur dann vorgenommen werden, wenn eine Bescheinigung des Bundesministeriums für europäische und internationale Angelegenheiten vorliegt, dass das Kraftfahrzeug von der Normverbrauchsabgabe befreit ist.
 (3) Das Finanzamt Österreich ist berechtigt zu überprüfen, ob für im Inland nicht zugelassene Kraftfahrzeuge die Steuerpflicht gemäß § 1 Z 3 entstanden ist. Soweit Organe des Zollamts Österreich oder des Amts für Betrugsbekämpfung Maßnahmen im Sinne dieses Absatzes setzen, ist ihr Handeln dem Finanzamt Österreich zuzurechnen.
+(4) Das zuständige Finanzamt kann nach Ablauf der vereinbarten Überlassungsdauer gemäß § 12b Abs. 1 und 3 sowie in Fällen, in denen die Voraussetzungen für die Anrechnung gemäß § 12b Abs. 1 nicht mehr erfüllt werden, die Aufhebung der Zulassung bei der Behörde, die das Fahrzeug zugelassen hat, beantragen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12051122","since":"1991-12-31"} -->
