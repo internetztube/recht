@@ -68,7 +68,7 @@ Es gilt nicht für Fuhrwerksdienste, auf die die Gewerbeordnung 1994 (GewO 1994)
   - b) in Ausübung des Schienenersatzverkehrs bei Unterbrechung der Schienenwege, insbesondere im Falle eines Betriebsnotstandes.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40270524","since":"2025-07-25","amended_by":"BGBl. I Nr. 41/2025"} -->
+<!-- {"label":"§ 5","id":"NOR40278984","since":"2026-07-01","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **Voraussetzungen für die Erteilung der Konzession**
 § 5. (1) Die Konzession darf nur erteilt werden, wenn neben den allgemeinen Voraussetzungen für die Ausübung eines reglementierten Gewerbes folgende Voraussetzungen gemäß Artikel 3 Verordnung (EG) Nr. 1071/09 erfüllt sind:
@@ -101,7 +101,7 @@ rechtskräftig bestraft wurde.
 - 9. die Voraussetzung für die Rückzahlung der Prüfungsgebühr bei Nichtablegung oder teilweiser Ablegung der Prüfung sowie die Höhe der rückzuzahlenden Prüfungsgebühr festzulegen.
 (7) Die Erteilung der Konzession erfordert neben der Erfüllung der im Abs. 1 angeführten Voraussetzungen
 - 1. bei einer natürlichen Person, dass sie Angehöriger einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWRAngehöriger) oder langfristig aufenthaltsberechtigter Drittstaatsangehöriger im Sinne der Richtlinie 2003/109/EG ist und als Unternehmer einen Sitz oder eine nicht nur vorübergehende geschäftliche Niederlassung in Österreich hat;
-- 2. bei juristischen Personen und Personengesellschaften des Handelsrechts, dass sie ihren Sitz oder eine nicht nur vorübergehende Niederlassung in Österreich haben und die zur gesetzlichen Vertretung berufenen Organe oder geschäftsführungs- und vertretungsbefugten Gesellschafter EWR-Angehörige sind.
+- 2. bei juristischen Personen und Personengesellschaften des Handelsrechts, dass sie ihren Sitz oder eine nicht nur vorübergehende Niederlassung in Österreich haben.
 (8) Der Landeshauptmann kann von den in Abs. 7 angeführten Voraussetzungen befreien, wenn hinsichtlich der Ausübung der Gewerbe durch österreichische Staatsangehörige oder österreichische Personengesellschaften oder juristische Personen mit dem Heimatstaat des Antragstellers formelle Gegenseitigkeit besteht.
 (9) Die in Abs. 7 und 8 angeführten Voraussetzungen müssen während der gesamten Dauer der Gewerbeausübung vorliegen. Werden diese Voraussetzungen vom Gewerbetreibenden nicht mehr erfüllt, so ist die Konzession von der zur Erteilung der Konzession zuständigen Behörde zu entziehen. Die §§ 87 bis 91 GewO 1994 bleiben hiervon unberührt.
 
