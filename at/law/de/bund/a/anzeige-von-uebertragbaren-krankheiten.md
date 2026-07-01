@@ -39,7 +39,7 @@ language_status: "official"
 § 5. Die Anzeigenformulare werden von den Bezirksverwaltungsbehörden (Gesundheitsämtern) ausgegeben und stehen auf der Internetseite des Bundesministeriums für Gesundheit zur Verfügung.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40253161","since":"2023-06-02","amended_by":"BGBl. II Nr. 159/2023"} -->
+<!-- {"label":"§ 6","id":"NOR40278850","since":"2026-07-01","amended_by":"BGBl. II Nr. 161/2026"} -->
 
 § 6. (1) Mit Wirksamkeitsbeginn dieser Verordnung treten außer Kraft:
 1. Die Verordnung des Ministers des Innern im Einvernehmen mit dem Handelsminister vom 5. Mai 1914, R. G. Bl. Nr. 103, betreffend die Anzeige von übertragbaren Krankheiten,
@@ -49,9 +49,10 @@ language_status: "official"
 (3) Die Anlage I in der Fassung der Verordnung BGBl. II Nr. 225/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (4) Die Anlage I in der Fassung der Verordnung BGBl. II Nr. 56/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (5) Die Anlage I in der Fassung der Verordnung BGBl. II Nr. 159/2023 tritt mit 1. Juli 2023 in Kraft.
+(6) Die Anlage I in der Fassung der Verordnung BGBl. II Nr. 161/2026 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40251246","since":"2023-02-28","amended_by":"BGBl. II Nr. 56/2023"} -->
+<!-- {"label":"Anl. 1","id":"NOR40278851","since":"2026-07-01","amended_by":"BGBl. II Nr. 161/2026"} -->
 
 **Anlage I**
 **Anzeige gemäß § 2 Abs. 1 des Epidemiegesetzes 1950**
