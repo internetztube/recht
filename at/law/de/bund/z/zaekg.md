@@ -228,7 +228,7 @@ in die Zahnärzteliste eintragen lassen.
 - 2. für die Wahrung des Berufs- und Standesansehens und der Berufs- und Standespflichten des zahnärztlichen Berufs zu sorgen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40259229","since":"2024-01-01","amended_by":"BGBl. I Nr. 195/2023"} -->
+<!-- {"label":"§ 19","id":"NOR40279044","since":"2026-07-01","amended_by":"BGBl. I Nr. 64/2026"} -->
 
 **Eigener Wirkungsbereich**
 § 19. (1) Im eigenen Wirkungsbereich hat die Österreichische Zahnärztekammer insbesondere folgende Aufgaben wahrzunehmen:
@@ -271,7 +271,7 @@ in die Zahnärzteliste eintragen lassen.
 - 5. Herausgabe eines offiziellen Publikationsorgans der Standesvertretung zur Kundmachung der von der Österreichischen Zahnärztekammer erlassenen Verordnungen und Richtlinien sowie zur Information der Kammermitglieder über die berufsrelevanten fachlichen, rechtlichen und standespolitischen Entwicklungen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40250671","since":"2023-09-01","amended_by":"BGBl. I Nr. 18/2023"} -->
+<!-- {"label":"§ 20","id":"NOR40250672","since":"2026-07-01","amended_by":"BGBl. I Nr. 18/2023"} -->
 
 **Übertragener Wirkungsbereich**
 § 20. (1) Im übertragenen Wirkungsbereich hat die Österreichische Zahnärztekammer folgende Aufgaben wahrzunehmen:
@@ -702,18 +702,6 @@ dem/der Bundesminister/Bundesministerin für Soziales, Gesundheit, Pflege und Ko
 § 51. (1) Die Einrichtung für Qualitätssicherung hat einen wissenschaftlichen Beirat einzurichten, der diese sowie die Organe der Österreichischen Zahnärztekammer in der Wahrnehmung ihrer gesetzlichen Aufgaben in der Qualitätssicherung berät.
 (2) Der wissenschaftliche Beirat ist paritätisch durch den/die Bundesminister/Bundesministerin für Gesundheit und Frauen und die Österreichische Zahnärztekammer mit Fachleuten zu besetzen, die über hinreichende Erfahrung auf dem Gebiet der Qualitätssicherung verfügen. Der/Die Bundesminister/Bundesministerin für Gesundheit und Frauen und die Österreichische Zahnärztekammer haben dabei jeweils zumindest eine Person zu bestimmen, die über Erfahrung auf dem Gebiet der Wahrnehmung von Patienteninteressen verfügt.
 (3) Der wissenschaftliche Beirat hat aus seinen Reihen mit absoluter Mehrheit einen/eine Vorsitzenden/Vorsitzende und in einem gesonderten Wahlgang einen/eine Stellvertreter/Stellvertreterin zu wählen. Fällt die Wahl des/der Vorsitzenden auf ein vom/von der Bundesminister/Bundesministerin für Gesundheit und Frauen nominiertes Mitglied, hat der/die Stellvertreter/Stellvertreterin aus dem Kreis der von der Österreichischen Zahnärztekammer nominierten Mitglieder gewählt zu werden und umgekehrt. Bei Abstimmungen mit Stimmengleichheit entscheidet die Stimme des/der Vorsitzenden.
-
-## § 52
-<!-- {"label":"§ 52","id":"NOR40078169","since":"2006-06-22"} -->
-
-**Qualitätssicherungsverordnung**
-§ 52. (1) Die Österreichische Zahnärztekammer hat nach Befassung des wissenschaftlichen Beirats für Qualitätssicherung
-- 1. die zu evaluierenden Kriterien,
-- 2. die Kontrolle der Evaluierungsergebnisse,
-- 3. die Kriterien für die diesbezügliche Datenübermittlung sowie
-- 4. das von der Einrichtung für Qualitätssicherung zu führende zahnärztliche Qualitätsregister
-durch Verordnung zu regeln.
-(2) Die Verordnung gemäß Abs. 1 ist für eine Geltungsdauer von jeweils fünf Jahren zu erlassen und regelmäßig, erforderlichenfalls auch vor Ablauf der fünfjährigen Geltungsdauer, an die Erfordernisse der zahnärztlichen Berufsausübung anzupassen.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40203423","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
