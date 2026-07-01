@@ -428,20 +428,34 @@ begründet ist.
 § 18a. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen noch nicht geschlechtsneutral formuliert sind, gilt die gewählte Form für beide Geschlechter.
 
 ## § 18b
-<!-- {"label":"§ 18b","id":"NOR40254009","since":"2024-12-31","amended_by":"BGBl. I Nr. 85/2023"} -->
+<!-- {"label":"§ 18b","id":"NOR40273793","since":"2026-07-01","amended_by":"BGBl. I Nr. 111/2025"} -->
 
-**Bestimmungen in Zusammenhang mit COVID-19**
-§ 18b. (1) Im Zeitraum zwischen dem 1. Jänner 2023 und dem 7. Juli 2023 hat der Arbeitnehmer Anspruch auf eine Sonderbetreuungszeit gegen Fortzahlung des Entgelts für die notwendige Betreuung von
-- 1. Kindern, für die eine Betreuungspflicht besteht, wenn diese auf Grund einer Verordnung nach § 7b Epidemiegesetz (EpiG), BGBl. Nr. 186/1950, im Betreten von Lehranstalten oder Kinderbetreuungseinrichtungen beschränkt werden;
-- 2. Kindern bis zum vollendeten 14. Lebensjahr, für die eine Betreuungspflicht besteht, wenn diese wegen der teilweisen oder vollständigen behördlichen Schließung von Lehranstalten oder Kinderbetreuungseinrichtungen diese nicht besuchen können;
-- 3. Menschen mit Behinderungen für die eine Betreuungspflicht besteht und die in einer Einrichtung der Behindertenhilfe oder einer Lehranstalt für Menschen mit Behinderungen bzw. einer höher bildenden Schule betreut oder unterrichtet werden, wenn diese Einrichtung oder Lehranstalt bzw. höher bildende Schule auf Grund behördlicher Maßnahmen teilweise oder vollständig geschlossen wird oder aufgrund einer Verkehrsbeschränkung nach § 7b EpiG die Betreuung von Menschen mit Behinderung zu Hause erfolgt. Das Gleiche gilt für positiv auf SARS-CoV-2 getestete Menschen, für die eine Betreuungspflicht besteht und die auf Grund ihrer Behinderung keine FFP2-Maske tragen können.
-Der Arbeitnehmer hat den Arbeitgeber unverzüglich über die Verkehrsbeschränkung oder die behördliche Schließung zu informieren und diese nachzuweisen sowie alles Zumutbare zu unternehmen, damit die vereinbarte Arbeitsleistung zustande kommt. Der Anspruch auf Sonderbetreuungszeit ist mit insgesamt höchstens drei Wochen im Zeitraum zwischen 1. Jänner 2023 und 7. Juli 2023 begrenzt. Ansprüche nach § 16 UrlG oder nach § 8 Abs. 3 AngG, § 1154b Abs. 5 Allgemeines bürgerliches Gesetzbuch, JGS 1811/946, oder § 8 Abs. 4 GAngG bleiben unberührt.
-(1a) Arbeitgeber haben Anspruch auf Vergütung des in der Sonderbetreuungszeit an die Arbeitnehmer gezahlten Entgelts durch den Bund aus Mitteln des COVID-19-Krisenbewältigungsfonds. Der Anspruch auf Vergütung ist mit der monatlichen Höchstbeitragsgrundlage nach dem ASVG gedeckelt und binnen sechs Wochen ab dem Ende der Sonderbetreuungszeit bei der Buchhaltungsagentur geltend zu machen. Die Buchhaltungsagentur entscheidet über die Zuerkennung der Vergütung mittels Mitteilung. Der Arbeitgeber hat das Recht, binnen vier Wochen nach Zustellung dieser Mitteilung darüber einen Bescheid zu verlangen, wenn dem Antrag auf Vergütung nicht vollinhaltlich stattgegeben wird. Die in den Verfahren nach dieser Bestimmung erforderlichen Schriften und Amtshandlungen sind von den Stempelgebühren und den Bundesverwaltungsabgaben befreit.
-(1b) Eine zu Unrecht bezogene Vergütung ist zurückzuzahlen.
-(1c) Abs. 1 bis 1b gelten sinngemäß auch für Arbeitnehmer, die dem Land- und Forstarbeiter-Dienstrechtsgesetz oder dem Landarbeitsgesetz 2021 unterliegen.
-(1d) Abs. 1 bis 1c gelten sinngemäß auch für Arbeitnehmer, die dem Land- und Forstarbeiter-Dienstrechtsgesetz oder dem Landarbeitsgesetz 2021 unterliegen.
-(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 230/2022)
-(Anm.: Abs. 3 mit 31.12.2024 außer Kraft getreten, vgl. BGBl. I Nr. 72/2020)
+**Einhebung kollektivvertraglich vereinbarter Beiträge**
+§ 18b. (1) Für die Einhebung von Beiträgen, die
+- 1. Arbeitgeber aufgrund der Bestimmungen im Kollektivvertrag für Wachorgane im Bewachungsgewerbe sowie im Kollektivvertrag für Arbeiterinnen/Arbeiter in der Denkmal-, Fassaden- und Gebäudereinigung, im sonstigen Reinigungsgewerbe und in Hausbetreuungstätigkeiten an einen Sozialfonds zu entrichten haben und
+- 2. ab 1. Juli 2026 fällig sind,
+gelten die Vorschriften der gesetzlichen Krankenversicherung über den Abzug des Versicherungsbeitrages vom Entgelt. Die Beiträge sind zusammen mit den Beiträgen zur Sozialversicherung vom zuständigen Sozialversicherungsträger einzuheben und an den Sozialfonds weiterzuleiten. Die Beitragsgrundlage ist die nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, geltende allgemeine Beitragsgrundlage bis zur Höhe der gemäß § 45 ASVG festgelegten Höchstbeitragsgrundlage.
+(2) Für den Abzug der Beiträge nach Abs. 1 und die Übermittlung der zu leistenden Beiträge hat der Arbeitgeber gemeinsam mit der Meldung der monatlichen Beitragsgrundlagen gemäß § 34 ASVG dem zuständigen Sozialversicherungsträger zusätzlich folgende Daten bekannt zu geben:
+- 1. Name und Anschrift des Arbeitgebers,
+- 2. Name und Sozialversicherungsnummer des Arbeitnehmers, für den die Beiträge nach Abs. 1 geleistet werden,
+- 3. Bezeichnung des Sozialfonds, an den die Beiträge nach Abs. 1 abzuführen sind (Sozialfonds Bewachungsgerbe nach § 30 des Kollektivvertrags für Wachorgane im Bewachungsgewerbe oder Sozialfonds gemäß § 19 des Kollektivvertrags für Arbeiterinnen/Arbeiter in der Denkmal-, Fassaden- und Gebäudereinigung, im sonstigen Reinigungsgewerbe und in Hausbetreuungstätigkeiten),
+- 4. Höhe der für den Arbeitnehmer geleisteten Beiträge,
+- 5. Angabe der Beitragsgrundlage und
+- 6. Angabe des Beitragszeitraumes.
+(3) Die zuständigen Sozialversicherungsträger sind berechtigt, als Abgeltung für ihre Aufwendungen eine Vergütung von den eingehobenen (überwiesenen) Beiträgen in Höhe von 0,5 vH einzubehalten.
+(4) Sämtliche Änderungen im Fortbestand der in Abs. 2 Z 3 genannten Sozialfonds, der Bemessungsgrundlage oder des Beitragssatzes sind dem zuständigen Sozialversicherungsträger binnen 14 Tagen ab Hinterlegung des diese Änderungen begründenden Kollektivvertrages (§ 14 ArbVG) bekanntzugeben.
+(5) Unbeschadet der Bestimmungen der §§ 18b und 18c sind die in Abs. 2 Z 3 genannten Sozialfonds berechtigt, Arbeitgeber, welche ihrer Verpflichtung zur Entrichtung der nach Abs. 1 zu leistenden Beiträge nicht vollständig und fristgerecht nachkommen, auf Zahlung an den Sozialfonds beim zuständigen Arbeits- und Sozialgericht zu klagen. Klagen nach dem ersten Satz gelten als Arbeitsrechtssachen nach § 50 Arbeits- und Sozialgerichtsgesetz (ASGG), BGBl. Nr. 104/1985. Der zuständige Sozialversicherungsträger ist über die Einbringung einer Klage nach dem ersten Satz entsprechend zu informieren.
+
+## § 18c
+<!-- {"label":"§ 18c","id":"NOR40273795","since":"2026-07-01","amended_by":"BGBl. I Nr. 111/2025"} -->
+
+**Datenaustausch in Zusammenhang mit der Einhebung kollektivvertraglich vereinbarter Beiträge**
+§ 18c. (1) Der zuständige Sozialversicherungsträger hat den in § 18b Abs. 2 Z 3 genannten Sozialfonds monatlich für die Abwicklung der Leistungen folgende Daten auf elektronischem Weg zur Verfügung zu stellen:
+- 1. Daten gemäß § 18b Abs. 2 sowie die Adressen der Arbeitnehmer, für die Beiträge nach § 18b Abs. 1 geleistet werden;
+- 2. Name und Anschrift der Arbeitgeber, sowie eine Information, ob bei diesem Arbeitgeber ein Beitragsrückstand besteht;
+- 3. im Falle einer Beendigung eines Arbeitsverhältnisses, für welches Beiträge nach § 18b Abs. 1 zu leisten waren, Name und Sozialversicherungsnummer des Arbeitnehmers, Name und Anschrift des Arbeitgebers, zu dem das Arbeitsverhältnis bestand, Beendigungsdatum und Art der Beendigung.
+(2) Dem zuständigen Sozialversicherungsträger sind die aus der Datenbereitstellung entstehenden Aufwendungen aus den Mitteln der Sozialfonds zu erstatten. Die Sozialfonds dürfen die vom zuständigen Sozialversicherungsträger bereitgestellten Daten nur insoweit verwenden, als diese für die Prüfung, ob die Voraussetzungen für die Gewährung einer Förderung vorliegen, erforderlich sind, und zum Zwecke der Information der Arbeitnehmer durch den Sozialfonds über seine Leistungen und der Übermittlung etwaiger Förderangebote.
+(3) Unbeschadet anderer gesetzlicher Bestimmungen sind die Sozialfonds berechtigt, diese Daten bis zu zwölf Monate zu speichern und zu verarbeiten.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40273794","since":"2025-12-30","amended_by":"BGBl. I Nr. 111/2025"} -->
