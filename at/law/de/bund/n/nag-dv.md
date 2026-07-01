@@ -466,7 +466,7 @@ gelten nach ihrem Aufenthaltszweck als entsprechende Aufenthalts- und Niederlass
 (11) Für die Ausfertigung von Dokumenten, die auf Sicherheitspapier nach dem Muster der Anlage H ausgestellt werden, können bis zum Ablauf des 1. August 2021 auch von der Österreichischen Staatsdruckerei hergestellte Vordrucke auf Sicherheitspapier nach dem Muster der Anlage H in der Fassung vor der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 66/2021, verwendet werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40272979","since":"2025-11-28","amended_by":"BGBl. II Nr. 262/2025"} -->
+<!-- {"label":"§ 13","id":"NOR40278858","since":"2026-07-01","amended_by":"BGBl. II Nr. 160/2026"} -->
 
 **Inkrafttreten**
 § 13. (1) Diese Verordnung tritt am 1. Jänner 2006 in Kraft.
@@ -487,6 +487,9 @@ gelten nach ihrem Aufenthaltszweck als entsprechende Aufenthalts- und Niederlass
 (16) Die Promulgationsklausel und § 10c Abs. 1 in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 212/2023, treten mit Ablauf des Tages der Kundmachung in Kraft.
 (17) § 10c Abs. 1 in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 55/2024, tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (18) § 2 Abs. 2 und 4 sowie § 8 Z 4, 6, 7, 9, 11 und 12 in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 262/2025, treten mit Ablauf des Tages der Kundmachung, frühestens jedoch mit 1. Dezember 2025 in Kraft.
+(19) Die Promulgationsklausel, § 6 Abs. 5 und 6, § 8 Z 8 lit. a und b und 12 lit. a und b, § 10, § 10b Abs. 3 und 4 sowie § 10c in der Fassung der Verordnung BGBl. II Nr. 160/2026 treten gleichzeitig mit jenem Bundesgesetz, welches einen neuen § 19 Abs. 1a NAG einführt (Anm. 1), in Kraft. Gleichzeitig treten die §§ 2b Abs. 4a, 6 Abs. 2a sowie 8 Z 1 lit. g und 2 lit. g außer Kraft.
+(_______________
+Anm. 1: vgl. BGBl. I Nr. 81/2026)
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40221007","since":"2020-02-28","amended_by":"BGBl. II Nr. 40/2020"} -->
