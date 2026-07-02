@@ -12631,6 +12631,12 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 (2) Die §§ 8 Abs. 1 Z 1 lit. b, 31c Abs. 2 Z 2 und 718 Abs. 16 treten mit dem Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 14/2026 außer Kraft.
 (3) § 424 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2026 ist auf Geldstrafen anzuwenden, die nach dem 1. Jänner 2026 mit rechtskräftiger Entscheidung im Verwaltungsstrafverfahren verhängt wurden.
 
+## § 825
+<!-- {"label":"§ 825","id":"NOR40278477","since":"2026-07-02","amended_by":"BGBl. I Nr. 45/2026"} -->
+
+**Schlussbestimmung zu Art. 1 des Bundesgesetzes BGBl. I Nr. 45/2026**
+§ 825. § 307g Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2026 tritt mit 1. September 2026 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
