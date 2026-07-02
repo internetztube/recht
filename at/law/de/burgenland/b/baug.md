@@ -106,11 +106,11 @@ Bei Änderung von unter Denkmalschutz stehenden Bauten sowie von Kellergebäuden
 zulassen, wenn die Sicherheit von Personen hiedurch nicht gefährdet wird und die Einhaltung der in Betracht kommenden Bestimmungen aus Denkmalschutzgründen technisch unmöglich ist oder einen unverhältnismäßig hohen Mehraufwand erfordern würde.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40020728","since":"2019-04-11","amended_by":"LGBl. Nr. 29/2019"} -->
+<!-- {"label":"§ 4","id":"LBG40029488","since":"2026-07-02","amended_by":"LGBl. Nr. 51/2026"} -->
 
 **§ 4**
 **Bauverordnung**
-(1) Die Landesregierung hat nach Maßgabe der im § 3 Z 3 bis 6 festgelegten Kriterien die näheren Vorschriften über die Zulässigkeit von Bauvorhaben durch Verordnung zu regeln (Bauverordnung). Diese hat auch Mindestanforderungen für Wohnhausanlagen zu enthalten. Die Landesregierung kann in einer solchen Verordnung auch technische Richtlinien und Bestimmungen, die aus den Erkenntnissen der Wissenschaften und den Erfahrungen der Praxis abgeleitet werden und von einer fachlich hiezu berufenen Stelle herausgegeben worden sind, für verbindlich erklären. In dieser Verordnung können auch nähere Vorschriften über Ausstellung, Form und Inhalt des Energieausweises sowie eine Übermittlung der Daten des Energieausweises an die Statistik Austria getroffen werden. Das Amt der Landesregierung kann die nicht personenbezogenen Daten des Energieausweises automationsunterstützt verwenden, soweit dies zur Verfolgung energiepolitischer Ziele erforderlich ist. Weiters hat die Landesregierung in dieser Verordnung nähere Vorschriften über die Einrichtung eines unabhängigen Kontrollsystems für die Ausstellung von Energieausweisen festzulegen.
+(1) Die Landesregierung hat nach Maßgabe der im § 3 Z 3 bis 6 festgelegten Kriterien die näheren Vorschriften über die Zulässigkeit von Bauvorhaben durch Verordnung zu regeln (Bauverordnung). Diese hat auch Mindestanforderungen für Wohnhausanlagen zu enthalten. Die Landesregierung kann in einer solchen Verordnung auch technische Richtlinien und Bestimmungen, die aus den Erkenntnissen der Wissenschaften und den Erfahrungen der Praxis abgeleitet werden und von einer fachlich hiezu berufenen Stelle herausgegeben worden sind, für verbindlich erklären. In dieser Verordnung können auch nähere Vorschriften über Ausstellung, Form und Inhalt des Energieausweises sowie eine Übermittlung der Daten des Energieausweises an die Statistik Austria getroffen werden. Das Amt der Landesregierung kann die nicht personenbezogenen Daten des Energieausweises automationsunterstützt verwenden, soweit dies zur Verfolgung energiepolitischer Ziele erforderlich ist. Weiters hat die Landesregierung in dieser Verordnung nähere Vorschriften über die Einrichtung eines unabhängigen Kontrollsystems für die Ausstellung von Energieausweisen festzulegen. Die Landesregierung hat zudem unter Bedachtnahme auf Art. 12 und Art. 27 iVm Anhang VI und VIII der Richtlinie (EU) 2024/1275 über die Gesamtenergieeffizienz von Gebäuden, ABl. L 2024/1275, 8.5.2024, durch diese Verordnung nähere Vorschriften über den Renovierungspass und über das unabhängige Kontrollsystem für Renovierungspässe zu erlassen.
 (2) In dieser Verordnung hat die Landesregierung unter Bedachtnahme auf jene technischen Richtlinien und Bestimmungen, die die barrierefreie Gestaltung von Bauvorhaben betreffen, sowie unter Beachtung des Abs. 4 Mindestanforderungen für die barrierefreie Gestaltung der nachstehend angeführten Bauvorhaben festzulegen, sodass die für Bewohnerinnen und Bewohner, Besucherinnen und Besucher, Mitarbeiterinnen und Mitarbeiter und Kundinnen und Kunden bestimmten Teile auch für Kinder, ältere Personen und Personen mit Behinderungen gefahrlos und tunlichst ohne fremde Hilfe zugänglich sind, wobei diese Mindestanforderungen auch bei Umbau-, Zubau- und Sanierungsmaßnahmen der im Sinne der Z 1 bis 12 gewidmeten Räumlichkeiten einzuhalten sind:
 - 1. Bauten für öffentliche Zwecke (zB Behörden und Ämter),
 - 2. Bauten für Bildungszwecke (zB Kindergärten, Schulen, Hochschulen, Volksbildungseinrichtungen),
@@ -605,7 +605,7 @@ Eine Nichtigerklärung ist nur zulässig:
 (6) Die Strafgelder fließen der Gemeinde zu, in der die Übertretung begangen wurde.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40028944","since":"2025-12-30","amended_by":"LGBl. Nr. 106/2025"} -->
+<!-- {"label":"§ 35","id":"LBG40029489","since":"2026-07-02","amended_by":"LGBl. Nr. 51/2026"} -->
 
 **§ 35**
 **Inkrafttreten und Übergangsbestimmungen**
@@ -630,6 +630,7 @@ Eine Nichtigerklärung ist nur zulässig:
 (16) § 17 Abs. 3a bis c in der Fassung des Gesetzes LGBl. Nr. 97/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (17) Das Inhaltsverzeichnis, § 1 Abs. 2, § 2 Abs. 4 und 14 bis 17, §§ 18b, 18c und 36 Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 19/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (18) Das Inhaltsverzeichnis, § 2 Abs. 18 und 19, die Überschrift des § 18b, §§ 18c und 18d in der Fassung des Gesetzes LGBl. Nr. 106/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(19) § 4 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 51/2026 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 36
 <!-- {"label":"§ 36","id":"LBG40027882","since":"2025-05-13","amended_by":"LGBl. Nr. 19/2025"} -->
