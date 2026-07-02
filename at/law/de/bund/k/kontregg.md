@@ -13,12 +13,12 @@ language_status: "official"
 # Kontenregister- und Konteneinschaugesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40230819","since":"2021-01-23","amended_by":"BGBl. I Nr. 25/2021"} -->
+<!-- {"label":"§ 1","id":"NOR40278469","since":"2026-07-02","amended_by":"BGBl. I Nr. 46/2026"} -->
 
 **1. Teil**
 **Kontenregister**
 **Einrichtung des Kontenregisters**
-§ 1. (1) Der Bundesminister für Finanzen hat für das gesamte Bundesgebiet ein Register (Kontenregister) zur Erfüllung von Aufgaben im öffentlichen Interesse, zur Durchführung von Strafverfahren, verwaltungsbehördlichen Finanzstrafverfahren, der Erhebung der Abgaben des Bundes und für den internationalen Informationsaustausch in Steuerangelegenheiten, sowie zur Verhinderung der Geldwäscherei und Terrorismusfinanzierung und zur Durchführung internationaler Sanktionsmaßnahmen zu führen. Im Kontenregister sind enthalten:
+§ 1. (1) Der Bundesminister für Finanzen hat für das gesamte Bundesgebiet ein Register (Kontenregister) zur Erfüllung von Aufgaben im öffentlichen Interesse, zur Durchführung von Strafverfahren, verwaltungsbehördlichen Finanzstrafverfahren, der Erhebung der Abgaben des Bundes, der Sozialbetrugsbekämpfung und für den internationalen Informationsaustausch in Steuerangelegenheiten, sowie zur Verhinderung der Geldwäscherei und Terrorismusfinanzierung und zur Durchführung internationaler Sanktionsmaßnahmen zu führen. Im Kontenregister sind enthalten:
 - 1. Konten im Einlagengeschäft (§ 1 Abs. 1 Z 1 des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993),
 - 2. Konten im Girogeschäft (§ 1 Abs. 1 Z 2 BWG),
 - 3. Konten im Bauspargeschäft (§ 1 Abs. 1 Z 12 BWG),
@@ -34,7 +34,7 @@ language_status: "official"
 (4) Finanzinstitute im Sinne dieses Bundesgesetzes sind Finanzinstitute gemäß § 1 Abs. 2 Z 6 und 7 BWG.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40246332","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 2","id":"NOR40278470","since":"2026-07-02","amended_by":"BGBl. I Nr. 46/2026"} -->
 
 **Inhalt des Kontenregisters**
 § 2. (1) In das Kontenregister sind folgende Daten betreffend die in § 1 Abs. 1 angeführten Konten, Depots und Schließfächer aufzunehmen:
@@ -49,7 +49,7 @@ language_status: "official"
 (3) Für Zwecke der Abgabenerhebung und im Zusammenhang mit dem Abgleich der Grunddatenverwaltung der Finanzverwaltung mit den im Kontenregister gespeicherten Daten sind die Abgabenbehörden berechtigt, auf automationsgestütztem Weg in das automationsgestützt geführte Ergänzungsregister für sonstige Betroffene (§ 6 Abs. 4 E-GovG) Einsicht zu nehmen.
 (4) Sofern bei natürlichen Personen das bPK SA übermittelt wurde, dürfen im Kontenregister auch folgende personenbezogene Daten gespeichert werden, und zwar Vorname, Zuname, Geburtsdatum, Geschlecht, Adresse und Ansässigkeitsstaat.
 (5) Sofern bei Rechtsträgern die Stammzahl des Unternehmens oder ein Ordnungsbegriff, mit dem diese Stammzahl ermittelt werden kann, übermittelt wurde, dürfen im Kontenregister auch folgende Daten gespeichert werden, und zwar Name, Adresse, Ansässigkeitsstaat sowie Ordnungsbegriffe für die Entität: Kennziffer des Unternehmensregisters (KUR), Firmenbuchnummer, Vereinsregisterzahl, Ordnungsnummer im Ergänzungsregister für sonstige Betroffene, Global Location Number (GLN).
-(6) Anlässlich der Abfrage einer natürlichen Person oder eines Rechtsträgers im Kontenregister durch eine Abgabenbehörde darf auch die Steuernummer dieser Person oder dieses Rechtsträgers verarbeitet werden.
+(6) Anlässlich der Abfrage einer natürlichen Person oder eines Rechtsträgers im Kontenregister durch eine Abgabenbehörde oder das Amt für Betrugsbekämpfung darf auch die Steuernummer dieser Person oder dieses Rechtsträgers verarbeitet werden.
 (7) Zu den meldepflichtigen Kreditinstituten dürfen auch die Internationale Bankleitzahl (Bank Identifier Code, BIC) sowie die IBAN gespeichert werden.
 (8) Bei vertretungsbefugten Personen darf auch die Art der Vertretungsbefugnis gespeichert werden. Dabei handelt es sich um folgende Kategorien: vertretungsbefugt, zeichnungsberechtigt, Masseverwalter, Erwachsenenvertreter, Vorsorgebevollmächtigter, Eltern für minderjährige Kinder.
 (9) Zu den Konten, Depots und Schließfächern dürfen die Ordnungsbegriffe des Kreditinstituts gespeichert werden (Ordnungsnummer und die Art der Ordnungsnummer).
@@ -69,7 +69,7 @@ language_status: "official"
 (6) Meldepflichtige Kredit- und Finanzinstitute haben dem Bundesminister für Finanzen eine berichtigte Meldung elektronisch zu übermitteln, wenn sie vom zuständigen Finanzamt dazu aufgefordert werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40273384","since":"2026-01-01","amended_by":"BGBl. I Nr. 96/2025"} -->
+<!-- {"label":"§ 4","id":"NOR40278471","since":"2026-07-02","amended_by":"BGBl. I Nr. 46/2026"} -->
 
 **2. Teil**
 **Einsicht in das Kontenregister**
@@ -78,10 +78,11 @@ language_status: "official"
 - 1. für strafrechtliche Zwecke den Staatsanwaltschaften und den Strafgerichten,
 - 2. für finanzstrafrechtliche Zwecke überdies den Finanzstrafbehörden und dem Bundesfinanzgericht,
 - 3. wenn es im Interesse der Abgabenerhebung zweckmäßig und angemessen ist, für abgabenrechtliche Zwecke den Abgabenbehörden des Bundes und dem Bundesfinanzgericht,
-- 4. für die Zwecke der Verhinderung und Bekämpfung der Geldwäscherei und damit zusammenhängender Vortaten sowie der Terrorismusfinanzierung der Geldwäschemeldestelle gemäß § 4 Abs. 2 Z 1 und 2 des Bundeskriminalamt-Gesetzes – BKA-G, BGBl. I Nr. 22/2002 und der Direktion Staatsschutz und Nachrichtendienst gemäß § 1 Abs. 3 des Staatsschutz- und Nachrichtendienst-Gesetzes – SNG, BGBl. I Nr. 5/2016;
-- 5. für Zwecke der Verhinderung der Geldwäscherei und der Terrorismusfinanzierung gemäß § 25 Abs. 1 FMGwG, der Finanzmarktaufsichtsbehörde;
-- 6. für Zwecke der Verhütung, Aufdeckung, Untersuchung oder Verfolgung von Straftaten im Sinne des Anhangs I der Verordnung (EU) Nr. 2016/794 über die Agentur der Europäischen Union für die Zusammenarbeit auf dem Gebiet der Strafverfolgung (Europol) ABl. Nr. L 135 vom 24.05.2016 S. 53, dem Bundeskriminalamt, dem Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung und der Direktion Staatsschutz und Nachrichtendienst;
-- 7. für sanktionenrechtliche Zwecke der Finanzmarktaufsichtbehörde, dem Bundesminister für Finanzen und dem Bundesminister für Inneres.
+- 4. für Zwecke der Sozialbetrugsbekämpfung im Verfahren zur Feststellung von Scheinunternehmen gemäß § 8 des Sozialbetrugsbekämpfungsgesetzes – SBBG, BGBl. I Nr. 113/2015, dem Amt für Betrugsbekämpfung,
+- 5. für die Zwecke der Verhinderung und Bekämpfung der Geldwäscherei und damit zusammenhängender Vortaten sowie der Terrorismusfinanzierung der Geldwäschemeldestelle gemäß § 4 Abs. 2 Z 1 und 2 des Bundeskriminalamt-Gesetzes – BKA-G, BGBl. I Nr. 22/2002 und der Direktion Staatsschutz und Nachrichtendienst gemäß § 1 Abs. 3 des Staatsschutz- und Nachrichtendienst-Gesetzes – SNG, BGBl. I Nr. 5/2016;
+- 6. für Zwecke der Verhinderung der Geldwäscherei und der Terrorismusfinanzierung gemäß § 25 Abs. 1 FMGwG, der Finanzmarktaufsichtsbehörde;
+- 7. für Zwecke der Verhütung, Aufdeckung, Untersuchung oder Verfolgung von Straftaten im Sinne des Anhangs I der Verordnung (EU) Nr. 2016/794 über die Agentur der Europäischen Union für die Zusammenarbeit auf dem Gebiet der Strafverfolgung (Europol) ABl. Nr. L 135 vom 24.05.2016 S. 53, dem Bundeskriminalamt, dem Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung und der Direktion Staatsschutz und Nachrichtendienst;
+- 8. für sanktionenrechtliche Zwecke der Finanzmarktaufsichtbehörde, dem Bundesminister für Finanzen und dem Bundesminister für Inneres.
 (1a) Die Geldwäschemeldestelle hat dem Europäischen Polizeiamt (Europol) im Rahmen seiner Zuständigkeiten für Zwecke der Aufgabenerfüllung von Europol und nach Bundes- und Landesgesetzen für die Verhinderung von Geldwäscherei und Terrorismusfinanzierung zuständigen Behörden auf deren Ersuchen Auskünfte aus dem Kontenregister zugänglich zu machen, sofern letztere die Auskünfte für die Zwecke der Verhinderung der Geldwäscherei und Terrorismusfinanzierung benötigen. Die Geldwäschemeldestelle hat die Auskünfte gemäß Abs. 1 Z 4 oder Z 6 einzuholen und auf einem sicheren Übertragungsweg zu übermitteln.
 (2) Suchbegriffe dürfen nur konkrete Personen, Konten oder Schließfächer sein.
 (3) Jede Abfrage und Übermittlung personenbezogener Daten aus dem Kontenregister ist so zu protokollieren, dass eine Zuordnung der Abfrage oder Übermittlung zu einem bestimmten Organwalter möglich ist. Die Protokollaufzeichnungen sind zehn Jahre aufzubewahren und dann zu löschen.
@@ -118,7 +119,7 @@ language_status: "official"
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 77/2016)
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40273385","since":"2025-12-24","amended_by":"BGBl. I Nr. 96/2025"} -->
+<!-- {"label":"§ 8","id":"NOR40278472","since":"2026-07-02","amended_by":"BGBl. I Nr. 46/2026"} -->
 
 **3. Teil**
 **Konteneinschau und Rechtsschutz**
@@ -127,35 +128,39 @@ language_status: "official"
 - 1. begründete Zweifel an der Richtigkeit der Angaben des Abgabepflichtigen bestehen, oder im Fall, dass der Abgabepflichtige trotz Aufforderung keine Angaben macht oder gemacht hat, Grund zur Annahme besteht, dass der Abgabepflichtige Angaben machen müsste, um Bestand und Umfang seiner Abgabepflicht offen zu legen,
 - 2. zu erwarten ist, dass die Auskunft geeignet ist, die Zweifel aufzuklären und
 - 3. zu erwarten ist, dass der mit der Auskunftserteilung verbundene Eingriff in die schutzwürdigen Geheimhaltungsinteressen des Kunden des Kreditinstitutes nicht außer Verhältnis zu dem Zweck der Ermittlungsmaßnahme steht.
-(2) Auskunftsverlangen bedürfen der Schriftform und sind vom Leiter der Abgabenbehörde zu unterfertigen. Auskunftsverlangen und ihre Begründung sind im Abgabenakt zu dokumentieren. Auskunftsverlangen des Finanzamtes Österreich oder des Zollamtes Österreich können auch vom Bereichsleiter unterfertigt werden. Auskunftsverlangen des Finanzamtes für Großbetriebe können auch vom Fachbereichsleiter unterfertigt werden. Auskunftsverlangen des Amtes für Betrugsbekämpfung sind, soweit sie im Abgabenverfahren erfolgen, durch den Fachbereichsleiter der aktenführenden Abgabenbehörde zu unterfertigen
+(1a) Das Amt für Betrugsbekämpfung ist berechtigt im Verfahren zur Feststellung von Scheinunternehmen gemäß § 8 SBBG über Tatsachen einer Geschäftsverbindung von Kreditinstituten Auskunft zu verlangen, wenn
+- 1. nach Mitteilung des Verdachts (§ 8 Abs. 4 SBBG) begründete Zweifel an der Richtigkeit der Angaben des Rechtsträgers bestehen, oder im Fall, dass der Rechtsträger trotz Aufforderung keine Angaben macht oder gemacht hat, der Verdacht auf Vorliegen eines Scheinunternehmens nicht entkräftet wurde,
+- 2. zu erwarten ist, dass die Auskunft geeignet ist, den Verdacht aufzuklären und
+- 3. zu erwarten ist, dass der mit der Auskunftserteilung verbundene Eingriff in die schutzwürdigen Geheimhaltungsinteressen des Kunden des Kreditinstitutes nicht außer Verhältnis zu dem Zweck der Ermittlungsmaßnahme steht.
+(2) Auskunftsverlangen bedürfen der Schriftform und sind vom Leiter der Abgabenbehörde zu unterfertigen. Auskunftsverlangen und ihre Begründung sind im Abgabenakt oder Ermittlungsakt zu dokumentieren. Auskunftsverlangen des Finanzamtes Österreich oder des Zollamtes Österreich können auch vom Bereichsleiter unterfertigt werden. Auskunftsverlangen des Finanzamtes für Großbetriebe können auch vom Fachbereichsleiter unterfertigt werden. Auskunftsverlangen des Amtes für Betrugsbekämpfung sind, soweit sie im Abgabenverfahren erfolgen, durch den Fachbereichsleiter der aktenführenden Abgabenbehörde zu unterfertigen. Im Ermittlungsverfahren hinsichtlich des Verdachtes auf Vorliegen eines Scheinunternehmens sind Auskunftsverlangen vom Leiter des Amtes für Betrugsbekämpfung zu unterfertigen.
 (3) Außerhalb einer Außenprüfung sind im Verfahren zur Veranlagung der Einkommensteuer, der Körperschaftsteuer und der Umsatzsteuer Auskunftsverlangen (Abs. 1) nicht zulässig, es sei denn, dass – nach Ausräumung von Zweifeln durch einen Ergänzungsauftrag nach § 161 Abs. 1 BAO – die Abgabenbehörde Bedenken gegen die Richtigkeit der Abgabenerklärung hat, Ermittlungen gemäß § 161 Abs. 2 BAO einleitet und der Abgabepflichtige vorher Gelegenheit zur Stellungnahme hatte. Die Würdigung der Stellungnahme ist aktenkundig zu machen. § 8 Abs. 1 gilt sinngemäß.
 (4) Wenn der Abgabepflichtige oder Rechtsträger nicht Inhaber des Kontos, sondern vertretungsbefugt, Treugeber oder wirtschaftlicher Eigentümer ist, darf ein schriftliches Auskunftsverlangen erst dann gestellt werden, wenn der Inhaber des Kontos vorher Gelegenheit zur Stellungnahme hatte. Die Stellungnahme sowie deren Würdigung sind aktenkundig zu machen. § 8 Abs. 1 gilt sinngemäß.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40273386","since":"2025-12-24","amended_by":"BGBl. I Nr. 96/2025"} -->
+<!-- {"label":"§ 9","id":"NOR40278473","since":"2026-07-02","amended_by":"BGBl. I Nr. 46/2026"} -->
 
 **Besonderer Rechtsschutz**
 § 9. (1) Das Bundesfinanzgericht entscheidet durch Einzelrichter mit Beschluss über die Bewilligung einer Konteneinschau.
-(2) Auskunftsverlangen (§ 8) bedürfen der Bewilligung durch das Bundesfinanzgericht. Dazu hat die Abgabenbehörde folgende Unterlagen elektronisch vorzulegen:
-- 1. als Nachweis betreffend die Wahrung des Parteiengehörs zu § 8 Abs. 1 Z 1 die Niederschrift über Anhörung des Abgabepflichtigen oder Rechtsträgers oder den diesbezüglichen Schriftverkehr, wenn es aus Gründen, die beim Abgabepflichtigen oder dem Rechtsträger liegen, nicht zu einer Anhörung gekommen ist; in den Fällen des § 8 Abs. 4 auch die Würdigung der Stellungnahme der Person, die nicht Partei des Abgabenverfahrens ist,
+(2) Auskunftsverlangen (§ 8) bedürfen der Bewilligung durch das Bundesfinanzgericht. Dazu hat die Abgabenbehörde oder das Amt für Betrugsbekämpfung folgende Unterlagen elektronisch vorzulegen:
+- 1. als Nachweis betreffend die Wahrung des Parteiengehörs zu § 8 Abs. 1 Z 1 oder 1a die Niederschrift über Anhörung des Abgabepflichtigen oder Rechtsträgers oder den diesbezüglichen Schriftverkehr, wenn es aus Gründen, die beim Abgabepflichtigen oder dem Rechtsträger liegen, nicht zu einer Anhörung gekommen ist; in den Fällen des § 8 Abs. 4 auch die Würdigung der Stellungnahme der Person, die nicht Partei des Abgabenverfahrens oder Ermittlungsverfahrens ist,
 - 2. das gemäß § 8 Abs. 2 unterfertigte Auskunftsverlangen, und
 - 3. die Begründung.
 (3) Das Bundesfinanzgericht prüft auf Basis des vorgelegten Auskunftsverlangens das Vorliegen der Voraussetzungen für eine Konteneinschau nach diesem Gesetz. Die Entscheidung ist tunlichst binnen 3 Tagen zu treffen.
 (4) (Verfassungsbestimmung) Gegen den Beschluss des Bundesfinanzgerichts nach Abs. 1 kann ein Rekurs eingelegt werden, über den das Bundesfinanzgericht durch einen Senat entscheidet. § 288 BAO ist sinngemäß anzuwenden.
-(5) Entscheidet das Bundesfinanzgericht nach Abs. 4 dass die Konteneinschau zu Unrecht bewilligt wurde, dann gilt bezüglich der bei dieser Konteneinschau gewonnenen Beweise ein Verwertungsverbot in dem Abgabenverfahren, in dem das Auskunftsverlangen gestellt wurde.
+(5) Entscheidet das Bundesfinanzgericht nach Abs. 4 dass die Konteneinschau zu Unrecht bewilligt wurde, dann gilt bezüglich der bei dieser Konteneinschau gewonnenen Beweise ein Verwertungsverbot in dem Abgabenverfahren oder Ermittlungsverfahren, in dem das Auskunftsverlangen gestellt wurde.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40271405","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 10","id":"NOR40278474","since":"2026-07-02","amended_by":"BGBl. I Nr. 46/2026"} -->
 
 **4. Teil**
 **Rechtsschutzbeauftragter**
-**Pflichten der Abgabenbehörde gegenüber dem Rechtsschutzbeauftragten**
-§ 10. (1) Zur Wahrnehmung des besonderen Rechtsschutzes im Abgabenverfahren im Zusammenhang mit Auskünften aus dem Kontenregister (§ 4 Abs. 1 Z 3) hat die Abgabenbehörde gegenüber dem gemäß § 74a FinStrG bestellten Rechtsschutzbeauftragten bei der Wahrnehmung seiner Aufgaben folgende Pflichten:
+**Pflichten der Abgabenbehörde und des Amtes für Betrugsbekämpfung gegenüber dem Rechtsschutzbeauftragten**
+§ 10. (1) Zur Wahrnehmung des besonderen Rechtsschutzes im Abgabenverfahren oder Ermittlungsverfahren im Zusammenhang mit Auskünften aus dem Kontenregister (§ 4 Abs. 1 Z 3 oder 4) hat die Abgabenbehörde bzw. das Amt für Betrugsbekämpfung gegenüber dem gemäß § 74a FinStrG bestellten Rechtsschutzbeauftragten bei der Wahrnehmung seiner Aufgaben folgende Pflichten:
 - 1. jederzeit Einblick in alle erforderlichen Unterlagen und Aufzeichnungen zu gewähren,
 - 2. ihm auf Verlangen Abschriften (Ablichtungen) einzelner Aktenstücke unentgeltlich auszufolgen
 - 3. ihm die Protokollaufzeichnungen der Kontenregisterabfragen (§ 4 Abs. 3) zugänglich zu machen und
 - 4. alle erforderlichen Auskünfte zu erteilen.
-(2) Die Abgabenbehörde kann sich gegenüber dem Rechtsschutzbeauftragten nicht auf eine gesetzliche Pflicht zur Geheimhaltung berufen.
+(2) Die Abgabenbehörde und das Amt für Betrugsbekämpfung können sich gegenüber dem Rechtsschutzbeauftragten nicht auf eine gesetzliche Pflicht zur Geheimhaltung berufen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40174125","since":"2015-08-15"} -->
@@ -186,7 +191,7 @@ language_status: "official"
 § 14. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40273387","since":"2025-12-24","amended_by":"BGBl. I Nr. 96/2025"} -->
+<!-- {"label":"§ 15","id":"NOR40278475","since":"2026-07-02","amended_by":"BGBl. I Nr. 46/2026"} -->
 
 **Inkrafttreten**
 § 15. (1) § 2 Abs. 2 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 tritt mit 1. Jänner 2017 in Kraft.
@@ -201,6 +206,7 @@ language_status: "official"
 - 2. § 4 Abs. 1 Z 7 in der Fassung der Z 2 mit 1. Jänner 2026.
 (9) § 10 Abs. 2 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
 (10) § 3 Abs. 4, 5 und 6, § 8, Abs. 2 und 4 und § 9 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2025, treten mit dem der Kundmachung folgenden Tag in Kraft. § 4 Abs. 1 Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2025 tritt mit 1. Jänner 2026 in Kraft.
+(11) Das Inhaltsverzeichnis, § 1 Abs. 1, § 2 Abs. 6, § 4 Abs. 1 Z 4 bis 8, § 8 Abs. 1a und 2, § 9 Abs. 2 und 5, § 10 samt Überschrift, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2026, treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40230828","since":"2021-01-23"} -->
