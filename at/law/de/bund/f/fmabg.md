@@ -21,7 +21,7 @@ language_status: "official"
 (3) Die Bestimmungen der Gewerbeordnung 1994 – GewO 1994, BGBl. Nr. 194/1994, sind auf die FMA nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40275741","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
+<!-- {"label":"§ 2","id":"NOR40277200","since":"2026-07-02","amended_by":"BGBl. I Nr. 28/2026"} -->
 
 § 2. (1) Zur Bankenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
 - 1. im Bankwesengesetz – BWG, BGBl. Nr. 532/1993 Art. I,
@@ -91,6 +91,7 @@ geregelt und der FMA zugewiesen sind.
 - 24. im Wagniskapitalfondsgesetz – WKFG, BGBl. I Nr. 111/2023,
 - 25. im Sanktionengesetz 2024,
 - 26. in der Verordnung (EU) 2023/2631 über europäische grüne Anleihen sowie fakultative Offenlegungen zu als ökologisch nachhaltig vermarkteten Anleihen und zu an Nachhaltigkeitsziele geknüpften Anleihen ABl. Nr. L 2023/2631 vom 30.11.2023 in der Fassung der Verordnung (EU) 2023/2869, ABl. Nr. L 2023/2869 vom 20.12.2023, und im EuGBVerordnung-Vollzugsgesetz – EuGB-VVG, BGBl. I Nr. 5/2026,
+- 27. in der Verordnung (EU) 2024/3005 über die Transparenz und Integrität von Rating-Tätigkeiten in den Bereichen Umwelt, Soziales und Unternehmensführung (ESG) und zur Änderung der Verordnungen (EU) 2019/2088 und (EU) 2023/2859 ABl.Nr. L 2024/3005 vom 12.12.2024, und im EUESG-Rating-Verordnung-Vollzugsgesetz, BGBl. I Nr. 28/2026,
 geregelt und der FMA zugewiesen sind.
 (4) Zur Pensionskassenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
 - 1. im Pensionskassengesetz – PKG, BGBl. Nr. 281/1990,
