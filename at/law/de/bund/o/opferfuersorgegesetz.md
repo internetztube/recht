@@ -629,7 +629,7 @@ gemäß BGBl. II Nr. 247/2025 Anpassungsfaktor für 2026: 1,027)
 (21) Mit der Vollziehung dieses Bundesgesetzes sind der Bundesminister für Soziales und Konsumentenschutz und die beteiligten Bundesminister betraut.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40274867","since":"2025-12-30","amended_by":"BGBl. I Nr. 103/2025"} -->
+<!-- {"label":"§ 19","id":"NOR40278466","since":"2026-07-02","amended_by":"BGBl. I Nr. 49/2026"} -->
 
 § 19. (1) Der Abs. 5 des § 11 und der Abs. 2 des § 11a in der Fassung des Bundesgesetzes BGBl. Nr. 17/1993 treten mit 1. Jänner 1993 in Kraft.
 (2) § 6 Z 4 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 tritt mit 1. Juli 1994 in Kraft.
@@ -653,6 +653,7 @@ gemäß BGBl. II Nr. 247/2025 Anpassungsfaktor für 2026: 1,027)
 (18) § 11 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2015 tritt mit 1. Juli 2015 in Kraft. Organisatorische und personelle Maßnahmen sowie Durchführungsmaßnahmen, die für die Vollziehung erforderlich sind, können bereits mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 57/2015 getroffen werden.
 (19) § 12 Abs. 1, 2 erster Satz und 6 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 tritt mit 1. Jänner 2020 in Kraft.
 (20) § 5a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2025 tritt mit 1. Jänner 2026 in Kraft.
+(21) § 2 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2026 tritt mit 1. September 2026 in Kraft.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160965","since":"1984-06-01"} -->
