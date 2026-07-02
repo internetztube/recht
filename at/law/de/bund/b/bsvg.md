@@ -6016,6 +6016,12 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 **Schlussbestimmung zu Art. 3 des Bundesgesetzes BGBl. I Nr. 105/2025**
 § 418. Die §§ 57 samt Überschrift, 57a erster Satz, 78 Abs. 6a, 123 Abs. 5, Abs. 6 erster Satz und Z 2 sowie Abs. 7 erster Satz, 337 Abs. 1a und 416 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2025 treten mit 1. Jänner 2026 in Kraft.
 
+## § 420
+<!-- {"label":"§ 420","id":"NOR40278493","since":"2026-07-02","amended_by":"BGBl. I Nr. 45/2026"} -->
+
+**Schlussbestimmung zu Art. 3 des Bundesgesetzes BGBl. I Nr. 45/2026**
+§ 420. § 163a Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2026 tritt mit 1. September 2026 in Kraft.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
