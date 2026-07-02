@@ -320,7 +320,7 @@ Neben diesen Prüfbereichen können die Bildungseinrichtungen mit der durchführ
 (7) Wird keine Zertifizierung oder eine Zertifizierung mit Auflagen erteilt oder ein nach Auffassung der Bildungseinrichtung unrichtiger Ergebnisbericht abgegeben, besteht die Möglichkeit, den Ergebnisbericht oder die Zertifizierung von der Beschwerdekommission überprüfen zu lassen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40261616","since":"2024-07-01","amended_by":"BGBl. I Nr. 50/2024"} -->
+<!-- {"label":"§ 23","id":"NOR40278435","since":"2026-07-02","amended_by":"BGBl. I Nr. 48/2026"} -->
 
 **Akkreditierung von Fachhochschulen und Fachhochschul-Studiengängen**
 § 23. (1) Die Akkreditierung als Fachhochschule oder von Fachhochschul-Studiengängen hat nach den Akkreditierungsvoraussetzungen gemäß FHG und den in Abs. 3 oder 4 genannten Prüfbereichen zu erfolgen.
@@ -346,11 +346,12 @@ Neben diesen Prüfbereichen können die Bildungseinrichtungen mit der durchführ
 (4a) Bei gemeinsam eingerichteten Studien sind die Ergebnisse bereits stattgefundener Qualitätssicherungsverfahren anzuerkennen.
 (4b) Wird ein Fachhochschul-Studiengang als gemeinsames Studienprogramm mit einer oder mehreren ausländischen anerkannten postsekundären Bildungseinrichtungen durchgeführt, kann die Agentur für Qualitätssicherung und Akkreditierung Austria ein von Abs. 4 abweichendes Verfahren für die Programmakkreditierung nach internationalen Standards und Kriterien festlegen. Ergebnisse bereits stattgefundener Qualitätssicherungsverfahren sind anzuerkennen.
 (4c) Wird ein Fachhochschul-Studiengang als gemeinsames Studienprogramm mit einer Universität gemäß § 6 Abs. 1 UG durchgeführt, kann die Agentur für Qualitätssicherung und Akkreditierung Austria ein von Abs. 4 abweichendes Verfahren für die Programmakkreditierung unter Berücksichtigung der Strukturen und Vereinbarungen der beteiligten Bildungseinrichtungen festlegen.
+(4d) Wird die Programmakkreditierung eines Fachhochschul-Studienganges gemäß § 8 Abs. 7 FHG beantragt, kann die Agentur für Qualitätssicherung und Akkreditierung Austria ein von Abs. 4 abweichendes Verfahren für die Programmakkreditierung festlegen.
 (5) Das Board hat nach Durchführung eines öffentlichen Begutachtungsverfahrens eine Verordnung zu erlassen, in der Festlegungen hinsichtlich der Prüfbereiche und Akkreditierungsvoraussetzungen gemäß FHG sowie den methodischen Verfahrensgrundsätze der institutionellen Akkreditierung und Programmakkreditierung zu treffen sind.
 (6) Erfüllt die Antragstellerin oder der Antragsteller die Voraussetzungen, ist die Akkreditierung gemäß Abs. 1 und Abs. 3 befristet für sechs Jahre oder gemäß Abs. 1 und Abs. 4 unbefristet auszusprechen. Der Akkreditierungsbescheid hat jedenfalls folgende Angaben zu enthalten:
 - 1. Zeitraum der Akkreditierung;
 - 2. Bezeichnung des Rechtsträgers der Bildungseinrichtung und Bezeichnung der Fachhochschule;
-- 3. Bezeichnung, Art, Arbeitsaufwand der Studien, Dauer der Studien, Anzahl der Studienplätze und Standorte der Durchführung;
+- 3. Bezeichnung, Art, Arbeitsaufwand der Studien, Organisationsform, Dauer der Studien, Anzahl der Studienplätze und Standorte der Durchführung;
 - 4. Wortlaut der zu verleihenden akademischen Grade;
 - 5. allfällige Auflagen.
 (7) Eine Verlängerung der institutionellen Akkreditierung ist auf Antrag zulässig, wenn die Voraussetzungen gemäß Abs. 1 und 3 weiterhin vorliegen. Die Verlängerung der institutionellen Akkreditierung umfasst auch die bis zu diesem Zeitpunkt akkreditierten Studien und ist unbefristet auszusprechen. Die Verlängerung ist spätestens neun Monate vor Ablauf des Genehmigungszeitraumes zu beantragen. Wird die institutionelle Akkreditierung nicht verlängert, sind alle Programmakkreditierungen der Bildungseinrichtung zu widerrufen.
@@ -554,13 +555,14 @@ Bei der Durchführung der Evaluierung sind vorhandene Ergebnisse von Verfahren d
 (3) Die Agentur für Qualitätssicherung und Akkreditierung Austria hat die ihr zur Verfügung stehenden statistischen Informationen aus dem Fachhochschulbereich der zuständigen Bundesministerin oder dem zuständigen Bundesminister zu übermitteln.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40225356","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
+<!-- {"label":"§ 29","id":"NOR40278436","since":"2026-07-02","amended_by":"BGBl. I Nr. 48/2026"} -->
 
 **7. Abschnitt**
 **Aufsicht**
 **Aufsicht über die Fachhochschulen, Privathochschulen und Privatuniversitäten**
 § 29. (1) Das Board ist berechtigt oder auf Verlangen der zuständigen Bundesministerin oder des zuständigen Bundesministers verpflichtet, sich an den akkreditierten Bildungseinrichtungen jederzeit über sämtliche Angelegenheiten zu informieren, welche die Überprüfung des Vorliegens der Voraussetzungen für die Akkreditierung ermöglichen. Soweit dies der Ausübung dieses Aufsichtsrechtes dient, sind die zuständigen Organe der Fachhochschulen, der Privathochschulen und der Privatuniversitäten verpflichtet, Auskünfte über alle Angelegenheiten der Studien oder der Bildungseinrichtung zu erteilen, Geschäftsstücke und Unterlagen über die bezeichneten Gegenstände vorzulegen sowie zu übermitteln und Überprüfungen an Ort und Stelle zuzulassen.
 (2) Das Board ist weiters verpflichtet, auf Verlangen der oder des für Angelegenheiten des Gesundheitswesens zuständigen Bundesministerin oder Bundesministers sich an den akkreditierten Bildungseinrichtungen jederzeit über sämtliche Angelegenheiten zu informieren, welche die Überprüfung des Vorliegens der Voraussetzungen für die Akkreditierung aus gesundheitsrechtlicher Sicht ermöglichen. Abs. 1 2. Satz ist mit der Maßgabe anzuwenden, dass zwei von der oder von dem für Angelegenheiten des Gesundheitswesens zuständigen Bundesministerin oder Bundesministers nominierte Sachverständige beizuziehen sind. Entsprechend dem Ergebnis der Information ist gegebenenfalls ein Verfahren gemäß § 26 Abs. 2 durchzuführen.
+(3) Wird im Zuge der Aufsicht gemäß Abs. 1 festgestellt, dass Voraussetzungen für die Akkreditierung nicht vorliegen, die als innerhalb eines bestimmten Zeitraums behebbar eingestuft werden, kann die Agentur für Qualitätssicherung und Akkreditierung Austria abweichend von § 26 Abs. 2 Z 1 als Aufsichtsmaßnahme durch Bescheid Auflagen zur Behebung der Mängel erteilen. Die Bildungseinrichtung hat innerhalb eines Zeitraums von bis zu zwei Jahren nachzuweisen, dass die Auflagen erfüllt wurden. Erfolgt dies nicht, ist das Erlöschen der Akkreditierung mit Bescheid festzustellen. § 25 Abs 3, 6 und 8 gelten sinngemäß. Die Kosten sind von der Bildungseinrichtung zu tragen, § 20 Abs. 1 gilt sinngemäß.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40150659","since":"2014-01-01","amended_by":"BGBl. I Nr. 79/2013"} -->
@@ -697,7 +699,7 @@ Soweit erforderlich, ist auch die Verarbeitung besonderer Kategorien personenbez
 § 35a. Soweit keine personenbezogenen Daten gemäß Art. 9 Abs. 1 DSGVO verarbeitet werden, erfüllen die aufgrund von § 30 vorgenommenen Datenverarbeitungen die Voraussetzungen des Art. 35 Abs. 10 DSGVO für einen Entfall der Datenschutz-Folgenabschätzung, sodass insbesondere weder die Agentur für Qualitätssicherung und Akkreditierung Austria noch die zuständigen Bundesministerinnen oder Bundesminister noch die Ombudsstelle für Studierende eine Datenschutz-Folgenabschätzung durchführen müssen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40261624","since":"2024-07-01","amended_by":"BGBl. I Nr. 50/2024"} -->
+<!-- {"label":"§ 36","id":"NOR40278437","since":"2026-07-02","amended_by":"BGBl. I Nr. 48/2026"} -->
 
 **Übergangsbestimmungen**
 § 36. (1) Die erstmalige Nominierung der Mitglieder der Generalversammlung nach § 11 hat bis 1. Oktober 2011 zu erfolgen. Bei Säumigkeit geht die Zuständigkeit zur Nominierung auf die zuständige Bundesministerin oder den zuständigen Bundesminister über.
@@ -717,9 +719,10 @@ Soweit erforderlich, ist auch die Verarbeitung besonderer Kategorien personenbez
 (15) Die Agentur für Qualitätssicherung und Akkreditierung Austria hat für alle zeitlich befristet akkreditierten hochschulischen Bildungseinrichtungen und Studien bis zum 31. Dezember 2024 einen an die Änderung in § 25 Abs. 6 Z 8 des Bundesgesetzes BGBl. I Nr. 50/2024 angepassten Bescheid unter Berücksichtigung des Zeitpunkts der Zustellung des zuletzt erlassenen Bescheids über die institutionelle Akkreditierung oder Programmakkreditierung zu erlassen.
 (16) § 24 Abs. 13 ist für zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 50/2024 akkreditierte Studien, die noch nicht im Rahmen der institutionellen Akkreditierung verlängert wurden, anzuwenden.
 (17) Bis 30. September 2026 kann die Anlage in der Fassung vor dem Bundesgesetz BGBl. I 50/2024 weiterhin angewendet werden.
+(18) Abweichend von § 19 Abs. 1 haben Fachhochschulen nach FHG zwischen 1. Jänner 2027 und 31. Dezember 2031 ein Audit gemäß § 22 bei der Agentur für Qualitätssicherung und Akkreditierung Austria durchzuführen. Dieses Audit hat bei allen Fachhochschulen nach FHG die Strukturen und Verfahren der Neu- und Weiterentwicklung von Curricula als Prüfbereich zu umfassen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40261625","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
+<!-- {"label":"§ 37","id":"NOR40278438","since":"2026-07-02","amended_by":"BGBl. I Nr. 48/2026"} -->
 
 **Inkrafttreten**
 § 37. (1) Die §§ 4 bis 13 und § 36 Abs. 1 dieses Bundesgesetzes treten mit Ablauf des Tages der Freigabe zur Abfrage im Rechtsinformationssystem des Bundes in Kraft.
@@ -734,6 +737,7 @@ Soweit erforderlich, ist auch die Verarbeitung besonderer Kategorien personenbez
 (10) § 22 Abs. 2 Z 7 tritt mit 1. Oktober 2021 in Kraft und ist auf Verfahren anzuwenden, die nach dem 1. Oktober 2021 begonnen werden.
 (11) Das Inhaltsverzeichnis, § 1 Abs. 2, § 3 Abs. 3, § 9 Abs. 2 Z 15 und Z 16 (Anm.: offensichtlich gemeint § 9 Abs. 1 Z 15 und Z 16), § 18 Abs. 3, § 19 Abs. 3, § 21 erster Satz, § 22 Abs. 2 Z 5, § 26a samt Überschrift sowie § 36 Abs. 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2021 treten mit 1. Oktober 2021 in Kraft.
 (12) Das Inhaltsverzeichnis, § 2a samt Überschrift, § 21, § 22 Abs. 2 Z 6, 7 und 8, § 23 Abs. 3 Z 9 und 10, § 23 Abs. 9a, § 24 Abs. 1, Abs. 3 Z 9 und 10, Abs. 4a und 13, § 25 Abs. 6 Z 6 bis 8, Abs. 7 und 8, § 26 Abs. 1, Abs. 2 Z 2 bis 6, Abs. 3 bis 6, § 27 Abs. 1 Z 2, Abs. 3 und Abs. 7, § 27a Abs. 1 Z 3 bis 6, Abs. 3 und 4, § 27b Abs. 1 Z 3 und 4, Abs. 2, 5 und 6, § 32, § 36 Abs. 14 bis 17 sowie die Anlage in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2024 treten mit 1. Juli 2024 in Kraft.
+(13) § 23 Abs. 4d und Abs. 6 Z 3, § 29 Abs. 3 sowie § 36 Abs. 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2026 treten mit dem auf die Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40201952","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
