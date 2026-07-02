@@ -1487,7 +1487,7 @@ Der Betrag ist unverzüglich nach Einlangen beim Empfängerinstitut am Verbrauch
 zu informieren, es sei denn, die FMA stimmt aus Gründen des Geschäftsgeheimnisses oder der Stabilität des Finanzsystems einer kürzeren Frist zu. Die Einleger erhalten die Möglichkeit, innerhalb einer Frist von drei Monaten nach Mitteilung der Verschmelzung oder der Umwandlung oder des ähnlichen Vorgangs ihre erstattungsfähigen Einlagen einschließlich aller aufgelaufenen Zinsen und Vorteile, soweit sie über die Deckungssumme gemäß § 7 Abs. 1 Z 5 ESAEG hinausgehen, höchstens jedoch den Betrag zum Zeitpunkt des Vorgangs, abzuheben oder auf ein anderes Kreditinstitut zu übertragen. Das CRR-Kreditinstitut darf für diese Abhebung oder Übertragung kein Entgelt einheben.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40273369","since":"2026-01-01","amended_by":"BGBl. I Nr. 96/2025"} -->
+<!-- {"label":"§ 38","id":"NOR40278467","since":"2026-07-02","amended_by":"BGBl. I Nr. 46/2026"} -->
 
 **IX. Bankgeheimnis**
 § 38. (1) Kreditinstitute, ihre Gesellschafter, Organmitglieder, Beschäftigte sowie sonst für Kreditinstitute tätige Personen dürfen Geheimnisse, die ihnen ausschließlich auf Grund der Geschäftsverbindungen mit Kunden oder auf Grund des § 75 Abs. 3 anvertraut oder zugänglich gemacht worden sind, nicht offenbaren oder verwerten (Bankgeheimnis). Die Geheimhaltungsverpflichtung gilt zeitlich unbegrenzt. Werden Organen von Behörden sowie der Oesterreichischen Nationalbank bei ihrer dienstlichen Tätigkeit Tatsachen bekannt, die dem Bankgeheimnis unterliegen, so dürfen sie diese Tatsachen nur dann veröffentlichen oder zugänglich machen, wenn sie nicht der Geheimhaltung gemäß § 6 des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024, unterliegen.
@@ -1502,7 +1502,7 @@ zu informieren, es sei denn, die FMA stimmt aus Gründen des Geschäftsgeheimnis
 - 8. hinsichtlich der Meldepflicht des § 25 Abs. 1 des Erbschafts- und Schenkungssteuergesetzes;
 - 9. im Fall der Verpflichtung zur Auskunftserteilung an die FMA gemäß dem WAG und dem BörseG;
 - 10. für Zwecke des automatischen Informationsaustausches von Informationen über Finanzkonten gemäß dem Gemeinsamer Meldestandard-Gesetz – GMSG, BGBl. I Nr. 116/2015 sowie zur Erfüllung der Sorgfalts- und Meldepflichten nach dem Krypto-Meldepflichtgesetz – Krypto-MPfG, BGBl. I Nr. 96/2025;
-- 11. gegenüber Abgabenbehörden des Bundes auf ein Auskunftsverlangen gemäß § 8 des Kontenregister- und Konteneinschaugesetzes – KontRegG, BGBl. I Nr. 116/2015;
+- 11. gegenüber Abgabenbehörden des Bundes und dem Amt für Betrugsbekämpfung auf ein Auskunftsverlangen gemäß § 8 des Kontenregister- und Konteneinschaugesetzes – KontRegG, BGBl. I Nr. 116/2015;
 - 12. hinsichtlich der Übermittlungspflicht des § 3 KontRegG und der Auskunftserteilung nach § 4 KontRegG;
 - 13. Hinsichtlich der Meldepflicht der §§ 3 und 5 des Kapitalabfluss-Meldegesetzes, BGBl. I Nr. 116/2015;
 - 14. hinsichtlich der Informationsbereitstellung gemäß § 16 Abs. 6 FMGwG und des Informationsaustausches gemäß § 22 Abs. 2 und § 24 Abs. 6 FMGwG jeweils zur Verhinderung der Geldwäscherei oder Terrorismusfinanzierung;
