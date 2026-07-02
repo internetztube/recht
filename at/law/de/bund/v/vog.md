@@ -402,7 +402,7 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 § 15r. § 113a Abs. 18 des Kriegsopferversorgungsgesetzes 1957 ist anzuwenden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40263641","since":"2024-07-19","amended_by":"BGBl. I Nr. 99/2024"} -->
+<!-- {"label":"§ 16","id":"NOR40278485","since":"2026-07-02","amended_by":"BGBl. I Nr. 45/2026"} -->
 
 **Inkrafttreten**
 § 16. Dieses Bundesgesetz tritt am 1. September 1972 in Kraft.
@@ -430,6 +430,7 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 (21) Die §§ 4 Abs. 2 Z 2 und Abs. 3, 4a und 7a Abs. 1 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft.
 (22) Die §§ 1 Abs. 9, 8 Abs. 3, 10 Abs. 1 erster Satz und 10 Abs. 1a in der Fassung des Gewaltschutzgesetzes 2019 BGBl. I Nr. 105/2019 treten mit 1. Jänner 2020 in Kraft. Die §§ 1 Abs. 9 und 10 Abs. 1 erster Satz in der Fassung des Gewaltschutzgesetzes 2019 BGBl. I Nr. 105/2019 sind auf Handlungen im Sinne des § 1 Abs. 1 anzuwenden, die ab dem Inkrafttreten dieses Bundesgesetzes begangen wurden.
 (23) § 15r in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2024 tritt mit 1. Jänner 2024 in Kraft.
+(24) § 9 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2026 tritt mit 1. September 2026 in Kraft.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40263642","since":"2024-07-19","amended_by":"BGBl. I Nr. 99/2024"} -->
