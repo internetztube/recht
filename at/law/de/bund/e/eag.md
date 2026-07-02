@@ -13,7 +13,7 @@ language_status: "official"
 # Erneuerbaren-Ausbau-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40272203","since":"2025-11-01","amended_by":"BGBl. I Nr. 69/2025"} -->
+<!-- {"label":"§ 1","id":"NOR40278528","since":"2026-07-02","amended_by":"BGBl. I Nr. 47/2026"} -->
 
 **1. Teil**
 **Allgemeine Bestimmungen**
@@ -21,7 +21,7 @@ language_status: "official"
 § 1. (Verfassungsbestimmung) Die Erlassung, Aufhebung und Vollziehung von Vorschriften, wie sie in diesem Bundesgesetz enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich deren das BVG etwas anderes bestimmt. Die in diesen Vorschriften geregelten Angelegenheiten können unmittelbar von den in diesem Bundesgesetz vorgesehenen Einrichtungen versehen werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40236653","since":"2021-07-28"} -->
+<!-- {"label":"§ 2","id":"NOR40278529","since":"2026-07-02","amended_by":"BGBl. I Nr. 47/2026"} -->
 
 **Geltungsbereich**
 § 2. (1) Dieses Bundesgesetz regelt
@@ -30,8 +30,8 @@ language_status: "official"
 - 3. die Voraussetzungen für und die Förderung der Erzeugung und Gewinnung von Gas aus erneuerbaren Quellen;
 - 4. die Voraussetzungen für und die Förderung der Erzeugung von Wasserstoff, der aus Energie aus erneuerbaren Energieträgern gewonnen wird;
 - 5. Herkunftsnachweise für Energie aus erneuerbaren Quellen sowie die Anerkennung von Herkunftsnachweisen aus einem anderen EUMitgliedstaat, einem EWRVertragsstaat oder einem Drittstaat;
-- 6. Grünzertifikate für Gas aus erneuerbaren Quellen;
-- 7. die Erstellung eines integrierten österreichischen Netzinfrastrukturplans.
+- 6. Grünzertifikate für Gas aus erneuerbaren Quellen.
+(Anm.: Z 7 aufgehoben durch Art. 2 Z 3, BGBl. I Nr. 47/2026)
 (2) Gegenstand der Förderung sind insbesondere folgende Bereiche:
 - 1. die Erzeugung von Strom aus bestimmten erneuerbaren Quellen durch Marktprämie;
 - 2. die Errichtung und Erweiterung von bestimmten Anlagen zur Erzeugung von Strom aus erneuerbaren Quellen durch Investitionszuschüsse;
@@ -50,7 +50,7 @@ language_status: "official"
 - 2. Verordnung (EU) 2019/943 über den Elektrizitätsbinnenmarkt (Neufassung), ABl. Nr. L 158 vom 14.06.2019 S. 54.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40236655","since":"2021-07-28"} -->
+<!-- {"label":"§ 4","id":"NOR40278530","since":"2026-07-02","amended_by":"BGBl. I Nr. 47/2026"} -->
 
 **Ziele**
 § 4. (1) Als Beitrag zur Verwirklichung der Ziele des Pariser Klimaschutzabkommens 2015 und des Ziels der Europäischen Union, den Bruttoendenergieverbrauch der Union bis 2030 zu einem Anteil von mindestens 32% durch erneuerbare Energie zu decken, sowie im Bestreben, die Klimaneutralität Österreichs bis 2040 zur erreichen, ist es das Ziel dieses Bundesgesetzes,
@@ -62,7 +62,7 @@ language_status: "official"
 - 6. die Investitionssicherheit für bestehende und zukünftige Anlagen zur Erzeugung von erneuerbarem Gas zu gewährleisten;
 - 7. den Anteil von national produziertem erneuerbarem Gas am österreichischen Gasabsatz bis 2030 auf 5 TWh zu erhöhen;
 - 8. den Zusammenschluss von Bürgerinnen und Bürgern mit lokalen Behörden, kleinen und mittleren Unternehmen zu Erneuerbare-Energie-Gemeinschaften zu ermöglichen und die gemeinsame Nutzung der in der Gemeinschaft produzierten Energie zu fördern;
-- 9. die Errichtung und Modernisierung der erforderlichen Infrastruktur durch integrierte Planung zu unterstützen;
+(Anm.: Z 9 aufgehoben durch Art. 2 Z 4, BGBl. I Nr. 47/2026)
 - 10. die Anwendung von erneuerbarem Wasserstoff als Schlüsselelement zur Sektorkopplung und –integration zu forcieren.
 (2) Die Neuerrichtung, Erweiterung und Revitalisierung von Anlagen zur Erzeugung von Strom aus erneuerbaren Quellen sind in einem solchen Ausmaß zu unterstützen, dass der Gesamtstromverbrauch ab dem Jahr 2030 zu 100% national bilanziell aus erneuerbaren Energiequellen gedeckt wird.
 (3) Zur Erreichung des Ziels gemäß Abs. 2 sind ausreichende und jederzeit abrufbare Ausgleichs- und Regelenergiekapazitäten sowie, unter Berücksichtigung ökonomischer und ökologischer Möglichkeiten, netzbetriebsnotwendige Flexibilität anzustreben.
@@ -152,15 +152,15 @@ Dies gilt für Anlagen auf Basis von flüssigen Biobrennstoffen, für Anlagen au
 (4) Sofern eine durch Investitionszuschuss nach dem 2. Teil dieses Bundesgesetzes geförderte Photovoltaikanlage mit technischen Komponenten mit europäischer (EWR und Schweiz) Wertschöpfung oder ein durch Investitionszuschuss geförderter Stromspeicher aus europäischer (EWR und Schweiz) Wertschöpfung errichtet wird, kann mit Verordnung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Arbeit und Wirtschaft ein Zuschlag auf den Investitionszuschuss von bis zu 20% vorgesehen werden. Eine Differenzierung nach den relevanten technischen Komponenten bei Photovoltaikanlagen (zB Module, Wechselrichter) ist vorzusehen. Die in Art. 41 der Verordnung (EU) Nr. 651/2014 zur Feststellung der Vereinbarkeit bestimmter Gruppen von Beihilfen mit dem Binnenmarkt in Anwendung der Artikel 107 und 108 des Vertrages über die Arbeitsweise der Europäischen Union, ABl. Nr. L 187 vom 26.06.2014 S. 1, in der Fassung der Verordnung (EU) 2023/1315, ABl. Nr. L 167 vom 30.06.2023 S. 1, festgelegten Höchstgrenzen dürfen nicht überschritten werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40249495","since":"2022-12-31","amended_by":"BGBl. I Nr. 233/2022"} -->
+<!-- {"label":"§ 7","id":"NOR40278531","since":"2026-07-02","amended_by":"BGBl. I Nr. 47/2026"} -->
 
 **Anpassung der Fördermittel**
 § 7. (1) Übersteigen die für Förderungen nach dem 2. Teil dieses Bundesgesetzes und dem ÖSG 2012 erforderlichen jährlichen finanziellen Mittel im arithmetischen Mittel drei aufeinanderfolgender Kalenderjahre, wobei die Berechnung der erforderlichen finanziellen Mittel für das dritte Jahr jeweils auf einer Prognose nach dem EAGMonitoringbericht gemäß § 90 beruht, den Betrag von einer Milliarde Euro, sind die jährlichen Ausschreibungsvolumen, Vergabevolumen bzw. Fördermittel jeder Technologie und Förderart nach dem 2. Teil dieses Bundesgesetzes bis zum Jahr 2030 in Summe um jenen Prozentsatz zu kürzen, um den das arithmetische Mittel eine Milliarde Euro übersteigt. Die Kürzung ist zu gleichen Teilen auf die Folgejahre bis 2030 zu verteilen. Beim Ausmaß der Kürzung sind Verschiebungen gemäß Abs. 2, § 31 Abs. 3, § 36 Abs. 3, § 41 Abs. 3, § 46 Abs. 4, § 56 Abs. 13, § 56a Abs. 6, § 57 Abs. 7, § 57a Abs. 7 und Kürzungen gemäß Abs. 3 sowie Kürzungen und Verschiebungen gemäß Abs. 3a entsprechend zu berücksichtigen.
 (2) Wird eine Technologie nach diesem Bundesgesetz sowohl über die Gewährung von Marktprämien als auch über die Gewährung von Investitionszuschüssen gefördert, kann das jährliche Ausschreibungs- bzw. Vergabevolumen für diese Technologie im Ausmaß von maximal 30% reduziert werden, wenn die jährlich für Investitionszuschüsse zur Verfügung stehenden Fördermittel derselben Technologie im selben Ausmaß erhöht werden und umgekehrt.
 (3) Wird für eine Technologie der Zielwert gemäß § 4 Abs. 4 erreicht, können für diese Technologie im Folgejahr die im 2. Teil dieses Bundesgesetzes festgelegten jährlichen Ausschreibungsvolumen, Vergabevolumen bzw. Fördermittel reduziert werden.
-(3a) Um wirksame wettbewerbliche Ausschreibungen sicherzustellen, kann die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Arbeit und Wirtschaft ab Veröffentlichung des integrierten Netzinfrastrukturplans gemäß § 94 mit Verordnung das im 2. Teil, 1. Hauptstück, 2. Abschnitt dieses Bundesgesetzes festgelegte jährliche Ausschreibungsvolumen einer Technologie im Ausmaß von höchstens 50% für das jeweilige Folgejahr oder nachfolgende Jahre reduzieren, wenn in dieser Technologie
+(3a) Um wirksame wettbewerbliche Ausschreibungen sicherzustellen, kann die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Arbeit und Wirtschaft ab Veröffentlichung des integrierten Netzinfrastrukturplans gemäß § 94 in der Fassung vor der Novelle BGBl. I Nr. 47/2026 mit Verordnung das im 2. Teil, 1. Hauptstück, 2. Abschnitt dieses Bundesgesetzes festgelegte jährliche Ausschreibungsvolumen einer Technologie im Ausmaß von höchstens 50% für das jeweilige Folgejahr oder nachfolgende Jahre reduzieren, wenn in dieser Technologie
 - 1. die in einem Gebotstermin insgesamt eingereichte Gebotsmenge kleiner als das Ausschreibungsvolumen des Gebotstermins war und
-- 2. unter Berücksichtigung der Ergebnisse des EAGMonitoringberichts gemäß § 90, der Evaluierung gemäß § 91, der Berichte über die Ausschreibungen gemäß § 92, des Entwicklungsstands des integrierten Netzinfrastrukturplans gemäß § 94 und der Ergebnisse der vorangegangenen Gebotstermine dieser Technologie zukünftig eine Unterschreitung des Ausschreibungsvolumens zu erwarten ist.
+- 2. unter Berücksichtigung der Ergebnisse des EAGMonitoringberichts gemäß § 90, der Evaluierung gemäß § 91, der Berichte über die Ausschreibungen gemäß § 92, des Entwicklungsstands des integrierten Netzinfrastrukturplans und der Ergebnisse der vorangegangenen Gebotstermine dieser Technologie zukünftig eine Unterschreitung des Ausschreibungsvolumens zu erwarten ist.
 Das Ausmaß der Reduktion ist unter Berücksichtigung der Ergebnisse des EAGMonitoringberichts gemäß § 90 dem Ausschreibungsvolumen derselben Technologie oder anderer Technologien für das Folgejahr oder nachfolgende Jahre zuzuschlagen. Durch die Reduktion darf die Erreichung der in § 4 festgelegten Ziele nicht gefährdet werden.
 (4) Für die Berechnung der Kürzung und Erhöhung der Ausschreibungs- bzw. Vergabevolumen ist für Betriebsförderungen nach dem 2. Teil, 1. Hauptstück von folgenden durchschnittlichen jährlichen Volllaststunden auszugehen:
 - 1. Anlagen auf Basis von Biomasse 6 850 Volllaststunden;
@@ -174,10 +174,10 @@ Die durchschnittlichen jährlichen Volllaststunden können unter Berücksichtigu
 (6) Verschiebungen gemäß Abs. 2 und Kürzungen gemäß Abs. 3 sind für das betreffende Kalenderjahr bis zum 22. Jänner durch Verordnung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Arbeit und Wirtschaft festzulegen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40236660","since":"2021-07-28"} -->
+<!-- {"label":"§ 8","id":"NOR40278532","since":"2026-07-02","amended_by":"BGBl. I Nr. 47/2026"} -->
 
 **Auskunftspflicht**
-§ 8. Empfänger von Förderungen nach diesem Bundesgesetz, Elektrizitätsunternehmen und Erdgasunternehmen sind verpflichtet, der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie sowie sonstigen zuständigen Behörden jederzeit Einsicht in alle Unterlagen und Aufzeichnungen zu gewähren sowie Auskünfte über alle den jeweiligen Vollzugsbereich betreffende Sachverhalte zur Erfüllung der Aufgaben nach diesem Bundesgesetz, insbesondere der Ermittlung der Höhe der Marktprämien und der Erstellung des integrierten Netzinfrastrukturplans, zu erteilen. Diese Pflicht zur Duldung der Einsichtnahme und Erteilung der Auskunft besteht ohne konkreten Anlassfall auch dann, wenn diese Unterlagen oder Auskünfte zur Klärung oder zur Vorbereitung der Klärung entscheidungsrelevanter Sachverhalte in künftig durchzuführenden Verfahren erforderlich sind.
+§ 8. Empfänger von Förderungen nach diesem Bundesgesetz, Elektrizitätsunternehmen und Erdgasunternehmen sind verpflichtet, der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie sowie sonstigen zuständigen Behörden jederzeit Einsicht in alle Unterlagen und Aufzeichnungen zu gewähren sowie Auskünfte über alle den jeweiligen Vollzugsbereich betreffende Sachverhalte zur Erfüllung der Aufgaben nach diesem Bundesgesetz, insbesondere der Ermittlung der Höhe der Marktprämien, zu erteilen. Diese Pflicht zur Duldung der Einsichtnahme und Erteilung der Auskunft besteht ohne konkreten Anlassfall auch dann, wenn diese Unterlagen oder Auskünfte zur Klärung oder zur Vorbereitung der Klärung entscheidungsrelevanter Sachverhalte in künftig durchzuführenden Verfahren erforderlich sind.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40236661","since":"2022-01-01"} -->
@@ -1172,12 +1172,13 @@ Die Verordnung hat eine rasche, einfache und verwaltungsökonomische Abwicklung 
 (3) Die EAGFörderabwicklungsstelle hat die Mittel für Tätigkeiten gemäß § 65 vierteljährlich an die Servicestelle für erneuerbare Gase zu überweisen.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40249532","since":"2022-12-31","amended_by":"BGBl. I Nr. 233/2022"} -->
+<!-- {"label":"§ 78","id":"NOR40278533","since":"2026-07-02","amended_by":"BGBl. I Nr. 47/2026"} -->
 
 **Zuweisung von Technologiefördermitteln an die Länder**
 § 78. (1) Den Ländern ist zur Förderung der Erzeugung von Energie aus erneuerbaren Quellen ein Betrag von acht Millionen Euro jährlich zur Verfügung zu stellen. Davon sind vier Millionen Euro nach dem Verhältnis der Abgabe von elektrischer Energie aus öffentlichen Netzen an Endverbraucher im jeweiligen Land in einem Kalenderjahr und vier Millionen Euro im Verhältnis des jährlichen Zubaus an Erzeugungsleistung von Anlagen zur Erzeugung von Strom aus erneuerbaren Quellen gegenüber dem jährlichen Gesamtzubau zu bemessen.
 (2) Die Mittel gemäß Abs. 1 sind zusätzlich zu den Förderungen nach diesem Bundesgesetz so einzusetzen, dass sie zur Erreichung der Ziele gemäß § 4 beitragen. Eine weitere Eingrenzung des Verwendungszwecks kann bei mangelhafter Erreichung der Ziele gemäß § 4 durch Verordnung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Arbeit und Wirtschaft erfolgen.
 (3) Über den Einsatz dieser Mittel ist von jedem Land getrennt an die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie sowie an die Regulierungsbehörde bis spätestens 30. Juni des Folgejahres ein schriftlicher Bericht vorzulegen und zu veröffentlichen. In diesem Bericht sind jedenfalls die unterstützten Projekte mit ihrer Leistung, Technologie und jährlichen Erzeugungsmenge und Treibhausgaseinsparungen jeweils mit Angabe des Unterstützungsausmaßes anzugeben. Die Treibhausgaseinsparungen sind vorab von einer nach dem Akkreditierungsgesetz 2012 (AkkG 2012), BGBl. I Nr. 28/2012, für relevante Fachgebiete zugelassenen Überwachungs-, Prüf- oder Zertifizierungsstelle zu bestätigen. Bei unvollständiger oder mangelhafter Berichterstattung hat die Auszahlung weiterer Technologiefördermittel bis zur Vorlage eines ordnungsgemäßen Berichts zu unterbleiben.
+(4) Ergibt sich aus den jährlich ab 2027 vorzulegenden Fortschrittsberichten gemäß § 53 Abs. 2 des Erneuerbaren-Ausbau-Beschleunigungsgesetzes (EABG), BGBl. I Nr. 47/2026, dass ein Land die in Anhang 3 des EABG festgelegten Erzeugungsbeitragswerte nicht erreicht, so sind die Mittel gemäß Abs. 1 für das darauffolgende Kalenderjahr zur Gänze auszusetzen. Eine neuerliche Zuerkennung der Mittel erfolgt erst dann, wenn aus dem darauffolgenden Fortschrittsbericht des betreffenden Landes hervorgeht, dass die Erzeugungsbeitragswerte gemäß Anhang 3 des EABG erreicht werden.
 
 ## § 79
 <!-- {"label":"§ 79","id":"NOR40242346","since":"2022-02-15","amended_by":"BGBl. I Nr. 7/2022"} -->
@@ -1405,63 +1406,6 @@ Die Netzbetreiber, die Regulierungsbehörde, Betreiber oder teilnehmende Berecht
 - 9. die Rechtsgrundlage, aufgrund derer die Förderung gewährt wurde.
 Die EAGFörderabwicklungsstelle hat die genannten Informationen in einem Tabellenkalkulationsformat zu veröffentlichen, das es ermöglicht, Daten zu suchen, zu extrahieren und problemlos im Internet zu veröffentlichen. Sie hat die veröffentlichten Informationen mindestens zehn Jahre ohne Einschränkungen öffentlich zugänglich und einsehbar zu halten.
 
-## § 94
-<!-- {"label":"§ 94","id":"NOR40236748","since":"2021-07-28"} -->
-
-**9. Teil**
-**Integrierter österreichischer Netzinfrastrukturplan**
-**Integrierter Netzinfrastrukturplan (NIP)**
-§ 94. (1) Zur Verwirklichung der Zieldimensionen der Energieunion hat die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie einen integrierten Netzinfrastrukturplan zu erstellen, der als begleitende Maßnahme nach der Verordnung (EU) 2018/1999 auszurichten und einer strategischen Umweltprüfung gemäß §§ 95 und 96 zu unterziehen ist.
-(2) Der integrierte Netzinfrastrukturplan soll – unbeschadet der Kompetenzen der Länder – vor allem nach Maßgabe folgender Grundsätze ausgestaltet werden:
-- 1. Für den langfristigen und kontinuierlichen Erhalt der Versorgungssicherheit ist eine frühzeitige und laufende Modernisierung der Energieinfrastruktur, vornehmlich durch eine verbesserte Koordinierung des Netzausbaus mit dem Ausbau von Anlagen zur Erzeugung und Speicherung von Strom und Gas aus erneuerbaren Quellen, anzustreben.
-- 2. Durch zusammenschauende Betrachtung sollen bei der Planung, Errichtung und dem Betrieb von Infrastruktur spezifische Wechselwirkungen und Synergien zwischen Energieträgern, Erzeugungs- und Verbrauchssektoren genutzt werden.
-- 3. Im Zuge der Planung der erforderlichen Energieinfrastruktur sollen die Umweltprüfung gemäß § 95 durchgeführt und insbesondere Aspekte des Boden-, Gewässer- und Naturschutzes, der Raumordnung und des Verkehrs verstärkt berücksichtigt werden.
-- 4. Im Sinne der Leistbarkeit und Wettbewerbsfähigkeit für Haushalte und Unternehmen sollen die Kosten der Energieinfrastruktur in einem angemessenen Verhältnis zu ihrem Nutzen stehen.
-- 5. Um die Akzeptanz von Maßnahmen zur Errichtung der erforderlichen Energieinfrastruktur zu erhöhen, sollen alle interessierten Personen frühzeitig in die Planung eingebunden werden und entsprechende Informationen erhalten.
-(3) Der integrierte Netzinfrastrukturplan hat – unbeschadet der den Ländern zustehenden Planungsbefugnisse – mindestens folgende Inhalte und Maßnahmen zu umfassen:
-- 1. eine Bestandsaufnahme der Energieinfrastruktur unter Aufschlüsselung der Beiträge erneuerbarer Energieträger und –technologien;
-- 2. eine auf Z 1 aufbauende Abschätzung zukünftiger Entwicklungen der Energieinfrastruktur sowie der Energienachfrage, einschließlich erforderlicher Maßnahmen im Lichte der weitergehenden Dekarbonisierung des Energiesystems sowie der saisonalen Flexibilisierung und Speicherung von Strom aus erneuerbaren Energieträgern; die Bereitstellung der benötigten erneuerbaren Energie für die gesamte Volkswirtschaft in der entsprechenden Qualität und Form ist ein wesentliches Element der Planung;
-- 3. eine Abschätzung der zukünftigen Netzentwicklung elektrischer Leitungsanlagen auf Ebene der Übertragungsnetze, wobei auf eine Abstimmung mit anderen Fachplanungen zur Vermeidung oder Verringerung von Nutzungskonflikten und auf den aktuellen Forschungs- und Entwicklungsstand technologischer Varianten, einschließlich Erdverkabelungen gemäß §§ 40 Abs. 1a und 40a ElWOG 2010, zu achten ist.
-- 4. Informationen in Bezug auf Wechselwirkungen und Synergien zwischen den relevanten Energieträgern, Erzeugungs- und Verbrauchssektoren;
-- 5. eine Darstellung von Regionen, die aus energiewirtschaftlicher Sicht ein hohes Potenzial für die Errichtung von Anlageninfrastruktur zur Erzeugung, Speicherung und Konversion sowie zum Transport von Energieträgern aufweisen.
-Maßnahmen im Sinne dieses Absatzes sind insbesondere im Elektrizitätsbereich der Ausbau der Übertragungsnetzinfrastruktur sowie im Gasbereich der Ausbau der Fernleitungsnetzinfrastruktur und der Netzinfrastruktur der Netzebenen 1 bis 2.
-(4) Inhalte und Maßnahmen, die in den Zuständigkeitsbereich der Länder oder Gemeinden fallen, können nach entsprechender Akkordierung in den integrierten Netzinfrastrukturplan aufgenommen werden. Inhalte von sonstigen Plänen und Programmen, welche gemäß der Richtlinie 2001/42/EG über die Prüfung der Umweltauswirkungen bestimmter Pläne und Programme, ABl. Nr. L 197 vom 21.07.2001 S. 30, einer Umweltprüfung unterzogen werden müssen, dürfen nur dann in den integrierten Netzinfrastrukturplan aufgenommen werden, wenn die Umweltprüfung bereits auf Gemeinde-, Landes- oder Bundesebene von der zuständigen Behörde durchgeführt wurde. Diese Inhalte sind keiner Umweltprüfung nach § 95 zu unterziehen.
-(5) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat bei Erstellung des integrierten Netzinfrastrukturplans den gemäß § 37 ElWOG 2010 erstellten Netzentwicklungsplan, den gemäß § 63 GWG 2011 erstellten koordinierten Netzentwicklungsplan und die gemäß § 22 GWG 2011 erstellte langfristige und integrierte Planung sowie die Daten über potentielle Einspeisepunkte bzw. Eignungszonen für erneuerbare Gase gemäß § 18 Abs. 1 Z 12a GWG 2011 zu berücksichtigen.
-(6) Soweit dies zur Erstellung des integrierten Netzinfrastrukturplans erforderlich ist, sind der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie gemäß § 8 Einsicht in alle relevanten Unterlagen und Aufzeichnungen zu gewähren sowie Auskünfte über alle einschlägigen Sachverhalte zu erteilen. Die Bundesministerin kann außerdem auf alle bei den Landesregierungen vorhandenen Daten zurückgreifen, soweit diese zur Erstellung des integrierten Netzinfrastrukturplans erforderlich sind. Dies gilt auch für Daten, die bei mit behördlichen Aufgaben beliehenen Unternehmen und Institutionen auf Grund gesetzlich vorgesehener Erhebungen vorhanden sind. Personenbezogene Daten können im integrierten Netzinfrastrukturplan und zum Zweck der durchzuführenden Umweltprüfung, Öffentlichkeitsbeteiligung und Konsultation nach §§ 95 und 96 im Einklang mit den datenschutzrechtlichen Bestimmungen verarbeitet und veröffentlicht werden.
-(7) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann nach den Grundsätzen der Zweckmäßigkeit und Sparsamkeit zur Erfüllung der Aufgaben gemäß §§ 94 bis 96 Sachverständige beiziehen und sich sonstiger Experten, beliehener Unternehmen und Institutionen bedienen.
-(8) Der integrierte Netzinfrastrukturplan ist auf einen Planungszeitraum von zehn Jahren auszulegen, bis zum 30. Juni 2023 zu veröffentlichen, danach alle fünf Jahre zu aktualisieren und auf der Internetseite des Bundesministeriums für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zu veröffentlichen.
-(9) Anhängige Genehmigungsverfahren bleiben von diesem Bundesgesetz unberührt, wenn zum Zeitpunkt des Inkrafttretens dieser Bestimmung bereits ein Vorverfahren gemäß § 4 UVPG 2000 oder ein Genehmigungsverfahren gemäß §§ 5 ff UVPG 2000 eingeleitet wurde und eine strategische Umweltprüfung – unter unmittelbarer Anwendung der Richtlinie 2001/42/EG über die Prüfung der Umweltauswirkungen bestimmter Pläne und Programme, ABl. Nr. L 197 vom 21.07.2001 S 30, hinsichtlich der anzuwendenden Planungsinhalte – durchgeführt wurde oder wird.
-
-## § 95
-<!-- {"label":"§ 95","id":"NOR40236749","since":"2021-07-28"} -->
-
-**Strategische Umweltprüfung und Öffentlichkeitsbeteiligung**
-§ 95. (1) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat eine Prüfung der erheblichen Umweltauswirkungen der geplanten Maßnahmen des integrierten Netzinfrastrukturplans durchzuführen und nach Konsultation der Umweltstellen gemäß Abs. 3 einen Umweltbericht nach Anlage 1, Teil 2 zu erstellen. In diesem Bericht werden die voraussichtlichen erheblichen Auswirkungen der Umsetzung des integrierten Netzinfrastrukturplans auf die Umwelt und mögliche Alternativen, welche die Ziele und den geografischen Anwendungsbereich des integrierten Netzinfrastrukturplans berücksichtigen, ermittelt, beschrieben und bewertet.
-(2) Der Umweltbericht enthält Angaben gemäß Anlage 1, Teil 2, die vernünftigerweise verlangt werden können, und berücksichtigt den gegenwärtigen Wissensstand und aktuelle Prüfmethoden, den Inhalt und den Detaillierungsgrad des integrierten Netzinfrastrukturplans, dessen Stellung im Entscheidungsprozess sowie das Ausmaß, in dem bestimmte Aspekte zur Vermeidung von Mehrfachprüfungen auf den unterschiedlichen Ebenen dieses Prozesses am besten geprüft werden können. Vor Erstellung des Umweltberichts ist zu prüfen, welche Behörden und Stellen auf Bundes- und Landesebene in ihrem umweltbezogenen Aufgabenbereich von den durch die Durchführung des integrierten Netzinfrastrukturplans verursachten Umweltauswirkungen betroffen sind. Dazu gehören jedenfalls die gemäß Abs. 3 genannten Umweltstellen. Zur Festlegung des Umfangs und des Detaillierungsgrades des Umweltberichts zum integrierten Netzinfrastrukturplan sowie zur Identifizierung der zu berücksichtigenden Pläne für die Prüfung kumulativer Effekte wird den betroffenen Behörden und Stellen die Möglichkeit zur Abgabe einer Stellungnahme eingeräumt, wobei eine Frist von vier Wochen vorzusehen ist.
-(3) Umweltstellen kommen im Zuge der Prüfung der erheblichen Umweltauswirkungen besondere Beteiligungsrechte zu und umfassen die Behörden, die in ihrem umweltbezogenen Aufgabenbereich von den durch die Durchführung des integrierten Netzinfrastrukturplans verursachten Umweltauswirkungen betroffen sind, die Umweltanwälte der betroffenen Länder gemäß § 2 Abs. 4 UVPG 2000, anerkannte Umweltorganisationen gemäß § 19 Abs. 1 Z 7 UVPG 2000 sowie die Standortanwälte gemäß § 2 Abs. 6 UVPG 2000.
-(4) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat den Entwurf des integrierten Netzinfrastrukturplans und den Umweltbericht auf der Internetseite des Bundesministeriums für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zu veröffentlichen; dies ist in geeigneter Form und auf der Internetseite des Bundesministeriums für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie bekannt zu machen. In der Bekanntmachung ist darauf hinzuweisen, dass jede Behörde, die in ihrem umweltbezogenen Aufgabenbereich von den durch die Durchführung des integrierten Netzinfrastrukturplans verursachten Umweltauswirkungen betroffen ist, jede sonstige Umweltstelle gemäß Abs. 3 sowie jede interessierte Person innerhalb von acht Wochen ab dem Zeitpunkt der Bekanntmachung beim Bundesministerium für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie eine schriftliche Stellungnahme abgeben kann. Dem Energiebeirat (§ 20 des Energie-Control-Gesetzes) sind der Entwurf des integrierten Netzinfrastrukturplans und der Umweltbericht zur Stellungnahme zu übermitteln. Der Umweltbericht und die eingelangten Stellungnahmen sind bei der Erarbeitung des integrierten Netzinfrastrukturplans zu berücksichtigen.
-(5) Nach der durchgeführten strategischen Umweltprüfung hat die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie eine zusammenfassende Erklärung über die Prüfung der erheblichen Umweltauswirkungen sowie den Umweltbericht gemeinsam mit dem integrierten Netzinfrastrukturplan auf der Internetseite des Bundesministeriums für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zu veröffentlichen. In der zusammenfassenden Erklärung ist darzulegen,
-- 1. wie die Umwelterwägungen in den Plan einbezogen wurden,
-- 2. wie der Umweltbericht, die eingelangten Stellungnahmen und gegebenenfalls die Ergebnisse grenzüberschreitender Konsultationen gemäß § 96 berücksichtigt wurden,
-- 3. aus welchen Gründen und nach Abwägung welcher geprüften Alternativen die Erstellung des Plans erfolgt ist und
-- 4. welche Maßnahmen zur Überwachung der erheblichen Auswirkungen der Umsetzung des integrierten Netzinfrastrukturplans auf die Umwelt vorgesehen sind.
-(6) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat auf Grundlage der Angaben im Umweltbericht erforderliche Überwachungsmaßnahmen im Hinblick auf die erheblichen Auswirkungen der Umsetzung des integrierten Netzinfrastrukturplans festzulegen, um unter anderem frühzeitig unvorhergesehene negative Auswirkungen ermitteln zu können und erforderlichenfalls geeignete Abhilfemaßnahmen zu ergreifen. Die Ergebnisse der Überwachung sind bei der Aktualisierung des integrierten Netzinfrastrukturplans zu berücksichtigen.
-(7) Werden nur geringfügige Änderungen des integrierten Netzinfrastrukturplans vorgenommen, hat unter Berücksichtigung der Kriterien der Anlage 1, Teil 1 eine Prüfung zu erfolgen, ob die Umsetzung dieser Änderungen voraussichtlich erhebliche Umweltauswirkungen haben wird. Sofern die Umsetzung der Änderungen voraussichtlich erhebliche Umweltauswirkungen hat, ist neuerlich eine strategische Umweltprüfung durchzuführen.
-(8) Wenn keine Umweltprüfung durchgeführt wird, hat die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie die Ergebnisse der Prüfung gemäß Abs. 7 einschließlich der Gründe für die Entscheidung, keine Umweltprüfung durchzuführen, auf der Internetseite des Bundesministeriums für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zu veröffentlichen.
-(9) Für nach Abs. 1 bis 8 erbrachte Aufwendungen gebührt kein Kostenersatz.
-
-## § 96
-<!-- {"label":"§ 96","id":"NOR40236750","since":"2021-07-28"} -->
-
-**Grenzüberschreitende Konsultationen bei einer strategischen Umweltprüfung**
-§ 96. (1) Wenn
-- 1. die Umsetzung eines integrierten Netzinfrastrukturplans voraussichtlich erhebliche Auswirkungen (nach Anlage 1, Teil 1) auf die Umwelt eines anderen Staates haben wird oder
-- 2. ein von den Auswirkungen der Durchführung eines integrierten Netzinfrastrukturplans voraussichtlich erheblich betroffener Staat ein diesbezügliches Ersuchen stellt,
-hat die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie diesem Staat spätestens zum jeweiligen Zeitpunkt der Bekanntmachung den Umweltbericht und den Entwurf des integrierten Netzinfrastrukturplans zu übermitteln. Dem anderen Staat ist bei der Übermittlung des Umweltberichts eine angemessene Frist für die Mitteilung, ob er an der Umweltprüfung teilnehmen will, einzuräumen.
-(2) Dem anderen Staat ist eine angemessene Frist einzuräumen, damit er den in ihrem umweltbezogenen Aufgabenbereich betroffenen Behörden und der Öffentlichkeit Gelegenheit zur Stellungnahme einräumen kann. Erforderlichenfalls sind Konsultationen über die voraussichtlichen grenzüberschreitenden Auswirkungen auf die Umwelt, welche die Durchführung des integrierten Netzinfrastrukturplans hat, und über die geplanten Maßnahmen zur Verminderung oder Vermeidung solcher Auswirkungen durchzuführen. Für die Konsultationen ist ein angemessener Zeitrahmen mit dem anderen Staat zu vereinbaren. Dem anderen Staat sind der veröffentlichte integrierte Netzinfrastrukturplan und die Erklärung gemäß § 95 Abs. 5 zu übermitteln.
-(3) Wird im Rahmen der Erstellung eines Plans oder Programms im Bereich der Energiewirtschaft in einem anderen Staat der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie der Umweltbericht oder der Entwurf des Plans oder Programms übermittelt, so sind die Landeshauptmänner jener Bundesländer zu informieren, auf deren Umwelt die Durchführung des Plans bzw. Programms erhebliche Auswirkungen (nach Anlage 1, Teil 1) haben könnte. Die für die Vollziehung zuständigen Behörden haben die betroffene Öffentlichkeit im Auflageverfahren im Sinne des § 95 Abs. 4 einzubeziehen. Die eingelangten Stellungnahmen sind dem anderen Staat zu übermitteln; erforderlichenfalls sind Konsultationen mit dem anderen Staat zu führen.
-(4) Unter Staat im Sinne der Abs. 1 bis 3 ist ein Mitgliedstaat der Europäischen Union oder eine Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum zu verstehen.
-
 ## § 97
 <!-- {"label":"§ 97","id":"NOR40236751","since":"2021-07-28"} -->
 
@@ -1529,7 +1473,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 10 000 Euro zu
 - 5. im Übrigen die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR40272208","since":"2025-11-01","amended_by":"BGBl. I Nr. 69/2025"} -->
+<!-- {"label":"§ 103","id":"NOR40278534","since":"2026-07-02","amended_by":"BGBl. I Nr. 47/2026"} -->
 
 **Inkrafttreten**
 § 103. (1) (Verfassungsbestimmung) Die Bestimmungen dieses Bundesgesetzes treten, soweit nicht anderes bestimmt wird, mit dem der Kundmachung folgenden Tag in Kraft.
@@ -1554,6 +1498,9 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 10 000 Euro zu
 - 1. (Verfassungsbestimmung) § 1 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 - 2. § 6a Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (13) (Verfassungsbestimmung) Die §§ 1, 6, 17a samt Überschrift, 53, 58 und 71 in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(13) Für das Inkrafttreten des Art. 2 des Bundesgesetzes BGBl. I Nr. 47/2026 gilt Folgendes:
+- 1. (Verfassungsbestimmung) § 1 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2026 tritt mit Ablauf des Tages der Kundmachung in Kraft.
+- 2. Das Inhaltsverzeichnis, § 2 Abs. 1 Z 6, § 7 Abs. 3a, § 8 und § 78 Abs. 4 treten mit Ablauf des Tages der Kundmachung in Kraft; gleichzeitig treten § 2 Abs. 1 Z 7, § 4 Abs. 1 Z 9, der 9. Teil und die Anlage 1 außer Kraft.
 (_________________
 Anm. 1: gemäß BGBl. I Nr. 13/2022 ist der Zeitpunkt der 1.1.2022)
 
@@ -1562,41 +1509,3 @@ Anm. 1: gemäß BGBl. I Nr. 13/2022 ist der Zeitpunkt der 1.1.2022)
 
 **Inkrafttretensbestimmung der EAG-Novelle BGBl. I Nr. 181/2021**
 § 103a. (Verfassungsbestimmung) § 1 und § 71 treten mit dem der Kundmachung folgenden Tag in Kraft.
-
-## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40236757","since":"2021-07-28"} -->
-
-**Anlage 1**
-**Strategische Umweltprüfung**
-**Teil 1, Erheblichkeit von Umweltauswirkungen**
-Kriterien für die Bestimmung der voraussichtlichen Erheblichkeit von Umweltauswirkungen sind:
-- 1. Merkmale der Pläne und Programme, insbesondere in Bezug auf
-  - a) das Ausmaß, in dem der Plan oder das Programm für Projekte und andere Tätigkeiten in Bezug auf Standort, Art, Größe und Betriebsbedingungen oder durch die Inanspruchnahme von Ressourcen einen Rahmen setzt;
-  - b) das Ausmaß, in dem der Plan oder das Programm andere Pläne und Programme — einschließlich solcher in einer Planungs- oder Programmhierarchie — beeinflusst;
-  - c) die Bedeutung des Plans oder des Programms für die Einbeziehung der Umwelterwägungen, insbesondere im Hinblick auf die Förderung der nachhaltigen Entwicklung;
-  - d) die für den Plan oder das Programm relevanten Umweltprobleme;
-  - e) die Bedeutung des Plans oder Programms für die Durchführung der Umweltvorschriften der Gemeinschaft (z. B. Pläne und Programme betreffend die Abfallwirtschaft oder den Gewässerschutz);
-- 2. Merkmale der Auswirkungen und der voraussichtlich betroffenen Gebiete, insbesondere in Bezug auf
-  - a) die Wahrscheinlichkeit, Dauer, Häufigkeit und Umkehrbarkeit der Auswirkungen;
-  - b) den kumulativen Charakter der Auswirkungen;
-  - c) den grenzüberschreitenden Charakter der Auswirkungen;
-  - d) die Risiken für die menschliche Gesundheit oder die Umwelt (z. B. bei Unfällen);
-  - e) den Umfang und die räumliche Ausdehnung der Auswirkungen (geographisches Gebiet und Anzahl der voraussichtlich betroffenen Personen);
-  - f) die Bedeutung und die Sensibilität des voraussichtlich betroffenen Gebiets aufgrund folgender Faktoren:
-    - aa) besondere natürliche Merkmale oder kulturelles Erbe,
-    - bb) Überschreitung der Umweltqualitätsnormen oder der Grenzwerte,
-    - cc) intensive Bodennutzung;
-  - g) die Auswirkungen auf Gebiete oder Landschaften, deren Status als national, unionsrechtlich oder international geschützt anerkannt ist.
-**Teil 2, Umweltbericht**
-In den Umweltbericht nach § 95 sind folgende Informationen aufzunehmen:
-- 1. eine Kurzdarstellung des Inhalts und der wichtigsten Ziele des integrierten Netzinfrastrukturplans sowie der Beziehung zu anderen relevanten Plänen und Programmen;
-- 2. die relevanten Aspekte des derzeitigen Umweltzustands und dessen voraussichtliche Entwicklung bei Nichtdurchführung des Plans;
-- 3. die Umweltmerkmale der Gebiete, die voraussichtlich erheblich beeinflusst werden;
-- 4. sämtliche derzeitigen für den Plan relevanten Umweltprobleme unter besonderer Berücksichtigung der Probleme, die sich auf Gebiete mit einer speziellen Umweltrelevanz beziehen, wie etwa die gemäß der Richtlinie 2009/147/EG oder der Richtlinie 92/43/EWG ausgewiesenen Gebiete;
-- 5. die auf internationaler Ebene oder Unionsebene oder auf der Ebene der Mitgliedstaaten festgelegten Ziele des Umweltschutzes, die für den Plan von Bedeutung sind, und die Art, wie diese Ziele und alle Umwelterwägungen bei der Ausarbeitung des Plans berücksichtigt wurden;
-- 6. die voraussichtlichen erheblichen Umweltauswirkungen, einschließlich der Auswirkungen auf Aspekte wie die biologische Vielfalt, die Bevölkerung, die Siedlungsentwicklung, die Gesundheit des Menschen, Fauna, Flora, Boden, Wasser, Luft, klimatische Faktoren, Sachwerte, das kulturelle Erbe einschließlich der architektonisch wertvollen Bauten und der archäologischen Schätze, die Landschaft und die Wechselbeziehung zwischen den genannten Faktoren;
-- 7. die Maßnahmen, die geplant sind, um erhebliche negative Umweltauswirkungen auf Grund der Durchführung des Plans zu verhindern, zu verringern und soweit wie möglich auszugleichen;
-- 8. eine Kurzdarstellung der Gründe für die Wahl der geprüften Alternativen und eine Beschreibung, wie die Umweltprüfung vorgenommen wurde, einschließlich etwaiger Schwierigkeiten bei der Zusammenstellung der erforderlichen Informationen (zum Beispiel technische Lücken oder fehlende Kenntnisse);
-- 9. eine Beschreibung der geplanten Maßnahmen zur Überwachung der Durchführung des Plans;
-- 10. eine nichttechnische Zusammenfassung der oben beschriebenen Informationen;
-- 11. eine Beschreibung und Bewertung der vernünftigen Alternativen und ihrer Umweltauswirkungen, insbesondere ein Trendszenario und mindestens zwei ebenso plausible Kontrastszenarien für die künftige Energieerzeugung, auf deren Grundlage alternative Planelemente entwickelt und geprüft werden können.
