@@ -199,7 +199,7 @@ gemäß BGBl. II Nr. 247/2025 Anpassungsfaktor für 2026: 1,027)
 § 8p. § 113a Abs. 18 des Kriegsopferversorgungsgesetzes 1957 ist anzuwenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40263638","since":"2024-07-19","amended_by":"BGBl. I Nr. 99/2024"} -->
+<!-- {"label":"§ 9","id":"NOR40278489","since":"2026-07-02","amended_by":"BGBl. I Nr. 45/2026"} -->
 
 § 9. (1) Dieses Bundesgesetz tritt mit 1. August 1973 in Kraft.
 (2) § 8b in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 tritt mit 1. Jänner 1998 in Kraft.
@@ -215,6 +215,7 @@ gemäß BGBl. II Nr. 247/2025 Anpassungsfaktor für 2026: 1,027)
 (8) Die §§ 3 Abs. 2 und 3 sowie 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013 treten mit 1. Jänner 2014 in Kraft.
 (9) § 3 Abs. 3 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
 (10) § 8p in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2024 tritt mit 1. Jänner 2024 in Kraft.
+(11) § 3 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2026 tritt mit 1. September 2026 in Kraft.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12131787","since":"1992-01-01","amended_by":"BGBl. Nr. 278/1991"} -->
