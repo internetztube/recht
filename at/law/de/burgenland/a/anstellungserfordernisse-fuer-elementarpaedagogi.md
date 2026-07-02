@@ -13,7 +13,7 @@ language_status: "official"
 # Anstellungserfordernisse für Elementarpädagoginnen und Elementarpädagogen und Erzieherinnen und Erzieher
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40026995","since":"2024-10-01","amended_by":"LGBl. Nr. 60/2024"} -->
+<!-- {"label":"§ 1","id":"LBG40029490","since":"2026-07-02","amended_by":"LGBl. Nr. 52/2026"} -->
 
 **§ 1**
 **Anstellungserfordernisse**
@@ -25,7 +25,9 @@ language_status: "official"
   - d) Absolvierung des Hochschullehrgangs „Elementarpädagogik“ im Ausmaß von 60 ECTS an einer Pädagogischen Hochschule oder
   - e) Absolvierung des Hochschullehrgangs „Quereinstieg Elementarpädagogik“ im Ausmaß von 120 ECTS an einer Pädagogischen Hochschule oder
   - f) Absolvierung eines Masterstudiums „Elementarpädagogik“ im Ausmaß von 120 ECTS an einer Universität oder Hochschule oder
-  - g) Absolvierung eines Universitätslehrgangs „Elementarpädagogik“ im Ausmaß von 120 ECTS;
+  - g) Absolvierung eines Universitätslehrgangs oder Hochschullehrgangs „Elementarpädagogik“ im Ausmaß von 120 ECTS oder
+  - h) Absolvierung eines ordentlichen Bachelorstudiums „Elementarpädagogik“ im Ausmaß von 180 ECTS, sofern die Ausbildung bis längstens zum 1. Oktober 2029 begonnen wird, oder
+  - i) Absolvierung eines außerordentlichen Bachelorstudiums (Bachelor Professional) „Elementarpädagogik“ im Ausmaß von 180 ECTS an einer anerkannten inländischen postsekundären Bildungseinrichtung, sofern die Ausbildung bis längstens zum 1. Oktober 2029 begonnen wird;
 - 2. für Inklusive Elementarpädagoginnen und Elementarpädagogen die erfolgreiche Ablegung eines der folgenden Ausbildungsabschlüsse:
   - a) Diplomprüfung für Sonderkindergärten und Frühförderung oder
   - b) Befähigungsprüfung für Sonderkindergärtnerinnen oder Befähigungsprüfung für Sonderkindergärten und Frühförderung oder
@@ -134,7 +136,7 @@ Den in § 3a genannten Ausbildungsnachweisen sind Nachweise über Ausbildungen o
 Eine in einem anderen Bundesland ausgesprochene Anerkennung von Ausbildungsnachweisen im Sinne des § 3a entspricht der Anerkennung nach diesem Gesetz.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40029333","since":"2026-05-13","amended_by":"LGBl. Nr. 40/2026"} -->
+<!-- {"label":"§ 4","id":"LBG40029491","since":"2026-07-02","amended_by":"LGBl. Nr. 52/2026"} -->
 
 **§ 4**
 **Außerkrafttreten und Inkrafttreten**
@@ -147,6 +149,7 @@ Eine in einem anderen Bundesland ausgesprochene Anerkennung von Ausbildungsnachw
 (7) § 5 in der Fassung des Gesetzes LGBl. Nr. 16/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (8) § 1 Abs. 1 und § 3a Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 60/2024 treten mit 1. Oktober 2024 in Kraft.
 (9) § 5 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 40/2026 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(10) § 1 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 52/2026 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 5
 <!-- {"label":"§ 5","id":"LBG40029334","since":"2026-05-13","amended_by":"LGBl. Nr. 40/2026"} -->
