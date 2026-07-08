@@ -82,12 +82,12 @@ Es steht jedoch der Bundesregierung frei, auch solche Strecken oder Streckenteil
 (11) In der Verordnung nach Abs. 1 ist vorzusehen, dass diese spätestens zehn Jahre nach ihrem Inkrafttreten außer Kraft tritt. Abs. 10 bleibt unberührt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40048292","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
+<!-- {"label":"§ 6","id":"NOR40278990","since":"2026-07-08","amended_by":"BGBl. I Nr. 51/2026"} -->
 
 § 6. (1) Der Landeshauptmann hat in einem Enteignungsbescheid (§§ 2 und 3 des Eisenbahnenteignungsgesetzes 1954) für den Bau einer Hochleistungsstrecke zugleich mit Gegenstand und Umfang der Enteignung die Höhe der Entschädigung unter Setzung einer angemessenen Leistungsfrist festzusetzen. Die Höhe der Entschädigung ist auf Grund einer Sachverständigenschätzung nach den Bestimmungen des Eisenbahnenteignungsgesetzes 1954 zu ermitteln. Im Falle eines Übereinkommens über die Höhe der Entschädigung tritt im Enteignungsbescheid an die Stelle der Entscheidung über die Entschädigung die Beurkundung des Übereinkommens. Die Leistungsfrist beginnt mit der Rechtskraft des Enteignungsbescheides.
 (2) Eine Berufung bezüglich der Höhe der nach Abs. 1 festgesetzten Entschädigung ist unzulässig, doch steht es jedem der beiden Teile frei, binnen drei Monaten nach Rechtskraft des Enteignungsbescheides die Entscheidung über die Höhe der Entschädigung bei jenem Landesgericht zu begehren, in dessen Sprengel sich der Gegenstand der Enteignung befindet. Auf das Recht zur Anrufung des Gerichtes sind die Parteien hinzuweisen. Mit der Anrufung des Gerichtes tritt die verwaltungsbehördliche Entscheidung über die Entschädigung außer Kraft. Der Antrag auf gerichtliche Festsetzung der Entschädigung kann ohne Zustimmung des Antraggegners nicht zurückgenommen werden. Bei Zurücknahme des Antrages gilt die im Enteignungsbescheid festgesetzte Entschädigung als vereinbart.
 (3) Der Vollzug des rechtskräftigen Enteignungsbescheides kann jedoch nicht gehindert werden, sobald der vom Landeshauptmann ermittelte Entschädigungsbetrag, soweit ihn das Eisenbahnunternehmen noch nicht geleistet hat, gerichtlich erlegt ist.
-(4) Für die Rückübereignung sind die Regelungen nach § 20a des Bundesstraßengesetzes 1971 sinngemäß anzuwenden, wenn der für eine Hochleistungsstrecke enteignete Gegenstand ganz oder zum Teil nicht für den Enteignungszweck verwendet wird.
+(Anm.: Abs. 4 aufgehoben durch VfGH, BGBl. I Nr. 51/2026)
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40272755","since":"2025-12-13","amended_by":"BGBl. I Nr. 85/2025"} -->
