@@ -13,13 +13,13 @@ language_status: "official"
 # Herkunftsländer-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40243299","since":"2022-03-31","amended_by":"BGBl. II Nr. 129/2022"} -->
+<!-- {"label":"§ 1","id":"NOR40278992","since":"2026-07-09","amended_by":"BGBl. II Nr. 173/2026"} -->
 
-§ 1. Als sichere Herkunftsstaaten gelten
+§ 1. (1) Als sichere Herkunftsländer gelten
 - 1. Bosnien und Herzegowina;
 - 2. Kosovo;
 - 3. Mongolei;
-- 4. Mazedonien;
+- 4. Nordmazedonien;
 - 5. Montenegro;
 - 6. Serbien;
 - 7. Albanien;
@@ -27,16 +27,25 @@ language_status: "official"
 - 9. Marokko;
 - 10. Algerien;
 - 11. Tunesien;
-- 12. Georgien;
+- 12. Georgien mit Ausnahme der Regionen Abchasien und Zchinwali/Südossetien;
 - 13. Armenien;
 - 14. Benin;
 - 15. Senegal;
 - 16. Namibia;
 - 17. Südkorea;
 - 18. Uruguay.
+(2) Als sichere Herkunftsländer gelten außerdem
+- 1. Australien;
+- 2. Island;
+- 3. Kanada;
+- 4. Liechtenstein;
+- 5. Neuseeland;
+- 6. Norwegen;
+- 7. die Schweiz;
+- 8. das Vereinigte Königreich Großbritannien und Nordirland.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40243300","since":"2022-03-31","amended_by":"BGBl. II Nr. 129/2022"} -->
+<!-- {"label":"§ 2","id":"NOR40278993","since":"2026-07-09","amended_by":"BGBl. II Nr. 173/2026"} -->
 
 § 2. (1) Diese Verordnung tritt mit 1. Juli 2009 in Kraft.
 (2) § 1 Z 7 in der Fassung der Verordnung der Bundesregierung, BGBl. II Nr. 428/2010, tritt mit Ablauf des Tages der Kundmachung in Kraft.
@@ -47,3 +56,4 @@ language_status: "official"
 (7) § 1 Z 18 bis 20 in der Fassung der Verordnung der Bundesregierung, BGBl. II Nr. 113/2019, tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (8) § 1 in der Fassung der Verordnung der Bundesregierung, BGBl. II Nr. 145/2019, tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (9) § 1 in der Fassung der Verordnung der Bundesregierung, BGBl. II Nr. 129/2022, tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(10) Die Promulgationsklausel, der Titel und § 1 in der Fassung der Verordnung BGBl. II Nr. 173/2026 treten mit Ablauf des Kundmachungstages in Kraft.
