@@ -13,14 +13,19 @@ language_status: "official"
 # Rückstandskontrollverordnung 2006
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40222544","since":"2020-04-08","amended_by":"BGBl. II Nr. 134/2020"} -->
+<!-- {"label":"§ 1","id":"NOR40279277","since":"2026-07-10","amended_by":"BGBl. II Nr. 178/2026"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
 **Geltungsbereich und Begriffsbestimmungen**
-§ 1. (1) Diese Verordnung dient der Durchführung der Bestimmungen der Delegierten Verordnung (EU) 2019/2090 zur Ergänzung der Verordnung (EU) 2017/625 in Bezug auf mutmaßliche oder festgestellte Verstöße gegen Unionsvorschriften über die Verwendung oder über Rückstände pharmakologisch wirksamer Stoffe, die in Tierarzneimitteln oder als Futtermittelzusatzstoffe zugelassen sind, bzw. gegen Unionsvorschriften über die Verwendung oder über Rückstände verbotener oder nicht zugelassener pharmakologisch wirksamer Stoffe, (ABl. Nr. L 317 vom 9. Dezember 2019) und regelt die Kontrollmaßnahmen hinsichtlich bestimmter Stoffe und Erzeugnisse sowie ihrer Rückstände in lebenden Tieren und Lebensmitteln tierischer Herkunft.
+§ 1. (1) Diese Verordnung dient der Durchführung folgender Rechtsakte der Europäischen Union im Hinblick auf Kontrollmaßnahmen hinsichtlich bestimmter Stoffe und Erzeugnisse, ihrer Rückstände in lebenden Tieren und Lebensmitteln tierischer Herkunft sowie hinsichtlich Kontaminanten in tierischen Primärerzeugnissen und Fleisch:
+- 1. Delegierte Verordnung (EU) 2019/2090 zur Ergänzung der Verordnung (EU) 2017/625 in Bezug auf mutmaßliche oder festgestellte Verstöße gegen Unionsvorschriften über die Verwendung oder über Rückstände pharmakologisch wirksamer Stoffe, die in Tierarzneimitteln oder als Futtermittelzusatzstoffe zugelassen sind, bzw. gegen Unionsvorschriften über die Verwendung oder über Rückstände verbotener oder nicht zugelassener pharmakologisch wirksamer Stoffe, ABl. Nr. L 317 vom 9. Dezember 2019 S. 28;
+- 2. Delegierte Verordnung (EU) 2022/1644 zur Ergänzung der Verordnung (EU) 2017/625 in Bezug auf spezifische Anforderungen an die Durchführung amtlicher Kontrollen der Verwendung pharmakologisch wirksamer Stoffe, die als Tierarzneimittel oder als Futtermittelzusatzstoffe zugelassen sind, und verbotener oder nicht zugelassener pharmakologisch wirksamer Stoffe und der jeweiligen Rückstände, ABl. Nr. L 248 vom 26. September 2022 S. 3;
+- 3. Durchführungsverordnung (EU) 2022/1646 über einheitliche praktische Modalitäten für die Durchführung amtlicher Kontrollen der Verwendung pharmakologisch wirksamer Stoffe, die als Tierarzneimittel oder Futtermittelzusatzstoffe zugelassen sind, und verbotener oder nicht zugelassener pharmakologisch wirksamer Stoffe und ihrer Rückstände, über besondere Inhalte mehrjähriger nationaler Kontrollpläne und besondere Modalitäten für deren Aufstellung, ABl. Nr. L 248 vom 26. September 2022 S. 32;
+- 4. Delegierte Verordnung (EU) 2022/931 zur Ergänzung der Verordnung (EU) 2017/625 durch Festlegung von Bestimmungen über die Durchführung amtlicher Kontrollen in Bezug auf Kontaminanten in Lebensmitteln, ABl. Nr. L 162 vom 17. Juni 2022 S. 7;
+- 5. Durchführungsverordnung (EU) 2022/932 über einheitliche praktische Modalitäten für die Durchführung der amtlichen Kontrollen hinsichtlich Kontaminanten in Lebensmitteln, zu zusätzlichen besonderen Inhalten mehrjähriger nationaler Kontrollpläne und zusätzlichen besonderen Modalitäten für ihre Aufstellung, ABl. Nr. L 162 vom 17. Juni 2022 S. 13.
 (2) Für diese Verordnung gelten folgende Begriffsbestimmungen:
-- 1. amtliche Probe: Probe, die von einem Aufsichtsorgan gemäß § 24 Abs. 3 LMSVG oder von einem beauftragten amtlichen Tierarzt gemäß § 24 Abs. 4 LMSVG oder von einem zugelassenen Tierarzt gemäß § 27 Abs. 1 LMSVG entnommen wird und auf Rückstände und Stoffe gemäß dem Anhang dieser Verordnung untersucht werden soll;
+- 1. amtliche Probe: Probe, die von einem Aufsichtsorgan gemäß § 24 Abs. 3 LMSVG oder von einem beauftragten amtlichen Tierarzt gemäß § 24 Abs. 4 LMSVG oder von einem Tierarzt gemäß § 27 Abs. 1 LMSVG entnommen wird und auf Rückstände und Stoffe gemäß dem Anhang dieser Verordnung untersucht werden soll;
 - 2. Bestand: Gruppe von Tieren der gleichen Tierart, die im selben Betrieb unter einheitlichen Haltungsbedingungen gehalten werden;
 - 2a. Tierpartie: Gruppe von Tieren der gleichen Tierart und Altersgruppe, die im selben Betrieb unter einheitlichen Haltungsbedingungen gleichzeitig aufgezogen wurden;
 - 3. Erstverarbeitungsbetrieb: Betrieb, der Primärerzeugnisse tierischer Herkunft nach der Primärproduktion erstmals be- oder verarbeitet;
@@ -31,55 +36,63 @@ language_status: "official"
 - 8. Rückstand: Rückstand von pharmakologisch wirkenden Stoffen und deren Umwandlungsprodukten sowie von anderen Stoffen, die auf Lebensmittel tierischer Herkunft übergehen und für den Menschen gesundheitsschädlich sein können;
 - 9. Teichwirtschaft: Anlage mit einem oder mehreren Teichen oder Becken oder teichähnlichen, stehenden Gewässern und dazugehörigen Betriebsanlagen und Baulichkeiten zur Produktion von Erzeugnissen der Aquakultur;
 - 10. Tierhaltungsbetrieb: Betrieb, in dem Nutztiere gemäß Z 7 einschließlich Bienenvölker gehalten werden;
-- 11. vom Landeshauptmann betraute Personen: Aufsichtsorgane gemäß § 24 Abs. 3 LMSVG, beauftragte amtliche Tierärzte gemäß § 24 Abs. 4 LMSVG und zugelassene Tierärzte gemäß § 27 Abs. 1
+- 11. vom Landeshauptmann betraute Personen: Aufsichtsorgane gemäß § 24 Abs. 3 LMSVG, beauftragte amtliche Tierärzte gemäß § 24 Abs. 4 LMSVG und Tierärzte gemäß § 27 Abs. 1
 LMSVG;
 - 12. vorschriftswidrige Behandlung: Die Verwendung bei der Lebensmittelgewinnung dienenden Tieren von verbotenen oder nicht zugelassenen Stoffen oder Erzeugnissen oder von durch Rechtsvorschriften der Union zugelassenen Stoffen oder Tierarzneimitteln zu anderen als in den genannten oder gegebenenfalls einzelstaatlichen Rechtsvorschriften vorgesehenen Zwecken oder unter anderen als den darin vorgesehenen Bedingungen. Für die Zwecke der Delegierten Verordnung (EU) 2019/2090 gelten bei durch Rechtsvorschriften der Union zugelassenen Stoffen oder Tierarzneimitteln Verstöße bezüglich der Wartezeit bzw. die Rückstandshöchstmenge oder den Höchstgehalt überschreitende Rückstände pharmakologisch wirksamer Stoffe nicht als vorschriftswidrige Behandlung, sofern alle anderen in Unions- oder einzelstaatlichen Rechtsvorschriften festgelegten Bedingungen für die Verwendung des Stoffes oder Tierarzneimittels eingehalten werden;
 - 13. Wartezeit: Zeitraum, der zwischen der letzten Verabreichung eines Arzneimittels an Tieren unter Einhaltung arzneimittelrechtlicher Bestimmungen und dem Zeitpunkt, bis zu dem diese Tiere nicht zur Gewinnung von Arzneimitteln oder Lebensmitteln herangezogen werden dürfen, einzuhalten ist und der gewährleistet, dass Rückstände der verabreichten Substanzen in diesen Lebensmitteln die gemäß der Verordnung (EU) Nr. 37/2010) festgelegten zulässigen Höchstmengen für pharmakologisch wirksame Stoffe nicht überschreiten;
-- 14. zugelassenes Laboratorium: Labors der Agentur gemäß § 65 LMSVG, der Untersuchungsanstalten der Länder gemäß § 72 LMSVG sowie Labors anderer zur Untersuchung und Begutachtung Berechtigter gemäß § 73 LMSVG.
-Im Übrigen gelten die Begriffsbestimmungen des LMSVG und der dieses Gesetz und diese Verordnung betreffenden Rechtsakte der Europäischen Gemeinschaft.
+- 14. Untersuchungsstelle: Lebensmittelinstitute der Agentur gemäß § 65 LMSVG sowie Untersuchungsanstalten der Länder gemäß § 72 LMSVG;
+- 15. Kontaminante: jeder Stoff, der dem Lebensmittel nicht absichtlich hinzugefügt wird, jedoch als Rückstand der Gewinnung (einschließlich der Behandlungsmethoden in Ackerbau, Viehzucht und Veterinärmedizin), Fertigung, Verarbeitung, Zubereitung, Behandlung, Aufmachung, Verpackung, Beförderung oder Lagerung des betreffenden Lebensmittels oder infolge einer Verunreinigung durch die Umwelt im Lebensmittel vorhanden ist;
+- 16. Kontrollplan: der nationale risikobasierte Kontrollplan gemäß Art. 4 der Durchführungsverordnung (EU) 2022/1646 betreffend die amtliche Kontrolle der Verwendung von pharmakologisch wirksamen Stoffen und gemäß Art. 4 der Durchführungsverordnung (EU) 2022/932 betreffend die amtliche Kontrolle von Kontaminanten in Lebensmitteln;
+- 17. Überwachungsplan: der nationale randomisierte Überwachungsplan gemäß Art. 5 der Durchführungsverordnung (EU) 2022/1646 betreffend die amtliche Kontrolle der Verwendung von pharmakologisch wirksamen Stoffen;
+- 18. Importplan: der nationale risikobasierte Kontrollplan für Einfuhren aus Drittländern gemäß Art. 6 der Durchführungsverordnung (EU) 2022/1646 betreffend die amtliche Kontrolle der Verwendung von pharmakologisch wirksamen Stoffen und gemäß Art. 5 der Durchführungsverordnung (EU) 2022/932 betreffend die amtliche Kontrolle von Kontaminanten in Lebensmitteln, die in die Union verbracht werden.
+Im Übrigen gelten die Begriffsbestimmungen des LMSVG und der dieses Gesetz und diese Verordnung betreffenden Rechtsakte der Europäischen Union.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40076415","since":"2006-03-14"} -->
+<!-- {"label":"§ 2","id":"NOR40279278","since":"2026-07-10","amended_by":"BGBl. II Nr. 178/2026"} -->
 
 **2. Abschnitt**
-**Überwachungsplan und Probenahme**
+**Amtliche Kontrolle und Probenahme**
 **Umfang und Häufigkeit der Kontrollen**
-§ 2. Der Umfang und die Häufigkeit der Kontrollen von Rückständen in lebenden Tieren, deren Ausscheidungen, Futter und Tränkwasser sowie von tierischen Primärerzeugnissen und von Fleisch richten sich nach:
-- – Anhang IV der Richtlinie 96/23/EG vom 29. April 1996 über die Kontrollmaßnahmen hinsichtlich bestimmter Stoffe und ihrer Rückstände in lebenden Tieren und tierischen Erzeugnissen und zur Aufhebung der Richtlinien 85/358/EWG und 86/469/EWG und der Entscheidungen 89/187/EWG und 91/664/EWG (ABl. Nr. L 125 vom 23. Mai 1996 S. 10) sowie
-- – Entscheidung 97/747/EG vom 27. Oktober 1997 über Umfang und Häufigkeit der in der Richtlinie 96/23/EG vorgesehenen Probenahmen zum Zweck der Untersuchung in Bezug auf bestimmte Stoffe und ihre Rückstände in bestimmten tierischen Erzeugnissen (ABl. Nr. L 303 vom 6. November 1997 S. 12).
+§ 2. (1) Der Umfang und die Häufigkeit der Kontrollen von Rückständen in lebenden Tieren, deren Ausscheidungen, Futter und Tränkwasser sowie von tierischen Primärerzeugnissen und von Fleisch richten sich nach:
+- 1. Anhang II bis VI der Delegierten Verordnung (EU) 2022/1644 sowie
+- 2. Anhang I bis III der Durchführungsverordnung (EU) 2022/1646.
+(2) Der Umfang und die Häufigkeit der Kontrollen von Kontaminanten in tierischen Primärerzeugnissen und Fleisch richten sich nach:
+- 1. Anhang I der Delegierten Verordnung (EU) 2022/931 sowie
+- 2. Anhang I und II der Durchführungsverordnung (EU) 2022/932.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40076416","since":"2006-03-14"} -->
+<!-- {"label":"§ 3","id":"NOR40279279","since":"2026-07-10","amended_by":"BGBl. II Nr. 178/2026"} -->
 
-**Überwachungsplan**
-§ 3. (1) Zur Sicherung einer wirksamen Kontrolle von Lebensmitteln tierischer Herkunft auf Rückstände erfolgt die amtliche Kontrolle von lebenden Tieren, deren Ausscheidungen und deren Futter einschließlich Tränkwasser sowie von tierischen Primärerzeugnissen und Fleisch mittels Stichproben auf Grund eines von der Bundesministerin für Gesundheit und Frauen mindestens einmal jährlich für das gesamte Bundesgebiet erstellten Überwachungsplanes.
-(2) Der Überwachungsplan nach Abs. 1 hat Folgendes zu beinhalten:
-- 1. die Gruppen von Stoffen gemäß dem Anhang dieser Verordnung, gegliedert nach Tierart oder tierischen Primärerzeugnissen;
-- 2. die Maßnahmen zur Untersuchung auf das Vorhandensein von
-  - a) Stoffen gemäß dem Anhang dieser Verordnung in Tieren, in deren Futter und Tränkwasser sowie an allen Orten, an denen die Tiere aufgezogen oder gehalten werden,
-  - b) Rückständen dieser Stoffe in lebenden Tieren, deren festen und flüssigen Ausscheidungen sowie in tierischen Geweben und in tierischen Primärerzeugnissen;
-- 3. die Bestimmungen betreffend die Vorgangsweise bei den Probenahmen sowie den Umfang und die Häufigkeit der Probenahmen.
+**Pläne für die amtliche Kontrolle**
+§ 3. (1) Zur Sicherung einer wirksamen Kontrolle von Lebensmitteln tierischer Herkunft auf Rückstände und Kontaminanten erfolgt die amtliche Kontrolle von lebenden Tieren, deren Ausscheidungen und deren Futter einschließlich Tränkwasser sowie von tierischen Primärerzeugnissen und Fleisch mittels Stichproben auf Grund eines mindestens einmal jährlich für das gesamte Bundesgebiet vom Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz erlassenen Kontrollplanes gemäß § 1 Abs. 2 Z 16 und Überwachungsplanes gemäß § 1 Abs. 2 Z 17. Diese Pläne werden von der Österreichischen Agentur für Gesundheit und Ernährungssicherheit GmbH erstellt.
+(2) Zur Sicherung einer wirksamen Kontrolle von Lebensmitteln tierischer Herkunft auf Rückstände und Kontaminanten erfolgt die amtliche Kontrolle beim Eingang in die Europäische Union über österreichisches Staatsgebiet auf Grund eines vom Bundesamt für Verbrauchergesundheit mindestens einmal jährlich für das gesamte Bundesgebiet erlassenen Importplanes gemäß § 1 Abs. 2 Z 18.
+(3) Die Pläne nach den Abs. 1 und 2 sind entsprechend der Vorgaben in den Art. 4 bis 6 der Delegierten Verordnung (EU) 2022/1646 zu erstellen und bis 31. März des laufenden Jahres an die Europäische Kommission zu übermitteln.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40222545","since":"2020-04-08","amended_by":"BGBl. II Nr. 134/2020"} -->
+<!-- {"label":"§ 4","id":"NOR40279280","since":"2026-07-10","amended_by":"BGBl. II Nr. 178/2026"} -->
 
-**Kriterien des Überwachungsplanes**
-§ 4. Bei der Erstellung des Überwachungsplanes gelten folgende Kriterien:
-- 1. bei Stoffen der Gruppe A des Anhanges dieser Verordnung sind Umfang und Art der zu prüfenden Stoffe im Hinblick auf den Nachweis der vorschriftswidrigen Verwendung zugelassener und nicht zugelassener Stoffe oder Erzeugnisse zu berücksichtigen;
-- 2. bei Stoffen der Gruppe B des Anhanges dieser Verordnung sind Umfang und Art der zu prüfenden Stoffe
-  - a) im Hinblick auf den Nachweis der vorschriftswidrigen Verwendung,
-  - b) im Hinblick auf den Nachweis der Überschreitung der Höchstmengen oder Höchstwerte folgender Rechtsvorschriften:
-    - (aa) Tabelle 1 des Anhangs der Verordnung (EU) Nr. 37/2010,
-    - (bb) Verordnung (EG) Nr. 396/2005 über Höchstgehalte an Pestizidrückständen in oder auf Lebens- und Futtermitteln pflanzlichen und tierischen Ursprungs und zur Änderung der Richtlinie 91/414/EWG (ABl. Nr. L 70 vom 16. März 2005, S. 1),
-    - (cc) Verordnung (EG) Nr. 1881/2006 zur Festsetzung der Höchstgehalte für bestimmte Kontaminanten in Lebensmitteln (ABl. Nr. L 364 vom 20. Dezember 2006, S. 5) und
-  - c) im Hinblick auf den Nachweis der Überschreitung von Höchstmengen oder Höchstwerten auch die Richt- und Höchstwerte für Schadstoffe des Österreichischen Lebensmittelbuches, III. Auflage,
-zu berücksichtigen.
+**Inhalt der Pläne für die amtliche Kontrolle**
+§ 4. (1) Im Kontrollplan gemäß § 1 Abs. 2 Z 16 und im Überwachungsplan gemäß § 1 Abs. 2 Z 17 werden die Untersuchungsparameter
+- 1. für die Anwendung von Stoffen der Gruppe A des Anhanges I der Delegierten Verordnung (EU) 2022/1644 unter Bedachtnahme auf Hinweise einer vorschriftswidrigen Verwendung zugelassener und nicht zugelassener Stoffe oder Erzeugnisse;
+- 2. für die Anwendung von Stoffen der Gruppe B des Anhanges I der Delegierten Verordnung (EU) 2022/1644 im Hinblick auf den Nachweis der Überschreitung der Höchstwerte von Tierarzneimittelrückständen sowie im Hinblick auf den Nachweis der Überschreitung der Höchstgehalte und Rückstandshöchstmengen für nach Unionsrecht zulässige Kokzidiostatika und Histomonostatika;
+- 3. für die Anwendung von Pestiziden gemäß Verordnung (EG) Nr. 396/2005 über Höchstgehalte an Pestizidrückständen in oder auf Lebens- und Futtermitteln pflanzlichen und tierischen Ursprungs und zur Änderung der Richtlinie 91/414/EWG, ABl. Nr. L 70 vom 16. März 2005 S. 1;
+- 4. für die Anwendung von pharmakologisch wirksamen Stoffen gemäß Tabelle 1 des Anhangs der Verordnung (EU) Nr. 37/2010 über pharmakologisch wirksame Stoffe und ihre Einstufung hinsichtlich der Rückstandshöchstmengen in Lebensmitteln tierischen Ursprungs, ABl. Nr. L 15 vom 20. Jänner 2010 S. 1;
+- 5. für die Einhaltung der Höchstgehalte von Kontaminanten gemäß Anhang I der Verordnung (EU) 2023/915 über Höchstgehalte für bestimmte Kontaminanten in Lebensmitteln und zur Aufhebung der Verordnung (EG) Nr. 1881/2006, ABl. Nr. L 119 vom 5. Mai 2023 S. 103 und
+- 6. für die Einhaltung der Höchstgehalte von Kontaminanten gemäß Anhang I der Delegierten Verordnung (EU) 2022/931
+festgelegt.
+(2) Im Importplan gemäß § 1 Abs. 2 Z 18 werden die Untersuchungsparameter
+- 1. für die Anwendung von Stoffen der Gruppe A des Anhanges II der Delegierten Verordnung (EU) 2022/1644;
+- 2. für die Anwendung von Stoffen der Gruppe B des Anhanges II der Delegierten Verordnung (EU) 2022/1644 und
+- 3. für die Einhaltung der Höchstgehalte von Kontaminanten gemäß Anhang I der Delegierten Verordnung (EU) 2022/931
+festgelegt.
+(3) Im Hinblick auf den Nachweis der Überschreitung von Höchstmengen oder Höchstwerten bestimmter Stoffe sind neben den auf Europäischer Ebene kundgemachten Richtwerten auch die im Österreichischen Lebensmittelbuch, IV. Auflage, veröffentlichten nationalen Aktions- und Richtwerte zu berücksichtigen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40222546","since":"2020-04-08","amended_by":"BGBl. II Nr. 134/2020"} -->
+<!-- {"label":"§ 5","id":"NOR40279281","since":"2026-07-10","amended_by":"BGBl. II Nr. 178/2026"} -->
 
 **Probenahme**
-§ 5. (1) Die Durchführung der Probenahme obliegt dem Landeshauptmann. Die Auswahl der jährlich zu beprobenden und zu kontrollierenden Betriebe eines jeden Bundeslandes hat durch den Landeshauptmann auf Basis des Überwachungsplanes gemäß § 3 risikobasiert und bundesländerspezifisch sowie unter Befassung der Agentur zu erfolgen (Probenziehungsplan des Bundeslandes). Der Landeshauptmann hat die hierfür notwendigen Unterlagen und Informationen, insbesondere die Liste der Herkunftsbetriebe, die durch eine vorschriftswidrige Behandlung oder Überschreitung von Höchst- oder Richtwerten auffällig sind, der Agentur zur Verfügung zu stellen. Die vom Landeshauptmann betrauten Personen haben die Proben unabhängig vom Probeentnahmeort unvorhersehbar und unerwartet an unterschiedlichen Wochentagen und zu unterschiedlichen Tageszeiten, über das gesamte Probenjahr verteilt, zu nehmen.
+§ 5. (1) Die Durchführung der Probenahme obliegt dem Landeshauptmann hinsichtlich des Kontrollplanes und des Überwachungsplanes gemäß § 3. Die Auswahl der jährlich zu beprobenden und zu kontrollierenden Betriebe eines jeden Bundeslandes hat durch den Landeshauptmann auf Basis des Kontrollplanes gemäß § 3 risikobasiert, hinsichtlich des Überwachungsplanes gemäß § 3 nach dem Zufallsprinzip und bundesländerspezifisch erfolgen. Der Landeshauptmann hat die hierfür notwendigen Unterlagen und Informationen, insbesondere die Liste der Herkunftsbetriebe, die durch eine vorschriftswidrige Behandlung oder Überschreitung von Höchst- oder Richtwerten auffällig sind, der Agentur zur Verfügung zu stellen. Die vom Landeshauptmann betrauten Personen haben die Proben unabhängig vom Probeentnahmeort unvorhersehbar und unerwartet an unterschiedlichen Wochentagen und zu unterschiedlichen Tageszeiten, über das gesamte Probenjahr verteilt, zu nehmen.
+(1a) Die Durchführung des Importplanes gemäß § 1 Abs. 2 Z 18 obliegt dem Bundesamt für Verbrauchergesundheit gemäß § 25a LMSVG.
 (2) Für die Auswahl der Tiere, der Tierkörper, des Fleisches oder der tierischen Primärerzeugnisse, von denen eine Probe zu entnehmen ist, hat die vom Landeshauptmann betraute Person insbesondere folgende Kriterien zu berücksichtigen:
 - 1. Geschlecht, Alter, Tierart, Haltungs- und Produktionssystem der Tiere;
 - 2. Informationen über den Unternehmer;
@@ -90,7 +103,7 @@ zu berücksichtigen.
 Tierart, Art und Menge, Entnahmeart, Entnahmeort und Entnahmedatum der Probe sowie Identität, Alter, Geschlecht und genaue Angaben zur Herkunft des Tieres sowie des Fleisches;
 - 2. bei Milch, Eiern und Honig: Art, Menge, Entnahmeart, Entnahmeort, Entnahmedatum sowie Herkunft des Primärerzeugnisses.
 (4) Für die Entnahme der amtlichen Proben von lebenden Tieren, Fleisch und von Erzeugnissen der Aquakultur gelten die Bestimmungen des § 36 Abs. 5 vorletzter und letzter Satz LMSVG.
-(5) Für die Entnahme amtlicher Proben gemäß dieser Verordnung oder § 9 Abs. 3 der Fleischuntersuchungsverordnung 2006, BGBl. II Nr. 109/2006, ausgenommen die Probenahme zur Untersuchung von Umweltkontaminanten, gelten folgende Bestimmungen:
+(5) Für die Entnahme amtlicher Proben gemäß dieser Verordnung oder § 9 Abs. 3 der Fleischuntersuchungsverordnung 2006, BGBl. II Nr. 109/2006, ausgenommen die Probenahme zur Untersuchung von Kontaminanten, gelten folgende Bestimmungen:
 - 1. Die Probe ist, soweit eine Teilung der Probe technisch möglich ist, in eine amtliche Probe und in eine Probe der gleichen Art (Gegenprobe) zu teilen, sofern die gleiche Beschaffenheit gewährleistet und der Untersuchungszweck dadurch nicht gefährdet ist. Der Betriebsinhaber, aus dessen Tierbestand das Tier stammt, kann auf die ihm zustehende Gegenprobe verzichten.
 - 2. Ist eine Teilung der entnommenen Probe nicht möglich, so ist die Probe ohne vorherige Teilung als amtliche Probe der Untersuchung zuzuführen.
 - 3. Erfolgt die Probenahme im landwirtschaftlichen Betrieb, so ist die Gegenprobe beim Betriebsinhaber, aus dessen Tierbestand das Tier stammt, zurückzulassen. Dieser ist über die Bedingungen einer sachgerechten Lagerung und Aufbewahrung im Sinne des § 36 Abs. 8 LMSVG nachweislich zu informieren.
@@ -101,10 +114,10 @@ Tierart, Art und Menge, Entnahmeart, Entnahmeort und Entnahmedatum der Probe sow
 (6) Bei der Entnahme der amtlichen Proben von Milch, Eiern und Honig gelten die Bestimmungen des § 36 LMSVG.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40076419","since":"2006-03-14"} -->
+<!-- {"label":"§ 6","id":"NOR40279282","since":"2026-07-10","amended_by":"BGBl. II Nr. 178/2026"} -->
 
-**Laboruntersuchung**
-§ 6. Die entnommenen Proben sind an ein zugelassenes Laboratorium zu senden und dort nach den von der Europäischen Gemeinschaft festgelegten Kriterien untersuchen zu lassen. Proben von Milch, Eiern oder Honig sind an das zuständige Labor gemäß § 36 Abs. 9 LMSVG zu senden. Den entnommenen Proben ist ein von der Bundesministerin für Gesundheit und Frauen in Inhalt und Form festzulegendes, vollständig ausgefülltes Probenbegleitschreiben anzuschließen.
+**Untersuchung**
+§ 6. Die entnommenen Proben sind an eine Untersuchungsstelle zu senden und dort nach den von der Europäischen Union festgelegten Kriterien untersuchen zu lassen. Proben von Milch, Eiern oder Honig sind an das zuständige Labor gemäß § 36 Abs. 9 LMSVG zu senden. Den entnommenen Proben ist ein von der Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz in Inhalt und Form festzulegendes, vollständig ausgefülltes Probenbegleitschreiben anzuschließen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40076420","since":"2006-03-14"} -->
@@ -113,10 +126,10 @@ Tierart, Art und Menge, Entnahmeart, Entnahmeort und Entnahmedatum der Probe sow
 § 7. Die vom Landeshauptmann betrauten Personen haben Aufzeichnungen über die entnommenen Proben zu führen. Nach Vorliegen des Untersuchungsbefundes ist dieser Befund den Aufzeichnungen anzuschließen. Der amtliche Tierarzt hat Angaben über die im Rahmen der Schlachtung entnommenen Proben sowie die Ergebnisse der Untersuchungen den Aufzeichnungen gemäß § 8 Fleischuntersuchungsverordnung 2006 (FlUVO), BGBl. II Nr. 109/2006, anzufügen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40076421","since":"2006-03-14"} -->
+<!-- {"label":"§ 8","id":"NOR40279283","since":"2026-07-10","amended_by":"BGBl. II Nr. 178/2026"} -->
 
 **Befundübermittlung**
-§ 8. Das zugelassene Laboratorium hat den Untersuchungsbefund an die einsendende vom Landeshauptmann betraute Person und an den für den Entnahmeort zuständigen Landeshauptmann zu übermitteln.
+§ 8. Die Untersuchungsstelle hat den Untersuchungsbefund an die einsendende vom Landeshauptmann betraute Person und an den für den Entnahmeort zuständigen Landeshauptmann zu übermitteln.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40076422","since":"2006-03-14"} -->
@@ -129,7 +142,7 @@ Tierart, Art und Menge, Entnahmeart, Entnahmeort und Entnahmedatum der Probe sow
 dem Bundesministerium für Gesundheit und Frauen oder einer anderen von der Bundesministerin für Gesundheit und Frauen benannten Stelle zu übermitteln.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40104067","since":"2009-01-24","amended_by":"BGBl. II Nr. 24/2009"} -->
+<!-- {"label":"§ 10","id":"NOR40279284","since":"2026-07-10","amended_by":"BGBl. II Nr. 178/2026"} -->
 
 **3. Abschnitt**
 **Betriebliche Bestimmungen und Eigenkontrollen**
@@ -156,7 +169,7 @@ Diese schriftliche Bestätigung kann auch Teil bestehender Verträge sein.
 (6) Tierische Primärerzeugnisse und Fleisch dürfen nur in Verkehr gebracht werden, wenn diese von im Sinne des Abs. 2 unbedenklichen Tieren stammen.
 (7) Werden ein oder mehrere Tiere von jemand anderem als dem Verfügungsberechtigten des Herkunftsbetriebes oder dem Produzenten von Erzeugnissen der Aquakultur an einen Schlachtbetrieb abgegeben, so sind die Bestimmungen des Abs. 2 von dem über diese Tiere Verfügungsberechtigten zu erfüllen.
 (8) Werden Milch, Eier oder Honig von jemand anderem als dem Verfügungsberechtigten des Herkunftsbetriebes an einen Erstverarbeitungsbetrieb dieser Erzeugnisse abgegeben, so sind die Bestimmungen des Abs. 2 hinsichtlich der Unbedenklichkeit der Tiere, von denen die Lebensmittel stammen, von dieser Person zu erfüllen.
-(9) Den Bestimmungen gemäß Abs. 2 bis 8 gilt im innergemeinschaftlichen Handel und bei Importen aus Drittstaaten als entsprochen, wenn die in den entsprechenden Rechtsakten der Europäischen Gemeinschaft vorgeschriebenen Begleitdokumente vorgelegt werden.
+(9) Den Bestimmungen gemäß Abs. 2 bis 8 gilt im Handel innerhalb der Europäischen Union und bei Importen aus Drittstaaten als entsprochen, wenn die in den entsprechenden Rechtsakten der Europäischen Union vorgeschriebenen Begleitdokumente vorgelegt werden.
 (10) Die Bestätigungen gemäß Abs. 3, 4 und 5 sind fünf Jahre lang aufzubewahren und den vom Landeshauptmann betrauten Personen auf Verlangen zur Einsicht vorzulegen.
 
 ## § 11
@@ -170,15 +183,15 @@ Diese schriftliche Bestätigung kann auch Teil bestehender Verträge sein.
 (4) Die Einhaltung der Bestimmung des § 10 Abs. 3 ist beim Inverkehrbringen von Fleisch durch den Schlachtbetrieb schriftlich auf den Begleitpapieren zu bestätigen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40222547","since":"2020-04-08","amended_by":"BGBl. II Nr. 134/2020"} -->
+<!-- {"label":"§ 12","id":"NOR40279285","since":"2026-07-10","amended_by":"BGBl. II Nr. 178/2026"} -->
 
 **Aufzeichnungen**
-§ 12. (1) Der behandelnde Tierarzt ist verpflichtet, im Rahmen seiner Tätigkeit in Tierhaltungsbetrieben die Bestimmungen dieser Verordnung einzuhalten. Dabei sind unbeschadet sonstiger gesetzlicher Vorschriften die Behandlungen, die Anwendung und Abgabe von Arzneimitteln sowie die Wartezeiten fortlaufend im Bestandsregister zu dokumentieren und noch am Tage der Behandlung und Abgabe einzutragen. Im Rahmen des Tiergesundheitsdienstes gilt Anhang 5 der TGD-Verordnung 2009 BGBl. II Nr. 434/2009. Für Nutztierhalter und Tierärzte, die nicht am Tiergesundheitsdienst teilnehmen, gilt Anhang 5 leg.cit. sinngemäß.
+§ 12. (1) Der behandelnde Tierarzt ist verpflichtet, im Rahmen seiner Tätigkeit in Tierhaltungsbetrieben die Bestimmungen dieser Verordnung einzuhalten. Dabei sind unbeschadet sonstiger gesetzlicher Vorschriften die Behandlungen, die Anwendung und Abgabe von Arzneimitteln sowie die Wartezeiten fortlaufend im Bestandsregister zu dokumentieren und noch am Tage der Behandlung und Abgabe einzutragen. Diese Aufzeichnungen sind sieben Jahre lang aufzubewahren und den vom Landeshauptmann betrauten Personen auf Verlangen zur Einsicht vorzulegen. Im Rahmen des Tiergesundheitsdienstes gilt Anhang 5 der Tiergesundheitsdienst-Verordnung 2009 (TGD-Verordnung 2009), BGBl. II Nr. 434/2009. Für Nutztierhalter und Tierärzte, die nicht am Tiergesundheitsdienst teilnehmen, gilt Anhang 5 der TGD-Verordnung 2009 sinngemäß.
 (2) Tierhalter, Betriebsinhaber, Produzenten von Erzeugnissen der Aquakultur und Imker sind verpflichet, die Wartezeiten einzuhalten sowie Zeitpunkt und Art der durchgeführten Behandlungen, die Anwendung und Abgabe von Arzneimitteln sowie die Wartezeiten und im Falle von Erzeugnissen der Aquakultur überdies die genaue Kennzeichnung der Teiche noch am Tage der Behandlung und Abgabe in das Bestandsregister fortlaufend einzutragen, sofern dies nicht bereits durch den Tierarzt erfolgt ist. Anhang 5 der TGD-Verordnung 2009 gilt sinngemäß.
-(3) Der behandelnde Tierarzt hat den Tierhalter, Betriebsinhaber beziehungsweise Produzenten bei der Verschreibung, Anwendung und Abgabe von Arzneimitteln, die Rückstände verursachen, nachweislich über die einzuhaltende Wartezeit zu informieren.
+(3) Der behandelnde Tierarzt hat den Tierhalter, Betriebsinhaber beziehungsweise Produzenten bei der Verschreibung, Anwendung und Abgabe von Arzneimitteln, die Rückstände verursachen, nachweislich über die einzuhaltende Wartezeit zu informieren. Die Information der einzuhaltenden Wartezeit kann über elektronische Systeme erfolgen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40222548","since":"2020-04-08","amended_by":"BGBl. II Nr. 134/2020"} -->
+<!-- {"label":"§ 13","id":"NOR40279286","since":"2026-07-10","amended_by":"BGBl. II Nr. 178/2026"} -->
 
 **4. Abschnitt**
 **Amtliche Kontrollen und Maßnahmen**
@@ -189,7 +202,7 @@ Diese schriftliche Bestätigung kann auch Teil bestehender Verträge sein.
 - 3. die vorschriftswidrige Behandlung von Tieren;
 - 4. die Nichteinhaltung der Wartezeiten;
 - 5. die Nichtbeachtung von Beschränkungen der Anwendungserlaubnis bestimmter Stoffe oder Erzeugnisse gemäß den arzneimittelrechtlichen, lebensmittelrechtlichen oder veterinärrechtlichen Vorschriften.
-(2) Die Einhaltung tierarzneimittelrechtlicher Vorschriften, insbesondere der Bestimmungen des Tierarzneimittelkontrollgesetzes (TAKG) BGBl. I Nr. 28/2002, sowie futtermittelrechtlicher Vorschriften sind zu prüfen.
+(2) Die Einhaltung tierarzneimittelrechtlicher Vorschriften, insbesondere der Bestimmungen des Tierarzneimittelgesetzes – TAMG, BGBl. I Nr. 186/2023, sowie futtermittelrechtlicher Vorschriften sind zu prüfen.
 (3) Bei Verdacht oder Feststellung von Verstößen gemäß Abs. 1 und 2 ist gemäß der Delegierten Verordnung (EU) 2019/2090 vorzugehen.
 
 ## § 14
@@ -223,10 +236,10 @@ Diese schriftliche Bestätigung kann auch Teil bestehender Verträge sein.
 (11) Die Sperre gemäß § 15 Abs. 3 ist für jene Standorte aufzuheben, für die auf Grund amtlicher Probenziehung und Untersuchung nachgewiesen wird, dass keine vorschriftswidrige Behandlung erfolgt ist oder die laufende Produktion von Honig nach amtlicher Probenziehung und Untersuchung keine Beanstandungsgründe ergibt.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40222550","since":"2020-04-08","amended_by":"BGBl. II Nr. 134/2020"} -->
+<!-- {"label":"§ 16","id":"NOR40279287","since":"2026-07-10","amended_by":"BGBl. II Nr. 178/2026"} -->
 
 **Tötung der Tiere**
-§ 16. Wird eine vorschriftswidrige Behandlung nachgewiesen, so sind die betroffenen Tiere, ausgenommen in Fällen des § 59 Abs. 2 LMSVG gemäß § 59 LMSVG zu töten und gemäß § 60 LMSVG zu entsorgen.“
+§ 16. Wird eine vorschriftswidrige Behandlung nachgewiesen, sind die betroffenen Tiere, ausgenommen in den Fällen des § 81 Abs. 2 TAMG, gemäß § 81 TAMG zu töten und gemäß § 60 LMSVG zu entsorgen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40222551","since":"2020-04-08","amended_by":"BGBl. II Nr. 134/2020"} -->
@@ -254,19 +267,13 @@ Diese schriftliche Bestätigung kann auch Teil bestehender Verträge sein.
 § 19. Bei den in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40222554","since":"2020-04-08","amended_by":"BGBl. II Nr. 134/2020"} -->
+<!-- {"label":"§ 20","id":"NOR40279288","since":"2026-07-10","amended_by":"BGBl. II Nr. 178/2026"} -->
 
 **Verweisungen auf andere Rechtsvorschriften**
-§ 20. Soweit in dieser Verordnung auf andere Bundesgesetze oder Verordnungen der Bundesministerin für Gesundheit und Frauen oder unmittelbar anwendbare Rechtsvorschriften der Europäischen Gemeinschaft verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-
-## § 21
-<!-- {"label":"§ 21","id":"NOR40222555","since":"2020-04-08"} -->
-
-**Umsetzungshinweis**
-§ 21. Diese Verordnung dient der Umsetzung der Richtlinie Nr. 96/23/EG vom 29. April 1996 über Kontrollmaßnahmen hinsichtlich bestimmter Stoffe und ihrer Rückstände in lebenden Tieren und tierischen Erzeugnissen und zur Aufhebung der Richtlinien 85/358/EWG und 86/469/EWG und der Entscheidungen 89/187/EWG und 91/664/EWG (ABl. Nr. L 125 vom 23. Mai 1996 S. 10) geändert durch Verordnung (EG) Nr. 882/2004 vom 29. April 2004 über amtliche Kontrollen zur Überprüfung der Einhaltung des Lebensmittel- und Futtermittelrechts sowie der Bestimmungen über Tiergesundheit und Tierschutz (ABl. Nr. L 165 vom 30. April 2004 S. 1).
+§ 20. Soweit in dieser Verordnung auf andere Bundesgesetze oder Verordnungen der Bundesministerin für Gesundheit und Frauen oder unmittelbar anwendbare Rechtsvorschriften der Europäischen Union verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40222556","since":"2020-04-08","amended_by":"BGBl. II Nr. 134/2020"} -->
+<!-- {"label":"§ 22","id":"NOR40279289","since":"2026-07-10","amended_by":"BGBl. II Nr. 178/2026"} -->
 
 **6. Abschnitt**
 **Schlussbestimmungen**
@@ -277,31 +284,37 @@ Diese schriftliche Bestätigung kann auch Teil bestehender Verträge sein.
 - 2. Verordnung über die Fleischuntersuchung von Fischereierzeugnissen und Kontrollmaßnahmen betreffend bestimmte Stoffe und deren Rückstände in Erzeugnissen der Aquakultur – 3. Hauptstück (Fischuntersuchungsverordnung), BGBl. II Nr. 42/2000, und
 - 3. Verordnung über Kontrollmaßnahmen betreffend bestimmte Stoffe und deren Rückstände in Lebensmitteln tierischer Herkunft (Lebensmittel-Rückstandskontrollverordnung), BGBl. II Nr. 191/2003.
 (3) § 5 Abs. 4 und 5, § 11 Abs. 2a, § 12 Abs. 2 und 3, § 15 Abs. 4, § 16 Abs. 4 und 6 sowie § 24 Abs. 3 in der Fassung von BGBl. II Nr. 395/2006 treten mit 1. November 2006, nicht jedoch vor Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt, in Kraft.
+(4) Das Inhaltsverzeichnis, § 1, die Überschrift des 2. Abschnitts, § 2, § 3 samt Überschrift, § 4 samt Überschrift, § 5 Abs.1, 1a und 5, § 6 samt Überschrift, § 8, § 10 Abs. 9, § 12 Abs. 1 und 3, § 13 Abs. 2, § 16, § 20 sowie der Anhang in der Fassung der Verordnung BGBl. II Nr. 178/2026 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt § 21 samt Überschrift außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40222557","since":"2020-04-08","amended_by":"BGBl. II Nr. 134/2020"} -->
+<!-- {"label":"Anl. 1","id":"NOR40279290","since":"2026-07-10","amended_by":"BGBl. II Nr. 178/2026"} -->
 
 **Anhang**
-**GRUPPE A – Stoffe mit anaboler Wirkung und gemäß arzneimittelrechtlichen Vorschriften nicht zugelassene Stoffe**
-- 1. Stilbene, Stilbenderivate, ihre Salze und Ester;
-- 2. Thyreostatika;
-- 3. Steroide;
-- 4. Resorcylsäure-Lactone (einschließlich Zeranol);
-- 5. Beta-Agonisten;
-- 6. Stoffe der Tabelle 2 des Anhangs der Verordnung (EU) Nr. 37/2010
-**GRUPPE B – Tierarzneimittel (einschließlich nicht registrierter Stoffe, die zu tiermedizinischen Zwecken verwendet werden können) und Kontaminanten**
-- 1. Stoffe mit antibakterieller Wirkung, einschließlich Sulfonamide und Quinolone;
-- 2. sonstige Tierarzneimittel:
-  - a) Anthelmintika,
-  - b) Kokzidiostatika, einschließlich Nitroimidazole,
-  - c) Carbamate und Pyrethroide,
-  - d) Beruhigungsmittel,
-  - e) nicht steroidale entzündungshemmende Mittel,
-  - f) sonstige Stoffe mit pharmakologischer Wirkung;
-- 3. andere Stoffe und Umweltkontaminanten:
-  - a) organische Chlorverbindungen, einschließlich polychlorierte Biphenyle (PCB),
-  - b) organische Phosphorverbindungen,
-  - c) chemische Elemente,
-  - d) Mykotoxine,
-  - e) Farbstoffe,
-  - f) sonstige Stoffe und Kontaminanten
+**Gruppe A – Pharmakologisch wirksame Stoffe, die für der Lebensmittelgewinnung dienende Tiere verboten oder nicht zugelassen sind**
+- 1. Stoffe mit hormonaler bzw. thyreostatischer Wirkung und β-Agonisten, deren Verwendung durch die Richtlinie 96/22/EG über das Verbot der Verwendung bestimmter Stoffe mit hormonaler bzw. thyreostatischer Wirkung und von ß- Agonisten in der tierischen Erzeugung und zur Aufhebung der Richtlinien 81/602/EWG, 88/146/EWG und 88/299/EWG, ABl. Nr. L 125 vom 23. Mai 1996 S. 3 verboten ist:
+  - a) Stilbene
+  - b) Thyreostatika
+  - c) Steroide
+  - d) Resorcylsäure-Lactone (einschließlich Zeranol)
+  - e) β-Agonisten
+- 2. Verbotene Stoffe, die in Tabelle 2 des Anhangs der Verordnung (EU) Nr. 37/2010 aufgeführt sind:
+  - a) Chloramphenicol
+  - b) Nitrofurane
+  - c) Dimetridazol, Metronidazol, Ronidazol und andere Nitroimidazole
+  - d) Sonstige Stoffe
+- 3. Pharmakologisch wirksame Stoffe, die nicht in Tabelle 1 des Anhangs der Verordnung (EU) Nr. 37/2010 aufgeführt sind, oder Stoffe, die nach der Verordnung (EG) Nr. 1831/2003 über Zusatzstoffe zur Verwendung in der Tierernährung, ABl. Nr. L 268 vom 18. Oktober 2003 S. 29 in der Union nicht für die Verwendung in Futtermitteln für der Lebensmittelgewinnung dienender Tiere zugelassen sind:
+  - a) Farbstoffe
+  - b) Pflanzenschutzmittel gemäß Verordnung (EU) Nr. 1107/2009 über das Inverkehrbringen von Pflanzenschutzmitteln und zur Aufhebung der Richtlinien 79/117/EWG und 91/414/EWG des Rates, ABl. Nr. L 309 vom 24. November 2009 S. 1und Biozidprodukte gemäß Verordnung (EU) Nr. 528/2012 über die Bereitstellung auf dem Markt und die Verwendung von Biozidprodukten, ABl. Nr. L 167 vom 27. Juni 2012 S. 1, die in der Haltung von der Lebensmittelgewinnung dienenden Tiere verwendet werden dürfen
+  - c) Antimikrobielle Stoffe
+  - d) Kokzidiostatika, Histomonostatika und andere Mittel gegen Parasiten
+  - e) Proteo- und Peptidhormone
+  - f) Entzündungshemmende Mittel, Beruhigungsmittel und sonstige pharmakologisch wirksame Stoffe
+  - g) Virostatika
+**Gruppe B — Pharmakologisch wirksame Stoffe, die für der Lebensmittelgewinnung dienende Tiere zugelassen sind**
+- 1. Pharmakologisch wirksame Stoffe, die in Tabelle 1 des Anhangs der Verordnung (EU) Nr. 37/2010 aufgeführt sind:
+  - a) Antimikrobielle Stoffe
+  - b) Insektizide, Fungizide, Anthelmintika und andere Mittel gegen Parasiten
+  - c) Beruhigungsmittel
+  - d) Nicht steroidale entzündungshemmende Mittel, Kortikosteroide und Glukokortikoide
+  - e) Sonstige pharmakologisch wirksame Stoffe
+- 2. Nach Unionsrecht zulässige Kokzidiostatika und Histomonostatika, für die in Unionsvorschriften Höchstgehalte und Rückstandshöchstmengen festgelegt sind
