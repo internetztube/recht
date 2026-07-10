@@ -186,14 +186,15 @@ language_status: "official"
 (4) Sämtliche Daten, die zur Berechnung der in den Absätzen 1 bis 3 aufgelisteten Kennzahlen notwendig sind, hat der Verteilernetzbetreiber für einen Zeitraum von sieben Jahren aufzubewahren und der Regulierungsbehörde auf Nachfrage zu übermitteln.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40258065","since":"2023-12-16","amended_by":"BGBl. II Nr. 394/2023"} -->
+<!-- {"label":"§ 15","id":"NOR40279054","since":"2026-07-10","amended_by":"BGBl. II Nr. 177/2026"} -->
 
 **4. Abschnitt**
 **Inkrafttreten und Übergangsbestimmungen**
 **Inkrafttreten**
 § 15. (1) Diese Verordnung tritt mit 1. Juli 2013 in Kraft, soweit § 16 nichts anderes bestimmt.
 (2) § 2 Abs. 1 Z 7, § 2 Abs. 4, § 3 Abs. 6, § 11, § 12 Abs. 2, § 14 Abs. 3 Z 1 und 2, § 16 Abs. 1 und § 16 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 192/2013 treten mit 1. Juli 2013 in Kraft.
-(Anm.: (3)) § 2 Abs. 1 Z 2a, 4a, 4b, 4c und 5a, § 3, § 4, § 10 Abs. 1, § 14 Abs. 1 Z 1, 2 und 3 sowie § 14 Abs. 3 Z 1 in der Fassung der Verordnung BGBl. II Nr. 394/2023 treten mit 1. Jänner 2024 in Kraft.
+(3) § 2 Abs. 1 Z 2a, 4a, 4b, 4c und 5a, § 3, § 4, § 10 Abs. 1, § 14 Abs. 1 Z 1, 2 und 3 sowie § 14 Abs. 3 Z 1 in der Fassung der Verordnung BGBl. II Nr. 394/2023 treten mit 1. Jänner 2024 in Kraft.
+(4) § 2 Abs. 1 Z 6a, § 8, § 14 Abs. 3, mit Ausnahme der Z 4, sowie § 16 in der Fassung der Verordnung BGBl. II Nr. 177/2026 treten mit 1. Jänner 2027 in Kraft. § 14 Abs. 3 Z 4 in der Fassung der Verordnung BGBl. II Nr. 177/2026 tritt mit 1. Jänner 2028 in Kraft.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40152832","since":"2013-07-01","amended_by":"BGBl. II Nr. 192/2013"} -->
