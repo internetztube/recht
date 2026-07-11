@@ -70,7 +70,7 @@ oder
 § 2. Die Incoming-Plattform ist eine webbasierte Applikation der FMA und der OeNB, welche über die Webauftritte von OeNB und FMA erreichbar ist und die, soweit gesetzlich vorgesehen, der gleichzeitigen Übermittlung von Daten, Meldungen und Dokumenten an beide Institutionen ausschließlich auf elektronischem Weg dient. Sie gewährleistet ein hohes Sicherheitsniveau durch ein mehrstufiges, vollständiges Source-Code-Audit bei der Zertifizierung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40271967","since":"2025-10-02","amended_by":"BGBl. II Nr. 206/2025"} -->
+<!-- {"label":"§ 3","id":"NOR40279112","since":"2026-07-11","amended_by":"BGBl. II Nr. 181/2026"} -->
 
 **In-Kraft-Treten**
 § 3. (1) Diese Verordnung tritt mit 1. Juli 2010 in Kraft.
@@ -91,3 +91,4 @@ oder
 (16) § 1 Abs. 1 Z 1, 1a, 3, 5, 7 bis 14, 16 bis 17a und Abs. 2 Z 1 lit. b in der Fassung der Verordnung BGBl. II Nr. 342/2024 tritt mit dem auf die Kundmachung folgenden Tag in Kraft. § 1 Abs. 1 Z 17a in der Fassung der Verordnung BGBl. II Nr. 342/2024 ist auf Übermittlungen gemäß Art. 4 Abs. 3 dritter Unterabsatz, Art. 8 Abs. 1 und 2, Art. 12 Abs. 2, Art. 60 Abs. 1 bis 6, Art. 62, Art. 65 Abs. 1, Art. 69, Art. 83 Abs. 1 und 2 und Art. 85 Abs. 2 der Verordnung (EU) 2023/1114 erstmalig ab dem 30. Dezember 2024 anzuwenden.
 (17) § 1 Abs. 1 Z 18 in der Fassung der Verordnung BGBl. II Nr. 342/2024 tritt mit 17. Jänner 2025 in Kraft.
 (18) § 1 Abs. 1 Z 3 und Z 18 bis 21a sowie Abs. 2 Z 2 und 3 in der Fassung der Verordnung BGBl. II Nr. 206/2025 tritt mit 1. November 2025 in Kraft.
+(19) § 1 Abs. 1 Z 1 bis 3, 5 bis 9, 10 bis 13, 15, 16, 17a, 18, 21a bis 22a in der Fassung der Verordnung BGBl. II Nr. 181/2026 tritt mit 1. August 2026 in Kraft. § 1 Abs. 1 Z 17 in der Fassung der Verordnung BGBl. II Nr. 206/2025 tritt mit Ablauf des 31. Juli 2026 außer Kraft.
