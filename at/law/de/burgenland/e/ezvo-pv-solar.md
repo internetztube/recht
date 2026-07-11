@@ -13,11 +13,11 @@ language_status: "official"
 # Burgenländische Eignungszonenverordnung für Photovoltaik- und Solar-Freiflächenanlagen
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40029218","since":"2026-03-19","amended_by":"LGBl. Nr. 26/2026"} -->
+<!-- {"label":"§ 1","id":"LBG40029557","since":"2026-07-11","amended_by":"LGBl. Nr. 55/2026"} -->
 
 § 1
 Örtlicher Geltungsbereich
-Der örtliche Geltungsbereich dieser Verordnung bezieht sich auf die Gebiete der Gemeinden Andau, Baumgarten, Deutsch Kaltenbrunn, Deutsch Schützen-Eisenberg, Deutschkreutz, Donnerskirchen, Draßmarkt, Edelstal, Eisenstadt, Frankenau-Unterpullendorf, Frauenkirchen, Gattendorf, Grafenschachen, Großhöflein, Großpetersdorf, Großwarasdorf, Güssing, Halbturn, Heiligenkreuz im Lafnitztal, Horitschon, Hornstein, Jabing, Jennersdorf, Kaisersdorf, Kittsee, Kohfidisch, Lutzmannsburg, Mannersdorf an der Rabnitz, Markt Allhau, Markt Sankt Martin, Mönchhof, Müllendorf, Neckenmarkt, Neudörfl, Neusiedl am See, Neutal, Nickelsdorf, Nikitsch, Pama, Parndorf, Pinkafeld, Pöttsching, Potzneusiedl, Raiding, Rechnitz, Riedlingsdorf, Rotenturm an der Pinka, Sankt Andrä am Zicksee, Schachendorf, Schattendorf, Schützen am Gebirge, Siegendorf, Sigleß, Strem, Tadten, Tobaj, Trausdorf an der Wulka, Unterkohlstätten, Wallern im Burgenland, Weiden am See, Wulkaprodersdorf, Zagersdorf und Zemendorf-Stöttera.
+Der örtliche Geltungsbereich dieser Verordnung bezieht sich auf die Gebiete der Gemeinden Andau, Baumgarten, Deutsch Kaltenbrunn, Deutsch Schützen-Eisenberg, Deutschkreutz, Donnerskirchen, Draßmarkt, Edelstal, Eisenstadt, Frankenau-Unterpullendorf, Frauenkirchen, Gattendorf, Gols, Grafenschachen, Großhöflein, Großpetersdorf, Großwarasdorf, Güssing, Halbturn, Heiligenkreuz im Lafnitztal, Horitschon, Hornstein, Jabing, Jennersdorf, Kaisersdorf, Kittsee, Kohfidisch, Lockenhaus, Lutzmannsburg, Mannersdorf an der Rabnitz, Markt Allhau, Markt Sankt Martin, Mönchhof, Müllendorf, Neckenmarkt, Neudörfl, Neusiedl am See, Neutal, Nickelsdorf, Nikitsch, Pama, Parndorf, Pinkafeld, Pöttsching, Potzneusiedl, Raiding, Rechnitz, Riedlingsdorf, Rotenturm an der Pinka, Sankt Andrä am Zicksee, Schachendorf, Schattendorf, Schützen am Gebirge, Siegendorf, Sigleß, Strem, Tadten, Tobaj, Trausdorf an der Wulka, Unterkohlstätten, Wallern im Burgenland, Weiden am See, Wulkaprodersdorf, Zagersdorf und Zemendorf-Stöttera.
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG40029219","since":"2026-03-19","amended_by":"LGBl. Nr. 26/2026"} -->
@@ -49,19 +49,20 @@ Die in Anlage 1 angeführten Eignungszonen mit den Nummern 5, 31, 32, 33, 34, 41
 In den Eignungszonen gemäß Anlage 1 dürfen freistehende Solaranlagen gemäß § 22d Abs. 1 Bgld. RPG 2019 errichtet werden. Gemäß den geltenden Verfahrensvorschriften sind die vorgeschriebenen Maßnahmen und Vorgaben sinngemäß anzuwenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40029221","since":"2026-03-19","amended_by":"LGBl. Nr. 26/2026"} -->
+<!-- {"label":"§ 4","id":"LBG40029558","since":"2026-07-11","amended_by":"LGBl. Nr. 55/2026"} -->
 
 **§ 4**
 **Inkrafttreten**
 (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) § 1 sowie die Anlage 1 in der Fassung der Verordnung LGBl. Nr. 6/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
-(3) § 1 sowie die Anlage 1 in der Fassung LGBl. Nr. 39/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
-(4) § 1 sowie die Anlage 1 in der Fassung LGBl. Nr. 67/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(3) § 1 sowie die Anlage 1 in der Fassung der Verordnung LGBl. Nr. 39/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(4) § 1 sowie die Anlage 1 in der Fassung der Verordnung LGBl. Nr. 67/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (5) Die Anlage 1 in der Fassung der Verordnung LGBl. Nr. 90/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft.
-(6) § 1 sowie die Anlage 1 in der Fassung LGBl. Nr. 76/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
-(7) Der Titel, §§ 1, 2 Abs. 1 und 2, §§ 3, 3a und 3b sowie die Anlage 1 in der Fassung LGBl. Nr. 26/2026 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(6) § 1 sowie die Anlage 1 in der Fassung der Verordnung LGBl. Nr. 76/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(7) Der Titel, §§ 1, 2 Abs. 1 und 2, §§ 3, 3a und 3b sowie die Anlage 1 in der Fassung der Verordnung LGBl. Nr. 26/2026 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(8) §§ 1, 4 Abs. 3, 4, 6 und 7 sowie die Anlage 1 in der Fassung der Verordnung LGBl. Nr. 55/2026 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40029222","since":"2026-03-19","amended_by":"LGBl. Nr. 26/2026"} -->
+<!-- {"label":"Anl. 1","id":"LBG40029559","since":"2026-07-11","amended_by":"LGBl. Nr. 55/2026"} -->
 
 **Anlage 1**
