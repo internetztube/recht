@@ -71,7 +71,7 @@ Bei Indirekteinleitung einer Mischung von Wässern gemäß § 1 Abs. 1 sind die 
 - 3. Bei Indirekteinleitung einer Mischung von Wässern gemäß § 1 Abs. 1 ist ein Schwellenwert gemäß Z 1 oder 2 jeweils auf den einem Abwasserherkunftsbereich nach § 4 Abs. 1 oder 2 AAEV angehörenden Teilstrom der Mischung anzuwenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40219201","since":"2020-11-19","amended_by":"BGBl. II Nr. 332/2019"} -->
+<!-- {"label":"§ 4","id":"NOR40279269","since":"2026-07-11","amended_by":"BGBl. II Nr. 186/2026"} -->
 
 **Überwachung von wasserrechtlich nicht bewilligungspflichtigen Indirekteinleitungen**
 § 4. (1) In die Überwachung nicht bewilligungspflichtiger Indirekteinleitungen sind die Emissionsbegrenzungen für maßgebliche gefährliche Abwasserinhaltsstoffe einschließlich der vom Kanalisationsunternehmen zugestandenen Abweichungen, die mitgeteilte(n) Abwassermenge(n) oder der sie verursachende Wasserverbrauch, die Frachten der maßgeblichen gefährlichen Abwasserinhaltsstoffe und die Schwellenwerte gemäß § 2 Abs. 2 und 3 einzubeziehen.
@@ -79,10 +79,10 @@ Bei Indirekteinleitung einer Mischung von Wässern gemäß § 1 Abs. 1 sind die 
 - 1. einmal im Rahmen der Fremdüberwachung bei einer Abwassermenge von nicht größer als 5 m3/d,
 - 2. zweimal im Rahmen der Fremdüberwachung bei einer Abwassermenge von größer als 5 m3/d, aber nicht größer als 50 m3/d,
 - 3. fünfmal im Rahmen der Eigenüberwachung und einmal im Rahmen der Fremdüberwachung bei einer Abwassermenge von größer als 50 m3/d.
-Von der Fremdüberwachung nach Z 1 sind ausgenommen:
-- 1. Betriebe bzw. Anlagen gemäß § 1 Abs. 3 Z 1 der Verordnung zur Begrenzung von Abwasseremissionen aus der Herstellung von Alkohol für Trinkzwecke und von alkoholischen Getränken, BGBl. Nr. 1076/1994, deren Tätigkeit das Herstellen, Verarbeiten und Abfüllen von Wein ist, dann, wenn sie weniger als 50 000 Liter Wein pro Jahr produzieren;
-- 2. Betriebe oder Anlagen gemäß § 1 Abs. 2 Z 2 der Verordnung über die Begrenzung von Abwasseremissionen aus der Herstellung von Erfrischungsgetränken und der Getränkeabfüllung, BGBl. Nr. 1077/1994, sofern ausschließlich eine Herstellung von natürlichem Fruchtsaft (§ 1 Z 5a der Verordnung der Bundesministerin für Gesundheit und Frauen über Fruchtsäfte und einige gleichartige Erzeugnisse, Fruchtsaftverordnung BGBl. II Nr. 83/2004) erfolgt und die installierte Verarbeitungskapazität für natürliche Rohstoffe nicht größer ist als 100 Tonnen pro Jahr.
 Die Fremdüberwachung nach Z 1 bis 3 hat im Zeitraum einer hohen Belastung des Abwassers mit maßgeblichen gefährlichen Inhaltsstoffen zu erfolgen; die Eigenüberwachung nach Z 3 ist in regelmäßigen Intervallen verteilt über den gesamten zweijährlichen Untersuchungszeitraum durchzuführen. Eigenüberwachung und Fremdüberwachung dürfen nicht durch ein- und dieselbe natürliche oder juristische Person durchgeführt werden.
+(2a) Von der Fremdüberwachung nach Abs. 2 Z 1 sind ausgenommen:
+- 1. Betriebe bzw. Anlagen gemäß § 1 Abs. 1 Z 4 der Abwasseremissionsverordnung Getränke, BGBl. II Nr. 159/2024, deren Tätigkeit das Herstellen, Verarbeiten und Abfüllen von Wein ist, dann, wenn sie weniger als 50 000 Liter Wein pro Jahr produzieren;
+- 2. Betriebe oder Anlagen gemäß § 1 Abs. 1 Z 9 der Abwasseremissionsverordnung Getränke, sofern ausschließlich eine Herstellung von natürlichem Fruchtsaft (§ 1 Z 8 lit. a der Fruchtsaftverordnung, BGBl. II Nr. 83/2004, in der Fassung der Verordnung BGBl. II Nr. 206/2013) erfolgt und die installierte Verarbeitungskapazität für natürliche Rohstoffe nicht größer ist als 100 Tonnen pro Jahr.
 (3) Die Auswahl der maßgeblichen gefährlichen Abwasserinhaltsstoffe hat im Einvernehmen mit dem Kanalisationsunternehmen zu erfolgen. Maßgeblich für die Überwachung ist ein gefährlicher Abwasserinhaltsstoff, wenn er im Abwasser tatsächlich auftritt und bei ihm die Gefahr besteht, daß eine verordnete Emissionsbegrenzung überschritten (nicht eingehalten) wird oder das Kanalisationsunternehmen seine wasserrechtliche Bewilligung nach § 32 WRG 1959 nicht einhalten kann.
 (4) Die Probenahme hat bei einer mitgeteilten Abwassermenge von
 - 1. nicht größer als 5 m3/d als Stichprobe,
@@ -146,7 +146,7 @@ in einem Zeitraum von zwei Jahren zu berichten, sofern das Kanalisationsunterneh
 (4) Im Einvernehmen zwischen Wasserrechtsbehörde und Kanalisationsunternehmen können die Berichte nach Abs. 2 und 3 auch telegrafisch, fernschriftlich, im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise erfolgen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40237898","since":"2021-09-10","amended_by":"BGBl. II Nr. 389/2021"} -->
+<!-- {"label":"§ 7","id":"NOR40279270","since":"2026-07-11","amended_by":"BGBl. II Nr. 186/2026"} -->
 
 **Inkrafttreten und Übergangsbestimmungen für bestehende Indirekteinleitungen**
 § 7. (1) Diese Verordnung tritt am 12. Juli 1998 in Kraft. Die erstmalige Vorlage eines Berichtes gemäß § 6 Abs. 2 und 3 hat bis 12. Juli 2001 zu erfolgen.
@@ -159,6 +159,7 @@ mitzuteilen. Eine derartige Mitteilung ist nicht erforderlich, wenn am Tag des I
 (4) Für eine bei Inkrafttreten dieser Verordnung bestehende Indirekteinleitung, für die gemäß § 2 eine wasserrechtliche Bewilligung erforderlich wäre und die nicht unter Abs. 3 fällt, gilt diese Bewilligungspflicht erst ab dem 12. Juli 1999, wenn sie mit Zustimmung des Kanalisationsunternehmens erfolgt und für sie längstens innerhalb von sechs Monaten ab Inkrafttreten dieser Verordnung eine wasserrechtliche Bewilligung (§ 114 WRG 1959) beantragt wird; eine Bewilligung darf bereits vor dem 12. Juli 1999 erteilt werden.
 (5) § 4 Abs. 5a in der Fassung der Verordnung BGBl. II Nr. 332/2019 tritt ein Jahr nach Ablauf des Tages der Kundmachung in Kraft. Anlage B in der Fassung der Verordnung BGBl. II Nr. 332/2019 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (6) Anlage A in der Fassung der Verordnung BGBl. II Nr. 389/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(7) § 4 Abs. 2 und 2a in der Fassung der Verordnung BGBl. II Nr. 186/2026 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40237899","since":"2021-09-10","amended_by":"BGBl. II Nr. 389/2021"} -->
