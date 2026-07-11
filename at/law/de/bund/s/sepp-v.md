@@ -46,11 +46,12 @@ berufen.
 § 4. Zum elektronischen Nachweis der erfolgten Billigung des Prospektes oder sonstigen Dokuments gemäß § 13 Abs. 4 KMG hat die FMA auf dem final zur Billigung vorgelegten Dokument einen Billigungsvermerk mit Amtssignatur anzubringen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40262206","since":"2025-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40279108","since":"2026-07-11","amended_by":"BGBl. II Nr. 182/2026"} -->
 
 **Schlussbestimmungen**
 § 5. (1) Bei allen in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für jedes Geschlecht in gleicher Weise.
 (2) Die Verordnung tritt mit 1. Jänner 2025 in Kraft.
+(3) Bezeichnung und Überschrift des 1. Abschnitts, § 1 Abs. 1 und Abs. 2 erster Satz, der 2. Abschnitt sowie Bezeichnung und Überschrift des 3. Abschnitts in der Fassung der Verordnung BGBl. II Nr. 182/2026 treten mit 1. August 2026 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40262207","since":"2025-01-01"} -->
