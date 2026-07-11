@@ -609,7 +609,7 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 (2) Erzeuger und Arzneimittelgroßhändler, denen für das Jahr 1997 eine Bewilligung gemäß § 2 der Suchtgiftverordnung, BGBl. Nr. 390/1979, erteilt worden ist, haben dem Bundesministerium für Arbeit, Gesundheit und Soziales bis 31. Jänner 1998 in dreifacher Ausfertigung Nachweisungen über den Verkehr mit Suchtgift sowie die Erzeugung, Verarbeitung oder Umwandlung von Suchtgift im Jahr 1997 gemäß § 6 der Verordnung BGBl. Nr. 390/1979 vorzulegen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40268091","since":"2025-01-29","amended_by":"BGBl. II Nr. 10/2025"} -->
+<!-- {"label":"§ 35","id":"NOR40279094","since":"2026-07-11","amended_by":"BGBl. II Nr. 180/2026"} -->
 
 § 35. (1) Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung BGBl. Nr. 390/1979, zuletzt geändert durch die Verordnung BGBl. II Nr. 177/1997, außer Kraft.
@@ -637,6 +637,7 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 (24) Die Anhänge I.1.b. und IV.1. in der Fassung der Verordnung BGBl. II Nr. 90/2024 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (25) § 35 Abs. 21 sowie die Anhänge I.1.b. und IV.1. in der Fassung der Verordnung BGBl. II Nr. 394/2024 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (26) § 1 Abs. 6 bis 8, § 2 Abs. 4 Z 2a und § 17 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 10/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(27) Der Anhang IV.2. in der Fassung der Verordnung BGBl. II Nr. 180/2026 tritt mit Ablauf des Tages der Kundmachung in Kraft und dient der Umsetzung der delegierten Richtlinie (EU) 2025/2062 der Kommission vom 14. Oktober 2025 zur Änderung des Anhangs des Rahmenbeschlusses 2004/757/JI des Rates zur Aufnahme neuer psychoaktiver Substanzen in die Drogendefinition, ABl. L, 2025/2062 vom 13.12.2025.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40267454","since":"2024-12-20","amended_by":"BGBl. II Nr. 394/2024"} -->
@@ -851,7 +852,7 @@ Zubereitungen von Difenoxin, wenn diese je Einzeldosis nicht mehr als 0,5 mg Dif
 Zubereitungen von Diphenoxylat, wenn diese je Einzeldosis nicht mehr als 2,5 mg Diphenoxylat (berechnet als Base) und mindestens 1 Prozent dieser Menge Atropinsulfat enthalten
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40267455","since":"2024-12-20","amended_by":"BGBl. II Nr. 394/2024"} -->
+<!-- {"label":"Anl. 4","id":"NOR40279095","since":"2026-07-11","amended_by":"BGBl. II Nr. 180/2026"} -->
 
 **Anhang IV**
 **IV.1. Stoffe und Zubereitungen des Anhangs II des Übereinkommens der Vereinten Nationen über psychotrope Stoffe (§ 2 Abs. 2 Suchtmittelgesetz):**
@@ -917,7 +918,10 @@ die Salze der unter IV.1. angeführten Suchtgifte einschließlich der möglichen
 sämtliche Zubereitungen der unter IV.1. angeführten Suchtgifte, wenn sie nicht, ohne am menschlichen oder tierischen Körper angewendet zu werden, ausschließlich diagnostischen oder analytischen Zwecken dienen und ihr Gehalt an einem oder mehreren den Suchtgiftbestimmungen unterliegenden Stoffen jeweils den Prozentsatz von 0,001 nicht übersteigt
 * ausgenommen Butyro-1,4-lacton (GBL)
 **IV.2. Stoffe und Zubereitungen, die auf Grund ihrer Wirkung und Verbreitung ein den Suchtgiften nach IV.1. vergleichbares Gefährdungspotential aufweisen und daher diesen gleichgestellt sind (§ 2 Abs. 3 Suchtmittelgesetz):**
+4-Brommethcathinon, 4-BMC
 Buprenorphin
+2-Methylmethcathinon, 2-MMC
+N-Ethylnorpentedron, NEP
 Pentazocin
 Tramadol
 abgesehen von den in Anhang III bezeichneten Zubereitungen
