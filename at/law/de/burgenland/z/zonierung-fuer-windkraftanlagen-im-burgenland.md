@@ -13,11 +13,11 @@ language_status: "official"
 # Zonierung für Windkraftanlagen im Burgenland
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40026016","since":"2023-12-08","amended_by":"LGBl. Nr. 86/2023"} -->
+<!-- {"label":"§ 1","id":"LBG40029560","since":"2026-07-11","amended_by":"LGBl. Nr. 56/2026"} -->
 
 § 1
 Örtlicher Geltungsbereich
-Der örtliche Geltungsbereich dieser Verordnung bezieht sich auf die Gebiete der Gemeinden Deutschkreutz, Halbturn, Neusiedl am See, Weiden am See, Nikitsch, Pama, Großwarasdorf, Horitschon und Raiding.
+Der örtliche Geltungsbereich dieser Verordnung bezieht sich auf die Gebiete der Gemeinden Deutschkreutz, Frankenau-Unterpullendorf, Großwarasdorf, Halbturn, Horitschon, Mannersdorf an der Rabnitz, Neusiedl am See, Nikitsch, Pama, Raiding und Weiden am See.
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG40025757","since":"2023-07-19","amended_by":"LGBl. Nr. 48/2023"} -->
@@ -35,15 +35,16 @@ Der örtliche Geltungsbereich dieser Verordnung bezieht sich auf die Gebiete der
 In den planlichen Darstellungen der Anlage 1 werden Eignungszonen und Ausschlusszonen gemäß § 53c Abs. 1 Burgenländisches Raumplanungsgesetz 2019 festgelegt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40026017","since":"2023-12-08","amended_by":"LGBl. Nr. 86/2023"} -->
+<!-- {"label":"§ 4","id":"LBG40029561","since":"2026-07-11","amended_by":"LGBl. Nr. 56/2026"} -->
 
 **§ 4**
 **Inkrafttreten**
 (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) § 2 Abs. 2 und § 3 sowie die Anlage 1 in der Fassung der Verordnung LGBl. Nr. 48/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (3) § 1 und die Anlage 1 in der Fassung der Verordnung LGBl. Nr. 86/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(4) § 1 und die Anlage 1 in der Fassung der Verordnung LGBl. Nr. 56/2026 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40026018","since":"2023-12-08","amended_by":"LGBl. Nr. 86/2023"} -->
+<!-- {"label":"Anl. 1","id":"LBG40029562","since":"2026-07-11","amended_by":"LGBl. Nr. 56/2026"} -->
 
 **Anlage 1**
