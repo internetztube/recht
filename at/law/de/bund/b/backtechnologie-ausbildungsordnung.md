@@ -209,9 +209,10 @@ Die einzelnen Schritte bei der Ausführung der Aufgabe sind von Hand oder rechne
 § 11. Die Zweckmäßigkeit der Ausbildung im Lehrberuf Backtechnologie ist mit wissenschaftlicher Begleitung zu evaluieren. Der Bundes-Berufsausbildungsbeirat hat bis zum 31. Dezember 2024 ein Gutachten (Befund, Motivenbericht und Schlussfolgerungen) über die Überführung des Lehrberufes Backtechnologie in die Regelausbildung an die Bundesministerin für Digitalisierung und Wirtschaftsstandort zu erstatten.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40270208","since":"2025-07-08","amended_by":"BGBl. II Nr. 129/2025"} -->
+<!-- {"label":"§ 12","id":"NOR40279473","since":"2026-07-14","amended_by":"BGBl. II Nr. 192/2026"} -->
 
 **Inkrafttreten und Schlussbestimmungen**
 § 12. (1) Die Bestimmungen der §§ 1 bis 3 betreffend die Ausbildungsordnung für den Lehrberuf Backtechnologie gemäß dieser Verordnung treten mit 1. August 2019 in Kraft.
 (2) Die Bestimmungen der §§ 4 bis 10 betreffend die Lehrabschlussprüfung für den Lehrberuf Backtechnologie gemäß dieser Verordnung treten mit 1. Januar 2020 in Kraft.
 (3) § 1 in der Fassung der Verordnung BGBl. II Nr. 129/2025 tritt mit 1. Juli 2025 in Kraft.
+(4) § 1, die §§ 8 bis 13 samt Überschriften und die Paragraphenbezeichnung 14 in der Fassung der Verordnung BGBl. II Nr. 192/2026 treten mit 1. Jänner 2027 in Kraft, gleichzeitig tritt § 11 in der vor der genannten Verordnung geltenden Fassung außer Kraft.
