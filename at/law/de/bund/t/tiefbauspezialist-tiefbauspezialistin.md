@@ -13,7 +13,7 @@ language_status: "official"
 # Tiefbauspezialist/Tiefbauspezialistin-Ausbildungsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40243074","since":"2022-05-01","amended_by":"BGBl. II Nr. 102/2022"} -->
+<!-- {"label":"§ 1","id":"NOR40279425","since":"2026-07-14","amended_by":"BGBl. II Nr. 203/2026"} -->
 
 **Lehrberuf Tiefbauspezialist/Tiefbauspezialistin**
 § 1. (1) Der Lehrberuf Tiefbauspezialist/Tiefbauspezialistin ist als Schwerpunktlehrberuf mit einer Lehrzeit von vier Jahren und folgenden Schwerpunkten als Ausbildungsversuch eingerichtet.
@@ -21,7 +21,7 @@ language_status: "official"
 - 2. Siedlungswasserbau,
 - 3. Baumaschinenbetrieb,
 - 4. Tunnelbautechnik.
-(2) In die Ausbildung im Lehrberuf Tiefbauspezialist/Tiefbauspezialistin kann bis zum Ablauf des 31. August 2026 eingetreten werden.
+(2) In die Ausbildung im Lehrberuf Tiefbauspezialist/Tiefbauspezialistin in den Schwerpunkten „Verkehrswegebau“, „Siedlungswasserbau“ und „Baumaschinenbetrieb“ kann bis zum Ablauf des 31. August 2026 eingetreten werden. In die Ausbildung im Schwerpunkt „Tunnelbautechnik“ kann bis zum Ablauf des 31. Dezember 2029 eingetreten werden.
 (3) Der Lehrbetrieb hat neben dem Allgemeinen Teil einen Schwerpunkt zu vermitteln.
 (4) Eine Kombination mit anderen Schwerpunkten ist nicht möglich, es können aber einzelne Fertigkeiten und Kenntnisse anderer Schwerpunkte zusätzlich ausgebildet werden.
 (5) Die in dieser Verordnung gewählten Begriffe schließen jeweils die männliche und weibliche Form ein. Im Lehrvertrag, Lehrzeugnis, Lehrbrief und im Lehrabschlussprüfungszeugnis ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Tiefbauspezialist oder Tiefbauspezialistin) zu bezeichnen.
@@ -531,15 +531,10 @@ Im Schwerpunkt Baumaschinenbetrieb sind außerdem folgende Kriterien maßgebend:
 (9) Die Prüfung gemäß Abs. 2 kann anlässlich der Lehrabschlussprüfung nicht wiederholt werden. Bei Nichtbestehen erfolgt die Zulassung zur Berufsreifeprüfung nach den Bestimmungen des Bundesgesetzes über die Berufsreifeprüfung.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40243087","since":"2022-05-01"} -->
-
-**Evaluierung**
-§ 16. Die Zweckmäßigkeit der Ausbildung im Lehrberuf Tiefbauspezialist/ Tiefbauspezialistin ist mit wissenschaftlicher Begleitung zu evaluieren. Der Bundes-Berufsausbildungsbeirat hat bis zum 31. Dezember 2025 ein Gutachten (Befund, Motivenbericht und Schlussfolgerungen) über die Überführung in die Regelausbildung an die Bundesministerin für Digitalisierung und Wirtschaftsstandort zu erstatten.
-
-## § 17
-<!-- {"label":"§ 17","id":"NOR40243088","since":"2022-05-01","amended_by":"BGBl. II Nr. 102/2022"} -->
+<!-- {"label":"§ 16","id":"NOR40279426","since":"2026-07-14","amended_by":"BGBl. II Nr. 203/2026"} -->
 
 **Inkrafttreten und Schlussbestimmungen**
-§ 17. (1) Die Bestimmungen der §§ 1 bis 5 und 16 betreffend die Ausbildungsordnung für den Lehrberuf Tiefbauspezialist/Tiefbauspezialistin treten mit 1. Januar 2020 in Kraft.
+§ 16. (1) Die Bestimmungen der §§ 1 bis 5 und 16 betreffend die Ausbildungsordnung für den Lehrberuf Tiefbauspezialist/Tiefbauspezialistin treten mit 1. Januar 2020 in Kraft.
 (2) Die Bestimmungen der §§ 6 bis 15 betreffend die Lehrabschlussprüfung und der Ablegung der Teilprüfung über den Fachbereich der Berufsreifeprüfung anlässlich der Lehrabschlussprüfung für den Lehrberuf Tiefbauspezialist/Tiefbauspezialistin treten mit 1. Oktober 2020 in Kraft.
 (3) Die §§ 1 bis 4 und 6 bis 17 in der in der Fassung der Verordnung BGBl. II Nr. 102/2022 treten mit 1. Mai 2022 in Kraft.
+(4) § 1 Abs. 2 und die Paragraphenbezeichnung des § 16 in der Fassung der Verordnung BGBl. II Nr. 203/2026 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig tritt § 16 in der vor der genannten Verordnung geltenden Fassung außer Kraft.
