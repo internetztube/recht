@@ -13,12 +13,11 @@ language_status: "official"
 # Eventkaufmann/Eventkauffrau-Ausbildungsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40221157","since":"2020-05-01"} -->
+<!-- {"label":"§ 1","id":"NOR40279349","since":"2026-07-14","amended_by":"BGBl. II Nr. 194/2026"} -->
 
 **Lehrberuf Eventkaufmann/Eventkauffrau**
-§ 1. (1) Der Lehrberuf Eventkaufmann/Eventkauffrau ist mit einer Lehrzeit von drei Jahren als Ausbildungsversuch eingerichtet.
-(2) In die Ausbildung im Lehrberuf Eventkaufmann/Eventkauffrau kann bis zum Ablauf des 31. August 2026 eingetreten werden.
-(3) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Eventkaufmann bzw. Eventkauffrau) zu bezeichnen.
+§ 1. (1) Der Lehrberuf Eventkaufmann/Eventkauffrau ist mit einer Lehrzeit von drei Jahren eingerichtet.
+(2) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Eventkaufmann bzw. Eventkauffrau) zu bezeichnen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40221158","since":"2020-05-01"} -->
@@ -352,7 +351,8 @@ Der Eventkaufmann/Die Eventkauffrau wählt im Rahmen der rechtlichen und betrieb
 (7) Bei der Vermittlung sämtlicher Berufsbildpositionen ist den Bestimmungen des Kinder- und Jugendlichen-Beschäftigungsgesetzes 1987 (KJBG), BGBl. Nr. 599/1987, in der geltenden Fassung, und der KJBG-VO, BGBl. II Nr. 436/1998, in der geltenden Fassung, zu entsprechen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40221161","since":"2020-05-01"} -->
+<!-- {"label":"§ 4","id":"NOR40279350","since":"2026-07-14","amended_by":"BGBl. II Nr. 194/2026"} -->
 
 **Inkrafttreten**
-§ 4. Diese Verordnung tritt mit 1. Mai 2020 in Kraft.
+§ 4. (1) Diese Verordnung tritt mit 1. Mai 2020 in Kraft.
+(2) § 1 in der Fassung der Verordnung BGBl. II Nr. 194/2026 tritt mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig tritt der bisherige erste § 4 samt Überschrift außer Kraft.
