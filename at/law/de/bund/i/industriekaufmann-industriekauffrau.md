@@ -13,12 +13,11 @@ language_status: "official"
 # Industriekaufmann/Industriekauffrau-Ausbildungsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40221088","since":"2020-05-01"} -->
+<!-- {"label":"§ 1","id":"NOR40279361","since":"2026-07-14","amended_by":"BGBl. II Nr. 199/2026"} -->
 
 **Lehrberuf Industriekaufmann/Industriekauffrau**
-§ 1. (1) Der Lehrberuf Industriekaufmann/Industriekauffrau ist mit einer Lehrzeit von drei Jahren als Ausbildungsversuch eingerichtet.
-(2) In die Ausbildung im Lehrberuf Industriekaufmann/Industriekauffrau kann bis zum Ablauf des 31. August 2026 eingetreten werden.
-(3) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Industriekaufmann bzw. Industriekauffrau) zu bezeichnen.
+§ 1. (1) Der Lehrberuf Industriekaufmann/Industriekauffrau ist mit einer Lehrzeit von drei Jahren eingerichtet.
+(2) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Industriekaufmann bzw. Industriekauffrau) zu bezeichnen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40221089","since":"2020-05-01"} -->
@@ -282,16 +281,11 @@ Der Industriekaufmann/Die Industriekauffrau wählt im Rahmen der rechtlichen und
 (7) Bei der Vermittlung sämtlicher Berufsbildpositionen ist den Bestimmungen des Kinder- und Jugendlichen-Beschäftigungsgesetzes 1987 (KJBG), BGBl. Nr. 599/1987, in der geltenden Fassung, und der KJBG-VO, BGBl. II Nr. 436/1998, in der geltenden Fassung, zu entsprechen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40221091","since":"2020-05-01"} -->
-
-**Evaluierung**
-§ 4. Die Zweckmäßigkeit der Ausbildung im Lehrberuf Industriekaufmann/Industriekauffrau ist mit wissenschaftlicher Begleitung zu evaluieren. Der Bundes-Berufsausbildungsbeirat hat bis zum 31. Dezember 2025 ein Gutachten (Befund, Motivenbericht und Schlussfolgerungen) über die Überführung des Lehrberufes Industriekaufmann/Industriekauffrau in die Regelausbildung an die Bundesministerin für Digitalisierung und Wirtschaftsstandort zu erstatten.
-
-## § 5
-<!-- {"label":"§ 5","id":"NOR40221092","since":"2020-05-01"} -->
+<!-- {"label":"§ 4","id":"NOR40279362","since":"2026-07-14","amended_by":"BGBl. II Nr. 199/2026"} -->
 
 **Inkrafttreten und Schlussbestimmungen**
-§ 5. (1) Diese Verordnung tritt mit 1. Mai 2020 in Kraft.
+§ 4. (1) Diese Verordnung tritt mit 1. Mai 2020 in Kraft.
 (2) Die Ausbildungsvorschriften für den Lehrberuf Industriekaufmann/Industriekauffrau, BGBl. II Nr. 11/2004, in der Fassung der Verordnung BGBl. II Nr. 177/2005, treten mit Ablauf des 30. April 2020 außer Kraft.
 (3) Lehrlinge, die am 30. April 2020 im Lehrberuf Industriekaufmann/Industriekauffrau ausgebildet werden, können gemäß den in Abs. 2 angeführten Ausbildungsvorschriften weiter ausgebildet werden.
 (4) Die Lehrzeiten, die im Lehrberuf Industriekaufmann/Industriekauffrau gemäß den in Abs. 2 angeführten Ausbildungsvorschriften zurückgelegt wurden, sind auf die Lehrzeit im Lehrberuf Industriekaufmann/Industriekauffrau gemäß dieser Verordnung voll anzurechnen.
+(5) § 1 und die Paragraphenbezeichnung des 4 in der Fassung der Verordnung BGBl. II Nr. 199/2026 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig tritt § 4 samt Überschrift in der Fassung vor der genannten Verordnung außer Kraft.
