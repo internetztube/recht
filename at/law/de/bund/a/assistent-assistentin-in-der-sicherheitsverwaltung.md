@@ -13,12 +13,11 @@ language_status: "official"
 # Assistent/Assistentin in der Sicherheitsverwaltung-Ausbildungsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40221053","since":"2020-05-01"} -->
+<!-- {"label":"§ 1","id":"NOR40279333","since":"2026-07-14","amended_by":"BGBl. II Nr. 191/2026"} -->
 
 **Lehrberuf Assistent/Assistentin in der Sicherheitsverwaltung**
-§ 1. (1) Der Lehrberuf Assistent/Assistentin in der Sicherheitsverwaltung ist mit einer Lehrzeit von drei Jahren als Ausbildungsversuch eingerichtet.
-(2) In die Ausbildung im Lehrberuf Assistent/Assistentin in der Sicherheitsverwaltung kann bis zum Ablauf des 31. August 2026 eingetreten werden.
-(3) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Sicherheitsverwaltungsassistent bzw. Sicherheitsverwaltungsassistentin) zu bezeichnen.
+§ 1. (1) Der Lehrberuf Assistent/Assistentin in der Sicherheitsverwaltung ist mit einer Lehrzeit von drei Jahren eingerichtet.
+(2) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Sicherheitsverwaltungsassistent bzw. Sicherheitsverwaltungsassistentin) zu bezeichnen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40221054","since":"2020-05-01"} -->
@@ -338,13 +337,8 @@ Der Assistent/Die Assistentin in der Sicherheitsverwaltung wählt im Rahmen der 
 (7) Bei der Vermittlung sämtlicher Berufsbildpositionen ist den Bestimmungen des Kinder- und Jugendlichen-Beschäftigungsgesetzes 1987 (KJBG), BGBl. Nr. 599/1987, in der geltenden Fassung, und der KJBG-VO, BGBl. II Nr. 436/1998, in der geltenden Fassung, zu entsprechen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40221056","since":"2020-05-01"} -->
-
-**Evaluierung**
-§ 4. Die Zweckmäßigkeit der Ausbildung im Lehrberuf Assistent/Assistentin in der Sicherheitsverwaltung ist mit wissenschaftlicher Begleitung zu evaluieren. Der Bundes-Berufsausbildungsbeirat hat bis zum 31. Dezember 2025 ein Gutachten (Befund, Motivenbericht und Schlussfolgerungen) über die Überführung des Lehrberufes Assistent/Assistentin in der Sicherheitsverwaltung in die Regelausbildung an die Bundesministerin für Digitalisierung und Wirtschaftsstandort zu erstatten.
-
-## § 5
-<!-- {"label":"§ 5","id":"NOR40221057","since":"2020-05-01"} -->
+<!-- {"label":"§ 4","id":"NOR40279334","since":"2026-07-14","amended_by":"BGBl. II Nr. 191/2026"} -->
 
 **Inkrafttreten**
-§ 5. Diese Verordnung tritt mit 1. Mai 2020 in Kraft.
+§ 4. (1) Diese Verordnung tritt mit 1. Mai 2020 in Kraft.
+(2) Die §§ 1 und 4 in der Fassung der Verordnung BGBl. II Nr. 191/2026 treten mit dem der Kundmachung folgendem Tag in Kraft, gleichzeitig tritt § 4 samt Überschrift in der vor der genannten Verordnung geltenden Fassung außer Kraft.
