@@ -13,11 +13,11 @@ language_status: "official"
 # Bahnreise- und Mobilitätsservice-Ausbildungsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40242926","since":"2022-05-01"} -->
+<!-- {"label":"§ 1","id":"NOR40279335","since":"2026-07-14","amended_by":"BGBl. II Nr. 193/2026"} -->
 
 **Lehrberuf Bahnreise- und Mobilitätsservice**
 § 1. (1) Der Lehrberuf Bahnreise- und Mobilitätsservice ist mit einer Lehrzeit von dreieinhalb Jahren als Ausbildungsversuch eingerichtet.
-(2) In die Ausbildung im Lehrberuf Bahnreise- und Mobilitätsservice kann bis zum Ablauf des 30. Juni 2026 eingetreten werden.
+(2) In die Ausbildung im Lehrberuf Bahnreise- und Mobilitätsservice kann bis zum Ablauf des 31. Dezember 2028 eingetreten werden.
 (3) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Fachfrau/-mann für Bahnreise- und Mobilitätsservice) oder auf Wunsch des Lehrlings geschlechtsneutral (Fachkraft für Bahnreise- und Mobilitätsservice) zu bezeichnen.
 
 ## § 2
@@ -557,7 +557,8 @@ betriebliche Kommunikationsmittel (zB Informationsblätter zu betrieblichen Ange
 § 14. Die Zweckmäßigkeit der Ausbildung im Lehrberuf Bahnreise- und Mobilitätsservice ist mit wissenschaftlicher Begleitung zu evaluieren. Der Bundes-Berufsausbildungsbeirat hat bis zum 31. Dezember 2025 ein Gutachten (Befund, Motivenbericht und Schlussfolgerungen) über die Überführung des Lehrberufes Bahnreise- und Mobilitätsservice in die Regelausbildung an die Bundesministerin für Digitalisierung und Wirtschaftsstandort zu erstatten.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40242940","since":"2022-05-01"} -->
+<!-- {"label":"§ 15","id":"NOR40279336","since":"2026-07-14","amended_by":"BGBl. II Nr. 193/2026"} -->
 
 **Inkrafttreten und Schlussbestimmungen**
-§ 15. Diese Verordnung tritt mit 1. Mai 2022 in Kraft.
+§ 15. (1) Diese Verordnung tritt mit 1. Mai 2022 in Kraft.
+(2) § 1 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 193/2026 tritt mit dem der Kundmachung folgenden Tag in Kraft.
