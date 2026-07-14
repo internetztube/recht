@@ -553,7 +553,7 @@ Sie hat
 (2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungsgegenstände zu prüfen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40236871","since":"2021-08-01"} -->
+<!-- {"label":"§ 12","id":"NOR40279422","since":"2026-07-14","amended_by":"BGBl. II Nr. 201/2026"} -->
 
 **Inkrafttreten und Schlussbestimmungen**
 § 12. (1) Diese Verordnung tritt mit Ausnahme der §§ 4 bis 11 mit 1. August 2021 in Kraft.
@@ -563,3 +563,4 @@ Sie hat
 (5) Lehrlinge, die am 31. Juli 2021 im Lehrberuf Konditor (Zuckerbäcker) gemäß Anlage 11 der in Abs. 3 angeführten Verordnung ausgebildet wurden und die Lehrzeit noch nicht beendet haben, können bis zum Ende der vereinbarten Lehrzeit (ohne Lehrzeitunterbrechung) nach den in Abs. 3 angeführten Ausbildungsvorschriften weiter ausgebildet werden.
 (6) Lehrlinge, die gemäß dieser Verordnung oder im Lehrberuf Konditor (Zuckerbäcker) ausgebildet werden und deren vereinbarte Lehrzeit vor dem 1. Jänner 2023 endet, können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung gemäß der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Konditor (Zuckerbäcker), BGBl. Nr. 272/1975, antreten.
 (7) Lehrzeiten, die im Lehrberuf Konditor (Zuckerbäcker) gemäß den in Abs. 3 angeführten Ausbildungsvorschriften zurückgelegt wurden, sind auf die Lehrzeit im Lehrberuf Konditorei (Zuckerbäckerei) gemäß dieser Verordnung zur Gänze anzurechnen.
+(8) § 9 samt Überschrift, § 10 Abs. 4, §12 samt Überschrift und die Paragraphenbezeichnung des § 13 in der Fassung der Verordnung BGBl. II Nr. 201/2026 treten mit 1. Jänner 2027 in Kraft.
