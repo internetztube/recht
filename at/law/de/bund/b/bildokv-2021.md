@@ -379,7 +379,7 @@ Für die Einräumung von Abfrageberechtigungen gemäß Z 1 und 2 sind die vom Di
 (4) Die Umstellung von Sozialversicherungsnummern bzw. Ersatzkennzeichen auf bPK gemäß § 25 Abs. 3 BilDokG 2020 für Zwecke der Bundesstatistik zum Bildungswesen und des Bildungsstandregisters hat bis zum Beginn des Schuljahres 2025/26 zu erfolgen. Sollte eine Verwendung des bPK zu einem früheren Zeitpunkt technisch möglich sein, so ist dieses zu diesem Zeitpunkt bereits zu verwenden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40276229","since":"2026-02-19","amended_by":"BGBl. II Nr. 26/2026"} -->
+<!-- {"label":"§ 29","id":"NOR40279522","since":"2026-07-15","amended_by":"BGBl. II Nr. 210/2026"} -->
 
 **Inkrafttreten; Außerkrafttreten**
 § 29. (1) Diese Verordnung in der Fassung der Verordnung BGBl. II Nr. 401/2021 tritt wie folgt in Kraft:
@@ -405,6 +405,9 @@ durchgeführt werden;
 (6) Für das Inkrafttreten der durch die Verordnung BGBl. II Nr. 26/2026 geänderten oder eingefügten Bestimmungen gilt Folgendes:
 - 1. Das Inhaltsverzeichnis, § 3 Z 5 und 6, § 4 Abs. 4, § 5 Abs. 2 Z 3, 4 und 5, § 7 Abs. 4, der 3. und 5. Unterabschnitt des 2. Abschnitts, § 12 Abs. 1 und 2, § 13 Abs. 3, § 14, § 18 Abs. 1, § 20 Abs. 1, § 21, § 22, § 24, die Überschrift der Anlage 1 Teil I, Anlage 1 Teil I Z 3 bis 10 und 14, die Überschrift der Anlage 1 Teil II, Anlage 1 Teil II Z 3 bis 11, Anlage 1 Teil III, Anlage 3, Anlage 4, jeweils Z 3.4 der Anlage 5 Teil I bis IV, Anlage 6 sowie Anlage 7 und Anlage 8 treten mit Ablauf des Tages der Kundmachung der Verordnung in Kraft; § 4 Abs. 4, § 5 Abs. 2 Z 3, 4 und 5, der 3. und 5. Unterabschnitt des 2. Abschnitts, Anlage 1 Teil II Z 8 bis 11, Anlage 1 Teil III, sowie Anlage 3 (in der Fassung der Z 19) sind nach Maßgabe der technischen Möglichkeiten anzuwenden;
 - 2. Anlage 5 Teil I Z 1.1 und Z 2.2 sowie Teil III Z 1.1 und 2.2 treten mit 1. September 2026 in Kraft.
+(7) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 210/2026 treten wie folgt in Kraft:
+- 1. Anlage 1 Teil I Z 6 und Z 8 tritt mit 1. September 2026 in Kraft und ist nach Maßgabe der technischen Möglichkeiten spätestens ab 1. September 2027 anzuwenden;
+- 2. Anlage 1 Teil I Z 5 und Teil II Z 5 sowie Anlage 3 Teil II Z 5 treten mit 1. September 2032 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40276234","since":"2026-02-19","amended_by":"BGBl. II Nr. 26/2026"} -->
