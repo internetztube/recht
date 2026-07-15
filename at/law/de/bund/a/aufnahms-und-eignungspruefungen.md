@@ -482,7 +482,7 @@ Thorax (Cor und Pulmo)
 (2) Soweit in dieser Verordnung auf Bestimmungen anderer Verordnungen verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40263933","since":"2024-07-18","amended_by":"BGBl. II Nr. 204/2024"} -->
+<!-- {"label":"§ 55","id":"NOR40279494","since":"2026-07-15","amended_by":"BGBl. II Nr. 210/2026"} -->
 
 **Inkrafttreten**
 § 55. (1) Diese Verordnung tritt mit dem dem Tag ihrer Kundmachung folgenden Tag in Kraft.
@@ -498,6 +498,7 @@ Thorax (Cor und Pulmo)
 - 2. § 1 (in der Fassung der Z 2), § 16 Abs. 2, § 31 Abs. 3, die Überschrift des 7. Abschnitts (in der Fassung der Z 5), die Überschrift des 8. Abschnitts (in der Fassung der Z 7) sowie der Klammerausdruck in der Überschrift des 8. Abschnitts (in der Fassung der Z 9) treten mit 1. September 2020 in Kraft.
 (10) § 1, § 2, die Überschrift des 2. Abschnitts, § 4, § 5 Abs. 1, 3 und 4, § 8, § 10 Abs. 4, § 12 Abs. 1, 4 und 5, § 13 Abs. 2 und 3, § 14 Abs. 1, § 17, § 32, § 42 Abs. 3a, 3b und 3c, der 9. Abschnitt samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 9/2024 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; gleichzeitig tritt § 14a samt Überschrift außer Kraft.
 (11) § 42 Abs. 3a in der Fassung der Verordnung BGBl. II Nr. 204/2024 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; gleichzeitig tritt § 42 Abs. 3b und 3c außer Kraft.
+(12) Die Überschrift des 6. Abschnitts und § 30 in der Fassung der Verordnung BGBl. II Nr. 210/2026 treten mit 1. September 2027 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40192756","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
