@@ -13,16 +13,16 @@ language_status: "official"
 # Zeugnisformularverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40189016","since":"2016-12-23","amended_by":"BGBl. II Nr. 424/2016"} -->
+<!-- {"label":"§ 1","id":"NOR40279488","since":"2026-07-15","amended_by":"BGBl. II Nr. 210/2026"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
 **Geltungsbereich**
-§ 1. (1) Diese Verordnung gilt für die Gestaltung der im § 2 Abs. 1 genannten Zeugnisformulare, die an den durch § 1 des Schulunterrichtsgesetzes erfaßten Schulen zu verwenden sind; ausgenommen vom Geltungsbereich dieser Verordnung sind die Zeugnisformulare für Externistenprüfungen sowie für Eignungs- und Aufnahmsprüfungen.
+§ 1. (1) Diese Verordnung gilt für die Gestaltung der im § 2 Abs. 1 genannten Zeugnisformulare, die an den durch § 1 des Schulunterrichtsgesetzes – SchUG, BGBl. Nr. 472/1986, erfaßten Schulen zu verwenden sind; ausgenommen vom Geltungsbereich dieser Verordnung sind die Zeugnisformulare für Externistenprüfungen sowie für Eignungs- und Aufnahmsprüfungen.
 (2) Durch die Verordnung werden auf Grund besonderer Vorschriften in das Zeugnis aufzunehmende Vermerke (zB Überbeglaubigungen) nicht berührt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40275320","since":"2026-01-21","amended_by":"BGBl. II Nr. 14/2026"} -->
+<!-- {"label":"§ 2","id":"NOR40279489","since":"2026-07-15","amended_by":"BGBl. II Nr. 210/2026"} -->
 
 § 2. (1) Die Formulare für Jahreszeugnisse, Lehrgangszeugnisse, Abschlusszeugnisse, Semesterzeugnisse, Beiblätter zum Semesterzeugnis, Zeugnisse über Vorprüfungen, Zeugnisse über vorgezogene Teilprüfungen, Zeugnisse über abschließende Arbeiten, Reifeprüfungszeugnisse, Reife- und Diplomprüfungszeugnisse, Diplomprüfungszeugnisse, Abschlussprüfungszeugnisse, Zeugnisse über Zusatzprüfungen zur Reifeprüfung, Zeugnisse über Semesterprüfungen, Zeugnisse über den Besuch von Unterrichtsgegenständen, Schulbesuchsbestätigungen, Semester- und Jahresinformationen sowie Anhänge zu Wintersemesterzeugnissen, Sommersemesterzeugnissen oder Jahreszeugnissen sind entsprechend den folgenden Bestimmungen und den einen Bestandteil dieser Verordnung bildenden Anlagen 2 bis 18 und 1n bis 3n zu gestalten.
 (1a) Die in den Formularen gemäß Abs. 1 vorgesehenen Unterschriften und Rundsiegel können nach Maßgabe der Bestimmungen dieser Verordnung durch eine Amtssignatur im Wege des Bildungsportals -bildung.gv.at ersetzt werden. Diese hat insbesondere einen QR-Code gemäß § 14a Abs. 4 der Bildungsdokumentationsverordnung 2021, BGBl. II Nr. 268/2021, zu enthalten.
@@ -31,7 +31,7 @@ language_status: "official"
 (3) In dem für die Bezeichnung der Schule und des Standortes vorgesehenen Raum ist bei Privatschulen mit Öffentlichkeitsrecht ein Hinweis auf die Verleihung dieses Rechtes aufzunehmen.
 (3a) In dem für die Bezeichnung der Schule vorgesehenen Raum kann bei an Schulen angeschlossenen Klassen, die jeweilige Schulart der angeschlossenen Klasse vorangestellt werden.
 (3b) In dem für die Bezeichnung der Schule vorgesehenen Raum ist bei Schulen oder Klassen, die als „Bildungsanstalt für Leistungssport“ oder „Bildungsanstalt für darstellende Kunst“ gemäß § 128e des Schulorganisationsgesetzes geführt werden, ein Hinweis auf die Führung der Schule oder Klasse als Bildungsanstalt für Leistungssport oder Bildungsanstalt für darstellende Kunst aufzunehmen.
-(3c) Wurde für die Schule eine Festlegung gemäß § 36a Abs. 1a des Schulunterrichtsgesetzes getroffen, ist im Semesterzeugnis über das Wintersemester und das Sommersemester (Anlage 5) in der für die Bezeichnung der Schulart vorgesehenen Zeile der Hinweis „mit Kurssystem gemäß § 36a Abs. 1a SchUG“ aufzunehmen.
+(3c) Wurde für die Schule eine Festlegung gemäß § 36a Abs. 1a des Schulunterrichtsgesetzes getroffen, ist im Semesterzeugnis über das Wintersemester und das Sommersemester (Anlage 5) in der für die Bezeichnung der Schulart vorgesehenen Zeile der Hinweis „mit Kurssystem gemäß § 36a Abs. 1a des Schulunterrichtsgesetzes“ aufzunehmen.
 (4) In dem für die Bezeichnung der Pflichtgegenstände, der Freigegenstände, der verbindlichen Übungen und der unverbindlichen Übungen vorgesehenen Raum sind die betreffenden Unterrichtsgegenstände bzw. Übungen in der Reihenfolge ihrer Nennung in dem in Betracht kommenden Lehrplan anzuführen. Werden Unterrichtsgegenstände zusammengefasst oder Lehrinhalte in andere (schulautonome) Unterrichtsgegenstände verlagert, ist der Bezeichnung des Unterrichtsgegenstandes ein Klammerausdruck mit der Bezeichnung jener Unterrichtsgegenstände, die zusammengefasst oder deren Teile verlagert wurden, beizufügen. Ferner ist in diesem Zusammenhang die Teilnahme an etwaigen lehrplanmäßig vorgesehenen therapeutischen und funktionellen Übungen zu vermerken.
 (5) Bei den lebenden Fremdsprachen ist die Bezeichnung der Fremdsprache sowie erforderlichenfalls der Vermerk „(Erste lebende Fremdsprache)“, „(Zweite lebende Fremdsprache)“ bzw. „(Dritte lebende Fremdsprache)“ anzuführen.
 (5a) Bei Instrumentalmusik und Gesang ist nach der Bezeichnung des Unterrichtsgegenstandes gegebenenfalls ein Vermerk über das gewählte Instrument anzuführen.
@@ -268,16 +268,17 @@ Weiters sind im Anschluss an die Stundentafel die vom Schüler an der betreffend
 § 6d. Wurde einer Schülerin oder einem Schüler gemäß § 11 Abs. 6b des Schulunterrichtsgesetzes die Teilnahme an einer von ihrem oder seinem Stundenplan abweichenden Unterrichtsveranstaltung im selben Semester oder auf der selben Schulstufe oder eines niedrigeren oder höheren Semesters oder einer höheren Schulstufe unter gleichzeitiger Befreiung von der Teilnahme einer stundenplanmäßig vorgesehenen Unterrichtsveranstaltung des im betreffenden Schuljahr besuchten Semesters oder der besuchten Schulstufe genehmigt, ist dies in einem gemäß der Anlage 18 zu gestaltenden Anhang zum Semesterzeugnis oder zum Jahreszeugnis zu dokumentieren. In diesem Anhang ist festzuhalten, für welche Unterrichtsveranstaltungen und in welchem Ausmaß die Teilnahme und die Befreiung genehmigt wurden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40244759","since":"2022-06-10","amended_by":"BGBl. II Nr. 214/2022"} -->
+<!-- {"label":"§ 7","id":"NOR40279490","since":"2026-07-15","amended_by":"BGBl. II Nr. 210/2026"} -->
 
 **Schulbesuchsbestätigung**
 § 7. (1) Hinsichtlich der aufzunehmenden Vermerke ist § 3 Abs. 1 bzw. § 11c für folgende Schulbesuchsbestätigungen anzuwenden:
 - 1. für die gemäß § 22 Abs. 10 oder § 22a Abs. 7 des Schulunterrichtsgesetzes oder § 22a Abs. 7 des Schulunterrichtsgesetzes in der Fassung vor dem Bundesgesetz BGBl. I Nr. 19/2021, an Stelle des Jahreszeugnisses bzw. des Semesterzeugnisses auszustellenden Schulbesuchsbestätigungen sowie für die gemäß § 22 Abs. 11 und § 24 Abs. 2 des Schulunterrichtsgesetzes auszustellenden Schulbesuchsbestätigungen (Anlage 15) und
 - 2. für die gemäß § 24 Abs. 1 des Schulunterrichtsgesetzes auszustellenden Schulbesuchsbestätigungen (Anlage 16).
-(1a) Im Falle des Besuches einer Deutschförderklasse gemäß § 8h Abs. 2 des Schulorganisationsgesetzes ist gemäß § 22 Abs. 11 erster Satz des Schulunterrichtsgesetzes in die Schulbesuchsbestätigung folgender Vermerk aufzunehmen:
-„Er/Sie hat im Wintersemester und Sommersemester/Wintersemester/Sommersemester dieses Schuljahres die Deutschförderklasse gemäß § 8h Abs. 2 des Schulorganisationsgesetzes besucht und wurde gemäß § 18 Abs. 14 des Schulunterrichtsgesetzes nicht beurteilt.“
-(2) Im Falle des § 22 Abs. 11 letzter Satz des Schulunterrichtsgesetzes – ausgenommen beim Besuch einer Deutschförderklasse gemäß § 8h Abs. 2 des Schulorganisationsgesetzes – ist in die Schulbesuchsbestätigung folgender Vermerk aufzunehmen:
+(Anm.: Abs. 1a aufgehoben durch Art. 1 Z 3, BGBl. II Nr. 210/2026)
+(2) Im Falle des § 22 Abs. 11 letzter Satz des Schulunterrichtsgesetzes ist in die Schulbesuchsbestätigung folgender Vermerk mit der erforderlichen Ergänzung aufzunehmen:
 „Er/Sie wurde im Pflichtgegenstand/in den Pflichtgegenständen .............. gemäß § 22 Abs. 11 des Schulunterrichtsgesetzes nicht beurteilt.“.
+(3) In die Schulbesuchsbestätigung ist folgender Vermerk aufzunehmen, wenn die Schulkonferenz der Volksschule gemäß § 28 Abs. 2 des Schulunterrichtsgesetzes feststellt, dass der Besuch der Mittelschule für den Schüler eine bessere Entwicklungsmöglichkeit bietet als der Verbleib in der Volksschule:
+„Er/Sie erfüllt gemäß § 28 Abs. 2 des Schulunterrichtsgesetzes die Voraussetzung für die Aufnahme in die 1. Klasse der Mittelschule.“.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40170006","since":"2015-04-14","amended_by":"BGBl. II Nr. 77/2015"} -->
@@ -359,7 +360,7 @@ Weiters sind im Anschluss an die Stundentafel die vom Schüler an der betreffend
 (6) Über den Besuch eines Unterrichtsgegenstandes oder mehrerer Unterrichtsgegenstände in einem höheren Semester gemäß § 26b des Schulunterrichtsgesetzes in der Fassung vor dem Bundesgesetz BGBl. I Nr. 19/2021, ist ein gemäß der Anlage 3n zu gestaltendes Zeugnis auszustellen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40275324","since":"2026-01-21","amended_by":"BGBl. II Nr. 14/2026"} -->
+<!-- {"label":"§ 12","id":"NOR40279491","since":"2026-07-15","amended_by":"BGBl. II Nr. 210/2026"} -->
 
 **In- und Außerkrafttreten**
 § 12. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
@@ -412,6 +413,7 @@ Weiters sind im Anschluss an die Stundentafel die vom Schüler an der betreffend
 (29) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 14/2026 treten wie folgt in bzw. außer Kraft:
 - 1. § 2 Abs. 1, 2, 2a und 3b, § 3 Abs. 1 Z 8, 11b, 11c und 11d, § 3 Abs. 2 und 8, § 6 Abs. 3 und 4 Z 4a und 8a, § 11a Abs. 2 und 3 Z 2 sowie Anlagen 3, 10 und 11 treten mit Ablauf des Tages der Kundmachung der genannten Verordnung in Kraft;
 - 2. § 2 Abs. 1a, 8 bis 13, § 3 Abs. 4a und 7, § 11a Abs. 3 Z 1, 4 und 5 treten mit Ablauf des Tages der Kundmachung der genannten Verordnung in Kraft und sind nach Maßgabe der technischen Möglichkeiten anzuwenden.
+(30) § 1 Abs. 1, § 2 Abs. 3c, § 7 Abs. 2 und 3 sowie die Anlage 15 in der Fassung der Verordnung BGBl. II Nr. 210/2026 treten mit Ablauf des Tages der Kundmachung in Kraft; gleichzeitig tritt § 7 Abs. 1a außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12122678","since":"1989-08-19"} -->
@@ -510,11 +512,10 @@ Z 8 der Novelle BGBl. II Nr. 260/2019 konnte nicht eingearbeitet werden und laut
 (Anm.: Zeugnis über den Besuch eines Unterrichtsgegenstandes oder mehrerer Unterrichtsgegenstände eines höheren Semesters/einer höheren Schulstufe als PDF dokumentiert)
 
 ## Anl. 15
-<!-- {"label":"Anl. 15","id":"NOR40227233","since":"2020-11-05","amended_by":"BGBl. II Nr. 465/2020"} -->
+<!-- {"label":"Anl. 15","id":"NOR40279492","since":"2026-07-15","amended_by":"BGBl. II Nr. 210/2026"} -->
 
 **Anlage 15**
-(Anm.: Schulbesuchsbestätigung als PDF dokumentiert
-Art. 6 Z 6 der Novelle BGBl. II Nr. 465/2020 lautet: „In den Anlagen 2 und 15 wird in der die Polytechnische Schule betreffenden Zeile jeweils die Wendung „Deutsch, Lebende Fremdsprache und Mathematik“ durch die Wendung „Deutsch und Kommunikation, Lebende Fremdsprache und Angewandte Mathematik“ ersetzt.“. Die Anweisung konnte nicht durchgeführt werden.)
+(Anm.: Schulbesuchsbestätigung als PDF dokumentiert)
 
 ## Anl. 16
 <!-- {"label":"Anl. 16","id":"NOR40223879","since":"2020-06-13","amended_by":"BGBl. II Nr. 264/2020"} -->
