@@ -1865,7 +1865,7 @@ im Anwendungsbereich dieses Bundesgesetzes abzuschließen.
 - 9. Richtlinie (EU) 2024/1203 über den strafrechtlichen Schutz der Umwelt und zur Ersetzung der Richtlinien 2008/99/EG und 2009/123/EG, ABl. Nr. L 2024/1203 vom 30.04.2024.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40276170","since":"2026-02-11","amended_by":"BGBl. II Nr. 20/2026"} -->
+<!-- {"label":"Anl. 1","id":"NOR40280097","since":"2026-07-23","amended_by":"BGBl. II Nr. 219/2026"} -->
 
 **Anhang I**
 **Liste der Militärausrüstung**
@@ -1914,7 +1914,7 @@ im Anwendungsbereich dieses Bundesgesetzes abzuschließen.
 - 15. Ausschließlich für die Entwicklung, Herstellung, Prüfung und Kontrolle der in dieser Liste aufgeführten Waffen, Munition und rein militärischen Geräte entwickelte Maschinen, Ausrüstungen und Werkzeuge.
 **TEIL B**
 **Militärgüter gemäß der Militärgüterliste der EU**
-Militärgüter, die in der Gemeinsamen Militärgüterliste der Europäischen Union, ABl. Nr. C/2025/1499 vom 06.03.2025, angeführt sind.
+Militärgüter, die in der Gemeinsamen Militärgüterliste der Europäischen Union, ABl. Nr. C/2026/1640 vom 13.03.2026, angeführt sind.
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40136504","since":"2012-04-01"} -->
