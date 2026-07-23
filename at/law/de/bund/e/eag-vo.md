@@ -295,10 +295,10 @@ Für die Aufzeichnungen gemäß Z 4 gilt § 17 Abs. 5 erster bis dritter Satz AW
 (5) Abfallsammler und Abfallbehandler von Elektro- und Elektronik-Altgeräten haben sicherzustellen, dass die Sammlung und Beförderung von getrennt gesammelten Elektro- und Elektronik-Altgeräten so durchgeführt wird, dass die Vorbereitung zur Wiederverwendung, das Recycling und die Schadstoffentfrachtung unter optimalen Bedingungen erfolgt. Die Vorbereitung zur Wiederverwendung, das Recycling und die Schadstoffentfrachtung erfolgen unter optimalen Bedingungen, wenn die Vorgaben der §§ 4 bis 16 der Verordnung über Abfallbehandlungspflichten, BGBl. II Nr. 102/2017, eingehalten werden.
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR40164264","since":"2014-07-01","amended_by":"BGBl. II Nr. 193/2014"} -->
+<!-- {"label":"§ 11a","id":"NOR40280093","since":"2026-07-23","amended_by":"BGBl. II Nr. 218/2026"} -->
 
 **Grenzüberschreitende Verbringung von gebrauchten Elektro- und Elektronikgeräten**
-§ 11a. Wer gebrauchte Elektro- und Elektronikgeräte grenzüberschreitend verbringt oder verbringen will, bei denen es sich vermutlich um Elektro- und Elektronik-Altgeräte handelt, hat die Mindestanforderungen in Anhang 6 einzuhalten, um nachzuweisen, dass es sich bei den verbrachten Gegenständen nicht um Elektro- und Elektronik-Altgeräte handelt.
+§ 11a. Wer gebrauchte Elektro- und Elektronikgeräte grenzüberschreitend verbringt oder verbringen will, bei denen es sich vermutlich um Elektro- und Elektronik-Altgeräte handelt, hat die Mindestanforderungen in Anhang 6 einzuhalten, um nachzuweisen, dass es sich bei den verbrachten Gegenständen nicht um Elektro- und Elektronik-Altgeräte handelt. Kopien der Unterlagen gemäß Anhang 6 Z 1 sind sieben Jahre aufzubewahren und der Behörde auf Verlangen vorzulegen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40164249","since":"2014-07-01","amended_by":"BGBl. II Nr. 193/2014"} -->
@@ -547,7 +547,7 @@ und
 § 26. Für Meldungen nach dieser Verordnung an das Register gemäß § 22 AWG 2002 ist das in der ON-Regel 192150 „Datenstrukturen für den elektronischen Datenaustausch in der Abfallwirtschaft“, ausgegeben am 1. November 2007, definierte Datenmodell (die Datenstruktur, die Datentypdefinitionen und die Feldlängen) zu verwenden. Die daraus abgeleiteten XML-Datenformatstrukturen für einzelne Aufzeichnungsinhalte, Auszüge, Zusammenfassungen und Meldungen, einschließlich Buchungsarten und Prüfregeln, werden auf dem EDM-Portal, edm.gv.at, veröffentlicht. Für die Identifikation von Personen, Standorten, Anlagen und Anlagenteilen sind die im Register gemäß § 22 AWG 2002 enthaltenen Identifikationsnummern zu verwenden. Die auf dem EDM-Portal veröffentlichten Referenztabellen mit Identifikationsnummern und standardisierten Zuordnungen sind zu verwenden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40224134","since":"2020-06-25","amended_by":"BGBl. II Nr. 272/2020"} -->
+<!-- {"label":"§ 27","id":"NOR40280094","since":"2026-07-23","amended_by":"BGBl. II Nr. 218/2026"} -->
 
 **Umsetzung von Gemeinschaftsrecht**
 § 27. Mit dieser Verordnung werden
@@ -626,8 +626,9 @@ S. 65,
 - 73. die delegierte Richtlinie (EU) 2020/360 zur Änderung – zwecks Anpassung an den wissenschaftlichen und technischen Fortschritt – des Anhangs IV der Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates hinsichtlich einer Ausnahme für Blei in platinierten Platinelektroden zur Verwendung für Leitfähigkeitsmessungen, ABl. Nr. L 67 vom 05.03.2020 S 109,
 - 74. die delegierte Richtlinie (EU) 2020/361 zur Änderung – zwecks Anpassung an den wissenschaftlichen und technischen Fortschritt – des Anhangs III der Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates hinsichtlich einer Ausnahme für sechswertiges Chrom als Korrosionsschutzmittel des Kohlenstoffstahl-Kühlsystems in Absorptionskältemaschinen, ABl. Nr. L 67 vom 05.03.2020 S 112,
 - 75. die delegierte Richtlinie (EU) 2020/364 zur Änderung – zwecks Anpassung an den wissenschaftlichen und technischen Fortschritt – des Anhangs IV der Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates hinsichtlich einer Ausnahme für Cadmium in bestimmten strahlungstoleranten Bildaufnahmeröhren, ABl. Nr. L 67 vom 05.03.2020 S 122,
-- 76. die delegierte Richtlinie (EU) 2020/365 zur Änderung – zwecks Anpassung an den wissenschaftlichen und technischen Fortschritt – des Anhangs III der Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates hinsichtlich einer Ausnahme für Blei in Loten und Anschlussbeschichtungen zur Verwendung in bestimmten handgeführten Verbrennungsmotoren, ABl. Nr. L 67 vom 05.03.2020 S 125 und
+- 76. die delegierte Richtlinie (EU) 2020/365 zur Änderung – zwecks Anpassung an den wissenschaftlichen und technischen Fortschritt – des Anhangs III der Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates hinsichtlich einer Ausnahme für Blei in Loten und Anschlussbeschichtungen zur Verwendung in bestimmten handgeführten Verbrennungsmotoren, ABl. Nr. L 67 vom 05.03.2020 S 125,
 - 77. die delegierte Richtlinie (EU) 2020/366 zur Änderung – zwecks Anpassung an den wissenschaftlichen und technischen Fortschritt – des Anhangs IV der Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates hinsichtlich einer Ausnahme für Blei als thermischer Stabilisator in Polyvinylchlorid, das in bestimmten medizinischen In-vitro-Diagnostika für die Analyse von Blut, anderen Körperflüssigkeiten und Körpergasen verwendet wird, ABl. Nr. L 67 vom 05.03.2020 S 129,
+- 78. Die Richtlinie (EU) 2024/884 zur Änderung der Richtlinie 2012/19/EU über Elektro- und Elektronik-Altgeräte, ABl. L vom 19.03.2024,
 umgesetzt.
 
 ## § 27a
@@ -638,7 +639,7 @@ umgesetzt.
 (2) Abweichend zu § 23 Abs. 4 und § 24 Abs. 1 entfallen die Meldepflichten betreffend Elektro- und Elektronikgeräte der Sammel- und Behandlungskategorie Photovoltaikmodule für die Kalenderjahre 2014 und 2015.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40224135","since":"2020-06-25","amended_by":"BGBl. II Nr. 272/2020"} -->
+<!-- {"label":"§ 28","id":"NOR40280095","since":"2026-07-23","amended_by":"BGBl. II Nr. 218/2026"} -->
 
 **In-Kraft-Treten und Außer-Kraft-Treten**
 § 28. (1) Diese Verordnung tritt, sofern Abs. 2 nicht anderes bestimmt, mit dem der Kundmachung folgenden Tag in Kraft.
@@ -661,6 +662,8 @@ umgesetzt.
 (18) Die §§ 3, 26 und 27 sowie die Anhänge 1a und 2 in der Fassung der Verordnung BGBl. II Nr. 173/2019 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (19) Die §§ 18 Abs. 1, 21 Abs. 1 und 3 und 23 Abs. 1, 3 und 4 in der Fassung der Verordnung BGBl. II Nr. 173/2019 treten mit 1. Jänner 2020 in Kraft
 (20) § 3 Z 19, 22 und 23, § 4 Abs. 2a, § 11 Abs. 1 Z 3a und 5 sowie § 27 Z 69 und 71 bis 77 in der Fassung der Verordnung BGBl. II Nr. 272/2020 treten mit dem der Kundmachung folgenden Tag in Kraft. Zugleich treten die Anhänge 2 und 2a außer Kraft.
+(21) § 11a, § 27 Z 78 und Anhang 3 Tabelle 3 in der Fassung der Verordnung BGBl. II Nr. 218/2026 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(22) § 5 Abs. 1a und 2a, in der Fassung der Verordnung BGBl. II Nr. 218/2026 treten mit 1. Oktober 2026 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40164270","since":"2014-07-01","amended_by":"BGBl. II Nr. 193/2014"} -->
@@ -742,7 +745,7 @@ Unterzeichnet für und im Namen von: ……………………………………�
 (Name, Funktion) (Unterschrift):
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40164273","since":"2014-07-01","amended_by":"BGBl. II Nr. 193/2014"} -->
+<!-- {"label":"Anl. 3","id":"NOR40280096","since":"2026-07-23","amended_by":"BGBl. II Nr. 218/2026"} -->
 
 **Anhang 3**
 **Einteilung der Geräte, Verwertungsziele und Mengenschwellen für die Abholung**
@@ -810,13 +813,12 @@ Tabelle 3: Einteilung der Geräte und Verwertungsziele ab 15. August 2018:
 | Großgeräte* | Wärmeüberträger | 85 | 80 | 3000 |
 | Großgeräte | 85 | 80 |
 | Kühl- und Gefriergeräte | Wärmeüberträger | 85 | 80 | 2000 |
-| Bildschirmgeräte einschließlich Bildröhrengeräte | Bildschirme, Monitore und Geräte, die Bildschirme mit einer Oberfläche von mehr als 100 cm 2 enthalten | 80 | 70 | 1500 |
+| Bildschirmgeräte einschließlich Bildröhrengeräte | Bildschirme, Monitore und Geräte, die Bildschirme mit einer Oberfläche von mehr als 100 cm2 enthalten | 80 | 70 | 1500 |
 | Elektrokleingeräte* | Kleingeräte | 75 | 55 | 1500 |
 | Kleine IT- und Telekommunikationsgeräte | 75 | 55 |
 | Gasentladungslampen | Lampen | - | 80 | 300 |
-| Beleuchtungskörper – klein (LED-Lampen mit standardisierter Fassung) | 75 | 55 |
 | Photovoltaikmodule | Photovoltaikmodule | 85 | 80 | - |
-*Als „große Geräte“ werden Geräte angesehen, deren größte Kantenlänge größer 50 cm ist, als „kleine Geräte“ solche, deren größte Kantenlänge kleiner oder gleich 50 cm ist
+*Als „große Geräte“ werden Geräte angesehen, deren größte Kantenlänge größer 50 cm ist, als „kleine Geräte“ solche, deren größte Kantenlänge kleiner oder gleich 50 cm ist.
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR40063888","since":"2005-04-30"} -->
