@@ -45,7 +45,7 @@ language_status: "official"
 (6) Die im Jahr 2025 zu entrichtende Abgabe für Windkraft- und Photovoltaikanlagen wird gemäß § 22e Abs. 6 Bgld. RPG 2019 um 36,61% erhöht.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40028609","since":"2025-10-11","amended_by":"LGBl. Nr. 76/2025"} -->
+<!-- {"label":"§ 3","id":"LBG40029568","since":"2026-07-25","amended_by":"LGBl. Nr. 58/2026"} -->
 
 **§ 3**
 **Inkrafttreten, Außerkrafttreten**
@@ -58,3 +58,4 @@ language_status: "official"
 - 2. § 2 Abs. 4 mit 1. Jänner 2023,
 - 3. § 2 Abs. 5 mit 1. Jänner 2024 und
 - 4. § 3 Abs. 2 mit dem der Kundmachung folgenden Tag.
+(4) § 2 Abs. 6 in der Fassung der Verordnung LGBl. Nr. 58/2026 tritt mit 1. Jänner 2025 in Kraft.
