@@ -20,12 +20,12 @@ language_status: "official"
 (2) Auf Rotwild gemäß Abs. 1 sind die §§ 2, 2b, 13, 14, 15, 16, 17, 19, 22 Abs. 2 und 3, 23, 24 Abs. 4, 25, 28, 30, 46, 59, 61 Abs. 1 lit. c, d und g TSG nach Maßgabe der folgenden Bestimmungen anzuwenden. Dabei ist als Tierhalter jene Person, die zur Ausübung des Jagdschutzes berufen ist, als Eigentümer der Tiere und Tierbesitzer die bzw. der Jagdausübungsberechtigte oder – wenn es solche im jeweiligen Fall nicht gibt – die Grundeigentümerin bzw. der Grundeigentümer anzusehen. Als Gehöft gilt das Seuchengebiet.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40129209","since":"2011-06-18"} -->
+<!-- {"label":"§ 2","id":"NOR40280206","since":"2026-07-25","amended_by":"BGBl. II Nr. 222/2026"} -->
 
 **Seuchengebiet**
 § 2. (1) Gebiete, in welchen beim Rotwildbestand auf Grundlage aktueller, statistisch aussagekräftiger wissenschaftlicher oder amtlicher Untersuchungen
 - 1. der Erreger der Tuberkulose im Sinne der Rindertuberkuloseverordnung, BGBl. II Nr. 322/2008 in der jeweils geltenden Fassung, (Mykobakterien des Mycobacterium tuberculosis-Komplex) nachgewiesen und im Nationalen Referenzlabor für Tuberkulose gemäß § 2 Z 8 der Rindertuberkuloseverordnung bestätigt wurde,
-- 2. eine Prävalenz dieses Erregers zumindest in einzelnen Teilen (Habitaten oder epidemiologischen Einheiten) des Gebietes von zumindest 35% anzunehmen ist,
+(Anm.: Z 2 aufgehoben durch Z 1, BGBl. II Nr. 222/2026)
 - 3. das Vorkommen des identen Erregers im lokalen Haustierbestand durch das Nationale Referenzlabor für Tuberkulose nachgewiesen wurde, und
 - 4. aufgrund der epidemiologischen Gegebenheiten eine Übertragung dieses Erregers auf Rinder oder auf gemeinsam mit Rindern gehaltene Ziegen anzunehmen ist,
 werden von der Bundesministerin oder dem Bundesminister für Gesundheit in den „Amtlichen Veterinärnachrichten“ als Seuchengebiet im Sinne dieser Verordnung kundgemacht.
@@ -39,10 +39,10 @@ werden von der Bundesministerin oder dem Bundesminister für Gesundheit in den �
 (2) Der Bekämpfungsplan sowie der Kosten- und Finanzierungsplan sind unverzüglich nach Fertigstellung dem Bundesministerium für Gesundheit zur Prüfung vorzulegen. Sofern binnen sechs Wochen nach Vorlage der Pläne kein Einspruch erfolgt, ist der Bekämpfungsplan vom Landeshauptmann durch Verordnung zu erlassen. Im Fall eines bundesländerübergreifenden Seuchengebietes ist der Bekämpfungsplan von jedem betroffenen Landeshauptmann für jenen Teil des Seuchengebietes, der im jeweiligen Bundesland liegt, durch Verordnung zu erlassen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40129211","since":"2011-06-18"} -->
+<!-- {"label":"§ 4","id":"NOR40280207","since":"2026-07-25","amended_by":"BGBl. II Nr. 222/2026"} -->
 
 **Maßnahmen im Seuchengebiet**
-§ 4. Der Bekämpfungsplan hat jedenfalls die Anordnung zu beinhalten, dass
+§ 4. Der Bekämpfungsplan hat unter Berücksichtigung der epidemiologischen Situation die zur Hintanhaltung der Weiterverbreitung der Seuche und zu deren rascher Tilgung erforderlichen Maßnahmen festzulegen. Der Bekämpfungsplan kann beinhalten, dass
 - 1. die Jagdausübungsberechtigten Auflagen zur Vermeidung der Ausbreitung der Seuche erfüllen müssen;
 - 2. der Zuzug des Rotwilds zur Bekämpfungszone durch geeignete Maßnahmen (z.B. Lenkung, Kirrung, Stilllegung der Fütterungen in den angrenzenden Gebieten) sicherzustellen ist;
 - 3. die Tötung möglichst vieler seuchen- und ansteckungsverdächtiger Rotwildstücke in der Bekämpfungszone innerhalb eines bestimmten Zeitraums – gegebenenfalls unter Nutzung vorhandener Reviereinrichtungen – durch geeignete Maßnahmen ermöglicht wird;
@@ -66,3 +66,9 @@ werden von der Bundesministerin oder dem Bundesminister für Gesundheit in den �
 § 5. (1) Sind die Bekämpfungs- und Überwachungsmaßnahmen gemäß Bekämpfungsplan erfolgreich abgeschlossen, gilt die Seuche als erloschen.
 (2) Der Landeshauptmann hat das Erlöschen der Seuche dem Bundesministerium für Gesundheit unter Anschluss eines Berichtes über den Bekämpfungserfolg mitzuteilen. Im Falle eines bundesländerübergreifenden Seuchengebietes ist diese Mitteilung von jenem Landeshauptmann zu erstatten, in dessen Bundesland die größte Fläche des Seuchengebiets liegt. Zuvor hat der Landeshauptmann zur Mitteilung das Einvernehmen mit dem bzw. den sonst betroffenen Landeshauptmann bzw. Landeshauptmännern herzustellen.
 (3) Die Aufhebung des Seuchengebiets wird von der Bundesministerin oder dem Bundesminister für Gesundheit in den „Amtlichen Veterinärnachrichten“ kundgemacht
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40280208","since":"2026-07-25","amended_by":"BGBl. II Nr. 222/2026"} -->
+
+**Schlussbestimmungen**
+§ 6. § 2 Abs. 1 Z 2 tritt mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 222/2026 im Bundesgesetzblatt außer Kraft. § 4 in der Fassung der Verordnung BGBl. II Nr. 222/2026, tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
