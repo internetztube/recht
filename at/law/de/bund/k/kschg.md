@@ -575,7 +575,7 @@ Wenn und soweit der Heimträger solche Leistungen nicht erbringt, vermittelt ode
 § 41. Mit dem Inkrafttreten dieses Bundesgesetzes tritt der Art. 8 Z 6 der Vierten Verordnung zur Einführung handelsrechtlicher Vorschriften im Lande Österreich vom 24. Dezember 1938, deutsches RGBl. 1 Seite 1999, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 91/1976, außer Kraft. Diese Bestimmung ist jedoch auf Handelsgeschäfte, die vor diesem Zeitpunkt geschlossen worden sind, weiterhin anzuwenden.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR40278028","since":"2026-06-11","amended_by":"BGBl. I Nr. 36/2026"} -->
+<!-- {"label":"§ 41a","id":"NOR40279530","since":"2026-07-29","amended_by":"BGBl. I Nr. 59/2026"} -->
 
 § 41a. (1) Die §§ 3 Abs. 1, 16 Abs. 1 Z 1, 19 Z 2 und 26b sowie die §§ 12a, 26c und 31b bis 31f in der Fassung des Bundesgesetzes BGBl. Nr. 247/1993 treten mit demselben Zeitpunkt in Kraft wie das Abkommen über den Europäischen Wirtschaftsraum, die §§ 31b bis 31f jedoch frühestens mit 1. Mai 1994.
 (2) Die neuen Bestimmungen sind auf Verträge, die vor den im Abs. 1 genannten Zeitpunkten geschlossen worden sind, nicht anzuwenden.
@@ -621,7 +621,8 @@ Wenn und soweit der Heimträger solche Leistungen nicht erbringt, vermittelt ode
 (39) §§ 5a, 32 und 32a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2022 treten mit dem auf die Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft und sind in dieser Fassung auf Verträge anzuwenden, die nach der Kundmachung geschlossen werden.
 (40) § 29 Abs. 2 in der Fassung der Verbandsklagen-Richtlinie-Umsetzungs-Novelle, BGBl. I Nr. 85/2024, tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (41) § 6 Abs. 2 Z 4 in der Fassung des Zivilrechtlichen Indexierungs-Anpassungsgesetzes, BGBl. I Nr. 110/2025, tritt mit 1. Jänner 2026 in Kraft und ist in dieser Fassung auch auf Verträge anzuwenden, die vor diesem Zeitpunkt geschlossen wurden.
-(Anm.: Abs. 42 und 43 wurden nicht vergeben)
+(42) § 13a in der Fassung des Verbraucherrechts-Änderungsgesetzes 2026, BGBl. I Nr. 59/2026, tritt mit 1. Oktober 2026 in Kraft und ist in dieser Fassung auf Verträge anzuwenden, die nach dem 30. September 2026 geschlossen werden.
+(43) § 5a in der Fassung des Verbraucherrechts-Änderungsgesetzes 2026, BGBl. I Nr. 59/2026, tritt mit 27. September 2026 in Kraft und ist in dieser Fassung auf Verträge anzuwenden, die nach dem 26. September 2026 geschlossen werden.
 (44) § 13a Abs. 1 in der Fassung des Verbraucherkreditrechts-Änderungsgesetzes 2026, BGBl. I Nr. 36/2026, tritt mit 20. November 2026 in Kraft und ist auf Verträge anzuwenden, die nach dem 19. November 2026 geschlossen werden.
 
 ## § 42
@@ -673,6 +674,14 @@ Mit Artikel 1, 2 und 3 dieses Bundesgesetzes wird die Richtlinie (EU) 2019/2161 
 
 **(Anm.: aus BGBl. I Nr. 33/2014, zu den §§ 3, 5a, 5b, 5c, 6b, 6c, 7a, 7b, 26d, 28a, 30a und 32, BGBl. Nr. 140/1979)**
 § 2. Soweit eine der mit Artikel 2 eingeführten oder geänderten Bestimmungen zu einer anderen Gesetzesbestimmung, die der Umsetzung eines sektorspezifischen Unionsrechtsakts dient, oder zu einem innerstaatlich unmittelbar anwendbaren Unionsrechtsakt in einem unlösbaren inhaltlichen Widerspruch steht, ist sie auf die von der kollidierenden Vorschrift erfassten Verträge nicht anzuwenden.
+
+## Art. 7
+<!-- {"label":"Art. 7","id":"NOR40279531","since":"2026-07-29"} -->
+
+**Artikel 7**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 59/2026, zu den §§ 5a und 13a, BGBl. Nr. 140/1979)**
+Mit Artikel 1, 3 und 6 dieses Bundesgesetzes wird die Richtlinie (EU) 2023/2673 zur Änderung der Richtlinie 2011/83/EU in Bezug auf im Fernabsatz geschlossene Finanzdienstleistungsverträge und zur Aufhebung der Richtlinie 2002/65/EG, ABl. Nr. L 2023/2673 vom 28.11.2023, umgesetzt. Mit Artikel 1 und 2 dieses Bundesgesetzes wird die Richtlinie (EU) 2024/825 zur Änderung der Richtlinien 2005/29/EG und 2011/83/EU hinsichtlich der Stärkung der Verbraucher für den ökologischen Wandel durch besseren Schutz gegen unlautere Praktiken und durch bessere Informationen, ABl. Nr. L 2024/825 vom 06.03.2024, umgesetzt.
 
 ## Art. 9
 <!-- {"label":"Art. 9","id":"NOR40148652","since":"2013-03-21"} -->
