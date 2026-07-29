@@ -1752,7 +1752,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 10
 - 3. hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR40275848","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
+<!-- {"label":"§ 119","id":"NOR40279579","since":"2026-07-29","amended_by":"BGBl. I Nr. 59/2026"} -->
 
 **Inkrafttreten**
 § 119. (1) Dieses Bundesgesetz tritt mit 1. Juni 2018 in Kraft.
@@ -1761,6 +1761,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 10
 (4) § 89 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2022 ist auf Geschäftsjahre der FMA anzuwenden, die nach dem 31. Dezember 2021 beginnen.
 (5) § 3 Abs. 3 Z 10, § 9 Abs. 1 Z 5, 6 und 8, § 9 Abs. 3, § 21 Abs. 1, § 85 Abs. 1a, § 86 Abs. 7, § 117 Abs. 4 Z 11 und 12 und § 117a Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2024 treten mit 17. Jänner 2025 in Kraft.
 (6) Das Inhaltsverzeichnis hinsichtlich § 5a und § 101a, § 5 Abs. 3, § 5a samt Überschrift, § 18 Abs. 1 erster Satz, Z 1 lit. b, Z 2 und Abs. 3, § 86 Abs. 7 Einleitungsteil, § 88 Abs. 9, § 89 Abs. 6, § 100 Abs. 2, § 101a samt Überschrift, § 117 Abs. 3 Z 10 bis 12 und Abs. 4 Z 5, 12 und 13 sowie § 117a Abs. 6 in der Fassung des Bundesgesetzes BGBl. Nr. 5/2026 (Anm.: BGBl. I Nr. 5/2026) treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 89 Abs. 6 ist auf Geschäftsjahre der FMA anzuwenden, die nach dem 31. Dezember 2025 beginnen.
+(7) § 32 Abs. 3 in der Fassung des Verbraucherrechts-Änderungsgesetzes 2026, BGBl. I Nr. 59/2026, tritt mit 1. Oktober 2026 in Kraft und ist in dieser Fassung auf Verträge anzuwenden, die nach dem 30. September 2026 geschlossen werden.
 
 ## § 120
 <!-- {"label":"§ 120","id":"NOR40201263","since":"2018-06-01"} -->
