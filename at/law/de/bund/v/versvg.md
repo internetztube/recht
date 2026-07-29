@@ -1593,7 +1593,7 @@ wenn der Verzug vor dem 1. Jänner 1995 eingetreten ist.
 - 2. Auf Gruppenversicherte, die vor dem 1. Jänner 1995 in eine Gruppenversicherung eingetreten sind, ist er mit der Maßgabe anzuwenden, daß bei der Berechnung der Einzelversicherungsprämie die Versicherungsdauer im Gruppenversicherungsvertrag nur im Ausmaß der in der Prämienkalkulation der Gruppenversicherung enthaltenen Alterungsrückstellung zu berücksichtigen ist. Diese Versicherten haben überdies nach dem 31. Dezember 1994 das Recht, die volle Anwendung des § 178m gegen Zahlung einer höheren Prämie zu verlangen, die für diese Fälle vom Versicherer in seinem Tarif angemessen festzusetzen ist.
 
 ## § 191c
-<!-- {"label":"§ 191c","id":"NOR40244232","since":"2022-06-11","amended_by":"BGBl. I Nr. 70/2022"} -->
+<!-- {"label":"§ 191c","id":"NOR40279618","since":"2026-07-29","amended_by":"BGBl. I Nr. 59/2026"} -->
 
 § 191c. (1) § 178c Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 447/1996 tritt mit 1. September 1996 in Kraft.
 (2) Die Aufhebung des § 5a und die §§ 5b, 165a sowie 191b Abs. 3 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1997 treten mit 1. Jänner 1997 in Kraft.
@@ -1620,13 +1620,15 @@ wenn der Verzug vor dem 1. Jänner 1995 eingetreten ist.
 (22) § 5a Abs. 2, § 5c, § 15a Abs. 2, § 176 Abs. 1a, § 176 Abs. 5 und Abs. 6, § 178 Abs. 1 und Anlage A in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2018 treten mit 01.01.2019 in Kraft. § 5b Abs. 2 bis 6 und § 165a treten mit Ablauf des 31.12.2018 außer Kraft. § 5c, § 176 Abs. 1a und Anlage A sind auf Versicherungsverträge anzuwenden, die nach dem 31.12.2018 geschlossen werden. § 5b Abs. 2 bis 6, § 5c und § 165a in der Fassung vor dem Bundesgesetz BGBl. I Nr. 51/2018 sind – vorbehaltlich des Abs. 23 – auf Versicherungsverträge weiterhin anzuwenden, die vor dem 01.01.2019 abgeschlossen wurden.
 (23) Für einen Rücktritt von einer Kapitalversicherung nach den §§ 5b, 5c und 165a in der Fassung vor dem Bundesgesetz BGBl. I Nr. 51/2018, der ab dem 01.01.2019 erklärt wird, gelten die Rechtsfolgen gemäß § 176 Abs. 1a.
 (24) § 5c Abs. 3 und Abs. 5 sowie § 176 Abs. 1a und Abs. 2 treten in der Fassung der Versicherungsvertrags-Novelle 2022 (VersVG-Nov 2022), BGBl. I Nr. 70/2022, mit 1. August 2022 in Kraft und sind auf Fälle anzuwenden, in denen der Rücktritt nach dem 31. Dezember 2018 erklärt wurde. Für Verträge, die nach dem 31. Dezember 2018 und vor dem 1. August 2022 geschlossen wurden, genügt die Verwendung des Musters gemäß Anlage A in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2018 den Anforderungen des § 5c Abs. 3; für Verträge, die nach dem 31. Juli 2022 geschlossen werden, ist das Muster in der Fassung der VersVG-Nov 2022 zu verwenden. § 176 Abs. 1 ist auch auf die Folgen eines Rücktritts von einer Kapitalversicherung nach den §§ 5b, 5c und 165a in der Fassung vor dem Bundesgesetz BGBl. I Nr. 51/2018, der nach dem 31. Dezember 2018 erklärt wurde, nicht anzuwenden.
+(25) § 5c Abs. 7 in der Fassung des Verbraucherrechts-Änderungsgesetzes 2026, BGBl. I Nr. 59/2026, tritt mit 1. Oktober 2026 in Kraft und ist in dieser Fassung auf Verträge anzuwenden, die nach dem 30. September 2026 geschlossen werden.
 
 ## § 191d
-<!-- {"label":"§ 191d","id":"NOR40204678","since":"2018-08-15","amended_by":"BGBl. I Nr. 51/2018"} -->
+<!-- {"label":"§ 191d","id":"NOR40279619","since":"2026-07-29","amended_by":"BGBl. I Nr. 59/2026"} -->
 
 **Verhältnis zum Recht der Europäischen Union**
 § 191d. (1) § 5a, § 44, § 45 Abs. 2 und § 176 Abs. 2a und 2b sind Rechtsvorschriften, die in den Anwendungsbereich der Richtlinie 2016/97/EU über Versicherungsvertrieb, ABl. Nr. L 26 vom 2. 2. 2016 S. 19, in der Fassung der Berichtigung ABl. Nr. L 222 vom 17. 8. 2016 S. 114 fallen.
 (2) § 5c, 158j bis 158l und § 176 Abs. 1a sind Rechtsvorschriften, die in den Anwendungsbereich der Richtlinie 2009/138/EG betreffend die Aufnahme der Versicherungs- und Rückversicherungstätigkeit (Solvabilität II) ABl. Nr. L 335 vom 17. 12. 2009 S. 1 fallen.
+(3) § 5c Abs. 7 ist eine Rechtsvorschrift, die in den Anwendungsbereich der Richtlinie (EU) 2023/2673 zur Änderung der Richtlinie 2011/83/EU in Bezug auf im Fernabsatz geschlossene Finanzdienstleistungsverträge und zur Aufhebung der Richtlinie 2002/65/EG, ABl. Nr. L 2023/2673 vom 28.11.2023, fällt.
 
 ## § 192
 <!-- {"label":"§ 192","id":"NOR12026632","since":"1959-04-06"} -->
@@ -1656,6 +1658,14 @@ Mit diesem Bundesgesetz wird die Richtlinie 2004/113/EG des Rates vom 13. Dezemb
 **Umsetzung**
 **(Anm.: aus BGBl. I Nr. 48/2001, zu BGBl. Nr. 2/1959)**
 Mit diesem Bundesgesetz wird die Richtlinie 1999/44/EG zu bestimmten Aspekten des Verbrauchsgüterkaufs und der Garantien für Verbrauchsgüter, ABl. Nr. L 171 vom 7. Juli 1999, S 12, umgesetzt.
+
+## Art. 7
+<!-- {"label":"Art. 7","id":"NOR40279620","since":"2026-07-29"} -->
+
+**Artikel 7**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 59/2026, zu den §§ 5c und 191d, BGBl. Nr. 2/1959)**
+Mit Artikel 1, 3 und 6 dieses Bundesgesetzes wird die Richtlinie (EU) 2023/2673 zur Änderung der Richtlinie 2011/83/EU in Bezug auf im Fernabsatz geschlossene Finanzdienstleistungsverträge und zur Aufhebung der Richtlinie 2002/65/EG, ABl. Nr. L 2023/2673 vom 28.11.2023, umgesetzt. Mit Artikel 1 und 2 dieses Bundesgesetzes wird die Richtlinie (EU) 2024/825 zur Änderung der Richtlinien 2005/29/EG und 2011/83/EU hinsichtlich der Stärkung der Verbraucher für den ökologischen Wandel durch besseren Schutz gegen unlautere Praktiken und durch bessere Informationen, ABl. Nr. L 2024/825 vom 06.03.2024, umgesetzt.
 
 ## Art. 25
 <!-- {"label":"Art. 25","id":"NOR40182080","since":"2016-07-09"} -->
