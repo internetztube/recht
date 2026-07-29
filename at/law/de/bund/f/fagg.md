@@ -46,7 +46,7 @@ language_status: "official"
 § 2. Soweit Vereinbarungen zum Nachteil des Verbrauchers von den Bestimmungen dieses Bundesgesetzes abweichen, sind sie unwirksam.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40245429","since":"2022-07-20","amended_by":"BGBl. I Nr. 109/2022"} -->
+<!-- {"label":"§ 3","id":"NOR40279248","since":"2026-07-29","amended_by":"BGBl. I Nr. 59/2026"} -->
 
 **Begriffsbestimmungen**
 § 3. In diesem Bundesgesetz bezeichnet der Ausdruck
@@ -71,10 +71,10 @@ jeweils einschließlich solcher Dienstleistungen, die nach den Anweisungen des V
 - 12. „Kompatibilität“ die Eignung von Waren oder von digitalen Leistungen, mit der Hardware oder Software zu funktionieren, mit der derartige Waren oder digitale Leistungen üblicherweise verwendet werden, ohne dass die Waren, die Hardware oder die Software verändert oder die digitalen Leistungen konvertiert werden müssen;
 - 13. „Funktionalität“ die Eignung von Waren oder von digitalen Leistungen, ihre Funktionen ihrem Zweck entsprechend zu erfüllen;
 - 14. „Interoperabilität“ die Eignung von Waren oder von digitalen Leistungen, mit einer anderen Hardware oder Software als derjenigen, mit der derartige Waren oder digitale Leistungen üblicherweise verwendet werden, zu funktionieren;
-- 15. „akzessorischer Vertrag“ einen Vertrag, mit dem der Verbraucher Waren oder Dienstleistungen erwirbt, die im Zusammenhang mit einem Fern- oder Auswärtsgeschäft stehen und bei dem diese Waren oder Dienstleistungen von dem Unternehmer oder einem Dritten auf der Grundlage einer Vereinbarung zwischen diesem Dritten und dem Unternehmer geliefert oder erbracht werden.
+- 15. „akzessorischer Vertrag“ einen Vertrag, mit dem der Verbraucher Waren oder Dienstleistungen erwirbt, die im Zusammenhang mit einem Fern- oder Auswärtsgeschäft stehen und bei dem diese Waren oder Dienstleistungen von dem Unternehmer oder einem Dritten auf der Grundlage einer Vereinbarung zwischen diesem Dritten und dem Unternehmer geliefert oder erbracht werden;
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40245430","since":"2022-07-20","amended_by":"BGBl. I Nr. 109/2022"} -->
+<!-- {"label":"§ 4","id":"NOR40279251","since":"2026-07-29","amended_by":"BGBl. I Nr. 59/2026"} -->
 
 **2. Abschnitt**
 **Informationspflichten**
@@ -101,8 +101,8 @@ jeweils einschließlich solcher Dienstleistungen, die nach den Anweisungen des V
 - 15. gegebenenfalls die Mindestdauer der Verpflichtungen, die der Verbraucher mit dem Vertrag eingeht,
 - 16. gegebenenfalls das Recht des Unternehmers, vom Verbraucher die Stellung einer Kaution oder anderer finanzieller Sicherheiten zu verlangen, sowie deren Bedingungen,
 - 17. gegebenenfalls die Funktionalität von Waren mit digitalen Elementen (§ 2 Z 4 VGG) und von digitalen Leistungen einschließlich anwendbarer technischer Schutzmaßnahmen,
-- 18. gegebenenfalls – soweit wesentlich – die Kompatibilität und Interoperabilität von Waren mit digitalen Elementen und von digitalen Leistungen, soweit sie dem Unternehmer bekannt sind oder vernünftigerweise bekannt sein müssen, und
-- 19. gegebenenfalls die Möglichkeit des Zugangs zu einem außergerichtlichen Beschwerde- und Rechtsbehelfsverfahren, dem der Unternehmer unterworfen ist, und die Voraussetzungen für diesen Zugang.
+- 18. gegebenenfalls – soweit wesentlich – die Kompatibilität und Interoperabilität von Waren mit digitalen Elementen und von digitalen Leistungen, soweit sie dem Unternehmer bekannt sind oder vernünftigerweise bekannt sein müssen,
+- 19. gegebenenfalls die Möglichkeit des Zugangs zu einem außergerichtlichen Beschwerde- und Rechtsbehelfsverfahren, dem der Unternehmer unterworfen ist, und die Voraussetzungen für diesen Zugang,
 (2) Im Fall einer öffentlichen Versteigerung können anstelle der in Abs. 1 Z 2 und 3 genannten Informationen die entsprechenden Angaben des Versteigerers übermittelt werden.
 (3) Die Informationen nach Abs. 1 Z 8, 9 und 10 können mittels der Muster-Widerrufsbelehrung gemäß Anhang I Teil A erteilt werden. Mit dieser formularmäßigen Informationserteilung gelten die genannten Informationspflichten des Unternehmers als erfüllt, sofern der Unternehmer dem Verbraucher das Formular zutreffend ausgefüllt übermittelt hat.
 (4) Die dem Verbraucher nach Abs. 1 erteilten Informationen sind Vertragsbestandteil. Änderungen sind nur dann wirksam, wenn sie von den Vertragsparteien ausdrücklich vereinbart wurden.
@@ -270,7 +270,7 @@ jeweils einschließlich solcher Dienstleistungen, die nach den Anweisungen des V
 - 4. der Unternehmer mit dem Besuch oder dem Ausflug gegen § 54 Abs. 1 zweiter Satz GewO 1994 oder gegen § 57 Abs 1 oder 4 GewO 1994 verstößt.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40245436","since":"2022-07-20","amended_by":"BGBl. I Nr. 109/2022"} -->
+<!-- {"label":"§ 19","id":"NOR40279255","since":"2026-07-29","amended_by":"BGBl. I Nr. 59/2026"} -->
 
 **4. Abschnitt**
 **Strafbestimmungen**
@@ -284,7 +284,7 @@ jeweils einschließlich solcher Dienstleistungen, die nach den Anweisungen des V
 - 5. ein Ferngespräch beginnt, ohne zu Beginn des Gesprächs den Namen (die Firma) des Unternehmers, gegebenenfalls den Namen der Person, in deren Auftrag er handelt, sowie den geschäftlichen Zweck des Gesprächs gemäß § 9 Abs. 1 offenzulegen;
 - 5a. es unterlässt, den Verbraucher nach § 10 aufzufordern, ein auf die vorzeitige Vertragserfüllung gerichtetes Verlangen zu erklären;
 - 6. es unterlässt, dem Verbraucher gemäß § 13 Abs. 2 eine Bestätigung über den Eingang der Rücktrittserklärung auf einem dauerhaften Datenträger zu übermitteln;
-- 7. gegen seine Erstattungspflicht nach § 14 Abs. 1 verstößt.
+- 7. gegen seine Erstattungspflicht nach § 14 Abs. 1 verstößt;
 (2) Bei der Strafbemessung sind insbesondere zu berücksichtigen:
 - 1. die Art, die Schwere, der Umfang und die Dauer des Verstoßes,
 - 2. Maßnahmen des Unternehmers zur Minderung oder Beseitigung des Schadens, der Verbrauchern entstanden ist,
@@ -294,7 +294,7 @@ jeweils einschließlich solcher Dienstleistungen, die nach den Anweisungen des V
 (3) Wenn das Verwaltungsstrafverfahren im Rahmen der Verhängung von Sanktionen nach Artikel 21 der Verordnung (EU) 2017/2394 geführt wird, können Geldstrafen bis zu einer Höhe von 4 % des Jahresumsatzes des Unternehmers verhängt werden. Maßgeblich ist der Jahresumsatz in den von dem Verstoß betroffenen Mitgliedstaaten. Sofern keine Informationen über den Jahresumsatz des Unternehmers verfügbar sind, können Geldstrafen bis zu zwei Millionen Euro verhängt werden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40245437","since":"2022-07-20","amended_by":"BGBl. I Nr. 109/2022"} -->
+<!-- {"label":"§ 20","id":"NOR40279262","since":"2026-07-29","amended_by":"BGBl. I Nr. 59/2026"} -->
 
 **5. Abschnitt**
 **Schlussbestimmungen**
@@ -303,6 +303,8 @@ jeweils einschließlich solcher Dienstleistungen, die nach den Anweisungen des V
 (2) Im Übrigen tritt dieses Bundesgesetz mit 13. Juni 2014 in Kraft und ist auf Fern- und Auswärtsgeschäfte anzuwenden, die ab diesem Zeitpunkt geschlossen werden.
 (3) § 1 Abs. 2 Z 8 und § 9 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2017 treten mit 1. Juli 2018 in Kraft.
 (4) Die §§ 1, 3 und 4, § 4a samt Überschrift, die §§ 7, 10, 14, 16, 18 und 19 sowie der Anhang I in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2022 treten mit dem auf die Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft und sind in dieser Fassung auf Verträge anzuwenden, die nach der Kundmachung geschlossen werden.
+(5) § 1, § 1a samt Überschrift, § 3 Z 3a, § 4 Abs. 1 Z 8, § 13a samt Überschrift, die Abschnittsbezeichnung nach § 18 samt Überschrift, die §§ 18a bis 18d jeweils samt Überschrift, § 19 Abs. 1 Z 6a und Z 8 bis 10, § 22 sowie der Anhang I in der Fassung des Verbraucherrechts-Änderungsgesetzes 2026, BGBl. I Nr. 59/2026, treten mit 1. Oktober 2026 in Kraft und sind in dieser Fassung auf Verträge anzuwenden, die nach dem 30. September 2026 geschlossen werden.
+(6) § 3 Z 16 bis 20, § 4 Abs. 1 Z 7, Z 12, Z 12a bis 12d sowie Z 20 und 21, § 8 Abs. 1 sowie die Anhänge II und III in der Fassung des Verbraucherrechts-Änderungsgesetzes 2026, BGBl. I Nr. 59/2026, treten mit 27. September 2026 in Kraft und sind in dieser Fassung auf Verträge anzuwenden, die nach dem 26. September 2026 geschlossen werden.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40162347","since":"2014-06-13"} -->
@@ -323,6 +325,14 @@ jeweils einschließlich solcher Dienstleistungen, die nach den Anweisungen des V
 **Umsetzungshinweis**
 **(Anm.: aus BGBl. I Nr. 109/2022, zu den §§ 1, 3, 4, 4a, 7, 10, 14, 16, 18, 19 und Anl. 1, BGBl. I Nr. 33/2014)**
 Mit Artikel 1, 2 und 3 dieses Bundesgesetzes wird die Richtlinie (EU) 2019/2161 zur Änderung der Richtlinien 93/13/EWG, 98/6/EG, 2005/29/EG und 2011/83/EU zur besseren Durchsetzung und Modernisierung der Verbraucherschutzvorschriften der Union, ABl. Nr. L 328 vom 18.12.2019 S. 7, umgesetzt.
+
+## Art. 7
+<!-- {"label":"Art. 7","id":"NOR40279267","since":"2026-07-29"} -->
+
+**Artikel 7**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 59/2026, zu den §§ 1, 1a, 3, 4, 8, 13a, 18a bis 18d, 19, 22 und Anlagen 1, 2 und 3, BGBl. I Nr. 33/2014)**
+Mit Artikel 1, 3 und 6 dieses Bundesgesetzes wird die Richtlinie (EU) 2023/2673 zur Änderung der Richtlinie 2011/83/EU in Bezug auf im Fernabsatz geschlossene Finanzdienstleistungsverträge und zur Aufhebung der Richtlinie 2002/65/EG, ABl. Nr. L 2023/2673 vom 28.11.2023, umgesetzt. Mit Artikel 1 und 2 dieses Bundesgesetzes wird die Richtlinie (EU) 2024/825 zur Änderung der Richtlinien 2005/29/EG und 2011/83/EU hinsichtlich der Stärkung der Verbraucher für den ökologischen Wandel durch besseren Schutz gegen unlautere Praktiken und durch bessere Informationen, ABl. Nr. L 2024/825 vom 06.03.2024, umgesetzt.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40245439","since":"2022-07-20","amended_by":"BGBl. I Nr. 109/2022"} -->
