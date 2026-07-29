@@ -234,7 +234,7 @@ zur Verfügung gestellten Informationen zu erfolgen. Die zentrale Verbindungsste
 betraut.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40278030","since":"2026-06-11","amended_by":"BGBl. I Nr. 36/2026"} -->
+<!-- {"label":"§ 14","id":"NOR40280294","since":"2026-07-29","amended_by":"BGBl. I Nr. 59/2026"} -->
 
 **Inkrafttreten**
 § 14. (1) Dieses Bundesgesetz tritt mit 29. Dezember 2006 in Kraft.
@@ -245,7 +245,7 @@ betraut.
 (6) Z 1 lit. m und n des Anhanges in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2021 tritt mit 01.01.2022 in Kraft. Gleichzeitig tritt Z 1 lit. b des Anhanges außer Kraft.
 (7) § 5 sowie Z 1 lit. e und k des Anhangs in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2022 treten mit dem auf die Kundmachung folgenden Tag in Kraft. Z 1 lit. a und g sowie Z 3 lit. a und b des Anhangs in der Fassung des genannten Bundesgesetzes treten mit 28. Mai 2022 in Kraft.
 (8) Z 2 lit c des Anhangs in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2022 tritt mit 7. Juni 2023 in Kraft.
-(Anm.: Abs. 9 wurde nicht vergeben)
+(9) Z 1 lit. d und g sowie Z 3 lit. b und k des Anhangs in der Fassung des Verbraucherrechts-Änderungsgesetzes 2026, BGBl. I Nr. 59/2026, treten mit 27. September 2026 in Kraft.
 (10) Z 1 lit. c, e und i sowie Z 3 lit. f und i des Anhangs in der Fassung des Verbraucherkreditrechts-Änderungsgesetzes 2026, BGBl. I Nr. 36/2026, treten mit 20. November 2026 in Kraft.
 
 ## § 15
