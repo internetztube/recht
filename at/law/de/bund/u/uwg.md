@@ -42,7 +42,7 @@ sind.
 (5) Der Unternehmer hat in Verfahren auf Unterlassung oder Schadenersatz nach Abs. 1 bis 3 die Richtigkeit der Tatsachenbehauptungen im Zusammenhang mit einer Geschäftspraktik zu beweisen, wenn ein solches Verlangen unter Berücksichtigung der berechtigten Interessen des Unternehmers und anderer Marktteilnehmer wegen der Umstände des Einzelfalls angemessen erscheint.
 
 ## § 1a
-<!-- {"label":"§ 1a","id":"NOR40187729","since":"2016-12-31","amended_by":"BGBl. I Nr. 99/2016"} -->
+<!-- {"label":"§ 1a","id":"NOR40279747","since":"2026-07-29","amended_by":"BGBl. I Nr. 58/2026"} -->
 
 **Aggressive Geschäftspraktiken**
 § 1a. (1) Eine Geschäftspraktik gilt als aggressiv, wenn sie geeignet ist, die Entscheidungs- oder Verhaltensfreiheit des Marktteilnehmers in Bezug auf das Produkt durch Belästigung, Nötigung, oder durch unzulässige Beeinflussung wesentlich zu beeinträchtigen und ihn dazu zu veranlassen, eine geschäftliche Entscheidung zu treffen, die er andernfalls nicht getroffen hätte.
@@ -53,7 +53,7 @@ sind.
 - 4. belastende oder unverhältnismäßige Hindernisse nichtvertraglicher Art, mit denen der Unternehmer den Verbraucher an der Ausübung seiner vertraglichen Rechte – insbesondere am Recht, den Vertrag zu kündigen oder zu einem anderen Produkt oder einem anderen Unternehmen zu wechseln – zu hindern versucht und
 - 5. Drohungen mit rechtlich unzulässigen Handlungen
 abzustellen.
-(3) Jedenfalls als aggressiv gelten die im Anhang unter Z 24 bis 31 angeführten Geschäftspraktiken.
+(3) Jedenfalls als aggressiv gelten die im Anhang unter Z 24 bis 31a angeführten Geschäftspraktiken.
 (4) Jedenfalls als aggressiv gilt auch die im Anhang unter Z 32 genannte Geschäftspraktik. Vereinbarungen darüber sind absolut nichtig.
 
 ## § 2
@@ -601,7 +601,7 @@ zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwa
 (2) Der Erlassung einer Verordnung auf Grund des zweiten Abschnittes dieses Gesetzes hat die Anhörung der Körperschaften voranzugehen, denen gesetzlich die Vertretung der in Betracht kommenden Interessen obliegt.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40254207","since":"2023-07-21","amended_by":"BGBl. I Nr. 99/2023"} -->
+<!-- {"label":"§ 44","id":"NOR40279750","since":"2026-07-29","amended_by":"BGBl. I Nr. 58/2026"} -->
 
 **Inkrafttreten**
 § 44. (1) Die §§ 2 Abs. 1 bis 6, 28a, 29 Abs. 2 und 43 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 185/1999 treten mit 1. April 2000 in Kraft.
@@ -619,9 +619,10 @@ zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwa
 (13) Die §§ 1, 2, 2a, 7, 9, 13, 14, 14a, 16, 18, 21, 22, 23, 26e, 34, 45 und 46 sowie Z 11a und Z 23a bis 23c des Anhangs in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2022 treten mit dem der Kundmachung folgenden Tag in Kraft. §§ 22 und 23 sind auf Verstöße nach Inkrafttreten dieses Bundesgesetzes anzuwenden. § 9c samt Überschrift tritt mit dem der Kundmachung folgenden Tag außer Kraft.
 (14) § 33 Abs. 1 und 1a und § 42 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 204/2022 treten vier Monate nach dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
 (15) § 11 Abs. 1 und 3 und § 12 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2023 treten mit 1. September 2023 in Kraft.
+(16) § 1a Abs. 3, § 45 Z 5 und Z 6 und die Z 31a des Anhangs in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2026 treten mit dem der Kundmachung folgenden Tag in Kraft. Die §§ 1, 2, 7a und 33a Abs. 7 sowie Z 2a, Z 4a bis 4c, Z 10a, Z 23d bis 23j und Z 29 des Anhangs in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2026 treten mit 27. September 2026 in Kraft. Bis drei Jahre nach Inkrafttreten der im zweiten Satz genannten Bestimmungen können zivilrechtliche Ansprüche betreffend Waren wegen Verstößen gegen die im zweiten Satz genannten Bestimmungen nur geltend gemacht werden, sofern die betroffenen Waren nach dem 27. September 2026 in Verkehr gebracht werden.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40245461","since":"2022-07-20","amended_by":"BGBl. I Nr. 110/2022"} -->
+<!-- {"label":"§ 45","id":"NOR40279751","since":"2026-07-29","amended_by":"BGBl. I Nr. 58/2026"} -->
 
 **Bezugnahme auf Unionsrecht**
 § 45. Durch dieses Bundesgesetz werden folgende Richtlinien in österreichisches Recht umgesetzt:
@@ -629,6 +630,8 @@ zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwa
 - 2. Richtlinie 2006/114/EG vom 12. Dezember 2006 über irreführende und vergleichende Werbung (kodifizierte Fassung), ABl. Nr. L 376 vom 27.12.2006 S. 21.
 - 3. Richtlinie 2016/943/EU über den Schutz vertraulichen Know-hows und vertraulicher Geschäftsinformationen (Geschäftsgeheimnisse) vor rechtswidrigem Erwerb sowie rechtswidriger Nutzung und Offenlegung, ABl. Nr. L 157 vom 15.06.2016 S. 1.
 - 4. Richtlinie 2019/2161/EU zur Änderung der Richtlinie 93/13/EWG und der Richtlinien 98/6/EG, 2005/29/EG und 2011/83/EU zur besseren Durchsetzung und Modernisierung der Verbraucherschutzvorschriften der Union, ABl. Nr. L 328 vom 18.12.2019 S. 7.
+- 5. Richtlinie 2023/2673/EU zur Änderung der Richtlinie 2011/83/EU in Bezug auf im Fernabsatz geschlossene Finanzdienstleistungsverträge und zur Aufhebung der Richtlinie 2002/65/EG, ABl. Nr. L 2023/2673 vom 28.11.2023, im Hinblick auf Artikel 16e Richtlinie 2011/83/EU.
+- 6. Richtlinie 2024/825/EU zur Änderung der Richtlinien 2005/29/EG und 2011/83/EU hinsichtlich der Stärkung der Verbraucher für den ökologischen Wandel durch besseren Schutz gegen unlautere Praktiken und bessere Informationen, ABl. Nr. L 2024/825 vom 06.03.2024.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40245465","since":"2022-07-20","amended_by":"BGBl. I Nr. 110/2022"} -->
@@ -645,7 +648,7 @@ zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwa
 Mit diesem Bundesgesetz werden die Richtlinie 97/7/EG über den Verbraucherschutz bei Vertragsabschlüssen im Fernabsatz, ABl. Nr. L 144 vom 4. Juni 1997, S 19, die Richtlinie 97/55/EG zur Änderung der Richtlinie 84/450/EWG über irreführende Werbung zwecks Einbeziehung der vergleichenden Werbung, ABl. Nr. L 290 vom 23. Oktober 1997, S 18, die Richtlinie 98/27/EG über Unterlassungsklagen zum Schutz der Verbraucherinteressen, ABl. Nr. L 166 vom 11. Juni 1998, S 51, und die Richtlinie 99/34/EG zur Änderung der Richtlinie 85/374/EWG des Rates zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Haftung für fehlerhafte Produkte umgesetzt.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40245462","since":"2022-07-20","amended_by":"BGBl. I Nr. 110/2022"} -->
+<!-- {"label":"Anl. 1","id":"NOR40279752","since":"2026-07-29","amended_by":"BGBl. I Nr. 58/2026"} -->
 
 **Anhang**
 **Geschäftspraktiken, die unter allen Umständen als unlauter gelten**
@@ -692,4 +695,5 @@ in der Absicht, stattdessen ein anderes Produkt abzusetzen („bait-and-switch�
 - 31. Das Erwecken des unrichtigen Eindrucks, der Verbraucher habe bereits einen Preis gewonnen, werde einen Preis gewinnen oder werde durch eine bestimmte Handlung einen Preis oder einen sonstigen Vorteil gewinnen, obwohl
   - a) es in Wirklichkeit keinen Preis oder sonstigen Vorteil gibt, oder
   - b) die Möglichkeit des Verbrauchers, Handlungen zur Inanspruchnahme des Preises oder eines sonstigen Vorteils vorzunehmen, von der Zahlung eines Betrags oder der Übernahme von Kosten durch den Verbraucher abhängig gemacht wird.
+- 31a. Die wiederholte Aufforderung an einen Verbraucher, der Empfänger von Dienstleistungen ist, beim Abschluss von Finanzdienstleistungsverträgen im Fernabsatz auf einer Online-Schnittstelle eine Auswahl zu treffen, wenn eine solche Auswahl bereits getroffen wurde, insbesondere durch die Einblendung eines Pop-up-Fensters, mit der die Nutzererfahrung beeinträchtigt wird.
 - 32. Das Verlangen eines Betreibers einer Buchungsplattform gegenüber einem Beherbergungsunternehmen, dass dieses auf anderen Vertriebswegen inklusive seiner eigenen Website keinen günstigeren Preis oder keine anderen günstigeren Bedingungen als auf der Buchungsplattform anbieten darf.
