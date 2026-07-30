@@ -12,16 +12,8 @@ language_status: "official"
 
 # Ermächtigung zur Veräußerung und Belastung sowie Übertragung von unbeweglichem Bundesvermögen
 
-## § 1
-<!-- {"label":"§ 1","id":"NOR40202101","since":"2018-05-17"} -->
-
-§ 1. Der Bundesminister für Finanzen wird zur Veräußerung nachstehenden unbeweglichen Bundesvermögens ermächtigt, wobei die Verwertung bestmöglich zu erfolgen hat.
-| Bundesland: | EZ: | Grundstücknummer(n): | KG: |
-| NÖ | 624 und 1185 | 2523 und 2525/1, 2525/2 | 01704 Klosterneuburg |
-| T | 90059 | alle | 81115 Kematen |
-
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40202102","since":"2018-05-17"} -->
+<!-- {"label":"§ 2","id":"NOR40279913","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 § 2. Der Bundesminister für Finanzen wird ermächtigt, die gemäß 1. Staatsvertragsdurchführungsgesetz 1956 aus dem ehemaligen Deutschen Eigentum stammenden und sich in der Verwaltung des Bundesministeriums für Landesverteidigung befindlichen Bundesgrundstücke 384, 385/1 und 594/1, EZ 31, KG 23412 Haschendorf im unverbürgten Gesamtausmaß von rund 159.081 m² mit dem befristeten entgeltlichen Abbaurecht auf den bezeichneten Grundstücken mineralische Rohstoffe, insbesondere Sand, Schotter und Steine jeder Art und Güte zu entnehmen sowie die erforderlichen Dispositions- und Manipulationsarbeiten unter Bedachtnahme auf militärische Rücksichten durchzuführen auf die Dauer von bis zu 30 Jahren zu belasten. Mit Loslösung des Materials geht dieses in das Eigentum des Vertragspartners über. Das angemessene und wertzusichernde Entgelt ist durch unabhängige und allgemein beeidete sowie gerichtlich zertifizierte Sachverständige zu ermitteln.
 
@@ -31,9 +23,10 @@ language_status: "official"
 § 3. Der Bundesminister für Finanzen wird ermächtigt, die im Jahre 1929 gemäß Staatsvertrag von Saint-Germain-en-Laye vom 10. September 1919 im bücherlichen Ausmaß von 2.712 m² in das Eigentum der Republik Österreich übergebene Teilfläche der nunmehr öffentlichen Straßenverkehrsanlage mit der Bezeichnung Archenweg, Grundstücknummer 624/2, EZ 223, KG 81102 Amras im Innsbrucker Stadtteil Rossau und die vormals im Gesamtausmaß von 81 m² dem Reichsfiskus (Heer) zugehörigen und nunmehr seit Herstellung der Grundbuchsordnung im Jahr 2012 im Eigentum der Republik Österreich (Bundesgebäudeverwaltung) stehenden Straßenverkehrsanlagen mit den Grundstücksnummern 855/15 und 855/20, EZ 847, KG 56532 Morzg im Salzburger Stadtteil Morzg samt allen Anlagenteilen und Einbauten, Rechten, Pflichten und Lasten unentgeltlich in das öffentliche Gut der Stadtgemeinde Innsbruck beziehungswiese in das öffentliche Gut der Stadtgemeinde Salzburg zu übertragen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40202104","since":"2018-05-17"} -->
+<!-- {"label":"§ 4","id":"NOR40279914","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
-§ 4. Dieses Bundesgesetz tritt mit dem der Kundmachung folgenden Tag in Kraft.
+§ 4. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(2) Der Titel, die Bezeichnung des § 2 und die Absatzbezeichnung des § 4 Abs. 1 in der Fassung des Budgetbegleitgesetzes 20272028, BGBl. I Nr. 62/2026, treten mit dem auf die Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt § 1 außer Kraft.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40202105","since":"2018-05-17"} -->
