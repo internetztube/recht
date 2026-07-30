@@ -54,7 +54,7 @@ unter Einhaltung der DSGVO und des DSG zu verarbeiten und zu übermitteln.
 (4) Werden Daten gemäß Abs. 1 und 2 zu wissenschaftlichen oder historischen Forschungszwecken oder statistischen Zwecken weiterverarbeitet, hat die Weiterverarbeitung in pseudonymisierter Form zu erfolgen, wenn auf diese Weise die Zwecke erreicht werden können. Soweit der Personenbezug für die Verwirklichung des Zwecks unerlässlich ist, können die Rechte der Betroffenen gemäß Art. 15, 16, 18 und 21 DSGVO vom Verantwortlichen insofern ausgeschlossen werden, als diese Rechte die Verwirklichung der spezifischen Zwecke unmöglich machen oder ernsthaft beeinträchtigen würden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40250653","since":"2023-02-28","amended_by":"BGBl. I Nr. 18/2023"} -->
+<!-- {"label":"§ 3","id":"NOR40279020","since":"2026-07-30","amended_by":"BGBl. I Nr. 64/2026"} -->
 
 **Geltungsbereich**
 § 3. (1) Der zahnärztliche Beruf darf nur nach Maßgabe dieses Bundesgesetzes ausgeübt werden.
@@ -70,11 +70,11 @@ unter Einhaltung der DSGVO und des DSG zu verarbeiten und zu übermitteln.
 - 6. Kardiotechnikergesetz – KTG, BGBl. I Nr. 96/1998,
 - 6a. Medizinische Assistenzberufe-Gesetz – MABG, BGBl. I Nr. 89/2012,
 - 7. Medizinischer Masseur- und Heilmasseurgesetz – MMHmG, BGBl. I Nr. 169/2002,
-- 8. MTD-Gesetz, BGBl. Nr. 460/1992,
+- 8. MTDGesetz 2024 – MTDG, BGBl. I Nr. 100/2024,
 - 9. MTF-SHD-G, BGBl. Nr. 102/1961,
 - 10. Musiktherapiegesetz – MuthG, BGBl. I Nr. 93/2008,
 - 11. Psychologengesetz 2013, BGBl. I Nr. 182/2013,
-- 12. Psychotherapiegesetz, BGBl. Nr. 361/1990,
+- 12. Psychotherapiegesetz 2024 – PThG 2024, BGBl. I Nr. 49/2024,
 - 13. Sanitätergesetz – SanG, BGBl. I Nr. 30/2002,
 nicht berührt.
 
@@ -209,7 +209,7 @@ nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen. § 6 Dien
 (5) Sofern im Rahmen des Verfahrens festgestellt wird, dass der/die Antragsteller/Antragstellerin gefälschte Berufsqualifikationsnachweise verwendet hat, hat die Österreichische Zahnärztekammer die zuständigen Behörden der anderen EWR-Vertragsstaaten im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger gerichtlicher Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der/die Berufsangehörige schriftlich zu unterrichten, der/die eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40250665","since":"2023-09-01","amended_by":"BGBl. I Nr. 18/2023"} -->
+<!-- {"label":"§ 11","id":"NOR40279021","since":"2026-07-30","amended_by":"BGBl. I Nr. 64/2026"} -->
 
 **4. Abschnitt**
 **Zahnärzteliste**
@@ -237,8 +237,8 @@ nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen. § 6 Dien
 - 16. Einstellung, Unterbrechung, Entziehung, Untersagung, Einschränkung und Wiederaufnahme der Berufsausübung;
 - 17. Eröffnung, Erweiterung und Schließung von Gruppenpraxen sowie Beginn und Ende der Beteiligung an einer solchen;
 - 18. Beginn und Ende einer zahnärztlichen Nebentätigkeit;
-(Anm.: Z 19 aufgehoben durch BGBl. I Nr. 57/2008)
-(3) Die unter Abs. 2 Z 1 bis 2a sowie 8 bis 18 angeführten Daten sind öffentlich. Jeder ist berechtigt, in den öffentlichen Teil der Zahnärzteliste Einsicht zu nehmen sowie gegen Kostenersatz Kopien zu erhalten.
+- 19. bereichsspezifisches Personenkennzeichen Gesundheit („bPKGH“).
+(3) Die unter Abs. 2 Z 1 bis 2a sowie 8 bis 18 angeführten Daten sind öffentlich. Jeder ist berechtigt, in den öffentlichen Teil der Zahnärzteliste Einsicht zu nehmen.
 (4) Angehörige des zahnärztlichen Berufs können darüber hinaus
 - 1. zahnmedizinische Tätigkeitsbereiche,
 - 2. sonstige die Berufsausübung betreffende besondere Kenntnisse und Fertigkeiten sowie
@@ -355,7 +355,7 @@ des/der Berufsangehörigen sowie das Datum der Ausstellung des Ausweises zu enth
 (2) Die Österreichische Zahnärztekammer kann Richtlinien über das Ausmaß und die Form der zahnärztlichen Fortbildung erlassen sowie Fortbildungsprogramme erstellen und durchführen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40161821","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+<!-- {"label":"§ 18","id":"NOR40279022","since":"2026-07-30","amended_by":"BGBl. I Nr. 64/2026"} -->
 
 **Aufklärungspflicht**
 § 18. (1) Angehörige des zahnärztlichen Berufs haben die in ihre zahnärztliche Beratung und Behandlung übernommenen Personen oder deren gesetzliche Vertreter/Vertreterinnen insbesondere über
@@ -372,11 +372,11 @@ aufzuklären.
 - 1. im Hinblick auf die Art und den Umfang der Behandlung wesentliche Kosten (Abs. 4) anfallen,
 - 2. die Kosten die in den Autonomen Honorar-Richtlinien der Österreichischen Zahnärztekammer festgelegte Honorarhöhe übersteigen oder
 - 3. dies der/die Patient/Patientin verlangt.
-(4) Wesentliche Kosten im Sinne des Abs. 3 Z 1 sind 70% der von Statistik Austria gemäß volkswirtschaftlicher Gesamtrechnungen laut ESVG 95 ermittelten Nettolöhne und Gehälter, nominell, monatlich je Arbeitnehmer/Arbeitnehmerin. Die Österreichische Zahnärztekammer hat die wesentlichen Kosten bis 1. Oktober eines jeden Jahres durch Verordnung bekanntzugeben.
+(4) Wesentliche Kosten im Sinne des Abs. 3 Z 1 sind 70% der von Statistik Austria gemäß volkswirtschaftlicher Gesamtrechnungen laut ESVG 95 ermittelten Nettolöhne und Gehälter, nominell, monatlich je Arbeitnehmer/Arbeitnehmerin. Die Österreichische Zahnärztekammer hat die wesentlichen Kosten bis 1. Dezember eines jeden Jahres durch Verordnung bekanntzugeben.
 (5) Angehörige des zahnärztlichen Berufs haben die Inhalte der Autonomen Honorar-Richtlinien der Österreichischen Zahnärztekammer sowie der Verordnung gemäß Abs. 4 in einer für die Patienten/Patientinnen leicht ersichtlichen Form zugänglich zu machen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40203392","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 19","id":"NOR40279023","since":"2026-07-30","amended_by":"BGBl. I Nr. 64/2026"} -->
 
 **Dokumentationspflicht**
 § 19. (1) Angehörige des zahnärztlichen Berufs sind verpflichtet, Aufzeichnungen über jede zur zahnärztlichen Beratung oder Behandlung übernommene Person, insbesondere über
@@ -385,7 +385,7 @@ aufzuklären.
 - 3. die Aufklärung des/der Patienten/Patientin sowie
 - 4. Art und Umfang der zahnärztlichen Leistungen einschließlich der Anwendung und Verordnung von Arzneispezialitäten,
 zu führen (Dokumentation).
-(2) Den betroffenen Patienten/Patientinnen oder deren gesetzlichen Vertretern/Vertreterinnen ist auf Verlangen Einsicht in die Dokumentation zu gewähren und gegen Kostenersatz die Herstellung von Kopien einschließlich Röntgenduplikaten zu ermöglichen.
+(2) Den betroffenen Patienten/Patientinnen oder deren gesetzlichen Vertretern/Vertreterinnen ist auf Verlangen Einsicht in die Dokumentation zu gewähren und gegen Kostenersatz die Herstellung von Kopien einschließlich Röntgenduplikaten zu ermöglichen, wobei eine erste Kopie unentgeltlich zur Verfügung zu stellen ist.
 (3) Die Aufzeichnungen sowie die sonstigen der Dokumentation dienlichen Unterlagen sind mindestens zehn Jahre aufzubewahren.
 (4) Im Falle einer Kassenplanstellen- bzw. Ordinationsstättennachfolge kann der/die Vorgänger/Vorgängerin die Dokumentation seinem/seiner bzw. ihrem/ihrer Nachfolger/Nachfolgerin übergeben; bei Berufseinstellung hat der/die Vorgänger/Vorgängerin die Dokumentation an den/die Nachfolger/Nachfolgerin zu übergeben. Dieser/Diese
 - 1. hat die Dokumentation zu übernehmen und für die der Aufbewahrungspflicht entsprechende Dauer aufzubewahren und
@@ -531,7 +531,7 @@ voraus.
 (5) Die Gründung einer Gruppenpraxis gemäß Abs. 1 Z 2 lit. c hat nach Maßgabe des jeweiligen Regionalen Strukturplans Gesundheit (RSG) zu erfolgen und bedarf einer schriftlichen Anzeige an den zuständigen Landeshauptmann über eine wechselseitige schriftliche Zusage zwischen der Gesellschaft oder Vorgesellschaft und der Österreichischen Gesundheitskasse über einen unter Bedachtnahme auf den jeweiligen RSG abzuschließenden Gruppenpraxis-Einzelvertrag (§ 343d ASVG in Verbindung mit § 342a ASVG in Verbindung mit § 342 ASVG) hinsichtlich des Leistungsangebots (Leistungsvolumen einschließlich Personalausstattung, Leistungsspektrum und Öffnungszeiten unter Berücksichtigung von Tagesrand- und Nachtzeiten, Sams-, Sonn- und Feiertagen sowie erforderlichenfalls Bereitschaftszeiten). Mit der Anzeige hat der/die Landeshauptmann/Landeshauptfrau unverzüglich den jeweiligen Landesgesundheitsfonds zu befassen.
 
 ## § 26b
-<!-- {"label":"§ 26b","id":"NOR40258722","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
+<!-- {"label":"§ 26b","id":"NOR40279025","since":"2026-07-30","amended_by":"BGBl. I Nr. 64/2026"} -->
 
 **Zulassungsverfahren für Gruppenpraxen im Rahmen der ambulanten öffentlichen Gesundheitsversorgung**
 § 26b. (1) Der/Die Landeshauptmann/Landeshauptfrau hat auf Antrag einer Gesellschaft oder Vorgesellschaft, die die Gründung einer Gruppenpraxis gemäß § 26a beabsichtigt, zur Wahrung der Zielsetzung der
@@ -548,7 +548,7 @@ eine wesentliche Verbesserung des Versorgungsangebots im Einzugsgebiet erreicht 
 (3) Der/Die Landeshauptmann/Landeshauptfrau hat im Rahmen des Zulassungsverfahrens
 - 1. ein Gutachten der Gesundheit Österreich GmbH oder eines vergleichbaren Planungsinstituts einzuholen sowie
 - 2. eine begründete Stellungnahme der jeweiligen Landesgesundheitsplattform über das Vorliegen der Kriterien gemäß Abs. 2 zugrundezulegen.
-(4) Parteistellung im Sinne des § 8 Allgemeines Verwaltungsverfahrensgesetz 1991 (AVG), BGBl. Nr. 51, und das Recht der Beschwerde gemäß Art. 132 Abs. 5 sowie Revision gemäß Art. 133 Abs. 8 Bundes-Verfassungsgesetz (B-VG), BGBl. Nr. 1/1930, haben auch
+(4) Parteistellung im Sinne des § 8 Allgemeines Verwaltungsverfahrensgesetz 1991 (AVG), BGBl. Nr. 51, und das Recht der Beschwerde gemäß Art. 132 Abs. 4 sowie Revision gemäß Art. 133 Abs. 8 Bundes-Verfassungsgesetz (B-VG), BGBl. Nr. 1/1930, haben auch
 - 1. die betroffenen Sozialversicherungsträger,
 - 2. die Österreichische Zahnärztekammer sowie
 - 3. die gesetzliche Interessenvertretung privater Krankenanstalten.
@@ -1363,7 +1363,7 @@ zuwiderhandelt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe
 (6) Auch der Versuch gemäß Abs. 1 bis 5 ist strafbar.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40258723","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
+<!-- {"label":"§ 90","id":"NOR40279026","since":"2026-07-30","amended_by":"BGBl. I Nr. 64/2026"} -->
 
 **Inkrafttreten**
 § 90. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
@@ -1391,10 +1391,12 @@ außer Kraft.
 (12) § 1, § 4 Abs. 5, § 5 Abs. 1, § 9 Abs. 1a, Abs. 1b, Abs. 2, Abs. 4 Z 2, § 11 Abs. 2 Z 5 und Abs. 5, § 12 Abs. 8 Z 1, § 15 Abs. 2 Z 3, § 31 Abs. 1, Abs. 2 Z 2, Abs. 2b Z 2 und Z 3, Abs. 2d und Abs. 3 und § 89 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (13) Zahnärzteausweise, die gemäß § 15 in der Fassung vor der Novelle BGBl. I Nr. 65/2022 ausgestellt wurden, behalten ihre Gültigkeit.
 (14) Das Inhaltsverzeichnis, § 11 Abs. 1 und Abs. 2 Z 2b, § 11a samt Überschrift sowie § 15 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 201/2022 treten mit 1. Dezember 2022 in Kraft.
-(15) § 22 Abs. 3 tritt mit Ablauf des 30. Juni 2026 außer Kraft.
+(15) § 22 Abs. 3 tritt mit Ablauf des 30. Juni 2026 außer Kraft. Die zu diesem Zeitpunkt laufende Evaluierung ist aufgrund der gemäß § 22 Abs. 3 in der Fassung vor der Novelle BGBl. I Nr. 201/2022 erlassenen Verordnung der Österreichischen Zahnärztekammer fortzusetzen und bis längstens 31. Dezember 2027 abzuschließen.
 (16) § 2 Z 3 und 4, § 3 Abs. 5 Z 6a und § 11 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (17) Das Inhaltsverzeichnis, § 5 Abs. 1a und 3, § 9 Abs. 1c, 2 und 4, § 11 Abs. 2 Z 5a und Abs. 5 Z 1a, § 15 Abs. 2 Z 3, § 31 Abs. 3 Z 1, der 6a. Abschnitt des 1. Hauptstücks samt Überschrift, § 54 Abs. 2a und Abs. 3 Z 2 sowie § 91 in der Fassung des Bundesgesetzes 18/2023 treten mit 1. September 2023 in Kraft. Verordnungen gemäß § 9 Abs. 2, § 42b Abs. 2 und § 42c Abs. 2 in der Fassung des Bundesgesetzes 18/2023 können bereits ab dem der Kundmachung des BGBl. I Nr. 18/2023 folgenden Tag erlassen werden und treten frühestens mit 1. September 2023 in Kraft.
 (18) § 26a Abs. 1 Z 2 und Abs. 2 und 5 sowie § 26b Abs. 2 Z 3 bis 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 191/2023 treten mit 1. Jänner 2024 in Kraft.
+(19) § 22 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2026 tritt mit 1. Juli 2026, § 19 Abs. 7 bis 9 mit 1. Jänner 2028 in Kraft.
+(20) § 3 Abs. 5 Z 8 und 12, § 11 Abs. 2 Z 19 und Abs. 3, § 18 Abs. 4, § 19 Abs. 2 und § 26b Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2026 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR40250661","since":"2023-09-01","amended_by":"BGBl. I Nr. 18/2023"} -->
