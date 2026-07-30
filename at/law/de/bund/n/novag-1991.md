@@ -88,7 +88,7 @@ Die Befreiung steht auch dann zu, wenn das Kraftfahrzeug nicht an den Menschen m
 (3) Die Normverbrauchsabgabe gehört nicht zur Bemessungsgrundlage.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40269623","since":"2025-07-01","amended_by":"BGBl. I Nr. 26/2025"} -->
+<!-- {"label":"§ 6","id":"NOR40279854","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Tarif**
 § 6. (1) Für Kraftfahrzeuge gemäß § 2 Abs. 1 Z 1 und Z 2 bestimmt sich der Steuersatz in Prozent nach der folgenden Formel: (CO2Emissionswert in g/km minus 55 (CO2Abzugsbetrag) g/km) dividiert durch vier. Die errechneten Steuersätze sind auf volle Prozentsätze auf- bzw. abzurunden. Der Höchststeuersatz beträgt 30%. Hat ein Fahrzeug einen höheren CO2Ausstoß als 150 g/km, erhöht sich die Steuer für den die Grenze von 150 g/km übersteigenden CO2Ausstoß um 20 Euro je g/km.
@@ -98,7 +98,7 @@ Die Befreiung steht auch dann zu, wenn das Kraftfahrzeug nicht an den Menschen m
 (Anm.: Abs. 5 aufgehoben durch Art. 1 Z 2, BGBl. I Nr. 26/2025)
 (6) Liegt für ein Kraftfahrzeug kein CO2Emissionswert vor, gilt Folgendes:
 - 1. Für Kraftfahrzeuge gemäß § 2 Abs. 1 Z 1 und 2 bestimmt sich der Steuersatz in Prozent aus dem um 100 Kubikzentimeter verminderten Hubraum in Kubikzentimeter multipliziert mit 0,02. Die errechneten Steuersätze sind auf volle Prozentsätze auf- bzw. abzurunden. Der Höchststeuersatz beträgt 30%.
-- 2. Für Kraftfahrzeuge gemäß § 2 Abs. 1 Z 3 bestimmt sich der CO2Emissionswert mit dem Zweifachen der Nennleistung des Verbrennungsmotors in Kilowatt.
+- 2. Für Kraftfahrzeuge gemäß § 2 Abs. 1 Z 3 bestimmt sich der CO2Emissionswert mit dem Zweifachen der Nennleistung des Verbrennungsmotors in Kilowatt. Abweichend kann für Kraftfahrzeuge, für die ausschließlich ein CO2Emissionswert nach dem Neuen Europäischen Fahrzyklus („NEFZ“) vorliegt, der CO2Emissionswert mit dem 1,27fachen dieses Wertes angenommen werden.
 - 3. Wird vom Antragsteller der entsprechende CO2Emissionswert gemäß Absatz 4 nachgewiesen, ist dieser heranzuziehen.
 - 4. Für Wohnmobile der Aufbauart „SA“ laut Typenschein, Einzelgenehmigungsbescheid oder EG- bzw. EUÜbereinstimmungsbescheinigung, jeweils gemäß Abschnitt III des Kraftfahrgesetzes 1967, kann der CO2Emissionswert, der der Berechnung des Steuersatzes nach Abs. 2 zugrunde liegt, wahlweise mit dem Zweifachen der Nennleistung des Verbrennungsmotors in Kilowatt angenommen werden. Der Mindeststeuersatz beträgt in diesem Fall und bei Anwendung der Z 2 für Wohnmobile der Aufbauart „SA“ 16%.
 (7) Beginnend mit 1. Jänner 2024 wird der CO2Abzugsbetrag nach Abs. 1 alle zwei Jahre jeweils um den Wert 2 abgesenkt. Beginnend mit 1. Jänner 2022 und letztmalig mit 1. Jänner 2024 werden in Abs. 2 jährlich jeweils:
@@ -108,7 +108,7 @@ Die Befreiung steht auch dann zu, wenn das Kraftfahrzeug nicht an den Menschen m
 - – der Höchststeuersatz um 10 Prozentpunkte erhöht.
 Die jährliche Absenkung des CO2Abzugsbetrages gemäß Abs. 2 wird ab 1. Jänner 2025 mit dem Wert 3 fortgesetzt. Zur Sicherstellung der Umsetzung wirksamer Maßnahmen zum Klimaschutz und der Wettbewerbsfähigkeit des Wirtschaftsstandortes hat der Bundesminister für Finanzen im Einvernehmen mit der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie bis zum 31. März 2024 die Entwicklung der CO2Emissionen im Sektor Verkehr im Hinblick auf die Ausgestaltung des CO2Abzugsbetrages ab 1. Jänner 2025 zu evaluieren. Auf Grundlage des Ergebnisses der Evaluierung hat die Bundesregierung einen Vorschlag zur Anpassung des CO2Abzugsbetrages bis zum 31. Mai 2024, mit Wirksamkeit ab 1. Jänner 2025, dem Nationalrat vorzulegen.
 Auf Fahrzeuge, für die ein unwiderruflicher schriftlicher Kaufvertrag vor dem 1. Dezember eines Jahres abgeschlossen wurde und deren Lieferung gemäß § 1 Z 1 oder deren innergemeinschaftlicher Erwerb gemäß § 1 Z 2 vor dem 1. April des Folgejahres erfolgt, können die bis zum 31. Dezember eines Jahres geltenden Werte weiter angewendet werden.
-(8) Bei Gebrauchtfahrzeugen, die unmittelbar aus dem übrigen Unionsgebiet in das Inland gebracht werden und im übrigen Unionsgebiet zugelassen waren, ist die Steuer nach jener Rechtslage zu bemessen, die im Zeitpunkt der erstmaligen Zulassung des Fahrzeuges im übrigen Unionsgebiet im Inland anzuwenden gewesen wäre. Dabei ist für die Bonus-Malus-Berechnung und den Abzugsbetrag die Wertentwicklung des Fahrzeuges zu berücksichtigen. Dies gilt sinngemäß für Vorgänge gemäß § 1 Z 3 lit. b und Z 4 betreffend Kraftfahrzeuge, die bereits im Geltungszeitraum einer älteren Rechtslage im Inland zugelassen waren, aber gemäß § 3 befreit waren.
+(8) Bei Gebrauchtfahrzeugen, die unmittelbar aus dem übrigen Unionsgebiet in das Inland gebracht werden und im übrigen Unionsgebiet zugelassen waren, ist die Steuer nach jener Rechtslage zu bemessen, die im Zeitpunkt der erstmaligen Zulassung des Fahrzeuges im übrigen Unionsgebiet im Inland anzuwenden gewesen wäre. Dabei ist für die Bonus-Malus-Berechnung und den Abzugsbetrag die Wertentwicklung des Fahrzeuges zu berücksichtigen. Dies gilt sinngemäß für Vorgänge gemäß § 1 Z 3 lit. b und Z 4 betreffend Kraftfahrzeuge, die bereits im Geltungszeitraum einer älteren Rechtslage im Inland zugelassen waren, aber gemäß § 3 befreit waren, sowie für Vorgänge gemäß § 1 Z 3 lit. a betreffend Kraftfahrzeuge, die vor dem 1. März 2022 erstmalig in der Ukraine zugelassen wurden, durchgehend in der Ukraine zugelassen waren und auf Personen zugelassen werden, die aufgrund einer Verordnung gemäß § 62 Abs. 1 AsylG 2005 über ein vorübergehendes Aufenthaltsrecht verfügen.
 (9) Wird für ein Fahrzeug nach der Lieferung durch den Fahrzeughändler oder der erstmaligen Zulassung beim unmittelbar folgenden umsatzsteuerpflichtigen Rechtsgeschäft über das Kraftfahrzeug die Normverbrauchsabgabe für die Berechnung des Entgelts einbezogen, dann ist dem Erwerber des Fahrzeuges ein Betrag von 16,67% der Normverbrauchsabgabe zu vergüten.
 
 ## § 7
@@ -229,7 +229,7 @@ Ist der Vorgang gemäß § 3 Abs. 4 Z 3 befreit, darf eine Zulassung nur dann vo
 § 14. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40273782","since":"2025-12-24","amended_by":"BGBl. I Nr. 98/2025"} -->
+<!-- {"label":"§ 15","id":"NOR40279855","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Inkrafttreten, Übergangsregelungen**
 § 15. (1) Dieses Bundesgesetz ist auf Vorgänge nach dem 31. Dezember 1991 anzuwenden.
@@ -261,6 +261,7 @@ Ist der Vorgang gemäß § 3 Abs. 4 Z 3 befreit, darf eine Zulassung nur dann vo
 (27) § 2 Abs. 1 Z 3 und 4 sowie § 6 Abs. 6, 7 und 8, jeweils in der Fassung des Bundesgesetztes BGBl. I Nr. 26/2025, treten mit 1. Juli 2025 in Kraft. § 6 Abs. 3 und 5 tritt mit Ablauf des 30. Juni 2025 außer Kraft. Auf Kraftfahrzeuge, für die ein unwiderruflicher schriftlicher Kaufvertrag vor dem 1. Juli 2025 abgeschlossen wurde und deren Lieferung gemäß § 1 Z 1 oder deren innergemeinschaftlicher Erwerb gemäß § 1 Z 2 vor dem 31. Dezember 2025 erfolgt, kann die bis zum 30. Juni 2025 geltende Rechtslage angewendet werden.
 Der Bundesminister für Finanzen hat im Jahr 2026 die Ausnahme bestimmter Kraftfahrzeuge gemäß § 2 Abs. 1 Z 4 vom Fahrzeugbegriff zu evaluieren. Auf Grundlage des Ergebnisses der Evaluierung hat die Bundesregierung zur Sicherstellung der Zielsetzung gegebenenfalls einen Vorschlag zur Anpassung der gesetzlichen Bestimmung dem Nationalrat vorzulegen.
 (28) § 1 Z 2, § 2 Abs. 1, § 3 Abs. 2 Z 3, § 3 Abs. 3, § 7 Abs. 3 und § 12, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2025, treten mit dem der Kundmachung folgenden Tag in Kraft. § 1 Z 4, § 4 Z 1, § 5 Abs. 1 und 2, § 7 Abs. 1 Z 1, § 9 Abs. 1 und 2, § 10 und § 11 Abs. 5, 6 und 7, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2025, treten mit 1. Jänner 2026 in Kraft. Ein Antrag auf Zuerkennung der Selbstberechnungsbefugnis (§ 11 Abs. 5) kann frühestens ab 1. Juli 2026 gestellt werden. § 1 Z 3, § 12a, § 12b, § 13 Abs. 1 und § 13 Abs. 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2025, treten mit 1. Juli 2026 in Kraft.
+(29) § 6 Abs. 6 Z 2 und Abs. 8 in der Fassung des Budgetbegleitgesetzes 20272028, BGBl. I Nr. 62/2026, tritt mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40218525","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
