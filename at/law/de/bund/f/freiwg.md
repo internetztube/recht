@@ -476,7 +476,7 @@ sein.
 § 45. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40254794","since":"2023-09-01","amended_by":"BGBl. I Nr. 105/2023"} -->
+<!-- {"label":"§ 46","id":"NOR40280200","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 § 46. (1) Dieses Bundesgesetz tritt mit 1. Juni 2012 in Kraft.
 (2) § 9 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2013 tritt mit 1. Oktober 2013 in Kraft; der Ausdruck „Rettungswesen,“ in § 9 Abs. 1 tritt mit Ablauf des 31. Dezember 2017 außer Kraft.
@@ -494,7 +494,8 @@ sein.
 (14) § 6, § 7, § 12 Abs. 3, § 46 Abs. 10, 11 und 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2021 treten mit 1. September 2021 in Kraft.
 (15) § 27 Z 2 und § 27a Abs. 1 letzter Satz in der Fassung BGBl. I Nr. 105/2023 treten rückwirkend mit 1. Jänner 2023 in Kraft.
 (16) §§ 1, 2, 3, 4, 4a, 4b, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 17, 19, 20, 21, 23, 24, 26, 27, 27a, 28, 30, 31, 32, 35, 36, 37, 38, 39, 40, 41, 43, 44, 46, 47 und das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2023 treten mit 1. September 2023 in Kraft.
-(17) § 13a in der Fassung des Bundesgesetzes BGBI. I Nr. 105/2023 (Anm.: BGBl. I Nr. 105/2023) tritt mit 1. Oktober 2023 in Kraft.
+(17) § 13a in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2023 tritt mit 1. Oktober 2023 in Kraft.
+(18) § 4 Abs. 4 in der Fassung des Budgetbegleitgesetzes 20272028, BGBl. I Nr. 62/2026, tritt mit 1. Oktober 2026 in Kraft.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40254795","since":"2023-09-01","amended_by":"BGBl. I Nr. 105/2023"} -->
