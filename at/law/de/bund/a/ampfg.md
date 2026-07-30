@@ -155,7 +155,7 @@ language_status: "official"
 § 9. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 3 Abs. 1 der Bundesminister für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen und hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit, Soziales und Konsumentenschutz betraut.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40273456","since":"2025-12-31","amended_by":"BGBl. I Nr. 119/2025"} -->
+<!-- {"label":"§ 10","id":"NOR40280211","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Inkrafttreten**
 § 10. (1) Dieses Bundesgesetz tritt am 1. Jänner 1995 in Kraft.
@@ -246,9 +246,10 @@ language_status: "official"
 (84) § 6b in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2024, tritt mit 1. September 2024 in Kraft.
 (85) § 1 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2025 tritt mit 1. Jänner 2026 in Kraft.
 (86) § 6c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2025 tritt mit 1. Jänner 2026 in Kraft.
+(87) § 6 Abs. 3, § 6a, § 13 Abs. 2 sowie § 15 in der Fassung des Budgetbegleitgesetzes 2027-2028, BGBl. I Nr. 62/2026, treten mit 1. Jänner 2027 in Kraft. § 14 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2027-2028, BGBl. I Nr. 62/2026, tritt mit 1. Jänner 2029 in Kraft
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40210724","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 11","id":"NOR40280212","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Außerkrafttreten**
 § 11. (1) § 5d in der Fassung des Bundesgesetzes BGBl. I Nr. 148/1998 tritt mit Ablauf des 30. September 2000 außer Kraft.
@@ -256,6 +257,20 @@ language_status: "official"
 (3) § 1a samt Überschrift und § 17 Abs. 4 bis 8 treten mit Ablauf des 30. Juni 2018 außer Kraft.
 (4) § 2b samt Überschrift tritt mit Ablauf des 31. Dezember 2019 außer Kraft. § 17 Abs. 1 bis 3 samt Überschrift tritt hinsichtlich der zu leistenden Vorauszahlungen mit Ablauf des 31. Dezember 2019 und hinsichtlich der Abrechnung mit Ablauf des 30. Juni 2020 außer Kraft.
 (5) § 18 und § 19 treten mit Ablauf des 31. Dezember 2018 außer Kraft.
+(6) § 2a samt Überschrift tritt mit Ablauf des 31. Dezember 2026 außer Kraft. § 2a Abs. 1 bis 4 und 7 ist für zum 31. Dezember 2026 aufrechte Dienstverhältnisse weiterhin mit der Maßgabe anzuwenden, dass der gemäß § 2a Abs. 1 zum 31. Dezember 2026 geltende Beitragssatz im jeweiligen Kalenderjahr wie folgt beträgt:
+- 1. Beitragssatz gemäß Z 1 für zum 31. Dezember 2026 aufrechte Dienstverhältnisse
+| 2027 | 0,5 vH |
+| 2028 | 1,0 vH |
+| 2029 | 1,5 vH |
+| 2030 | 2,0 vH |
+| 2031 | 2,5 vH; |
+- 2. Beitragssatz gemäß Z 2 für zum 31. Dezember 2026 aufrechte Dienstverhältnisse
+| 2027 | 1,5 vH |
+| 2028 | 2,0 vH |
+| 2029 | 2,5 vH; |
+- 3. Beitragssatz gemäß Z 3 für zum 31. Dezember 2026 aufrechte Dienstverhältnisse
+| 2027 | 2,5 vH. |
+§ 2a Abs. 1 bis 4 und 7 ist für nach dem 31. Dezember 2026 beginnende Dienstverhältnisse weiterhin mit der Maßgabe anzuwenden, dass der Beitragssatz gemäß Z 1 im Jahr 2027 1,0 vH und im Jahr 2028 2,0 vH beträgt und der Beitragssatz gemäß Z 2 im Jahr 2027 2,0 vH beträgt. Für Lehrlinge beträgt der Beitragssatz (Dienstnehmer) gemäß § 2 Abs. 1 höchstens 1,15 Prozent.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40248359","since":"2023-01-01","amended_by":"BGBl. I Nr. 185/2022"} -->

@@ -301,7 +301,7 @@ des sich nach § 5a Abs. 2 ergebenden Betrages für je 5,7 Tage der gemäß § 7
 § 10a. Die Bestimmungen über den Beitrag gemäß § 13a und § 91 Abs. 5 und 6 des Pensionsgesetzes 1965, BGBl. Nr. 340, sind auf die nach diesem Bundesgesetz gebührenden monatlich wiederkehrenden Leistungen anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40272267","since":"2025-11-04","amended_by":"BGBl. I Nr. 72/2025"} -->
+<!-- {"label":"§ 11","id":"NOR40279736","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Anpassung der Ruhe(Versorgungs)genüsse**
 § 11. (1) Die nach diesem Bundesgesetz gebührenden Ruhe- und Versorgungsbezüge sind zum selben Zeitpunkt und im selben Ausmaß wie die Pensionen in der gesetzlichen Pensionsversicherung anzupassen, wenn auf sie bereits
@@ -330,6 +330,7 @@ gebührenden und der Pensionsanpassung zum 1. Jänner 2021 unterliegenden Ruhe- 
 (11) § 790 ASVG ist sinngemäß anzuwenden.
 (12) § 807 ASVG ist sinngemäß anzuwenden.
 (13) § 814 ASVG ist sinngemäß anzuwenden.
+(14) § 823 ASVG ist sinngemäß anzuwenden.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12094449","since":"1977-01-01","amended_by":"BGBl. Nr. 688/1976"} -->
@@ -816,7 +817,7 @@ und
 § 21f. § 37 APG ist sinngemäß anzuwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40269812","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 22","id":"NOR40279737","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **ABSCHNITT IV**
 **SCHLUSSBESTIMMUNGEN**
@@ -937,6 +938,7 @@ und
 (53) In der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, treten in Kraft:
 - 1. § 11 Abs. 1 und § 22 Abs. 52 mit dem auf die Kundmachung folgenden Tag,
 - 2. § 2f Abs. 1 und § 18q samt Überschrift mit 1. Jänner 2026.
+(54) § 11 Abs. 14 in der Fassung des Budgetbegleitgesetzes 20272028, BGBl. I Nr. 62/2026, tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40229509","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
