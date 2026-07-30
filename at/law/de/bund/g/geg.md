@@ -214,7 +214,7 @@ Insbesondere verlieren ihre Wirksamkeit:
   - h) vom 28. März 1935, Deutsche Justiz S. 480, in der Fassung der Allgemeinen Verfügungen vom 7. Februar 1942, Deutsche Justiz S. 117, vom 24. Juli 1944, Deutsche Justiz S. 219, und vom 8. September 1944, Deutsche Justiz S. 238, sowie die Allgemeinen Verfügungen vom 25. Oktober 1941, Deutsche Justiz S. 1022, vom 7. April 1943, Deutsche Justiz S. 231, und vom 6. August 1943, Deutsche Justiz S. 405, über den Erlaß von Gerichtskosten und anderen Justizverwaltungsabgaben.
 
 ## § 19a
-<!-- {"label":"§ 19a","id":"NOR40243636","since":"2022-04-15","amended_by":"BGBl. I Nr. 61/2022"} -->
+<!-- {"label":"§ 19a","id":"NOR40279818","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 § 19a. (1) § 6 Abs. 1 und § 14 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Mai 1996 in Kraft.
 (2) § 1 Z 2 bis 4, § 2 Abs. 2, § 6 Abs. 1, § 6a, § 7 Abs. 2 und 7, § 9 Abs. 1 bis 4, § 11 Abs. 3 und 4, § 13 Abs. 1a, § 14a und § 18 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2001 treten mit 1. Jänner 2002 in Kraft. § 9 Abs. 1 bis 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2001 ist anzuwenden, wenn der Stundungs- oder Nachlassantrag nach dem 31. Dezember 2001 eingebracht wird.
@@ -240,6 +240,7 @@ Jeder Bescheid, der nach Ablauf des 30. September 2013 genehmigt wird, hat einen
 (18) § 1 und § 11 Abs. 2 in der Fassung des Bundesgesetzes Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021, treten mit 1. Juli 2021 in Kraft.
 (19) § 4 samt Überschrift tritt mit 17. Juli 2021 außer Kraft.
 (20) § 1, § 2, § 5 Abs. 1 und 4, § 6 Abs. 1, § 6a, § 6b Abs. 1 und 3, § 6c, § 7 Abs. 2, § 8 Abs. 1 und 4, § 9 Abs. 5, § 11 Abs. 1, § 12, § 13 und die Abschnittsüberschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2022 treten mit 1. Mai 2022 in Kraft und sind, soweit im Folgenden nichts Anderes bestimmt wird, auf Beträge anzuwenden, die nach dem 30. April 2022 von einem Gericht oder einer Verwaltungsbehörde bestimmt werden. § 6c Abs. 2 ist auf Gerichtsgebühren anzuwenden, die nach dem 30. April 2022 entrichtet werden. § 8 Abs. 4 ist auf Fälle anzuwenden, die am 1. Mai 2022 nach den bis dahin geltenden Vorschriften noch nicht verjährt sind.
+(21) § 2 Abs. 1 und § 9 Abs. 4 in der Fassung des Budgetbegleitgesetzes 20272028, BGBl. I Nr. 62/2026, treten mit 1. Oktober 2026 in Kraft. § 2 Abs. 1 ist auf Fälle anzuwenden, in denen der Kostenersatzanspruch des Bundes nach dem 30. September 2026 entsteht. § 9 Abs. 4 ist auf Anträge um Stundung oder Nachlass anzuwenden, die nach dem 30. September 2026 bei der Präsidentin des Oberlandesgerichts Wien eingebracht werden.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12027001","since":"1962-11-01"} -->
