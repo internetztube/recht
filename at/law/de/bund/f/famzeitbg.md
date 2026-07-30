@@ -121,7 +121,7 @@ language_status: "official"
 § 11. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Familien und Jugend betraut.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40269661","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 12","id":"NOR40279694","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Inkrafttreten**
 § 12. (1) Dieses Bundesgesetz tritt am 1. März 2017 in Kraft und ist auf Geburten nach dem 28. Februar 2017 anzuwenden.
@@ -133,4 +133,5 @@ language_status: "official"
 (7) § 2 Abs. 3a und 3b, § 3 Abs. 3 sowie § 12 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023 treten mit 1. November 2023 in Kraft und sind auf Geburten nach dem 31. Oktober 2023 anzuwenden.
 (8) § 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023 tritt mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft und ist auf Geburten nach dem 31. Juli 2023 anzuwenden.
 (9) § 3 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, tritt mit dem auf die Kundmachung folgenden Tag in Kraft und ist für Bezugszeiträume ab 1. Jänner 2025 anzuwenden. § 12 Abs. 10 in der Fassung des genannten Bundesgesetzes tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
-(10) § 3 Abs. 1a und § 6 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023 kommen für die Kalenderjahre 2026 und 2027 nicht zur Anwendung.
+(10) § 3 Abs. 1a und § 6 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2022 kommen für die Kalenderjahre 2026 bis 2028 nicht zur Anwendung.
+(11) § 12 Abs. 10 in der Fassung des Budgetbegleitgesetzes 20272028, BGBl. I Nr. 62/2026, tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
