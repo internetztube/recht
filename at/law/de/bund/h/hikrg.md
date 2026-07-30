@@ -389,7 +389,7 @@ betragen.
 - 10. die Informationspflichten gemäß § 27 Z 1 oder § 28 nicht oder nicht vollständig erfüllt oder die Anforderungen an die Werbung in § 27 Z 2 oder § 28 missachtet.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40268775","since":"2025-03-18","amended_by":"BGBl. I Nr. 6/2025"} -->
+<!-- {"label":"§ 31","id":"NOR40279828","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Inkrafttretens- und Übergangsbestimmung**
 § 31. (1) Dieses Bundesgesetz tritt mit 21. März 2016 in Kraft.
@@ -400,6 +400,7 @@ betragen.
 (6) § 20 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 199/2021 tritt mit 8. Juli 2022 in Kraft.
 (7) § 9 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 39/2023 tritt mit 1. Mai 2023 in Kraft.
 (8) § 17a und § 30 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2025 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(9) § 20 Abs. 3 Z 2 in der Fassung des Budgetbegleitgesetzes 20272028, BGBl. I Nr. 62/2026, tritt mit 1. Jänner 2027 in Kraft und ist auf Kreditverträge und Kreditierungen anzuwenden, die nach dem 31. Dezember 2026 geschlossen beziehungsweise gewährt werden.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40176302","since":"2016-03-21"} -->
