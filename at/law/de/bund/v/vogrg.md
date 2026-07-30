@@ -13,18 +13,19 @@ language_status: "official"
 # Volksgruppengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12008764","since":"1977-02-01"} -->
+<!-- {"label":"§ 1","id":"NOR40279990","since":"2026-07-30","amended_by":"BGBl. I Nr. 71/2026"} -->
 
 **ABSCHNITT I**
 **Allgemeine Bestimmungen**
-§ 1. (1) Die Volksgruppen in Österreich und ihre Angehörigen genießen den Schutz der Gesetze; die Erhaltung der Volksgruppen und die Sicherung ihres Bestandes sind gewährleistet. Ihre Sprache und ihr Volkstum sind zu achten.
-(2) Volksgruppen im Sinne dieses Bundesgesetzes sind die in Teilen des Bundesgebietes wohnhaften und beheimateten Gruppen österreichischer Staatsbürger mit nichtdeutscher Muttersprache und eigenem Volkstum.
+§ 1. (1) (Verfassungsbestimmung) Autochthone Volksgruppen im Sinne dieses Bundesgesetzes sind die kroatische Volksgruppe, die slowenische Volksgruppe, die ungarische Volksgruppe, die tschechische Volksgruppe, die slowakische Volksgruppe und die Volksgruppe der Roma.
+(2) Die österreichischen Volksgruppen gemäß Abs. 1 sind die in Teilen des Bundesgebietes wohnhaften und beheimateten Gruppen österreichischer Staatsbürger mit nichtdeutscher Muttersprache und eigener Kultur. Diese sowie ihre Angehörigen genießen den Schutz der Gesetze und die Erhaltung und die Sicherung ihres Bestandes sind gewährleistet.
+(2a) Die Republik bekennt sich zu ihrer gewachsenen sprachlichen und kulturellen Vielfalt, die in den autochthonen Volksgruppen gemäß Abs. 1 zum Ausdruck kommt. Sprache und Kultur, Bestand und Erhaltung dieser Volksgruppen sind zu achten, zu sichern und zu fördern.
 (3) Das Bekenntnis zu einer Volksgruppe ist frei. Keinem Volksgruppenangehörigen darf durch die Ausübung oder Nichtausübung der ihm als solchem zustehenden Rechte ein Nachteil erwachsen. Keine Person ist verpflichtet, ihre Zugehörigkeit zu einer Volksgruppe nachzuweisen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40129752","since":"2011-07-27","amended_by":"BGBl. I Nr. 46/2011"} -->
+<!-- {"label":"§ 2","id":"NOR40279991","since":"2026-07-30","amended_by":"BGBl. I Nr. 71/2026"} -->
 
-§ 2. Die Volksgruppen, für die ein Volksgruppenbeirat eingerichtet wird, sowie die Zahl der ihm angehörenden Mitglieder sind durch Verordnung der Bundesregierung im Einvernehmen mit dem Hauptausschuss des Nationalrates nach Anhörung der in Betracht kommenden Landesregierung festzulegen.
+§ 2. Die Bundesregierung hat im Einvernehmen mit dem Hauptausschuss des Nationalrates nach Anhörung der in Betracht kommenden Landesregierung durch Verordnung die Zahl der Mitglieder der Volksgruppenbeiräte für die Volksgruppen gemäß § 1 Abs. 1 festzusetzen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12008766","since":"1977-02-01"} -->
@@ -36,7 +37,7 @@ language_status: "official"
 (3) Die Anzahl der Mitglieder jedes Volksgruppenbeirates ist unter Bedachtnahme auf die Anzahl der Angehörigen der Volksgruppe so festzusetzen, daß eine angemessene Vertretung der politischen und weltanschaulichen Meinungen in dieser Volksgruppe möglich ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40150416","since":"2014-01-01","amended_by":"BGBl. I Nr. 84/2013"} -->
+<!-- {"label":"§ 4","id":"NOR40279992","since":"2026-07-30","amended_by":"BGBl. I Nr. 71/2026"} -->
 
 § 4. (1) Die Mitglieder der Volksgruppenbeiräte werden von der Bundesregierung nach vorheriger Anhörung der in Betracht kommenden Landesregierungen für die Dauer von vier Jahren bestellt. Die Bundesregierung hat hiebei darauf Bedacht zu nehmen, daß die in der betreffenden Volksgruppe wesentlichen politischen und weltanschaulichen Meinungen entsprechend vertreten sind. Die in Betracht kommenden Vereinigungen nach Abs. 2 Z 2 sind im Verfahren zur Bestellung der Mitglieder der Volksgruppenbeiräte zu hören und können gegen die Bestellung wegen Rechtswidrigkeit Beschwerde beim Bundesverwaltungsgericht und Revision beim Verwaltungsgerichtshof erheben.
 (2) Zu Mitgliedern eines Volksgruppenbeirates können nur Personen bestellt werden, die erwarten lassen, daß sie sich für die Interessen der Volksgruppe und die Ziele dieses Bundesgesetzes einsetzen, zum Nationalrat wählbar sind und die
@@ -44,7 +45,7 @@ language_status: "official"
 2. von einer Vereinigung vorgeschlagen wurden, die ihrem satzungsgemäßen Zweck nach Volksgruppeninteressen vertritt und für die betreffende Volksgruppe repräsentativ ist oder
 3. als Angehörige der Volksgruppe von einer Kirche oder Religionsgemeinschaft vorgeschlagen wurden.
 (3) Der Volksgruppenbeirat ist so zusammenzusetzen, daß die Hälfte der Mitglieder dem Personenkreis nach Abs. 2 Z 2 angehört.
-(4) Das Amt eines Mitgliedes eines Volksgruppenbeirates ist ein Ehrenamt; die Mitglieder haben Anspruch auf Ersatz der Reisekosten, der Bundesbeamten der Reisegebührenstufe 5 gebührt, und auf ein angemessenes Sitzungsgeld für jeden Tag der Teilnahme an einer Sitzung des Volksgruppenbeirates, das vom Bundeskanzler durch Verordnung festzusetzen ist.
+(4) Das Amt eines Mitgliedes eines Volksgruppenbeirates ist ein Ehrenamt; die Mitglieder haben Anspruch auf Ersatz der Reisekosten gemäß Reisegebührenvorschrift 1955, BGBl. Nr. 133/1955, in der jeweils geltenden Fassung, und auf ein angemessenes Sitzungsgeld für jeden Tag der Teilnahme an einer Sitzung des Volksgruppenbeirates, das vom Bundeskanzler durch Verordnung festzusetzen ist.
 (5) Jede im Hauptausschuß des Nationalrates vertretene Partei hat das Recht, einen Vertreter in die Volksgruppenbeiräte zu entsenden. Dieser nimmt an den Beratungen, nicht jedoch an den Abstimmungen teil.
 
 ## § 5
@@ -75,7 +76,7 @@ language_status: "official"
 (3) Der Bundesminister für Finanzen hat unter Berücksichtigung der Lage des Bundeshaushaltes und der Ziele des Abs. 1 in dem der Bundesregierung vorzulegenden Entwurf des jährlichen Bundesvoranschlages einen angemessenen Betrag für Förderungszwecke aufzunehmen, und zwar getrennt für Leistungen nach § 9 Abs. 1 und Leistungen nach § 9 Abs. 5.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12008772","since":"1977-02-01"} -->
+<!-- {"label":"§ 9","id":"NOR40279993","since":"2026-07-30","amended_by":"BGBl. I Nr. 71/2026"} -->
 
 § 9. (1) Die Förderung kann
 1. in der Gewährung von Geldleistungen,
@@ -86,7 +87,14 @@ language_status: "official"
 (4) Leistungen gemäß Abs. 1 können Volksgruppenorganisationen auch zur Erfüllung ihrer Aufgaben gewährt werden.
 (5) Leistungen gemäß Abs. 1 können auch Gebietskörperschaften für Maßnahmen gewährt werden, die zur Durchführung der Abschnitte IV und V notwendig sind und die Leistungskraft der betreffenden Gebietskörperschaft übersteigen.
 (6) Der Bund ist unter der Voraussetzung der Gegenseitigkeit verpflichtet, die Gebietskörperschaften, von denen eine Förderung desselben Vorhabens erwartet werden kann, über die von ihm in Aussicht genommenen Förderungsmaßnahmen nach diesem Bundesgesetz in Kenntnis zu setzen.
-(7) Die Bundesregierung hat dem Nationalrat jährlich über die auf Grund dieses Abschnittes getroffenen Maßnahmen zu berichten.
+(Anm.: Abs. 7 aufgehoben durch Art. 1 Z 6, BGBl. I Nr. 71/2026)
+
+## § 9a
+<!-- {"label":"§ 9a","id":"NOR40279996","since":"2026-07-30","amended_by":"BGBl. I Nr. 71/2026"} -->
+
+§ 9a. (1) Die Bundesregierung hat dem Nationalrat jährlich einen Bericht über die Lage der Volksgruppen in Österreich und die auf Grund dieses Abschnittes getroffenen Maßnahmen (Volksgruppenbericht) zu erstatten. Die Länder haben die für die Erstellung des Berichtes erforderlichen Informationen und Unterlagen rechtzeitig bereitzustellen.
+(2) Die Volksgruppenbeiräte sind bei der Erstellung des Volksgruppenberichtes einzubinden. Ihre Stellungnahmen sind unverändert zu veröffentlichen.
+(3) Der Volksgruppenbericht ist dem Nationalrat zur Behandlung im zuständigen Ausschuss vorzulegen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40129753","since":"2011-07-27","amended_by":"BGBl. I Nr. 46/2011"} -->
@@ -194,7 +202,7 @@ language_status: "official"
 § 23. Den Bediensteten des Bundes, die bei einer Behörde oder Dienststelle im Sinne des § 13 Abs. 1 beschäftigt sind, die dort zugelassene Sprache einer Volksgruppe beherrschen und sie in Vollziehung dieses Bundesgesetzes verwenden, gebührt nach Maßgabe besoldungsrechtlicher Vorschriften eine Zulage.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40150418","since":"2013-05-24","amended_by":"BGBl. I Nr. 84/2013"} -->
+<!-- {"label":"§ 24","id":"NOR40279994","since":"2026-07-30","amended_by":"BGBl. I Nr. 71/2026"} -->
 
 § 24. (1) Dieses Bundesgesetz tritt mit 1. Feber 1977 in Kraft.
 (2) Damit Verordnungen auf Grund dieses Bundesgesetzes bereits zu dem in Abs. 1 bezeichneten Zeitpunkt kundgemacht werden können, können die notwendigen Maßnahmen einschließlich der in diesem Bundesgesetz vorgesehenen Herstellung des Einvernehmens mit dem Hauptausschuß des Nationalrates bereits vor diesem Zeitpunkt getroffen werden. Diese Verordnungen dürfen jedoch frühestens mit dem im Abs. 1 bezeichneten Zeitpunkt kundgemacht und in Kraft gesetzt werden.
@@ -213,6 +221,9 @@ language_status: "official"
 (9) In der Fassung des Bundesgesetzes BGBl. I Nr. 84/2013 treten in Kraft:
 - 1. § 23 mit Ablauf des 26. Juli 2011;
 - 2. § 4 Abs. 1 mit 1. Jänner 2014.
+(10) (Verfassungsbestimmung) § 1 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2026 tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(11) § 1 Abs. 2 und Abs. 2a, § 2, § 4 Abs. 4 und § 9a in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2026 treten mit Ablauf des Tages der Kundmachung in Kraft. Gleichzeitig tritt § 9 Abs. 7 außer Kraft.
+(12) (Verfassungsbestimmung) Anlage 2 Z II lit. B und Z II lit. C in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2026 tritt mit 1. Jänner 2027 in Kraft.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12008788","since":"1977-02-01"} -->
