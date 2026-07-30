@@ -21,11 +21,11 @@ language_status: "official"
 (3) Soweit es für den Betrieb und eine angemessene Kapitalausstattung der Gesellschaft erforderlich ist, wird der Bundesminister für Finanzen ermächtigt, als Sacheinlage die Anteile, die der Bund an Abbaugesellschaften und Rechtsträgern gemäß § 1 Finanzmarktstabilitätsgesetz – FinStaG, BGBl. I Nr. 136/2008, hält oder die damit zusammenhängenden bestehenden Forderungen und Verbindlichkeiten oder eine Bareinlage in die Gesellschaft einzubringen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40263770","since":"2024-08-01","amended_by":"BGBl. I Nr. 86/2024"} -->
+<!-- {"label":"§ 2","id":"NOR40279909","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Unternehmensgegenstand**
 § 2. (1) Der Unternehmensgegenstand der Gesellschaft besteht in
-- 1. der Verwaltung einschließlich der Verwertung von Anteilen und Vermögensrechten des Bundes und der Gesellschaft an Abbaugesellschaften und Rechtsträgern gemäß § 1 FinStaG,
+- 1. der Verwaltung einschließlich der Verwertung von Anteilen und Vermögensrechten des Bundes und der Gesellschaft an Abbaugesellschaften und Rechtsträgern gemäß § 1 FinStaG sowie der Erwerb und die Übernahme des in eine Gesellschaft mit beschränkter Haftung umgewandelten Kärntner Ausgleichszahlungs-Fonds (Kärntner Ausgleichszahlungs-Fonds GmbH) gemäß dem Kärntner Ausgleichszahlungs-Fonds-Gesetz, LGBl. Nr. 65/2015,
 - 2. der Erbringung von Dienstleistungen und dem Ergreifen von Maßnahmen, die jeweils für eine bestmögliche Verwertung des Vermögens und die Liquidation einer Abbaugesellschaft erforderlich oder zur Wahrung der in § 1 FinStaG genannten öffentlichen Interessen geboten sind, sowie
 - 3. der Gründung von Brückeninstituten und der Übernahme von Anteilen an Brückeninstituten gemäß §§ 78 ff Sanierungs- und Abwicklungsgesetz (BaSAG), BGBl. I Nr. 98/2014, sowie der Gründung von Brücken-Zentralen Gegenparteien und der Übernahme von Anteilen an Brücken-Zentralen Gegenparteien gemäß § 4d Zentrale Gegenparteien-Vollzugsgesetz (ZGVG), BGBl. I Nr. 97/2012
 (2) Zu diesem Zweck obliegt der Gesellschaft nach Maßgabe einer gesetzlichen Ermächtigung oder Beauftragung durch den Bundesminister für Finanzen,
@@ -35,8 +35,9 @@ language_status: "official"
 - 4. die Erbringung von Dienstleistungen und das Ergreifen von Maßnahmen, die jeweils für eine bestmögliche Verwertung des Vermögens und die Liquidation einer Abbaugesellschaft erforderlich oder zur Wahrung der in § 1 FinStaG genannten öffentlichen Interessen geboten sind und
 - 5. das Ergreifen von Maßnahmen, durch die die Abwicklung einer Abbaugesellschaft oder eines Rechtsträgers nach § 1 FinStaG sichergestellt wird. Die Maßnahmen müssen erforderlich sein, um eine beträchtliche Störung im Wirtschaftsleben Österreichs zu beheben, das gesamtwirtschaftliche Gleichgewicht sicherzustellen oder die österreichische Volkswirtschaft zu schützen, und geeignet sein, wesentlich zur Herstellung nachhaltig geordneter Haushalte im Sinne der Vereinbarung zwischen dem Bund, den Ländern und den Gemeinden über einen Österreichischen Stabilitätspakt 2012 – ÖStP 2012, BGBl. I Nr. 30/2013, beizutragen,
 - 6. die Erbringung von Dienstleistungen und das Ergreifen von Maßnahmen, die zur Wahrung der in § 1 FinStaG genannten öffentlichen Interessen geboten sind,
-- 7. die Gründung und die Übernahme von Anteilen an Kapitalgesellschaften, die als Brückeninstitut gemäß §§ 78 ff BaSAG fungieren können, sowie
-- 8. die Gründung und die Übernahme von Anteilen an Kapitalgesellschaften, die als Brücken-Zentrale Gegenpartei gemäß § 4d ZGVG fungieren können.
+- 7. die Gründung und die Übernahme von Anteilen an Kapitalgesellschaften, die als Brückeninstitut gemäß §§ 78 ff BaSAG fungieren können,
+- 8. die Gründung und die Übernahme von Anteilen an Kapitalgesellschaften, die als Brücken-Zentrale Gegenpartei gemäß § 4d ZGVG fungieren können, sowie
+- 9. der Erwerb und die Übernahme der Kärntner Ausgleichszahlungs-Fonds GmbH, das Ausüben von Eigentumsrechten sowie das Halten und die Verwaltung von Anteilen an der Kärntner Ausgleichszahlungs-Fonds GmbH sowie die Erbringung von Dienstleistungen und das Ergreifen von Maßnahmen, die für die Erfüllung der vertraglichen Verpflichtungen der Kärntner Ausgleichszahlungs-Fonds GmbH geboten sind.
 (Anm.: Abs. 2a aufgehoben durch Art. 2 Z 9, BGBl. I Nr. 86/2024)
 (3) Die genannten Aufgaben sind in die Satzung der Gesellschaft aufzunehmen. Die Gesellschaft hat diese Aufgaben unter Beachtung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit auszuüben.
 (4) Abbaugesellschaften gemäß Abs. 1 sind
@@ -80,11 +81,12 @@ language_status: "official"
 § 6. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der Befreiung von Gebühren nach dem GGG 1984 gemäß § 5 der Bundesminister für Justiz, hinsichtlich des § 3 der Bundesminister für Finanzen im Einvernehmen mit dem Bundeskanzler und hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40269842","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 7","id":"NOR40279910","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **In- und Außerkrafttretensbestimmungen ab der Novelle BGBl. I Nr. 86/2024**
 § 7. (1) Die Änderungen in § 2 Abs. 1 Z 1, Z 2 und Z 3, § 2 Abs. 2 Z 5, Z 6, Z 7 und Z 8, § 2 Abs. 2a, §§ 3a und 3b, §§ 6, 6a, 6b, 6c sowie § 7 in der Fassung des BGBl. I Nr. 86/2024 treten mit Ablauf des 31. Juli 2024 in Kraft.
 (2) § 3 Abs. 1 und 2, § 6, die Überschrift zu § 7 sowie die Bezeichnung des § 7 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(3) § 2 Abs. 1 Z 1 und § 2 Abs. 2 Z 7 bis 9 in der Fassung des Budgetbegleitgesetzes 20272028, BGBl. I Nr. 62/2026, treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40223170","since":"2020-05-15","amended_by":"BGBl. I Nr. 44/2020"} -->

@@ -244,10 +244,10 @@ language_status: "official"
 § 30. Mit Beendigung der gesetzlichen Vertretung des Jugendwohlfahrtsträgers gehen die noch nicht eingebrachten Unterhaltsforderungen des Kindes von Gesetzes wegen für die Zeit, für die die Vorschüsse bewilligt worden sind, und im Ausmaß der noch nicht zurückgezahlten Vorschüsse auf den Bund über; die Unterhaltsbeiträge sind bis zur Höhe der gewährten Vorschüsse an den Präsidenten des Oberlandesgerichts zu erbringen; sonst geleistete Zahlungen befreien nicht von der Schuld.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40119952","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 31","id":"NOR40279829","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Eintreibung durch den Bund**
-§ 31. (1) Soweit der Unterhaltsschuldner keine schuldbefreienden Zahlungen leistet, hat der Präsident des Oberlandesgerichts die Forderung zwangsweise hereinzubringen.
+§ 31. (1) Soweit der Unterhaltsschuldner keine schuldbefreienden Zahlungen leistet, hat der Präsident des Oberlandesgerichts die Forderung zwangsweise hereinzubringen. Er kann die Einbringungsstelle um die Hereinbringung der Forderung ersuchen.
 (2) Der Bund tritt von Gesetzes wegen mit Beendigung der gesetzlichen Vertretung durch den Jugendwohlfahrtsträger bis zur Höhe der gewährten Vorschüsse in anhängige Exekutions- oder Insolvenzverfahren gegen den Unterhaltsschuldner sowie in einen allenfalls anhängigen Rechtsstreit gegen den Drittschuldner anstelle des Kindes ein.
 (3) Führen sowohl der Bund als auch das Kind, dieses wegen einer nicht auf den Bund übergegangenen Unterhaltsforderung, auf denselben Gegenstand Exekution, so gilt für die Befriedigung ihrer Forderungen die Rangordnung des § 27 Abs. 1.
 (4) Der Präsident des Oberlandesgerichts kann die Finanzprokuratur ersuchen, den Bund in gerichtlichen Verfahren zu vertreten.
@@ -311,7 +311,7 @@ language_status: "official"
 - 3. des § 34a Abs. 2 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40177071","since":"2015-12-29","amended_by":"BGBl. I Nr. 156/2015"} -->
+<!-- {"label":"§ 37","id":"NOR40279833","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 37. (1) Die §§ 3, 4, 6, 7, 8, 9, 10a, 12, 13, 14, 16, 18, 19, 21, 22, 24, 26, 27, 28, 33, 34a, 34b und 36 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2009 treten mit 1. Jänner 2010 in Kraft.
@@ -327,6 +327,7 @@ language_status: "official"
 (11) § 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2009 ist auf Handlungen und Unterlassungen anzuwenden, die nach dem 31. Dezember 2009 vorgenommen worden sind.
 (12) § 28 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2009 ist auf Verfahren anzuwenden, für die der Exekutionsantrag durch den Präsidenten des Oberlandesgerichtes nach dem 31. Dezember 2009 bei Gericht eingelangt ist.
 (13) § 24 in der Fassung der Gerichtsgebühren-Novelle 2015, BGBl. I Nr. 156/2015 tritt mit 1. Jänner 2016 in Kraft und ist auf Fälle anzuwenden, in denen das Rechtsmittel nach dem 31. Dezember 2015 erhoben wird.
+(14) § 31 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2027-2028, BGBl. I Nr. 62/2026, tritt mit dem auf die Kundmachung folgenden Tag in Kraft. § 32 Abs. 2, § 33 Abs. 1 und § 36 Abs. 2 Z 1 in der Fassung des genannten Bundesgesetzes treten mit 1. Oktober 2026 in Kraft. § 32 Abs. 2 ist auf Fälle anzuwenden, in denen der Exekutionsantrag nach dem 30. September 2026 gestellt wird.
 
 ## Art. 18 § 1
 <!-- {"label":"Art. 18 § 1","id":"NOR40109647","since":"2010-01-01"} -->
