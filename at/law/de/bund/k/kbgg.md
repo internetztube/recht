@@ -613,7 +613,7 @@ sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (24) § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2009 tritt mit 1. Jänner 2010 in Kraft und ist auf Geburten nach dem 30. September 2009 anzuwenden.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40279732","since":"2026-06-30","amended_by":"BGBl. I Nr. 62/2026"} -->
+<!-- {"label":"§ 50","id":"NOR40279733","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 § 50. (1) §§ 24a Abs. 1, 25 Abs. 2 und 3, 31 Abs. 4, 32 Abs. 1 und 3, 36 Abs. 2, 37 Abs. 1, 38 Abs. 2 und 3, 42 und 43 samt Überschriften sowie 45 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2011 treten mit 1. Jänner 2012 in Kraft.
 (2) §§ 8 Abs. 1 Z 2, 8b Abs. 1 Z 1 und 2, 24 Abs 1 Z 2 und Abs. 2 sowie 24a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2011 treten mit 1. Jänner 2012 in Kraft und sind für Geburten nach dem 31. Dezember 2011 anzuwenden.
@@ -664,9 +664,11 @@ sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (47) § 3 Abs. 1a, § 24a Abs. 2a, § 24d Abs. 1 zweiter bis vierter Satz sowie § 33 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2025 kommen für die Kalenderjahre 2026 und 2027 nicht zur Anwendung.
 (48) § 2 Abs. 1 Z 5 lit. d, § 6 Abs. 2 und § 50 Abs. 30 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2025 treten mit 1. November 2025 in Kraft. § 2 Abs. 1 Z 5 lit. d ist auf Bezugszeiträume ab dem 1. November 2025 anzuwenden.
 (49) § 50 Abs. 38 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2025 tritt mit 1. Jänner 2026 in Kraft.
+(50) Die Absatzbezeichnung des Abs. 38 in der Fassung des Budgetbegleitgesetzes 20272028, BGBl. I Nr. 62/2026, tritt rückwirkend mit 1. Jänner 2026 in Kraft.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40280962","since":"2026-07-01","amended_by":"BGBl. I Nr. 84/2026"} -->
+<!-- {"label":"§ 51","id":"NOR40280963","since":"2026-07-30","amended_by":"BGBl. I Nr. 84/2026"} -->
 
-§ 51. (Anm.: Abs. 1 und 2 treten mit 30.7.2026 in Kraft)
+§ 51. (1) § 3 Abs. 1a, § 24a Abs. 2a und § 33 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2022 sowie § 24d Abs. 1 zweiter bis vierter Satz in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, kommen für die Kalenderjahre 2026 bis 2028 nicht zur Anwendung.
+(2) § 51 Abs. 1 in der Fassung des Budgetbegleitgesetzes 20272028, BGBl. I Nr. 62/2026, tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (3) Personen, denen aufgrund der Vertriebenen-Verordnung ein vorübergehendes Aufenthaltsrecht zukommt, haben während ihres Aufenthaltes im Bundesgebiet im Sinne der Vertriebenen-Verordnung den Mittelpunkt ihrer Lebensinteressen nach § 2 Abs. 1 Z 4 im Bundesgebiet.
