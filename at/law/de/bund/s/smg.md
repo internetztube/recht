@@ -737,7 +737,7 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 § 46. Wird in anderen Bundesgesetzen auf eine Bestimmung des Suchtgiftgesetzes 1951 verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes eine neue Bestimmung wirksam wird, so ist dieser Verweis auf die entsprechende neue Bestimmung zu beziehen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40264127","since":"2024-07-20","amended_by":"BGBl. I Nr. 105/2024"} -->
+<!-- {"label":"§ 47","id":"NOR40279730","since":"2026-07-30","amended_by":"BGBl. I Nr. 65/2026"} -->
 
 § 47. (1) Dieses Bundesgesetz tritt, sofern Abs. 2 nicht anderes bestimmt, mit 1. Jänner 1998 in Kraft.
 (2) § 10 Abs. 2 tritt mit 1. Jänner 1998 oder, sofern Artikel 75 des Schengener Durchführungsübereinkommens von 1990 am 1. Jänner 1998 noch nicht in Kraft gesetzt ist, gleichzeitig mit dessen Inkraftsetzung in Kraft.
@@ -764,7 +764,7 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (23) § 7 Abs. 1a und 2 und § 50 Abs. 1 Z 5 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 242/2021 treten mit 1. Jänner 2022 in Kraft.
 (24) § 47 Abs. 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 254/2021 tritt mit 1. Jänner 2022 in Kraft.
 (25) § 47 Abs. 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2022 tritt mit 1. Juli 2022 in Kraft.
-(26) § 8a Abs. 1c und 1d in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2023 tritt mit 1. Juli 2023 in Kraft und mit Ablauf des 31. Dezember 2026 außer Kraft.
+(26) § 8a Abs. 1c und 1d in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2023 tritt mit 1. Juli 2023 in Kraft und mit Ablauf des 31. Dezember 2028 außer Kraft.
 (26a) Verordnungen, die erst einer neuen Fassung dieses Bundesgesetzes entsprechen, dürfen von der Kundmachung des die Änderung bewirkenden Bundesgesetzes an erlassen werden, jedoch nicht vor dem Inkrafttreten der neuen bundesgesetzlichen Bestimmungen in Kraft treten.
 (27) § 6 Abs. 4e und 4f sowie § 7 Abs. 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 191/2023 treten mit 1. Jänner 2024 in Kraft.
 
