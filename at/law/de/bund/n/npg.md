@@ -179,10 +179,11 @@ jeweils mit abgaben- und tarifrechtlicher Beurteilung und allfälligen zur Durch
 (3) Die Höhe der Vergütungen und der Prüfungsgebühren im Sinn der Abs. 1 und 2 ist durch Verordnung des Bundesministers für Justiz im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen. Bei der Festsetzung der Höhe der Vergütungen für die Mitglieder der Notariatsprüfungskommission, die Aufsichtspersonen und die Schreibkräfte ist auf Art und Umfang ihrer Tätigkeit, bei der Festsetzung der Prüfungsgebühren auf den mit der Vorbereitung und Durchführung der Prüfungen verbundenen Aufwand, insbesondere auch auf die Höhe der Vergütungen, Bedacht zu nehmen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40221888","since":"2020-03-22","amended_by":"BGBl. I Nr. 19/2020"} -->
+<!-- {"label":"§ 29","id":"NOR40280248","since":"2026-07-30","amended_by":"BGBl. I Nr. 63/2026"} -->
 
 **Inkrafttreten und Übergangsbestimmungen ab 1. April 2020**
-§ 29. §§ 14 und 16 in der Fassung des Berufsrechts-Änderungsgesetzes 2020, BGBl. I Nr. 19/2020, treten mit 1. April 2020 in Kraft.
+§ 29. (1) §§ 14 und 16 in der Fassung des Berufsrechts-Änderungsgesetzes 2020, BGBl. I Nr. 19/2020, treten mit 1. April 2020 in Kraft.
+(2) §§ 10, 18 und 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2026 treten mit 1. August 2026 in Kraft. § 10 in der Fassung dieses Bundesgesetzes ist anzuwenden, wenn der Antrag auf Zulassung zur Prüfung nach dem 31. Juli 2026 bei der Prüfungskommission eingebracht wird.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12034213","since":"1988-01-01"} -->
