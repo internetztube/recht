@@ -27,11 +27,11 @@ language_status: "official"
 (3) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze ohne Bezugnahme auf eine bestimmte Fassung verwiesen wird, sind diese Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40262999","since":"2024-07-05"} -->
+<!-- {"label":"§ 3","id":"NOR40280058","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Gegenstand**
 § 3. (1) Zur Erreichung des Ziels dieses Bundesgesetzes werden die Errichtung und der Betrieb von Anlagen zur Umwandlung von Strom in erneuerbaren Wasserstoff nicht biogenen Ursprungs in Österreich gefördert.
-(2) Förderungen gemäß Abs. 1 werden im Rahmen wettbewerblicher Auktionen in den Jahren 2024 bis 2026 vergeben und in Form einer fixen Prämie als Zuschlag pro Einheit erzeugter Menge erneuerbaren Wasserstoffs nicht biogenen Ursprungs für eine Laufzeit von zehn Jahren gewährt.
+(2) Förderungen gemäß Abs. 1 werden im Rahmen wettbewerblicher Auktionen in den Jahren 2024 bis 2027 vergeben und in Form einer fixen Prämie als Zuschlag pro Einheit erzeugter Menge erneuerbaren Wasserstoffs nicht biogenen Ursprungs für eine Laufzeit von zehn Jahren gewährt.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40263000","since":"2024-07-05"} -->
@@ -55,10 +55,10 @@ language_status: "official"
 (3) Durch eine fixe Prämie förderfähig sind ausschließlich neu errichtete Anlagen zur Erzeugung von erneuerbarem Wasserstoff nicht biogenen Ursprungs.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40263003","since":"2024-07-05"} -->
+<!-- {"label":"§ 7","id":"NOR40280059","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Richtlinien**
-§ 7. Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat im Einvernehmen mit dem Bundesminister für Finanzen sowie dem Bundesminister für Arbeit und Wirtschaft Richtlinien zu erlassen, die insbesondere weiterführende Regelungen
+§ 7. Der Bundesminister für Wirtschaft, Energie und Tourismus hat im Einvernehmen mit dem Bundesminister für Finanzen Richtlinien zu erlassen, die insbesondere weiterführende Regelungen
 - 1. zur Durchführung, Zeitpunkte und Methoden von Zahlungen,
 - 2. zum Verfahren,
 - 3. zu den Rechten und Pflichten des Fördernehmers,
@@ -67,29 +67,30 @@ language_status: "official"
 zu enthalten haben.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40263004","since":"2024-07-05"} -->
+<!-- {"label":"§ 8","id":"NOR40280060","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Verfahren, Vertrag**
-§ 8. (1) Fixe Prämien werden im Rahmen wettbewerblicher Auktionen in den Jahren 2024 bis 2026 gewährt. Auktionen können im Rahmen des EUInnovationsfonds erfolgen.
+§ 8. (1) Fixe Prämien werden im Rahmen wettbewerblicher Auktionen in den Jahren 2024 bis 2027 gewährt. Auktionen können im Rahmen des EUInnovationsfonds erfolgen.
 (2) Wird die Möglichkeit einer Auktion im Rahmen des EUInnovationsfonds in Anspruch genommen, haben Fördernehmer die vom EUInnovationsfonds festgelegten Bestimmungen einzuhalten. Die vom EUInnovationsfonds festgelegten Bestimmungen werden in die Richtlinien gemäß § 7 aufgenommen. Im begründeten Fall kann in den Richtlinien von den Bestimmungen des EUInnovationsfonds abgewichen werden.
 (3) Wird die Möglichkeit einer Auktion über den EUInnovationsfonds nicht in Anspruch genommen, kann die Abwicklungsstelle mit der Durchführung einer Auktion betraut werden. In diesem Fall sind die erforderlichen Festlegungen zum Auktionsverfahren in den Richtlinien gemäß § 7 zu treffen.
-(4) Die Zuschlagsentscheidung wird von der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie auf Grundlage der im Auktionsverfahren ermittelten Gebotsreihung getroffen. Erfolgt eine Auktion im Rahmen des EUInnovationsfonds wird die Zuschlagsentscheidung auf Grundlage der vom EUInnovationsfonds bereitgestellten Gebotsliste getroffen.
-(5) Auf Grundlage einer positiven Zuschlagsentscheidung wird die Förderung in Form einer schriftlichen Zusicherung durch die Abwicklungsstelle im Namen und auf Rechnung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie gewährt. Durch Annahme der Zusicherung kommt der Fördervertrag zustande.
+(4) Die Zuschlagsentscheidung wird vom Bundesminister für Wirtschaft, Energie und Tourismus auf Grundlage der im Auktionsverfahren ermittelten Gebotsreihung getroffen. Erfolgt eine Auktion im Rahmen des EUInnovationsfonds wird die Zuschlagsentscheidung auf Grundlage der vom EUInnovationsfonds bereitgestellten Gebotsliste getroffen.
+(5) Auf Grundlage einer positiven Zuschlagsentscheidung wird die Förderung in Form einer schriftlichen Zusicherung durch die Abwicklungsstelle im Namen und auf Rechnung des Bundesministers für Wirtschaft, Energie und Tourismus gewährt. Durch Annahme der Zusicherung kommt der Fördervertrag zustande.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40263005","since":"2024-07-05"} -->
+<!-- {"label":"§ 9","id":"NOR40280061","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Auskunftspflicht**
-§ 9. Fördernehmer nach diesem Bundesgesetz sind verpflichtet, der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie und der Abwicklungsstelle sowie sonstigen zuständigen Behörden jederzeit auf Anfrage Einsicht in alle für die Abwicklung der Förderung relevanten Unterlagen und Aufzeichnungen zu gewähren sowie Auskünfte über alle den jeweiligen Vollzugsbereich betreffenden Sachverhalte zur Erfüllung der Aufgaben nach diesem Bundesgesetz, zu erteilen.
+§ 9. Fördernehmer nach diesem Bundesgesetz sind verpflichtet, dem Bundesminister für Wirtschaft, Energie und Tourismus und der Abwicklungsstelle sowie sonstigen zuständigen Behörden jederzeit auf Anfrage Einsicht in alle für die Abwicklung der Förderung relevanten Unterlagen und Aufzeichnungen zu gewähren sowie Auskünfte über alle den jeweiligen Vollzugsbereich betreffenden Sachverhalte zur Erfüllung der Aufgaben nach diesem Bundesgesetz, zu erteilen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40263006","since":"2024-07-05"} -->
+<!-- {"label":"§ 10","id":"NOR40280062","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Vollziehung**
-§ 10. Mit der Vollziehung dieses Bundesgesetzes sind die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen betraut.
+§ 10. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wirtschaft, Energie und Tourismus im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40263007","since":"2024-07-05"} -->
+<!-- {"label":"§ 11","id":"NOR40280063","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
-**In- und Außerkrafttreten**
-§ 11. Dieses Bundesgesetz tritt mit dem der Kundmachung folgenden Tag in Kraft.
+**Inkrafttreten**
+§ 11. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(2) § 3 Abs. 2, § 7, § 8 Abs. 1, 4 und 5, § 9, § 10, die Überschrift zu § 11 sowie die Bezeichnung des § 11 Abs. 1 in der Fassung des Budgetbegleitgesetzes 20272028, BGBl. I Nr. 62/2026, treten mit dem auf die Kundmachung folgenden Tag in Kraft.
