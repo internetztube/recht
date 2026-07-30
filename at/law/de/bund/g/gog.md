@@ -1064,6 +1064,12 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 § 89q. (1) Im Bereich der Strafgerichtsbarkeit sind das Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz und die jeweils verfahrensführenden Gerichte als für die Verarbeitung von Daten Verantwortliche zu betrachten.
 (2) Soweit den Verantwortlichen Rechte und Pflichten nach der StPO treffen, sind diese vom jeweils verfahrensführenden Gericht wahrzunehmen. Unbeschadet davon kann jedermann beim Einzelrichter des für Strafsachen zuständigen Landesgerichts (§ 31 Abs. 1 StPO) seines Wohnsitzes oder gewöhnlichen Aufenthalts Auskunft über Gericht und Aktenzahl aller im elektronischen Register enthaltenen strafgerichtlichen Verfahren beantragen, in denen er Beteiligter ist; Daten über Ermittlungsverfahren sind von dieser Auskunft ausgenommen. Diese Auskunft ist nach Maßgabe der technischen Möglichkeiten sowie unter Bedachtnahme auf eine einfache und sparsame Verwaltung und eine ausreichende Sicherung vor Missbrauch durch dritte Personen zu erteilen.
 
+## § 89r
+<!-- {"label":"§ 89r","id":"NOR40279848","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
+
+**Aufbewahrung von Protokolldaten**
+§ 89r. Protokolldaten über Abfragen aus dem Grundbuch (§ 6 GUG) und aus dem Firmenbuch (§ 34 FBG) sind drei Jahre lang aufzubewahren und danach zu löschen.
+
 ## § 90
 <!-- {"label":"§ 90","id":"NOR12012935","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
@@ -1165,7 +1171,7 @@ Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtige
 (3) Maßnahmen nach Abs. 1 und 2 sind innerhalb von sechs Monaten ab dem Inkrafttreten dieser Bestimmung zulässig.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40271305","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 98","id":"NOR40280375","since":"2026-07-30","amended_by":"BGBl. I Nr. 71/2026"} -->
 
 **§. 98.**
 (1) Die Bestimmungen des gegenwärtigen Gesetzes treten, soweit in demselben nichts anderes angeordnet ist, mit dem Beginne der Wirksamkeit der Civilprocessordnung in Kraft.

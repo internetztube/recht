@@ -2561,7 +2561,7 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 - 6. § 34 Abs. 3 des Gebührengesetzes 1957, BGBl. Nr. 267.
 
 ## Art. 4 § 265
-<!-- {"label":"Art. 4 § 265","id":"NOR40273582","since":"2025-12-24","amended_by":"BGBl. I Nr. 98/2025"} -->
+<!-- {"label":"Art. 4 § 265","id":"NOR40279952","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 § 265. (1) Dieses Bundesgesetz tritt am 1. Jänner 1959, die Regelung der Abs. 3 und 6 jedoch am 30. Juni 1958 in Kraft.
 (1a) § 176 Abs. 4 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
@@ -2620,6 +2620,7 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 (10) § 14 Abs. 3, § 30a Abs. 1 und Abs. 1a, § 33 Abs. 1, Abs. 3a und Abs. 5, § 34 Abs. 1 und Abs. 3 § 51a Abs. 1, § 53 Abs. 4a, § 56 Abs. 5 Z 4, § 66 Abs. 2, § 68 Abs. 3a und Abs. 7, § 69, § 71, § 72 Abs. 1 lit. c und d, § 74a Abs. 1, § 74b Abs. 2, § 77 Abs. 3 und 3a, § 79 Abs. 1, § 84 Abs. 2, § 85 Abs. 2, § 86 Abs. 1, die Überschrift vor § 89, § 89 Abs. 5, die §§ 92a bis 92h samt Überschriften, § 93 Abs. 1, § 99 Abs. 3a und Abs. 6, § 137 lit. a, § 207a und § 257 Abs. 6, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2025, treten mit 1. Jänner 2026 in Kraft. Dabei gilt:
   - a) Die gemäß § 68 Abs. 3a und Abs. 7, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2025, zu erlassende Geschäftsverteilung ab 1. Jänner 2026 kann bereits vor dem 1. Jänner 2026 durch den Vorstand der Finanzstrafbehörde, bei der die Spruchsenate eingerichtet sind, erlassen werden.
   - b) Die §§ 92a bis 92h, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2025, sind in Finanzstrafverfahren anzuwenden, die ab dem Inkrafttreten anhängig werden, sowie für alle Beschlagnahmen von Datenträgern und Daten (§ 92b), die ab dem Inkrafttreten angeordnet werden. In allen anderen Fällen gelten § 92e, § 92g und § 92h sinngemäß.
+(11) Der Titel in der Fassung des Budgetbegleitgesetzes 2027-2028, BGBl. I Nr. 62/2026, tritt mit dem auf die Kundmachung folgenden Tag in Kraft. § 35 Abs. 2, die Überschrift zu § 43, § 43 Abs. 1 bis 3, § 44 Abs. 1 und 2 sowie § 46 Abs. 1 lit. a in der Fassung des genannten Bundesgesetzes treten mit 1. Jänner 2027 in Kraft.
 
 ## Art. 4 § 265a
 <!-- {"label":"Art. 4 § 265a","id":"NOR40246355","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
