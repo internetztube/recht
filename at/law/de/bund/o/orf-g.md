@@ -1381,7 +1381,7 @@ Alle Vorhaben müssen solche sein, die sich deutlich von Vorhaben im Rahmen des 
 (7) § 54a und § 54b sind auf vom Österreichischen Rundfunk angebotene audiovisuelle Mediendienste anzuwenden. Eine Verwaltungsübertretung begeht und ist von der Regulierungsbehörde mit Geldstrafe bis zu 50 000 Euro zu bestrafen, wer entgegen § 54a Abs. 1 in Verbindung mit Abs. 2 und 3 ohne Zustimmung des Österreichischen Rundfunks Inhalte in einem vom Österreichischen Rundfunk angebotenen audiovisuellem Mediendienst zu kommerziellen Zwecken verändert oder überblendet.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40277106","since":"2026-04-24","amended_by":"BGBl. I Nr. 20/2026"} -->
+<!-- {"label":"§ 49","id":"NOR40279760","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **In-Kraft-Treten**
 § 49. (1) Der Titel und die Bestimmungen des § 20a, § 21 Abs. 1 Z 2, 3 und 5, § 22 Abs. 1 erster Satz und Abs. 2, § 23 Abs. 2 Z 2, 3 und 10, § 24, § 26, § 28, § 29b, § 30 Abs. 1 Z 2, § 44 und § 45 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2001 treten mit 1. August 2001 in Kraft.
@@ -1415,6 +1415,7 @@ Alle Vorhaben müssen solche sein, die sich deutlich von Vorhaben im Rahmen des 
 (25) § 6a Abs. 2 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
 (26) § 14 Abs. 5a Z 4 und § 23 Abs. 2 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2025 treten mit 1. Jänner 2026 in Kraft.
 (27) § 6c Abs. 2, § 7 Abs. 1 und 2, § 7a Abs. 1 und 13, § 26a samt Überschrift, § 27 samt Überschrift, § 31 Abs. 14, § 46 Abs. 1 und 2, die Absatzbezeichnung des § 49 Abs. 16a sowie § 50 Abs. 13 und Abs. 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2026 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(28) Der Titel, § 21 Abs. 1 Z 7a, § 31 Abs. 3, 11, 19, 20, 20a und 21, § 50 Abs. 13 sowie § 50 Abs. 18 in der Fassung des Budgetbegleitgesetzes 2027-2028, BGBl. I Nr. 62/2026, treten mit 1. Jänner 2027 in Kraft. Gleichzeitig tritt § 31 Abs. 12 bis 16 außer Kraft.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40277107","since":"2026-04-24","amended_by":"BGBl. I Nr. 20/2026"} -->
