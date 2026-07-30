@@ -966,7 +966,7 @@ Abs. 1 zweiter bis vierter Satz gelten auch für diese Einmalzahlung.
 § 78. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40273686","since":"2025-12-31","amended_by":"BGBl. I Nr. 118/2025"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40280226","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1161,9 +1161,11 @@ Abs. 1 zweiter bis vierter Satz gelten auch für diese Einmalzahlung.
 (190) § 46 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2025 tritt mit 1. Juli 2025 in Kraft.
 (191) § 20 Abs. 6 in der Fassung des BGBl. I Nr. 78/2025 tritt mit 1. Jänner 2026 in Kraft.
 (192) § 12 Abs. 2 Z 3 bis 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2025 tritt mit 1. Jänner 2026 in Kraft.
+(193) § 1 Abs. 2 lit. e, § 3 Abs. 1, § 22 Abs. 1 und 3, § 39b Abs. 6 und § 70 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2027-2028, BGBl. I Nr. 62/2026, treten mit 1. Jänner 2027 in Kraft. § 25 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2027-2028, BGBl. I Nr. 62/2026 tritt mit 1. September 2026 in Kraft und gilt für Sachverhalte, die sich nach Ablauf des 31. August 2026 ereignet haben.
+(194) § 27 Abs. 2 Z 3 lit. a und Abs. 5 in der Fassung des Budgetbegleitgesetzes 2027-2028, BGBl. I Nr. 62/2026, tritt mit 1. November 2026 in Kraft und gilt für Altersteilzeitvereinbarungen, deren Laufzeit nach Ablauf des 31. Oktober 2026 beginnt. Besteht der Anspruch auf Altersteilzeitgeld erst nach Beginn der Laufzeit, so richtet sich die Berechnung des Lohnausgleiches und der Aufwandsersatz nach dem Zeitpunkt des Anspruchsbeginns.
 
 ## Art. 7 § 80
-<!-- {"label":"Art. 7 § 80","id":"NOR40268880","since":"2025-03-19","amended_by":"BGBl. I Nr. 7/2025"} -->
+<!-- {"label":"Art. 7 § 80","id":"NOR40280227","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Außerkrafttreten**
 § 80. (1) § 18 Abs. 2 lit. c und Abs. 4 sowie die Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales, mit der Regionen festgelegt werden, in denen ältere Arbeitnehmer einen längeren Arbeitslosengeldbezug haben, BGBl. Nr. 635/1991, treten mit Ablauf des 31. Juli 1993 außer Kraft. Vor dem Außerkrafttreten dieser Bestimmung geltend gemachte Ansprüche (§ 46) werden nicht berührt. Eine Geltendmachung liegt auch vor, wenn der Anspruch ruht.
@@ -1185,6 +1187,7 @@ Abs. 1 zweiter bis vierter Satz gelten auch für diese Einmalzahlung.
 (17) § 39a samt Überschrift tritt mit Ende Dezember 2021 außer Kraft.
 (18) § 20 Abs. 7, § 27 Abs. 2a und § 27a einschließlich Überschrift treten mit Ablauf des 31. Dezember 2023 außer Kraft. § 20 Abs. 7 ist für Maßnahmen, die bis Ende Dezember 2023 begonnen haben, weiterhin anzuwenden.
 (19) Die §§ 26 und 26a jeweils samt Überschrift treten mit Ablauf des 31. März 2025 außer Kraft.
+(20) § 22 Abs. 1 letzter Satz tritt mit Ablauf des 31. Dezember 2026 außer Kraft. Für Ansprüche, deren Leistungsbezug bis Ablauf des 31. Dezember 2026 begonnen hat und keine Unterbrechungen von mehr als 62 Tagen aufweist, ist § 22 Abs. 1 letzter Satz weiterhin anzuwenden.
 
 ## Art. 7 § 81
 <!-- {"label":"Art. 7 § 81","id":"NOR40269865","since":"2026-01-01","amended_by":"BGBl. I Nr. 25/2025"} -->
@@ -1218,7 +1221,7 @@ nach dem 31. Dezember 2001, ist der gemäß § 21 Abs. 3 in der Fassung des Bund
 (20) Personen, die am 1. Jänner 2026 geringfügig beschäftigt sind und die Voraussetzung gemäß § 12 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, erfüllen, können die geringfügige Beschäftigung nach diesen Voraussetzungen fortführen. Personen, die am 1. Jänner 2026 geringfügig beschäftigt sind und die Voraussetzung gemäß § 12 Abs. 2 in der Fassung des genannten Bundesgesetzes nicht erfüllen, haben die geringfügige Beschäftigung bis Ablauf des 31. Jänner 2026 zu beenden, damit Arbeitslosigkeit ab 1. Jänner 2026 gegeben ist.
 
 ## Art. 7 § 82
-<!-- {"label":"Art. 7 § 82","id":"NOR40270649","since":"2026-01-01","amended_by":"BGBl. I Nr. 47/2025"} -->
+<!-- {"label":"Art. 7 § 82","id":"NOR40280228","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Übergangsregelungen für Altersteilzeitvereinbarungen**
 § 82. (1) Einem Arbeitgeber, der auf Grund einer Altersteilzeitvereinbarung, die nach dem 31. März 2003 und vor dem 1. Jänner 2004 wirksam geworden ist, Anspruch auf Altersteilzeitgeld gemäß § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 hat, gebührt Altersteilzeitgeld für Personen, die auf Grund der Erhöhung des für einen Anspruch auf Alterspension erforderlichen Mindestalters nicht mit dem Ende der ursprünglichen Altersteilzeitvereinbarung in Pension gehen können, bei Verlängerung der Altersteilzeitvereinbarung und Erfüllung der übrigen Voraussetzungen nach der bisherigen Rechtslage längstens bis zum Ablauf des Kalendermonates nach Erreichung des frühestmöglichen Pensionsanfallsalters.
@@ -1233,7 +1236,7 @@ bei Blockzeitvereinbarungen, deren Laufzeit 2025 beginnt, auf 35,0 vH,
 bei Blockzeitvereinbarungen, deren Laufzeit 2026 beginnt, auf 27,5 vH,
 bei Blockzeitvereinbarungen, deren Laufzeit 2027 beginnt, auf 20,0 vH und
 bei Blockzeitvereinbarungen, deren Laufzeit 2028 beginnt, auf 10,0 vH.
-Für Blockzeitvereinbarungen, deren Laufzeit ab dem 1. Jänner 2029 beginnt, gebührt keine Aufwandsabgeltung. Besteht der Anspruch auf Altersteilzeitgeld erst nach Beginn der Laufzeit der Blockzeitvereinbarung, so richtet sich der Aufwandsersatz nach dem Jahr des Anspruchsbeginns. Die Berechnung des Ober- und Unterwertes für den Lohnausgleich einschließlich Sozialversicherungsbeiträge erfolgt gemäß § 27 Abs. 2 Z 3 und Abs. 5 Satz 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2023.
+Für Blockzeitvereinbarungen, deren Laufzeit ab dem 1. Jänner 2029 beginnt, gebührt keine Aufwandsabgeltung. Besteht der Anspruch auf Altersteilzeitgeld erst nach Beginn der Laufzeit der Blockzeitvereinbarung, so richtet sich der Aufwandsersatz nach dem Jahr des Anspruchsbeginns. Die Berechnung des Ober- und Unterwertes für den Lohnausgleich einschließlich Sozialversicherungsbeiträge erfolgt gemäß § 27 Abs. 2 Z 3 und Abs. 5 Satz 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2023. § 27 Abs. 2 Z 3 lit. a und Abs. 5 erster Satz in der Fassung des Budgetbegleitgesetzes 2027-2028, BGBl. I Nr. 62/2026, ist auf Blockzeitvereinbarungen anzuwenden, deren Laufzeit nach dem 31. Oktober 2026 beginnt. Besteht der Anspruch auf Altersteilzeitgeld erst nach Beginn der Laufzeit, so richtet sich die Berechnung des Lohnausgleiches nach dem Zeitpunkt des Anspruchsbeginns.
 (8) Abweichend von § 27 Abs. 2 Einleitungsteil in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2025 gebührt für Personen, die ihr Regelpensionsalter nach spätestens fünf Jahren vollenden, Altersteilzeitgeld für Altersteilzeitvereinbarungen, deren Laufzeit
 - 1. nach Ablauf des 31. Dezember 2025 beginnt, für längstens viereinhalb Jahre;
 - 2. nach Ablauf des 31. Dezember 2026 beginnt, für längstens vier Jahre;
