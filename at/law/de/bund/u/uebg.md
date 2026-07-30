@@ -504,6 +504,40 @@ In den Fällen der Z 4 bis 6 erlischt die Mitgliedschaft erst mit der Feststellu
 (3) Soweit der Rekurs nicht als verspätet zurückzuweisen ist, hat die Übernahmekommission diesen mitsamt den Akten dem Oberlandesgericht Wien vorzulegen. Dabei kann sich die Übernahmekommission zum Rekurs äußern.
 (4) Gegen den im Rahmen des Rekursverfahrens ergangenen Beschluss kann nach den Bestimmungen des Außerstreitgesetzes Revisionsrekurs an den Obersten Gerichtshof erhoben werden.
 
+## § 30b
+<!-- {"label":"§ 30b","id":"NOR40279668","since":"2026-07-30","amended_by":"BGBl. I Nr. 61/2026"} -->
+
+**Zugänglichkeit von Informationen im zentralen europäischen Zugangsportal**
+§ 30b. (1) Der Bieter oder die Zielgesellschaft haben folgende Unterlagen gleichzeitig mit ihrer Veröffentlichung der Sammelstelle (§ 30c) zu übermitteln, um diese Informationen im zentralen europäischen Zugangsportal (European Single Access Point, ESAP) zugänglich zu machen:
+- 1. die Absicht, ein Angebot zu stellen (§ 5 Abs. 2 und 4),
+- 2. die Angebotsunterlage (§ 11 Abs. 1) und allfällige Änderungen des Angebots (§ 15 Abs. 2),
+- 3. die Äußerung der Zielgesellschaft zum Angebot (§ 14 Abs. 3),
+- 4. die Entscheidung der Zielgesellschaft, welche Aufsichtsstelle zuständig ist (§ 27c Abs. 1 Z 3) sowie
+- 5. allfällige weitere Äußerungen oder Berichtigungen des Bieters oder der Zielgesellschaft (§ 18).
+Die Übermittlung an die Sammelstelle hat durch Einreichung der Informationen bei der Übernahmekommission zu erfolgen.
+(2) Informationen sind in einem datenextrahierbaren Format im Sinne von Art. 2 Abs. 3 der Verordnung (EU) 2023/2859 zur Einrichtung eines zentralen europäischen Zugangsportals für den zentralisierten Zugriff auf öffentlich verfügbare, für Finanzdienstleistungen, Kapitalmärkte und Nachhaltigkeit relevante Informationen, ABl. Nr. L 2023/2859 (ESAP-Verordnung) vom 20. 12. 2023, oder, sofern nach Unionsrecht oder nationalem Recht vorgeschrieben, in einem maschinenlesbaren Format gemäß Art. 2 Abs. 4 der ESAP-Verordnung zu übermitteln.
+(3) Die Übermittlung hat folgende Metadaten zu enthalten:
+- 1. alle Namen der Zielgesellschaft oder des Bieters, auf die bzw. den sich die Informationen beziehen,
+- 2. die Rechtsträgerkennung der Zielgesellschaft oder des Bieters gemäß Art. 7 Abs. 4 lit. b der ESAP-Verordnung,
+- 3. die Größenklasse der Zielgesellschaft oder des Bieters gemäß Art. 7 Abs. 4 lit. d der ESAP-Verordnung,
+- 4. den Wirtschaftszweig bzw. die Wirtschaftszweige der wirtschaftlichen Tätigkeiten der Zielgesellschaft oder des Bieters gemäß Art. 7 Abs. 4 lit. e der ESAP-Verordnung,
+- 5. die Art der Informationen gemäß der Einstufung in Art. 7 Abs. 4 lit. c der ESAP-Verordnung sowie
+- 6. die Angabe, ob die Informationen personenbezogene Daten enthalten.
+Für die Zwecke von Z 2 sind die Zielgesellschaft und der Bieter verpflichtet, sich eine Rechtsträgerkennung ausstellen zu lassen.
+
+## § 30c
+<!-- {"label":"§ 30c","id":"NOR40279669","since":"2026-07-30","amended_by":"BGBl. I Nr. 61/2026"} -->
+
+**Sammelstelle**
+§ 30c. (1) Sammelstelle für die Zugänglichmachung der Informationen nach § 30b über das ESAP ist die Übernahmekommission.
+(2) Die Übernahmekommission ist auch Sammelstelle für andere Informationen nach der Richtlinie 2004/25/EG betreffend Übernahmeangebote, ABl. Nr. L 142 vom 30.4.2004 S. 12, die Zielgesellschaften oder Bieter mit Sitz in Österreich freiwillig über das ESAP zugänglich machen.
+
+## § 30d
+<!-- {"label":"§ 30d","id":"NOR40279670","since":"2026-07-30","amended_by":"BGBl. I Nr. 61/2026"} -->
+
+**Überwachung der Übermittlungspflicht**
+§ 30d. Die Übernahmekommission hat die Einhaltung der Übermittlungspflicht nach § 30b zu überwachen und erforderlichenfalls Strafen zu verhängen.
+
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40078281","since":"2006-05-20","amended_by":"BGBl. I Nr. 75/2006"} -->
 
@@ -551,12 +585,12 @@ Für diese Verfahren gelten die Bestimmungen der Abs. 2 bis 7.
 (5) Als Bedingung und Auflage gemäß Abs. 2 und 3 kann neben den in § 25 Abs. 2 genannten Maßnahmen insbesondere den Angebotsadressaten ein Rücktrittsrecht eingeräumt, die Angebotsfrist verlängert oder das Angebot neuerlich für Annahmeerklärungen geöffnet werden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40171506","since":"2015-06-19","amended_by":"BGBl. I Nr. 68/2015"} -->
+<!-- {"label":"§ 35","id":"NOR40279666","since":"2026-07-30","amended_by":"BGBl. I Nr. 61/2026"} -->
 
 **Strafbestimmungen**
 § 35. (1) Sofern die Tat nicht den Tatbestand einer gerichtlich strafbaren Handlung erfüllt, begeht eine Verwaltungsübertretung, wer
-- 1. als Bieter, als Mitglied eines Verwaltungsorgans des Bieters sowie als Rechtsträger, der mit dem Bieter gemeinsam vorgeht (§ 1 Z 6), ebenso als Mitglied eines Verwaltungsorgans eines Rechtsträgers, der gemeinsam mit dem Bieter vorgeht (§ 1 Z 6), einer der folgenden Bestimmungen zuwiderhandelt: § 4 Z 3 zweiter Halbsatz, § 5 Abs. 1, Abs. 2 sowie Abs. 3, die letztgenannten beiden Absätze in Verbindung mit Abs. 4 erster Satz, § 7, § 11, § 16 Abs. 1, Abs. 3, Abs. 5 und Abs. 7, § 19 Abs. 2, § 21 Abs. 1 und Abs. 2, § 22 Abs. 1 und Abs. 4, § 22a, § 23 Abs. 3 sowie § 30 Abs. 5;
-- 2. als Mitglied eines Verwaltungsorgans der Zielgesellschaft einer der folgenden Bestimmungen zuwiderhandelt: § 4 Z 3 zweiter Halbsatz in Verbindung mit § 12, § 6 Abs. 2, § 11 Abs. 3, § 12, § 14 Abs. 1 und Abs. 3, § 27a Abs. 2 sowie § 30 Abs. 5;
+- 1. als Bieter, als Mitglied eines Verwaltungsorgans des Bieters sowie als Rechtsträger, der mit dem Bieter gemeinsam vorgeht (§ 1 Z 6), ebenso als Mitglied eines Verwaltungsorgans eines Rechtsträgers, der gemeinsam mit dem Bieter vorgeht (§ 1 Z 6), einer der folgenden Bestimmungen zuwiderhandelt: § 4 Z 3 zweiter Halbsatz, § 5 Abs. 1, Abs. 2 sowie Abs. 3, die letztgenannten beiden Absätze in Verbindung mit Abs. 4 erster Satz, § 7, § 11, § 16 Abs. 1, Abs. 3, Abs. 5 und Abs. 7, § 19 Abs. 2, § 21 Abs. 1 und Abs. 2, § 22 Abs. 1 und Abs. 4, § 22a, § 23 Abs. 3, § 30 Abs. 5 sowie § 30b;
+- 2. als Mitglied eines Verwaltungsorgans der Zielgesellschaft einer der folgenden Bestimmungen zuwiderhandelt: § 4 Z 3 zweiter Halbsatz in Verbindung mit § 12, § 6 Abs. 2, § 11 Abs. 3, § 12, § 14 Abs. 1 und Abs. 3, § 27a Abs. 2, § 30 Abs. 5 sowie § 30b;
 - 3. als Mitglied eines Verwaltungsorgans eines in § 30 Abs. 4 genannten Rechtsträgers beziehungsweise als Bieter, gemeinsam mit ihm vorgehender Rechtsträger, mittelbare und unmittelbare Gesellschafter von Bieter oder börsenotierten Gesellschaften, Sachverständiger oder sonstiger Berater entgegen § 30 Abs. 4 eine Auskunft unrichtig, unvollständig, verspätet oder gar nicht erteilt oder eine Unterlage unvollständig, verspätet oder gar nicht vorlegt;
 - 4. eine Auskunft nach § 28 Abs. 3 vorsätzlich unrichtig erteilt;
 - 5. als Beteiligter, als Mitglied eines Verwaltungsorgans des Beteiligten, als mit diesem gemeinsam vorgehender Rechtsträger (§ 1 Z 6) oder als Mitglied eines Verwaltungsorgans eines solchen Rechtsträgers die Verpflichtung zur Anzeige an die Übernahmekommission nach § 22b Abs. 1, § 24 Abs. 1, § 25 Abs. 1 oder § 26a Abs. 1 verletzt;
@@ -572,7 +606,7 @@ Für diese Verfahren gelten die Bestimmungen der Abs. 2 bis 7.
 § 36. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40254303","since":"2023-07-20","amended_by":"BGBl. I Nr. 78/2023"} -->
+<!-- {"label":"§ 37","id":"NOR40279667","since":"2026-07-30","amended_by":"BGBl. I Nr. 61/2026"} -->
 
 **7. Teil**
 **In-Kraft-Treten, Schluss- und Übergangsbestimmungen**
@@ -587,6 +621,7 @@ Für diese Verfahren gelten die Bestimmungen der Abs. 2 bis 7.
 (8) § 25 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2022 tritt mit 12. August 2022 in Kraft.
 (9) § 22 Abs. 4, § 23 Abs. 3, § 25 Abs. 1 und 3, § 30a Abs. 1 bis 4 und § 33 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2022 treten mit 1. Juli 2022 in Kraft. § 22 Abs. 4, § 23 Abs. 3 sowie § 25 Abs. 1 und 3 sind auf Sachverhalte anzuwenden, die sich nach dem 30. Juni 2022 ereignen. § 30a Abs. 1 bis 4 sind in Rechtsmittelverfahren betreffend Entscheidungen der Übernahmekommission anzuwenden, die nach dem 30. Juni 2022 erlassen werden. § 33 Abs. 2 ist auch in Verfahren der Übernahmekommission anzuwenden, die vor dem 1. Juli 2022 eingeleitet wurden.
 (10) § 27f Abs. 1 in der Fassung des Gesellschaftsrechtlichen Mobilitätsgesetzes, BGBl. I Nr. 78/2023, tritt mit 1. August 2023 in Kraft.
+(11) Die §§ 30b bis 30d samt Überschriften sowie § 35 Abs. 1 Z 1 und 2 in der Fassung des ESAP-Justizgesetzes – ESAPJuG, BGBl. I Nr. 61/2026, treten mit dem auf die Kundmachung folgenden Tag in Kraft und sind auf Informationen anzuwenden, die nach dem 9. Jänner 2030 zu veröffentlichen sind.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40078296","since":"2006-05-20","amended_by":"BGBl. I Nr. 75/2006"} -->
