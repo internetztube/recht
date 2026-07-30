@@ -724,7 +724,7 @@ Das Umgründungssteuergesetz, BGBl. Nr. 699/1991, zuletzt geändert durch das Bu
 - 3. Der 3. Teil Z 4 lit. a tritt mit 31. Dezember 2000 außer Kraft. Der nach Abzug der auf die Jahre bis einschließlich 2000 entfallenden Fünfzehntel verbleibende Restbetrag eines Firmenwertes auf Grund einer Umgründung auf einen Stichtag vor dem 1. Jänner 1996 kann vom anspruchsberechtigten Steuerpflichtigen in den nach dem 31. Dezember 2000 endenden Wirtschaftsjahren mit je einem Dreißigstel des Firmenwertes geltend gemacht werden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40254352","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"Anl. 1","id":"NOR40279853","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **3. TEIL**
 **ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN**
@@ -790,6 +790,7 @@ Die Art. I, III und V bis VII des Strukturverbesserungsgesetzes, BGBl. Nr. 69/19
 - 39. § 12 Abs. 4 und Abs. 5, § 32 Abs. 1 und Abs. 1a, § 33 Abs. 4 und 5, § 34 Abs. 1a, § 36 Abs. 1a sowie § 36 Abs. 5 Z 1, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2023, sind erstmals anzuwenden auf Umgründungen, die nach dem 31. Jänner 2023 beschlossen werden.
 - 40. § 24 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2023 ist erstmals anzuwenden auf Umgründungen mit einem Stichtag nach dem 30. Juni 2023.
 - 41. § 43 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2023 ist erstmals anzuwenden auf Umgründungen, die nach dem 31. Dezember 2023 beschlossen oder vertraglich unterfertigt werden.
+- 42. § 9 Abs. 1 Z 3 letzter Teilstrich in der Fassung des Budgetbegleitgesetzes 20272028, BGBl. I Nr. 62/2026, tritt mit 1. Jänner 2028 in Kraft und ist erstmalig auf Umwandlungen mit einem Stichtag nach dem 31. Dezember 2027 anzuwenden.
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR12051018","since":"1991-12-31"} -->
