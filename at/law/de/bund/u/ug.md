@@ -2652,7 +2652,7 @@ und damit die quantitativen Entwicklungen dieser Aspekte zu dokumentieren und na
 (3) Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem In-Kraft-Treten dieses Bundesgesetzes neue Bestimmungen wirksam werden, sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40272216","since":"2025-11-01","amended_by":"BGBl. I Nr. 68/2025"} -->
+<!-- {"label":"§ 143","id":"NOR40279764","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Inkrafttreten und Außerkrafttreten von Rechtsvorschriften**
 § 143. (1) Die Bestimmungen dieses Bundesgesetzes treten mit 1. Oktober 2002 in Kraft, soweit im Folgenden nicht anderes bestimmt ist.
@@ -2787,6 +2787,8 @@ Vor der Festlegung des Aufnahme- oder Auswahlverfahrens durch das Rektorat ist d
 (105) Beim Abschluss von Arbeitsverträgen für Angehörige des wissenschaftlichen und künstlerischen Personals gemäß § 94 Abs. 2 im Zeitraum vom 1. Juli 2025 bis 30. September 2026 mit Personen, deren Mittelpunkt ihrer Forschungs- und Lehrtätigkeit in den vergangenen 24 Monaten vor Abschluss des Arbeitsvertrages in den Vereinigten Staaten von Amerika lag, kann die Rektorin oder der Rektor von der Anwendung der Bestimmungen des § 13b Abs. 3 Z 8, des § 98 Abs. 2 und des § 107 Abs. 1 absehen. Der Abschluss von Arbeitsverträgen gemäß § 99a ist im genannten Zeitraum für die betreffende Personengruppe bis höchstens 10 vH der Stellen der Universitätsprofessorinnen und Universitätsprofessoren gemäß § 98 zulässig, auch wenn eine entsprechende Festlegung im Entwicklungsplan gemäß § 13b Abs. 3 Z 10 nicht erfolgt ist.
 (106) Das Inhaltsverzeichnis und § 48 samt Überschrift in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
 (107) § 40d Abs. 1, § 71c Abs. 3, 4 und 5 sowie § 143 Abs. 95 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2025 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(108) Die Bundesministerin oder der Bundesminister hat den Gesamtbetrag im Sinn des Abs. 102 und dessen Aufteilung auf Budgetsäulen für die Leistungsvereinbarungsperiode 2025 bis 2027 im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen erneut festzusetzen und darüber das Einvernehmen gemäß § 60 BHG herzustellen.
+(109) § 143 Abs. 108 in der Fassung des Budgetbegleitgesetzes 20272028, BGBl. I Nr. 62/2026, tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 144
 <!-- {"label":"§ 144","id":"NOR40269701","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
