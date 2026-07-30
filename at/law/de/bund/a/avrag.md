@@ -458,7 +458,7 @@ gelten die Vorschriften der gesetzlichen Krankenversicherung über den Abzug des
 (3) Unbeschadet anderer gesetzlicher Bestimmungen sind die Sozialfonds berechtigt, diese Daten bis zu zwölf Monate zu speichern und zu verarbeiten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40273794","since":"2025-12-30","amended_by":"BGBl. I Nr. 111/2025"} -->
+<!-- {"label":"§ 19","id":"NOR40279649","since":"2026-07-30","amended_by":"BGBl. I Nr. 66/2026"} -->
 
 **Inkrafttreten und Vollziehung**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum in Kraft.
@@ -526,6 +526,7 @@ gelten die Vorschriften der gesetzlichen Krankenversicherung über den Abzug des
 - 61. § 11 Abs. 1 und Abs. 1a sowie § 11a Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2025 treten mit 1. Jänner 2026 in Kraft.
 - 62. § 2j samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2025 tritt mit 1. Jänner 2026 in Kraft. Für zum Zeitpunkt des Inkrafttretens aufrechte Arbeitsverhältnisse gilt Abs. 1 mit der Maßgabe, dass die Information spätestens bis 28. Februar 2026 nach Inkrafttreten dieses Bundesgesetzes zu erfolgen hat. Das Auskunftsrecht nach Abs. 2 bezieht sich nicht auf Zeiträume, die vor Inkrafttreten des Bundesgesetzes BGBl. I. Nr. 77/2025 liegen.
 - 63. Die §§ 18b und 18c samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2025 treten mit 1. Juli 2026 in Kraft.
+- 64. Die §§ 1 Abs. 2 Z 2, 14f Abs. 1, 18b Abs. 1 und 1a und 18c Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2026 treten mit 1. August 2026 in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 2 Abs. 1 letzter Satz der/die Bundesminister/in für Finanzen;
 - 2. hinsichtlich der übrigen Bestimmungen
