@@ -1059,14 +1059,14 @@ sie entfallen ab dem folgenden Geschäftsjahr, wenn er in zwei aufeinanderfolgen
 - 14. unabhängiger Erbringer von Prüfungsleistungen: eine Konformitätsbewertungsstelle, die gemäß der Verordnung (EG) Nr. 765/2008 über die Vorschriften für die Akkreditierung und zur Aufhebung der Verordnung (EWG) Nr. 339/93 des Rates, ABl. Nr. L 218 vom 13.08.2008 S. 30, für die in § 268 Abs. 1 Z 2 genannte Konformitätsbewertung akkreditiert ist.
 
 ## § 190
-<!-- {"label":"§ 190","id":"NOR40069927","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 190","id":"NOR40279622","since":"2026-07-30","amended_by":"BGBl. I Nr. 61/2026"} -->
 
 **Führung der Bücher**
 § 190. (1) Der Unternehmer hat Bücher zu führen und in diesen seine unternehmensbezogenen Geschäfte und die Lage seines Vermögens nach den Grundsätzen ordnungsmäßiger Buchführung ersichtlich zu machen. Die Buchführung muss so beschaffen sein, dass sie einem sachverständigen Dritten innerhalb angemessener Zeit einen Überblick über die Geschäftsvorfälle und über die Lage des Unternehmens vermitteln kann. Die Geschäftsvorfälle müssen sich in ihrer Entstehung und Abwicklung verfolgen lassen.
 (2) Bei der Führung der Bücher und bei den sonst erforderlichen Aufzeichnungen hat sich der Unternehmer einer lebenden Sprache zu bedienen. Werden Abkürzungen, Zahlen, Buchstaben oder Symbole verwendet, so muss im Einzelfall deren Bedeutung eindeutig festliegen.
 (3) Die Eintragungen in Büchern und die sonst erforderlichen Aufzeichnungen müssen vollständig, richtig, zeitgerecht und geordnet vorgenommen werden.
 (4) Eine Eintragung oder eine Aufzeichnung darf nicht in einer Weise verändert werden, dass der ursprüngliche Inhalt nicht mehr feststellbar ist. Auch darf durch eine Veränderung keine Ungewissheit darüber entstehen, ob eine Eintragung oder Aufzeichnung ursprünglich oder zu einem späteren Zeitpunkt gemacht wurde.
-(5) Der Unternehmer kann zur ordnungsmäßigen Buchführung und zur Aufbewahrung seiner Geschäftsbriefe (§ 212 Abs. 1) Datenträger benützen. Hierbei muss die inhaltsgleiche, vollständige und geordnete, hinsichtlich der in § 212 Abs. 1 genannten Schriftstücke auch die urschriftgetreue Wiedergabe bis zum Ablauf der gesetzlichen Aufbewahrungsfristen jederzeit gewährleistet sein. Werden solche Schriftstücke auf elektronischem Weg übertragen, so muss ihre Lesbarkeit in geeigneter Form gesichert sein. Soweit die Schriftstücke nur auf Datenträgern vorliegen, entfällt das Erfordernis der urschriftgetreuen Wiedergabe.
+(5) Die Buchführung kann elektronisch erfolgen und die nach § 212 aufzubewahrenden Unterlagen können elektronisch gespeichert werden, wenn die vollständige, geordnete, inhaltsgleiche und urschriftgetreue Wiedergabe bis zum Ablauf der gesetzlichen Aufbewahrungsfrist jederzeit gewährleistet ist. Soweit solche Unterlagen elektronisch erstellt wurden, entfällt das Erfordernis der urschriftgetreuen Wiedergabe.
 
 ## § 191
 <!-- {"label":"§ 191","id":"NOR40069928","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
@@ -2433,6 +2433,42 @@ Diese Erklärung kann auch von einem gesetzlichen Vertreter des Unternehmens im 
 (3) In den Dokumenten, die den Jahresabschluss und den Konzernabschluss enthalten, sind die in § 14 Abs. 1 erster Satz vorgeschriebenen Informationen anzugeben.
 (4) In Fällen, in denen ein Unternehmen nach dem Unionsrecht verpflichtet ist, Teile seiner Nachhaltigkeitsberichterstattung durch eine akkreditierte unabhängige dritte Partei überprüfen zu lassen, muss der Bericht der akkreditierten unabhängigen dritten Partei entweder als Anlage zum Lagebericht oder auf andere öffentlich zugängliche Weise bereitgestellt werden.
 
+## § 281a
+<!-- {"label":"§ 281a","id":"NOR40279625","since":"2026-07-30","amended_by":"BGBl. I Nr. 61/2026"} -->
+
+**Zugänglichkeit von Informationen im zentralen europäischen Zugangsportal**
+§ 281a. (1) Die gesetzlichen Vertreter von Gesellschaften, die in den Anwendungsbereich des § 243b Abs. 1 und § 267a Abs. 1 fallen, und Vertreter (§ 3 Z 4 Drittlandunternehmen-Berichterstattungsgesetz – DriBeG, BGBl. I Nr. 6/2026) von Gesellschaften oder Zweigniederlassungen, die in den Anwendungsbereich von § 2 Abs. 1 DriBeG fallen, haben folgende Unterlagen gleichzeitig mit der Offenlegung beim Firmenbuchgericht der Sammelstelle (§ 281b) zu übermitteln, damit die Sammelstelle diese Informationen im zentralen europäischen Zugangsportal (European Single Access Point, ESAP) zugänglich macht:
+- 1. den Lagebericht und den konsolidierten Lagebericht, beide einschließlich der gemäß Art. 8 der Verordnung (EU) 2020/852 erforderlichen Informationen,
+- 2. den Jahresabschluss und den Konzernabschluss,
+- 3. den Bestätigungsvermerk und den Zusicherungsvermerk,
+- 4. die Nachhaltigkeitsberichte betreffend Drittlandunternehmen samt Prüfungsurteil und gegebenenfalls die Erklärungen nach § 4 Abs. 3 und 4 DriBeG sowie
+- 5. den Bericht über Zahlungen an staatliche Stellen und den konsolidierten Bericht über Zahlungen an staatliche Stellen.
+(2) Informationen sind in einem datenextrahierbaren Format im Sinne von Art. 2 Nummer 3 der Verordnung (EU) 2023/2859 zur Einrichtung eines zentralen europäischen Zugangsportals für den zentralisierten Zugriff auf öffentlich verfügbare, für Finanzdienstleistungen, Kapitalmärkte und Nachhaltigkeit relevante Informationen, ABl. Nr. L 2023/2859 vom 20. 12. 2023 (im Folgenden: ESAPVerordnung) oder, sofern nach Unionsrecht oder nationalem Recht vorgeschrieben, in einem maschinenlesbaren Format gemäß Art. 2 Nummer 4 ESAPVerordnung zu übermitteln.
+(3) Die Übermittlung muss folgende Metadaten enthalten:
+- 1. alle Namen der Gesellschaft oder Zweigniederlassung, auf die sich die Informationen beziehen, und, wenn es sich bei der Bericht erstattenden Gesellschaft um ein befreites Tochterunternehmen im Sinne von § 243b Abs. 7 oder § 267a Abs. 8 handelt, den Namen des Mutterunternehmens, das auf Gruppenebene Bericht erstattet;
+- 2. die Rechtsträgerkennung der Gesellschaft oder Zweigniederlassung sowie – wenn es sich bei der Bericht erstattenden Gesellschaft um ein befreites Tochterunternehmen im Sinne von § 243b Abs. 7 oder § 267a Abs. 8 handelt –, soweit verfügbar, die Rechtsträgerkennung des Mutterunternehmens, das auf Gruppenebene Bericht erstattet, gemäß Art. 7 Abs. 4 Buchstabe b der ESAPVerordnung;
+- 3. die Größenklasse der Gesellschaft oder Zweigniederlassung gemäß Art. 7 Abs. 4 Buchstabe d der ESAPVerordnung;
+- 4. den Wirtschaftszweig bzw. die Wirtschaftszweige der wirtschaftlichen Tätigkeiten der Gesellschaft oder Zweigniederlassung gemäß Art. 7 Abs. 4 Buchstabe e der ESAP-Verordnung;
+- 5. die Art der Informationen gemäß der Einstufung in Art. 7 Abs. 4 Buchstabe c der ESAP-Verordnung und
+- 6. eine Angabe, ob die Informationen personenbezogene Daten enthalten.
+(4) Hat ein Unternehmen die in Abs. 1 genannten Informationen der Oesterreichischen Kontrollbank AG gemäß § 123a BörseG 2018 übermittelt, um diese Informationen über das ESAP zugänglich zu machen, so gelten die Verpflichtungen gemäß Abs. 1 als erfüllt, sofern diese Informationen alle in Abs. 3 festgelegten Anforderungen an Metadaten erfüllen. Dieser Umstand ist anlässlich der Einreichung mitzuteilen.
+(5) Für die Zwecke von Abs. 3 Z 2 sind die Unternehmen verpflichtet, sich eine Rechtsträgerkennung ausstellen zu lassen.
+(6) Die Bundesministerin für Justiz kann durch Verordnung nähere Vorgaben zu Art und Form der Übermittlung festlegen, insbesondere die zu verwendenden Dateiformate, anzugebende Metadaten sowie Vorgaben zur Identifizierung und Authentifizierung.
+
+## § 281b
+<!-- {"label":"§ 281b","id":"NOR40279626","since":"2026-07-30","amended_by":"BGBl. I Nr. 61/2026"} -->
+
+**Sammelstelle**
+§ 281b. (1) Sammelstelle für die Zugänglichmachung der Informationen nach § 281a über das ESAP ist die Bundesministerin für Justiz, die sich dazu der Bundesrechenzentrum GmbH als Auftragsverarbeiter zu bedienen hat (§ 89f GOG). Die Bundesministerin für Justiz hat technisch sicherzustellen, dass durch die Einreichung der entsprechenden Unterlagen beim Firmenbuchgericht auch die Übermittlung nach § 281a Abs. 1 bewirkt wird. Für den Zeitpunkt der Übermittlung gilt § 89d Abs. 1 GOG, für die Verantwortung für eine Datenverfremdung gilt § 89e GOG.
+(2) Die Bundesministerin für Justiz ist auch Sammelstelle für andere Informationen nach der Bilanz-Richtlinie, die Unternehmen mit Sitz in Österreich freiwillig über das ESAP zugänglich machen.
+
+## § 281c
+<!-- {"label":"§ 281c","id":"NOR40279627","since":"2026-07-30","amended_by":"BGBl. I Nr. 61/2026"} -->
+
+**Überwachung der Übermittlungspflicht**
+§ 281c. (1) Das Firmenbuchgericht, bei dem die Unterlagen nach § 281a Abs. 1 eingereicht werden müssen, ist zur Überwachung der Übermittlungspflicht nach § 281a zuständig.
+(2) Ein Zwangsstrafverfahren zur Erzwingung der Einreichung der Unterlagen nach § 283 ist auch zur Erzwingung der Übermittlung nach § 281a zu führen. Soweit Unterlagen nicht den Vorschriften des § 281a Abs. 2 und 3 oder allfälliger delegierter Rechtsakte oder Verordnungen nach § 281a Abs. 6 entsprechen, sind die gesetzlichen Vertreter aufzufordern, die Unterlagen den Vorschriften entsprechend binnen vier Wochen nach Zustellung der Aufforderung zu übermitteln. Wenn die Frist verstrichen ist, ohne dass die Unterlagen den Vorschriften entsprechend übermittelt wurden, hat das Firmenbuchgericht ein Zwangsstrafverfahren nach § 283 zu führen, bis die Unterlagen vorschriftsgemäß übermittelt sind.
+
 ## § 282
 <!-- {"label":"§ 282","id":"NOR40275583","since":"2026-07-01","amended_by":"BGBl. I Nr. 6/2026"} -->
 
@@ -2491,10 +2527,10 @@ Diese Erklärung kann auch von einem gesetzlichen Vertreter des Unternehmens im 
 (2) Zur Erfüllung des in Abs. 1 genannten Zwecks hat das Gremium einen Beirat einzurichten, dessen Mitglieder über anerkannte Fachexpertise im Bereich der Unternehmensberichterstattung verfügen und ihre Empfehlungen und Stellungnahmen unabhängig in einem Verfahren entwickeln und beschließen, das die fachlich interessierte Öffentlichkeit einbezieht.
 
 ## § 287
-<!-- {"label":"§ 287","id":"NOR40275591","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
+<!-- {"label":"§ 287","id":"NOR40279623","since":"2026-07-30","amended_by":"BGBl. I Nr. 61/2026"} -->
 
 **Umsetzung von Unionsrecht**
-§ 287. (1) Durch § 189 Abs. 1, § 189a, § 193 Abs. 4, §§ 195 bis 198, § 200, § 201, §§ 203 bis 211, § 221 bis 227, §§ 231 bis 267c, § 268 Abs. 1 und 4, § 269 Abs. 3 und §§ 277 bis 280, § 281, § 283 und § 284 wird die Bilanz-Richtlinie umgesetzt.
+§ 287. (1) Durch § 189 Abs. 1, § 189a, § 193 Abs. 4, §§ 195 bis 198, § 200, § 201, §§ 203 bis 211, § 221 bis 227, §§ 231 bis 267c, § 268 Abs. 1 und 4, § 269 Abs. 3 und §§ 277 bis 280, §§ 281 bis 281c, § 283 und § 284 wird die Bilanz-Richtlinie umgesetzt.
 (2) Durch § 268 Abs. 2 und 3, § 269 Abs. 2 und 5, §§ 269a bis 272, § 274, § 274a und § 275 Abs. 1 wird die Abschlussprüfungs-Richtlinie umgesetzt.
 
 ## § 343
@@ -5843,7 +5879,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (2) Die Verjährung beginnt mit dem Ablaufe des Jahres, in welchem die versicherte Reise beendigt ist, und bei der Versicherung auf Zeit mit dem Ablaufe des Tages, an welchem die Versicherungszeit endet. Sie beginnt, wenn das Schiff verschollen ist, mit dem Ablaufe des Tages, an welchem die Verschollenheitsfrist endet.
 
 ## § 906
-<!-- {"label":"§ 906","id":"NOR40276909","since":"2026-04-24","amended_by":"BGBl. I Nr. 26/2026"} -->
+<!-- {"label":"§ 906","id":"NOR40279624","since":"2026-07-30","amended_by":"BGBl. I Nr. 61/2026"} -->
 
 **6. Buch**
 **Schlussbestimmungen**
@@ -5904,6 +5940,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (54) § 198 Abs. 10 Satz 3 Z 4 und § 238 Abs. 1 Z 3a treten mit 31. Dezember 2023 in Kraft und sind auf Geschäftsjahre anzuwenden, die am oder nach dem 30. November 2023 enden.
 (55) § 32 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 133/2024 tritt mit 1. Jänner 2025 in Kraft. § 14 Abs. 1 vierter Satz tritt mit Ablauf des 31. Dezember 2024 außer Kraft.
 (56) § 243c Abs. 2 sowie § 284 Abs. 1 und 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2026 treten mit 30. Juni 2026 in Kraft. § 243c Abs. 2 in der geänderten Fassung ist auf Corporate Governance-Berichte für Geschäftsjahre anzuwenden, die nach dem 29. Juni 2026 beginnen.
+(57) § 190 Abs. 5, § 281a bis § 281c samt Überschriften und § 287 Abs. 1 in der Fassung des ESAP-Justizgesetzes – ESAPJuG, BGBl. I Nr. 61/2026, treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 190 Abs. 5 ist auch auf Unterlagen anzuwenden, bei denen am Tag des Inkrafttretens die Aufbewahrungsfrist (§ 212) noch nicht abgelaufen ist. Die Verpflichtung zur Übermittlung von Unterlagen nach § 281a gilt ab dem 10. Jänner 2028 für Unterlagen, für die die gesetzlichen Vorschriften eine Einreichfrist vorsehen, die nach diesem Zeitpunkt endet.
 
 ## § 907
 <!-- {"label":"§ 907","id":"NOR40098026","since":"2008-05-08","amended_by":"BGBl. I Nr. 70/2008"} -->

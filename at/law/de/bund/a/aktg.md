@@ -730,6 +730,41 @@ Soll durch die Depotbestätigung der Nachweis der gegenwärtigen Eigenschaft als
 (2) Der Abschlussprüfer hat zu überprüfen, ob der Vorstand die geforderten Informationen zur Verfügung gestellt hat.
 (3) Der Vergütungsbericht ist nicht zum Firmenbuch einzureichen.
 
+## § 78f
+<!-- {"label":"§ 78f","id":"NOR40279675","since":"2026-07-30","amended_by":"BGBl. I Nr. 61/2026"} -->
+
+**Zugänglichkeit von Informationen im zentralen europäischen Zugangsportal**
+§ 78f. (1) Der Vorstand einer börsenotierten Gesellschaft hat folgende Unterlagen gleichzeitig mit ihrer Veröffentlichung auf der Internetseite der Gesellschaft der Sammelstelle (§ 78g) zu übermitteln, um diese Informationen im zentralen europäischen Zugangsportal (European Single Access Point, ESAP) zugänglich zu machen:
+- 1. die Vergütungspolitik (§§ 78a und 78b),
+- 2. den Vergütungsbericht (§§ 78c bis 78e),
+- 3. die Bekanntmachung von Geschäften mit nahestehenden Unternehmen und Personen (§ 95a Abs. 5 und 8) sowie
+- 4. die Bekanntmachung der in der Hauptversammlung gefassten Beschlüsse und des Abstimmungsergebnisses (§ 128 Abs. 2).
+Die Übermittlung an die Sammelstelle hat durch Einreichung der Informationen bei dem für die Gesellschaft zuständigen Firmenbuchgericht zu erfolgen. Die Informationen sind nicht in die Urkundensammlung aufzunehmen.
+(2) Informationen sind in einem datenextrahierbaren Format im Sinne von Art. 2 Abs. 3 der Verordnung (EU) 2023/2859 zur Einrichtung eines zentralen europäischen Zugangsportals für den zentralisierten Zugriff auf öffentlich verfügbare, für Finanzdienstleistungen, Kapitalmärkte und Nachhaltigkeit relevante Informationen, ABl. Nr. L 2023/2859 vom 20. 12. 2023 (ESAP-Verordnung), oder, sofern nach Unionsrecht oder nationalem Recht vorgeschrieben, in einem maschinenlesbaren Format gemäß Art. 2 Abs. 4 der ESAP-Verordnung zu übermitteln.
+(3) Die Übermittlung hat folgende Metadaten zu enthalten:
+- 1. alle Namen der Gesellschaft, auf die sich die Informationen beziehen,
+- 2. die Rechtsträgerkennung der Gesellschaft gemäß Art. 7 Abs. 4 lit. b der ESAP-Verordnung,
+- 3. die Größenklasse der Gesellschaft gemäß Art. 7 Abs. 4 lit. d der ESAP-Verordnung,
+- 4. den Wirtschaftszweig bzw. die Wirtschaftszweige der wirtschaftlichen Tätigkeiten der Gesellschaft gemäß Art. 7 Abs. 4 lit. e der ESAP-Verordnung,
+- 5. die Art der Informationen gemäß der Einstufung in Art. 7 Abs. 4 lit. c der ESAP-Verordnung sowie
+- 6. die Angabe, ob die Informationen personenbezogene Daten enthalten.
+Für die Zwecke von Z 2 sind die Unternehmen verpflichtet, sich eine Rechtsträgerkennung ausstellen zu lassen.
+(4) Die Bundesministerin für Justiz kann durch Verordnung nähere Vorgaben zu Art und Form der Übermittlung festlegen, insbesondere die zu verwendenden Dateiformate, anzugebende Metadaten sowie Vorgaben zur Identifizierung und Authentifizierung.
+
+## § 78g
+<!-- {"label":"§ 78g","id":"NOR40279676","since":"2026-07-30","amended_by":"BGBl. I Nr. 61/2026"} -->
+
+**Sammelstelle**
+§ 78g. (1) Sammelstelle für die Zugänglichmachung der Informationen nach § 78f über das ESAP ist die Bundesministerin für Justiz, die sich dazu der Bundesrechenzentrum GmbH als Auftragsverarbeiter zu bedienen hat (§ 89f GOG). Für den Zeitpunkt der Übermittlung gilt § 89d Abs. 1 GOG sinngemäß. Für die Frage der Verantwortung für eine Datenverfremdung gilt § 89e GOG sinngemäß.
+(2) Die Bundesministerin für Justiz ist auch Sammelstelle für andere Informationen nach der Richtlinie 2007/36/EG über die Ausübung bestimmter Rechte von Aktionären in börsennotierten Gesellschaften, ABl. Nr. L 184 vom 14.7.2007 S. 17, die Gesellschaften mit Sitz in Österreich freiwillig über das ESAP zugänglich machen.
+
+## § 78h
+<!-- {"label":"§ 78h","id":"NOR40279677","since":"2026-07-30","amended_by":"BGBl. I Nr. 61/2026"} -->
+
+**Überwachung der Übermittlungspflicht**
+§ 78h. (1) Das für die Gesellschaft zuständige Firmenbuchgericht hat die Einhaltung der Übermittlungspflicht nach § 78f zu überwachen und die Übermittlung gegebenenfalls nach § 24 FBG zu erzwingen.
+(2) Soweit Unterlagen nicht den Vorschriften des § 78f Abs. 2 und 3 sowie allfälliger delegierter Rechtsakte oder Verordnungen nach § 78f Abs. 4 entsprechen, ist der Vorstand aufzufordern, die Unterlagen den Vorschriften entsprechend binnen vier Wochen nach Zustellung der Aufforderung zu übermitteln. Wenn die Frist verstrichen ist, ohne dass die Unterlagen den Vorschriften entsprechend übermittelt wurden, hat das Firmenbuchgericht nach § 24 FBG vorzugehen, bis die Unterlagen vorschriftsgemäß übermittelt sind.
+
 ## § 79
 <!-- {"label":"§ 79","id":"NOR40167750","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
@@ -2553,7 +2588,7 @@ Die Prüfung der Angemessenheit der Barabfindung ist nicht erforderlich, wenn si
 § 260. Für Aktiengesellschaften, die auf Grund der hiefür geltenden gesetzlichen Bestimmungen als gemeinnützige Bauvereinigungen anerkannt sind, gelten die §§ 201 bis 211, 260, 274 und 275 UGB sinngemäß, die §§ 268 bis 273 und 276 UGB gelten nicht.
 
 ## § 262
-<!-- {"label":"§ 262","id":"NOR40277161","since":"2026-04-24","amended_by":"BGBl. I Nr. 25/2026"} -->
+<!-- {"label":"§ 262","id":"NOR40279674","since":"2026-07-30","amended_by":"BGBl. I Nr. 61/2026"} -->
 
 **FÜNFZEHNTER TEIL**
 **Übergangs- und Schlußbestimmungen**
@@ -2607,6 +2642,7 @@ Die Prüfung der Angemessenheit der Barabfindung ist nicht erforderlich, wenn si
 (46) § 75 Abs. 2a, 2b und 2c tritt mit 1. Jänner 2024 in Kraft und ist auf Verurteilungen anzuwenden, deren Rechtskraft nach dem 31. Dezember 2023 eingetreten ist.
 (47) § 92 Abs. 4a, § 93 Abs. 1, § 96, § 104 Abs. 1 und § 108 Abs. 3 in der Fassung des Nachhaltigkeitsberichtsgesetzes, BGBl. I Nr. 6/2026, treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (48) § 10a Abs. 1, § 86 Abs. 6a bis 8, § 108 Abs. 1 und 2 sowie § 110 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2026 treten mit 30. Juni 2026 in Kraft. § 86 Abs. 6a, 7 und 8 ist auf Wahlen und Entsendungen in den Aufsichtsrat anzuwenden, die nach dem 31. Dezember 2026 erfolgen; bestehende Mandate bleiben davon unberührt. Das Mindestanteilsgebot für den Aufsichtsrat ist bei einem Nachrücken von vor dem 1. Jänner 2027 gewählten oder entsandten Ersatzmitgliedern zu beachten, sofern deren Nachrücken nicht an das Ausscheiden eines bestimmten Mitglieds geknüpft ist. § 108 Abs. 1 und 2 sowie § 110 Abs. 2 sind auf Hauptversammlungen anzuwenden, die nach dem 31. Dezember 2026 stattfinden.
+(49) Die §§ 78f bis 78h samt Überschriften in der Fassung des ESAP-Justizgesetzes – ESAPJuG, BGBl. I Nr. 61/2026, treten mit dem auf die Kundmachung folgenden Tag in Kraft und sind auf Informationen anzuwenden, die nach dem 9. Jänner 2030 zu veröffentlichen sind. § 78e Abs. 3 tritt mit Ablauf des 9. Jänner 2030 außer Kraft.
 
 ## § 266
 <!-- {"label":"§ 266","id":"NOR40109421","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
