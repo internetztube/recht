@@ -560,7 +560,7 @@ nicht übersteigen.
 (4) Aus berücksichtigungswürdigen Gründen kann die Rückzahlung gestundet werden. Von der Hereinbringung rückforderbarer Leistungen kann Abstand genommen werden, wenn die Hereinbringung eine besondere Härte bedeuten würde oder mit Kosten und Weiterungen verbunden wäre, die in keinem Verhältnis zum Rückforderungsbetrag stehen würden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40272268","since":"2025-11-04","amended_by":"BGBl. I Nr. 72/2025"} -->
+<!-- {"label":"§ 37","id":"NOR40279738","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Auswirkung künftiger Änderungen pensionsrechtlicher Bestimmungen, des Gehaltes und der ruhegenussfähigen Zulagen**
 § 37. (1) Änderungen dieses Bundesgesetzes, durch die weder die Höhe der Leistungen nach diesem Bundesgesetz geändert wird noch die Anspruchsvoraussetzungen auf diese Leistungen geändert werden, gelten auch für Personen, die zum Zeitpunkt ihres In-Kraft-Tretens Anspruch auf monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz haben. Änderungen von Bemessungsvorschriften oder von Anspruchsvoraussetzungen auf Leistungen gelten für Personen, die zum Zeitpunkt ihres In-Kraft-Tretens Anspruch auf Leistungen nach diesem Bundesgesetz haben, nur dann, wenn dies ausdrücklich bestimmt ist.
@@ -578,6 +578,7 @@ Bei der erstmaligen Anpassung sind Ruhebezüge und Versorgungsbezüge nach im Di
 (10) § 790 ASVG ist sinngemäß anzuwenden.
 (11) § 807 ASVG ist sinngemäß anzuwenden.
 (12) § 814 ASVG ist sinngemäß anzuwenden.
+(13) § 823 ASVG ist sinngemäß anzuwenden.
 
 ## § 37a
 <!-- {"label":"§ 37a","id":"NOR40089202","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
@@ -1187,7 +1188,7 @@ und
 (3) In diesem Bundesgesetz angeführte Gehaltsgruppen oder Gehaltsstufen beziehen sich auf die Anlage 2 der AVB.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40269807","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 62","id":"NOR40279739","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **In-Kraft-Treten**
 § 62. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 55 bis 60 und 64 mit 1. Oktober 2000 in Kraft.
@@ -1279,6 +1280,7 @@ und
 (43) In der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, treten in Kraft:
 - 1. der Titel, § 37 Abs. 2 und § 60 Abs. 21 mit dem auf die Kundmachung folgenden Tag,
 - 2. § 2b Abs. 1 und § 60c samt Überschrift mit 1. Jänner 2026.
+(44) § 37 Abs. 13 in der Fassung des Budgetbegleitgesetzes 20272028, BGBl. I Nr. 62/2026, tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40172018","since":"2016-01-01","amended_by":"BGBl. I Nr. 65/2015"} -->

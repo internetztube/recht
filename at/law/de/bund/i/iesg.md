@@ -370,7 +370,7 @@ Berücksichtigungswürdige Gründe liegen insbesondere vor, wenn dem Arbeitnehme
 (6) Der Reservefonds der Arbeitslosenversicherung (§ 64 AlVG 1958) hat bis zu 200 Millionen Schilling je nach Bedarf auf das Konto des Insolvenz-Ausfallgeld-Fonds im Jahre 1978 zu überweisen. Bei dieser Überweisung handelt es sich um ein verzinsliches Darlehen, das bis spätestens 31. Dezember 1981 zurückzuzahlen ist. Die Zinsen sind in der Höhe des jeweiligen Eckzinssatzes bei zweijähriger Bindung zu leisten. Bei der Festsetzung des Beitragszuschlages ist auf die Rückzahlung des Darlehens entsprechend Bedacht zu nehmen.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR40069462","since":"2005-10-28","amended_by":"BGBl. I Nr. 114/2005"} -->
+<!-- {"label":"§ 17a","id":"NOR40280194","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Novellen; Inkrafttreten und Übergangsbestimmungen**
 § 17a. (1) § 1 Abs. 1 Z 3, § 1a, § 3 Abs. 2 Z 1 und Abs. 3a, § 6 Abs. 1 Z 3 und Z 4, der an § 7 Abs. 1 angefügte Satz, § 7 Abs. 6 letzter Satz, § 7 Abs. 7 und die im § 13 Abs. 4 anstelle des letzten Satzes tretenden Sätze in der Fassung des Bundesgesetzes BGBl. Nr. 835/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -418,6 +418,43 @@ Berücksichtigungswürdige Gründe liegen insbesondere vor, wenn dem Arbeitnehme
 (43) Für Personen, die gemäß § 1 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2005 nicht mehr vom Anspruch auf Insolvenz-Ausfallgeld ausgeschlossen sind, haben deren Arbeitgeber den Zuschlag nach Maßgabe des § 12 Abs. 1 Z 4 ab dem Beginn der Beitragsperiode 2006 zu entrichten.
 (44) § 14a in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2005 tritt mit 1. Oktober 2005 in Kraft.
 (45) § 1 Abs. 3 Z 1a, § 9 Abs. 1 zweiter Satz und § 11 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2005 treten mit 1. Oktober 2005 in Kraft und sind auf Tatbestände anzuwenden, die nach dem 30. September 2005 verwirklicht wurden.
+(46) § 1b, die Überschrift vor § 13d und § 13d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 treten mit 1. Jänner 2008 in Kraft.
+(47) § 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 tritt mit 1. Jänner 2008 in Kraft und ist auf Beschlüsse über die Eröffnung eines Insolvenzverfahrens nach § 1 Abs. 1 oder einen anderen Insolvenztatbestand nach § 1 Abs. 1 Z 3 bis 6 anzuwenden, die nach dem 31. Dezember 2007 gefasst werden.
+(48) Der Zuschlag gemäß § 12 Abs. 1 Z 4 ist für freie Dienstnehmer ab dem Beitragsjahr 2008 zu entrichten.
+(49) § 6 Abs. 2 und § 13e in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2008 treten mit 28. Juni 2008 in Kraft.
+(50) § 12, § 13 Abs. 2 und Abs. 8 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2008 treten mit 28. Juni 2008 in Kraft und sind erstmalig im Zusammenhang mit der Festsetzung des Zuschlages gemäß § 12 Abs. 1 Z 4 ab 2009 anzuwenden.
+(51) Die Ersetzung der Bezeichnungen in § 1 Abs. 1, 3, 4a, 5 und 6, § 1a Abs. 1, Abs. 2 und Abs. 3 Z 2, in der Überschrift vor § 1b, im § 1b Abs. 1 bis 4, in der Überschrift vor § 3, § 3 Abs. 1 bis 3, § 3a Abs. 1 bis 5, § 3b, § 3c, § 3d Abs. 1 Z 1 und 2 und Abs. 2, § 4, § 5 Abs. 4 und 5, § 6 Abs. 1 und 7, § 7 Abs. 2, 6, 6a, 7 und 8, § 8 Abs. 1 und 2, § 9 Abs. 1, § 10, § 11, § 12 Abs. 1 Einleitungssatz, Z 1 und Z 4, Abs. 2 und Abs. 4, in der Überschrift vor § 13, im § 13 Abs. 1, Abs. 4, Abs. 4a und Abs. 8 Z 5, § 13a Abs. 2, § 13b Abs. 1, § 13c Abs. 1, § 14 Abs. 1, 3, 4 und 5, § 14a, § 16 Abs. 3 und § 19 Abs. 4 sowie die Anfügung des § 14 Abs. 6 durch das Bundesgesetz BGBl. I Nr. 82/2008 treten mit 1. Juli 2008 in Kraft.
+(52) § 13e Abs. 1 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2009 tritt rückwirkend mit 1. Juni 2009 in Kraft.
+(53) § 6 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2009 tritt mit 1. August 2009 in Kraft.
+(54) Die Bezeichnungsänderungen im § 12 Abs. 5, § 13a Abs. 1 und § 19 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2009 treten mit 1. Juli 2008 in Kraft.
+(55) § 13b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2009 tritt mit 1. Oktober 2010 in Kraft.
+(56) § 13e Abs. 1 dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2009 tritt rückwirkend mit 15. Dezember 2009 in Kraft.
+(57) § 1, § 3 Abs. 1, § 3a samt Überschriften, § 3c, § 4 samt Überschrift, § 5, § 6 Abs. 1, Abs. 2, Abs. 3 erster und zweiter Satz und Abs. 4 bis Abs. 7, § 7, § 9, § 10, § 11, § 13 Abs. 5, § 13a Abs. 2 und Abs. 4, § 13b, § 14 Abs. 2 und § 17 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2010 treten mit 1. Juli 2010 in Kraft und sind auf Insolvenzverfahren und auf gleichzuhaltende andere Beschlüsse nach § 1 Abs. 1 Z 1 bis 6 anzuwenden, die nach dem 30. Juni 2010 gefasst werden.
+(58) § 1a Abs. 3 und Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2010 tritt mit 1. Juli 2010 mit der Maßgabe in Kraft, dass diese Bestimmungen auf Klagen von Anspruchsberechtigten gegen Erben anzuwenden sind, die nach dem 30. Juni 2010 bei Gericht eingebracht werden.
+(59) § 13a Abs. 3 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2010 tritt nach Maßgabe des § 635 Abs. 1 ASVG (BGBl. I Nr. 91/2008) in Kraft. (Anm. 1)
+(60) Die Überschriften vor § 1a und § 10, § 6 Abs. 2, Abs. 3 dritter und vierter Satz sowie § 13 Abs. 8 und § 14 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2010 treten mit 1. Juli 2010 in Kraft.
+(61) § 2a samt Überschrift in der Fassung vor dem Bundesgesetz BGBl. I Nr. 29/2010 tritt mit Ablauf des 30. Juni 2010 mit der Maßgabe außer Kraft, dass diese Bestimmung weiterhin auf Insolvenzverfahren und auf gleichzuhaltende andere Beschlüsse nach § 1 Abs. 1 Z 1 bis 6 anzuwenden ist, die vor dem 1. Juli 2010 gefasst werden.
+(62) § 12 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft.
+(63) § 11 Abs. 3 in der Fassung des Lohn- und Sozialdumping – Bekämpfungsgesetzes, BGBl. I Nr. 24/2011, tritt mit 1. Mai 2011 in Kraft und ist auf Tatbestände anzuwenden, die nach dem 30. April 2011 verwirklicht werden.
+(64) § 5 Abs. 2, § 12, § 13 Abs. 1, § 14 Abs. 4, § 14a Abs. 1, § 18 Abs. 3 Z 1, 2 und 6 sowie § 19 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 39/2011 treten mit 1. Juli 2011 in Kraft.
+(65) § 12 Abs. 2 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Jänner 2013 in Kraft und gilt für Personen, die nach dem 31. Dezember 1952 geboren sind.
+(66) § 12 Abs. 3 und Abs. 6 sowie § 13 Abs. 2 und Abs. 8 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2014 treten mit 1. Mai 2014 in Kraft.
+(67) § 1 Abs. 3 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 tritt mit 1. Jänner 2016 in Kraft.
+(68) § 3d Abs. 3, § 5 Abs. 1 und 2 sowie § 7 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2015 treten mit 1. Jänner 2016 in Kraft. Eine Verordnung gemäß § 5 Abs. 2 kann bereits ab dem Tag nach der Kundmachung dieses Bundesgesetzes erlassen werden, aber frühestens mit 1. Jänner 2016 in Kraft treten. Bis zum Inkrafttreten dieser Verordnung gelten § 5 Abs. 1 und 2 in der Fassung vor diesem Bundesgesetz weiter.
+(69) § 1 Abs. 1 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2017 tritt mit 26. Juni 2017 in Kraft und ist auf Insolvenzverfahren (Konkursverfahren, Sanierungsverfahren) anzuwenden, die nach dem 25. Juni 2017 eröffnet oder wieder aufgenommen (§ 158 Abs. 2 IO) werden. Auf Insolvenzverfahren (Konkursverfahren, Sanierungsverfahren), die vor dem 26. Juni 2017 eröffnet oder wieder aufgenommen (§ 158 Abs. 2 IO) wurden, sind die vor diesem Zeitpunkt geltenden Bestimmungen weiterhin anzuwenden.
+(70) § 1 Abs. 4 Z 3, die Überschrift vor § 3a, § 3a Abs. 1, 2, 3 und 5 sowie § 3b in der Fassung des Bundesgesetzes BGBl. I Nr. 123/2017 treten mit 1. August 2017 in Kraft und sind auf Beschlüsse über die Eröffnung eines Insolvenzverfahrens nach § 1 Abs. 1 oder einen anderen Insolvenztatbestand nach § 1 Abs. 1 Z 1 bis 6, die nach dem 31. Juli 2017 gefasst werden, anzuwenden. § 14 Abs. 1 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 123/2017 tritt mit 1. August 2017 in Kraft.
+(71) § 13e Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 154/2017 tritt mit 1. Jänner 2018 in Kraft.
+(72) § 14 Abs. 4 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft. § 5 Abs. 5 tritt mit Ablauf des 24. Mai 2018 außer Kraft.
+(73) § 13e Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2019 tritt rückwirkend mit 1. Jänner 2018 in Kraft.
+(74) § 3d Abs. 1 Z 2 und § 14 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft.
+(75) § 14 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt mit 1. Juli 2020 in Kraft.
+(76) § 13e tritt mit Ablauf des 31. Dezember 2022 außer Kraft.
+(77) § 1 Abs. 3 Z 1, § 7 Abs. 7 und § 8 Abs. 2 in der Fassung des Bundesgesetzes Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021, treten mit 1. Juli 2021 in Kraft.
+(78) § 1 Abs. 5, § 1a Abs. 4, § 1b Abs. 3, § 4, § 5, § 6 Abs. 3 und 4, § 7 Abs. 1, 2, 4 und 6, § 8 Abs. 2, § 9 Abs. 1, § 10, § 13 Abs. 8, § 13a Abs. 2, 3 und 4, § 13c Abs. 1, § 13f samt Überschrift sowie § 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 218/2021 treten mit 1. Juli 2022 in Kraft.
+(79) § 12 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2023, BGBl. I Nr. 185/2022, tritt mit 1. Jänner 2023 in Kraft.
+(80) Die Absatzbezeichnungen des § 17a Abs. 46 bis 79 in der Fassung des Budgetbegleitgesetzes 20272028, BGBl. I Nr. 62/2026, treten mit Ablauf des Tages der Kundmachung in Kraft; gleichzeitig treten die Bezeichnungen und die Überschriften der §§ 20 bis 43 außer Kraft. § 11 Abs. 1 sowie § 14 Abs. 2 und 3 in der Fassung des genannten Bundesgesetzes treten mit 1. Jänner 2027 in Kraft. § 12 Abs. 2 letzter Satz tritt mit Ablauf des 31. Dezember 2026 außer Kraft.
+(_____________
+Anm. 1: vgl. BGBl. II Nr. 216/2009)
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40128687","since":"2011-07-01","amended_by":"BGBl. I Nr. 39/2011"} -->
@@ -448,162 +485,6 @@ Berücksichtigungswürdige Gründe liegen insbesondere vor, wenn dem Arbeitnehme
 (3) Die Träger der Krankenversicherung haben die Rückerstattungen nach Abs. 2 innerhalb von drei Monaten, nachdem ihnen der neu erlassene Bescheid zugestellt wurde, zu leisten.
 (4) Die Träger der Krankenversicherung sind berechtigt, die rückerstatteten Zuschläge einschließlich der gesetzlichen Zinsen von der Summe der an den Insolvenz-Entgelt-Fonds abzuführenden Zuschläge abzuziehen.
 (5) Abweichend von § 12 Abs. 3 und 4 ist die Höhe des mit 0,55 vH festgesetzten Zuschlages in den Jahren 2011 und 2012 nicht zu verändern. Eine Überprüfung gemäß § 12 Abs. 6 hat dennoch stattzufinden; eine Veränderung der Höhe des Zuschlages ist frühestens mit Wirksamkeit ab 2013 festzulegen.
-
-## § 20
-<!-- {"label":"§ 20","id":"NOR40094352","since":"2007-12-29"} -->
-
-**Inkrafttreten**
-§ 20. (1) § 1b, die Überschrift vor § 13d und § 13d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 treten mit 1. Jänner 2008 in Kraft.
-(2) § 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 tritt mit 1. Jänner 2008 in Kraft und ist auf Beschlüsse über die Eröffnung eines Insolvenzverfahrens nach § 1 Abs. 1 oder einen anderen Insolvenztatbestand nach § 1 Abs. 1 Z 3 bis 6 anzuwenden, die nach dem 31. Dezember 2007 gefasst werden.
-(3) Der Zuschlag gemäß § 12 Abs. 1 Z 4 ist für freie Dienstnehmer ab dem Beitragsjahr 2008 zu entrichten.
-
-## § 21
-<!-- {"label":"§ 21","id":"NOR40108854","since":"2009-08-19"} -->
-
-**Inkrafttreten und Übergangsbestimmungen zur Novelle BGBl. I Nr. 82/2008**
-§ 21. (1) § 6 Abs. 2 und § 13e in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2008 treten mit 28. Juni 2008 in Kraft.
-(2) § 12, § 13 Abs. 2 und Abs. 8 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2008 treten mit 28. Juni 2008 in Kraft und sind erstmalig im Zusammenhang mit der Festsetzung des Zuschlages gemäß § 12 Abs. 1 Z 4 ab 2009 anzuwenden.
-(3) Die Ersetzung der Bezeichnungen in § 1 Abs. 1, 3, 4a, 5 und 6, § 1a Abs. 1, Abs. 2 und Abs. 3 Z 2, in der Überschrift vor § 1b, im § 1b Abs. 1 bis 4, in der Überschrift vor § 3, § 3 Abs. 1 bis 3, § 3a Abs. 1 bis 5, § 3b, § 3c, § 3d Abs. 1 Z 1 und 2 und Abs. 2, § 4, § 5 Abs. 4 und 5, § 6 Abs. 1 und 7, § 7 Abs. 2, 6, 6a, 7 und 8, § 8 Abs. 1 und 2, § 9 Abs. 1, § 10, § 11, § 12 Abs. 1 Einleitungssatz, Z 1 und Z 4, Abs. 2 und Abs. 4, in der Überschrift vor § 13, im § 13 Abs. 1, Abs. 4, Abs. 4a und Abs. 8 Z 5, § 13a Abs. 2, § 13b Abs. 1, § 13c Abs. 1, § 14 Abs. 1, 3, 4 und 5, § 14a, § 16 Abs. 3 und § 19 Abs. 4 sowie die Anfügung des § 14 Abs. 6 durch das Bundesgesetz BGBl. I Nr. 82/2008 treten mit 1. Juli 2008 in Kraft.
-
-## § 22
-<!-- {"label":"§ 22","id":"NOR40108855","since":"2009-08-19"} -->
-
-**Inkrafttreten der Novelle BGBl. I Nr. 90/2009**
-§ 22. (1) § 13e Abs. 1 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2009 tritt rückwirkend mit 1. Juni 2009 in Kraft.
-(2) § 6 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2009 tritt mit 1. August 2009 in Kraft.
-(3) Die Bezeichnungsänderungen im § 12 Abs. 5, § 13a Abs. 1 und § 19 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2009 treten mit 1. Juli 2008 in Kraft.
-
-## § 23
-<!-- {"label":"§ 23","id":"NOR40108434","since":"2009-08-01"} -->
-
-**Inkrafttreten und Übergangsbestimmungen zur Novelle BGBl. I Nr. 70/2009**
-§ 23. § 13b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2009 tritt mit 1. Oktober 2010 in Kraft.
-
-## § 24
-<!-- {"label":"§ 24","id":"NOR40114421","since":"2009-12-31"} -->
-
-**Inkrafttreten und Übergangsbestimmungen zur Novelle BGBl. I Nr. 148/2009**
-§ 24. § 13e Abs. 1 dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2009 tritt rückwirkend mit 15. Dezember 2009 in Kraft.
-
-## § 25
-<!-- {"label":"§ 25","id":"NOR40118111","since":"2010-05-21"} -->
-
-**Inkrafttreten und Übergangsbestimmungen zur Novelle BGBl. I Nr. 29/2010**
-§ 25. (1) § 1, § 3 Abs. 1, § 3a samt Überschriften, § 3c, § 4 samt Überschrift, § 5, § 6 Abs. 1, Abs. 2, Abs. 3 erster und zweiter Satz und Abs. 4 bis Abs. 7, § 7, § 9, § 10, § 11, § 13 Abs. 5, § 13a Abs. 2 und Abs. 4, § 13b, § 14 Abs. 2 und § 17 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2010 treten mit 1. Juli 2010 in Kraft und sind auf Insolvenzverfahren und auf gleichzuhaltende andere Beschlüsse nach § 1 Abs. 1 Z 1 bis 6 anzuwenden, die nach dem 30. Juni 2010 gefasst werden.
-(2) § 1a Abs. 3 und Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2010 tritt mit 1. Juli 2010 mit der Maßgabe in Kraft, dass diese Bestimmungen auf Klagen von Anspruchsberechtigten gegen Erben anzuwenden sind, die nach dem 30. Juni 2010 bei Gericht eingebracht werden.
-(3) § 13a Abs. 3 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2010 tritt nach Maßgabe des § 635 Abs. 1 ASVG (BGBl. I Nr. 91/2008) in Kraft. (Anm. 1)
-(4) Die Überschriften vor § 1a und § 10, § 6 Abs. 2, Abs. 3 dritter und vierter Satz sowie § 13 Abs. 8 und § 14 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2010 treten mit 1. Juli 2010 in Kraft.
-(5) § 2a samt Überschrift in der Fassung vor dem Bundesgesetz BGBl. I Nr. 29/2010 tritt mit Ablauf des 30. Juni 2010 mit der Maßgabe außer Kraft, dass diese Bestimmung weiterhin auf Insolvenzverfahren und auf gleichzuhaltende andere Beschlüsse nach § 1 Abs. 1 Z 1 bis 6 anzuwenden ist, die vor dem 1. Juli 2010 gefasst werden.
-(_______
-Anm. 1: vgl. BGBl. II Nr. 216/2009)
-
-## § 26
-<!-- {"label":"§ 26","id":"NOR40128689","since":"2011-05-24"} -->
-
-**Inkrafttreten der Novelle BGBl. I Nr. 111/2010**
-§ 26. § 12 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft.
-
-## § 27
-<!-- {"label":"§ 27","id":"NOR40128690","since":"2011-05-24"} -->
-
-**Inkrafttreten der Novelle BGBl. I Nr. 24/2011**
-§ 27. § 11 Abs. 3 in der Fassung des Lohn- und Sozialdumping Bekämpfungsgesetzes, BGBl. I Nr. 24/2011, tritt mit 1. Mai 2011 in Kraft und ist auf Tatbestände anzuwenden, die nach dem 30. April 2011 verwirklicht werden.
-
-## § 28
-<!-- {"label":"§ 28","id":"NOR40128691","since":"2011-05-24"} -->
-
-**Inkrafttreten der Novelle BGBl. I Nr. 39/2011**
-§ 28. § 5 Abs. 2, § 12, § 13 Abs. 1, § 14 Abs. 4, § 14a Abs. 1, § 18 Abs. 3 Z 1, 2 und 6 sowie § 19 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 39/2011 treten mit 1. Juli 2011 in Kraft.
-
-## § 29
-<!-- {"label":"§ 29","id":"NOR40137969","since":"2012-04-25"} -->
-
-**Inkrafttreten der Novelle BGBl. I Nr. 35/2012**
-§ 29. § 12 Abs. 2 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Jänner 2013 in Kraft und gilt für Personen, die nach dem 31. Dezember 1952 geboren sind.
-
-## § 30
-<!-- {"label":"§ 30","id":"NOR40161705","since":"2014-04-25"} -->
-
-**Inkrafttreten der Novelle BGBl. I Nr. 30/2014**
-§ 30. § 12 Abs. 3 und Abs. 6 sowie § 13 Abs. 2 und Abs. 8 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2014 treten mit 1. Mai 2014 in Kraft.
-
-## § 31
-<!-- {"label":"§ 31","id":"NOR40168776","since":"2015-02-21"} -->
-
-**Inkrafttreten der Novelle BGBl. I Nr. 34/2015**
-§ 31. § 1 Abs. 3 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 tritt mit 1. Jänner 2016 in Kraft.
-
-## § 32
-<!-- {"label":"§ 32","id":"NOR40173995","since":"2015-08-14"} -->
-
-**Inkrafttreten der Novelle BGBl. I Nr. 113/2015**
-§ 32. § 3d Abs. 3, § 5 Abs. 1 und 2 sowie § 7 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2015 treten mit 1. Jänner 2016 in Kraft. Eine Verordnung gemäß § 5 Abs. 2 kann bereits ab dem Tag nach der Kundmachung dieses Bundesgesetzes erlassen werden, aber frühestens mit 1. Jänner 2016 in Kraft treten. Bis zum Inkrafttreten dieser Verordnung gelten § 5 Abs. 1 und 2 in der Fassung vor diesem Bundesgesetz weiter.
-
-## § 33
-<!-- {"label":"§ 33","id":"NOR40194098","since":"2017-08-01"} -->
-
-**Inkrafttreten der Novelle BGBl. I Nr. 122/2017**
-§ 33. § 1 Abs. 1 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2017 tritt mit 26. Juni 2017 in Kraft und ist auf Insolvenzverfahren (Konkursverfahren, Sanierungsverfahren) anzuwenden, die nach dem 25. Juni 2017 eröffnet oder wieder aufgenommen (§ 158 Abs. 2 IO) werden. Auf Insolvenzverfahren (Konkursverfahren, Sanierungsverfahren), die vor dem 26. Juni 2017 eröffnet oder wieder aufgenommen (§ 158 Abs. 2 IO) wurden, sind die vor diesem Zeitpunkt geltenden Bestimmungen weiterhin anzuwenden.
-
-## § 34
-<!-- {"label":"§ 34","id":"NOR40194173","since":"2017-08-01"} -->
-
-**Inkrafttreten der Novelle BGBl. I Nr. 123/2017**
-§ 34. § 1 Abs. 4 Z 3, die Überschrift vor § 3a, § 3a Abs. 1, 2, 3 und 5 sowie § 3b in der Fassung des Bundesgesetzes BGBl. I Nr. 123/2017 treten mit 1. August 2017 in Kraft und sind auf Beschlüsse über die Eröffnung eines Insolvenzverfahrens nach § 1 Abs. 1 oder einen anderen Insolvenztatbestand nach § 1 Abs. 1 Z 1 bis 6, die nach dem 31. Juli 2017 gefasst werden, anzuwenden. § 14 Abs. 1 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 123/2017 tritt mit 1. August 2017 in Kraft.
-
-## § 35
-<!-- {"label":"§ 35","id":"NOR40201814","since":"2018-05-17"} -->
-
-**Inkrafttreten der Novelle BGBl. I Nr. 154/2017**
-§ 35. § 13e Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 154/2017 tritt mit 1. Jänner 2018 in Kraft.
-
-## § 36
-<!-- {"label":"§ 36","id":"NOR40202481","since":"2018-05-18"} -->
-
-**Inkrafttreten der Novelle BGBl. I Nr. 32/2018**
-§ 36. § 14 Abs. 4 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft. § 5 Abs. 5 tritt mit Ablauf des 24. Mai 2018 außer Kraft.
-
-## § 37
-<!-- {"label":"§ 37","id":"NOR40212484","since":"2019-01-16"} -->
-
-**Inkrafttreten der Novelle BGBl. I Nr. 16/2019**
-§ 37. § 13e Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2019 tritt rückwirkend mit 1. Jänner 2018 in Kraft.
-
-## § 38
-<!-- {"label":"§ 38","id":"NOR40210613","since":"2018-12-23"} -->
-
-**Inkrafttreten der Novelle BGBl. I Nr. 100/2018**
-§ 38. § 3d Abs. 1 Z 2 und § 14 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft.
-
-## § 39
-<!-- {"label":"§ 39","id":"NOR40217628","since":"2019-10-30"} -->
-
-**Inkrafttreten der Novelle BGBl. I Nr. 104/2019**
-§ 39. § 14 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt mit 1. Juli 2020 in Kraft.
-
-## § 40
-<!-- {"label":"§ 40","id":"NOR40223621","since":"2020-08-07"} -->
-
-**Inkrafttreten der Novelle BGBl. I Nr. 98/2020**
-§ 40. § 13e tritt mit Ablauf des 31. Dezember 2022 außer Kraft.
-
-## § 41
-<!-- {"label":"§ 41","id":"NOR40233268","since":"2021-05-15"} -->
-
-**Inkrafttreten der Novelle BGBl. I Nr. 86/2021**
-„§ 41. § 1 Abs. 3 Z 1, § 7 Abs. 7 und § 8 Abs. 2 in der Fassung des Bundesgesetzes Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021, treten mit 1. Juli 2021 in Kraft.
-
-## § 42
-<!-- {"label":"§ 42","id":"NOR40240779","since":"2021-12-31"} -->
-
-**Inkrafttreten der Novelle BGBl. I Nr. 218/2021**
-§ 42. § 1 Abs. 5, § 1a Abs. 4, § 1b Abs. 3, § 4, § 5, § 6 Abs. 3 und 4, § 7 Abs. 1, 2, 4 und 6, § 8 Abs. 2, § 9 Abs. 1, § 10, § 13 Abs. 8, § 13a Abs. 2, 3 und 4, § 13c Abs. 1, § 13f samt Überschrift sowie § 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 218/2021 treten mit 1. Juli 2022 in Kraft.
-
-## § 43
-<!-- {"label":"§ 43","id":"NOR40248365","since":"2022-12-07"} -->
-
-**Inkrafttreten der Novelle BGBl. I Nr. 185/2022**
-§ 43. § 12 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2023, BGBl. I Nr. 185/2022, tritt mit 1. Jänner 2023 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40168777","since":"2015-02-21"} -->
