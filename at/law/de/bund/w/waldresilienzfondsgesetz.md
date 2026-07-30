@@ -95,9 +95,10 @@ language_status: "official"
 § 8. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft betraut.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40269980","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 9","id":"NOR40280052","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Inkrafttreten**
 § 9. (1) § 2 Abs. 2, § 4 Abs. 6, § 6 Abs. 1, § 7 samt Überschrift und § 8 in der Fassung des Budgetbegleitgesetzes 2024, BGBl. I Nr. 152/2023, treten mit 1. Jänner 2024 in Kraft.
 (2) § 4 Abs. 6 und § 6 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2024 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (3) § 2 Abs. 2, § 4 Abs. 1 und 7, § 5 Abs. 1 und 3, § 7 und § 8 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(4) Der Titel, § 1 Z 1 bis 5, die Überschrift zu § 2, § 2 Abs. 3, § 3 Z 1, 2 und 9, § 4 Abs. 3 sowie § 6 in der Fassung des Budgetbegleitgesetzes 2027-2028, BGBl. I Nr. 62/2026, treten mit 1. Februar 2027 in Kraft. Im selben Zeitpunkt treten § 3 Z 3 und 7 sowie § 4 Abs. 4 außer Kraft.
