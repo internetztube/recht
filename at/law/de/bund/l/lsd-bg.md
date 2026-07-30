@@ -951,7 +951,7 @@ Das gemäß § 40 Abs. 4 örtlich zuständige Amt der Landesregierung hat nach �
 - 3. hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit, Soziales und Konsumentenschutz.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40261518","since":"2024-04-27","amended_by":"BGBl. I Nr. 45/2024"} -->
+<!-- {"label":"§ 72","id":"NOR40279680","since":"2026-07-30","amended_by":"BGBl. I Nr. 66/2026"} -->
 
 **Inkrafttreten**
 § 72. (1) Dieses Bundesgesetzes tritt mit 1. Jänner 2017 in Kraft und ist auf Sachverhalte anzuwenden, die sich nach dem 31. Dezember 2016 ereignen.
@@ -967,3 +967,4 @@ Das gemäß § 40 Abs. 4 örtlich zuständige Amt der Landesregierung hat nach �
 (11) § 1 Abs. 9, § 1a samt Überschrift, § 2 Abs. 3a und die §§ 17a, 17b und 18a samt Überschriften sowie § 19 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2022 treten mit 2. Februar 2022 in Kraft. § 1 Abs. 8 Z 1, § 2 Abs. 5, § 12 Abs. 1, § 15 Abs. 2, § 19a samt Überschrift, § 21a samt Überschrift, § 22 Abs. 1a und 1c, § 23, § 26a samt Überschrift, §§ 27a bis 27c samt Überschrift, § 35 Abs. 1, 2 und 4 und § 41 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2022 treten mit Ablauf des Tages ihrer Kundmachung in Kraft und sind auf Entsendungen anzuwenden, die nach dem Tag ihrer Kundmachung begonnen haben. Meldungen nach § 19 Abs. 7, die für mobile Arbeitnehmer im Sinne der Richtlinie (EU) 2020/1057 vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 111/2022 erstattet wurden, gelten für den in der Meldung genannten Zeitraum weiter.
 (12) § 2 Abs. 3 und § 3 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2021 gelten ab dem 2. Februar 2022 auch für Arbeitnehmer im Sinne des § 1 Abs. 9.
 (13) § 12 Abs. 1a und 1b, § 19 Abs. 2 bis 4 und 7, § 21 Abs. 2, § 23, die Überschrift zu § 27a, § 27a Abs. 2, § 31 und § 41 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2024 treten mit Ablauf des Tages ihrer Kundmachung in Kraft und sind auf Entsendungen, Überlassungen und Einsätze anzuwenden, die nach dem Tag ihrer Kundmachung begonnen haben. § 32 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2024 tritt mit Ablauf des Tages der Kundmachung in Kraft und ist auch auf Verwaltungsstrafverfahren anzuwenden, die zum Zeitpunkt des Inkrafttretens dieser Bestimmung vor der Bezirksverwaltungsbehörde oder dem Landesverwaltungsgericht anhängig sind.
+(14) Das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2026 tritt mit 1. August 2026 in Kraft. Die §§ 19 Abs. 5b, 22a samt Überschrift und 28 in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2026 treten mit 1. August 2026 in Kraft und sind auf Entsendungen und Überlassungen anzuwenden, die nach dem 31. Dezember 2026 begonnen haben.
