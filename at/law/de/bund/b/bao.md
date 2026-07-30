@@ -3501,7 +3501,7 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR40274700","since":"2025-12-24","amended_by":"BGBl. I Nr. 98/2025"} -->
+<!-- {"label":"§ 323","id":"NOR40279883","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 § 323. (1) Dieses Bundesgesetz tritt am 1. Jänner 1962 in Kraft.
 (2) § 44 Abs. 2 und die Bezeichnung des früheren § 323 Abs. 2 als § 324 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -3604,6 +3604,7 @@ Die §§ 212 Abs. 2 und 212a Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr
 (89) § 83 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2025 tritt mit 1. Jänner 2026 in Kraft. Abweichend davon tritt § 83 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2025 erst zu jenem Zeitpunkt in Kraft, in dem die technischen und organisatorischen Voraussetzungen vorliegen. § 83a in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2025 tritt mit 1. Jänner 2026 in Kraft, sofern die technischen und organisatorischen Voraussetzungen vorliegen. (Anm. 2)
 (90) § 132a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2025 tritt mit 1. Oktober 2026 in Kraft.
 (90) § 211 Abs. 8 und § 211a, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2025, treten mit 1. Jänner 2026 in Kraft.
+(92) § 48c Abs. 11, § 158 Abs. 4h, die Absatzbezeichnung des § 323 Abs. 91 sowie § 324 samt Überschrift in der Fassung des Budgetbegleitgesetzes 20272028, BGBl. I Nr. 62/2026, treten mit 1. Jänner 2027 in Kraft.
 (______________
 Anm. 1: Die Verfügbarkeit des Teilnehmerverzeichnisses wurde am 28.5.2019 mit BGBl. II Nr. 140/2019 kundgemacht. Anm. 2: Lt. Information des BMF liegen die technischen und organisatorischen Voraussetzungen für das Inkrafttreten des § 83a seit 08.01.2026 vor.)
 

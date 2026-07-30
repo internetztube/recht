@@ -909,12 +909,12 @@ Ebenso kann die Trägerkonferenz mit einer Mehrheit von drei Vierteln ihrer Mitg
 (4) Näheres über die Organisation und Technik des ELSY sowie über seine Verwendung ist durch Verordnung des Dachverbandes nach Maßgabe der technischen Entwicklung und der volkswirtschaftlichen Zweckmäßigkeit von Chipkartensystemen zu regeln. Diese Verordnung bedarf der Zustimmung des Bundesministers für Arbeit, Gesundheit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen. Sie ist im Internet zu verlautbaren (§ 30a Abs. 4).
 
 ## § 31c
-<!-- {"label":"§ 31c","id":"NOR40276841","since":"2026-04-01","amended_by":"BGBl. I Nr. 14/2026"} -->
+<!-- {"label":"§ 31c","id":"NOR40279628","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Service-Entgelt**
 § 31c. (1) Eine innerhalb des ELSY zu verwendende Chipkarte (insbesondere die ecard) hat alle Arten von Krankenscheinen (Krankenkassenschecks, Behandlungsscheine, Patientenscheine, Arzthilfescheine) zu ersetzen. Sie ist zu diesem Zweck ab dem Zeitpunkt ihrer Verfügbarkeit bei jeder Inanspruchnahme eines/einer mit der entsprechenden technischen Infrastruktur ausgestatteten Vertragspartners/Vertragspartnerin (§§ 338 ff.) vorzulegen. Die Bundesministerin für Gesundheit und Frauen ist ermächtigt, im Einführungszeitraum regional jeweils den Zeitpunkt festzulegen, ab dem von der Vorlage des Krankenscheines wegen der gesicherten Verfügbarkeit der technischen Infrastruktur der ecard abzusehen ist.
 (2) Für die ecard ist vom Versicherten/von der Versicherten ein Service-Entgelt von 25 Euro (Anm. 1) pro Kalenderjahr für Rechnung des Versicherungsträgers zu zahlen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals mit 1. Jänner 2026, der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag. Der vervielfachte Betrag ist auf fünf Cent zu runden. Das Service-Entgelt ist nicht zu zahlen von
-(Anm.: Z 1 aufgehoben durch Art. 28 Z 2, BGBl. I Nr. 25/2025)
+- 1. Bezieherinnen und Beziehern einer Waisenpension nach diesem Bundesgesetz oder dem GSVG,
 (Anm.: Z 2 aufgehoben durch Art. 1 Z 5, BGBl. I Nr. 14/2026)
 - 3. Bezieherinnen und Beziehern von Sonderunterstützung nach § 1 Abs. 1 des Sonderunterstützungsgesetzes, BGBl. Nr. 642/1973,
 - 4. Personen, die eine einkommensabhängige Rentenleistung nach dem Kriegsopferversorgungsgesetz 1957, dem Heeresversorgungsgesetz oder dem Opferfürsorgegesetz beziehen,
@@ -937,9 +937,9 @@ Ebenso kann die Trägerkonferenz mit einer Mehrheit von drei Vierteln ihrer Mitg
   - g) Beziehern von Familienzeitbonus (§ 8 Abs. 1 Z 1 lit. g),
 - 3a. den Pensionsversicherungsträger bei Bezieherinnen und Beziehern einer Pension nach diesem Bundesgesetz oder dem GSVG,
 - 4. die sonst zur Ausstellung von Krankenscheinen (Abs. 1) verpflichtete Stelle bzw. nach Ablösung des Krankenscheines durch die ecard zuletzt verpflichtet gewesene Stelle.
-(4) Auf das Service-Entgelt sind die Vorschriften über die allgemeinen Beiträge entsprechend anzuwenden. Der Dachverband kann für die Einhebung und Abfuhr der Service-Entgelte abweichende Bestimmungen in den Richtlinien nach § 31 Abs. 5 Z 34 vorsehen.
+(4) Auf das Service-Entgelt sind die Vorschriften über die allgemeinen Beiträge entsprechend anzuwenden. Der Dachverband kann für die Einhebung und Abfuhr der Service-Entgelte abweichende Bestimmungen in den Richtlinien nach § 30a Abs. 1 Z 33 vorsehen.
 (5) Das Service-Entgelt ist auf Antrag der/des Betroffenen vom Krankenversicherungsträger rückzuerstatten,
-- 1. wenn es für eine Person nach Abs. 2 Z 1 bis 7 eingehoben wurde;
+- 1. wenn es für eine Person nach Abs. 2 Z 1 bis 8 eingehoben wurde;
 (Anm.: Z 2 aufgehoben durch Art. 28 Z 2b, BGBl. I Nr. 25/2025)
 - 3. wenn es in sonstigen Fällen für eine Person eingehoben wurde, die nicht zur Zahlung des Service-Entgelts verpflichtet ist;
 - 4. im Ausmaß des über Abs. 2 hinausgehenden Betrages, wenn es für eine Person für ein Kalenderjahr mehrfach eingehoben wurde.
@@ -1201,12 +1201,12 @@ Der Dienstgeber hat dafür zu sorgen, dass bei seiner Abwesenheit von der Betrie
 (5) Das Nähere über die notwendigen Sicherheitsmaßnahmen bei der Verarbeitung der jeweiligen personenbezogenen Daten nach den Abs. 1 und 2 ist vom Dachverband in der Datenschutzverordnung nach § 30d Abs. 2 festzulegen. Der Dachverband ist dabei im übertragenen Wirkungsbereich tätig und an die Weisungen des Bundesministers für Arbeit, Soziales und Konsumentenschutz gebunden.
 
 ## § 42c
-<!-- {"label":"§ 42c","id":"NOR40275037","since":"2026-01-01","amended_by":"BGBl. I Nr. 107/2025"} -->
+<!-- {"label":"§ 42c","id":"NOR40279630","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Auskunftspflicht Dritter; Prüfungsabgabe**
 § 42c. (1) Reichen die Bestimmungen der §§ 42 und 43 nicht aus, alle für das Versicherungsverhältnis maßgebenden Umstände, insbesondere auch die Feststellung der Identität von Dienstgebern und/oder Versicherten, zu ermitteln, so kann der Versicherungsträger die dafür erforderlichen Auskünfte und/oder die Einsicht in deren Geschäftsbücher und Aufzeichnungen auch von Dritten verlangen, soweit sich aus dem bisherigen Verwaltungsverfahren die berechtigte Annahme ergibt, dass diese Dritten über entsprechende Informationen verfügen bzw. aufgrund der Lebenserfahrungen verfügen müssen.
 (2) Die Auskunft ist wahrheitsgemäß nach bestem Wissen und Gewissen zu erteilen. Die Verpflichtung zur Auskunftserteilung schließt die Verbindlichkeit in sich, Urkunden und andere schriftliche Unterlagen, die für die Sachverhaltsermittlung durch den Versicherungsträger von Bedeutung sind, vorzulegen oder die Einsichtnahme in diese zu gestatten.
-(3) Reichen die zur Verfügung stehenden Unterlagen für die Beurteilung der für das Versicherungsverhältnis maßgebenden Umstände nicht aus, und kann der Versicherungsträger diese Umstände in Unkenntnis der Identität der versicherten Person nicht im Wege einer Schätzung nach § 42 Abs. 3 feststellen, so kann der Versicherungsträger dem Dienstgeber eine Prüfungsabgabe in Höhe der sich in sinngemäßer Anwendung des § 42 Abs. 3 ergebenden Beiträge vorschreiben.
+(3) Reichen die zur Verfügung stehenden Unterlagen für die Beurteilung der für das Versicherungsverhältnis maßgebenden Umstände nicht aus, und kann der Versicherungsträger diese Umstände in Unkenntnis der Identität der versicherten Person nicht im Wege einer Schätzung nach § 42 Abs. 3 feststellen, so kann der Versicherungsträger dem Dienstgeber eine Prüfungsabgabe in Höhe der sich in sinngemäßer Anwendung des § 42 Abs. 3 ergebenden Beiträge samt Verzugszinsen vorschreiben. Als Beiträge gelten dabei auch Beiträge, Abgaben und Umlagen, die der Versicherungsträger nach anderen Bundesgesetzen einhebt.
 (4) Die nach Abs. 3 vorzuschreibende Prüfungsabgabe ist eine ausschließliche Bundesabgabe, die von den Krankenversicherungsträgern im übertragenen Wirkungsbereich eingehoben wird und bei deren Einhebung die für Verwaltungssachen geltenden verfahrensrechtlichen Bestimmungen dieses Bundesgesetzes (Siebenter Teil) anzuwenden sind. Sie dient der Finanzierung der Krankenversicherung und fließt dem einhebenden Versicherungsträger zu.
 
 ## § 43
@@ -5752,12 +5752,12 @@ für 2025: 480,49 €
 für 2026: 493,46 €)
 
 ## § 300
-<!-- {"label":"§ 300","id":"NOR40191775","since":"2017-01-01","amended_by":"BGBl. I Nr. 38/2017"} -->
+<!-- {"label":"§ 300","id":"NOR40279634","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **ABSCHNITT VI**
 **Rehabilitation und Maßnahmen der Gesundheitsvorsorge**
 **Aufgaben der Rehabilitation**
-§ 300. (1) Die Pensionsversicherungsträger treffen Vorsorge für die Rehabilitation von Versicherten, Bezieher/inne/n von Rehabilitationsgeld sowie Bezieher/inne/n einer Pension aus einem Versicherungsfall der geminderten Arbeitsfähigkeit, ausgenommen eine Knappschaftspension, deren Arbeitskraft infolge einer körperlichen, geistigen oder psychischen Beeinträchtigung herabgesunken ist.
+§ 300. (1) Die Pensionsversicherungsträger treffen Vorsorge für die Rehabilitation von Versicherten, Bezieher/inne/n von Rehabilitationsgeld sowie Bezieher/inne/n einer Pension aus einem Versicherungsfall der geminderten Arbeitsfähigkeit, ausgenommen eine Knappschaftspension, deren Arbeitskraft infolge einer körperlichen, geistigen oder psychischen Beeinträchtigung herabgesunken ist. Für Bezieher/innen einer Pension aus dem Versicherungsfall des Alters umfasst die Rehabilitation ausschließlich Maßnahmen der medizinischen Rehabilitation gemäß § 302 Abs. 1 Z 1 und 1a ASVG.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 111/2010)
 (3) Die Rehabilitation umfaßt medizinische und berufliche Maßnahmen und, soweit dies zu ihrer Ergänzung erforderlich ist, soziale Maßnahmen mit dem Ziel, die zu rehabilitierenden Personen bis zu einem solchen Grad ihrer Leistungsfähigkeit herzustellen oder wiederherzustellen, der sie in die Lage versetzt, im beruflichen und wirtschaftlichen Leben und in der Gemeinschaft einen ihnen angemessenen Platz möglichst dauernd einnehmen zu können. Diese Maßnahmen dienen nach Möglichkeit dem Ziel, die Erwerbsfähigkeit in Bezug auf die bisher ausgeübte Tätigkeit wiederherzustellen.
 (4) Die Gewährung von Maßnahmen zur Festigung der Gesundheit bzw. von Maßnahmen der Gesundheitsvorsorge (§§ 155 und 307d) zählt nicht zu den Aufgaben der Rehabilitation.
@@ -12630,6 +12630,34 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 § 822. (1) Die §§ 7 Z 4 lit. f, 8 Abs. 1 Z 1 lit. a sublit. aa und lit. d, 88 Abs. 2 lit. b erster Halbsatz, 97 Überschrift und Abs. 2 zweiter Satz, 104 Abs. 5 zweiter Satz, 106 Abs. 2, 134 Abs. 3, 138 Abs. 2 lit. c, 139 Abs. 5, 222 Abs. 1 Z 2 lit.b und c, Abs. 1 Z 3 lit. a, Abs. 2 Z 1 lit. b, Abs. 2 Z 2 lit. b und c, Abs. 2 Z 3 lit. a, 260 samt Überschrift, 271 Überschrift, 277 Überschrift, 279 Überschrift, 281 Abs. 2 erster Satz, 282 samt Überschrift, 286 erster Satz, 321 Abs. 3, 327, 331, 343d Abs. 1 Z 4, 424, 446a erster Satz, 512a Abs. 4, 522 Abs. 2 sowie 522k Überschrift, Abs. 1 und Abs. 3 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2026 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 (2) Die §§ 8 Abs. 1 Z 1 lit. b, 31c Abs. 2 Z 2 und 718 Abs. 16 treten mit dem Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 14/2026 außer Kraft.
 (3) § 424 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2026 ist auf Geldstrafen anzuwenden, die nach dem 1. Jänner 2026 mit rechtskräftiger Entscheidung im Verwaltungsstrafverfahren verhängt wurden.
+
+## § 823
+<!-- {"label":"§ 823","id":"NOR40279636","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
+
+**Pensionsanpassung 2027**
+§ 823. (1) Abweichend von § 108h Abs. 1 erster Satz sowie Abs. 2 und 2a ist die Pensionserhöhung für das bzw. im Kalenderjahr 2027 nicht mit dem Anpassungsfaktor, sondern wie folgt vorzunehmen: Das Gesamtpensionseinkommen (Abs. 2) ist zu erhöhen
+- 1. wenn es nicht mehr als 6 930 € monatlich beträgt, um 2,95%;
+- 2. wenn es über 6 930 € monatlich beträgt, um 204,44 €.
+Auf den so ermittelten Erhöhungsbetrag ist § 108h Abs. 1a erster Satz entsprechend anzuwenden.
+(2) Das Gesamtpensionseinkommen einer Person ist die Summe aller ihrer Pensionen aus der gesetzlichen Pensionsversicherung, auf die nach den am 31. Dezember 2026 in Geltung gestandenen Vorschriften Anspruch bestand, jedoch vor Anwendung von Ruhens- und Wegfallsbestimmungen sowie der Bestimmungen nach § 86 Abs. 3 Z 2 dritter Satz. Ausgenommen sind Kinderzuschüsse, die Ausgleichszulage, der Bonus nach § 299a, befristete Pensionen, deren Anspruchsdauer mit Ablauf des 31. Dezember 2026 endet, sowie Hinterbliebenenpensionen, für die sich am 31. Dezember 2026 durch die Anwendung des § 264 Abs. 2 oder 6a kein Auszahlungsbetrag ergibt. Als Teil des Gesamtpensionseinkommens gelten auch alle Leistungen, die vom Sonderpensionenbegrenzungsgesetz, BGBl. I Nr. 46/2014, erfasst sind, wenn die pensionsbeziehende Person am 31. Dezember 2026 darauf Anspruch hat. Zum Gesamtpensionseinkommen sind heranzuziehen:
+- 1. eine Hinterbliebenenpension in der Höhe, in der sie im Dezember 2026 bei Zutreffen der Voraussetzungen unter Berücksichtigung einer Erhöhung nach § 264 Abs. 6 oder einer Verminderung nach § 264 Abs. 6a gebührt hat;
+- 2. eine Invaliditäts(Berufsunfähigkeits)pension in der Höhe, in der sie im Dezember 2026 bei Zutreffen der Voraussetzungen unter Berücksichtigung einer sich nach § 254 Abs. 6 und 7 ergebenden Anteilspension gebührt hat;
+- 3. eine Teilpension nach § 4a APG in der Höhe, die sich bei Teilung der Teilpension durch jenen Faktor ergibt, der dem prozentuellen Ausmaß der Arbeitszeitreduktion nach § 4a Abs. 3 APG entspricht.
+Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach dem Bundestheaterpensionsgesetz, BGBl. Nr. 159/1958, und nach dem Bundesbahn-Pensionsgesetz, BGBl. I Nr. 86/2001, die im Dezember 2026 gebühren und der Pensionsanpassung zum 1. Jänner 2027 unterliegen.
+(3) Bezieht eine Person eine oder mehrere Pensionen aus der gesetzlichen Pensionsversicherung, die zum Gesamtpensionseinkommen nach Abs. 2 zählen, so ist jede einzelne Pension entweder mit dem Prozentsatz nach Abs. 1 Z 1 oder – im Fall des Abs. 1 Z 2 – mit jenem Prozentsatz zu erhöhen, der dem Anteil von 204,44 € am Gesamtpensionseinkommen entspricht.
+(4) Bei Hinterbliebenenpensionen, für die sich am 31. Dezember 2026 durch die Anwendung des § 264 Abs. 2 oder 6a kein Auszahlungsbetrag ergibt, ist abweichend von den Abs. 1 und 2 die mit dem Hundertsatz von 60 bemessene Pension mit dem Faktor 1,0295 zu vervielfachen.
+(5) Abweichend von § 293 Abs. 2 sind die Ausgleichszulagenrichtsätze einschließlich der Richtsatzerhöhung für Kinder für das Kalenderjahr 2027 mit dem Faktor 1,033 zu vervielfachen.
+(6) Abweichend von § 299a Abs. 9 sind für das Kalenderjahr 2027 die Beträge nach § 299a Abs. 1 bis 6 mit dem Faktor 1,0295 zu vervielfachen.
+(7) Rechtsträger, die Leistungen nach Abs. 2 dritter und letzter Satz auszahlen, haben die Höhe dieser Leistungen dem zuständigen Pensionsversicherungsträger bis zum 31. Dezember 2026 im Wege der zu diesem Zweck beim Dachverband eingerichteten Meldeschiene mitzuteilen. Auf dieselbe Weise hat der Pensionsversicherungsträger sodann diesen Rechtsträgern das Gesamtpensionseinkommen nach Abs. 2 mitzuteilen.
+
+## § 824
+<!-- {"label":"§ 824","id":"NOR40279637","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
+
+**Schlussbestimmungen zu Art. 55 des Bundesgesetzes BGBl. I Nr. 62/2026**
+§ 824. (1) § 31c Abs. 2 Z 1, Abs. 4 und Abs. 5 Z 1, § 42c Abs. 3 sowie § 300 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2027-2028, BGBl. I Nr. 62/2026, treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(2) § 32a Abs. 4, § 44 Abs. 1 Z 13 lit. b, § 49 Abs. 3 Z 31, § 108 Abs. 3 und § 459f in der Fassung des Budgetbegleitgesetzes 2027-2028, BGBl. I Nr. 62/2026, treten mit 1. Jänner 2027 in Kraft.
+(2a) Der Betrag nach § 5 Abs. 2 erster Satz ist abweichend von § 5 Abs. 2 zweiter Satz für das Kalenderjahr 2027 nicht zu vervielfachen.
+(3) § 108i ist im Jahr 2028 nicht anzuwenden.
 
 ## § 825
 <!-- {"label":"§ 825","id":"NOR40278477","since":"2026-07-02","amended_by":"BGBl. I Nr. 45/2026"} -->

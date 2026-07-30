@@ -56,7 +56,7 @@ kontaminiert wurden.
 - 14. Abfälle mit hohem biogenen Anteil sind die in der Anlage 1 angeführten Abfälle, definiert durch die zugeordnete 5stellige Schlüsselnummer gemäß der Abfallverzeichnisverordnung 2020, BGBl. II Nr. 409/2020.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40261249","since":"2025-01-01","amended_by":"BGBl. I Nr. 30/2024"} -->
+<!-- {"label":"§ 3","id":"NOR40279921","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **II. ABSCHNITT**
 **Finanzierung**
@@ -73,7 +73,7 @@ kontaminiert wurden.
 - 3a. das Einbringen von Abfällen, ausgenommen hüttenspezifische Abfälle, in einen Hochofen zur Herstellung von Roheisen oder das Verwenden von Abfällen zur Herstellung von Produkten für das Einbringen in einen Hochofen zur Herstellung von Roheisen, ausgenommen hüttenspezifische Abfälle,
 - 4. das Befördern von Abfällen zu einer Tätigkeit gemäß Z 1 bis 3a außerhalb des Bundesgebietes, auch dann, wenn dieser Tätigkeit ein oder mehrere Behandlungsverfahren vorgeschaltet sind, um die jeweilige beitragspflichtige Tätigkeit zu ermöglichen.
 (1a) Von der Beitragspflicht ausgenommen sind
-- 1. Berge (taubes Gestein) und Abraummaterial, die beim Aufsuchen, Gewinnen, Speichern und Aufbereiten mineralischer Rohstoffe anfallen, soweit diese Tätigkeit dem Mineralrohstoffgesetz, BGBl. I Nr. 38/1999, unterliegt; Schlämme und flüssige Rückstände, die bei der Rohstoffgewinnung gemäß Mineralrohstoffgesetz anfallen und wieder in die ursprünglichen Lagerstätten zurückgeführt werden,
+- 1. Berge (taubes Gestein) und Abraummaterial, die beim Aufsuchen, Gewinnen, Speichern und Aufbereiten mineralischer Rohstoffe anfallen, soweit diese Tätigkeit dem Mineralrohstoffgesetz, BGBl. I Nr. 38/1999, unterliegt; Schlämme und flüssige Rückstände, die bei der Rohstoffgewinnung gemäß Mineralrohstoffgesetz anfallen und wieder in die ursprünglichen Lagerstätten zurückgeführt werden, sowie Gesteinsmaterialien mit geogenen Asbestgehalten, sofern diese Materialien zulässigerweise abgelagert oder in die ursprünglichen Lagerstätten zurückgeführt werden,
 (Anm.: Z 2 aufgehoben durch Art. 1 Z 8a, BGBl. I Nr. 30/2024)
 - 3. Sprengstoffabfälle aus dem zivilen oder militärischen Bereich,
 - 4. Abfälle, sofern diese im Einklang mit den Vorgaben des Bundes-Abfallwirtschaftsplans gemäß § 8 AWG 2002 für Aushubmaterialien, für eine Tätigkeit gemäß Abs. 1 Z 1 lit. c verwendet werden,
@@ -570,7 +570,7 @@ Gleichzeitig kann dem Projektwerber die Verwirklichung des genehmigten Projekts 
 (7) Zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 30/2024 anhängige Verfahren gemäß § 10 Abs. 1 sind von der vor diesem Zeitpunkt zuständigen Behörde abzuschließen.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR40261214","since":"2024-04-18","amended_by":"BGBl. I Nr. 30/2024"} -->
+<!-- {"label":"Art. 7","id":"NOR40279920","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Artikel VII**
 **Inkrafttreten**
@@ -607,6 +607,7 @@ Gleichzeitig kann dem Projektwerber die Verwirklichung des genehmigten Projekts 
 (25) § 9 Abs. 1, 1a und 2 sowie § 9a Abs. 1 und 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
 (26) § 6 Abs. 1, 4, 4a und 4b in der Fassung des Budgetbegleitgesetzes 2024, BGBl. I Nr. 152/2023, tritt mit 1. Jänner 2024 in Kraft.
 (27) Der Titel, die §§ 1 und 1a samt Überschriften, § 2, die Überschrift zum II. Abschnitt, § 3 Abs. 1 Z 1 und 3, § 3 Abs. 1a Z 5a, 5b, 7 und 8, § 3 Abs. 3a, § 3 Abs. 5, § 4 Abs. 1 Z 2, § 5 samt Überschrift, § 6 Abs. 1 Z 1, § 6 Abs. 4 und 4a, § 8 zweiter Satz, § 9a Abs. 2 und 3, § 10 Abs. 1 bis 3, § 11 Abs. 2, § 12 sowie der III., IV. und V. Abschnitt und die Anlage 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2024 treten mit 1. Jänner 2025 in Kraft. Zugleich treten § 3 Abs. 1a Z 2 und § 11 Abs. 3 in der zu diesem Zeitpunkt geltenden Fassung außer Kraft. § 3 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2024 tritt mit 1. Juli 2024 in Kraft.
+(28) Art. I § 3 Abs. 1a Z 1 in der Fassung des Budgetbegleitgesetzes 20272028, BGBl. I Nr. 62/2026, tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 19
 <!-- {"label":"Art. 19","id":"NOR12161712","since":"1993-12-01"} -->

@@ -4996,17 +4996,17 @@ Im Übrigen ist § 466 sinngemäß anzuwenden.
 § 473. Für die Zustellung von Schriftstücken und deren Anschlag im Haus beträgt die Vergütung 2 Euro, für jeden Anschlag an einem weiteren Anbringungsort 1 Euro.
 
 ## § 474
-<!-- {"label":"§ 474","id":"NOR40256433","since":"2024-01-01","amended_by":"BGBl. I Nr. 136/2023"} -->
+<!-- {"label":"§ 474","id":"NOR40279796","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Dritter Abschnitt**
 **Fahrtkosten des Gerichtsvollziehers**
 **Höhe**
 § 474. (1) Der Fahrtkostenersatz beträgt, wenn das Vollzugsgebiet zum überwiegenden Teil
-- 1. in einem mit öffentlichen Verkehrsmitteln gut erschlossenen städtischen Kerngebiet liegt 1,21 Euro,
-- 2. in einem verbauten städtischen oder in einem Agglomerationsgebiet liegt, in dem ein Vollzug mit öffentlichen Verkehrsmitteln nicht möglich ist, 1,80 Euro,
-- 3. in einem durchschnittlich bis dichter verbauten ländlichen Gebiet liegt 2,65 Euro,
-  - 4.a) in einem dünn und verstreut besiedelten ländlichen Gebiet liegt 3,55 Euro und
-  - b) in einem sehr dünn und verstreut besiedelten sowie weit ausgedehnten ländlichen Gebiet liegt 4,32 Euro.
+- 1. in einem mit öffentlichen Verkehrsmitteln gut erschlossenen städtischen Kerngebiet liegt 1,44 Euro,
+- 2. in einem verbauten städtischen oder in einem Agglomerationsgebiet liegt, in dem ein Vollzug mit öffentlichen Verkehrsmitteln nicht möglich ist 2,09 Euro,
+- 3. in einem durchschnittlich bis dichter verbauten ländlichen Gebiet liegt 3,05 Euro,
+  - 4. a) in einem dünn und verstreut besiedelten ländlichen Gebiet liegt 4,08 Euro und
+  - b) in einem sehr dünn und verstreut besiedelten sowie weit ausgedehnten ländlichen Gebiet liegt 4,85 Euro.
 (2) Bei Benützung eines unentgeltlich beigestellten Kraftfahrzeugs sind keine Fahrtkosten zu erstatten.
 
 ## § 475
@@ -5285,6 +5285,14 @@ Im Übrigen ist § 466 sinngemäß anzuwenden.
 (2) § 25a Abs. 3 und § 459 Abs. 2 Z 2, 3 und 4 in der Fassung der Gerichtsvollzieher-Vergütungs-Novelle 2023, BGBl. I Nr. 136/2023, treten mit 1. Jänner 2024 in Kraft.
 (3) § 461, § 462 samt Überschrift, § 464, § 465 Z 1 bis 3, § 466 samt Überschrift, § 467 Z 1 und 2, § 468, § 469 samt Überschrift, § 470 Z 1 und 2, § 471, § 472 samt Überschrift und § 473 in der Fassung der Gerichtsvollzieher-Vergütungs-Novelle 2023, BGBl. I Nr. 136/2023, treten mit 1. Jänner 2024 in Kraft und sind anzuwenden, wenn der vergütungsauslösende Sachverhalt nach dem 31. Dezember 2023 eintritt. Bei der Berechnung der Vergütung nach § 462 in bereits anhängigen Exekutionsverfahren ist so vorzugehen, als wären die an den Gerichtsvollzieher bisher insgesamt gezahlten oder von ihm weggenommenen Beträge bereits nach § 462 in der Fassung der Gerichtsvollzieher-Vergütungs-Novelle 2023, BGBl. I Nr. 136/2023, vergütet worden. Für bereits erreichte Vergütungsstufen steht keine neuerliche Vergütung zu.
 (4) § 457 Abs. 3 letzter Satz tritt mit Ablauf des 31. Dezember 2023 außer Kraft.
+
+## § 506
+<!-- {"label":"§ 506","id":"NOR40279797","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
+
+**Inkrafttretens- und Übergangsbestimmung zum Budgetbegleitgesetz 2027-2028**
+§ 506. In der Fassung des Budgetbegleitgesetzes 20272028, BGBl. I Nr. 62/2026, treten in Kraft:
+- 1. § 74b samt Überschrift mit 1. Oktober 2026; die Bestimmung ist auf Fälle anzuwenden, in denen der Exekutionsantrag nach dem 30. September 2026 gestellt wird;
+- 2. § 474 Abs. 1 mit dem der Kundmachung folgenden Tag.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40009628","since":"2000-10-01"} -->

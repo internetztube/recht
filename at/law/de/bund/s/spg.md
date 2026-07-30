@@ -1417,7 +1417,7 @@ hat als Ersatz der Aufwendungen des Bundes einen Pauschalbetrag, der nach Maßga
 (3) Der Verpflichtete gemäß Abs. 2 hat die örtlich zuständige Sicherheitsbehörde zu informieren, sobald die Bildaufnahme an öffentlichen Orten dauerhaft beendet wird.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40271548","since":"2025-09-30","amended_by":"BGBl. I Nr. 54/2025"} -->
+<!-- {"label":"§ 94","id":"NOR40279871","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **9. Teil**
 **Schlußbestimmungen**
@@ -1482,6 +1482,7 @@ hat als Ersatz der Aufwendungen des Bundes einen Pauschalbetrag, der nach Maßga
 (56) Das Inhaltsverzeichnis sowie § 13a Abs. 2a und 4, § 13b samt Überschrift, § 41 samt Überschrift, § 53 Abs. 3a und 3b, § 53a Abs. 5, § 54 Abs. 4b, § 57 Abs. 3, § 58e Abs. 2a, § 63 Abs. 3, § 75 Abs. 1, § 91c und § 92a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2024 treten mit Ablauf des Tages der Kundmachung in Kraft. Gleichzeitig tritt § 58 Abs. 3 außer Kraft.
 (57) § 53 Abs. 3, § 56 Abs. 1 Z 9, § 91a Abs. 1 und § 91d Abs. 1 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
 (58) § 53 Abs. 3b sowie § 91b Abs. 1a, 2a und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2025 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(59) § 81 Abs. 1 und 1a, § 82 Abs. 1, § 83 Abs. 1, § 83a Abs. 1 und § 83b Abs. 1 in der Fassung des Budgetbegleitgesetzes 20272028, BGBl. I Nr. 62/2026, treten mit dem auf den Tag der Kundmachung folgenden Monatsersten in Kraft.
 (___________
 Anm. 1: Als Zeitpunkt wurde der 7.3.2023 festgelegt, vgl. Durchführungsbeschluss (EU) 2023/201 der Europäischen Kommission.)
 

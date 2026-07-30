@@ -1151,7 +1151,7 @@ Die Beglaubigung von Unterschriften, die Vidimirung von Abschriften und die geri
 § 122. Sind die zur nicht streitigen Gerichtsbarkeit gehörigen Rechtssachen bei dem Bezirksgericht an einem Ort anzubringen, für den mehrere Bezirksgerichte eingerichtet sind, so wird das zuständige Gericht durch den Wohnsitz, den gewöhnlichen Aufenthalt oder, wenn sie an diesem Ort keines von beiden hat, durch den Aufenthalt derjenigen Personen bestimmt, deren allgemeiner Gerichtsstand in Streitsachen für die Zuständigkeit entscheiden soll. Hat diese Person an diesem Ort weder Wohnsitz noch Aufenthalt, so kann die Rechtssache bei jedem der an diesem Ort befindlichen Bezirksgericht anhängig gemacht werden.
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR40271312","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 123","id":"NOR40279835","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Vierter Teil**
 **Inkrafttreten, Schluss- und Übergangsbestimmungen**
@@ -1161,6 +1161,7 @@ Die Beglaubigung von Unterschriften, die Vidimirung von Abschriften und die geri
 - 2. Die Verordnung der Bundesregierung vom 26. Juli 1933 über Änderungen der Gerichtsverfassung und des gerichtlichen Verfahrens (Achte Gerichtsentlastungsnovelle), BGBl. Nr. 346/1933, und die Verordnung der Minister der Justiz und des Handels vom 1. Juni 1897 über die Ernennung der fachmännischen Laienrichter aus dem Handelsstande und aus dem Kreise der Schiffahrtskundigen, RGBl. Nr. 129/1897, werden mit Ablauf des 30. April 2022 aufgehoben.
 - 3. Soweit in anderen Bundesgesetzen auf den Begriff „fachmännischer Laienrichter“ in der jeweiligen grammatikalischen Form Bezug genommen wird, tritt mit Wirkung vom 1. Mai 2022 an dessen Stelle der Begriff „fachkundiger Laienrichter“ in der jeweiligen grammatikalisch richtigen Form. Dies gilt nicht für die Verwendung dieses Begriffs in Schluss- und Übergangsbestimmungen sowie in In- und Außerkrafttretensbestimmungen.
 (3) § 15 Abs. 4 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft. § 39 Abs. 3 sowie § 39a Abs. 2 und 3 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit dem der Kundmachung folgenden Tag in Kraft.
+(4) § 121 samt Überschrift in der Fassung des Budgetbegleitgesetzes 2027-2028, BGBl. I Nr. 62/2026, tritt mit 1. August 2026 in Kraft.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR40216585","since":"2019-07-23"} -->

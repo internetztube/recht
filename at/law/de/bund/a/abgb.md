@@ -8376,7 +8376,7 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 § 1502. Der Verjährung kann weder im voraus entsagt, noch kann eine längere Verjährungsfrist, als durch die Gesetze bestimmt ist, bedungen werden.
 
 ## § 1503
-<!-- {"label":"§ 1503","id":"NOR40277959","since":"2026-06-12","amended_by":"BGBl. I Nr. 40/2026"} -->
+<!-- {"label":"§ 1503","id":"NOR40279769","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Fünftes Hauptstück**
 **Inkrafttreten und Übergangsbestimmungen ab 1. Februar 2013**
@@ -8454,7 +8454,7 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 (24) § 20 Abs. 3 in der Fassung des DSABegleitgesetzes, BGBl. I Nr. 182/2023, tritt mit 17. Februar 2024 in Kraft. § 1490 tritt mit Ablauf des 16. Februar 2024 außer Kraft. Die anzuwendenden Bestimmungen in der Fassung des DSABegleitgesetzes wirken nicht auf Ansprüche zurück, die mit Ablauf des 16. Februar 2024 unter Anwendung des § 1490 in der bis dahin geltenden Fassung bereits verjährt sind.
 (25) § 1164a in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2024 tritt mit dem auf die Kundmachung folgenden Tag in Kraft und gilt für ab diesem Zeitpunkt abgeschlossene freie Dienstverträge.
 (26) § 1319b in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2024 tritt mit 1. Mai 2024 in Kraft und ist in dieser Fassung auf Schadensereignisse anzuwenden, die nach dem 30. April 2024 eintreten.
-(27) § 246 Abs. 1 Z 6 und § 275 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, treten mit 1. Juli 2025 in Kraft und sind auf alle ab diesem Zeitpunkt neu zu bestellenden und auf alle bereits eingerichteten gerichtlichen Erwachsenenvertretungen anzuwenden. § 274 Abs. 5 tritt mit Ablauf des 30. Juni 2025 außer Kraft. § 275 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, tritt mit Ablauf des 30. Juni 2028 außer Kraft; § 274 Abs. 5 und § 275 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2024 treten mit 1. Juli 2028 wieder in Kraft.
+(27) § 246 Abs. 1 Z 6 und § 275 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, treten mit 1. Juli 2025 in Kraft und sind auf alle ab diesem Zeitpunkt neu zu bestellenden und auf alle bereits eingerichteten gerichtlichen Erwachsenenvertretungen anzuwenden. § 274 Abs. 5 tritt mit Ablauf des 30. Juni 2025 außer Kraft. § 275 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, tritt mit Ablauf des 31. Dezember 2028 außer Kraft; § 274 Abs. 5 und § 275 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2024 treten mit 1. Jänner 2029 wieder in Kraft.
 (Anm.: Abs. 28 wurde nicht vergeben)
 (29) Die §§ 1159 Abs. 6 und 1164a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2025 treten mit 1. Jänner 2026 in Kraft. § 1159 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2025 gilt für zu diesem Zeitpunkt aufrechte freie Dienstverhältnisse mit der Maßgabe, dass eine mit Ablauf des 31. Dezember 2025 bestehende, von § 1159 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2025 abweichende Vereinbarung aufrecht bleibt. § 1164a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2025 gilt für ab diesem Zeitpunkt abgeschlossene freie Dienstverträge.
 (30) § 879a in der Fassung des Zivilrechtlichen Indexierungs-Anpassungsgesetzes, BGBl. I Nr. 110/2025, tritt mit 1. Jänner 2026 in Kraft und ist auch auf Verträge anzuwenden, die vor diesem Zeitpunkt geschlossen wurden.
@@ -8463,6 +8463,7 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 - 2. Befristet vereinbarte abweichende Regelungen können durch Kollektivvertrag rechtswirksam auch nach dem 30. Juni 2025 verlängert werden.
 - 3. Sieht ein Kollektivvertrag rechtswirksam kürzere Kündigungsfristen und abweichende Kündigungstermine vor, können innerhalb desselben fachlichen und persönlichen Geltungsbereichs durch dieselben Kollektivvertragsparteien oder deren Rechtsnachfolger auch nach dem 30. Juni 2025 abweichende Regelungen von § 1159 Abs. 2 und 4 festgelegt werden; diese dürfen jedoch für den Dienstnehmer nicht ungünstiger sein als die vorherige Regelung.
 (31) Die §§ 207a, 212 und 225a in der Fassung des Bundesgesetzes BGBl. I Nr. 40/2026 treten mit 12. Juni 2026 in Kraft und sind auf minderjährige Kinder anzuwenden, die nach dem 11. Juni 2026 im Inland angetroffen werden.
+(31) Die §§ 569, 577, 589 und 723 in der Fassung des Budgetbegleitgesetzes 20272028, BGBl. I Nr. 62/2026, treten mit 1. August 2026 in Kraft; § 581 samt Überschrift und § 582 treten mit Ablauf des 31. Juli 2026 außer Kraft. Die Gültigkeit der vor dem 1. August 2026 nach diesen Bestimmungen errichteten und bei Gericht hinterlegten letztwilligen Anordnungen bleibt von den Änderungen unberührt.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40065249","since":"2005-06-10"} -->

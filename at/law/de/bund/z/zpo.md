@@ -4813,7 +4813,7 @@ in der Ediktsdatei zu veröffentlichen.
 § 635. Der Beitritt eines Verbrauchers zu einer Verbandsklage auf Abhilfe hemmt die Verjährung des im Beitritt geltend gemachten Anspruchs. Der Beitritt hemmt den Ablauf von Verjährungsfristen rückwirkend mit dem Zeitpunkt der Einbringung der Verbandsklage auf Abhilfe bei Gericht. Nach Zurückweisung einer Verbandsklage auf Abhilfe verbleibt einem Verbraucher, der mit einem Anspruch bereits beigetreten war, jedenfalls noch eine Frist von drei Monaten ab Rechtskraft der Zurückweisungsentscheidung, um den Anspruch in einem Einzelverfahren oder durch Beitritt zu einer Verbandsklage geltend machen.
 
 ## § 636
-<!-- {"label":"§ 636","id":"NOR40273754","since":"2025-12-30","amended_by":"BGBl. I Nr. 112/2025"} -->
+<!-- {"label":"§ 636","id":"NOR40279839","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Siebenter Teil**
 **Schlussbestimmungen**
@@ -4837,6 +4837,7 @@ in der Ediktsdatei zu veröffentlichen.
 (4) Der Fünfte Abschnitt des Sechsten Theils, die Überschrift des Siebenden Teils, Bezeichnung und Überschrift des § 636 sowie § 637 samt Überschrift in der Fassung der Verbandsklagen-Richtlinie- Umsetzungs-Novelle, BGBl. I Nr. 85/2024, treten mit dem auf die Kundmachung folgenden Tag in Kraft. Der Fünfte Abschnitt des Sechsten Theils ist auf Verfahren anzuwenden, in denen die Klage nach dem Tag der Kundmachung eingebracht wird. Mit dieser Novelle wird die Richtlinie 2020/1828/EU des Europäischen Parlaments und des Rates über Verbandsklagen zum Schutz der Kollektivinteressen der Verbraucher und zur Aufhebung der Richtlinie 2009/22/EG, ABl. Nr. L 409 vom 4. Dezember 2022 S. 1, umgesetzt
 (5) § 121 Abs. 3 sowie § 291a Abs. 2 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit dem der Kundmachung folgenden Tag in Kraft. § 320 Z 3 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
 (6) § 528 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2025 tritt mit 1. Jänner 2026 in Kraft und tritt mit Ablauf des 31. Dezember 2033 außer Kraft.
+(7) § 501 Abs. 1, § 517 Abs. 1 und § 518 Abs. 3 in der Fassung des Budgetbegleitgesetzes 20272028, BGBl. I Nr. 62/2026, treten mit 1. Jänner 2027 in Kraft und sind anzuwenden, wenn das Datum der Entscheidung erster Instanz nach dem 31. Dezember 2026 liegt.
 
 ## § 637
 <!-- {"label":"§ 637","id":"NOR40263876","since":"2024-07-18","amended_by":"BGBl. I Nr. 85/2024"} -->
