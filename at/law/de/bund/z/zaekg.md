@@ -1396,7 +1396,7 @@ sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzusch
 § 125. Für Disziplinarvergehen von Angehörigen des zahnärztlichen Berufs, hinsichtlich derer mit Ablauf des 31. Dezember 2005 keine Verfolgungshandlung gesetzt oder kein Einleitungsbeschluss gefasst wurde, wird der Fortlauf der Verjährungsfrist gemäß § 56 Abs. 1 vom 1. Jänner 2006 bis zur Konstituierung der Disziplinarorgane erster Instanz nach den Bestimmungen dieses Bundesgesetzes, spätestens bis 30. Juni 2006, gehemmt.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40271183","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 126","id":"NOR40279046","since":"2026-07-30","amended_by":"BGBl. I Nr. 64/2026"} -->
 
 **2. Abschnitt**
 **Schlussbestimmungen**
@@ -1419,12 +1419,14 @@ sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzusch
 (12) Mit 1. Juli 2018 tritt § 9 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 in Kraft.
 (13) § 3 Abs. 1a und § 10 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2022 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig tritt § 10 Abs. 1 Z 2 außer Kraft.
 (14) § 11 Abs. 3, § 20 Abs. 1 Z 1, 1a, 4 und 12, § 20 Abs. 4 Z 1, 4 und 5 sowie § 50 Abs. 1, 1a und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 201/2022 treten mit 1. Dezember 2022 in Kraft.
-(15) § 20 Abs. 1 Z 12 und Abs. 4 Z 2 sowie § 52 samt Überschrift treten mit Ablauf des 30. Juni 2026 außer Kraft.
+(15) § 20 Abs. 1 Z 12 und Abs. 4 Z 2 sowie § 52 samt Überschrift treten mit Ablauf des 30. Juni 2026 außer Kraft. Bis längstens 31. Dezember 2027 ist die aufgrund der gemäß § 52 in der Fassung vor der Novelle BGBl. I Nr. 201/2022 erlassene Verordnung der Österreichischen Zahnärztekammer anzuwenden und die Evaluierung gemäß § 50 in der Fassung vor der Novelle BGBl. I Nr. 64/2026 im übertragenen Wirkungsbereich durchzuführen.
 (16) § 7 Abs. 4, § 37 Abs. 1 Z 4, § 55 Abs. 6 und § 72 Abs. 3 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (17) § 20 Abs. 1 Z 12 und 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2023 tritt mit 1. September 2023 in Kraft.
 (18) § 19 Abs. 1 Z 3, § 22 Z 6 und 7, § 55 Abs. 1 Z 1, § 61 Abs. 4, § 62 Abs. 2 Z 1 und Abs. 3 sowie § 109 Abs. 6 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 195/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (19) Die Mitglieder des Disziplinarrats, die vor Inkrafttreten der Novelle BGBl. I Nr. 195/2023 bestellt worden sind, behalten für die laufende Funktionsperiode ihre Funktion.
 (20) Das Inhaltsverzeichnis, § 4 samt Überschrift, § 5 Abs. 1 und 2 und § 110 Abs. 1 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
+(21) Das Inhaltsverzeichnis und § 19 Abs. 1 Z 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2026 treten mit 1. Juli 2026 in Kraft; gleichzeitig tritt § 51 samt Überschrift außer Kraft.
+(22) § 50 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2026 tritt mit 1. Jänner 2028 in Kraft.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR40271184","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
