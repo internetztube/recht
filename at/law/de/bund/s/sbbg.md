@@ -183,7 +183,7 @@ Das Amt für Betrugsbekämpfung kann – auch nachträglich – vorsehen, dass e
 - 6. des § 9 der Bundesminister für Arbeit, Soziales und Konsumentenschutz.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40273382","since":"2025-12-30","amended_by":"BGBl. I Nr. 107/2025"} -->
+<!-- {"label":"§ 12","id":"NOR40280116","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Inkrafttreten**
 § 12. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2016 in Kraft.
@@ -192,3 +192,4 @@ Das Amt für Betrugsbekämpfung kann – auch nachträglich – vorsehen, dass e
 (4) § 3 Abs. 2 Z 1, § 4 Abs. 3, § 5 Abs. 2 Z 5, § 6 Abs. 1 samt Überschrift, § 7, § 8 Abs. 2, Abs. 3 Z 2 und 3, Abs. 4, Abs. 7 bis 9, Abs. 11 und Abs. 12 Z 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft. § 5 Abs. 2 Z 3 tritt mit Ablauf des 30. Juni 2020 außer Kraft.
 (5) § 3 Abs. 2 und 3, § 4 Abs. 3, § 5 Abs. 1, 2, 5 und 7, § 6, § 7, § 8 Abs. 1 bis 5, 7 und 10, § 8a samt Überschrift, § 9 und § 11 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2024 treten mit 1. September 2024 in Kraft. Das AMS hat spätestens ab 1. Juli 2025 die Datenbank nach § 5 zu nutzen.
 (6) § 3 Abs. 2 Z 5 bis 7, § 8 Abs. 1 Z 2, Abs. 3 Z 6 und Abs. 12 Z 5, § 8a Abs. 1 Schlussteil und Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2025 treten mit 1. Jänner 2026 in Kraft.
+(7) § 5 Abs. 2, § 7, § 9 samt Überschrift, § 9a samt Überschrift sowie § 11 Z 2 und 6 in der Fassung des Budgetbegleitgesetzes 20272028, BGBl. I Nr. 62/2026, treten mit 1. Jänner 2027 in Kraft.

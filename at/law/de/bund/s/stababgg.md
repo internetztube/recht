@@ -93,7 +93,7 @@ language_status: "official"
 § 8. Die Erhebung der Stabilitätsabgabe obliegt dem Finanzamt für Großbetriebe.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40268873","since":"2025-03-19","amended_by":"BGBl. I Nr. 7/2025"} -->
+<!-- {"label":"§ 9","id":"NOR40279861","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Inkrafttreten**
 § 9. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2011 in Kraft.
@@ -107,6 +107,7 @@ language_status: "official"
 (9) § 10 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2016 tritt mit 1. Jänner 2017 in Kraft und ist, wenn ein Kreditinstitut § 5 Abs. 1 Z 4 in Anspruch nimmt, bereits bei der Körperschaftsteuerveranlagung für das Jahr 2016 anzuwenden.
 (10) § 5 Abs. 1 Z 3 und Z 4 und § 8, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 treten mit 1. Juli 2020 in Kraft.
 (11) § 3, § 4 Z 1 und 2, § 5 Abs. 1 sowie § 10 Abs. 1, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025, treten mit 1. Jänner 2025 in Kraft und sind erstmals für Zahlungen anzuwenden, die für Abgabenschulden geleistet werden, die nach dem 31. Dezember 2024 entstehen. §§ 7a,7b und § 10 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. xx/2025, treten mit 1. Jänner 2025 außer Kraft.
+(12) § 3 und § 5 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2027-2028, BGBl. I Nr. 62/2026, treten mit 1. Jänner 2027 in Kraft und sind erstmals für Zahlungen anzuwenden, die für Abgabenschulden geleistet werden, die nach dem 31. Dezember 2026 entstehen. § 4 Z 1 und 2 in der Fassung des genannten Bundesgesetzes tritt mit 1. Jänner 2030 in Kraft und ist erstmals für Zahlungen anzuwenden, die für Abgabenschulden geleistet werden, die nach dem 31. Dezember 2029 entstehen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40268875","since":"2025-03-19","amended_by":"BGBl. I Nr. 7/2025"} -->
