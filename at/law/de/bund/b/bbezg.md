@@ -281,7 +281,7 @@ in die vom Organ ausgewählte Pensionskasse oder an ein von ihm ausgewähltes Ve
 - 2. hinsichtlich der übrigen Organe mit Ausnahme des Bundeskanzlers und deren Hinterbliebenen der Bundeskanzler, hinsichtlich des Bundeskanzlers und dessen Hinterbliebenen der Vizekanzler.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40273460","since":"2025-12-31","amended_by":"BGBl. I Nr. 120/2025"} -->
+<!-- {"label":"§ 21","id":"NOR40279075","since":"2026-07-30","amended_by":"BGBl. I Nr. 72/2026"} -->
 
 **Inkrafttreten**
 § 21. (1) Dieses Bundesgesetz tritt mit 1. August 1997 in Kraft.
@@ -310,6 +310,7 @@ in die vom Organ ausgewählte Pensionskasse oder an ein von ihm ausgewähltes Ve
 (21) Die in § 2 Abs. 2 vorgesehene Anpassung des Ausgangsbetrages gemäß § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997, entfällt bis 31. Dezember 2024 für Bezüge der in § 3 Abs. 1 Z 1 bis 11 genannten Organe. Für Bezüge der in § 3 Abs. 1 Z 12 bis 17 genannten Organe wird bis 31. Dezember 2024 die in § 2 Abs. 2 vorgesehene Anpassung des Ausgangsbetrags um die Hälfte reduziert.
 (22) Die in § 2 Abs. 2 vorgesehene Anpassung des Ausgangsbetrages gemäß § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997, entfällt bis 31. Dezember 2025.
 (23) Die in § 2 Abs. 2 vorgesehene Anpassung des Ausgangsbetrages gemäß § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997, entfällt bis 31. Dezember 2026 für Bezüge der in § 3 Abs. 1 genannten Organe.
+(24) Die in § 2 Abs. 2 vorgesehene Anpassung des Ausgangsbetrages gemäß § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997, entfällt bis 31. Dezember 2027 für die Bezüge der in § 3 Abs. 1 genannten Organe. Stattdessen erfolgt die Anpassung des Ausgangsbetrags ab 1. Jänner 2027 mit dem Anpassungsfaktor 1,01.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40060214","since":"2004-12-01","amended_by":"BGBl. I Nr. 142/2004"} -->
