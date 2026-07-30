@@ -308,12 +308,13 @@ jeweils einschließlich solcher Dienstleistungen, die nach den Anweisungen des V
 (3) Wenn der Verbraucher dem Unternehmer den Mangel innerhalb der Verjährungsfrist anzeigt, kann er den Mangel zeitlich unbeschränkt durch Einrede gegen die Entgeltforderung des Unternehmers geltend machen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40237890","since":"2022-01-01"} -->
+<!-- {"label":"§ 29","id":"NOR40279642","since":"2026-07-30","amended_by":"BGBl. I Nr. 60/2026"} -->
 
 **Inkrafttreten; Übergangsbestimmung**
 § 29. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2022 in Kraft.
 (2) Dieses Bundesgesetz ist auf Verträge über den Kauf von Waren (§ 1 Abs. 1 Z 1) anzuwenden, die nach dem 31. Dezember 2021 geschlossen werden.
 (3) Dieses Bundesgesetz ist mit Ausnahme des § 27 auf die Bereitstellung digitaler Leistungen (§ 1 Abs. 1 Z 2) anzuwenden, die nach dem 31. Dezember 2021 erfolgt. § 27 ist auf Verträge über die Bereitstellung digitaler Leistungen anzuwenden, die nach dem 31. Dezember 2021 geschlossen werden.
+(4) § 6 Abs. 2 Z 5, § 10 Abs. 2a, § 12 Abs. 2a, § 13 Abs. 1a und 2 sowie § 31 in der Fassung des Warenreparaturrichtlinie-Umsetzungsgesetzes, BGBl. I Nr. 60/2026, treten mit 1. Oktober 2026 in Kraft und sind auf Verträge anzuwenden, die nach dem 30. September 2026 geschlossen werden.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40237891","since":"2022-01-01"} -->
@@ -328,8 +329,9 @@ jeweils einschließlich solcher Dienstleistungen, die nach den Anweisungen des V
 § 31. Mit diesem Bundesgesetz werden die Richtlinie (EU) 2019/770 über bestimmte vertragsrechtliche Aspekte der Bereitstellung digitaler Inhalte und digitaler Dienstleistungen, ABl. Nr. L 136 vom 22.5.2019 S. 1, und die Richtlinie (EU) 2019/771 über bestimmte vertragsrechtliche Aspekte des Warenkaufs, zur Änderung der Verordnung (EU) 2017/2394 und der Richtlinie 2009/22/EG sowie zur Aufhebung der Richtlinie 1999/44/EG, ABl. Nr. L 136 vom 22.5.2019 S. 28, umgesetzt.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR40237893","since":"2022-01-01"} -->
+<!-- {"label":"Art. 4","id":"NOR40279644","since":"2026-07-30"} -->
 
 **Artikel 4**
 **Umsetzungshinweis**
-Mit Artikel 2 und 3 dieses Bundesgesetzes werden die Richtlinie (EU) 2019/770 über bestimmte vertragsrechtliche Aspekte der Bereitstellung digitaler Inhalte und digitaler Dienstleistungen, ABl. Nr. L 136 vom 22.5.2019 S. 1, und die Richtlinie (EU) 2019/771 über bestimmte vertragsrechtliche Aspekte des Warenkaufs, zur Änderung der Verordnung (EU) 2017/2394 und der Richtlinie 2009/22/EG sowie zur Aufhebung der Richtlinie 1999/44/EG, ABl. Nr. L 136 vom 22.5.2019 S. 28, umgesetzt.
+**(Anm.: aus BGBl. I Nr. 60/2026, zu den §§ 6, 10, 12, 13 und 31, BGBl. I Nr. 175/2021)**
+Mit Artikel 1, 2 und 3 dieses Bundesgesetzes wird die Richtlinie (EU) 2024/1799 über gemeinsame Vorschriften zur Förderung der Reparatur von Waren und zur Änderung der Verordnung (EU) 2017/2394 und der Richtlinien (EU) 2019/771 und (EU) 2020/1828, ABl. Nr. L 2024/1799 vom 10.07.2024, umgesetzt.
