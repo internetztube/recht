@@ -28,7 +28,7 @@ Dies gilt auch für Sonderzahlungen.
 (5) Bezugsberechtigte von Ruhe- und Versorgungsgenüssen aus direkten Leistungszusagen von Tochtergesellschaften der Gesellschaft, die der Kontrolle des Rechnungshofs unterliegen, haben, soweit ihre Ruhe- und Versorgungsgenüsse die Höhe der monatlichen Höchstbeitragsgrundlage (§ 45 ASVG) überschreiten, für jene Anteile, welchen den aus dem ASVG stammenden Teil übersteigen, einen Pensionssicherungsbeitrag an jene Tochtergesellschaft zu leisten, von der sie diese Bezüge beziehen. Dieser Pensionssicherungsbeitrag ist von der auszahlenden Tochtergesellschaft einzubehalten, seine Höhe bestimmt sich nach Abs. 4.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40192557","since":"2018-08-01","amended_by":"BGBl. I Nr. 53/2017"} -->
+<!-- {"label":"§ 2","id":"NOR40279915","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 § 2. (1) (Verfassungsbestimmung) Die ÖBFA hat im Namen und auf Rechnung des Bundes folgende Aufgaben unter Beachtung der in § 2 BHG festgelegten Ziele zu besorgen:
 - 1. Die Aufnahme von Finanzschulden des Bundes,
@@ -43,6 +43,7 @@ Dies gilt auch für Sonderzahlungen.
 (Anm.: Z 8 durch Art. 2 § 2 Abs. 3 Z 26, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt.)
 - 9. die Veranlagung der Mittel für die Siedlungswasserwirtschaft gemäß § 7 Abs. 4 FAG 1993,
 - 10. (Verfassungsbestimmung) die Aufnahme von Schulden, den Abschluß von Währungstauschverträgen und die Durchführung von Veranlagungen für sonstige Rechtsträger und Sonderkonten des Bundes nach Aufforderung des Bundesministers für Finanzen.
+(1a) Die von der ÖBFA im Namen und auf Rechnung des Bundes begebenen Bundeswertpapiere müssen zum Zeitpunkt der Begebung nicht an einen Dritten übertragen werden und können ohne Gegenleistung begeben werden. Die Bundeswertpapiere und der Anteil der Forderung, der nicht an einen Dritten übertragen wurde, bestehen rechtsgültig ab dem Zeitpunkt der Begebung. Solange die ÖBFA im Namen und auf Rechnung des Bundes diese Bundeswertpapiere hält, bleiben alle damit verbrieften Rechte aufgehoben, bis das Bundeswertpapier an einen Dritten übertragen wird.
 (2) Die ÖBFA hat sich nach Aufforderung des Bundesministers für Finanzen gutachtlich zu sonstigen Kreditoperationen mit Auswirkungen auf den Bundeshaushalt sowie zum Risikomanagement und zum Finanzcontrolling beim Bund zu äußern. Alle anderen Einheiten des Sektors Staat (S. 13) gemäß Europäischem System Volkswirtschaftlicher Gesamtrechnungen (ESVG) sowie Rechtsträger, die jeweils im überwiegenden unmittelbaren oder mittelbaren Eigentum dieser Einheiten oder des Bundes stehen oder jeweils durch von ihnen bestellte Organe verwaltet oder beaufsichtigt werden, können sich nach Aufforderung des Bundesministers für Finanzen im Zusammenhang mit Finanzinstrumenten, dem Risikomanagement und dem Finanzcontrolling von der ÖBFA beraten lassen.
 (3) Die ÖBFA hat die Durchführung von Kreditoperationen gemäß § 5 Abs. 1 des Binnenschifffahrtsfondsgesetzes, BGBl. I Nr. 69/2000, zu besorgen.
 (4) Die ÖBFA hat nach Aufforderung durch den Bundesminister für Finanzen im Namen und auf Rechnung des Bundes unter Beachtung der Ziele gemäß § 2 des Bundeshaushaltsgesetzes 2013 (BHG 2013), BGBl. I Nr. 139/2009, für Rechtsträger des Sektors 1314 (Sozialversicherung) gemäß Europäischem System Volkswirtschaftlicher Gesamtrechnungen (ESVG) sowie für Länder gegen Kostenersatz
@@ -149,7 +150,7 @@ Die Entscheidung, ob die Länder oder Rechtsträger bezüglich der Angelegenheit
 § 10. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40269845","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 11","id":"NOR40279916","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 § 11. (1) § 2 tritt mit 1. Jänner 1993 in Kraft.
 (2) § 2 in der Fassung des Bundesgesetzes BGBl. Nr. 185/1993 tritt mit 1. Jänner 1993 in Kraft.
@@ -166,6 +167,7 @@ Die Entscheidung, ob die Länder oder Rechtsträger bezüglich der Angelegenheit
 (13) Die §§ 2c bis 2e in der Fassung des Bundesgesetzes BGBl. I Nr. 236/2021 treten gleichzeitig mit dem Vertrag zur Einrichtung des Europäischen Stabilitätsmechanismus (ESM-Vertrag), in der Fassung der Kundmachung BGBl. III Nr. XX/20XX in Kraft.
 (14) Abweichend von § 2c Abs. 2 können Emissionsbedingungen gemäß § 2c Abs. 1 bis zum Ende des auf den Zeitpunkt des Inkrafttretens des Vertrages zur Einrichtung des Europäischen Stabilitätsmechanismus (ESM-Vertrag), in der Fassung der Kundmachung BGBl. III Nr. XX/20XX, folgenden Monats, Umschuldungsklauseln enthalten, die dem Vertrag zur Einrichtung des Europäischen Stabilitätsmechanismus (ESM-Vertrag), in der Fassung der Kundmachung BGBl. III Nr. 138/2012 entsprechen.
 (15) § 9b samt Überschrift in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(16) § 2 Abs. 1a in der Fassung des Budgetbegleitgesetzes 20272028, BGBl. I Nr. 62/2026, tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195164","since":"2017-07-27"} -->
