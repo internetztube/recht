@@ -2169,7 +2169,7 @@ begeht eine Standespflichtverletzung.
 (3) Die Organe der Schiedsgerichte sind bei der Ausübung ihrer Funktion unabhängig und an keine Weisungen gebunden.
 
 ## § 189
-<!-- {"label":"§ 189","id":"NOR40277143","since":"2026-04-24","amended_by":"BGBl. I Nr. 23/2026"} -->
+<!-- {"label":"§ 189","id":"NOR40280325","since":"2026-07-30","amended_by":"BGBl. I Nr. 63/2026"} -->
 
 **XIII. Hauptstück**
 **Inkrafttreten und Übergangsbestimmungen ab 2015**
@@ -2198,6 +2198,11 @@ begeht eine Standespflichtverletzung.
 (19) § 117a Abs. 2 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, tritt mit 1. Juli 2025 in Kraft. § 117a Abs. 2 in der Fassung vor dem genannten Bundesgesetz ist auf Personen, die bis spätestens 30. Juni 2025 einen Antrag auf Zulassung zur Gerichtspraxis gestellt und zum Zeitpunkt der Antragstellung alle Zulassungsvoraussetzungen nach § 1 Abs. 1 und § 2 des Rechtspraktikantengesetzes erfüllt haben, weiter anzuwenden; dies gilt auch im Fall späterer Unterbrechungen der Gerichtspraxis.
 (20) § 154 Abs. 3 und § 161 Abs. 5 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
 (21) § 117a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2026 tritt mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft.
+(22) § 67 Abs. 1, § 70, § 75 Abs. 1 und 2, § 96 Abs. 1, § 111 Abs. 1 in der Fassung des Budgetbegleitgesetzes 20272028, BGBl. I Nr. 62/2026, treten mit 1. August 2026 in Kraft; § 73 Abs. 3 und § 74 sowie § 111 Abs. 2 treten mit Ablauf des 31. Juli 2026 außer Kraft. Die Gültigkeit der vor dem 1. August 2026 nach diesen Bestimmungen errichteten und bei einem Notar hinterlegten letztwilligen Anordnungen bleiben von den Änderungen unberührt.
+(23) In der Fassung des Bundesgesetzes BGBl. I Nr. 63/2026 treten
+- 1. § 79 Abs. 2b und § 140a Abs. 2 Z 8 mit 1. August 2026 und
+- 2. § 140h Abs. 4 Z 4a mit 1. Dezember 2026
+in Kraft. § 79 Abs. 2b ist auf Beurkundungen anzuwenden, die nach dem 31. Juli 2026 vorgenommen werden.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40196785","since":"2017-09-16"} -->
