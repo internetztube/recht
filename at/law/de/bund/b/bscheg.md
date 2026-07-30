@@ -13,7 +13,7 @@ language_status: "official"
 # Bauarbeiter-Schlechtwetterentschädigungsgesetz 1957
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40263565","since":"2024-11-01","amended_by":"BGBl. I Nr. 120/2024"} -->
+<!-- {"label":"§ 1","id":"NOR40279684","since":"2026-07-30","amended_by":"BGBl. I Nr. 66/2026"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen zur Schlechtwetterentschädigung**
@@ -34,6 +34,8 @@ Brunnenmeisterbetriebe.
 (3) Der Geltungsbereich dieses Bundesgesetzes erstreckt sich auch auf Arbeiten, die von öffentlich-rechtlichen Körperschaften sowie den von diesen verwalteten Anstalten, Stiftungen und Fonds in Eigenregie durchgeführt werden, soweit diese Arbeiten ihrer Art nach in die Gewerbeberechtigung eines der im Abs. 1 angeführten Betriebe fallen würden. Güterwegebauten, die von öffentlich-rechtlichen Körperschaften mit eigenen land- und fortwirtschaftlichen Arbeitskräften in Eigenregie durchgeführt werden, fallen jedoch nicht unter den Geltungsbereich dieses Bundesgesetz.
 (4) Wenn Arbeitnehmer in anderen als den im Abs. 1 angeführten Betrieben in ähnlicher Weise arbeitsbehindernden Einwirkungen durch Schlechtwetter ausgesetzt sind, die die Gewährung einer Schlechtwetterentschädigung notwendig machen, sind diese Betriebe durch Verordnung des des Bundesministers für Wirtschaft und Arbeit in den Geltungsbereich dieses Bundesgesetzes einzubeziehen.
 (5) Arbeitskräfteüberlassungsbetriebe fallen bezüglich jener Arbeitnehmer in den Geltungsbereich dieses Bundesgesetzes, die an Betriebe gemäß Abs. 1 überlassen werden.
+(6) Die Bestimmungen dieses Bundesgesetzes finden keine Anwendung auf Betriebe, die über eine unbeschränkte oder eingeschränkte Gewerbeberechtigung Metalltechnik im Sinne der Gewerbeordnung 1994 – GewO 1994, BGBl. Nr. 194/1994, verfügen. Zur Abgrenzung des Gewerbeumfangs und der damit verbundenen Tätigkeiten sind die Verordnung der Bundesministerin für Digitalisierung und Wirtschaftsstandort, mit der Ausbildungsvorschriften und eine Prüfungsordnung für den Lehrberuf Metalltechnik erlassen wird, Metalltechnik-Ausbildungsordnung, BGBl. II Nr. 97/2022 in der Fassung BGBl. II Nr. 314/2022, sowie die mit 31. August 2024 in Kraft getretene Verordnung der Bundesinnung der Metalltechniker über die Meisterprüfung für das Handwerk Metalltechnik für Metall- und Maschinenbau (Metalltechnik für Metall- und Maschinenbau – Meisterprüfungsordnung) maßgeblich. Ferner finden die Bestimmungen dieses Bundesgesetzes im Rahmen von auftragsbezogenen Ergänzungsarbeiten bei vorgehängten hinterlüfteten Fassaden keine Anwendung, auch wenn es sich um Tätigkeiten der in Abs. 1, 1a, 2, 2a und 3 des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes – BUAG, BGBl. Nr. 414/1972, aufgezählten Betriebsarten handelt.
+(7) Die Bestimmungen dieses Bundesgesetzes finden Anwendung auf Metalltechnikbetriebe, die vorgehängte hinterlüftete Fassaden errichten, sofern die Fassadenelemente bei Naturstein, Kunststein oder Beton eine Materialstärke von 2 cm überschreiten, bei Faserzement eine Materialstärke bis zu 0,7 cm aufweisen oder eine maximale Flächengröße von 0,25 m² aufweisen (Wandschindel), die Fassadenelemente aus Holz montieren, die auftragsbezogen ausschließlich von einem anderen Betrieb hergestellte Sandwichpaneele montieren, die auftragsbezogen ausschließlich kleinformatige Metallplatten, die üblicherweise auf dem Dach verwendet werden und eine maximale Flächengröße von 0,25 m² aufweisen, auch auf der Fassade montieren, sofern diese nicht Teil einer vorgehängten hinterlüfteten Fassade sind.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40263567","since":"2024-11-01","amended_by":"BGBl. I Nr. 120/2024"} -->
@@ -196,7 +198,7 @@ Brunnenmeisterbetriebe.
 (8) Die §§ 1 Abs. 4, 4 Abs. 5 und 7, 8 Abs. 2, 12 Abs. 5, 6 und 8 sowie 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2004 treten mit 1. August 2004 in Kraft.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40263568","since":"2024-07-23","amended_by":"BGBl. I Nr. 120/2024"} -->
+<!-- {"label":"§ 19","id":"NOR40279687","since":"2026-07-30","amended_by":"BGBl. I Nr. 66/2026"} -->
 
 **Inkrafttreten**
 § 19. (1) § 12 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/1998 tritt mit 1. Juli 1998 in Kraft. Für das Kalenderjahr 1998 ist der Pauschalbetrag gemäß § 12 Abs. 5 letzter Satz gesondert unter Berücksichtigung bereits einbehaltener Einhebungsvergütungen festzusetzen.
@@ -217,3 +219,4 @@ Brunnenmeisterbetriebe.
 (16) § 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2020 tritt mit 1. Jänner 2021 in Kraft.
 (17) § 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2021 tritt mit 1. Jänner 2022 in Kraft. § 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2021 tritt rückwirkend mit 1. Jänner 2021 in Kraft. § 20 samt Überschrift tritt mit 1. Jänner 2022 außer Kraft. Die Abschnittsbezeichnungen vor § 1, nach § 12 und vor § 13, § 12a sowie § 12b in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2021 treten mit 1. April 2021 in Kraft. § 12b in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2021 ist auf Entsendungen und Überlassungen anzuwenden, die nach dem 31. März 2021 begonnen haben.
 (18) § 1 Abs. 1 und 5, § 2 lit. c, § 2a sowie § 12 Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2024 treten mit 1. November 2024 in Kraft.
+(19) § 12 Abs. 7 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2026 tritt mit 1. August 2026 in Kraft. § 1 Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2026 tritt mit dem der Kundmachung folgenden Tag in Kraft. § 4 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2026 tritt mit 1. November 2026 in Kraft. Betriebe, die unter § 40 Abs. 52 BUAG fallen, können für Zeiträume, in denen das BUAG nicht mehr zur Anwendung kommt, keine Rückerstattung nach § 8 beantragen. Für diese Zeiträume entfällt auch die Beitragspflicht nach § 12 Abs. 4.
