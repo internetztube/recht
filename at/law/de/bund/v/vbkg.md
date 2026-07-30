@@ -234,7 +234,7 @@ zur Verfügung gestellten Informationen zu erfolgen. Die zentrale Verbindungsste
 betraut.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40280294","since":"2026-07-29","amended_by":"BGBl. I Nr. 59/2026"} -->
+<!-- {"label":"§ 14","id":"NOR40280297","since":"2026-07-30","amended_by":"BGBl. I Nr. 60/2026"} -->
 
 **Inkrafttreten**
 § 14. (1) Dieses Bundesgesetz tritt mit 29. Dezember 2006 in Kraft.
@@ -247,6 +247,7 @@ betraut.
 (8) Z 2 lit c des Anhangs in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2022 tritt mit 7. Juni 2023 in Kraft.
 (9) Z 1 lit. d und g sowie Z 3 lit. b und k des Anhangs in der Fassung des Verbraucherrechts-Änderungsgesetzes 2026, BGBl. I Nr. 59/2026, treten mit 27. September 2026 in Kraft.
 (10) Z 1 lit. c, e und i sowie Z 3 lit. f und i des Anhangs in der Fassung des Verbraucherkreditrechts-Änderungsgesetzes 2026, BGBl. I Nr. 36/2026, treten mit 20. November 2026 in Kraft.
+(11) Z 1 lit. n und o sowie Z 3 lit. j des Anhangs in der Fassung des Warenreparaturrichtlinie-Umsetzungsgesetzes, BGBl. I Nr. 60/2026, treten mit 1. Oktober 2026 in Kraft.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40081269","since":"2006-12-29"} -->
@@ -255,12 +256,12 @@ betraut.
 § 15. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR40245519","since":"2022-07-20"} -->
+<!-- {"label":"Art. 4","id":"NOR40280300","since":"2026-07-30"} -->
 
 **Artikel 4**
 **Umsetzungshinweis**
-**(Anm.: aus BGBl. I Nr. 109/2022, zu den §§ 5, 14 und Anl. 1, BGBl. I Nr. 148/2006)**
-Mit Artikel 1, 2 und 3 dieses Bundesgesetzes wird die Richtlinie (EU) 2019/2161 zur Änderung der Richtlinien 93/13/EWG, 98/6/EG, 2005/29/EG und 2011/83/EU zur besseren Durchsetzung und Modernisierung der Verbraucherschutzvorschriften der Union, ABl. Nr. L 328 vom 18.12.2019 S. 7, umgesetzt.
+**(Anm.: aus BGBl. I Nr. 60/2026, zu Anlage 1, BGBl. I Nr. 148/2006)**
+Mit Artikel 1, 2 und 3 dieses Bundesgesetzes wird die Richtlinie (EU) 2024/1799 über gemeinsame Vorschriften zur Förderung der Reparatur von Waren und zur Änderung der Verordnung (EU) 2017/2394 und der Richtlinien (EU) 2019/771 und (EU) 2020/1828, ABl. Nr. L 2024/1799 vom 10.07.2024, umgesetzt.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40245518","since":"2023-06-07","amended_by":"BGBl. I Nr. 109/2022"} -->
