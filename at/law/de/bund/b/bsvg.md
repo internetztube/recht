@@ -3113,12 +3113,12 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 § 149t. Die Bestimmungen über die Witwen(Witwer)rente nach den §§ 149o bis 149q und 149s sind auf hinterbliebene eingetragene Partner/Partnerinnen und eingetragene Partnerschaften nach dem EPG sinngemäß anzuwenden. Für den Anspruch auf Witwen(Witwer)rente sind Zeiten der eingetragenen Partnerschaft nach dem EPG und Zeiten der Ehe mit ein und derselben Person zusammenzurechnen.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR40125279","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 150","id":"NOR40280107","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **ABSCHNITT V**
 **Rehabilitation und Maßnahmen der Gesundheitsvorsorge**
 **Aufgaben der Rehabilitation**
-§ 150. (1) Der Versicherungsträger trifft Vorsorge für die Rehabilitation von Versicherten und Beziehern einer Pension aus dem Versicherungsfall der Erwerbsunfähigkeit, deren Arbeitskraft infolge einer körperlichen, geistigen oder psychischen Beeinträchtigung herabgesunken ist.
+§ 150. (1) Der Versicherungsträger trifft Vorsorge für die Rehabilitation von Versicherten und Beziehern einer Pension aus dem Versicherungsfall der Erwerbsunfähigkeit, deren Arbeitskraft infolge einer körperlichen, geistigen oder psychischen Beeinträchtigung herabgesunken ist. Für Bezieher/innen einer Pension aus dem Versicherungsfall des Alters umfasst die Rehabilitation ausschließlich Maßnahmen der medizinischen Rehabilitation gemäß § 152 Abs. 1 Z 1 und 1a BSVG.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 111/2010)
 (3) Die Rehabilitation umfaßt medizinische und berufliche Maßnahmen und, soweit dies zu ihrer Ergänzung erforderlich ist, soziale Maßnahmen mit dem Ziel, die zu rehabilitierenden Personen bis zu einem solchen Grad ihrer Leistungsfähigkeit herzustellen oder wiederherzustellen, der sie in die Lage versetzt, im beruflichen und wirtschaftlichen Leben und in der Gemeinschaft einen ihnen angemessenen Platz möglichst dauernd einnehmen zu können.
 (4) Die Gewährung von Maßnahmen zur Festigung der Gesundheit bzw. von Maßnahmen der Gesundheitsvorsorge (§§ 100 und 161) zählt nicht zu den Aufgaben der Rehabilitation.
@@ -6021,6 +6021,33 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 
 **Schlussbestimmung zu Art. 3 des Bundesgesetzes BGBl. I Nr. 45/2026**
 § 420. § 163a Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2026 tritt mit 1. September 2026 in Kraft.
+
+## § 421
+<!-- {"label":"§ 421","id":"NOR40280109","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
+
+**Pensionsanpassung 2027**
+§ 421. (1) Abweichend von § 46 Abs. 1 erster Satz sowie Abs. 2 und 2a ist die Pensionserhöhung für das bzw. im Kalenderjahr 2027 nicht mit dem Anpassungsfaktor, sondern wie folgt vorzunehmen: Das Gesamtpensionseinkommen (Abs. 2) ist zu erhöhen
+- 1. wenn es nicht mehr als 6 930 € monatlich beträgt, um 2,95%;
+- 2. wenn es über 6 930 € monatlich beträgt, um 204,44 €.
+Auf den so ermittelten Erhöhungsbetrag ist § 46 Abs. 1a erster Satz entsprechend anzuwenden.
+(2) Das Gesamtpensionseinkommen einer Person ist die Summe aller ihrer Pensionen aus der gesetzlichen Pensionsversicherung, auf die nach den am 31. Dezember 2026 in Geltung gestandenen Vorschriften Anspruch bestand, jedoch vor Anwendung von Ruhens- und Wegfallsbestimmungen sowie der Bestimmungen nach § 51 Abs. 2 Z 2 dritter und vierter Satz. Ausgenommen sind Kinderzuschüsse, die Ausgleichszulage, der Bonus nach § 147a, befristete Pensionen, deren Anspruchsdauer mit Ablauf des 31. Dezember 2026 endet, sowie Hinterbliebenenpensionen, für die sich am 31. Dezember 2026 durch die Anwendung des § 136 Abs. 2 oder 6a kein Auszahlungsbetrag ergibt. Als Teil des Gesamtpensionseinkommens gelten auch alle Leistungen, die vom Sonderpensionenbegrenzungsgesetz, BGBl. I Nr. 46/2014, erfasst sind, wenn die pensionsbeziehende Person am 31. Dezember 2026 darauf Anspruch hat. Zum Gesamtpensionseinkommen sind heranzuziehen:
+- 1. eine Hinterbliebenenpension in der Höhe, in der sie im Dezember 2026 bei Zutreffen der Voraussetzungen unter Berücksichtigung einer Erhöhung nach § 136 Abs. 6 oder einer Verminderung nach § 136 Abs. 6a gebührt hat;
+- 2. eine Erwerbsunfähigkeitspension in der Höhe, in der sie im Dezember 2026 bei Zutreffen der Voraussetzungen unter Berücksichtigung einer sich nach § 123 Abs. 5 und 6 ergebenden Anteilspension gebührt hat;
+- 3. eine Teilpension nach § 4a APG in der Höhe, die sich bei Teilung der Teilpension durch jenen Faktor ergibt, der dem prozentuellen Ausmaß der Arbeitszeitreduktion nach § 4a Abs. 3 APG entspricht.
+Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach dem Bundestheaterpensionsgesetz, BGBl. Nr. 159/1958, und nach dem Bundesbahn-Pensionsgesetz, BGBl. I Nr. 86/2001, die im Dezember 2026 gebühren und der Pensionsanpassung zum 1. Jänner 2027 unterliegen.
+(3) Bezieht eine Person eine oder mehrere Pensionen aus der gesetzlichen Pensionsversicherung, die zum Gesamtpensionseinkommen nach Abs. 2 zählen, so ist jede einzelne Pension entweder mit dem Prozentsatz nach Abs. 1 Z 1 oder – im Fall des Abs. 1 Z 2 – mit jenem Prozentsatz zu erhöhen, der dem Anteil von 204,44 € am Gesamtpensionseinkommen entspricht.
+(4) Bei Hinterbliebenenpensionen, für die sich am 31. Dezember 2026 durch die Anwendung des § 136 Abs. 2 oder 6a kein Auszahlungsbetrag ergibt, ist abweichend von den Abs. 1 und 2 die mit dem Hundertsatz von 60 bemessene Pension mit dem Faktor 1,0295 zu vervielfachen.
+(5) Abweichend von § 141 Abs. 2 sind die Ausgleichszulagenrichtsätze einschließlich der Richtsatzerhöhung für Kinder für das Kalenderjahr 2027 mit dem Faktor 1,033 zu vervielfachen.
+(6) Abweichend von § 147a Abs. 9 sind für das Kalenderjahr 2027 die Beträge nach § 147a Abs. 1 bis 6 mit dem Faktor 1,0295 zu vervielfachen.
+(7) Rechtsträger, die Leistungen nach Abs. 2 dritter und letzter Satz auszahlen, haben die Höhe dieser Leistungen dem zuständigen Pensionsversicherungsträger bis zum 31. Dezember 2026 im Wege der zu diesem Zweck beim Dachverband eingerichteten Meldeschiene mitzuteilen. Auf dieselbe Weise hat der Pensionsversicherungsträger sodann diesen Rechtsträgern das Gesamtpensionseinkommen nach Abs. 2 mitzuteilen.
+
+## § 422
+<!-- {"label":"§ 422","id":"NOR40280110","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
+
+**Schlussbestimmungen zu Art. 57 des Bundesgesetzes BGBl. I Nr. 62/2026**
+§ 422. (1) § 150 Abs. 1 in der Fassung des Budgetbegleitgesetzes 20272028, BGBl. I Nr. 62/2026, tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(2) § 24 Abs. 2 zweiter Satz in der Fassung des Budgetbegleitgesetzes 20272028, BGBl. I Nr. 62/2026, tritt mit 1. Jänner 2027 in Kraft.
+(3) § 24d samt Überschrift und § 363 Abs. 4 treten mit Ablauf des 31. Dezember 2026 außer Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
