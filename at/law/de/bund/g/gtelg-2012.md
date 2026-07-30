@@ -951,7 +951,7 @@ zu speichern und ist mit einer Geldstrafe bis zu 3 630 Euro zu bestrafen. Sofern
 (4) Die Zuständigkeit der Datenschutzbehörde bleibt in den Fällen des Abs. 1 und Abs. 2 Z 2 bis 5 unberührt.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40273849","since":"2025-12-24","amended_by":"BGBl. I Nr. 94/2025"} -->
+<!-- {"label":"§ 26","id":"NOR40279069","since":"2026-07-30","amended_by":"BGBl. I Nr. 67/2026"} -->
 
 **Inkrafttreten**
 § 26. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2013 in Kraft.
@@ -988,6 +988,7 @@ zu speichern und ist mit einer Geldstrafe bis zu 3 630 Euro zu bestrafen. Sofern
 (20) § 2 Z 10 lit. e, § 13 Abs. 3 (Einleitungsteil), § 13 Abs. 3 Z 6 und § 28a Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. Nr. I 71/2025 (Anm.: BGBl. I Nr. 71/2025) treten mit dem der Kundmachung folgenden Tag in Kraft, § 13 Abs. 3 Z 4 in der Fassung des Bundesgesetzes BGBl. Nr. I 71/2025 (Anm.: BGBl. I Nr. 71/2025) tritt mit 1. Jänner 2027 in Kraft.
 (21) § 20 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2025 tritt mit 1. Dezember 2025 in Kraft. Aufgrund von § 20 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2025 rechtmäßig auf ELGA unzugänglich gemachte Verweise sind von den Auftragsverarbeitern (Art. 4 Z 8 DSGVO), die die gemäß § 28a Abs. 1 Z 5 geeigneten Datenspeicher und Verweisregister für ELGA betreiben, wieder herzustellen.
 (22) Das Inhaltsverzeichnis sowie § 8a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2025 treten nach Ablauf von neun Monaten nach der Kundmachung dieses Bundesgesetzes mit dem nächstfolgenden Monatsersten in Kraft.
+(23) § 27 Abs. 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2026 tritt rückwirkend mit 1. Juli 2026 in Kraft.
 (__________________
 Anm. 1: gemäß BGBl. II Nr. 340/2023: 5.12.2023)
 
