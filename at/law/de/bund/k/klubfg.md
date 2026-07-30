@@ -42,13 +42,14 @@ language_status: "official"
 (2) Die Summe der Fördermittel eines Klubs gem. § 3 und § 4 Abs. 2, soweit Mitglieder des Bundesrates anspruchsbegründend sind, ist um drei Prozent zu erhöhen, wenn der Anteil der Frauen an den Mitgliedern des Bundesrates, die der selben Bundesratsfraktion angehören, über 40 Prozent liegt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40215565","since":"2019-07-09","amended_by":"BGBl. I Nr. 56/2019"} -->
+<!-- {"label":"§ 5","id":"NOR40279076","since":"2026-07-30","amended_by":"BGBl. I Nr. 74/2026"} -->
 
 § 5. (1) Die Beiträge und Zuwendungen nach den §§ 2 bis 4 unter Berücksichtigung von § 4a sind den Klubs vierteljährlich jeweils im vorhinein anzuweisen.
 (2) Wird ein Klub zu Beginn einer Gesetzgebungsperiode neu gegründet, so sind die Beiträge und Zuwendungen nach den §§ 2 bis 4 unter Berücksichtigung von § 4a mit Wirkung zum Stichtag gemäß Abs. 4 für das laufende Quartal aliquot anzuweisen.
 (3) Erhöht sich die Zahl der Mitglieder eines Klubs während eines Quartals, so ist eine Erhöhung der Beiträge und Zuwendungen nach den §§ 2 bis 4 unter Berücksichtigung von § 4a mit Wirkung zum Stichtag gemäß Abs. 4 für das laufende Quartal aliquot anzuweisen.
 (4) Der Stichtag gemäß Abs. 2 und 3 ist der Tag des Einlangens der Mitteilung des Klubs über die Konstituierung bzw. die Veränderung der Zahl der Mitglieder eines Klubs bei der Präsidentin oder dem Präsidenten des Nationalrates.
 (5) Sinkt die Zahl der Mitglieder eines Klubs während eines Quartals, so erfolgt die Anpassung der Höhe der Beiträge und Zuwendungen nach den §§ 2 bis 4 unter Berücksichtigung von § 4a ab dem Quartal, das dem Tag des Ausscheidens des Mitglieds folgt. Bei einer nächstfolgenden vierteljährlichen Anweisung ist ein allfälliger Übergenuss einzubehalten.
+(6) Bei der Berechnung der Beiträge und Zuwendungen nach den §§ 2 bis 4 unter Berücksichtigung von § 4a für die Jahre 2027 und 2028 sind jeweils die Jahresbruttobezüge einschließlich der Sonderzahlungen heranzuziehen, die den in §§ 2 bis 4 genannten Vertragsbediensteten des Bundes jeweils zum 31. Dezember 2026 gebühren.
 
 ## § 5a
 <!-- {"label":"§ 5a","id":"NOR40245722","since":"2023-01-01","amended_by":"BGBl. I Nr. 142/2022"} -->
@@ -67,20 +68,21 @@ language_status: "official"
 (4) Spenden sind spätestens vier Monate nach Erhalt dem Spender rückzuerstatten. Wenn das nicht möglich ist, sind Spenden unverzüglich an Einrichtungen weiterzuleiten, die mildtätigen oder wissenschaftlichen Zwecken dienen.
 
 ## § 5b
-<!-- {"label":"§ 5b","id":"NOR40253084","since":"2023-06-15","amended_by":"BGBl. I Nr. 57/2023"} -->
+<!-- {"label":"§ 5b","id":"NOR40279077","since":"2026-07-30","amended_by":"BGBl. I Nr. 74/2026"} -->
 
-§ 5b. Der Präsident des Nationalrates hat ein öffentlich einsehbares Verzeichnis (Klubregister) zu führen, das die Namen der parlamentarischen Klubs und die für diese vertretungsbefugten Personen enthält. Die parlamentarischen Klubs haben dem Präsidenten des Nationalrates die hiezu erforderlichen Informationen zur Verfügung zu stellen. Das Klubregister ist in geeigneter Weise im Internet zu veröffentlichen.
+§ 5b. Die Präsidentin oder der Präsident des Nationalrates hat ein öffentlich einsehbares Verzeichnis (Klubregister) zu führen, das die Namen der parlamentarischen Klubs und die für diese vertretungsbefugten Personen enthält. Die parlamentarischen Klubs haben der Präsidentin oder dem Präsidenten des Nationalrates die hiezu erforderlichen Informationen zur Verfügung zu stellen. Das Klubregister ist in geeigneter Weise im Internet zu veröffentlichen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40253083","since":"2023-06-15","amended_by":"BGBl. I Nr. 57/2023"} -->
+<!-- {"label":"§ 6","id":"NOR40279078","since":"2026-07-30","amended_by":"BGBl. I Nr. 74/2026"} -->
 
 § 6. (1) Die §§ 1 bis 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2008 treten mit 28. Oktober 2008 in Kraft. Die §§ 2a, 4a, 5a und 5b treten mit 28. Oktober 2008 außer Kraft.
 (2) § 2 Abs. 1, § 3 und § 4 in der Fassung des Bundesgesetzblattes BGBl. I Nr. 65/2015 treten mit 12. Februar 2015 in Kraft.
 (3) § 4a in der Fassung des Bundesgesetzblattes BGBl. I Nr. 56/2019 tritt mit 1. November 2019 in Kraft.
 (4) § 5a idF BGBl. I Nr. 142/2022 tritt mit 1. Jänner 2023 in Kraft.
 (5) § 5b in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2023 tritt mit 15. Juni 2023 in Kraft.
+(6) § 5 Abs. 6, § 5b und § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2026 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40102466","since":"2008-10-28","amended_by":"BGBl. I Nr. 139/2008"} -->
+<!-- {"label":"§ 7","id":"NOR40279079","since":"2026-07-30","amended_by":"BGBl. I Nr. 74/2026"} -->
 
-§ 7. Mit der Vollziehung dieses Bundesgesetzes ist, soweit sie nicht dem Präsidenten des Nationalrates obliegt, der Bundesminister für Finanzen betraut.
+§ 7. Mit der Vollziehung dieses Bundesgesetzes ist, soweit sie nicht der Präsidentin oder dem Präsidenten des Nationalrates obliegt, die Bundesministerin oder der Bundesminister für Finanzen betraut.
