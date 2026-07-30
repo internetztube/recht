@@ -740,7 +740,7 @@ Diese Forderungen sind ausschließlich zur Aufrechnung gegen Abgänge des Ausgle
 Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1.1.2020 ersetzt durch „Dachverband der Sozialversicherungsträger“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40259145","since":"2025-01-01","amended_by":"BGBl. I Nr. 200/2023"} -->
+<!-- {"label":"§ 41","id":"NOR40279689","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 § 41. (1) Den Dienstgeberbeitrag haben alle Dienstgeber zu leisten, die im Bundesgebiet Dienstnehmer beschäftigen; als im Bundesgebiet beschäftigt gilt ein Dienstnehmer auch dann, wenn er zur Dienstleistung ins Ausland entsendet ist.
 (2) Dienstnehmer sind Personen, die in einem Dienstverhältnis im Sinne des § 47 Abs. 2 des Einkommensteuergesetzes 1988 stehen, freie Dienstnehmer im Sinne des § 4 Abs. 4 ASVG, sowie an Kapitalgesellschaften beteiligte Personen im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988.
@@ -757,16 +757,10 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 - i) der gemäß § 67a Abs. 4 Z 2 des Einkommensteuergesetzes 1988 (Start-Up-Mitarbeiterbeteiligung) mit einem festen Satz zu versteuernde geldwerte Vorteil
 - j) die in § 124b Z 447 lit. a des Einkommensteuergesetzes 1988 genannten Zulagen und Bonuszahlungen (Mitarbeiterprämie).
 Übersteigt die Beitragsgrundlage in einem Kalendermonat nicht den Betrag von 1 460 €, so verringert sie sich um 1 095 €.
-(5) Der Beitrag beträgt 4,5 v.H. der Beitragsgrundlage. Im Kalenderjahr 2017 beträgt der Beitrag 4,1 v.H. und ab dem Kalenderjahr 2018 3,9 v.H. der Beitragsgrundlage. Ab dem Kalenderjahr 2025 beträgt der Beitrag 3,7 v.H. der Beitragsgrundlage.
+(5) Der Beitrag beträgt 4,5 v.H. der Beitragsgrundlage. Im Kalenderjahr 2017 beträgt der Beitrag 4,1 v.H. und ab dem Kalenderjahr 2018 3,9 v.H. der Beitragsgrundlage. Ab dem Kalenderjahr 2025 beträgt der Beitrag 3,7 v.H. der Beitragsgrundlage. Ab dem Kalenderjahr 2028 beträgt der Beitrag 2,7 v.H. der Beitragsgrundlage.
 (Anm.: Abs. 5a aufgehoben durch Art. 2 Z 3, BGBl. I Nr. 163/2022)
 (6) Der Dienstgeberbeitrag wird nach Maßgabe des Bundesgesetzes, mit dem die Neugründung von Betrieben gefördert wird, BGBl. I Nr. 106/1999, nicht erhoben.
 (7) Die Steuerbefreiung nach § 50 Abs. 2 des Bundesbahngesetzes, BGBl. Nr. 825/1992, ist in Bezug auf den Dienstgeberbeitrag nicht anzuwenden.
-
-## § 42a
-<!-- {"label":"§ 42a","id":"NOR40148904","since":"2014-01-01"} -->
-
-§ 42a. (1) Das Bundesministerium für Familie, Jugend und Konsumentenschutz kann die Arbeitslöhne bestimmter Dienstnehmer von der Beitragsgrundlage für den Dienstgeberbeitrag zum Ausgleichsfonds für Familienbeihilfen ausnehmen, wenn die Dienstnehmer von einem Dienstgeber im Ausland zur Dienstleistung in das Inland entsendet wurden oder die Dienstnehmer von einem Dienstgeber im Inland zur Dienstleistung in das Ausland entsendet wurden und die Dienstnehmer vom Anspruch auf die Familienbeihilfe gemäß § 4 ausgeschlossen sind.
-(2) Über Beschwerden gegen Bescheide nach Abs. 1 entscheidet das Verwaltungsgericht des Bundes für Finanzen.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40217821","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
@@ -1114,7 +1108,7 @@ Anm. 1: Die automatisierte Datenübermittlung ist ab 16.1.2023 aufzunehmen (vgl.
 § 54. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40274990","since":"2025-12-31","amended_by":"BGBl. I Nr. 115/2025"} -->
+<!-- {"label":"§ 55","id":"NOR40279690","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 § 55. (1) Die §§ 2 Abs. 8 erster Satz und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005, treten mit 1. Jänner 2006, nach Maßgabe der Übergangsbestimmungen des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, sowie des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100, in Kraft.
 (2) §§ 39i und 39m Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2006 treten mit 1. Jänner 2006 in Kraft.
@@ -1217,13 +1211,19 @@ Anm. 1: Die automatisierte Datenübermittlung ist ab 16.1.2023 aufzunehmen (vgl.
 (65) § 39a Abs. 3 und 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2024 tritt rückwirkend mit 1. September 2022 in Kraft.
 (66) § 5 Abs. 1 und § 6 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2024 treten mit 1. Jänner 2024 in Kraft und sind für Zeiträume ab 1. Jänner 2024 anzuwenden. § 16 Abs. 1a und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2024 tritt mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft und ist erstmals für Zeiträume ab dem Kalenderjahr 2025 anzuwenden.
 (67) § 55 Abs. 57 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2025 tritt mit 4. März 2025 in Kraft.
-(68) § 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2025 kommt für die Kalenderjahre 2026 und 2027 nicht zur Anwendung.
+(68) § 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2025 kommt für die Kalenderjahre 2026 bis 2028 nicht zur Anwendung. (Anm. 1)
 (69) Für das Inkrafttreten der vom Budgetbegleitgesetz 2025, BGBl. I Nr. 25/2025, erfassten Bestimmungen gilt Folgendes:
 - 1. § 55 Abs. 68 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 - 2. § 5 Abs. 1, § 6 Abs. 3, § 8 Abs. 2 bis 4 und 8, § 9 sowie § 30n Abs. 1 treten mit 1. Jänner 2026 in Kraft.
 - 3. § 30c Abs. 1 bis 3, § 30d Abs. 3, § 30f Abs. 1 und Abs. 3 lit. a, § 30j Abs. 1 lit. b sowie § 30o Abs. 4 treten mit 1. September 2026 in Kraft und sind ab dem Schuljahr 2026/27 anzuwenden.
 (70) § 3 Abs. 6, § 9, § 46a Abs. 2 Z 3 sowie § 55 Abs. 57 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2025 treten mit 1. November 2025 in Kraft.
 (71) § 39k Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2025 tritt mit 1. Oktober 2026 in Kraft.
+(72) Für das Inkrafttreten der vom Budgetbegleitgesetz 20272028, BGBl. I Nr. 62/2026, erfassten Bestimmungen gilt Folgendes:
+- 1. § 41 Abs. 5 in der Fassung des genannten Bundesgesetzes tritt mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft und ist erstmals in Bezug auf das Kalenderjahr 2028 anzuwenden. Gleichzeitig tritt § 42a außer Kraft.
+- 2. § 39 Abs. 2 lit. b in der Fassung des genannten Bundesgesetzes tritt mit 1. Jänner 2028 in Kraft. Gleichzeitig tritt § 41 Abs. 4 lit. f außer Kraft.
+- 3. § 55 Abs. 68 in der Fassung des genannten Bundesgesetzes tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(__________
+Anm. 1: Art. 1 Z 5 des Budgetbegleitgesetzes 2027-2028, BGBl. I Nr. 62/2026 lautet: „In § 55 Abs. 68 wird [...] der Ausdruck „BGBl. I Nr. 25/2025“ durch den Ausdruck „BGBl. I Nr. 97/2024“ ersetzt.“. Diese Anordnung konnte nicht durchgeführt werden.)
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161582","since":"1994-07-13"} -->
