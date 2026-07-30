@@ -620,11 +620,11 @@ Hierüber hat die Bildungsdirektion nach Anhörung des Schulgemeinschaftsausschu
 (6) Das Werkschulheim umfasst eine fünfjährige Oberstufe, in der neben der höheren Allgemeinbildung eine Handwerksausbildung zu vermitteln ist.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40275492","since":"2026-02-19","amended_by":"BGBl. I Nr. 2/2026"} -->
+<!-- {"label":"§ 39","id":"NOR40279922","since":"2026-07-30","amended_by":"BGBl. I Nr. 76/2026"} -->
 
 **§ 39. Lehrplan der allgemeinbildenden höheren Schulen**
 (1) In den Lehrplänen (§ 6) der allgemein bildenden höheren Schulen und deren in § 36 genannten Formen sind als Pflichtgegenstände vorzusehen:
-Religion, Deutsch, eine lebende Fremdsprache (für zumindest teilweise englischsprachig geführte Schulen auch Englisch als Unterrichtssprache), Latein (im Gymnasium, in den anderen Formen alternativ zur weiteren lebenden Fremdsprache), eine weitere Fremdsprache, Geschichte und Politische Bildung, Geografie und wirtschaftliche Bildung, Mathematik, Biologie und Umweltbildung, Physik, Digitale Grundbildung, Chemie, Psychologie und Philosophie, Medien und Informatik, Musik, Kunst und Gestaltung, Technik und Design (ausgenommen am Oberstufenrealgymnasium), Bewegung und Sport, ferner die für die einzelnen Formen der allgemein bildenden höheren Schulen im Hinblick auf deren spezifische Bildungsinhalte (§ 36) erforderlichen Pflichtgegenstände. In den Lehrplänen aller Formen der Oberstufe sind weiters in der 6. bis 8. Klasse Wahlpflichtgegenstände als alternative Pflichtgegenstände in einem solchen Stundenausmaß vorzusehen, dass unter Einbeziehung der sonstigen Pflichtgegenstände das Gesamtstundenausmaß der Pflichtgegenstände in der Oberstufe für alle Schüler gleich ist. Die Wahlpflichtgegenstände dienen der Ergänzung, Erweiterung oder Vertiefung der im ersten Satz angeführten Pflichtgegenstände und der spezifischen Bildungsinhalte der einzelnen Formen der allgemein bildenden höheren Schulen (§ 36). Ab der 9. Schulstufe ist für jene Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen, der Pflichtgegenstand Ethik im Ausmaß von zwei Wochenstunden vorzusehen.
+Religion, Deutsch, eine lebende Fremdsprache (für zumindest teilweise englischsprachig geführte Schulen auch Englisch als Unterrichtssprache), Latein (im Gymnasium, in den anderen Formen alternativ zur weiteren lebenden Fremdsprache), eine weitere Fremdsprache, Geschichte und Politische Bildung, Geografie und wirtschaftliche Bildung, Mathematik, Biologie und Umweltbildung, Physik, Digitale Grundbildung, Chemie, Psychologie und Philosophie, Informatik, Musik, Kunst und Gestaltung, Technik und Design (ausgenommen am Oberstufenrealgymnasium), Bewegung und Sport, ferner die für die einzelnen Formen der allgemein bildenden höheren Schulen im Hinblick auf deren spezifische Bildungsinhalte (§ 36) erforderlichen Pflichtgegenstände. In den Lehrplänen aller Formen der Oberstufe sind weiters in der 6. bis 8. Klasse Wahlpflichtgegenstände als alternative Pflichtgegenstände in einem solchen Stundenausmaß vorzusehen, dass unter Einbeziehung der sonstigen Pflichtgegenstände das Gesamtstundenausmaß der Pflichtgegenstände in der Oberstufe für alle Schüler gleich ist. Die Wahlpflichtgegenstände dienen der Ergänzung, Erweiterung oder Vertiefung der im ersten Satz angeführten Pflichtgegenstände und der spezifischen Bildungsinhalte der einzelnen Formen der allgemein bildenden höheren Schulen (§ 36). Ab der 9. Schulstufe ist für jene Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen, der Pflichtgegenstand Ethik im Ausmaß von zwei Wochenstunden vorzusehen.
 (1a) Im Lehrplan (§ 6) der in § 36 Z 1 genannten Formen der allgemein bildenden höheren Schule sind überdies als verbindliche Übungen vorzusehen:
 in der 3. und 4. Klasse Bildungs- und Berufsorientierung.
 (2) Eine unterschiedliche Gestaltung der Lehrpläne der Unterstufe der allgemeinbildenden höheren Schule und der Mittelschule darf den Übertritt von Schülerinnen und Schülern der Mittelschule in die allgemeinbildende höhere Schule (§ 40 Abs. 2 bis 3) nicht erschweren. § 21b Abs. 2 zweiter Satz ist anzuwenden.
@@ -1307,7 +1307,7 @@ Private Bildungsanstalten können vom Höchstmaß der Schulveranstaltungen, die 
 § 130e. Abweichend von § 8h Abs. 3b sind Sprachförderkonzepte für die schulautonome Umsetzung von Deutschfördermaßnahmen (§ 8h Abs. 3a) für das Schuljahr 2026/2027 der zuständigen Schulbehörde bis spätestens 15. April 2026 zur Kenntnis zu bringen.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40275498","since":"2026-02-19","amended_by":"BGBl. I Nr. 2/2026"} -->
+<!-- {"label":"§ 131","id":"NOR40279924","since":"2026-07-30","amended_by":"BGBl. I Nr. 76/2026"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 131. (1) Dieses Bundesgesetz tritt nach Maßgabe der folgenden Bestimmungen in Kraft:
@@ -1514,6 +1514,10 @@ Teil C des II. Hauptstückes (§§ 94 bis 109) tritt mit Ablauf des 31. August 2
 - 3. § 6 Abs. 2, 2a und 2b tritt mit 1. August 2027 in Kraft;
 - 4. § 35 Abs. 4, § 37 Abs. 1, 2 und 4, § 39 Abs. 5, § 40 Abs. 6 und § 45 Abs. 2 treten mit 1. September 2027 in Kraft; gleichzeitig tritt § 37 Abs. 6 außer Kraft;
 - 5. (Grundsatzbestimmung) § 8h Abs. 6 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung in Kraft.
+(53) Die nachstehend genannten Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2026 treten wie folgt in Kraft:
+- 1. § 39 Abs. 1 in der Fassung der Z 1 tritt mit Ablauf des Tages der Kundmachung in Kraft;
+- 2. § 39 Abs. 1 in der Fassung der Z 2 tritt hinsichtlich der 5. Klassen mit 1. September 2027, hinsichtlich der 6. Klassen mit 1. September 2028 und hinsichtlich der weiteren Klassen jeweils mit 1. September der Folgejahre klassenweise aufsteigend in Kraft;
+- 3. § 39 Abs. 1 in der Fassung der Z 3 tritt mit 1. September 2027 in Kraft.
 
 ## § 131a
 <!-- {"label":"§ 131a","id":"NOR40212199","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
