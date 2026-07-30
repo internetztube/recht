@@ -204,7 +204,7 @@ bei prätorischen Vergleichen (§ 433 ZPO), Mediationsvergleichen, Vergleichen n
 (2) Auf Antrag ist nach rechtskräftiger Entscheidung über den Zwischenfeststellungsantrag der Teil von den gemäß Abs. 1 entrichteten Gerichtsgebühren gemäß der Tarifpost 1 zurückzuzahlen, der auf Ansprüche entfällt, über die noch kein Endurteil ergangen ist.
 
 ## Art. 1 § 16
-<!-- {"label":"Art. 1 § 16","id":"NOR40229315","since":"2021-01-01","amended_by":"BGBl. I Nr. 148/2020"} -->
+<!-- {"label":"Art. 1 § 16","id":"NOR40279821","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Bewertung einzelner Streitigkeiten**
 § 16. (1) Die Bemessungsgrundlage beträgt:
@@ -215,7 +215,7 @@ bei prätorischen Vergleichen (§ 433 ZPO), Mediationsvergleichen, Vergleichen n
   - d) Streitigkeiten über Oppositions- (§ 35 EO), Impugnations- (§ 36 EO) und Exszindierungsklagen (§ 37 EO);
   - e) Mandatsverfahren nach § 549 ZPO;
 - 2. 2 500 Euro bei Streitigkeiten, die bloß die Rangordnung von Forderungen im Exekutionsverfahren und im Konkurs betreffen.
-(2) Bei den in § 49 Abs. 2 Z 2a und 2b JN angeführten Streitigkeiten aus dem Eheverhältnis bestimmt sich die Höhe der Pauschalgebühren
+(2) Bei den in § 49 Abs. 2 Z 2a bis 2d JN angeführten Streitigkeiten bestimmt sich die Höhe der Pauschalgebühren
 - 1. bei zivilgerichtlichen Verfahren erster Instanz nach der Anmerkung 9 zu Tarifpost 1,
 - 2. bei zivilgerichtlichen Rechtsmittelverfahren zweiter Instanz nach der Anmerkung 6 zu Tarifpost 2,
 - 3. bei zivilgerichtlichen Rechtsmittelverfahren dritter Instanz nach der Anmerkung 6 zu Tarifpost 3.
@@ -307,7 +307,7 @@ gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 12,30 Euro)
 die Zahlenden sind berechtigt, von Erben, Vermächtnisnehmern und Pflichtteilsberechtigten den Ersatz der Gebühr, die auf das ihnen zustehende Vermögen entfällt, zu fordern, es sei denn, dass ihnen der Verstorbene die Gebührenentrichtung auferlegt hat.
 
 ## Art. 1 § 25
-<!-- {"label":"Art. 1 § 25","id":"NOR40243697","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
+<!-- {"label":"Art. 1 § 25","id":"NOR40279823","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **IV. Grundbuchsachen**
 **Zahlungspflicht für die Eintragungsgebühr**
@@ -317,7 +317,7 @@ die Zahlenden sind berechtigt, von Erben, Vermächtnisnehmern und Pflichtteilsbe
 - c) bei Eintragungen im Wege der Zwangsvollstreckung auch der Verpflichtete, soweit die Eintragungsgebühr nicht nach § 75 EO dem Gläubiger zur Last fällt.
 (2) Ist ein nach § 38 lit. c GBG 1955 vorgemerktes Pfandrecht nachträglich gelöscht worden, weil sich in der Folge auf Grund einer rechtskräftigen Entscheidung einer Behörde herausgestellt hat, daß die der Pfandrechtseintragung zugrunde liegende Forderung von Anfang an nicht bestanden hat, so erlischt die im Abs. 1 lit. a vorgesehene Zahlungspflicht. Bereits entrichtete Gerichtsgebühren sind zurückzuzahlen; bei teilweiser Löschung des nach § 38 lit. c GBG 1955 vorgemerkten Pfandrechtes sind entrichtete Gerichtsgebühren verhältnismäßig zurückzuzahlen.
 (3) Die Zahlungspflicht für die Eintragungsgebühr erlischt, wenn die Grundbuchseintragung auf Grund eines Rekurses gegen den Bewilligungsbeschluß gelöscht wird. Bereits entrichtete Gerichtsgebühren sind zurückzuzahlen; bei teilweiser Löschung sind entrichtete Gerichtsgebühren verhältnismäßig zurückzuzahlen.
-(4) Eintragungen zum Erwerb des Eigentumsrechts und des Baurechts durch Körperschaften, Personenvereinigungen oder Vermögensmassen, die der Förderung gemeinnütziger, mildtätiger oder kirchlicher Zwecke nach Maßgabe der §§ 34 bis 44 Abs. 1, 45, 46 und 47 BAO in der jeweils geltenden Fassung dienen, sind von der Eintragungsgebühr nach der Tarifpost 9 lit. b Z 1 bis 3 befreit, wenn der die Eintragungsgrundlage bildende Erwerb unentgeltlich ist. Ob ein unentgeltlicher Erwerb vorliegt, ist nach den Bestimmungen des Grunderwerbsteuergesetzes 1987 zu beurteilen.
+(4) Eintragungen zum Erwerb des Eigentumsrechts und des Baurechts durch Körperschaften, Körperschaften öffentlichen Rechtes, Personenvereinigungen oder Vermögensmassen, die der Förderung gemeinnütziger, mildtätiger oder kirchlicher Zwecke nach Maßgabe der §§ 34 bis 44 Abs. 1, 45, 46 und 47 BAO in der jeweils geltenden Fassung dienen, sind von der Eintragungsgebühr nach der Tarifpost 9 lit. b Z 1 bis 3 befreit, wenn der die Eintragungsgrundlage bildende Erwerb unentgeltlich ist. Ob ein unentgeltlicher Erwerb vorliegt, ist nach den Bestimmungen des Grunderwerbsteuergesetzes 1987 zu beurteilen.
 (5) Die Gebührenbefreiung nach Abs. 4 tritt nur ein, wenn sie eingangs der Eingabe, spätestens aber anlässlich der Vorstellung gegen einen Zahlungsauftrag unter Hinweis auf die gesetzliche Grundlage in Anspruch genommen wird und die Voraussetzungen nach §§ 34 bis 44 Abs. 1, 45, 46 und 47 BAO von den Abgabenbehörden nachweislich anerkannt worden sind. Auf Verlangen der Vorschreibungsbehörde haben die die Befreiung in Anspruch nehmenden Parteien die Voraussetzungen zu bescheinigen.
 (6) Schreitet im Fall des § 57a Abs. 4 GBG 1955 ein Treuhänder ein, so ist für die Eintragungsgebühr auf Grund seines Antrags nur der von ihm vertretene Antragsteller zahlungspflichtig.
 
@@ -425,14 +425,15 @@ Anm. 1: gemäß BGBl. II Nr. 51/2025 ab 1.4.2025: 28 Euro
 gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 30 Euro)
 
 ## Art. 1 § 31a
-<!-- {"label":"Art. 1 § 31a","id":"NOR40192713","since":"2017-04-26","amended_by":"BGBl. I Nr. 60/2017"} -->
+<!-- {"label":"Art. 1 § 31a","id":"NOR40279824","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Neufestsetzung von Gebühren und Bemessungsgrundlagen**
-§ 31a. (1) Die Bundesministerin für Justiz hat durch Verordnung die in diesem Bundesgesetz und dessen Tarif angeführten festen Gebühren sowie die in § 26 Abs. 4 und § 31 Abs. 1, Anmerkung 8 zur Tarifpost 7, Anmerkung 1a und 6 zur Tarifpost 9, Anmerkung 1a zur Tarifpost 10 und Anmerkung 3a zur Tarifpost 12 angeführten Beträge neu festzusetzen, sobald und soweit sich der von der Bundesanstalt Statistik Österreich verlautbarte Verbraucherpreisindex 2000 oder der an seine Stelle tretende Index gegenüber der für März 2001 veröffentlichten und in der Folge gegenüber der der letzten Festsetzung zugrunde gelegten Indexzahl um mehr als 5 vH geändert hat. Die neuen Beträge sind aus den Beträgen dieses Bundesgesetzes und dessen Tarifs im Verhältnis der Veränderung der für März 2001 verlautbarten Indexzahl zu der für die Neufestsetzung maßgebenden endgültigen Indexzahl zu berechnen. Die so berechneten Beträge über 15 Euro sind auf volle Eurobeträge kaufmännisch zu runden. Beträge zwischen 5 und 15 Euro sind auf die nächsten vollen 10 Cent, Beträge unter 5 Euro auf den nächsten vollen Cent jeweils kaufmännisch zu runden. Die neuen Beträge gelten ab dem der Veröffentlichung der endgültigen Indexzahl durch die Bundesanstalt Statistik Österreich drittfolgenden Monatsersten.
+§ 31a. (1) Die Bundesministerin für Justiz hat durch Verordnung die in diesem Bundesgesetz und dessen Tarif angeführten festen Gebühren, Mindest- und Höchstgebühren sowie die in § 26 Abs. 4 und § 31 Abs. 1, Anmerkung 8 zur Tarifpost 7, Anmerkung 1a und 6 zur Tarifpost 9, Anmerkung 1a zur Tarifpost 10 und Anmerkung 3a zur Tarifpost 12 angeführten Beträge neu festzusetzen, sobald und soweit sich der von der Bundesanstalt Statistik Österreich verlautbarte Verbraucherpreisindex 2000 oder der an seine Stelle tretende Index gegenüber der für März 2001 veröffentlichten und in der Folge gegenüber der der letzten Festsetzung zugrunde gelegten Indexzahl um mehr als 5 vH geändert hat. Die neuen Beträge sind aus den Beträgen dieses Bundesgesetzes und dessen Tarifs im Verhältnis der Veränderung der für März 2001 verlautbarten Indexzahl zu der für die Neufestsetzung maßgebenden endgültigen Indexzahl zu berechnen. Die so berechneten Beträge über 15 Euro sind auf volle Eurobeträge kaufmännisch zu runden. Beträge zwischen 5 und 15 Euro sind auf die nächsten vollen 10 Cent, Beträge unter 5 Euro auf den nächsten vollen Cent jeweils kaufmännisch zu runden. Die neuen Beträge gelten ab dem der Veröffentlichung der endgültigen Indexzahl durch die Bundesanstalt Statistik Österreich drittfolgenden Monatsersten.
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 350 000 Euro sind bei der Neufestsetzung der Gebühren – zusätzlich zu den Änderungen nach Abs. 1 – jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
+(3) Wenn die Pauschalgebühr unter Zugrundelegung eines höheren Streitwerts oder einer geänderten Bemessungsgrundlage neu berechnet wird, und die Gebühr zwischen der ersten Entrichtung auf Basis der ursprünglichen Bemessungsgrundlage und dem Zeitpunkt der Neuberechnung aufgrund des Abs. 1 erhöht wurde, so ist bei der Ermittlung der Ergänzungsgebühr anstelle der tatsächlich entrichteten Pauschalgebühr jener Gebührenbetrag einzurechnen, der dem entrichteten Betrag nach der Erhöhung entsprechen würde.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40275628","since":"2026-02-19","amended_by":"BGBl. I Nr. 6/2026"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40280377","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes.
@@ -732,7 +733,7 @@ Anm. 2: ab 1.4.2025: 143 Euro)
 | 15. Auszug aus dem Grundstücksverzeichnis mit Grundstücksadresse | aa) für 1 bis 10 Grundstücke | 4 Euro (Anm. 12) |
 | bb) für 11 bis 100 Grundstücke | 15 Euro (Anm. 3) |
 | 16. Suche nach Grundstücksadressen im Anschriftenverzeichnis (Adresssuche) | aa) bis zu 10 Treffern bb) bis zu 100 Treffern cc) bis zu 1 000 Treffern | 1,17 Euro (Anm. 7) 3,76 Euro (Anm. 4) 38 Euro (Anm. 13) |
-| 17. Abfragen nach Z 1, 2, 5, 6, 10, 11 und 12 von Körperschaften öffentlichen Rechts | je abgefragter EZ, TZ, KG, Liegenschaftsgruppe, Person oder je abgefragtem Blatt | 1,77 Euro (Anm. 14) |
+| 17. Abfragen nach Z 1, 2, 5, 6, 10, 11 und 12 von Körperschaften öffentlichen Rechts und der Österreichischen Nationalbank | je abgefragter EZ, TZ, KG, Liegenschaftsgruppe, Person oder je abgefragtem Blatt | 1,77 Euro (Anm. 14) |
 **Anmerkungen**
 Zu a:
 1. Der Eingabengebühr nach Tarifpost 9 lit. a unterliegen alle Eingaben um Eintragung in das Grundbuch (Landtafel, Eisenbahnbuch, Bergbuch). Unter die Gebührenpflicht nach Tarifpost 9 lit. a fallen auch alle Anträge im Sinne des § 4 LiegTeilG auf Einleitung des Aufforderungsverfahrens, der Antrag des Erstehers nach § 237 EO und die Rechtsmittelschriften gegen Beschlüsse des Grundbuchsgerichtes.
@@ -743,6 +744,7 @@ Zu a:
 4. Gebührenfrei sind:
 a) Gesuche um Löschung von Anmerkungen, falls die Löschung von Amts wegen zu bewirken war,
 b) Anträge auf Berichtigung des Grundbuches nach § 21 GUG.
+4a. Eine Mitteilung oder eine Anregung, auf die das Grundbuchsgericht von Amts wegen tätig wird, löst keine Eingabengebühr aus.
 Zu b:
 5. Die Gebühren für bücherliche Eintragungen sind auch dann zu entrichten, wenn die Eintragungen im Wege der Grundbuchsberichtigung auf Ansuchen vorgenommen werden.
 6. Wird die Eintragungsgebühr nach der Tarifpost 9 lit. b Z 1 oder 3 durch Abbuchung und Einziehung entrichtet, so ermäßigt sich diese Gebühr um 23 Euro (Anm. 16).
@@ -770,7 +772,7 @@ Für solche Eintragungen fallen auch keine Gebühren nach lit. b Z 5 an.
 13. Die Übermittlungs- und Verrechnungsstellen können bei Abfragen nach Tarifpost 9 lit. e einen von der Bundesministerin für Justiz zu genehmigenden für die eigene Tätigkeit angemessenen Zuschlag in Rechnung stellen.
 14. Die Voraussetzungen zur Beauftragung als Übermittlungs- und Verrechnungsstelle für geeignete Rechtsträger legt die Bundesministerin für Justiz im Vertragsweg fest. Die Bundesrechenzentrum GmbH fungiert als Übermittlungs- und Verrechnungsstelle für die Körperschaften öffentlichen Rechts und hat die Gebühr nach Tarifpost 9 lit. e Z 17 auf Grund der Verrechnungsvorgabe der Bundesministerin für Justiz an den Bund zu entrichten.
 15. Auszüge aus dem Hauptbuch des Grundbuchs und aus dessen Hilfsverzeichnissen werden erst ausgefolgt, wenn die Gebühr hierfür beigebracht oder die Ermächtigung zum Gebühreneinzug erteilt ist.
-16. Bei unmittelbaren elektronischen Abfragen entfällt die Gebühr nach Tarifpost 9 lit. e Z 16.
+16. Bei unmittelbaren elektronischen Abfragen über JustizOnline entfällt die Gebühr nach Tarifpost 9 lit. e Z 16.
 (Anm.: Z 17 aufgehoben durch BGBl. I Nr. 112/2011)
 (____________
 Anm. 1: gemäß BGBl. II Nr. 51/2025 ab 1.4.2025: 58 Euro
@@ -1165,7 +1167,7 @@ Anm. 14: ab 1.4.2025: 3,04 Euro)
 - 2. Abschriften aus dem Hauptbuch und den Hilfsverzeichnissen des Grundbuchs unterliegen der Gebühr nach Tarifpost 9 lit. d. Auszüge aus dem Hauptbuch des Firmenbuchs und aus dem Schiffsregister sowie Unterlagen der Rechnungslegung und Unternehmensberichterstattung unterliegen der Gebühr nach Tarifpost 10 Z III.
 - 3. Die Gebühr nach lit. c Z 1 und 2 ist auch dann für jede Seite zu entrichten, wenn die Partei die Ausfolgung in elektronischer Form verlangt und aus Anlass dieses Verlangens bisher nur in Papierform vorhandene Aktenbestandteile eingescannt werden müssen.
 - 4. Für die Herstellung von Kopien und Ausdrucken sowie für die Übermittlung von Daten für statistische Zwecke, für wissenschaftliche oder historische Forschungszwecke, für wissenschaftliche Arbeiten oder für vergleichbare, im öffentlichen Interesse liegende Untersuchungen kann mit Entscheidung der Einsicht gewährenden Stelle von der Einhebung der Gerichtsgebühren wegen des öffentlichen Interesses der Justiz an der Untersuchung abgesehen oder an Stelle der Gerichtsgebühren ein pauschaler Kostenersatz, der die Verwaltungskosten deckt, festgesetzt werden.
-- 5. Sind in anderen Vorschriften Kostenersätze für die Erteilung anonymisierter Ausdrucke (§ 15a Abs. 2 OGHG, § 48a GOG) vorgesehen, treten diese an die Stelle der Gebühren nach dieser Tarifpost.
+- 5. Sind in anderen Vorschriften Kostenersätze für die Erteilung anonymisierter Ausdrucke vorgesehen, treten diese an die Stelle der Gebühren nach dieser Tarifpost.
 - 6. Gebührenpflichtige Abschriften, Ausdrucke und Kopien, Amtsbestätigungen und Apostillen nach der Tarifpost 15 werden der Partei erst dann überlassen und Zustellungen im Sinn dieser Tarifpost erst dann vorgenommen, wenn die Gebühr hiefür beigebracht oder die Ermächtigung zum Gebühreneinzug erteilt ist.
 (____________
 Anm. 1: gemäß BGBl. II Nr. 51/2025 ab 1.4.2025: 1,60 Euro
@@ -1219,7 +1221,7 @@ Mit diesem Bundesgesetz wird die Richtlinie 2012/17/EU zur Änderung der Richtli
 § 1. Verordnungen zur Vollziehung dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Gleiches gilt für Richtlinien und sonstige organisatorische und technische Maßnahmen zur Vorbereitung der zeitgerechten Umsetzung dieses Bundesgesetzes. Die Verordnungen und Richtlinien dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Wirksamkeit gesetzt werden.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40273744","since":"2025-12-30","amended_by":"BGBl. I Nr. 112/2025"} -->
+<!-- {"label":"Art. 6","id":"NOR40279825","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **ARTIKEL VI**
 **In-Kraft-Treten, Übergangsbestimmungen, Aufhebungen**
@@ -1337,6 +1339,13 @@ Mit diesem Bundesgesetz wird die Richtlinie 2012/17/EU zur Änderung der Richtli
 - 82. §§ 25a bis 25c in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2024 treten am Tag nach der Verlautbarung in Kraft. Die Bestimmungen treten am 1. Juli 2026 außer Kraft, sind aber auf Fälle weiterhin anzuwenden, in denen der Grundbuchsantrag vor diesem Zeitpunkt bei Gericht einlangt, und im Fall des § 25a Abs. 3 unter den dort genannten Voraussetzungen auch danach. Die Einnahmenminderungen wirken sich nicht nachteilig auf die in der UG 13 ausgabenseitig zur Verfügung stehenden Budgetmittel aus.
 - 83. §§ 15 Abs. 6, 15a samt Überschrift, 18 Abs. 2 Z 1 und 19a in der Fassung der VerbandsklagenRichtlinie-Umsetzungs-Novelle, BGBl. I Nr. 85/2024, treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 - 84. Die Anmerkung 5 zur Tarifpost 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2025 tritt mit 1. Jänner 2026 in Kraft und ist auf Verfahren anzuwenden, bei denen die Klage nach dem 31. Dezember 2025 und vor dem 1. Jänner 2031 bei Gericht eingebracht wird. § 31a ist auf die mit Bundesgesetz BGBl. I Nr. 112/2025 geregelten Gebührentatbestände mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung die für November 2024 veröffentlichte endgültige Indexzahl des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex ist. Die Anmerkung 5 zur Tarifpost 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2025 tritt mit Ablauf des 31. Dezember 2033 außer Kraft.
+- 85. Für das Inkrafttreten der Bestimmungen in der Fassung des Budgetbegleitgesetzes 20272028, BGBl. I Nr. 62/2026, gilt Folgendes:
+  - a) § 2 Z 1 lit. a, c und d, § 7, § 18 Abs. 2, die Tarifpost 1 Anmerkungen 2 und 9, die Tarifpost 2 Anmerkungen 1a und 6 sowie die Tarifpost 3 Anmerkungen 1a und 6 treten mit 1. Oktober 2026 in Kraft und sind auf Fälle anzuwenden, in denen die Gebührenpflicht nach dem 30. September 2026 entsteht;
+  - b) § 16 Abs. 2, § 25 Abs. 4, § 31a Abs. 1 und 3, die Tarifpost 9 lit. e Z 17 sowie die Tarifpost 9 Anmerkungen 4a und 16 und die Tarifpost 15 Anmerkung 5 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft;
+  - c) die Tarifpost 9 Anmerkung 5 tritt mit 1. August 2026 in Kraft und ist auf Eintragungen anzuwenden, die nach dem 31. Juli 2026 vorgenommen werden;
+  - d) die Tarifpost 9 Anmerkung 17 tritt mit 1. Oktober 2026 in Kraft und ist auf Abfragen anzuwenden, die nach dem 30. September 2026 vorgenommen werden;
+  - e) die Tarifpost 11 lit. c Z 2 tritt mit 1. August 2026 außer Kraft;
+  - f) § 31a ist auf die neu geregelten oder geänderten Gebührentatbestände mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung jeweils die für März 2026 veröffentlichte endgültige Indexzahl des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex ist.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR40137632","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
