@@ -38,7 +38,7 @@ einzurichten.
 - 3. bei Erfüllung von Aufgaben der Zentralstelle Internationale Zusammenarbeit gemäß § 3 Z 4 lit. a und c.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40264223","since":"2024-07-20","amended_by":"BGBl. I Nr. 107/2024"} -->
+<!-- {"label":"§ 3","id":"NOR40280196","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Aufgaben**
 § 3. Dem Amt für Betrugsbekämpfung obliegt insbesondere
@@ -57,7 +57,7 @@ soweit diese Aufgaben mit Ausnahme der lit. b nicht gemäß § 53 FinStrG in die
   - e) die Vollziehung anderer durch unmittelbar anwendbares Recht der Europäischen Union oder Bundesgesetz außerhalb der Abgabenvorschriften dem Amt für Betrugsbekämpfung oder dessen Organen übertragenen Aufgaben,
   - f) die Vollziehung der im AuslBG und im LSD-BG der Zentralen Koordinationsstelle im Sinne des § 2 Abs. 3 Z 1 übertragenen Aufgaben,
   - g) die Vollziehung der in § 82 Abs. 9 KFG 1967 dem Daten-, Informations- und Aufbereitungscenter übertragenen Aufgaben im Sinne des § 2 Abs. 3 Z 2,
-  - h) die Wahrnehmung der Rechte und Pflichten im Dienste der Strafrechtspflege gemäß § 6 des Sozialbetrugsbekämpfungsgesetzes – SBBG, BGBl. I Nr. 113/2015, und gemäß § 28c AuslBG, sowie die Vornahme von Maßnahmen gegen Scheinunternehmen gemäß § 8 und § 8a SBBG;
+  - h) die Wahrnehmung der Rechte und Pflichten im Dienste der Strafrechtspflege gemäß § 6 des Sozialbetrugsbekämpfungsgesetzes – SBBG, BGBl. I Nr. 113/2015, und gemäß § 28c AuslBG, sowie die Vornahme von Maßnahmen gegen Scheinunternehmen gemäß § 8 und § 8a SBBG und – bei Gefahr im Verzug – die Geltendmachung von Haftungen gemäß § 9a SBBG;
   - i) im Rahmen der Vollziehung von Aufgaben gemäß lit. a, e und h die Erhebung, ob
     - – den versicherungsrechtlichen Bestimmungen und den Meldungsverpflichtungen des Allgemeinen Sozialversicherungsgesetzes – ASVG, BGBl. Nr. 189/1955,
     - – den Anzeigepflichten des Arbeitslosenversicherungsgesetzes 1977 – AlVG, BGBl. Nr. 609/1977,
@@ -110,7 +110,7 @@ vorgenommen werden.
 (2) Soweit sich die in diesem Bundesgesetz verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für beide Geschlechter.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40264224","since":"2024-07-20","amended_by":"BGBl. I Nr. 107/2024"} -->
+<!-- {"label":"§ 8","id":"NOR40280197","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Inkrafttreten, Übergangsregelungen**
 § 8. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2021 in Kraft.
@@ -118,3 +118,4 @@ vorgenommen werden.
 (3) § 1 und § 3 Z 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten nicht in Kraft.
 (4) § 1 und § 3 Z 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020, treten mit 1. Jänner 2021 in Kraft.
 (5) § 3 Z 2 lit. h bis j in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2024 tritt am Tag nach der Kundmachung in Kraft; § 3 Z 2 lit. i ist auf Verfahren anzuwenden, für die eine Verfolgungshandlung nach dem 1. September 2024 vorgenommen wird.
+(6) § 3 Z 2 lit. h in der Fassung des Budgetbegleitgesetzes 20272028, BGBl. I Nr. 62/2026, tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
