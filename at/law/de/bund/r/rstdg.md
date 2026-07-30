@@ -62,12 +62,12 @@ Diese Wissensgebiete sind in einem zur Sicherstellung der für die Ausübung des
 (5) Ist fraglich, ob das von der Aufnahmewerberin oder dem Aufnahmewerber abgeschlossene Studium des österreichischen Rechts den Voraussetzungen der Abs. 1 bis 4 entspricht, kann die Präsidentin oder der Präsident des Oberlandesgerichts als oder im Wege der oder des Präses der gemäß des § 5 Abs. 3 Ausbildungs- und Berufsprüfungs-Anrechnungsgesetzes – ABAG, BGBl. Nr. 523/1987, zuständigen Ausbildungsprüfungskommission ein Gutachten eines oder mehrerer Prüfungskommissärinnen oder Prüfungskommissäre aus dem Kreis der Universitätsprofessorinnen und Universitätsprofessoren (§ 3 Abs. 2 ABAG) einholen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40249633","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 3","id":"NOR40279863","since":"2026-07-30","amended_by":"BGBl. I Nr. 70/2026"} -->
 
 **Aufnahmeverfahren**
 § 3. (1) Die Präsidentin oder der Präsident des Oberlandesgerichtes hat das Vorliegen der Aufnahmeerfordernisse zu prüfen und dabei durch die dafür erforderliche Einsichtnahme in die Verfahrensautomation Justiz im Rahmen einer schriftlich dokumentierten Verarbeitung zu erheben, ob der Ausschlussgrund nach § 2 Abs. 1a Z 2 vorliegt. Die abgefragten personenbezogenen Daten und besonderen Kategorien personenbezogener Daten dürfen nur solange verarbeitet werden, als dies zur Zweckerreichung unbedingt erforderlich ist. Die Präsidentin oder der Präsident des Oberlandesgerichtes hat überdies eine Strafregisterauskunft gemäß § 9 des Strafregistergesetzes 1968, BGBl. Nr. 277/1968, einzuholen und schriftlich dokumentiert zu verarbeiten und diese nach ihrer Überprüfung unverzüglich zu löschen. Der weiteren Prüfung sind die Äußerungen der während der Gerichtspraxis mit der Ausbildung der Aufnahmewerberin oder des Aufnahmewerbers beauftragt gewesenen Richterinnen und Richter sowie der Leiterinnen und Leiter der Übungskurse zugrunde zu legen. Hat die Aufnahmewerberin oder der Aufnahmewerber weitere gemäß § 15 einrechenbare Praxiszeiten zurückgelegt, ist auch auf die darüber ausgestellten Zeugnisse oder Verwendungsbestätigungen Bedacht zu nehmen. In jedem Fall hat sich die Präsidentin oder der Präsident des Oberlandesgerichts persönlich oder durch beauftragte Richterinnen und Richter in einem Gespräch mit der Bewerberin oder dem Bewerber vom Vorliegen der Aufnahmeerfordernisse zu vergewissern, einen Eindruck über die Gesamtpersönlichkeit zu verschaffen und unter Einbindung der Oberstaatsanwaltschaft, der Vereinigung der österreichischen Richterinnen und Richter (§ 73a Abs. 2 des Gerichtsorganisationsgesetzes – GOG, RGBl. Nr. 217/1896) und der Gewerkschaft Öffentlicher Dienst dem Außensenat beim Oberlandesgericht (§ 36a) die Bewerberinnen und Bewerber bekannt zu geben. Anzuschließen sind eine kurze Einschätzung, ob die Aufnahmeerfordernisse vorliegen oder nicht, allfällige Stellungnahmen der Oberstaatsanwaltschaft, der Vereinigung der österreichischen Richterinnen und Richter und der Gewerkschaft Öffentlicher Dienst sowie alle relevanten Bewerbungsunterlagen zu jenen Bewerberinnen und Bewerbern, bei denen das Vorliegen der Aufnahmeerfordernisse bejaht wird. Über Anforderung des Außensenates sind diesem auch Bewerbungsunterlagen für nicht als geeignet eingeschätzte Bewerberinnen oder Bewerber vorzulegen.
 (2) Der Außensenat beim Oberlandesgericht hat der Bundesministerin oder dem Bundesminister für Justiz aus den Bewerberinnen und Bewerbern einen Besetzungsvorschlag zu erstatten. Die Oberstaatsanwaltschaft ist auf ihren Antrag anzuhören und kann dem Außensenat eine Äußerung vorlegen. Sie hat das Recht, bei einer Anhörung nach § 32a Abs. 1 anwesend zu sein und an die Bewerberin oder den Bewerber Fragen zu stellen.
-(3) Unter mehreren Aufnahmewerbern ist denjenigen der Vorzug zu geben, bei denen nach Abwägung der sich aus § 54 Abs. 1 ergebenden Eignungskriterien die Eignung für den Richterberuf in höherem Maße gegeben ist.
+(3) Unter mehreren Aufnahmewerbern ist denjenigen der Vorzug zu geben, bei denen nach Abwägung der sich aus § 54 Abs. 1 ergebenden Eignungskriterien die Eignung für den Richterberuf in höherem Maße gegeben ist. Im Sprengel des Oberlandesgerichts Graz, bei dem im Verkehr mit diesem neben der deutschen die slowenische Sprache als Amtssprache verwendet werden kann, ist bei gleicher Eignung jenen Aufnahmewerberinnen und Aufnahmewerbern der Vorzug zu geben, die die jeweilige zusätzliche Amtssprache in Wort und Schrift beherrschen.
 (Anm.: Abs. 4 aufgehoben durch Art. 4 Z 7, BGBl. I Nr. 205/2022)
 
 ## § 4
@@ -646,7 +646,7 @@ bekanntzugeben. Die gesammelten Wahlergebnisse sind im „Amtsblatt der österre
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 5/1999)
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40103826","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 54","id":"NOR40279864","since":"2026-07-30","amended_by":"BGBl. I Nr. 70/2026"} -->
 
 **Gesamtbeurteilung**
 § 54. (1) Bei der Dienstbeschreibung sind zu berücksichtigen:
@@ -654,7 +654,7 @@ bekanntzugeben. Die gesammelten Wahlergebnisse sind im „Amtsblatt der österre
 - 2. die Fähigkeiten und die Auffassung;
 - 3. der Fleiß, die Ausdauer, Gewissenhaftigkeit, Verläßlichkeit, Entschlußkraft und Zielstrebigkeit;
 - 4. die sozialen Fähigkeiten (§ 14 Abs. 2), die Kommunikationsfähigkeit und die Eignung für den Parteienverkehr;
-- 5. die Ausdrucksfähigkeit (schriftlich und mündlich) in der deutschen Sprache und, sofern es für den Dienst erforderlich ist, die Kenntnis von Fremdsprachen;
+- 5. die Ausdrucksfähigkeit (schriftlich und mündlich) in der deutschen Sprache und, sofern es für den Dienst erforderlich ist, die Kenntnis von Fremd- und weiteren Amtssprachen;
 - 6. das sonstige Verhalten im Dienst, insbesondere gegenüber Vorgesetzten, Mitarbeitern und Parteien, sowie das Verhalten außerhalb des Dienstes, sofern Rückwirkungen auf den Dienst eintreten;
 - 7. bei Richtern, die auf eine leitende Planstelle ernannt sind oder bei denen die Ernennung auf eine solche Planstelle in Frage kommt, die Eignung hiefür;
 - 8. der Erfolg der Verwendung.
@@ -2783,7 +2783,7 @@ Es beträgt:
 § 211b. Bei Bediensteten, bei denen das Besoldungsdienstalter nach § 12 GehG festgesetzt wird, sind Zeiten der Gerichtspraxis als Zeiten nach § 12 Abs. 3 GehG anrechenbar, soweit sie die Dauer nach § 5 Abs. 2 des Rechtspraktikantengesetzes (RPG), BGBl. Nr. 644/1987, überschreiten.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40274299","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
+<!-- {"label":"§ 212","id":"NOR40279865","since":"2026-07-30","amended_by":"BGBl. I Nr. 70/2026"} -->
 
 **7. Teil**
 **Inkrafttreten und Vollziehung**
@@ -3009,6 +3009,7 @@ anzuwenden und
 (88) § 66 Abs. 13 und § 190 Abs. 8 in der Fassung der Dienstrechts-Novelle 2025, BGBl. I Nr. 100/2025, treten mit dem der Kundmachung folgenden Tag in Kraft und sind erstmalig anzuwenden, wenn
 - 1. die Einkommensteuer veranlagt wird, bei der Veranlagung für das Kalenderjahr 2026,
 - 2. die Einkommensteuer (Lohnsteuer) durch Abzug eingehoben oder durch Veranlagung festgesetzt wird, für Lohnzahlungszeiträume, die nach dem 31. Dezember 2025 enden.
+(xx) § 3 Abs. 3 und § 54 Abs. 1 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2026 treten mit 1. xx 2026 in Kraft.
 
 ## § 212a
 <!-- {"label":"§ 212a","id":"NOR40168568","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
