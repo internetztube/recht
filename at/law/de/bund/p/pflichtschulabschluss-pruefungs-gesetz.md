@@ -43,7 +43,7 @@ verbundenen Berechtigungen erlangt, wobei nach den Erfordernissen der verschiede
 (5) Nach der Zulassung zur Pflichtschulabschluss-Prüfung ist ein Wechsel der Prüfungskommission nicht mehr zulässig.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40212139","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 3","id":"NOR40280042","since":"2026-07-30","amended_by":"BGBl. I Nr. 76/2026"} -->
 
 **Prüfungsgebiete der Pflichtschulabschluss-Prüfung**
 § 3. (1) Die Pflichtschulabschluss-Prüfung umfasst thematisch und didaktisch erwachsenengerecht abgefasste Aufgabenstellungen in folgenden Prüfungsgebieten:
@@ -60,7 +60,7 @@ Die Prüfungsgebiete gemäß lit. a bis d können nach Wahl des Prüfungskandida
 (2) Die Prüfungsanforderungen in den Prüfungsgebieten gemäß Abs. 1 Z 1 bis 4 sind jene der Mittelschule (in den Prüfungsgebieten gemäß Abs. 1 Z 1 bis 3 gemäß Leistungsniveau „Standard“ und Leistungsniveau „Standard AHS“). Die Prüfungsanforderungen im Prüfungsgebiet gemäß Abs. 1 Z 5 sind eine schriftliche Dokumentation von Projekten und Arbeiten in einem Portfolio sowie eine mündliche Auseinandersetzung mit allgemein bildenden Aspekten der Berufsorientierung.
 (3) Das zuständige Regierungsmitglied hat auf der Grundlage der für die 5. bis 8. Schulstufe verordneten Lehrpläne durch Verordnung zu bestimmen, welche Unterrichtsgegenstände oder Teile von Unterrichtsgegenständen (Bildungs- und Lehraufgaben sowie Lehrstoffe von Unterrichtsgegenständen) den Prüfungsgebieten gemäß Abs. 1 zuzuordnen sind.
 (4) Ein Prüfungsgebiet gemäß Abs. 1 Z 1 bis 4 entfällt auf Antrag, wenn der Prüfungskandidat oder die Prüfungskandidatin
-- 1. den erfolgreichen Abschluss des Unterrichtsgegenstandes oder der Unterrichtsgegenstände nachweist, der bzw. die (allenfalls auch nur zum Teil) durch die Verordnung gemäß Abs. 3 dem jeweiligen Prüfungsgebiet zugeordnet wurde bzw. wurden, oder
+- 1. den erfolgreichen Abschluss des Unterrichtsgegenstandes oder der Unterrichtsgegenstände nachweist, der bzw. die durch die Verordnung gemäß Abs. 3 dem jeweiligen Prüfungsgebiet zugeordnet wurde bzw. wurden, oder
 - 2. die erfolgreiche Absolvierung von Externistenprüfungen oder Teilprüfungen von Externistenprüfungen nachweist und der oder die Vorsitzende der Prüfungskommission die Gleichwertigkeit der Prüfung feststellt.
 (5) Der Entfall von Prüfungsgebieten ist nur in dem Maß zulässig, als – auch unter Bedachtnahme auf allfällige Anerkennungen gemäß § 9 Abs. 6 – zumindest eine Teilprüfung gemäß Abs. 1 vor der zuständigen Prüfungskommission (§ 4) abzulegen ist.
 
@@ -128,20 +128,20 @@ Als Vortragende in Lehrgängen zur Vorbereitung auf die Pflichtschulabschluss-Pr
 (6) Erfolgreich abgelegte Abschlussprüfungen an anerkannten Lehrgängen sind auf Antrag des Prüfungskandidaten oder der Prüfungskandidatin als Teilprüfungen der Pflichtschulabschluss-Prüfung im entsprechenden Prüfungsgebiet anzuerkennen. Die Anerkennung ist nur in dem Maß zulässig, als – auch unter Bedachtnahme auf einen allfälligen Entfall von Prüfungsgebieten gemäß § 3 Abs. 4 und 5 – zumindest eine Teilprüfung gemäß § 3 Abs. 1 vor der zuständigen Prüfungskommission (§ 4) abzulegen ist. Die zum Nachweis der Anerkennung der Abschlussprüfung eingereichten Unterlagen sind zusammen mit den sonstigen Unterlagen für die Pflichtschulabschluss-Prüfung bei der in § 2 Abs. 4 genannten Schule aufzubewahren.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40150801","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 10","id":"NOR40279812","since":"2026-07-30","amended_by":"BGBl. I Nr. 76/2026"} -->
 
 **Verfahrensvorschriften**
-§ 10. Auf das Verfahren betreffend die Zulassung zu Prüfungen, die Anerkennung von Prüfungen und ein Widerspruch gegen eine nicht bestandene Teilprüfung sind die §§ 70 und 71 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, mit der Maßgabe anzuwenden, dass ein Widerspruch innerhalb von zwei Wochen mit einem begründeten Widerspruchsantrag beim oder bei der Vorsitzenden der Prüfungskommission einzubringen ist.
+§ 10. Auf das Verfahren betreffend die Zulassung zu Prüfungen, die Anerkennung von Prüfungen und ein Widerspruch gegen eine nicht bestandene Teilprüfung sind die §§ 70 und 71 des Schulunterrichtsgesetzes, mit der Maßgabe anzuwenden, dass ein Widerspruch innerhalb von zwei Wochen mit einem begründeten Widerspruchsantrag beim oder bei der Vorsitzenden der Prüfungskommission einzubringen ist.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40197032","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 11","id":"NOR40279813","since":"2026-07-30","amended_by":"BGBl. I Nr. 76/2026"} -->
 
 **Abgeltung für die Prüfungstätigkeit**
 § 11. Den Vorsitzenden, den Prüfern und Prüferinnen sowie den Schriftführern und Schriftführerinnen der
 - 1. an öffentlichen Schulen eingerichteten Prüfungskommissionen,
 - 2. an Schulen mit Öffentlichkeitsrecht, deren Lehrer- und Lehrerinnenpersonalaufwand zur Gänze vom Bund getragen wird, und
 - 3. von der Bildungsdirektion bestellten Vorsitzenden und Prüfern und Prüferinnen
-gebührt eine Abgeltung gemäß dem Prüfungstaxengesetz – Schulen/Pädagogische Hochschulen, BGBl. Nr. 314/1976, nach Maßgabe der für eine entsprechende Externistenprüfung vorgesehenen Abgeltung.
+gebührt eine Abgeltung gemäß dem Prüfungstaxengesetz, BGBl. Nr. 314/1976, nach Maßgabe der für eine entsprechende Externistenprüfung vorgesehenen Abgeltung.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40141544","since":"2012-09-01"} -->
@@ -156,7 +156,7 @@ gebührt eine Abgeltung gemäß dem Prüfungstaxengesetz – Schulen/Pädagogisc
 § 12a. Schülerinnen und Schüler, die bis zum 1. September 2020 zur Pflichtschulabschluss-Prüfung zugelassen wurden, sind berechtigt, diese nach Maßgabe dieses Bundesgesetzes in der Fassung vor dem Bundesgesetz BGBl. I Nr. 101/2018 bis Ablauf des Schuljahres 2022/23 abzuschließen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40230932","since":"2021-01-08","amended_by":"BGBl. I Nr. 20/2021"} -->
+<!-- {"label":"§ 13","id":"NOR40279814","since":"2026-07-30","amended_by":"BGBl. I Nr. 76/2026"} -->
 
 **Inkrafttreten**
 § 13. (1) Dieses Bundesgesetz sowie die Anlagen 1 und 2 zu diesem Bundesgesetz treten mit 1. September 2012 in Kraft.
@@ -171,12 +171,15 @@ gebührt eine Abgeltung gemäß dem Prüfungstaxengesetz – Schulen/Pädagogisc
 - 3. § 2 Abs. 1 und 2, § 3 Abs. 2 erster Satz, § 6 Abs. 2 und 3 letzter Satz, § 12a samt Überschrift sowie Anlagen 1 und 2 treten mit 1. September 2020; gleichzeitig tritt § 6 Abs. 6 letzter Satz außer Kraft;
 - 4. sofern in Bestimmungen gemäß dem Bundesgesetz BGBl. I Nr. 101/2018 auf die Mittelschule abgestellt wird, tritt bis zum Ablauf des 31. August 2020 die Neue Mittelschule an die Stelle der Mittelschule.
 (5) § 2 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2021 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(6) Die nachstehend genannten Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2026 treten wie folgt in Kraft bzw. außer Kraft:
+- 1. Das Inhaltsverzeichnis, § 10, der Schlussteil des § 11 sowie § 14 treten mit Ablauf des Tages der Kundmachung in Kraft;
+- 2. § 1 Abs. 4 und 5, § 2 Abs. 3 Z 3, § 3 Abs. 1 Z 4, 5 und 6 sowie Abs. 2 erster und zweiter Satz und Abs. 3, der Einleitungsteil des § 3 Abs. 4, § 5 Abs. 5, § 6 Abs. 1, 2 und 3 sowie Abs. 6 Z 1 und 2, § 7 Abs. 2, § 8 Abs. 2, § 9 Abs. 1 sowie die Anlagen 1 und 2 treten mit 1. September 2027 in Kraft; gleichzeitig tritt § 2 Abs. 5 außer Kraft.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40212143","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 14","id":"NOR40279815","since":"2026-07-30","amended_by":"BGBl. I Nr. 76/2026"} -->
 
 **Vollziehung**
-§ 14. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister oder die Bundesministerin für Bildung, Wissenschaft und Forschung betraut.
+§ 14. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister oder die Bundesministerin für Bildung betraut.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40212145","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
