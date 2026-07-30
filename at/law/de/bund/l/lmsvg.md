@@ -1067,7 +1067,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (3) Sofern Erkenntnisse oder Beschlüsse der Verwaltungsgerichte der Länder Entscheidungen über den Ersatz der Kosten von Untersuchungen zum Inhalt haben, steht der Agentur gemäß Art. 133 Abs. 8 BVG das Recht zu, Revision wegen Rechtswidrigkeit an den Verwaltungsgerichtshof zu erheben.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40271057","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 95","id":"NOR40279515","since":"2026-07-30","amended_by":"BGBl. I Nr. 75/2026"} -->
 
 **5. Hauptstück**
 **Schlussbestimmungen**
@@ -1145,6 +1145,8 @@ Das Kontrollsystem für Erzeugnisse aus biologischer Landwirtschaft gemäß Z 1 
 (37) § 24 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt mit 1. Jänner 2024 außer Kraft.
 (38) Die Verordnung über den Betrieb der Kommunikationsplattform Verbrauchergesundheit (KVGV), BGBl. II Nr. 301/2017, tritt mit 1. Jänner 2024 außer Kraft.
 (39) § 35 Abs. 9 und § 42 Abs. 3 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
+(40) Die § 3 Z 9 und 15, § 5 Abs. 1 Z 3 und 4, § 24 Abs. 3 und 5, § 25a Abs. 3, § 26, § 28 Abs. 2 und 3, § 28 Abs. 8 Z 2, § 30 Abs. 1, § 36 Abs. 1, § 37 Abs. 2, § 38 Abs. 1 Z 2, § 39 Abs. 1 Z 1, 10 und 11, § 42 Abs. 3, § 61 Abs. 1 Z 1, § 90 Abs. 4 Z 1, § 99 Abs. 1, § 106 Z 2 und § 107 Z 4 bis 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2026 treten mit 1. September 2026 in Kraft; gleichzeitig tritt die Verordnung über Lebensmittel für kalorienarme Ernährung zur Gewichtsverringerung, BGBl. II Nr. 112/1998, außer Kraft.
+(41) Die §§ 62, 64 Abs. 6 und 66 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2026 treten mit 1. Jänner 2027 in Kraft.
 
 ## § 96
 <!-- {"label":"§ 96","id":"NOR40074193","since":"2006-01-21"} -->
