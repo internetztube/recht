@@ -308,7 +308,7 @@ language_status: "official"
 (4) Wurden Verwaltungsübertretungen nach Abs. 1, 2 und 3 nicht im Inland begangen, gelten sie als an jenem Ort begangen, an dem sie festgestellt wurden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40264548","since":"2024-07-20","amended_by":"BGBl. I Nr. 110/2024"} -->
+<!-- {"label":"§ 25","id":"NOR40279683","since":"2026-07-30","amended_by":"BGBl. I Nr. 66/2026"} -->
 
 **Inkrafttreten**
 § 25. (1) Dieses Bundesgesetz tritt mit 1. April 1993 in Kraft.
@@ -330,6 +330,7 @@ language_status: "official"
 (14) § 21 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 tritt mit 1. Jänner 2020 in Kraft.
 (15) § 4 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2021 tritt mit dem 1. April 2021 in Kraft.
 (16) § 4 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2024 tritt mit 1. Jänner 2025 in Kraft.
+(17) § 20 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2026 tritt mit 1. Juli 2026 in Kraft.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40137976","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
