@@ -3417,6 +3417,12 @@ bei sonstigem Anspruchsverlust vorzulegen. In begründeten Fällen, insbesondere
 (2) Die §§ 1 Abs. 1 Z 16 und 255 Abs. 5 treten mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 14/2026 außer Kraft.
 (3) § 136 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2026 ist auf Geldstrafen anzuwenden, die nach dem 1. Jänner 2026 mit rechtskräftiger Entscheidung im Verwaltungsstrafverfahren verhängt wurden.
 
+## § 298
+<!-- {"label":"§ 298","id":"NOR40280111","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
+
+**Schlussbestimmung zu Art. 58 des Bundesgesetzes BGBl. I Nr. 62/2026**
+§ 298. § 85b ist im Jahr 2028 nicht anzuwenden.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
