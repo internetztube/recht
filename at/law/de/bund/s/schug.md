@@ -1764,7 +1764,7 @@ Protokolle und Aufzeichnungen sind unter Beachtung der Zugriffsbeschränkungen u
 (BGBl. Nr. 231/1977, Art. I Z 33)
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40275519","since":"2026-02-19","amended_by":"BGBl. I Nr. 2/2026"} -->
+<!-- {"label":"§ 82","id":"NOR40279903","since":"2026-07-30","amended_by":"BGBl. I Nr. 76/2026"} -->
 
 **Inkrafttreten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. September 1974 in Kraft.
@@ -1937,7 +1937,7 @@ Anwendung.
 (27) § 82i tritt mit dem Ablauf des Tages der Kundmachung in Kraft und mit 31. März 2026 außer Kraft.
 (28) § 4 Abs. 2b und 4a sowie § 9 Abs. 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2025 treten mit 1. September 2025 in Kraft.
 (29) Die Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2025 treten wie folgt in bzw. außer Kraft:
-- 1. § 43a samt Überschrift, § 44 Abs. 5 bis 9, § 47 Abs. 2, § 48 samt Überschrift, § 49 samt Überschrift, § 58 Abs. 2, § 61 Abs. 2 Z 1 und 2, § 73 Abs. 3a sowie § 80b samt Überschrift treten mit 1. September 2026 in Kraft;
+- 1. § 43a samt Überschrift, der ab Beginn des Schuljahres 2026/27 anzuwenden ist, § 44 Abs. 5 bis 9, § 47 Abs. 2, § 48 samt Überschrift, § 49 samt Überschrift, § 58 Abs. 2, § 61 Abs. 2 Z 1 und 2, § 73 Abs. 3a sowie § 80b samt Überschrift treten mit 1. September 2026 in Kraft;
 - 2. § 82j samt Überschrift tritt mit 1. Februar 2026 in Kraft und mit Ablauf des 31. August 2026 außer Kraft.
 (xx) Die nachstehend genannten Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2026 treten wie folgt in Kraft:
 - 1. § 11 Abs. 5, § 12 Abs. 6a in der Fassung des Art. 2 Z 2 des genannten Bundesgesetzes, § 12 Abs. 10 und 11, § 13a Abs. 1, § 18 Abs. 8, 14 und 15, § 22 Abs. 11, § 25 Abs. 4, 5c und 5d, § 28 Abs. 2, § 36 Abs. 4a, § 37 Abs. 3b und § 55e samt Überschrift treten mit Ablauf des Tages der Kundmachung in Kraft;
