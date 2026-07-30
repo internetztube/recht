@@ -872,8 +872,9 @@ Die Regelung von Zuschlägen der Länder (Gemeinden) zur Bundesautomaten- und VL
 (6) Für die Erhebung der Gebühren ist das Finanzamt Österreich zuständig. Die Gebühren fließen dem Bund zu.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40271408","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 60","id":"NOR40279918","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
+**In- und Außerkrafttreten; Übergangsrecht**
 § 60. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1990 in Kraft.
 (2) Die §§ 16, 17, 19, 22, 29, 31, 36, 38, 40, 42, 44, 46, 48 bis 50, 52, 57 und 58 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 344/1991 sowie der Entfall des § 5 treten mit 1. April 1991 in Kraft.
 (3) § 4 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 344/1991 tritt mit 1. Jänner 1992 in Kraft, jedoch sind auf solche Sachverhalte die §§ 40 Abs. 2 bis 4, 46 bis 49 ab dem 1. April 1991 nicht mehr anzuwenden.
@@ -931,12 +932,15 @@ Die Regelung von Zuschlägen der Länder (Gemeinden) zur Bundesautomaten- und VL
 (48) Abweichend von § 20 stellt der Bund für die Kalenderjahre 2025 und 2026 jeweils einen Betrag von 110 Millionen Euro zur Verfügung.
 (49) Der Bundesminister für Finanzen hat Ende des Jahres 2028 einen Evaluierungsbericht über die Auswirkungen des Art. 61 des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, dem Nationalrat vorzulegen.
 (50) § 51 Abs. 1 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
+(51) Abweichend von § 20 stellt der Bund für das Kalenderjahr 2027 und 2028 jeweils einen Betrag von 120 Millionen Euro zur Verfügung.
+(52) Der Titel, die Überschrift zu § 60, § 60 Abs. 51, die Überschrift zu § 61 sowie § 61 Z 1 in der Fassung des Budgetbegleitgesetzes 20272028, BGBl. I Nr. 62/2026, treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40217925","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 61","id":"NOR40279919","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
+**Vollziehung**
 § 61. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz hinsichtlich des § 27 Abs. 4,
+- 1. der Bundesminister für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz hinsichtlich des § 27 Abs. 4,
 - 2. der Bundesminister für Inneres hinsichtlich des § 49,
 - 3. der Bundesminister für Finanzen hinsichtlich aller übrigen Bestimmungen.
 
