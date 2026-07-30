@@ -479,13 +479,13 @@ Gleiches gilt sinngemäß für die Zahl der festgesetzten Ausbildungsstellen.
 (Anm.: Abs. 9 aufgehoben durch Z 27, BGBl. I Nr. 17/2023)
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40260695","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
+<!-- {"label":"§ 13","id":"NOR40279699","since":"2026-07-30","amended_by":"BGBl. I Nr. 65/2026"} -->
 
 **Lehrambulatorien**
 § 13. (1) Lehrambulatorien im Sinne des § 7 Abs. 4 sowie § 8 Abs. 3 und 4 sind jene Krankenanstalten in der Betriebsform selbstständiger Ambulatorien, denen die Anerkennung als Lehrambulatorium in einem Sonderfach erteilt worden ist. Die Lehrambulatorien sind in das elektronisch geführte Verzeichnis der Lehrambulatorien aufzunehmen, das laufend zu aktualisieren und auf der Homepage der Österreichischen Ärztekammer zu veröffentlichen ist.
 (2) Die Anerkennung als Lehrambulatorium gemäß Abs. 1 ist zu erteilen, wenn nachweislich
 - 1. im Ambulatorium in einem Sonderfach zumindest eine Fachärztin/ein Facharzt des betreffenden Sonderfaches beschäftigt ist, die/der als Ausbildungsverantwortliche/Ausbildungsverantwortlicher die Anleitung und Aufsicht der Turnusärztinnen/Turnusärzte übernimmt,
-- 2. die/der Ausbildungsverantwortliche im Ambulatorium in einem solchen Ausmaß beschäftigt wird, dass durch deren Anwesenheit während der Betriebszeiten des Lehrambulatoriums eine Tätigkeit der Turnusärztinnen/Turnusärzte nur unter Anleitung und Aufsicht einer/eines für die Ausbildung verantwortlichen Ärztin/Arztes erfolgt,
+- 2. die/der Ausbildungsverantwortliche im Ambulatorium oder deren/dessen Stellvertreterin/Stellvertreter in einem solchen Ausmaß beschäftigt wird, dass durch deren Anwesenheit während der Betriebszeiten des Lehrambulatoriums eine Tätigkeit der Turnusärztinnen/Turnusärzte nur unter Anleitung und Aufsicht einer/eines für die Ausbildung verantwortlichen Ärztin/Arztes erfolgt,
 - 3. das Ambulatorium über die zur Erreichung des Ausbildungszieles erforderliche räumliche Ausstattung verfügt, wobei der ungestörte Kontakt der Turnusärztin/des Turnusarztes zu den Patientinnen/Patienten insbesondere durch das Vorhandensein eines eigenen Untersuchungsraums ermöglicht wird,
 - 4. das Ambulatorium über alle zur Erreichung des Ausbildungszieles erforderlichen fachlichen Einrichtungen und Geräte einschließlich des erforderlichen Lehr- und Untersuchungsmaterials verfügt,
 - 5. das Ambulatorium über eine adäquate EDV-Ausstattung verfügt, die, sofern es sich um ein Ambulatorium mit Kassenvertrag handelt, auch den Bedingungen der entsprechenden Gesamtverträge entspricht,
@@ -590,12 +590,13 @@ unter Angabe der Daten gemäß Abs. 2 Z 3 bis 5, soweit vorhanden auch der Daten
 (4) Datenschutzrechtlich Verantwortliche im Sinne des Art. 4 Z 7 DSGVO für die Erhebung der Daten gemäß Abs. 2 sowie für die Übermittlung gemäß Abs. 3 sind jeweils die in Abs. 3 Z 1 bis 5 genannten Übermittlungsverpflichteten. Die Österreichische Ärztekammer ist für die Führung der Ausbildungsstellenverwaltung Verantwortliche im Sinne des Art. 4 Z 7 DSGVO.
 
 ## § 13b
-<!-- {"label":"§ 13b","id":"NOR40250623","since":"2023-01-01","amended_by":"BGBl. I Nr. 17/2023"} -->
+<!-- {"label":"§ 13b","id":"NOR40279700","since":"2026-07-30","amended_by":"BGBl. I Nr. 65/2026"} -->
 
 **Verordnungen der Österreichischen Ärztekammer über die Einhebung von Bearbeitungsgebühren**
 § 13b. Die Österreichische Ärztekammer kann Verordnungen über die Einhebung von Bearbeitungsgebühren von Personen, auf die sich die behördliche Tätigkeit bezieht, für die Aufgaben gemäß
-- 1. § 40 Abs. 9 und § 40a Abs. 5 im eigenen Wirkungsbereich (§ 117b Abs. 2 Z 7) sowie
-- 2. §§ 5a, 14, 15, 28, 30, 35, 37 und 39, § 40 ausgenommen Abs. 9 und § 40a ausgenommen Abs. 5 im übertragenen Wirkungsbereich (§ 117c Abs. 2 Z 1)
+- 1. § 40 Abs. 9 und § 40a Abs. 5 im eigenen Wirkungsbereich (§ 117b Abs. 2 Z 7),
+- 2. §§ 5a, 14, 15, 28, 30, 35, 37 und 39, § 40 ausgenommen Abs. 9 und § 40a ausgenommen Abs. 5 im übertragenen Wirkungsbereich (§ 117c Abs. 2 Z 1) sowie
+- 3. § 4 Abs. 3 Z 3 des Bundesgesetzes über die Durchführung von ästhetischen Behandlungen und Operationen (ÄsthOpG), BGBl. I Nr. 80/2012,
 erlassen. Die Höhe der jeweiligen Bearbeitungsgebühr hat sich nach dem mit der Durchführung der jeweiligen Aufgabe durchschnittlich verbundenen Personal- und Sachaufwand zu richten.
 
 ## § 13c
@@ -672,13 +673,14 @@ auf die jeweils für die Ausbildung zur Ärztin/zum Arzt für Allgemeinmedizin o
 (3) Die Österreichische Ärztekammer hat mit Bescheid innerhalb einer Frist von vier Monaten ab dem Zeitpunkt, zu dem der Antragsteller den Antrag einschließlich der vollständigen Unterlagen einreicht, zu entscheiden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40253528","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
+<!-- {"label":"§ 15","id":"NOR40279702","since":"2026-07-30","amended_by":"BGBl. I Nr. 65/2026"} -->
 
 **Diplome und Bescheinigungen**
-§ 15. (1) Die Österreichische Ärztekammer hat Personen, die die Ausbildungserfordernisse gemäß § 7 Abs. 1 oder § 8 Abs. 1 oder die Qualifikationserfordernisse gemäß § 40 Abs. 6 oder § 40a Abs. 2 erfüllen, auf Antrag ein
+§ 15. (1) Die Österreichische Ärztekammer hat Personen, die die Ausbildungserfordernisse gemäß § 7 Abs. 1 oder § 8 Abs. 1 oder die Weiterbildungserfordernisse gemäß § 11a oder die Qualifikationserfordernisse gemäß § 40 Abs. 6 oder § 40a Abs. 2 erfüllen, auf Antrag ein
 - 1. Diplom über die erfolgreiche Absolvierung einer Ausbildung zur Ärztin/zum Arzt für Allgemeinmedizin (Diplom über die besondere Ausbildung in der Allgemeinmedizin) oder
 - 2. Diplom über die erfolgreiche Absolvierung einer Ausbildung zur Fachärztin/zum Facharzt (Fachärztindiplom/Facharztdiplom) oder
 - 3. Diplom über die erfolgreiche Ausbildung in einem Additivfach (Additivfachdiplom) oder
+- 3a. Diplom über die erfolgreiche Weiterbildung in einer Spezialisierung (Spezialisierungsdiplom) oder
 - 4. Diplom über den erfolgreichen Erwerb der Qualifikation Notärztin/Notarzt oder
 - 5. Diplom über den erfolgreichen Erwerb der Qualifikation Leitende Notärztin/Leitender Notarzt
 auszustellen. Sofern hervorkommt, dass eine für die Ausstellung erforderliche Voraussetzung schon ursprünglich nicht bestanden hat oder die Ausstellung erschlichen wurde, hat die betreffende Person auf Verlangen der Österreichischen Ärztekammer das Diplom zur Einziehung unverzüglich zu übermitteln.
@@ -736,7 +738,7 @@ hat die betreffende Person auf Verlangen der Österreichischen Ärztekammer die 
 (3) Die Österreichische Ärztekammer hat eine Verordnung über die Ausgestaltung und Form einschließlich der Einführung von Ausbildungsbüchern als integrative Bestandteile der Rasterzeugnisse sowie über die Ausgestaltung der Prüfungszertifikate zu erlassen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40250628","since":"2023-01-01","amended_by":"BGBl. I Nr. 17/2023"} -->
+<!-- {"label":"§ 27","id":"NOR40279703","since":"2026-07-30","amended_by":"BGBl. I Nr. 65/2026"} -->
 
 **Ärzteliste und Eintragungsverfahren**
 § 27. (1) Die Österreichische Ärztekammer als Verantwortliche gemäß Art. 4 Z 7 DSGVO hat die Anmeldungen für die Ausübung des ärztlichen Berufes entgegenzunehmen und eine elektronische Liste der zur Berufsausübung berechtigten Ärzte und Gruppenpraxen (Ärzteliste) jedenfalls mit folgenden Daten zu führen:
@@ -756,9 +758,10 @@ hat die betreffende Person auf Verlangen der Österreichischen Ärztekammer die 
 - 13. Hinweis auf Verträge mit Sozialversicherungsträgern und Krankenfürsorgeanstalten,
 - 14. Hinweise auf Aufnahme und Ende einer Tätigkeit gemäß § 45 Abs. 3,
 - 15. Hinweise auf Einstellung, Verzicht, Wiederaufnahme und Untersagung der Berufsausübung und Erlöschen der Berufsberechtigung,
-- 16. Hinweise auf Eröffnung, Erweiterung und Schließung von Ordinationen, Ordinations- und Apparategemeinschaften sowie Hinweise auf Beginn und Ende der Beteiligung an einer solchen sowie
-- 17. Hinweise auf Eröffnung, Erweiterung und Schließung von Gruppenpraxen sowie Beginn und Ende der Beteiligung an einer solchen.
-Die Liste ist hinsichtlich der Daten gemäß Z 1, 2, 5, 7 bis 13, 15 (§§ 62 und 138) und 16 (§ 56) öffentlich, wobei in Ärzteverzeichnissen und bei Auskünften aus der Ärzteliste von den Ärzten bekannt gegebene medizinische Tätigkeitsbereiche sowie über die Ordinationstelefonnummer hinausgehende Kommunikationseinrichtungen ebenfalls veröffentlicht werden dürfen. Der öffentliche Teil der Liste ist auf einer von der Österreichischen Ärztekammer ausschließlich für diesen Zweck einzurichtenden Website zugänglich zu machen. Jede Person ist berechtigt, in den öffentlichen Teil der Ärzteliste Einsicht zu nehmen.
+- 16. Hinweise auf Eröffnung, Erweiterung und Schließung von Ordinationen, Ordinations- und Apparategemeinschaften sowie Hinweise auf Beginn und Ende der Beteiligung an einer solchen,
+- 17. Hinweise auf Eröffnung, Erweiterung und Schließung von Gruppenpraxen sowie Beginn und Ende der Beteiligung an einer solchen sowie
+- 18. Hinweise auf die Bewilligung zur Haltung einer Hausapotheke gemäß § 29 des Apothekengesetzes (ApoG), RGBl. Nr. 5/1907.
+Die Liste ist hinsichtlich der Daten gemäß Z 1, 2, 5, 7 bis 13, 15 (§§ 62 und 138), 16 (§ 56) und 18 öffentlich, wobei in Ärzteverzeichnissen und bei Auskünften aus der Ärzteliste von den Ärzten bekannt gegebene medizinische Tätigkeitsbereiche sowie über die Ordinationstelefonnummer hinausgehende Kommunikationseinrichtungen ebenfalls veröffentlicht werden dürfen. Der öffentliche Teil der Liste ist von der Österreichischen Ärztekammer in geeigneter Weise im Internet allgemein zugänglich zu machen.
 (2) Personen, die den ärztlichen Beruf als Arzt für Allgemeinmedizin, Facharzt, Arzt mit partiellem Berufszugang (§ 5a Abs. 1a) oder Turnusarzt auszuüben beabsichtigen, haben sich vor Aufnahme ihrer ärztlichen Tätigkeit bei der Österreichischen Ärztekammer zur Eintragung in die Ärzteliste anzumelden und im Rahmen ihrer Mitwirkungspflicht alle erforderlichen Unterlagen (Personal- und Ausbildungsnachweise sowie sonstige Urkunden) zum Nachweis der entsprechenden allgemeinen und besonderen Erfordernisse für die selbständige oder unselbständige Ausübung des ärztlichen Berufes gemäß § 4 vorzulegen. Erforderlichenfalls haben diese Personen auf Verlangen der Österreichischen Ärztekammer den Ausbildungsnachweisen eine Bescheinigung der zuständigen Behörde des Herkunftsstaates, aus der hervorgeht, dass die vorgelegten Ausbildungsnachweise den in der Richtlinie 2005/36/EG vorgeschriebenen Nachweisen entsprechen, sowie eine Bescheinigung des Herkunftsstaats, dass die Berufsausübung nicht vorübergehend oder endgültig untersagt wurde, vorzulegen. Für Verfahren zur Anerkennung von EWR-Berufsqualifikationen ist § 28 anzuwenden. Die für die Eintragung in die Ärzteliste erforderlichen Unterlagen sind im Original oder in beglaubigter Abschrift und fremdsprachige Urkunden erforderlichenfalls in beglaubigter Übersetzung vorzulegen. Im Übrigen ist die Anmeldung zur Eintragung in die Ärzteliste in deutscher Sprache einzubringen. Vor Aufnahme einer unselbständigen Ausübung des ärztlichen Berufes ist vom Dienstgeber auf dieses Erfordernis hinzuweisen.
 (3) Eintragungswerber gemäß Abs. 2, die die Ausübung des ärztlichen Berufes im Rahmen eines Dienstverhältnisses anstreben und unter die Bestimmungen des Ausländerbeschäftigungsgesetzes (AuslBG), BGBl. Nr. 218/1975, fallen, haben bei der Anmeldung gemäß Abs. 2 zusätzlich die Erfüllung der ausländerbeschäftigungsrechtlichen Voraussetzungen für eine Beschäftigung in Österreich nachzuweisen. Diese gelten als Erfordernisse für die Ausübung des ärztlichen Berufes.
 (4) Der Nachweis der gesundheitlichen Eignung ist vom Eintragungswerber durch ein ärztliches Zeugnis zu erbringen, aus dem hervorgeht, dass er an keinen gesundheitlichen Beeinträchtigungen leidet, die die Erfüllung der Berufspflichten nicht erwarten lassen. Das ärztliche Zeugnis darf zum Zeitpunkt der Anmeldung zur Eintragung nicht älter als drei Monate sein.
@@ -777,7 +780,7 @@ zu erbringen. In der Bescheinigung (den Bescheinigungen) darf keine Verurteilung
 (13) Gleichzeitig mit den Meldungen zur Sozialversicherung (§ 41 ASVG § 15a Beamten-Kranken- und Unfallversicherungsgesetz [B-KUVG], BGBl. Nr. 200/1967) haben die Dienstgeber die für die Eintragung in die Ärzteliste erforderlichen Daten (§ 27 Abs. 1 Z 2 bis 6, 8 und 10) der bei ihnen als Dienstnehmer beschäftigten Ärzte der Österreichischen Ärztekammer zum Zwecke der ordnungsgemäßen Führung der Ärzteliste bekannt zu geben.
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR40260699","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
+<!-- {"label":"§ 27a","id":"NOR40279704","since":"2026-07-30","amended_by":"BGBl. I Nr. 65/2026"} -->
 
 **Datenverarbeitung durch die Landeshauptfrauen/Landeshauptmänner, Landesregierungen und Landesgesundheitsfonds**
 § 27a. (1) Die Österreichische Ärztekammer hat den
@@ -801,14 +804,15 @@ zu erbringen. In der Bescheinigung (den Bescheinigungen) darf keine Verurteilung
 - 13. Ordinationsöffnungszeiten von Kassenärztinnen/Kassenärzten,
 - 14. Hinweise auf Verträge mit Sozialversicherungsträgern und Krankenfürsorgeanstalten sowie
 - 15. Hinweise auf Einstellung, Verzicht, Wiederaufnahme, Untersagung und Erlöschen der Berufsausübung,
-- 16. Hinweise auf Eröffnung und Schließung von Ordinationen, Ordinations- und Apparategemeinschaften sowie Beginn und Ende der Beteiligung an einer solchen sowie
-- 17. Hinweise auf Eröffnung, Erweiterung und Schließung von Gruppenpraxen sowie Beginn und Ende der Beteiligung an einer solchen.
+- 16. Hinweise auf Eröffnung und Schließung von Ordinationen, Ordinations- und Apparategemeinschaften sowie Beginn und Ende der Beteiligung an einer solchen,
+- 17. Hinweise auf Eröffnung, Erweiterung und Schließung von Gruppenpraxen sowie Beginn und Ende der Beteiligung an einer solchen sowie
+- 18. Hinweise auf die Bewilligung zur Haltung einer Hausapotheke gemäß § 29 ApoG.
 (3) Aus der Ausbildungsstellenverwaltung (§ 13a Abs. 1 und 2) sind sämtliche Daten gemäß Abs. 2 Z 1 bis 13 zur Verfügung zu stellen.
 (4) Die Landeshauptfrauen/Landeshauptmänner, Landesregierungen und Landesgesundheitsfonds sind in Angelegenheiten des Art. 10 Abs. 1 Z 12 B-VG ermächtigt, die in Abs. 2 und 3 aufgelisteten Daten zu den in Abs. 1 normierten Zwecken zu verarbeiten. Datenschutzrechtlich Verantwortliche im Sinne des Art. 4 Z 7 DSGVO für die Bereitstellung und Übermittlung der Daten gemäß Abs. 2 und 3 ist die Österreichische Ärztekammer. Die Landeshauptfrauen/Landeshauptmänner, Landesregierungen und Landesgesundheitsfonds sind für die Verarbeitung gemäß Abs. 4 Verantwortliche im Sinne des Art. 4 Z 7 DSGVO. Die Landeshauptfrauen/Landeshauptmänner, Landesregierungen und Landesgesundheitsfonds sind in Angelegenheiten des Art. 10 Abs. 1 Z 12 B-VG verpflichtet, die Daten zu löschen, sofern diese für die verfolgten Zwecke nicht mehr erforderlich sind, spätestens jedoch nach der Streichung der Ärztin/des Arztes aus der Ärzteliste gemäß § 59 Abs. 3.
 (5) (Grundsatzbestimmung) Die Landesgesetzgebung hat in Angelegenheiten des Art. 12 Abs. 1 Z 1 B-VG sicherzustellen, dass die Landesregierungen und die Landesgesundheitsfonds ermächtigt sind, die in Abs. 2 und 3 aufgelisteten Daten zu den in Abs. 1 normierten Zwecken zu verarbeiten, wobei jede Landesregierung und jeder Landesgesundheitsfonds Verantwortliche/Verantwortlicher gemäß Art. 4 Z 7 DSGVO für die ihr/ihm übermittelten Daten ist. Die Landesgesetzgebung hat in Angelegenheiten des Art. 12 Abs. 1 Z 1 B-VG sicherzustellen, dass die Landesregierungen und die Landesgesundheitsfonds verpflichtet sind, die Daten zu löschen, sofern diese für die verfolgten Zwecke nicht mehr erforderlich sind, spätestens jedoch nach der Streichung der Ärztin/des Arztes aus der Ärzteliste gemäß § 59 Abs. 3.
 
 ## § 27b
-<!-- {"label":"§ 27b","id":"NOR40260702","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
+<!-- {"label":"§ 27b","id":"NOR40279705","since":"2026-07-30","amended_by":"BGBl. I Nr. 65/2026"} -->
 
 **Datenverarbeitung durch den für das Gesundheitswesen zuständigen Bundesminister**
 § 27b. (1) Die Österreichische Ärztekammer hat dem für das Gesundheitswesen zuständigen Bundesminister zu Zwecken der Erstellung des Österreichischen Strukturplans Gesundheit und der Qualitätssicherung einschließlich der Sicherstellung der Angelegenheiten der Zielsteuerung-Gesundheit auf Bundesebene gemäß Art. 8 der Vereinbarungen gemäß Art. 15a B-VG Zielsteuerung-Gesundheit nach Maßgabe bundesgesetzlicher Vorschriften über standardisierte elektronische Schnittstellen die in Abs. 2 und 3 aufgelisteten Daten aus der Ärzteliste (§ 27 Abs. 1) und der Ausbildungsstellenverwaltung (§ 13a Abs. 1 und 2) zur Verfügung zu stellen.
@@ -828,8 +832,9 @@ zu erbringen. In der Bescheinigung (den Bescheinigungen) darf keine Verurteilung
 - 13. Ordinationsöffnungszeiten von Kassenärztinnen/Kassenärzten,
 - 14. Hinweise auf Verträge mit Sozialversicherungsträgern und Krankenfürsorgeanstalten sowie
 - 15. Hinweise auf Einstellung, Verzicht, Wiederaufnahme und Untersagung der Berufsausübung und Erlöschen der Berufsberechtigung,
-- 16. Hinweise auf Eröffnung und Schließung von Ordinationen, Ordinations- und Apparategemeinschaften sowie Beginn und Ende der Beteiligung an einer solchen sowie
-- 17. Hinweise auf Eröffnung, Erweiterung und Schließung von Gruppenpraxen sowie Beginn und Ende der Beteiligung an einer solchen.
+- 16. Hinweise auf Eröffnung und Schließung von Ordinationen, Ordinations- und Apparategemeinschaften sowie Beginn und Ende der Beteiligung an einer solchen,
+- 17. Hinweise auf Eröffnung, Erweiterung und Schließung von Gruppenpraxen sowie Beginn und Ende der Beteiligung an einer solchen sowie
+- 18. Hinweise auf die Bewilligung zur Haltung einer Hausapotheke gemäß § 29 ApoG.
 (3) Aus der Ausbildungsstellenverwaltung (§ 13a Abs. 1 und 2) sind sämtliche Daten gemäß Abs. 2 Z 1 bis 13 zur Verfügung zu stellen.
 (4) Der für das Gesundheitswesen zuständige Bundesminister ist in Angelegenheiten des Art. 10 Abs. 1 Z 12 B-VG ermächtigt, die in Abs. 2 und 3 aufgelisteten Daten zu den in Abs. 1 normierten Zwecken zu verarbeiten.
 (5) Datenschutzrechtlich Verantwortliche im Sinne des Art. 4 Z 7 DSGVO für die Bereitstellung und Übermittlung der Daten gemäß Abs. 2 und 3 ist die Österreichische Ärztekammer. Der für das Gesundheitswesen zuständige Bundesminister ist für die Verarbeitung gemäß Abs. 4 Verantwortlicher im Sinne des Art. 4 Z 7 DSGVO.
@@ -1079,17 +1084,17 @@ zu erwerben.
   - c) die Ausstellung des Diploms für Leitende Notärztinnen/Notärzte (§ 40a Abs. 2).
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40222424","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 41","id":"NOR40279707","since":"2026-07-30","amended_by":"BGBl. I Nr. 65/2026"} -->
 
 **Amtsärzte, Polizeiärzte, Militärärzte**
-§ 41. (1) Amtsärzte sind die bei den Sanitätsbehörden tätigen Ärzte, die behördliche Aufgaben zu vollziehen haben. Als Amtsärzte gelten auch die Arbeitsinspektionsärzte gemäß § 17 Abs. 1 des Arbeitsinspektionsgesetzes 1993, BGBl. Nr. 27.
+§ 41. (1) Amtsärzte sind die bei den Sanitätsbehörden tätigen Ärzte, die behördliche Aufgaben zu vollziehen haben.
 (2) Polizeiärzte sind Amtsärzte, die für eine Landespolizeidirektion oder das Bundesministerium für Inneres auf Grund einer vertraglichen Vereinbarung oder eines öffentlichen rechtlichen Dienstverhältnisses tätig werden.
 (3) Militärärzte sind die als Offiziere des militärmedizinischen Dienstes sowie die auf Grund eines Vertrages oder auf Grund einer Einberufung zum Präsenz- oder Ausbildungsdienst beim Bundesheer tätigen Ärzte.
 (4) Dieses Bundesgesetz ist auf Amtsärzte hinsichtlich ihrer amtsärztlichen Tätigkeit nicht anzuwenden. Dies gilt nicht für Polizeiärzte in Ausübung kurativer Tätigkeiten für die Dienstbehörde.
 (5) Übt ein Amtsarzt neben seinem amtsärztlichen Beruf eine ärztliche Tätigkeit als Arzt für Allgemeinmedizin, approbierter Arzt oder Facharzt aus, so unterliegt er hinsichtlich dieser Tätigkeit diesem Bundesgesetz.
 (6) Die Dienstbehörde ist verpflichtet, die Namen sämtlicher in ihrem Bereich tätigen Amtsärzte sowie auch jede nicht nur vorübergehende Änderung des Dienstortes von Amtsärzten der Ärztekammer mitzuteilen.
 (7) Militärärzte sind hinsichtlich der Anwendung dieses Bundesgesetzes den Amtsärzten insoweit gleichgestellt, als sie als Amtssachverständige der Militärbehörden tätig sind; Abs. 6 ist jedoch auf Militärärzte im Falle eines Einsatzes des Bundesheeres gemäß § 2 des Wehrgesetzes 1990, BGBl. Nr. 305, nicht anzuwenden.
-(8) Epidemieärztinnen/Epidemieärzte gemäß § 27 Abs. 1 Epidemiegesetz 1950, BGBl. Nr. 186/1950, sind Amtsärztinnen/Amtsärzten gleichgestellt.
+(8) Arbeitsinspektionsärztinnen/Arbeitsinspektionsärzte gemäß § 17 Abs. 1 des Arbeitsinspektionsgesetzes 1993 (ArbIG), BGBl. Nr. 27/1993, von der Landeshauptfrau/dem Landeshauptmann ermächtigte Ärztinnen/Ärzte gemäß § 8 Abs. 1 des Unterbringungsgesetzes (UbG), BGBl. Nr. 155/1990, sowie Epidemieärztinnen/Epidemieärzte gemäß § 27 Abs. 1 des Epidemiegesetzes 1950 (EpiG), BGBl. Nr. 186/1950, gelten als Amtsärztinnen/Amtsärzte im Sinne dieses Bundesgesetzes.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40022857","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
@@ -1150,12 +1155,12 @@ zu erwerben.
 (3) Vor der Eintragung in die Ärzteliste (§ 27) hat die Österreichische Ärztekammer zu prüfen, ob die Voraussetzungen der Abs. 1 oder 2 gegeben sind.
 
 ## § 47a
-<!-- {"label":"§ 47a","id":"NOR40258970","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
+<!-- {"label":"§ 47a","id":"NOR40279708","since":"2026-07-30","amended_by":"BGBl. I Nr. 65/2026"} -->
 
 **Anstellung und Vertretung von Ärztinnen/Ärzten in Ordinationsstätten und Gruppenpraxen**
 § 47a. (1) Zum Zweck der Erbringung ärztlicher Leistungen dürfen zur selbständigen Berufsausübung berechtigte Ärztinnen/Ärzte
-- 1. in Ordinationsstätten einschließlich Lehrpraxen (§ 11) höchstens im Umfang eines einzigen Vollzeitäquivalents oder
-- 2. in Gruppenpraxen einschließlich Lehrgruppenpraxen (§ 11a) im Umfang der Anzahl der Gesellschafter-Vollzeitäquivalente, höchstens aber von insgesamt zwei Vollzeitäquivalenten,
+- 1. in Ordinationsstätten einschließlich Lehrpraxen (§ 12) höchstens im Umfang eines einzigen Vollzeitäquivalents oder
+- 2. in Gruppenpraxen einschließlich Lehrgruppenpraxen (§ 12a) im Umfang der Anzahl der Gesellschafter-Vollzeitäquivalente, höchstens aber von insgesamt zwei Vollzeitäquivalenten,
 angestellt werden. Einem Vollzeitäquivalent entsprechen 40 Wochenstunden. Ein Vollzeitäquivalent berechtigt zur Anstellung von höchstens zwei Ärztinnen/Ärzten.
 (2) In Ordinationsstätten und Gruppenpraxen, die eine Primärversorgungseinheit im Sinne des § 2 Primärversorgungsgesetz (PrimVG), BGBl. I Nr. 131/2017, sind, darf die zulässige Zahl der Vollzeitäquivalente und der angestellten Ärztinnen/Ärzte (Abs. 1) auch überschritten werden, sofern dadurch die Planungsvorgaben des jeweiligen Regionalen Strukturplans Gesundheit (RSG) gemäß § 21 Gesundheits-Zielsteuerungsgesetz (G-ZG), BGBl. I Nr. 26/2017, und des Primärversorgungsvertrages gemäß § 8 PrimVG eingehalten werden.
 (3) Die Anstellung darf nur im Fachgebiet der Ordinationsstätteninhaberin/des Ordinationsstätteninhabers oder der Gesellschafterinnen/Gesellschafter der Gruppenpraxis erfolgen. Diese sind trotz Anstellung maßgeblich zur persönlichen Berufsausübung verpflichtet. Für die Patientinnen/Patienten ist die freie Arztwahl zu gewährleisten, wobei die angestellten Ärztinnen/Ärzte die medizinische Letztverantwortung tragen.
@@ -1169,11 +1174,11 @@ angestellt werden. Einem Vollzeitäquivalent entsprechen 40 Wochenstunden. Ein V
 § 48. Der Arzt darf die Erste Hilfe im Falle drohender Lebensgefahr nicht verweigern.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40258971","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
+<!-- {"label":"§ 49","id":"NOR40279709","since":"2026-07-30","amended_by":"BGBl. I Nr. 65/2026"} -->
 
 **Behandlung der Kranken und Betreuung der Gesunden**
 § 49. (1) Ein Arzt ist verpflichtet, jeden von ihm in ärztliche Beratung oder Behandlung übernommenen Gesunden und Kranken ohne Unterschied der Person gewissenhaft zu betreuen. Er hat sich laufend im Rahmen des Fortbildungsprogramms der Österreichischen Ärztekammer fortzubilden und nach Maßgabe der ärztlichen Wissenschaft und Erfahrung sowie unter Einhaltung der bestehenden Vorschriften und der fachspezifischen Qualitätsstandards, insbesondere aufgrund des Gesundheitsqualitätsgesetzes (GQG), BGBl. I Nr. 179/2004, das Wohl der Kranken und den Schutz der Gesunden zu wahren.
-(2) Die Ärztin/Der Arzt hat ihren/seinen Beruf persönlich und unmittelbar, aber auch durch Anwendung von Telemedizin, erforderlichenfalls in Zusammenarbeit mit anderen Ärztinnen/Ärzten und Vertreterinnen/Vertretern einer anderen Wissenschaft oder eines anderen Berufes, auszuüben. Zur Mithilfe kann sie/er sich jedoch Hilfspersonen bedienen, wenn diese nach ihren/seinen genauen Anordnungen und unter ihrer/seiner ständigen Aufsicht handeln.
+(2) Die Ärztin/Der Arzt hat ihren/seinen Beruf persönlich und unmittelbar, auch durch Anwendung von Telemedizin, erforderlichenfalls in Zusammenarbeit mit anderen Ärztinnen/Ärzten und Vertreterinnen/Vertretern einer anderen Wissenschaft oder eines anderen Berufes, auszuüben. Zur Mithilfe kann sie/er sich jedoch Hilfspersonen bedienen, wenn diese nach ihren/seinen genauen Anordnungen und unter ihrer/seiner ständigen Aufsicht handeln.
 (2a) Ärzte und Gruppenpraxen haben regelmäßig eine umfassende Evaluierung der Qualität durchzuführen und die jeweiligen Ergebnisse der Österreichischen Gesellschaft für Qualitätssicherung Qualitätsmanagement in der Medizin GmbH nach Maßgabe der technischen Ausstattung im Wege der elektronischen Datenfernübertragung zu übermitteln.
 (2b) Ergibt die Evaluierung oder Kontrolle eine unmittelbare Gefährdung der Gesundheit oder unterbleibt aus Gründen, die der Arzt oder die Gruppenpraxis zu vertreten hat, die Evaluierung gemäß Abs. 2a, so stellt dies als schwerwiegende Berufspflichtverletzung auch einen Kündigungsgrund im Sinne des § 343 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, dar, sofern die fachspezifischen Qualitätsstandards im Hinblick auf die Prozess- oder Strukturqualität betroffen sind.
 (2c) Ärzte, die zur selbstständigen Berufsausübung berechtigt sind, haben ihre absolvierte Fortbildung zumindest alle fünf Jahre gegenüber der Österreichischen Ärztekammer glaubhaft zu machen. Ärzte haben diese Meldungen spätestens bis zum Ablauf von drei Monaten nach dem jeweiligen Fortbildungszeitraum (Sammelzeitraum) zu erstatten. Die Österreichische Ärztekammer hat diese Meldungen zu überprüfen und auszuwerten sowie als Grundlage für die Berichterstattung gemäß § 117b Abs. 1 Z 21 lit. e heranzuziehen. Zur Aufgabenerfüllung kann sich die Österreichische Ärztekammer einer Tochtergesellschaft bedienen.
@@ -1188,11 +1193,11 @@ angestellt werden. Einem Vollzeitäquivalent entsprechen 40 Wochenstunden. Ein V
 (6) Die Abs. 4 und 5 finden sinngemäß auch Anwendung auf Personen, zu deren Antrag auf Nostrifizierung eines im Ausland abgeschlossenen Studiums der Humanmedizin ein Nostrifizierungsverfahren an einer österreichischen Medizinischen Universität oder österreichischen Universität, an der eine Medizinische Fakultät eingerichtet ist, anhängig ist.
 (7) Freiberuflich tätige Ärztinnen/Ärzte, und solche, die bei diesen angestellt sind, haben zur vereinfachten Abrechnung ärztlicher Leistungen sowie zu den Zwecken des Bundesgesetzes über die Dokumentation im Gesundheitswesen, BGBl. Nr. 745/1996, und des Gesundheitstelematikgesetzes 2012 (GTelG 2012), BGBl. I Nr. 111/2012, entsprechend den technischen mit verhältnismäßigem Aufwand verbundenen Voraussetzungen
 - 1. die ecard und die ecard-Infrastruktur, die Elektronische Gesundheitsakte „ELGA“ (§§ 13 ff GTelG 2012) sowie den eImpfpass (§§ 24b ff GTelG 2012) spätestens mit 1. Jänner 2026, zu verwenden,
-- 2. ELGAGesundheitsdaten gemäß § 2 Z 9 lit. b GTelG 2012 in ELGA zu speichern,
+- 2. ELGAGesundheitsdaten gemäß § 2 Z 9 lit. a sublit. bb und sublit. cc sowie § 2 Z 9 lit. b GTelG 2012 in ELGA zu speichern,
 - 3. ELGAGesundheitsdaten gemäß § 2 Z 9 GTelG 2012, soweit zur Erfüllung der Berufspflichten notwendig, zu erheben, und
 - 4. Angaben über Impfungen gemäß § 24c Abs. 2 GTelG 2012 im eImpfpass zu speichern,
-sofern dies nicht durch die Ausübung von Teilnehmerrechten gemäß § 16 GTelG 2012 ausgeschlossen ist. Über eine allfällige Nichtanwendung der Vorgaben gemäß den Z 1 bis 4 sind Patientinnen/Patienten vor Durchführung der ärztlichen Leistungen jedenfalls zu informieren.
-(8) Von den Verpflichtungen gemäß Abs. 7 ausgenommen sind
+sofern dies nicht durch die Ausübung des Widerspruchsrechts gemäß § 15 Abs. 2 und § 16 Abs. 2 Z 2 GTelG 2012 ausgeschlossen ist. Über eine allfällige Nichtanwendung der Vorgaben gemäß den Z 1 bis 4 sind Patientinnen/Patienten vor Durchführung der ärztlichen Leistungen jedenfalls zu informieren.
+(8) Von den Verpflichtungen gemäß Abs. 7 Z 1 bis 3 ausgenommen sind
 - 1. Ärztinnen/Ärzte, die gutachterliche Aufträge erfüllen,
 - 2. Arbeitsmedizinerinnen/Arbeitsmediziner (§ 81 ArbeitnehmerInnenschutzgesetz, BGBl. Nr. 450/1994) und
 - 3. Wohnsitzärztinnen/Wohnsitzärzte (§ 47) mit Ausnahme ihrer Vertretungstätigkeit in Ordinationsstätten.
@@ -1249,10 +1254,10 @@ im Rahmen deren Betreuungstätigkeit in einem Privathaushalt übertragen, sofern
 (7) Personen gemäß Abs. 1, denen ärztliche Tätigkeiten übertragen worden sind, sind verpflichtet, deren Durchführung ausreichend und regelmäßig zu dokumentieren und die Dokumentation den Angehörigen der Gesundheitsberufe, die die betreute Person behandeln und pflegen, zugänglich zu machen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40258972","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
+<!-- {"label":"§ 51","id":"NOR40279710","since":"2026-07-30","amended_by":"BGBl. I Nr. 65/2026"} -->
 
 **Dokumentationspflicht und Auskunftserteilung**
-§ 51. (1) Der Arzt ist verpflichtet, Aufzeichnungen über jede zur Beratung oder Behandlung übernommene Person, insbesondere über den Zustand der Person bei Übernahme der Beratung oder Behandlung, die Vorgeschichte einer Erkrankung, die Diagnose, den Krankheitsverlauf sowie über Art und Umfang der beratenden, diagnostischen oder therapeutischen Leistungen einschließlich der Anwendung von Arzneispezialitäten und der zur Identifizierung dieser Arzneispezialitäten und der jeweiligen Chargen im Sinne des § 26 Abs. 8 des Arzneimittelgesetzes, BGBl. Nr. 185/1983, erforderlichen Daten zu führen und hierüber der beratenen oder behandelten oder zu ihrer gesetzlichen Vertretung befugten Person alle Auskünfte zu erteilen. In Fällen eines Verdachts im Sinne des § 54 Abs. 4 sind Aufzeichnungen über die den Verdacht begründenden Wahrnehmungen zu führen. Der Arzt ist verpflichtet, dem Patienten Einsicht in die Dokumentation zu gewähren oder gegen Kostenersatz die Herstellung von Abschriften zu ermöglichen.
+§ 51. (1) Der Arzt ist verpflichtet, Aufzeichnungen über jede zur Beratung oder Behandlung übernommene Person, insbesondere über den Zustand der Person bei Übernahme der Beratung oder Behandlung, die Vorgeschichte einer Erkrankung, die Diagnose, den Krankheitsverlauf sowie über Art und Umfang der beratenden, diagnostischen oder therapeutischen Leistungen einschließlich der Anwendung von Arzneispezialitäten und der zur Identifizierung dieser Arzneispezialitäten und der jeweiligen Chargen im Sinne des § 26 Abs. 7 des Arzneimittelgesetzes, BGBl. Nr. 185/1983, erforderlichen Daten zu führen und hierüber der beratenen oder behandelten oder zu ihrer gesetzlichen Vertretung befugten Person alle Auskünfte zu erteilen. In Fällen eines Verdachts im Sinne des § 54 Abs. 4 sind Aufzeichnungen über die den Verdacht begründenden Wahrnehmungen zu führen. Der Arzt ist verpflichtet, dem Patienten Einsicht in die Dokumentation zu gewähren oder gegen Kostenersatz die Herstellung von Abschriften zu ermöglichen, wobei eine erste Kopie der Dokumentation unentgeltlich zur Verfügung zu stellen ist.
 (1a) Ärztinnen/Ärzte sind verpflichtet, für die Diagnosendokumentation die von der/vom für das Gesundheitswesen zuständigen Bundesministerin/Bundesminister nach § 6g Z 1 des Bundesgesetzes über die Dokumentation im Gesundheitswesen verordnete Klassifikation anzuwenden.
 (1b) Im Rahmen der Auskunftspflicht gemäß Abs. 1 hat der Arzt der zur Beratung oder Behandlung übernommenen oder zur ihrer gesetzlichen Vertretung befugten Person aus einem EU-Mitgliedstaat insbesondere eine klare Preisinformation über die von ihm zu erbringende ärztliche Leistung zur Verfügung zu stellen, sofern nicht eine direkte Abrechnung mit einem inländischen Träger der Sozialversicherung oder der Krankenfürsorge erfolgt. Nach erbrachter ärztlicher Leistung hat der Arzt eine Rechnung auszustellen. Der Arzt hat sicherzustellen, dass in jedem Fall die dem Patienten im Sinne der Richtlinie 2011/24/EU gelegte Rechnung nach objektiven, nichtdiskriminierenden Kriterien erstellt wird.
 (2) Ärzte sind zur automationsunterstützten Verarbeitung personenbezogener Daten gemäß Abs. 1 sowie zur Übermittlung dieser Daten
@@ -1322,7 +1327,7 @@ voraus.
 (5) Die Gründung einer Gruppenpraxis gemäß Abs. 1 Z 2 lit. c hat nach Maßgabe des jeweiligen Regionalen Strukturplans Gesundheit (RSG) zu erfolgen und bedarf einer schriftlichen Anzeige an den zuständigen Landeshauptmann über eine wechselseitige schriftliche Zusage zwischen der Gesellschaft oder Vorgesellschaft und der Österreichischen Gesundheitskasse über einen unter Bedachtnahme auf den jeweiligen RSG abzuschließenden Gruppenpraxis-Einzelvertrag (§ 342a ASVG in Verbindung mit § 342 ASVG) hinsichtlich des Leistungsangebots (Leistungsvolumen einschließlich Personalausstattung, Leistungsspektrum und Öffnungszeiten unter Berücksichtigung von Tagesrand- und Nachtzeiten, Sams-, Sonn- und Feiertagen sowie erforderlichenfalls Bereitschaftszeiten). Mit der Anzeige hat der Landeshauptmann unverzüglich den jeweiligen Landesgesundheitsfonds zu befassen.
 
 ## § 52c
-<!-- {"label":"§ 52c","id":"NOR40258974","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
+<!-- {"label":"§ 52c","id":"NOR40279711","since":"2026-07-30","amended_by":"BGBl. I Nr. 65/2026"} -->
 
 **Zulassungsverfahren für Gruppenpraxen im Rahmen der ambulanten öffentlichen Gesundheitsversorgung**
 § 52c. (1) Der Landeshauptmann hat auf Antrag einer Gesellschaft oder Vorgesellschaft, die die Gründung einer Gruppenpraxis gemäß § 52b beabsichtigt, unter Wahrung der Zielsetzung
@@ -1339,7 +1344,7 @@ eine wesentliche Verbesserung des Versorgungsangebots im Einzugsgebiet erreicht 
 (3) Der Landeshauptmann hat im Rahmen des Zulassungsverfahrens
 - 1. ein Gutachten der Gesundheit Österreich GmbH oder eines vergleichbaren Planungsinstituts einzuholen sowie
 - 2. eine begründete Stellungnahme der jeweiligen Landesgesundheitsplattform über das Vorliegen der Kriterien gemäß Abs. 2 zu Grunde zu legen.
-(4) Parteistellung im Sinne des § 8 AVG und das Recht der Beschwerde gemäß Art. 132 Abs. 5 B-VG sowie Revision gemäß Art. 133 Abs. 8 B-VG haben auch
+(4) Parteistellung im Sinne des § 8 AVG und das Recht der Beschwerde gemäß Art. 132 Abs. 4 B-VG sowie Revision gemäß Art. 133 Abs. 8 B-VG haben auch
 - 1. die betroffenen Sozialversicherungsträger,
 - 2. die örtlich zuständige Landesärztekammer sowie
 - 3. die gesetzliche Interessenvertretung privater Krankenanstalten.
@@ -1452,7 +1457,7 @@ schriftlich erklärt hat, dass sie/er die Vergleichsverhandlungen als gescheiter
 (4) Für den Fall des Bestehens einer Haftpflichtversicherung begründet die Mitwirkung der ersatzpflichtigen Versicherungsnehmerin/des ersatzpflichtigen Versicherungsnehmers an der objektiven Sachverhaltsfeststellung keine Obliegenheitsverletzung, die zur Leistungsfreiheit des Versicherers führt.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40235491","since":"2021-07-01","amended_by":"BGBl. I Nr. 172/2021"} -->
+<!-- {"label":"§ 59","id":"NOR40279712","since":"2026-07-30","amended_by":"BGBl. I Nr. 65/2026"} -->
 
 **Erlöschen und Ruhen der Berechtigung zur Berufsausübung, Streichung aus der Ärzteliste**
 § 59. (1) Die Berechtigung zur Ausübung des ärztlichen Berufes erlischt:
@@ -1462,9 +1467,10 @@ schriftlich erklärt hat, dass sie/er die Vergleichsverhandlungen als gescheiter
   - a) eine krankheitsbedingte Nichtausübung,
   - b) ein Beschäftigungsverbot gemäß Mutterschutzgesetz 1979 (MSchG), BGBl. Nr. 221/1979,
   - c) eine Karenz gemäß MSchG, Väter-Karenzgesetz (VKG), BGBl. Nr. 651/1989, oder anderer gleichartiger landes- oder bundesgesetzlicher Vorschriften,
-  - d) Zeiten, in denen Leistungen gemäß Kinderbetreuungsgeldgesetz (KBGG), BGBl. I Nr. 103/2002, bezogen werden sowie
-  - e) auslandsbedingte Studienaufenthalte für die Dauer von maximal einem Jahr, in begründeten Ausnahmefällen von maximal zwei Jahren,
-keine Einstellung der Berufsausübung darstellen.
+  - d) Zeiten, in denen Leistungen gemäß Kinderbetreuungsgeldgesetz (KBGG), BGBl. I Nr. 103/2002, bezogen werden,
+  - e) auslandsbedingte Studienaufenthalte für die Dauer von maximal einem Jahr, in begründeten Ausnahmefällen von maximal zwei Jahren, sowie
+  - f) eine vorläufige Untersagung der Berufsausübung gemäß § 62
+keine Einstellung der Berufsausübung darstellen,
 - 4. auf Grund eines Disziplinarerkenntnisses, mit dem die Berufsausübung befristet untersagt worden ist,
 - 5. auf Grund eines Disziplinarerkenntnisses, mit dem die Streichung aus der Ärzteliste ausgesprochen worden ist, oder
 - 6. auf Grund eines Verzichtes auf die Berufsausübung.
@@ -1492,7 +1498,7 @@ keine Einstellung der Berufsausübung darstellen.
 § 61. Wenn einem Arzt die Ausübung des ärztlichen Berufes durch Disziplinarerkenntnis mit zeitlicher Beschränkung untersagt ist, so erlangt er mit dem Ablauf der Zeit, auf die sich die Untersagung erstreckt, wieder diese Berechtigung. Er hat vor der Wiederaufnahme der Berufsausübung der Österreichischen Ärztekammer den Ablauf der zeitlichen Beschränkung nachzuweisen. Zeiten, in denen der Arzt den Beruf trotz Verbotes ausgeübt hat, sind bei der Ermittlung des Tages des Ablaufes der zeitlichen Beschränkung ebensowenig zu berücksichtigen wie Zeiten, in denen er nicht in der Lage war, den ärztlichen Beruf tatsächlich auszuüben.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40250635","since":"2023-02-28","amended_by":"BGBl. I Nr. 17/2023"} -->
+<!-- {"label":"§ 62","id":"NOR40279713","since":"2026-07-30","amended_by":"BGBl. I Nr. 65/2026"} -->
 
 **Vorläufige Untersagung der Berufsausübung**
 § 62. (1) Die Landeshauptfrau/Der Landeshauptmann hat Ärztinnen/Ärzten,
@@ -1507,6 +1513,7 @@ eingeleitet worden ist, die Ausübung des ärztlichen Berufs bis zum rechtskräf
 - 2. die Beendigung eines Hauptverfahrens nach der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631/1975, unter Anschluss der das Verfahren abschließenden Entscheidung
 unverzüglich bekanntzugeben, soweit Ärztinnen/Ärzte hievon betroffen sind. Gleiches gilt für die Staatsanwaltschaften in Bezug auf den Beginn und die Beendigung eines Ermittlungsverfahrens gegen eine Ärztin/einen Arzt als Beschuldigte/Beschuldigten (§ 48 Abs. 1 Z 2 StPO). Ebenso sind die Verwaltungsbehörden verpflichtet, der Landeshauptfrau/dem Landeshauptmann Anzeigen wegen des Verdachts grober Verfehlungen im Sinne des Abs. 1 Z 3 und die von Amts wegen eingeleiteten Strafverfahren unverzüglich zur Kenntnis zu bringen. Diese Anzeigen sind bei Ärztinnen/Ärzten, die ihren Beruf im Rahmen eines Dienstverhältnisses bei einer Gebietskörperschaft oder einer anderen Körperschaft öffentlichen Rechts ausüben, auch der vorgesetzten Dienststelle der Ärztin/des Arztes zu erstatten.
 (4a) Zusätzlich zu Abs. 4 haben Kriminalpolizei, Staatsanwaltschaften und Gerichte gemäß den Bestimmungen der StPO ermittelte personenbezogene Daten, die im Rahmen des Verfahrens gemäß Abs. 1 wegen des Verdachts grober Verfehlungen im Sinne des Abs. 1 Z 2 benötigt werden, nach Maßgabe des § 76 Abs. 4 StPO an die Landeshauptfrau/den Landeshauptmann auf deren/dessen Ersuchen zu übermitteln.
+(4b) In Verfahren gemäß Abs. 1 Z 1 erstreckt sich die Mitwirkungspflicht der Ärztin/des Arztes insbesondere darauf, ihr/ihm zur Verfügung stehende ärztliche Befunde und Gutachten oder andere Informationen zu ihrem/seinem Gesundheitszustand, soweit diese für die Beurteilung der Gefährdung des öffentlichen Wohls und der Gefahr in Verzug bedeutsam sind, vorzulegen. Wird der Mitwirkungspflicht nicht oder nicht ausreichend nachgekommen, hat das Gericht Akten oder Aktenbestandteile zur Feststellung der Voraussetzungen gemäß Abs. 1 auf Ersuchen der Landeshauptfrau/des Landeshauptmanns zu übermitteln.
 (5) Vor der Untersagung nach den Abs. 1 oder 2 ist die Österreichische Ärztekammer, bei Ärzten, die ihren Beruf im Rahmen eines Dienstverhältnisses bei einer Gebietskörperschaft oder einer anderen Körperschaft öffentlichen Rechts ausüben, auch die vorgesetzte Dienststelle zu hören. Die Untersagung ist ihr in jedem Falle mitzuteilen. Gegen die Untersagung nach Abs. 2 hat die Österreichische Ärztekammer das Recht der Beschwerde.
 
 ## § 63
@@ -1577,7 +1584,7 @@ unverzüglich bekanntzugeben, soweit Ärztinnen/Ärzte hievon betroffen sind. Gl
 - 9. Rechnungsabschluss.
 
 ## § 66b
-<!-- {"label":"§ 66b","id":"NOR40225255","since":"2020-09-01","amended_by":"BGBl. I Nr. 86/2020"} -->
+<!-- {"label":"§ 66b","id":"NOR40279714","since":"2026-07-30","amended_by":"BGBl. I Nr. 65/2026"} -->
 
 **Verarbeitung personenbezogener Daten**
 § 66b. (1) Die Ärztekammern sind unter Einhaltung der Datenschutz-Grundverordnung und des DSG zur
@@ -1588,7 +1595,7 @@ ermächtigt.
 - 1. an Sozialversicherungsträger, Krankenfürsorgeanstalten und Dienstgeber von angestellten Ärzten die für die Durchführung der Einbehalte der Wohlfahrtsfondsbeiträge und Kammerumlagen vom Monatsbezug notwendigen Daten,
 - 2. an die Sozialversicherungsanstalt der Selbständigen die in der Ärzteliste aufscheinenden Daten der Ärzte einschließlich der Änderungen und relevanten Angaben über Tätigkeiten und Einkünfte zur Durchführung der Sozialversicherung.
 (3) Die Weitergabe von Daten durch Empfänger gemäß Abs. 2 ist untersagt.
-(4) Die Ärztekammern dürfen ihren Kammerangehörigen Informationen auch im Wege elektronischer Post übermitteln. Massensendungen an ihre Kammerangehörigen, die der Erfüllung der gesetzlichen Aufgaben der Ärztekammern dienen, bedürfen keiner Einwilligung der Empfänger gemäß § 107 Telekommunikationsgesetz 2003 (TKG 2003), BGBl. I Nr. 70/2003.
+(4) Die Ärztekammern dürfen ihren Kammerangehörigen Informationen auch im Wege elektronischer Post übermitteln. Massensendungen an ihre Kammerangehörigen, die der Erfüllung der gesetzlichen Aufgaben der Ärztekammern dienen, bedürfen keiner Einwilligung der Empfänger gemäß § 174 Abs. 1 des Telekommunikationsgesetzes 2021 – TKG 2021, BGBl. I Nr. 190/2021.
 
 ## § 66c
 <!-- {"label":"§ 66c","id":"NOR40114466","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
@@ -2043,15 +2050,15 @@ Näheres, insbesondere über die Wahl der Mitglieder, hat die Satzung zu bestimm
 (3) Entzieht die Kurie dem Kurienobmann das Vertrauen, so hat sein Stellvertreter die Geschäfte weiterzuführen. Der Stellvertreter ist verpflichtet, binnen zwei Wochen eine außerordentliche Tagung der Kurie zur Neuwahl des Kurienobmannes einzuberufen. Diese muss binnen zwei Wochen abgehalten werden. Wird beiden Stellvertretern das Vertrauen entzogen, so tritt an die Stelle des Kurienobmannes das an Lebensjahren älteste Mitglied der Kurie. Näheres über den Vertrauensentzug sowie über Nachwahlen und Nachbesetzungen ist in der Wahlordnung zu regeln.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40080329","since":"2006-07-27","amended_by":"BGBl. I Nr. 122/2006"} -->
+<!-- {"label":"§ 86","id":"NOR40279715","since":"2026-07-30","amended_by":"BGBl. I Nr. 65/2026"} -->
 
 **Präsidium**
 § 86. (1) Das Präsidium besteht aus dem Präsidenten, den Vizepräsidenten und dem Finanzreferenten. Es wird vom Präsidenten einberufen und geleitet.
 (2) Dem Präsidium obliegt
 - 1. die Entscheidung in dringenden Angelegenheiten des Kammervorstandes sowie
 - 2. die Beschlussfassung in Personalangelegenheiten.
-(3) Das Präsidium entscheidet über den Abschluss und die Lösung von Dienstverträgen und ist für alle dienstrechtlichen Angelegenheiten und Besoldungsangelegenheiten des Personals zuständig.
-(4) Hinsichtlich der Beschlussfassung im Präsidium ist § 79 Abs. 5 sinngemäß anzuwenden. Beschlüsse in dringenden Angelegenheiten sind dem Vorstand ohne Verzug vorzulegen und bedürfen der nachfolgenden Zustimmung des Vorstands, sofern in der Satzung nicht anderes geregelt wird. Alle anderen Beschlüsse des Präsidiums sind dem Vorstand in seiner nächsten Sitzung zur Kenntnis zu bringen. Ein von der Vollversammlung gewählter Vizepräsident hat nur dann ein Stimmrecht, wenn der Präsident an der Sitzung nicht teilnimmt.
+(3) Das Präsidium entscheidet über den Abschluss und die Lösung von Dienstverträgen und ist für alle dienstrechtlichen Angelegenheiten und Besoldungsangelegenheiten des Personals zuständig. Beschlüsse in Personalangelegenheiten können auch durch schriftliche Abstimmung gefasst werden. Dazu sind alle Mitglieder des Präsidiums anzuschreiben. Ein Beschluss kommt gültig zustande, wenn die Antwort von mehr als der Hälfte der stimmberechtigten Mitglieder des Präsidiums bei der Ärztekammer eingelangt ist.
+(4) Das Präsidium ist beschlussfähig, wenn mindestens die Hälfte der stimmberechtigten Mitglieder anwesend ist. Seine Beschlüsse werden mit absoluter Mehrheit der abgegebenen gültigen Stimmen gefasst, wobei über jeden Antrag gesondert abzustimmen ist. Bei Stimmengleichheit gibt die Stimme der Präsidentin/des Präsidenten den Ausschlag (Dirimierungsrecht). Stimmenthaltungen, leere und ungültige Stimmzettel sind bei der Ermittlung des Abstimmungsergebnisses nicht zu berücksichtigen. Eine von der Vollversammlung gewählte Vizepräsidentin/Ein von der Vollversammlung gewählter Vizepräsident hat nur dann ein Stimmrecht, wenn die Präsidentin/der Präsident an der Sitzung nicht teilnimmt. Beschlüsse in dringenden Angelegenheiten sind dem Vorstand ohne Verzug vorzulegen.
 
 ## § 87
 <!-- {"label":"§ 87","id":"NOR40163051","since":"2015-01-01","amended_by":"BGBl. I Nr. 46/2014"} -->
@@ -2612,14 +2619,13 @@ ermächtigt.
 (3) Für mit der Prüfung der Vertrauenswürdigkeit (§ 4 Abs. 2 Z 3 in Verbindung mit § 59) zusammenhängende Fragen kann vom Vorstand ein beratender Ausschuss (Ehrenrat) eingerichtet werden. Die Mitglieder und Ersatzmitglieder werden vom Vorstand nominiert. Nähere Vorschriften über die Struktur und Aufgaben des Ehrenrates sind durch die Satzung festzulegen.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40235495","since":"2021-07-01","amended_by":"BGBl. I Nr. 172/2021"} -->
+<!-- {"label":"§ 125","id":"NOR40280373","since":"2026-07-30","amended_by":"BGBl. I Nr. 65/2026"} -->
 
 **Präsident und Vizepräsidenten**
 § 125. (1) Der Präsident vertritt die Österreichische Ärztekammer nach außen. Er hat die Einheit des Standes, insbesondere durch Koordinierung der Bundeskurien, zu wahren. Ihm obliegt, unbeschadet der Zuständigkeit der Bundeskurien, die Durchführung der Beschlüsse der Organe der Österreichischen Ärztekammer.
 (2) Der Präsident, ein Vizepräsident sowie der Finanzreferent und sein Stellvertreter werden von der Vollversammlung aus dem Kreis der Präsidenten der Ärztekammern in je einem Wahlgang für die Dauer von fünf Jahren gewählt. Hiebei sind der Präsident, ein Vizepräsident, der Finanzreferent und dessen Stellvertreter in getrennten Wahlgängen mit absoluter Mehrheit der abgegebenen gültigen Stimmen zu wählen. Wird bei der ersten Wahl des Präsidenten, des zu wählenden Vizepräsidenten, des Finanzreferenten und dessen Stellvertreters keine absolute Mehrheit der gültigen Stimmen erzielt, so findet eine engere Wahl statt. In diese kommen jene beiden Personen, die bei der ersten Wahl die meisten Stimmen erhalten haben. Soweit bei der ersten Wahl mehrere Personen gleich viele Stimmen erhalten haben, entscheidet das Los, wer von ihnen in die engere Wahl kommt. Ergibt sich auch bei der engeren Wahl Stimmengleichheit, so hat ebenfalls das Los zu entscheiden.
 (3) Die Obmänner der Bundeskurien sind Vizepräsidenten.
-(4) (Anm. 1) Die Präsidentin/Der Präsident leitet die Geschäfte und fertigt die Geschäftsstücke. Sie/Er entscheidet mit Bescheid in den Verfahren gemäß § 117c Abs. 1 Z 6 sowie gemäß § 4 Abs. 3 Z 3 ÄsthOpG. Die Vertretung der Österreichischen Ärztekammer in Gesellschaften und sonstigen Einrichtungen, an denen diese beteiligt ist, erfolgt durch die Präsidentin/den Präsidenten auf Grundlage der Beschlüsse der zuständigen Organe, wobei die Finanzreferentin/der Finanzreferent beratend beizuziehen ist. Sofern die Präsidentin/der Präsident und die Finanzreferentin/der Finanzreferent derselben Kurie angehören, muss zusätzlich zu diesen ein Mitglied der anderen Kurie beratend beigezogen werden.
-(4) Der Präsident leitet die Geschäfte und fertigt die Geschäftsstücke. Die Vertretung der Österreichischen Ärztekammer in Gesellschaften und sonstigen Einrichtungen, an denen diese beteiligt ist, erfolgt durch den Präsidenten auf Grundlage der Beschlüsse der zuständigen Organe, wobei der Finanzreferent beratend beizuziehen ist. Sofern der Präsident und der Finanzreferent derselben Kurie angehören, muss zusätzlich zu diesen ein Mitglied der anderen Kurie beratend beigezogen werden.
+(4) Die Präsidentin/Der Präsident leitet die Geschäfte und fertigt die Geschäftsstücke. Sie/Er entscheidet mit Bescheid in den Verfahren gemäß § 117c Abs. 1 Z 6 sowie gemäß § 4 Abs. 3 Z 3 ÄsthOpG. Jede Ausfertigung von Geschäftsstücken der Österreichischen Ärztekammer, die eine finanzielle Angelegenheit betrifft, ist vom Finanzreferenten unter Beisetzung der Funktionsbezeichnung „Finanzreferent“ mitzuzeichnen. Die Vertretung der Österreichischen Ärztekammer in Gesellschaften und sonstigen Einrichtungen, an denen diese beteiligt ist, erfolgt durch die Präsidentin/den Präsidenten auf Grundlage der Beschlüsse der zuständigen Organe, wobei die Finanzreferentin/der Finanzreferent beratend beizuziehen ist. Sofern die Präsidentin/der Präsident und die Finanzreferentin/der Finanzreferent derselben Kurie angehören, muss zusätzlich zu diesen ein Mitglied der anderen Kurie beratend beigezogen werden. (Anm. 1)
 (5) Geschäftsstücke der Bundeskurien sind vom Präsidenten gegenzuzeichnen. Der Präsident kann die Gegenzeichnung nur ablehnen, wenn der dem Geschäftsstück zu Grunde liegende Beschluss
 - 1. die Kurienkompetenzen übersteigt,
 - 2. rechtswidrig zustande gekommen ist oder
@@ -2638,7 +2644,7 @@ Im Falle der Verhinderung des Präsidenten und der Vizepräsidenten geht das Rec
 (13) Der Präsident schließt und löst die Dienstverträge mit den Kammerangestellten nach Maßgabe der Beschlussfassung des Präsidiums.
 (14) Der Präsident beruft die Sitzungen der Vollversammlung, des Vorstandes und des Präsidiums ein und führt den Vorsitz.
 (___________
-Anm. 1: Z 29 der Novelle BGBl. I Nr. 172/2021 lautet: „In § 125 wird nach Abs. 3 folgender Abs. 4 eingefügt:…“. Aufgrund dieser Anweisung wurde Abs. 4 ein zweites Mal vergeben.)
+Anm. 1: Art. 1 Z 24 der Novelle BGBl. I Nr. 65/2026 lautet: „§ 125 Abs. 4 lautet: ...“. Daraus geht zwar zweifelsfrei hervor, dass ein neuer Abs. 4 erlassen werden soll. Da es jedoch – infolge eines Redaktionsversehens anlässlich der Novelle BGBl. I Nr. 172/2021 – bereits zwei als Abs. 4 bezeichnete Absätze gibt, ist unklar, an die Stelle welchen Absatzes der neue Abs. 4 treten soll; mit anderen Worten: Es ist unklar, welcher Abs. 4 aufgehoben werden soll. Aus den Gesetzesmaterialien (vgl. Parlamentarische Materialien – Textgegenüberstellung S. 12.) dürfte abzuleiten sein, dass die Absicht des Gesetzgebers darauf gerichtet war, beide als Abs. 4 bezeichnete Absätze aufzuheben. Dass die Novellierungsanordnung diese Absicht zutreffend zum Ausdruck bringt, kann allerdings bestritten werden. Würde man nämlich annehmen, dass sich die Anordnung „§ 125 Abs. 4 lautet: ...“ tatsächlich auf zwei Absätze bezieht, so wären mit dieser Anordnung nicht nur zwei Absätze aufgehoben, sondern auch zwei (gleichlautende) Absätze erlassen worden – was im Widerspruch sowohl zum Gesetzestext als auch zur Textgegenüberstellung steht.)
 
 ## § 126
 <!-- {"label":"§ 126","id":"NOR40260710","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
@@ -2683,19 +2689,19 @@ Anm. 1: Z 29 der Novelle BGBl. I Nr. 172/2021 lautet: „In § 125 wird nach Abs
 (3) Entzieht die Bundeskurie dem Bundeskurienobmann das Vertrauen, so hat sein Stellvertreter die Geschäfte weiterzuführen. Der Stellvertreter ist verpflichtet, binnen vier Wochen eine außerordentliche Tagung der Bundeskurie zur Neuwahl des Bundeskurienobmannes einzuberufen. Diese muss binnen zwei Monaten ab Vertrauensentzug abgehalten werden. Wird auch dem Stellvertreter das Vertrauen entzogen, so tritt an die Stelle des Bundeskurienobmannes das an Lebensjahren älteste Mitglied der Bundeskurie. Näheres über den Vertrauensentzug sowie über Nachwahlen und Nachbesetzungen ist in der Wahlordnung zu regeln.
 
 ## § 128
-<!-- {"label":"§ 128","id":"NOR40080344","since":"2006-07-27","amended_by":"BGBl. I Nr. 122/2006"} -->
+<!-- {"label":"§ 128","id":"NOR40279717","since":"2026-07-30","amended_by":"BGBl. I Nr. 65/2026"} -->
 
 **Präsidium**
 § 128. (1) Das Präsidium besteht aus dem Präsidenten, den Vizepräsidenten und dem Finanzreferenten. Es wird vom Präsidenten einberufen und geleitet.
 (2) Dem Präsidium obliegt
 - 1. die Entscheidung in dringenden Angelegenheiten des Vorstandes sowie
 - 2. die Beschlussfassung in Personalangelegenheiten.
-(3) Das Präsidium entscheidet über den Abschluss und die Lösung von Dienstverträgen und ist für alle dienstrechtlichen Angelegenheiten und Besoldungsangelegenheiten des Personals zuständig.
-(4) Für die gültige Beschlussfassung im Präsidium ist die Stimmabgabe von mindestens drei Mitgliedern des Präsidiums erforderlich. Das Präsidium entscheidet mit absoluter Mehrheit der abgegebenen gültigen Stimmen, wobei über jeden Antrag gesondert abzustimmen ist. Bei Stimmengleichheit hat der Präsident das Dirimierungsrecht. Beschlüsse in Personalangelegenheiten sind auf Verlangen eines Vorstandsmitgliedes vorzulegen. Beschlüsse in dringenden Angelegenheiten sind dem Vorstand ohne Verzug vorzulegen und bedürfen der nachfolgenden Zustimmung des Vorstands, sofern in der Satzung nicht anderes geregelt wird. Alle anderen Beschlüsse sind vom Präsidenten ohne Verzug dem Vorstand zur Kenntnis zu bringen.
-_____________
-(Anm.: Z 67 der Novelle BGBl. I Nr. 17/2023 lautet: „§ 128 Abs. 5 Z 2 und 3 lautet:
+(3) Das Präsidium entscheidet über den Abschluss und die Lösung von Dienstverträgen und ist für alle dienstrechtlichen Angelegenheiten und Besoldungsangelegenheiten des Personals zuständig. Beschlüsse in Personalangelegenheiten können auch durch schriftliche Abstimmung gefasst werden. Dazu sind alle Mitglieder des Präsidiums anzuschreiben. Ein Beschluss kommt gültig zustande, wenn die Antwort von mindestens der Hälfte der Mitglieder des Präsidiums bei der Österreichischen Ärztekammer eingelangt ist.
+(4) Für die gültige Beschlussfassung im Präsidium ist die Stimmabgabe von mindestens drei Mitgliedern des Präsidiums erforderlich. Das Präsidium entscheidet mit absoluter Mehrheit der abgegebenen gültigen Stimmen, wobei über jeden Antrag gesondert abzustimmen ist. Bei Stimmengleichheit gibt die Stimme des Präsidenten den Ausschlag (Dirimierungsrecht). Stimmenthaltungen, leere und ungültige Stimmzettel sind bei der Ermittlung des Abstimmungsergebnisses nicht zu berücksichtigen. Beschlüsse in dringenden Angelegenheiten sind dem Vorstand ohne Verzug vorzulegen.
+(_____________
+Anm.: Z 67 der Novelle BGBl. I Nr. 17/2023 lautet: „§ 128 Abs. 5 Z 2 und 3 lautet:
 „2. die Wahrnehmung des Rechts zur fachlichen Stellungnahme der Österreichischen Ärztekammer in Verfahren gemäß §§ 6a, 9, 10, 11a Abs. 2, §§ 12, 12a, 13, 38 und § 235 Abs. 4,
-3. die Teilnahme an Visitationen gemäß § 13e, gegebenenfalls durch beauftragte fachkundige ärztliche Standesangehörige,“
+3. die Teilnahme an Visitationen gemäß § 13e, gegebenenfalls durch beauftragte fachkundige ärztliche Standesangehörige,“.“
 Da es keinen Absatz 5 gibt, konnte diese Anweisung nicht eingearbeitet werden.)
 
 ## § 128a
@@ -3312,14 +3318,14 @@ und die Österreichische Ärztekammer im Rahmen der gesetzlichen Möglichkeiten 
 § 203. Soweit dieses Bundesgesetz auf andere Bundesgesetze oder Rechtsakte der Europäischen Gemeinschaft verweist, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 204
-<!-- {"label":"§ 204","id":"NOR40253530","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
+<!-- {"label":"§ 204","id":"NOR40279718","since":"2026-07-30","amended_by":"BGBl. I Nr. 65/2026"} -->
 
 § 204. Durch dieses Bundesgesetz werden
 - 1. das Zahnärztegesetz – ZÄG, BGBl. I Nr. 126/2005,
 - 2. das Gesundheits- und Krankenpflegegesetz, BGBl. I Nr. 108/1997,
 - 3. das Hebammengesetz, BGBl. Nr. 310/1994,
 - 4. das Kardiotechnikergesetz, BGBl. I Nr. 96/1998,
-- 5. das MTD-Gesetz, BGBl. Nr. 460/1992,
+- 5. das MTDGesetz 2024 – MTDG, BGBl. I Nr. 100/2024,
 - 6. das Medizinische Assistenzberufe-Gesetz, BGBl. I Nr. 89/2012,
 - 7. das Sanitätergesetz, BGBl. I Nr. 30/2002,
 - 8. das Medizinischer Masseur- und Heilmasseurgesetz, BGBl. I Nr. 169/2002,
@@ -3713,6 +3719,23 @@ mit 1. Jänner 2023 fortzuführen.
 **Inkrafttretensbestimmung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025**
 § 254a. § 89 samt Überschrift, § 130 Abs. 4 und § 199 Abs. 3 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
 
+## § 254b
+<!-- {"label":"§ 254b","id":"NOR40279722","since":"2026-07-30","amended_by":"BGBl. I Nr. 65/2026"} -->
+
+**Schlussbestimmungen des Bundesgesetzes BGBl. I Nr. 65/2026**
+§ 254b. (1) Zur selbständigen Berufsausübung berechtigte Ärztinnen/Ärzte, die am 1. Juli 2026 über eine Bewilligung zur Haltung einer ärztlichen Hausapotheke gemäß § 29 ApoG verfügen, haben dies bis spätestens 30. Juni 2027 der Österreichischen Ärztekammer zu melden.
+(Anm.: Abs. 2 bis 6 treten mit 1.8.2026 in Kraft)
+(7) Verordnungen auf Grundlage dieses Bundesgesetzes dürfen bereits vor seinem Inkrafttreten erlassen werden. Sie dürfen frühestens mit Inkrafttreten des Bundesgesetzes BGBl. I Nr. 65/2026 in Kraft treten.
+
+## § 254c
+<!-- {"label":"§ 254c","id":"NOR40279723","since":"2026-07-30","amended_by":"BGBl. I Nr. 65/2026"} -->
+
+**In- und Außerkrafttretensbestimmung des Bundesgesetzes BGBl. I Nr. 65/2026**
+§ 254c. (1) § 7 Abs. 1 Z 2 , § 14 Abs. 1, und § 31 Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2026 treten mit 1. Juni 2026 rückwirkend in Kraft.
+(2) § 13 Abs. 2 Z 2, § 13b, § 15 Abs. 1, § 27 Abs. 1, § 27a Abs. 2, § 27b Abs. 2, § 41 Abs. 8, § 47a Abs. 1, § 49 Abs. 2, 7 und 8, § 51 Abs. 1, § 52c Abs. 4, § 59 Abs. 1 Z 3, § 62 Abs. 4b, § 66b Abs. 4, § 86 Abs. 3 und 4, § 125 Abs. 4, § 128 Abs. 3 und 4, § 204 Z 5, § 254b Abs. 1 und 7 samt Überschrift, § 260 Z 1 und § 262 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2026 treten mit dem auf die Kundmachung folgenden Tag in Kraft; gleichzeitig tritt § 41 Abs. 1 zweiter Satz außer Kraft.
+(3) § 12 Abs. 2 Z 7 und § 12a Abs. 2 Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2026 treten rückwirkend mit 29. März 2024 in Kraft und mit Ablauf des 31. Mai 2030 außer Kraft. § 12 Abs. 2 Z 7 und § 12a Abs. 2 Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2024 treten mit 1. Juni 2030 wieder in Kraft.
+(4) § 6a Abs. 1, § 9 Abs. 2 Z 4, § 10 Abs. 2 Z 4 und § 254b Abs. 2 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2026 treten mit 1. August 2026 in Kraft.
+
 ## § 255
 <!-- {"label":"§ 255","id":"NOR40260717","since":"2024-03-29","amended_by":"BGBl. I Nr. 21/2024"} -->
 
@@ -3751,15 +3774,15 @@ mit 1. Jänner 2023 fortzuführen.
 § 259. Ärztinnen/Ärzte für Allgemeinmedizin bleiben bis längstens 31. Mai 2030 berechtigt, im Rahmen der aus- und weiterbildungsrechtlichen Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2024, die Ausbildungstätigkeit als Fachärztinnen/Fachärzte für Allgemeinmedizin und Familienmedizin auszuüben.
 
 ## § 260
-<!-- {"label":"§ 260","id":"NOR40260722","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
+<!-- {"label":"§ 260","id":"NOR40279719","since":"2026-07-30","amended_by":"BGBl. I Nr. 65/2026"} -->
 
 **Übergangsbestimmung für in Ausbildung zur Ärztin/zum Arzt für Allgemeinmedizin stehende Personen**
 § 260. Personen, die bis längstens 31. Mai 2026 eine Ausbildung, beginnend mit der Basisausbildung gemäß § 6a, zur Ärztin/zum Arzt für Allgemeinmedizin begonnen haben und in die Ärzteliste eingetragen worden sind, sind berechtigt, diese begonnene Ausbildung
-- 1. gemäß den Bestimmungen
+- 1. bis 31. Mai 2032 gemäß den Bestimmungen
   - a) dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2023,
   - b) der Ärztinnen-/Ärzte-Ausbildungsordnung 2015 (ÄAO 2015), BGBl. II Nr. 147/2015 in der Fassung BGBl. II Nr. 129/2023,
   - c) der Verordnung der Österreichischen Ärztekammer über Kenntnisse, Erfahrungen und Fertigkeiten in der Ausbildung zur Ärztin für Allgemeinmedizin/zum Arzt für Allgemeinmedizin und zur Fachärztin/zum Facharzt, sowie über die Ausgestaltung und Form der Rasterzeugnisse, Prüfungszertifikate und Ausbildungsbücher (KEF und RZV 2015), Kundmachung der Österreichischen Ärztekammer, Nr. 1/2015 veröffentlicht am 24.6.2015, zuletzt geändert durch die Kundmachung der Österreichischen Ärztekammer, Nr. 06/2021, veröffentlicht am 20.12.2021, auf der Website der Österreichischen Ärztekammer (www.aerztekammer.at), und
-  - d) Verordnung der Österreichischen Ärztekammer über die Prüfung zum Arzt für Allgemeinmedizin und die Facharztprüfung – PO 2015, Kundmachung der Österreichischen Ärztekammer, Nr. 2/2015 veröffentlicht am 24.6.2015, zuletzt geändert durch die Kundmachung der Österreichischen Ärztekammer, Nr. 05/2021, veröffentlicht am 20.12.2021, auf der Website der Österreichischen Ärztekammer (www.aerztekammer.at), oder
+  - d) Verordnung der Österreichischen Ärztekammer über die fachärztliche Prüfung – PO 2026, Kundmachung der Österreichischen Ärztekammer, Nr. 5/2025 veröffentlicht am 17.12.2025, auf der Website der Österreichischen Ärztekammer (www.aerztekammer.at), oder
 - 2. durch einen Übertritt ab dem 1. Juni 2026 in die Ausbildung gemäß den Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2024,
 abzuschließen.
 
@@ -3777,10 +3800,10 @@ dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2023 gelt
 (3) Ausbildungseinrichtungen gemäß Abs. 1 gelten bis längstens 31. Mai 2029 als für die Ausbildung zur Fachärztin/zum Facharzt für Allgemeinmedizin und Familienmedizin anerkannte Ausbildungsstätten, Lehrpraxen, Lehrgruppenpraxen oder Lehrambulatorien einschließlich der Anzahl der dort festgesetzten Ausbildungsstellen, sofern bis längstens 31. Mai 2027 eine Anerkennung gemäß §§ 9, 12, 12a oder 13 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2024, beantragt worden ist.
 
 ## § 262
-<!-- {"label":"§ 262","id":"NOR40260726","since":"2026-06-01","amended_by":"BGBl. I Nr. 21/2024"} -->
+<!-- {"label":"§ 262","id":"NOR40279720","since":"2026-07-30","amended_by":"BGBl. I Nr. 65/2026"} -->
 
 **Übergangsbestimmung zum Erwerb der Bezeichnung Fachärztin/Facharzt für Allgemeinmedizin und Familienmedizin**
-§ 262. (1) Unter den Voraussetzungen des Abs. 2 oder 3 sind Personen, die über ein Diplom über die besondere Ausbildung in der Allgemeinmedizin gemäß § 15 Abs. 1 Z 1 oder eine entsprechende Qualifikation gemäß § 5 Z 2 oder § 5a verfügen, berechtigt, nach Eintragung in die Ärzteliste die Bezeichnung „Fachärztin für Allgemeinmedizin und Familienmedizin“ oder „Facharzt für Allgemeinmedizin und Familienmedizin“ zu führen. Die neue Bezeichnung tritt an die Stelle der bis dahin geführten Bezeichnung Ärztin/Arzt für Allgemeinmedizin.
+§ 262. (1) Unter den Voraussetzungen des Abs. 2 oder 3 sind Personen, die über ein Diplom über die besondere Ausbildung in der Allgemeinmedizin gemäß § 15 Abs. 1 Z 1 oder eine entsprechende Qualifikation gemäß § 5 Z 2 oder § 5a verfügen, berechtigt, nach Eintragung in die Ärzteliste die Bezeichnung „Fachärztin für Allgemeinmedizin und Familienmedizin“ oder „Facharzt für Allgemeinmedizin und Familienmedizin“ zu führen. Die neue Bezeichnung tritt an die Stelle der bis dahin geführten Bezeichnung Ärztin/Arzt für Allgemeinmedizin. Ein Antrag kann bis 31. Mai 2032 gestellt werden.
 (2) Personen gemäß Abs. 1 müssen über eine ärztliche Berufserfahrung im Rahmen der selbständigen oder unselbständigen Berufsausübung in der Gesamtdauer von zumindest 24 Monaten in Vollzeitbeschäftigung (zumindest 30 Stunden pro Woche) – oder bei Teilzeitbeschäftigung entsprechend länger – im Bereich der Grundversorgung (Primärversorgung) im Rahmen des Aufgabengebietes des Sonderfaches Allgemeinmedizin und Familienmedizin gemäß der Verordnung gemäß § 24 Abs. 1, jedenfalls in der Krankheitserkennung und Krankenbehandlung, verfügen. Davon sind zumindest sechs Monate innerhalb der letzten zwei Jahre vor Antragstellung nachzuweisen.
 (3) Sofern die Voraussetzungen gemäß Abs. 2 nicht erfüllt sind, haben Personen gemäß Abs. 1 die fachärztliche Prüfung für das Sonderfach Allgemeinmedizin und Familienmedizin gemäß § 7 Abs. 1 Z 3 zu absolvieren.
 (4) Der für das Gesundheitswesen zuständige Bundesminister hat erforderlichenfalls Näheres zu den Voraussetzungen gemäß Abs. 2 in der Verordnung gemäß § 24 Abs. 1 zu bestimmen.
