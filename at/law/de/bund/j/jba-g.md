@@ -315,14 +315,14 @@ language_status: "official"
 § 29. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40267255","since":"2024-12-28","amended_by":"BGBl. I Nr. 157/2024"} -->
+<!-- {"label":"§ 30","id":"NOR40279826","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Inkrafttreten**
 § 30. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2009 in Kraft.
 (2) § 2 Abs. 5, 5a und 7 sowie § 5 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2009 treten mit 1. Jänner 2010 in Kraft. § 2 Abs. 5b tritt mit 1. Jänner 2014 in Kraft; zu diesem Zeitpunkt bereits bestehende Verträge bleiben aufrecht.
 (3) § 2 Abs. 5 sowie § 24 Abs. 1 in der Fassung des Kindschafts- und Namensrechts-Änderungsgesetzes 2013, BGBl. I Nr. 15/2013, treten mit dem auf die Kundmachung dieses Bundesgesetzes im Bundesgesetzblatt folgenden Tag in Kraft.
 (4) § 1 Abs. 1, § 2 Abs. 5, 5a und 7 sowie § 18 Abs. 5 Z 4 in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, treten mit 1. Juli 2014 in Kraft. Gleichzeitig tritt § 2 Abs. 5b außer Kraft. Administrative Vorbereitungsmaßnahmen können bereits mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes getroffen werden.
-(5) § 2 Abs. 5b in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024 tritt mit 1. Jänner 2025 in Kraft. § 2 Abs. 5b tritt, soweit dieser den Abschluss von Verträgen über die Bereitstellung von juristischen Mitarbeitern und Personen zur administrativen Unterstützung für den Rechtsschutzbeauftragten nach § 47a StPO betrifft, mit Ablauf des 31. Dezember 2026 außer Kraft.
+(5) § 2 Abs. 5b in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024 tritt mit 1. Jänner 2025 in Kraft.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40099828","since":"2009-01-01"} -->
