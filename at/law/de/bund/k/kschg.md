@@ -575,7 +575,7 @@ Wenn und soweit der Heimträger solche Leistungen nicht erbringt, vermittelt ode
 § 41. Mit dem Inkrafttreten dieses Bundesgesetzes tritt der Art. 8 Z 6 der Vierten Verordnung zur Einführung handelsrechtlicher Vorschriften im Lande Österreich vom 24. Dezember 1938, deutsches RGBl. 1 Seite 1999, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 91/1976, außer Kraft. Diese Bestimmung ist jedoch auf Handelsgeschäfte, die vor diesem Zeitpunkt geschlossen worden sind, weiterhin anzuwenden.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR40279530","since":"2026-07-29","amended_by":"BGBl. I Nr. 59/2026"} -->
+<!-- {"label":"§ 41a","id":"NOR40280301","since":"2026-07-30","amended_by":"BGBl. I Nr. 60/2026"} -->
 
 § 41a. (1) Die §§ 3 Abs. 1, 16 Abs. 1 Z 1, 19 Z 2 und 26b sowie die §§ 12a, 26c und 31b bis 31f in der Fassung des Bundesgesetzes BGBl. Nr. 247/1993 treten mit demselben Zeitpunkt in Kraft wie das Abkommen über den Europäischen Wirtschaftsraum, die §§ 31b bis 31f jedoch frühestens mit 1. Mai 1994.
 (2) Die neuen Bestimmungen sind auf Verträge, die vor den im Abs. 1 genannten Zeitpunkten geschlossen worden sind, nicht anzuwenden.
@@ -624,6 +624,7 @@ Wenn und soweit der Heimträger solche Leistungen nicht erbringt, vermittelt ode
 (42) § 13a in der Fassung des Verbraucherrechts-Änderungsgesetzes 2026, BGBl. I Nr. 59/2026, tritt mit 1. Oktober 2026 in Kraft und ist in dieser Fassung auf Verträge anzuwenden, die nach dem 30. September 2026 geschlossen werden.
 (43) § 5a in der Fassung des Verbraucherrechts-Änderungsgesetzes 2026, BGBl. I Nr. 59/2026, tritt mit 27. September 2026 in Kraft und ist in dieser Fassung auf Verträge anzuwenden, die nach dem 26. September 2026 geschlossen werden.
 (44) § 13a Abs. 1 in der Fassung des Verbraucherkreditrechts-Änderungsgesetzes 2026, BGBl. I Nr. 36/2026, tritt mit 20. November 2026 in Kraft und ist auf Verträge anzuwenden, die nach dem 19. November 2026 geschlossen werden.
+(45) § 5d samt Überschrift, die §§ 9b bis 9d samt Überschriften, § 28a Abs. 1 und der Anhang I in der Fassung des Warenreparaturrichtlinie-Umsetzungsgesetzes, BGBl. I Nr. 60/2026, treten mit 1. Oktober 2026 in Kraft.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40050352","since":"2004-07-01","amended_by":"BGBl. I Nr. 12/2004"} -->
@@ -647,12 +648,12 @@ Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/65/EG zur Koordinier
 - 3. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR40245470","since":"2022-07-20"} -->
+<!-- {"label":"Art. 4","id":"NOR40279538","since":"2026-07-30"} -->
 
 **Artikel 4**
 **Umsetzungshinweis**
-**(Anm.: aus BGBl. I Nr. 109/2022, zu den §§ 5a, 32 und 32a, BGBl. Nr. 140/1979)**
-Mit Artikel 1, 2 und 3 dieses Bundesgesetzes wird die Richtlinie (EU) 2019/2161 zur Änderung der Richtlinien 93/13/EWG, 98/6/EG, 2005/29/EG und 2011/83/EU zur besseren Durchsetzung und Modernisierung der Verbraucherschutzvorschriften der Union, ABl. Nr. L 328 vom 18.12.2019 S. 7, umgesetzt.
+**(Anm.: aus BGBl. I Nr. 60/2026, zu den §§ 5d, 9b bis 9d, 28a und Anlage 1, BGBl. Nr. 140/1979)**
+Mit Artikel 1, 2 und 3 dieses Bundesgesetzes wird die Richtlinie (EU) 2024/1799 über gemeinsame Vorschriften zur Förderung der Reparatur von Waren und zur Änderung der Verordnung (EU) 2017/2394 und der Richtlinien (EU) 2019/771 und (EU) 2020/1828, ABl. Nr. L 2024/1799 vom 10.07.2024, umgesetzt.
 
 ## Art. 4 § 2
 <!-- {"label":"Art. 4 § 2","id":"NOR12160238","since":"1986-01-01"} -->
