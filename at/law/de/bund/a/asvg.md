@@ -12665,6 +12665,12 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 **Schlussbestimmung zu Art. 1 des Bundesgesetzes BGBl. I Nr. 45/2026**
 § 825. § 307g Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2026 tritt mit 1. September 2026 in Kraft.
 
+## § 827
+<!-- {"label":"§ 827","id":"NOR40279577","since":"2026-07-30","amended_by":"BGBl. I Nr. 64/2026"} -->
+
+**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 64/2026**
+§ 827. Die Überschrift zu § 32b sowie § 32b Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2026 treten mit 1. Jänner 2027 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
