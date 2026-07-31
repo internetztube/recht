@@ -197,18 +197,18 @@ vorzulegen. Weiters sind die Unabhängigkeit, Unparteilichkeit, der Ausschluss j
 § 15. Bei den in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40245035","since":"2022-06-24","amended_by":"BGBl. II Nr. 239/2022"} -->
+<!-- {"label":"§ 16","id":"NOR40280370","since":"2026-07-31","amended_by":"BGBl. II Nr. 225/2026"} -->
 
 **Inkrafttreten und Übergangsbestimmung**
 § 16. (1) Diese Verordnung tritt mit 20. Juli 2011 in Kraft. Mit dem Inkrafttreten dieser Verordnung tritt die Spielzeugverordnung, BGBl. Nr. 823/1994, geändert durch BGBl. II Nr. 245/2003, außer Kraft.
-(2) Spielzeug, das mit Ausnahme der Anforderungen in Anlage 2 Teil III sämtliche Anforderungen dieser Verordnung erfüllt, sofern dieses Spielzeug die Anforderungen in Anlage 2 Teil II Z 3 der Spielzeugverordnung, BGBl. Nr. 823/1994 erfüllt, darf bis zum Abbau der Bestände in Verkehr belassen werden, sofern es vor dem 20. Juli 2013 erstmalig in Verkehr gebracht wurde.
-(3) Spielzeug, das nicht der Anlage 2 Teil III Z 10 erster oder dritter Absatz in der Fassung der Verordnung BGBl. II Nr. 239/2022, sondern den bisher geltenden Bestimmungen entspricht, darf noch bis 4. Juli 2022 in Verkehr gebracht und belassen werden. Spielzeug, das nicht Anhang C der Anlage 2 in der Fassung der Verordnung BGBl. II Nr. 239/2022, sondern den bisher geltenden Bestimmungen entspricht, darf noch bis 4. Dezember 2022 in Verkehr gebracht und belassen werden.
+(2) Spielzeug, das nicht Anhang A der Anlage 2 in der Fassung der Verordnung BGBl. II Nr. 225/2026, sondern den bisher geltenden Bestimmungen entspricht, darf noch bis 28. August 2026 in Verkehr gebracht und belassen werden.
+(Anm.: Abs. 3 aufgehoben durch Z 2, BGBl. II Nr. 225/2026)
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40245036","since":"2022-06-24","amended_by":"BGBl. II Nr. 239/2022"} -->
+<!-- {"label":"§ 17","id":"NOR40280371","since":"2026-07-31","amended_by":"BGBl. II Nr. 225/2026"} -->
 
 **Umsetzungshinweis**
-§ 17. Durch diese Verordnung wird die Richtlinie 2009/48/EG über die Sicherheit von Spielzeug, ABl. Nr. L 170 vom 30.06.2009 S. 1, in der Fassung der Richtlinie (EU) 2021/903, ABl. Nr. L 197 vom 04.06.2021 S. 110, in österreichisches Recht umgesetzt.
+§ 17. Durch diese Verordnung wird die Richtlinie 2009/48/EG über die Sicherheit von Spielzeug, ABl. Nr. L 170 vom 30. Juni 2009 S. 1, in der Fassung der Richtlinie (EU) 2026/192, ABl. Nr. L 2026/192 vom 29. Jänner 2026, in österreichisches Recht umgesetzt.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40172517","since":"2015-07-10","amended_by":"BGBl. II Nr. 195/2015"} -->
@@ -241,7 +241,7 @@ vorzulegen. Weiters sind die Unabhängigkeit, Unparteilichkeit, der Ausschluss j
 - 19. Mode-Accessoires für Kinder, die nicht für den Gebrauch beim Spielen gedacht sind.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40245037","since":"2022-06-24","amended_by":"BGBl. II Nr. 239/2022"} -->
+<!-- {"label":"Anl. 2","id":"NOR40280372","since":"2026-07-31","amended_by":"BGBl. II Nr. 225/2026"} -->
 
 **Anlage 2**
 **Besondere Sicherheitsanforderungen**
@@ -281,8 +281,8 @@ vorzulegen. Weiters sind die Unabhängigkeit, Unparteilichkeit, der Ausschluss j
 **III. Chemische Eigenschaften**
 - 1. Spielzeug ist so zu gestalten und herzustellen, dass bei Gebrauch gemäß § 3 Abs. 1 Z 1 kein Risiko einer Beeinträchtigung der menschlichen Gesundheit im Fall der Exposition gegenüber den chemischen Stoffen oder Gemischen, aus denen es zusammengesetzt ist oder die es enthält, besteht. Spielzeug muss den einschlägigen Rechtsvorschriften für bestimmte Gruppen von Erzeugnissen bzw. über Einschränkungen für bestimmte Stoffe und Gemische entsprechen.
 - 2. Spielzeug, bei dem es sich selbst um Stoffe oder Gemische handelt, muss auch
-  - a) der Chemikalienverordnung 1999 – ChemV, BGBl. II Nr. 81/2000, zuletzt geändert durch BGBl. II Nr. 393/2008,
-  - b) dem Chemikaliengesetz 1996 – ChemG 1996, BGBl. I Nr. 53/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2013, und
+(Anm.: lit. a aufgehoben durch Z 4, BGBl. II Nr. 225/2026)
+  - b) dem Chemikaliengesetz 1996 – ChemG 1996, BGBl. I Nr. 53/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 186/2023, und
   - c) der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. Nr. L 353 vom 31. Dezember 2008 in der jeweils geltenden Fassung, – soweit anwendbar – in Bezug auf die Einstufung, Verpackung und Kennzeichnung bestimmter Stoffe und Gemische
 entsprechen.
 - 3. Unbeschadet der geltenden Einschränkungen gemäß Z 1 zweiter Satz dürfen Stoffe, die gemäß der Verordnung (EG) Nr. 1272/2008 als karzinogen, mutagen oder reproduktionstoxisch (CMR) der Kategorie 1A, 1B oder 2 eingestuft wurden, in Spielzeug, in Spielzeugkomponenten oder in auf Grund ihrer Mikrostruktur unterscheidbaren Spielzeugkomponenten nicht verwendet werden.
@@ -477,6 +477,7 @@ Spielzeug muss allen einschlägigen im Rahmen von Kapitel III des Vertrags zur G
 **Liste der CMR-Stoffe und ihrer erlaubten Verwendungen gemäß Anlage 2 Teil III Z 4, 5 und 6**
 | Stoff | Einstufung | Erlaubte Verwendung |
 | Nickel | CMR 2 | In Spielzeug und Spielzeugteilen aus nichtrostendem Stahl In Spielzeugteilen, die elektrischen Strom leiten sollen |
+| Cobalt | CMR 1B | In Spielzeug und Spielzeugteilen aus nichtrostendem Stahl als Verunreinigung des im nichtrostenden Stahl enthaltenen Nickels In Spielzeugteilen, die elektrischen Strom leiten sollen In Neodym-Magneten, die in Spielzeug verwendet werden, wenn diese Magnete nicht verschluckt oder eingeatmet werden können |
 **Anlage 2, Anhang B**
 **Einstufung von Stoffen und Gemischen**
 Wegen des Zeitplans für die Durchführung der Verordnung (EG) Nr. 1272/2008 bestehen gleichwertige Arten des Verweises auf eine bestimmte Einstufung, die zu verschiedenen Zeitpunkten zu benutzen sind.
