@@ -55,14 +55,17 @@ language_status: "official"
 § 8. Gegen die Nichtzulassung zur Rechtsanwaltsprüfung steht dem Prüfungswerber das Recht auf Beschwerde an das Bundesverwaltungsgericht zu.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12033862","since":"1986-07-01"} -->
+<!-- {"label":"§ 9","id":"NOR40280238","since":"2026-08-01","amended_by":"BGBl. I Nr. 63/2026"} -->
 
-§ 9. Der Präses der Rechtsanwaltsprüfungskommission bestimmt für jede Prüfung in gleichbleibender alphabetischer Reihenfolge die Prüfungskommissäre und verständigt sie sowie den Prüfungswerber unter Einhaltung einer Mindestfrist von vier Wochen vor der schriftlichen Prüfung vom Zeitpunkt der schriftlichen und der mündlichen Prüfung unter Bekanntgabe der Namen der Mitglieder des Prüfungssenats und des Prüfungswerbers.
+§ 9. Der Präses der Rechtsanwaltsprüfungskommission bestimmt für jede Prüfung in möglichst gleichbleibender, eine möglichst gleichmäßige Belastung der Prüfer wahrender Reihenfolge die Prüfungskommissäre und verständigt sie sowie den Prüfungswerber unter Einhaltung einer Mindestfrist von vier Wochen vor der schriftlichen Prüfung vom Zeitpunkt der schriftlichen und der mündlichen Prüfung unter Bekanntgabe der Namen der Mitglieder des Prüfungssenats und des Prüfungswerbers. Gleichzeitig sind dem Prüfungswerber das besondere Rechtsgebiet, dem die Aufgabe nach § 13 Z 2 entnommen ist, sowie das besondere Rechtsgebiet nach § 20 Z 7 bekanntzugeben.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12033863","since":"1986-07-01"} -->
+<!-- {"label":"§ 10","id":"NOR40280239","since":"2026-08-01","amended_by":"BGBl. I Nr. 63/2026"} -->
 
-§ 10. Umstände, die geeignet sind, die Unbefangenheit eines Mitgliedes des Prüfungssenats dem Prüfungswerber gegenüber in Zweifel zu ziehen, sowie eine Verhinderung aus anderen Gründen haben diese und der Prüfungswerber unverzüglich dem Präses anzuzeigen. Der Präses hat in begründeten Fällen den in der alphabetischen Reihenfolge nächsten Prüfungskommissär zu bestimmen. Ist der Präses selbst betroffen, so hat er sich durch seinen Stellvertreter vertreten zu lassen.
+§ 10. (1) Umstände, die geeignet sind, die Unbefangenheit eines Mitgliedes des Prüfungssenats dem Prüfungswerber gegenüber in Zweifel zu ziehen, sowie eine Verhinderung aus anderen Gründen haben diese und der Prüfungswerber unverzüglich dem Präses anzuzeigen. Der Präses hat in begründeten Fällen unter Beachtung von § 9 einen anderen Prüfungskommissär zu bestimmen. Ist der Präses selbst betroffen, so hat er sich durch seinen Stellvertreter vertreten zu lassen.
+(2) Wird aufgrund der Verhinderung eines Prüfungskommissärs ein anderer Prüfungskommissär ersatzweise zum Mitglied des Prüfungssenats bestimmt (Abs. 1 zweiter Satz), so kann sich der Prüfungswerber für den Fall, dass der bekanntgegebene Prüfungstermin (§ 9) beibehalten werden soll und zwischen der Bekanntgabe der Person des ersatzweise beizuziehenden Prüfungskommissärs und dem Prüfungstermin weniger als sieben Tage liegen, gegen die Beibehaltung des Termins aussprechen. Abhängig von der voraussichtlichen Dauer der Verhinderung ist diesfalls ein neuer Prüfungstermin mit dem ursprünglich vorgesehenen oder dem ersatzweise beizuziehenden Prüfungskommissär anzusetzen.
+(3) Ist dem Prüfungswerber aufgrund eines von ihm zu bescheinigenden unvorhergesehenen oder unabwendbaren Ereignisses die Ablegung der schriftlichen oder der mündlichen Prüfung am vorgesehenen Termin nicht möglich, so hat der Präses der Rechtsanwaltsprüfungskommission die Prüfung unter Bedachtnahme auf den Verhinderungsgrund neu zu terminisieren, dies möglichst unter Beibehaltung der personellen Zusammensetzung des Prüfungssenats. Verneint der Präses der Rechtsanwaltsprüfungskommission das Vorliegen eines unvorhergesehenen oder unabwendbaren Ereignisses, so ist darüber über Antrag des Prüfungswerbers mit Bescheid zu entscheiden. Tritt die Verhinderung zwischen schriftlicher und mündlicher Prüfung ein, so ist die mündliche Prüfung diesfalls bis längstens zwei Jahre nach dem letzten schriftlichen Prüfungstermin zu absolvieren, widrigenfalls auch die schriftliche Prüfung neuerlich abzulegen ist; die insofern nicht abgeschlossene Prüfung ist dabei nicht auf die Gesamtzahl der Prüfungsantritte (§ 25 Abs. 2) anzurechnen.
+(4) Nimmt der Prüfungswerber den Termin der schriftlichen oder der mündlichen Prüfung nicht wahr, ohne dass ein Grund nach Abs. 3 erster Satz vorliegt, so ist ein neuerlicher Antritt zu dieser Prüfung frühestens sechs Monate nach dem unbesucht gebliebenen Prüfungstermin möglich. Bricht der Prüfungswerber eine bereits begonnene Prüfung ohne Vorliegen eines Grundes nach Abs. 3 erster Satz ab, so ist die Prüfung als insgesamt „nicht bestanden“ zu werten.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40190336","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
@@ -90,9 +93,9 @@ language_status: "official"
 § 14. Der Prüfungswerber hat in den schriftlichen Arbeiten sämtliche von ihm bei der Ausarbeitung benützte Hilfsmittel (§ 16 Abs. 1 zweiter Satz) anzuführen und zu bestätigen, dass er ausschließlich diese verwendet hat.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12036534","since":"1993-01-01","amended_by":"BGBl. Nr. 21/1993"} -->
+<!-- {"label":"§ 15","id":"NOR40280240","since":"2026-08-01","amended_by":"BGBl. I Nr. 63/2026"} -->
 
-§ 15. Die schriftlichen Aufgaben sind derart auszuwählen, daß sie bei durchschnittlicher Fähigkeit jeweils innerhalb von acht Stunden gelöst werden können. Bezüglich der Aufgabe gemäß § 13 Z 2 ist dem Prüfungswerber zugleich mit der Verständigung über den Zeitpunkt (§ 9) das besondere Rechtsgebiet, dem die Aufgabe entnommen ist, bekanntzugeben.
+§ 15. Die schriftlichen Aufgaben sind derart auszuwählen, daß sie bei durchschnittlicher Fähigkeit jeweils innerhalb von acht Stunden gelöst werden können.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40221893","since":"2020-04-01","amended_by":"BGBl. I Nr. 19/2020"} -->
@@ -106,17 +109,19 @@ language_status: "official"
 § 17. Der Prüfungswerber hat seine Arbeit vor dem Verlassen des Prüfungsraumes der Aufsichtsperson zu übergeben, die sie gegenzuzeichnen und unverzüglich dem Vorsitzenden des Prüfungssenats zu übergeben hat. Der Vorsitzende hat die Prüfungsarbeiten vor Abhaltung der mündlichen Prüfungen den anderen Mitgliedern des Prüfungssenats zur Durchsicht zur Verfügung zu stellen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40221894","since":"2020-04-01","amended_by":"BGBl. I Nr. 19/2020"} -->
+<!-- {"label":"§ 18","id":"NOR40280241","since":"2026-08-01","amended_by":"BGBl. I Nr. 63/2026"} -->
 
-§ 18. Die mündlichen Prüfungen finden nicht vor Ablauf einer Frist von drei Wochen nach den jeweiligen schriftlichen Prüfungen vor dem Prüfungssenat statt. Die mündlichen Prüfungen dürfen für höchstens zwei Prüfungswerber gemeinsam abgehalten werden. Die mündlichen Prüfungen sollen für jeden Kandidaten jeweils etwa zwei Stunden dauern.
+§ 18. (1) Die mündlichen Prüfungen finden nicht vor Ablauf einer Frist von drei Wochen nach den jeweiligen schriftlichen Prüfungen vor dem Prüfungssenat statt. Die mündlichen Prüfungen dürfen für höchstens zwei Prüfungswerber gemeinsam abgehalten werden. Die mündlichen Prüfungen sollen für jeden Kandidaten jeweils etwa zwei Stunden dauern.
+(2) Im Fall außergewöhnlicher Verhältnisse können mündliche Prüfungen auf Anordnung des Vorsitzenden auch im Weg einer Videokonferenz abgehalten werden, sofern die durchgehende Teilnahme des Prüfungswerbers und aller Mitglieder des Prüfungssenats an der Prüfung durch eine akustische und optische Zweiweg-Verbindung in Echtzeit gewährleistet ist. Bei einer solchen Durchführung der Prüfung auf elektronischem Weg müssen zumindest der Prüfungswerber und der Vorsitzende oder stellvertretend für diesen ein anderes Mitglied des Prüfungssenats am Prüfungsort persönlich anwesend sein.
+(3) Liegt bei einem Prüfungskommissär ein Grund vor, der ihn an einer persönlichen Teilnahme an der Prüfung am Prüfungsort hindert, ist ihm eine Teilnahme an der Prüfung aber im Weg einer Videokonferenz möglich und ist insofern eine durchgehende akustische und optische Zweiweg-Verbindung mit den persönlich anwesenden Mitgliedern des Prüfungssenats sowie dem Prüfungswerber in Echtzeit gewährleistet, so kann die Prüfung in dieser Form durchgeführt werden, wenn der Prüfungswerber dem zustimmt.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12033872","since":"1986-07-01"} -->
+<!-- {"label":"§ 19","id":"NOR40280242","since":"2026-08-01","amended_by":"BGBl. I Nr. 63/2026"} -->
 
-§ 19. Der Zeitpunkt der mündlichen Prüfungen ist mindestens zwei Wochen vorher auch durch Anschlag in den beteiligten Rechtsanwaltskammern bekanntzugeben. Die mündlichen Prüfungen sind öffentlich.
+§ 19. Der Zeitpunkt der mündlichen Prüfungen ist mindestens zwei Wochen vorher auch durch Anschlag in den beteiligten Rechtsanwaltskammern bekanntzugeben. Die mündlichen Prüfungen sind öffentlich; im Fall der Abhaltung einer Prüfung im Weg einer Videokonferenz (§ 18 Abs. 2) ist insofern bis zu zehn Personen, die sich dazu bis spätestens drei Tage vor dem Termin beim Vorsitzenden anzumelden haben, die Möglichkeit zu eröffnen, die Prüfung auf elektronischem Weg mitzuverfolgen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40095120","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 20","id":"NOR40280243","since":"2026-08-01","amended_by":"BGBl. I Nr. 63/2026"} -->
 
 § 20. Bei der mündlichen Prüfung sind die Kenntnisse und Fähigkeiten des Prüfungswerbers in den folgenden Bereichen zu überprüfen:
 - 1. Falllösung im Rahmen der Rechtsberatung, Rechtsdurchsetzung und Rechtsverteidigung im Bereich des österreichischen bürgerlichen Rechts einschließlich von Fällen mit Auslandsbezug und Fällen aus dem Arbeits- und Sozialrecht,
@@ -125,7 +130,7 @@ language_status: "official"
 - 4. Vertretung im Anwendungsbereich des österreichischen Strafvollzugsgesetzes,
 - 5. Falllösung im Rahmen der Rechtsberatung, Rechtsdurchsetzung und Rechtsverteidigung im Bereich des österreichischen Unternehmens- und Gesellschaftsrechts einschließlich des Wertpapier- und des Immaterialgüterrechts sowie Vertretung in Verfahren über den gewerblichen Rechtsschutz,
 - 6. Vertretung im österreichischen Insolvenzverfahren,
-- 7. Falllösung im Rahmen der Rechtsberatung, Rechtsdurchsetzung und Rechtsverteidigung im Bereich des österreichischen öffentlichen Rechts sowie Vertretung im Verwaltungsverfahren einschließlich der Vertretung vor den österreichischen Gerichten des öffentlichen Rechts und internationalen Gerichtshöfen,
+- 7. Falllösung im Rahmen der Rechtsberatung, Rechtsdurchsetzung und Rechtsverteidigung im Bereich des österreichischen Verfassungsrechts, des österreichischen allgemeinen Verwaltungsrechts und eines Rechtsgebiets des besonderen Verwaltungsrechts sowie Vertretung im Verwaltungsverfahren und im Verwaltungsstrafverfahren einschließlich der Vertretung vor den österreichischen Gerichten des öffentlichen Rechts und internationalen Gerichtshöfen,
 - 8. Falllösung und Vertretung im österreichischen Abgabenrecht einschließlich des Finanzstrafverfahrens,
 - 9. Vertragsgestaltung und Urkundenverfassung und
 - 10. Berufs- und Standesrecht der Rechtsanwälte, Pflichten als Unternehmer und Dienstgeber, Maßnahmen zur Verhinderung von Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung
