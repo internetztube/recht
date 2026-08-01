@@ -320,7 +320,7 @@ notwendig sind. Die gegenseitige Amtshilfe und Zusammenarbeit schließt die Zust
 § 18a. Verkehrsunternehmer mit Niederlassung im Inland haben nach Aufforderung durch das Amt für Betrugsbekämpfung diesem binnen einer Woche jene Unterlagen zur Verfügung zu stellen, die erforderlich sind, damit das Amt für Betrugsbekämpfung einem Amtshilfeersuchen im Sinne des § 17a oder § 17b nachkommen kann.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40261506","since":"2024-04-27","amended_by":"BGBl. I Nr. 45/2024"} -->
+<!-- {"label":"§ 19","id":"NOR40279678","since":"2026-08-01","amended_by":"BGBl. I Nr. 66/2026"} -->
 
 **4. Abschnitt**
 **Formale Verpflichtungen bei grenzüberschreitendem Arbeitseinsatz**
@@ -354,6 +354,7 @@ notwendig sind. Die gegenseitige Amtshilfe und Zusammenarbeit schließt die Zust
 - 11. sofern die überlassenen Arbeitnehmer oder arbeitnehmerähnlichen Personen im Sitzstaat des Überlassers eine Aufenthaltsgenehmigung benötigen, jeweils die ausstellende Behörde sowie die Geschäftszahl, das Ausstellungsdatum und die Geltungsdauer oder eine Abschrift der Genehmigung.
 (5) Ist in Erfüllung von Dienstleistungsverträgen, von Dienstverschaffungsverträgen oder innerhalb eines Konzerns im Sinne des § 15 AktG und des § 115 GmbHG der wiederholte grenzüberschreitende Einsatz von Arbeitnehmern vereinbart, kann abweichend von Abs. 1 und Abs. 2 vor der erstmaligen Arbeitsaufnahme eine Meldung der Entsendungen oder Überlassungen in Bezug auf einen inländischen Auftraggeber oder Beschäftiger jeweils für einen Zeitraum von bis zu sechs Monaten (Rahmenzeitraum) erstattet werden. Der Beschäftigungsort im Sinn des Abs. 3 Z 8 oder Abs. 4 Z 6 ist für jeden Auftraggeber oder Beschäftiger gesondert zu melden. Die Unterlagen nach den §§ 19, 21 und 22 sind für die Dauer des Rahmenzeitraums am Arbeits(Einsatz)ort bereitzuhalten oder unmittelbar an diesem Ort und im Zeitpunkt der Erhebung elektronisch zugänglich zu machen. § 21 Abs. 2 ist anzuwenden.
 (5a) Abs. 5 gilt nicht für Arbeitnehmer im Sinne des § 33d BUAG.
+(5b) Für Arbeitnehmer im Sinne des § 33d BUAG und für andere Arbeitnehmer, für die nach dem BUAG eine BauID Karte ausgestellt worden ist, ist in der Meldung nach Abs. 1 anzugeben, für welche Arbeitnehmer die nach den §§ 21 und 22 erforderlichen Unterlagen unter Verwendung einer BauIDKarte nach § 34a BUAG bereitgehalten werden sollen.
 (6) Erfasst der grenzüberschreitende Einsatz des Arbeitnehmers die Erfüllung von mit mehreren Auftraggebern geschlossenen gleichartigen Dienstleistungsverträgen, können in der Meldung nach Abs. 1 alle Auftraggeber angeführt werden, sofern die Erfüllung der Dienstleistungsverträge durchgehend im Bundesgebiet und innerhalb einer Woche erfolgt.
 (7) Die Meldung der Entsendung nach Abs. 1 von mobilen Arbeitnehmern im Transportbereich (§ 1 Abs. 9) hat ausschließlich nach diesem Absatz für jeweils einen Zeitraum von sechs Monaten zu erfolgen und hat folgende Angaben zu enthalten; nachträgliche Änderungen bei den Angaben sind unverzüglich zu melden:
 - 1. Name, Anschrift und Gewerbeberechtigung oder Unternehmensgegenstand des Arbeitgebers im Sinne des Abs. 1, Umsatzsteueridentifikationsnummer,
@@ -448,6 +449,13 @@ zur Überprüfung des dem entsandten Arbeitnehmer für die Dauer der Beschäftig
 (1c) Abs. 1 bis 1b gilt nicht für die Entsendung mobiler Arbeitnehmer im Sinne der Richtlinie (EU) 2020/1057 oder von Anhang 31 Teil A Abschnitt 2 des Abkommens mit dem Vereinigten Königreich Großbritannien und Nordirland.
 (2) Bei einer grenzüberschreitenden Arbeitskräfteüberlassung trifft die Verpflichtung zur Bereithaltung der Lohnunterlagen nach Abs. 1 den inländischen Beschäftiger. Der Überlasser hat dem Beschäftiger die Lohnunterlagen nach Abs. 1 nachweislich bereitzustellen. § 21 Abs. 2 findet sinngemäß Anwendung.
 
+## § 22a
+<!-- {"label":"§ 22a","id":"NOR40279681","since":"2026-08-01","amended_by":"BGBl. I Nr. 66/2026"} -->
+
+**Bereithaltung der Lohnunterlagen mittels BauID-Karte**
+§ 22a. (1) Arbeitgeber im Sinne des § 19 Abs. 1 und Beschäftiger im Sinne des § 19 Abs. 4 können im Fall von Arbeitnehmern im Sinne des § 33d BUAG und für andere Arbeitnehmer, für die nach dem BUAG eine BauIDKarte ausgestellt worden ist, die Unterlagen nach den §§ 21, ausgenommen Abs. 1 Z 2, und 22 und die Transaktionsnummer ZKO am Arbeitsort unter Verwendung der BauIDKarte nach § 34a BUAG bereithalten, sofern dies in der Meldung nach § 19 Abs. 5b angeführt ist. Die Bereithaltung der Unterlagen mit der BauIDKarte gilt als elektronische Bereithaltung im Sinne der §§ 21 und 22. Gleiches gilt für die Bereitstellung der Unterlagen durch den Überlasser an den Beschäftiger. Das Amt für Betrugsbekämpfung kann bei der Kontrolle mit der Kartennummer die zur BauIDKarte gespeicherten Daten abrufen, wenn die BauIDKarte eines Arbeitnehmers nicht vorgelegt werden kann.
+(2) Arbeitgeber und Beschäftiger sind verpflichtet, die Kartennummern der BauIDKarten für die in Abs. 1 genannten Arbeitnehmer während der Dauer der Beschäftigung (im Inland) oder des Zeitraums der Entsendung bereitzuhalten.
+
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40261508","since":"2024-04-27","amended_by":"BGBl. I Nr. 45/2024"} -->
 
@@ -529,14 +537,15 @@ begeht unabhängig von der Anzahl der von der Verwaltungsübertretung betroffene
 § 27c. Wer als Verkehrsunternehmer entgegen § 18a dem Amt für Betrugsbekämpfung nicht die erforderlichen Unterlagen zur Verfügung stellt, begeht unabhängig von der Anzahl der von der Verwaltungsübertretung betroffenen Arbeitnehmer eine einzige Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 40 000 Euro zu bestrafen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40237312","since":"2021-09-01","amended_by":"BGBl. I Nr. 174/2021"} -->
+<!-- {"label":"§ 28","id":"NOR40279679","since":"2026-08-01","amended_by":"BGBl. I Nr. 66/2026"} -->
 
 **Nichtbereithalten und Nichtübermitteln der Lohnunterlagen**
 § 28. Wer als
 - 1. Arbeitgeber entgegen § 22 Abs. 1, Abs. 1a oder 1b die Lohnunterlagen nicht bereithält, oder
 - 2. Überlasser im Falle einer grenzüberschreitenden Arbeitskräfteüberlassung nach Österreich entgegen § 22 Abs. 2 die Lohnunterlagen dem Beschäftiger nicht nachweislich bereitstellt, oder
 - 3. Beschäftiger im Falle einer grenzüberschreitenden Arbeitskräfteüberlassung entgegen § 22 Abs. 2 die Lohnunterlagen nicht bereithält oder
-- 4. Arbeitgeber oder Überlasser entgegen § 12 Abs. 1 Z 4 die Lohnunterlagen nicht übermittelt,
+- 4. Arbeitgeber oder Überlasser entgegen § 12 Abs. 1 Z 4 die Lohnunterlagen nicht übermittelt oder
+- 5. Arbeitgeber oder Beschäftiger entgegen § 22a Abs. 2 die Kartennummern der BauIDKarten nicht bereithält,
 begeht unabhängig von der Anzahl der von der Verwaltungsübertretung betroffenen Arbeitnehmer eine einzige Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 20 000 Euro, im Wiederholungsfall bis zu 40 000 Euro, zu bestrafen.
 
 ## § 29
