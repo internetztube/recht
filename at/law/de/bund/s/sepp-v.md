@@ -58,6 +58,8 @@ berufen.
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40279110","since":"2026-08-01","amended_by":"BGBl. II Nr. 182/2026"} -->
 
+**3. Abschnitt**
+**Schlussbestimmungen**
 **Schlussbestimmungen**
 § 5. (1) Bei allen in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für jedes Geschlecht in gleicher Weise.
 (2) Die Verordnung tritt mit 1. Jänner 2025 in Kraft.
