@@ -13,13 +13,13 @@ language_status: "official"
 # Arbeitsvertragsrechts-Anpassungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40260832","since":"2024-03-28","amended_by":"BGBl. I Nr. 11/2024"} -->
+<!-- {"label":"§ 1","id":"NOR40279645","since":"2026-08-01","amended_by":"BGBl. I Nr. 66/2026"} -->
 
 **Geltungsbereich**
 § 1. (1) Dieses Bundesgesetz gilt für Arbeitsverhältnisse, die auf einem privatrechtlichen Vertrag beruhen.
 (2) Ausgenommen sind Arbeitsverhältnisse
 - 1. zu Ländern, Gemeindeverbänden und Gemeinden;
-- 2. der land- und forstwirtschaftlichen Arbeiter im Sinne des Landarbeitsgesetzes 1984, BGBl. Nr. 287;
+- 2. der land- und forstwirtschaftlichen Arbeiter im Sinne des Landarbeitsgesetzes 2021, BGBl. I Nr. 78/2021;
 - 3. zum Bund, auf die dienstrechtliche Vorschriften anzuwenden sind, welche den Inhalt der Arbeitsverhältnisse zwingend regeln;
 - 4. zu Stiftungen, Anstalten oder Fonds, auf die das Vertragsbedienstetengesetz 1948 (VBG), BGBl. Nr. 86, gemäß § 1 Abs. 2 VBG sinngemäß anzuwenden ist.
 (3) Dieses Bundesgesetz gilt nicht für Beschäftigungsverhältnisse, auf die das Heimarbeitsgesetz 1960, BGBl. Nr. 105/1961, anzuwenden ist.
@@ -363,10 +363,10 @@ des/der nahen Angehörigen verlangen. Die Rückkehr darf frühestens zwei Wochen
 (3) Arbeitnehmer/innen, die eine Freistellung gemäß Abs. 1 in Anspruch nehmen wollen, haben die Bewilligung der Rehabilitation durch den Träger der Sozialversicherung oder das Land spätestens eine Woche nach deren Zugang der/dem Arbeitgeber/in unter Bekanntgabe des Beginns und der Dauer der Rehabilitation vorzulegen.
 
 ## § 14f
-<!-- {"label":"§ 14f","id":"NOR40270651","since":"2026-01-01","amended_by":"BGBl. I Nr. 47/2025"} -->
+<!-- {"label":"§ 14f","id":"NOR40279646","since":"2026-08-01","amended_by":"BGBl. I Nr. 66/2026"} -->
 
 **Abfertigung bei Teilpension**
-§ 14f. (1) Bei Inanspruchnahme einer Teilpension nach § 4a des Allgemeinen Pensionsgesetzes – APG, BGBl. I Nr. 142/2004, ist zum Zeitpunkt der Beendigung des Arbeitsverhältnisses bei der Berechnung einer nach dem AngG, dem ArbAbfG, dem HGHAG oder dem GAngG zustehenden Abfertigung das Ausmaß der vereinbarten wöchentlichen Normalarbeitszeit des Arbeitnehmers bei demselben Arbeitgeber vor der Inanspruchnahme der Teilpension zugrunde zu legen; bei der Berechnung einer Abfertigung nach dem BUAG ist für die Berechnung der Monatsentgelte § 13d Abs. 2 BUAG mit der Maßgabe anzuwenden, dass das Arbeitsverhältnis mit dem Ablauf des letzten Monats vor der Inanspruchnahme der Teilpension als beendet gilt. Wird die Teilpension nach § 4a APG im Anschluss an eine Altersteilzeit nach § 27 des Arbeitslosenversicherungsgesetzes, BGBl. Nr. 60/1977, eine Bildungsteilzeit nach § 11a, eine Wiedereingliederungsteilzeit nach § 13a, eine Herabsetzung der Normalarbeitszeit nach den §§ 14a, 14b oder 14d in Anspruch genommen, ist für die Berechnung der Abfertigung nach Maßgabe des ersten Satzes das Ausmaß der vereinbarten wöchentlichen Normalarbeitszeit des Arbeitnehmers bei demselben Arbeitgeber vor Antritt einer dieser Maßnahmen heranzuziehen.
+§ 14f. (1) Bei Inanspruchnahme einer Teilpension nach § 4a des Allgemeinen Pensionsgesetzes – APG, BGBl. I Nr. 142/2004, ist zum Zeitpunkt der Beendigung des Arbeitsverhältnisses bei der Berechnung einer nach dem AngG, dem ArbAbfG, dem HGHAG oder dem GAngG zustehenden Abfertigung das Ausmaß der vereinbarten wöchentlichen Normalarbeitszeit des Arbeitnehmers bei demselben Arbeitgeber vor der Inanspruchnahme der Teilpension zugrunde zu legen. Wird die Teilpension nach § 4a APG im Anschluss an eine Altersteilzeit nach § 27 des Arbeitslosenversicherungsgesetzes, BGBl. Nr. 60/1977, eine Bildungsteilzeit nach § 11a, eine Wiedereingliederungsteilzeit nach § 13a, eine Herabsetzung der Normalarbeitszeit nach den §§ 14a, 14b oder 14d in Anspruch genommen, ist für die Berechnung der Abfertigung nach Maßgabe des ersten Satzes das Ausmaß der vereinbarten wöchentlichen Normalarbeitszeit des Arbeitnehmers bei demselben Arbeitgeber vor Antritt einer dieser Maßnahmen heranzuziehen.
 (2) Ein Anspruch auf Abfertigung nach dem AngG, dem ArbAbfG, dem HGHAG oder dem GAngG besteht auch dann, wenn das laufende Arbeitsverhältnis durch den Arbeitnehmer gelöst wird (ausgenommen durch vorzeitigen Austritt ohne wichtigen Grund), um im Rahmen eines Arbeitsverhältnisses zu einem anderen Arbeitgeber eine Teilpension nach § 4a APG in Anspruch zu nehmen.
 
 ## § 15
@@ -428,13 +428,14 @@ begründet ist.
 § 18a. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen noch nicht geschlechtsneutral formuliert sind, gilt die gewählte Form für beide Geschlechter.
 
 ## § 18b
-<!-- {"label":"§ 18b","id":"NOR40273793","since":"2026-07-01","amended_by":"BGBl. I Nr. 111/2025"} -->
+<!-- {"label":"§ 18b","id":"NOR40279647","since":"2026-08-01","amended_by":"BGBl. I Nr. 66/2026"} -->
 
 **Einhebung kollektivvertraglich vereinbarter Beiträge**
 § 18b. (1) Für die Einhebung von Beiträgen, die
 - 1. Arbeitgeber aufgrund der Bestimmungen im Kollektivvertrag für Wachorgane im Bewachungsgewerbe sowie im Kollektivvertrag für Arbeiterinnen/Arbeiter in der Denkmal-, Fassaden- und Gebäudereinigung, im sonstigen Reinigungsgewerbe und in Hausbetreuungstätigkeiten an einen Sozialfonds zu entrichten haben und
 - 2. ab 1. Juli 2026 fällig sind,
-gelten die Vorschriften der gesetzlichen Krankenversicherung über den Abzug des Versicherungsbeitrages vom Entgelt. Die Beiträge sind zusammen mit den Beiträgen zur Sozialversicherung vom zuständigen Sozialversicherungsträger einzuheben und an den Sozialfonds weiterzuleiten. Die Beitragsgrundlage ist die nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, geltende allgemeine Beitragsgrundlage bis zur Höhe der gemäß § 45 ASVG festgelegten Höchstbeitragsgrundlage.
+gelten die Vorschriften der gesetzlichen Krankenversicherung über den Abzug des Versicherungsbeitrages vom Entgelt. Die Beiträge sind zusammen mit den Beiträgen zur Sozialversicherung vom zuständigen Sozialversicherungsträger einzuheben und an den Sozialfonds weiterzuleiten. Die Beitragsgrundlage ist die nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, geltende allgemeine Beitragsgrundlage bis zur Höhe der gemäß § 45 ASVG festgelegten Höchstbeitragsgrundlage. Von Sonderzahlungen (§ 49 Abs. 2 ASVG) sind Sonderbeiträge an den Fonds mit dem jeweils gleichen Hundertsatz zu entrichten.
+(1a) In den Abs. 1 Z 1 angeführten Kollektivverträgen kann festgelegt werden, dass abweichend von Abs. 1 die aufgrund der Kollektivverträge zu leistenden Beiträge vom Arbeitgeber direkt an den jeweiligen Sozialfonds geleistet werden können. Abs. 3 ist in diesem Fall nicht anzuwenden. Im Fall einer derartigen Vereinbarung ist zugleich zu regeln, welche Daten im Zusammenhang mit der Beitragsleistung vom Arbeitgeber an den jeweiligen Sozialfonds zu übermitteln sind.
 (2) Für den Abzug der Beiträge nach Abs. 1 und die Übermittlung der zu leistenden Beiträge hat der Arbeitgeber gemeinsam mit der Meldung der monatlichen Beitragsgrundlagen gemäß § 34 ASVG dem zuständigen Sozialversicherungsträger zusätzlich folgende Daten bekannt zu geben:
 - 1. Name und Anschrift des Arbeitgebers,
 - 2. Name und Sozialversicherungsnummer des Arbeitnehmers, für den die Beiträge nach Abs. 1 geleistet werden,
@@ -447,13 +448,14 @@ gelten die Vorschriften der gesetzlichen Krankenversicherung über den Abzug des
 (5) Unbeschadet der Bestimmungen der §§ 18b und 18c sind die in Abs. 2 Z 3 genannten Sozialfonds berechtigt, Arbeitgeber, welche ihrer Verpflichtung zur Entrichtung der nach Abs. 1 zu leistenden Beiträge nicht vollständig und fristgerecht nachkommen, auf Zahlung an den Sozialfonds beim zuständigen Arbeits- und Sozialgericht zu klagen. Klagen nach dem ersten Satz gelten als Arbeitsrechtssachen nach § 50 Arbeits- und Sozialgerichtsgesetz (ASGG), BGBl. Nr. 104/1985. Der zuständige Sozialversicherungsträger ist über die Einbringung einer Klage nach dem ersten Satz entsprechend zu informieren.
 
 ## § 18c
-<!-- {"label":"§ 18c","id":"NOR40273795","since":"2026-07-01","amended_by":"BGBl. I Nr. 111/2025"} -->
+<!-- {"label":"§ 18c","id":"NOR40279648","since":"2026-08-01","amended_by":"BGBl. I Nr. 66/2026"} -->
 
 **Datenaustausch in Zusammenhang mit der Einhebung kollektivvertraglich vereinbarter Beiträge**
 § 18c. (1) Der zuständige Sozialversicherungsträger hat den in § 18b Abs. 2 Z 3 genannten Sozialfonds monatlich für die Abwicklung der Leistungen folgende Daten auf elektronischem Weg zur Verfügung zu stellen:
 - 1. Daten gemäß § 18b Abs. 2 sowie die Adressen der Arbeitnehmer, für die Beiträge nach § 18b Abs. 1 geleistet werden;
 - 2. Name und Anschrift der Arbeitgeber, sowie eine Information, ob bei diesem Arbeitgeber ein Beitragsrückstand besteht;
 - 3. im Falle einer Beendigung eines Arbeitsverhältnisses, für welches Beiträge nach § 18b Abs. 1 zu leisten waren, Name und Sozialversicherungsnummer des Arbeitnehmers, Name und Anschrift des Arbeitgebers, zu dem das Arbeitsverhältnis bestand, Beendigungsdatum und Art der Beendigung.
+(1a) Ein in § 18b Abs. 2 Z 3 genannter Sozialfonds kann auf die Zurverfügungstellung der Daten nach Abs. 1 verzichten. Dieser Verzicht ist nur rechtswirksam, wenn er unter Einhaltung einer Mindestfrist von drei Monaten zum 31. Dezember schriftlich erklärt wird. Ein Widerruf dieses Verzichts kann rechtswirksam unter Einhaltung einer Mindestfrist von drei Monaten zum 31. Dezember schriftlich erklärt werden.
 (2) Dem zuständigen Sozialversicherungsträger sind die aus der Datenbereitstellung entstehenden Aufwendungen aus den Mitteln der Sozialfonds zu erstatten. Die Sozialfonds dürfen die vom zuständigen Sozialversicherungsträger bereitgestellten Daten nur insoweit verwenden, als diese für die Prüfung, ob die Voraussetzungen für die Gewährung einer Förderung vorliegen, erforderlich sind, und zum Zwecke der Information der Arbeitnehmer durch den Sozialfonds über seine Leistungen und der Übermittlung etwaiger Förderangebote.
 (3) Unbeschadet anderer gesetzlicher Bestimmungen sind die Sozialfonds berechtigt, diese Daten bis zu zwölf Monate zu speichern und zu verarbeiten.
 
