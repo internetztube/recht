@@ -433,7 +433,7 @@ gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 30 Euro)
 (3) Wenn die Pauschalgebühr unter Zugrundelegung eines höheren Streitwerts oder einer geänderten Bemessungsgrundlage neu berechnet wird, und die Gebühr zwischen der ersten Entrichtung auf Basis der ursprünglichen Bemessungsgrundlage und dem Zeitpunkt der Neuberechnung aufgrund des Abs. 1 erhöht wurde, so ist bei der Ermittlung der Ergänzungsgebühr anstelle der tatsächlich entrichteten Pauschalgebühr jener Gebührenbetrag einzurechnen, der dem entrichteten Betrag nach der Erhöhung entsprechen würde.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40280377","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40280378","since":"2026-08-01","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes.
@@ -464,27 +464,43 @@ gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 30 Euro)
 - a. die Klage nach Zustellung, aber noch vor oder in der ersten Tagsatzung zurückgezogen wird, oder
 - b. die Rechtssache in der ersten Tagsatzung oder infolge einer spätestens in dieser Tagsatzung angeregten Mediation zu Beginn der zweiten Tagsatzung verglichen wird und dieser Vergleich rechtswirksam wird.
 Bereits entrichtete Mehrbeträge sind zurückzuzahlen. Die Durchführung der Mediation ist schriftlich nachzuweisen.
-5. Für Verfahren erster Instanz über Klagen mit einem auf die Abwehr oder Unterlassung einer störenden Handlung mittels eines Kraftfahrzeugs gerichteten Rechtsschutzziel betragen die Pauschalgebühren 70 Euro. Die Anmerkung 3 ist mit der Maßgabe anzuwenden, dass sich die Pauschalgebühren auf die Hälfte ermäßigen. Die Anmerkung 4 ist nicht anzuwenden. Endet ein solches Verfahren nicht spätestens in der ersten Tagsatzung zur mündlichen Streitverhandlung durch ein Versäumungs- oder Anerkenntnisurteil oder einen Versäumungs- oder Anerkenntnisendbeschluss, den Abschluss eines Vergleichs oder eine Klagsrückziehung, so erhöhen sich die Pauschalgebühren auf die nach dem Tarif zu leistende Gebühr. Der Erhöhungsbetrag wird mit Beendigung der ersten Tagsatzung zur mündlichen Streitverhandlung fällig.
+5. Für Verfahren erster Instanz über Klagen mit einem auf die Abwehr oder Unterlassung einer störenden Handlung mittels eines Kraftfahrzeugs gerichteten Rechtsschutzziel betragen die Pauschalgebühren 70 Euro (Anm. 16). Die Anmerkung 3 ist mit der Maßgabe anzuwenden, dass sich die Pauschalgebühren auf die Hälfte ermäßigen. Die Anmerkung 4 ist nicht anzuwenden. Endet ein solches Verfahren nicht spätestens in der ersten Tagsatzung zur mündlichen Streitverhandlung durch ein Versäumungs- oder Anerkenntnisurteil oder einen Versäumungs- oder Anerkenntnisendbeschluss, den Abschluss eines Vergleichs oder eine Klagsrückziehung, so erhöhen sich die Pauschalgebühren auf die nach dem Tarif zu leistende Gebühr. Der Erhöhungsbetrag wird mit Beendigung der ersten Tagsatzung zur mündlichen Streitverhandlung fällig.
 (Anm.: Z 6 aufgehoben durch BGBl. I Nr. 156/2015)
 7. In einem Verfahren über eine Nichtigkeits- oder Wiederaufnahmsklage ist die Pauschalgebühr nach Tarifpost 1 nur einmal zu entrichten; für das infolge der Nichtigerklärung oder der Bewilligung der Wiederaufnahme durchgeführte weitere Verfahren ist keine zusätzliche Gebühr zu entrichten.
 8. Gebührenfrei sind arbeitsrechtliche Streitigkeiten (einschließlich Mahnklagen und gerichtliche Aufkündigungen) bei einem Wert des Streitgegenstandes bis 2 500 Euro.
 9. Für Verfahren erster Instanz, die sich auf die in § 49 Abs. 2 Z 2a und 2b JN angeführten Streitigkeiten beziehen, betragen die Pauschalgebühren 333 Euro (Anm. 15). Die Anmerkungen 1 bis 7 gelten auch für diese Verfahren.
 (_______________
 Anm. 1: gemäß BGBl. II Nr. 51/2025 ab 1.4.2025: 31 Euro
+gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 33 Euro
 Anm. 2: ab 1.4.2025: 59 Euro
+ab 1.8.2026: 62 Euro
 Anm. 3: ab 1.4.2025: 84 Euro
+ab 1.8.2026: 89 Euro
 Anm. 4: ab 1.4.2025: 140 Euro
+ab 1.8.2026: 148 Euro
 Anm. 5: ab 1.4.2025: 224 Euro
+ab 1.8.2026: 237 Euro
 Anm. 6: ab 1.4.2025: 412 Euro
+ab 1.8.2026: 436 Euro
 Anm. 7: ab 1.4.2025: 974 Euro
+ab 1.8.2026: 1 030 Euro
 Anm. 8: ab 1.4.2025: 1 914 Euro
+ab 1.8.2026: 2 023 Euro
 Anm. 9: ab 1.4.2025: 3 829 Euro
+ab 1.8.2026: 4 048 Euro
 Anm. 10: ab 1.4.2025: 5 746 Euro
+ab 1.8.2026: 6 074 Euro
 Anm. 11: ab 1.4.2025: 7 661 Euro
+ab 1.8.2026: 8 098 Euro
 Anm. 12: ab 1.4.2025: 9 576 Euro
+ab 1.8.2026: 10 123 Euro
 Anm. 13: ab 1.4.2025: 6 964 Euro
+ab 1.8.2026: 7 908 Euro
 Anm. 14: ab 1.4.2025: 241 Euro
-Anm. 15: ab 1.4.2025: 410 Euro)
+ab 1.8.2026: 255 Euro
+Anm. 15: ab 1.4.2025: 410 Euro
+ab 1.8.2026: 433 Euro
+Anm. 16: ab 1.8.2026: 74 Euro)
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 2 | Pauschalgebühren für das Rechtsmittelverfahren zweiter Instanz bei einem Berufungsinteresse |
 | bis | 150 Euro | 20 Euro (Anm. 1) |
@@ -508,19 +524,33 @@ Anm. 15: ab 1.4.2025: 410 Euro)
 6. Für Verfahren zweiter Instanz, die sich auf die in § 49 Abs. 2 Z 2a und 2b JN angeführten Streitigkeiten beziehen, betragen die Pauschalgebühren 365 Euro (Anm. 14). Die Anmerkungen 1 bis 4 gelten auch für diese Verfahren.
 (____________
 Anm. 1: gemäß BGBl. II Nr. 51/2025 ab 1.4.2025: 25 Euro
+gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 26 Euro
 Anm. 2: ab 1.4.2025: 54 Euro
+ab 1.8.2026: 57 Euro
 Anm. 3: ab 1.4.2025: 92 Euro
+ab 1.8.2026: 97 Euro
 Anm. 4: ab 1.4.2025: 189 Euro
+ab 1.8.2026: 200 Euro
 Anm. 5: ab 1.4.2025: 374 Euro
+ab 1.8.2026: 395 Euro
 Anm. 6: ab 1.4.2025: 749 Euro
+ab 1.8.2026: 792 Euro
 Anm. 7: ab 1.4.2025: 1 500 Euro
+ab 1.8.2026: 1 586 Euro
 Anm. 8: ab 1.4.2025: 2 815 Euro
+ab 1.8.2026: 2 976 Euro
 Anm. 9: ab 1.4.2025: 5 634 Euro
+ab 1.8.2026: 5 956 Euro
 Anm. 10: ab 1.4.2025: 8 449 Euro
+ab 1.8.2026: 8 931 Euro
 Anm. 11: ab 1.4.2025: 11 265 Euro
+ab 1.8.2026: 11 908 Euro
 Anm. 12: ab 1.4.2025: 14 083 Euro
+ab 1.8.2026: 14 887 Euro
 Anm. 13: ab 1.4.2025: 10 106 Euro
-Anm. 14: ab 1.4.2025: 449 Euro)
+ab 1.8.2026: 11 487 Euro
+Anm. 14: ab 1.4.2025: 449 Euro
+ab 1.8.2026: 475 Euro)
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 3 | Pauschalgebühren a) für das Rechtsmittelverfahren dritter Instanz bei einem Revisionsinteresse |
 | bis | 2 000 Euro | 228 Euro (Anm. 1) |
@@ -544,17 +574,29 @@ Anm. 14: ab 1.4.2025: 449 Euro)
 8. In einem Verfahren über eine Nichtigkeits- oder Wiederaufnahmsklage ist die Pauschalgebühr nach Tarifpost 3 lit. b nur einmal zu entrichten; für das infolge der Nichtigerklärung oder der Bewilligung der Wiederaufnahme durchgeführte weitere Verfahren ist keine zusätzliche Gebühr zu entrichten.
 (____________
 Anm. 1: gemäß BGBl. II Nr. 51/2025 ab 1.4.2025: 281 Euro
+gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 297 Euro
 Anm. 2: ab 1.4.2025: 469 Euro
+ab 1.8.2026: 496 Euro
 Anm. 3: ab 1.4.2025: 938 Euro
+ab 1.8.2026: 992 Euro
 Anm. 4: ab 1.4.2025: 1 878 Euro
+ab 1.8.2026: 1 985 Euro
 Anm. 5: ab 1.4.2025: 3 754 Euro
+ab 1.8.2026: 3 968 Euro
 Anm. 6: ab 1.4.2025: 7 510 Euro
+ab 1.8.2026: 7 939 Euro
 Anm. 7: ab 1.4.2025: 11 265 Euro
+ab 1.8.2026: 11 908 Euro
 Anm. 8: ab 1.4.2025: 15 024 Euro
+ab 1.8.2026: 15 881 Euro
 Anm. 9: ab 1.4.2025: 18 779 Euro
+ab 1.8.2026: 19 851 Euro
 Anm. 10: ab 1.4.2025: 13 477 Euro
+ab 1.8.2026: 15 318 Euro
 Anm. 11: ab 1.4.2025: 7 239 Euro
-Anm. 12: ab 1.4.2025: 671 Euro)
+ab 1.8.2026: 7 652 Euro
+Anm. 12: ab 1.4.2025: 671 Euro
+ab 1.8.2026: 709 Euro)
 **II. Exekutionsverfahren**
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 4 | I. Pauschalgebühren |
@@ -588,16 +630,27 @@ Anm. 12: ab 1.4.2025: 671 Euro)
 9. In Verfahren zur Vollstreckung einstweiliger Verfügungen nach den §§ 382b, 382c und 382d EO ist die gefährdete Partei von der Verpflichtung zur Entrichtung der Gerichtsgebühren nach der Tarifpost 4 befreit; die Zahlungspflicht trifft den Gegner der gefährdeten Partei nach Maßgabe des § 21.
 (____________
 Anm. 1: gemäß BGBl. II Nr. 51/2025 ab 1.4.2025: 34 Euro
+gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 36 Euro
 Anm. 2: ab 1.4.2025: 62 Euro
+ab 1.8.2026: 66 Euro
 Anm. 3: ab 1.4.2025: 74 Euro
+ab 1.8.2026: 78 Euro
 Anm. 4: ab 1.4.2025: 98 Euro
+ab 1.8.2026: 104 Euro
 Anm. 5: ab 1.4.2025: 123 Euro
+ab 1.8.2026: 130 Euro
 Anm. 6: ab 1.4.2025: 185 Euro
+ab 1.8.2026: 196 Euro
 Anm. 7: ab 1.4.2025: 246 Euro
+ab 1.8.2026: 260 Euro
 Anm. 8: ab 1.4.2025: 369 Euro
+ab 1.8.2026: 390 Euro
 Anm. 9: ab 1.4.2025: 18 Euro
+ab 1.8.2026: 19 Euro
 Anm. 10: ab 1.4.2025: 38 Euro
-Anm. 11: ab 1.4.2025: 57 Euro)
+ab 1.8.2026: 40 Euro
+Anm. 11: ab 1.4.2025: 57 Euro
+ab 1.8.2026: 60 Euro)
 **III. Pauschalgebühren für Insolvenz-, Reorganisations- und Restrukturierungsverfahren**
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 5 | I. Eingabengebühren: |
@@ -611,9 +664,13 @@ Anm. 11: ab 1.4.2025: 57 Euro)
 2. Neben den Eingabengebühren nach Tarifpost 5 sind mit Ausnahme in der Tarifpost 6 angeführten Gebühren keine weiteren Gerichtsgebühren zu entrichten. Gläubiger von Unterhaltsforderungen minderjähriger Kinder trifft keine Gebührenpflicht nach Tarifpost 5.
 (____________
 Anm. 1: gemäß BGBl. II Nr. 51/2025 ab 1.4.2025: 58 Euro
+gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 61 Euro
 Anm. 2: ab 1.4.2025: 31 Euro
+ab 1.8.2026: 33 Euro
 Anm. 3: ab 1.4.2025: 116 Euro
-Anm. 4: ab 1.4.2025: 173 Euro)
+ab 1.8.2026: 123 Euro
+Anm. 4: ab 1.4.2025: 173 Euro
+ab 1.8.2026: 183 Euro)
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 6 | I. Pauschalgebühr: |
 | a) für das Insolvenzverfahren im Falle der Beendigung durch Schlussverteilung, der Beendigung durch gerichtliche Bestätigung des Sanierungs- oder Zahlungsplans, der Beendigung durch Einleitung des Abschöpfungsverfahrens oder der Beendigung mit Einverständnis der Gläubiger; | 15 vH der Entlohnung des Insolvenzverwalters nach §§ 82 bis 82c IO, mindestens jedoch 473 Euro (Anm. 1) |
@@ -633,9 +690,13 @@ Anm. 4: ab 1.4.2025: 173 Euro)
 (Anm.: Z 7 aufgehoben durch BGBl. I Nr. 156/2015)
 (____________
 Anm. 1: gemäß BGBl. II Nr. 51/2025 ab 1.4.2025: 582 Euro
+gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 615 Euro
 Anm. 2: ab 1.4.2025: 36 910 Euro
+ab 1.8.2026: 39 017 Euro
 Anm. 3: ab 1.4.2025: 431 Euro
-Anm. 4: ab 1.4.2025: 1 748 Euro)
+ab 1.8.2026: 456 Euro
+Anm. 4: ab 1.4.2025: 1 748 Euro
+ab 1.8.2026: 1 848 Euro)
 **IV. Pauschalgebühren für Verfahren außer Streitsachen**
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 7 | I. Pflegschafts- und Unterhaltssachen erster Instanz |
@@ -677,17 +738,29 @@ Minderjährige trifft in allen Instanzen keine Gebührenpflicht.
 9. Die Gebühreneinnahmen aus Pflegschaftsverfahren nach Tarifpost 7 sind zur Förderung der Vereine im Sinne des § 1 ErwSchVG zu verwenden.
 (____________
 Anm. 1: gemäß BGBl. II Nr. 51/2025 ab 1.4.2025: 18 Euro
+gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 19 Euro
 Anm. 2: ab 1.4.2025: 176 Euro
+ab 1.8.2026: 186 Euro
 Anm. 3: ab 1.4.2025: 113 Euro
+ab 1.8.2026: 119 Euro
 Anm. 4: ab 1.4.2025: 140 Euro
+ab 1.8.2026: 148 Euro
 Anm. 5: ab 1.4.2025: 38 Euro
+ab 1.8.2026: 40 Euro
 Anm. 6: ab 1.4.2025: 353 Euro
+ab 1.8.2026: 373 Euro
 Anm. 7: ab 1.4.2025: 189 Euro
+ab 1.8.2026: 200 Euro
 Anm. 8: ab 1.4.2025: 57 Euro
+ab 1.8.2026: 60 Euro
 Anm. 9: ab 1.4.2025: 529 Euro
+ab 1.8.2026: 559 Euro
 Anm. 10: ab 1.4.2025: 281 Euro
+ab 1.8.2026: 297 Euro
 Anm. 11: ab 1.4.2025: 27 560 Euro
-Anm. 12: ab 1.4.2025: 18 251 Euro)
+ab 1.8.2026: 29 133 Euro
+Anm. 12: ab 1.4.2025: 18 251 Euro
+ab 1.8.2026: 19 293 Euro)
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 8 | B. Verfahren vor dem Verlassenschaftsgericht |
 | Pauschalgebühren für Verfahren vor dem Verlassenschaftsgericht | 5 vT des reinen Verlassenschaftsvermögens, mindestens jedoch 77 Euro (Anm. 1) |
@@ -701,7 +774,9 @@ Anm. 12: ab 1.4.2025: 18 251 Euro)
 6. Unterbleibt die Abhandlung (§ 153 AußStrG) oder werden die Aktiven einer überschuldeten Verlassenschaft an Zahlungs statt überlassen (§§ 154, 155 AußStrG), so ist keine Pauschalgebühr zu entrichten.
 (____________
 Anm. 1: gemäß BGBl. II Nr. 51/2025 ab 1.4.2025: 95 Euro
-Anm. 2: ab 1.4.2025: 143 Euro)
+gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 100 Euro
+Anm. 2: ab 1.4.2025: 143 Euro
+ab 1.8.2026: 151 Euro)
 | Tarifpost | Gegenstand | Maßstab für die Gebührenbemessung | Höhe der Gebühren |
 | 9 | C. Grundbuchsachen |
 | a) Eingaben (Protokollaranträge) um Eintragung in das Grundbuch (Landtafel, Eisenbahnbuch, Bergbuch); | 47 Euro (Anm. 1) |
@@ -746,7 +821,7 @@ a) Gesuche um Löschung von Anmerkungen, falls die Löschung von Amts wegen zu b
 b) Anträge auf Berichtigung des Grundbuches nach § 21 GUG.
 4a. Eine Mitteilung oder eine Anregung, auf die das Grundbuchsgericht von Amts wegen tätig wird, löst keine Eingabengebühr aus.
 Zu b:
-5. Die Gebühren für bücherliche Eintragungen sind auch dann zu entrichten, wenn die Eintragungen im Wege der Grundbuchsberichtigung auf Ansuchen vorgenommen werden.
+5. Die Gebühren für bücherliche Eintragungen sind auch dann zu entrichten, wenn die Eintragungen im Wege der Grundbuchsberichtigung auf Ansuchen vorgenommen werden. Das gilt nicht für Eintragungen, die vorgenommen werden, um eine vorangegangene Löschung zu berichtigen, die ausschließlich auf einem Gerichtsfehler beruht.
 6. Wird die Eintragungsgebühr nach der Tarifpost 9 lit. b Z 1 oder 3 durch Abbuchung und Einziehung entrichtet, so ermäßigt sich diese Gebühr um 23 Euro (Anm. 16).
 7. Für die Einverleibung (Vormerkung) einer Simultanhypothek ist die Eintragungsgebühr nur einmal zu bezahlen, sofern die Eintragung entweder in einem einzigen Gesuch oder für alle Hypothekarobjekte gleichzeitig begehrt wird.
 8. Anmerkung 7 gilt entsprechend, wenn Pfandrechte für dieselbe Forderung
@@ -776,21 +851,37 @@ Für solche Eintragungen fallen auch keine Gebühren nach lit. b Z 5 an.
 (Anm.: Z 17 aufgehoben durch BGBl. I Nr. 112/2011)
 (____________
 Anm. 1: gemäß BGBl. II Nr. 51/2025 ab 1.4.2025: 58 Euro
+gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 61 Euro
 Anm. 2: ab 1.4.2025: 97 Euro
+ab 1.8.2026: 103 Euro
 Anm. 3: ab 1.4.2025: 18 Euro
+ab 1.8.2026: 19 Euro
 Anm. 4: ab 1.4.2025: 4,63 Euro
+ab 1.8.2026: 4,89 Euro
 Anm. 5: ab 1.4.2025: 2,46 Euro
+ab 1.8.2026: 2,60 Euro
 Anm. 6: ab 1.4.2025: 0,58 Euro
+ab 1.8.2026: 0,61 Euro
 Anm. 7: ab 1.4.2025: 1,44 Euro
+ab 1.8.2026: 1,52 Euro
 Anm. 8: ab 1.4.2025: 2,31 Euro
+ab 1.8.2026: 2,44 Euro
 Anm. 9: ab 1.4.2025: 5,50 Euro
+ab 1.8.2026: 5,80 Euro
 Anm. 10: ab 1.4.2025: 16 Euro
+ab 1.8.2026: 17 Euro
 Anm. 11: ab 1.4.2025: 60 Euro
+ab 1.8.2026: 63 Euro
 Anm. 12: ab 1.4.2025: 4,92 Euro
+ab 1.8.2026: 5,20 Euro
 Anm. 13: ab 1.4.2025: 47 Euro
+ab 1.8.2026: 50 Euro
 Anm. 14: ab 1.4.2025: 2,18 Euro
+ab 1.8.2026: 2,30 Euro
 Anm. 15: ab 1.4.2025: 23 Euro
-Anm. 16: ab 1.4.2025: 28 Euro)
+ab 1.8.2026: 24 Euro
+Anm. 16: ab 1.4.2025: 28 Euro
+ab 1.8.2026: 30 Euro)
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 10 | D. Firmenbuch- und Schiffsregistersachen |
 | I. Firmenbuch |
@@ -892,26 +983,47 @@ Zu Z IV:
 23. Für Abfrageprodukte entsteht nur dann eine Gebührenpflicht nach dieser Tarifpost, wenn in Z IV dafür eine Gebühr vorgesehen ist.
 (____________
 Anm. 1: gemäß BGBl. II Nr. 51/2025 ab 1.4.2025: 23 Euro
+gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 24 Euro
 Anm. 2: ab 1.4.2025: 44 Euro
+ab 1.8.2026: 47 Euro
 Anm. 3: ab 1.4.2025: 123 Euro
+ab 1.8.2026: 130 Euro
 Anm. 4: ab 1.4.2025: 62 Euro
+ab 1.8.2026: 66 Euro
 Anm. 5: ab 1.4.2025: 246 Euro
+ab 1.8.2026: 260 Euro
 Anm. 6: ab 1.4.2025: 74 Euro
+ab 1.8.2026: 78 Euro
 Anm. 7: ab 1.4.2025: 160 Euro
+ab 1.8.2026: 169 Euro
 Anm. 8: ab 1.4.2025: 738 Euro
+ab 1.8.2026: 780 Euro
 Anm. 9: ab 1.4.2025: 449 Euro
+ab 1.8.2026: 475 Euro
 Anm. 10: ab 1.4.2025: 492 Euro
+ab 1.8.2026: 520 Euro
 Anm. 11: ab 1.4.2025: 326 Euro
+ab 1.8.2026: 345 Euro
 Anm. 12: ab 1.4.2025: 210 Euro
+ab 1.8.2026: 222 Euro
 Anm. 13: ab 1.4.2025: 124 Euro
+ab 1.8.2026: 131 Euro
 Anm. 14: ab 1.4.2025: 453 Euro
+ab 1.8.2026: 479 Euro
 Anm. 15: ab 1.4.2025: 66 Euro
+ab 1.8.2026: 70 Euro
 Anm. 16: ab 1.4.2025: 84 Euro
+ab 1.8.2026: 89 Euro
 Anm. 17: ab 1.4.2025: 18 Euro
+ab 1.8.2026: 19 Euro
 Anm. 18: ab 1.4.2025: 4,34 Euro
+ab 1.8.2026: 4,59 Euro
 Anm. 19: ab 1.4.2025: 4,63 Euro
+ab 1.8.2026: 4,89 Euro
 Anm. 20: ab 1.4.2025: 7,80 Euro
-Anm. 21: ab 1.4.2025: 1,44 Euro)
+ab 1.8.2026: 8,20 Euro
+Anm. 21: ab 1.4.2025: 1,44 Euro
+ab 1.8.2026: 1,52 Euro)
 | Tarifpost | Gegenstand | Maßstab für die Gebührenbemessung | Höhe der Gebühren |
 | 11 | E. Beglaubigungen und Beurkundungen |
 | a) | 1. Beglaubigungen von Unterschriften bei einer Bemessungsgrundlage | für jede Unterschrift |
@@ -926,7 +1038,7 @@ Anm. 21: ab 1.4.2025: 1,44 Euro)
 | 2. wenn der Wert nicht bestimmbar ist | 15 Euro (Anm. 3) |
 | b) Beglaubigungen von Abschriften, die von den Parteien überreicht werden; | für jede angefangene Seite der Abschrift | 2,36 Euro (Anm. 7) |
 | c) | 1. Aufnahme von Urkunden über Rechtsgeschäfte, die einer gerichtlichen Beurkundung bedürfen, | die im Notariatstarifgesetz für die gleichen Amtshandlungen vorgesehenen Gebühren |
-| 2. Aufnahme von Testamenten, | die im Notariatstarifgesetz für die gleichen Amtshandlungen vorgesehenen Gebühren |
+| (Anm.: Z 2 aufgehoben durch Art. 14 Z 20, BGBl. I Nr. 62/2026) |
 | 3. Aufnahme von Wechsel- und Scheckprotesten, | die im Notariatstarifgesetz für die gleichen Amtshandlungen vorgesehenen Gebühren |
 | 4. Erteilung von Ausfertigungen, Auszügen, Abschriften oder Zeugnissen aus den im Notariatsarchiv befindlichen Akten; | die im Notariatstarifgesetz für die gleichen Amtshandlungen vorgesehenen Gebühren |
 | (Anm.: lit. d aufgehoben durch Art. 15, Z 4, BGBl. I Nr. 59/2017) |
@@ -944,13 +1056,21 @@ Anm. 21: ab 1.4.2025: 1,44 Euro)
 10. Beglaubigungen von Unterschriften und Abschriften werden erst vorgenommen, wenn die Gebühr hierfür beigebracht oder die Ermächtigung zum Gebühreneinzug erteilt ist.
 (____________
 Anm. 1: gemäß BGBl. II Nr. 51/2025 ab 1.4.2025: 4,34 Euro
+gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 4,59 Euro
 Anm. 2: ab 1.4.2025: 8,60 Euro
+ab 1.8.2026: 9,10 Euro
 Anm. 3: ab 1.4.2025: 18 Euro
+ab 1.8.2026: 19 Euro
 Anm. 4: ab 1.4.2025: 36 Euro
+ab 1.8.2026: 38 Euro
 Anm. 5: ab 1.4.2025: 55 Euro
+ab 1.8.2026: 58 Euro
 Anm. 6: ab 1.4.2025: 75 Euro
+ab 1.8.2026: 79 Euro
 Anm. 7: ab 1.4.2025: 2,90 Euro
-Anm. 8: ab 1.4.2025: 23 Euro)
+ab 1.8.2026: 3,07 Euro
+Anm. 8: ab 1.4.2025: 23 Euro
+ab 1.8.2026: 24 Euro)
 | Tarifpost | Gegenstand | Maßstab für die Gebührenbemessung | Höhe der Gebühren |
 | 12 | F. Sonstige Geschäfte des außerstreitigen Verfahrens |
 | Pauschalgebühren für folgende Verfahren: |
@@ -1011,29 +1131,53 @@ Anm. 8: ab 1.4.2025: 23 Euro)
   - h) Verfahren über die Erklärung der Ehemündigkeit nach § 1 Abs. 2 EheG.
 (____________
 Anm. 1: gemäß BGBl. II Nr. 51/2025 ab 1.4.2025: 440 Euro
+gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 465 Euro
 Anm. 2: ab 1.4.2025: 384 Euro
+ab 1.8.2026: 406 Euro
 Anm. 3: ab 1.4.2025: 176 Euro
+ab 1.8.2026: 186 Euro
 Anm. 4: ab 1.4.2025: 353 Euro
+ab 1.8.2026: 373 Euro
 Anm. 5: ab 1.4.2025: 107 Euro
+ab 1.8.2026: 113 Euro
 Anm. 6: ab 1.4.2025: 12 303 Euro
+ab 1.8.2026: 13 005 Euro
 Anm. 7: ab 1.4.2025: 553 656 Euro
+ab 1.8.2026: 585 255 Euro
 Anm. 8: ab 1.4.2025: 581 Euro
+ab 1.8.2026: 614 Euro
 Anm. 9: ab 1.4.2025: 2 910 Euro
+ab 1.8.2026: 3 076 Euro
 Anm. 10: ab 1.4.2025: 380 Euro
+ab 1.8.2026: 402 Euro
 Anm. 11: ab 1.4.2025: 290 Euro
+ab 1.8.2026: 307 Euro
 Anm. 12: ab 1.4.2025: 336 Euro
+ab 1.8.2026: 355 Euro
 Anm. 13: ab 1.4.2025: 576 Euro
+ab 1.8.2026: 609 Euro
 Anm. 14: ab 1.4.2025: 6 083 Euro
+ab 1.8.2026: 6 430 Euro
 Anm. 15: ab 1.4.2025: 18 251 Euro
+ab 1.8.2026: 19 293 Euro
 Anm. 16: ab 1.4.2025: 24 607 Euro
+ab 1.8.2026: 26 011 Euro
 Anm. 17: ab 1.4.2025: 590 567 Euro
+ab 1.8.2026: 624 273 Euro
 Anm. 18: ab 1.4.2025: 627 477 Euro
+ab 1.8.2026: 663 290 Euro
 Anm. 19: ab 1.4.2025: 13 534 Euro
+ab 1.8.2026: 14 306 Euro
 Anm. 20: ab 1.4.2025: 27 068 Euro
+ab 1.8.2026: 28 613 Euro
 Anm. 21: ab 1.4.2025: 14 764 Euro
+ab 1.8.2026: 15 607 Euro
 Anm. 22: ab 1.4.2025: 29 528 Euro
+ab 1.8.2026: 31 213 Euro
 Anm. 23: ab 1.4.2025: 193 Euro
-Anm. 24: ab 1.4.2025: 235 Euro)
+ab 1.8.2026: 204 Euro
+Anm. 24: ab 1.4.2025: 235 Euro
+ab 1.8.2026: 248 Euro)
 **IVa. Rechtsmittel betreffend sonstige Geschäfte des außerstreitigen Verfahrens**
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 12a | Pauschalgebühren für Rechtsmittelverfahren in sonstigen Geschäften des außerstreitigen Verfahrens mit Ausnahme der Verfahren nach Tarifpost 12 lit. d |
@@ -1056,10 +1200,15 @@ Anm. 24: ab 1.4.2025: 235 Euro)
 (Anm.: Z 5 aufgehoben durch BGBl. I Nr. 100/2008)
 (____________
 Anm. 1: gemäß BGBl. II Nr. 51/2025 ab 1.4.2025: 353 Euro
+gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 373 Euro
 Anm. 2: ab 1.4.2025: 709 Euro
+ab 1.8.2026: 749 Euro
 Anm. 3: ab 1.4.2025: 1 061 Euro
+ab 1.8.2026: 1 122 Euro
 Anm. 4: ab 1.4.2025: 107 Euro
-Anm. 5: ab 1.4.2025: 215 Euro)
+ab 1.8.2026: 113 Euro
+Anm. 5: ab 1.4.2025: 215 Euro
+ab 1.8.2026: 227 Euro)
 **Va. Rechtsmittel gegen Entscheidungen von Verwaltungsbehörden**
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 13a | a. Pauschalgebühren für folgende Rechtsmittelverfahren gegen Entscheidungen des Patentamts: |
@@ -1081,15 +1230,25 @@ Anm. 5: ab 1.4.2025: 215 Euro)
 4. Wenn der Rechtsmittelwerber wegen Verfahrenshilfe oder aus anderen Gründen (§ 10) von der Entrichtung der Gebühren befreit ist, so ist in zwei- oder mehrseitigen Verfahren der Gegner zur Zahlung dieser Gebühren verpflichtet, soweit ihm die Kosten des Rechtsmittelverfahrens auferlegt sind oder soweit er die Kosten durch Vergleich übernommen hat. Im Zweifel ist die Hälfte der Gebühr einzuheben.
 (____________
 Anm. 1: gemäß BGBl. II Nr. 51/2025 ab 1.4.2025: 514 Euro
+gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 543 Euro
 Anm. 2: ab 1.4.2025: 731 Euro
+ab 1.8.2026: 773 Euro
 Anm. 3: ab 1.4.2025: 984 Euro
+ab 1.8.2026: 1 040 Euro
 Anm. 4: ab 1.4.2025: 1 448 Euro
+ab 1.8.2026: 1 531 Euro
 Anm. 5: ab 1.4.2025: 550 Euro
+ab 1.8.2026: 581 Euro
 Anm. 6: ab 1.4.2025: 738 Euro
+ab 1.8.2026: 780 Euro
 Anm. 7: ab 1.4.2025: 725 Euro
+ab 1.8.2026: 766 Euro
 Anm. 8: ab 1.4.2025: 507 Euro
+ab 1.8.2026: 536 Euro
 Anm. 9: ab 1.4.2025: 17 594 Euro
-Anm. 10: ab 1.4.2025: 22 146 Euro)
+ab 1.8.2026: 18 598 Euro
+Anm. 10: ab 1.4.2025: 22 146 Euro
+ab 1.8.2026: 23 410 Euro)
 **VI. Justizverwaltung**
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 14 | Pauschalgebühren: |
@@ -1127,19 +1286,33 @@ Anm. 10: ab 1.4.2025: 22 146 Euro)
 8. Wird zur Abfrage nach Tarifpost 14 Z 17 eine Übermittlungs- oder Verrechnungsstelle in Anspruch genommen, so kann diese dem Abfragenden einen vom Bundesminister für Justiz zu genehmigenden für die eigene Tätigkeit angemessenen Zuschlag zu den von ihr zu entrichtenden Pauschalgebühren in Rechnung stellen.
 (____________
 Anm. 1: gemäß BGBl. II Nr. 51/2025 ab 1.4.2025: 78 Euro
+gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 82 Euro
 Anm. 2: ab 1.4.2025: 18 Euro
+ab 1.8.2026: 19 Euro
 Anm. 3: ab 1.4.2025: 161 Euro
+ab 1.8.2026: 170 Euro
 Anm. 4: ab 1.4.2025: 265 Euro
+ab 1.8.2026: 280 Euro
 Anm. 5: ab 1.4.2025: 54 Euro
+ab 1.8.2026: 57 Euro
 Anm. 6: ab 1.4.2025: 424 Euro
+ab 1.8.2026: 448 Euro
 Anm. 7: ab 1.4.2025: 1 697 Euro
+ab 1.8.2026: 1 794 Euro
 Anm. 8: ab 1.4.2025: 849 Euro
+ab 1.8.2026: 897 Euro
 Anm. 9: ab 1.4.2025: 869 Euro
+ab 1.8.2026: 919 Euro
 Anm. 10: ab 1.4.2025: 290 Euro
+ab 1.8.2026: 307 Euro
 Anm. 11: ab 1.4.2025: 144 Euro
+ab 1.8.2026: 152 Euro
 Anm. 12: ab 1.4.2025: 13,20 Euro
+ab 1.8.2026: 14 Euro
 Anm. 13: ab 1.1.2026: 161 Euro
-Anm. 14: ab 1.4.2025: 3,04 Euro)
+ab 1.1.2027: 170 Euro
+Anm. 14: ab 1.4.2025: 3,04 Euro
+ab 1.8.2026: 3,21 Euro)
 **VII. Gemeinsame Bestimmungen zu I bis VI**
 | Tarifpost | Gegenstand | Maßstab für die Gebührenbemessung | Höhe der Gebühren |
 | 15 | Pauschalgebühren |
@@ -1171,14 +1344,23 @@ Anm. 14: ab 1.4.2025: 3,04 Euro)
 - 6. Gebührenpflichtige Abschriften, Ausdrucke und Kopien, Amtsbestätigungen und Apostillen nach der Tarifpost 15 werden der Partei erst dann überlassen und Zustellungen im Sinn dieser Tarifpost erst dann vorgenommen, wenn die Gebühr hiefür beigebracht oder die Ermächtigung zum Gebühreneinzug erteilt ist.
 (____________
 Anm. 1: gemäß BGBl. II Nr. 51/2025 ab 1.4.2025: 1,60 Euro
+gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 1,69 Euro
 Anm. 2: ab 1.4.2025: 16 Euro
+ab 1.8.2026: 17 Euro
 Anm. 3: ab 1.4.2025: 86 Cent
+ab 1.8.2026: 91 Cent
 Anm. 4: ab 1.4.2025: 44 Cent
+ab 1.8.2026: 47 Cent
 Anm. 5: ab 1.4.2025: 18 Euro
+ab 1.8.2026: 19 Euro
 Anm. 6: ab 1.4.2025: 31 Euro
+ab 1.8.2026: 33 Euro
 Anm. 7: ab 1.4.2025: 55 Euro
+ab 1.8.2026: 58 Euro
 Anm. 8: ab 1.4.2025: 4,92 Euro
-Anm. 9: ab 1.4.2025: 62 Euro)
+ab 1.8.2026: 5,20 Euro
+Anm. 9: ab 1.4.2025: 62 Euro
+ab 1.8.2026: 66 Euro)
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40047086","since":"2003-12-17"} -->
