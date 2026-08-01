@@ -715,9 +715,9 @@ Keine der unter Z 1 bis 8 angeführten öffentlichen Funktionen umfasst Funktion
 § 66. Ein Notariatsact, welcher mit Außerachtlassung der in den §§. 54 bis 65 gebotenen Förmlichkeiten und Vorsichten aufgenommen worden ist, hat nicht die Kraft einer öffentlichen Urkunde.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40072158","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
+<!-- {"label":"§ 67","id":"NOR40279840","since":"2026-08-01","amended_by":"BGBl. I Nr. 62/2026"} -->
 
-§ 67. (1) Wenn ein Notariatsact über einen Erbvertrag oder über eine andere letztwillige Anordnung aufgenommen wird, so müssen auch die besonderen Vorschriften des allgemeinen bürgerlichen Gesetzbuches, welche die Giltigkeit einer solchen Anordnung bedingen, beobachtet werden. Dieser Notariatsakt kann nicht in elektronischer Form errichtet werden.
+§ 67. (1) Wird ein Notariatsakt über einen Erbvertrag oder über eine andere letztwillige Anordnung aufgenommen, so sind auch die §§ 569, 587 bis 589 und 591 ABGB zu beachten. Dieser Notariatsakt kann nicht in elektronischer Form errichtet werden.
 (2) Der Notar und die zugezogenen Actszeugen können, wenn sie die Eignung dazu besitzen, auch Zeugen des letzten Willens sein, und es entfällt die Nothwendigkeit der Zuziehung eines dritten Zeugen, wenn im Falle der Zuziehung zweier Notare beide die gesetzliche Eignung als Zeugen des letzten Willens besitzen.
 
 ## § 68
@@ -768,11 +768,11 @@ Der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz hat mit V
 (5) Soweit personenbezogene Daten nach dieser Bestimmung verarbeitet werden, geschieht dies in Erfüllung einer öffentlichen Aufgabe nach § 1, aufgrund der Verpflichtung des Notars zur Identifikation der Parteien sowie zum Zweck der Verhinderung oder Bekämpfung der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) oder der Nichtumsetzung und Umgehung gezielter finanzieller Sanktionen im Zusammenhang mit Proliferationsfinanzierung nach den Bestimmungen dieses Bundesgesetzes.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40173222","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
+<!-- {"label":"§ 70","id":"NOR40279841","since":"2026-08-01","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **II. Abschnitt.**
 **Aufnahme letztwilliger Anordnungen**
-§ 70. Bei der Auf- und Entgegennahme letztwilliger Anordnungen sind die allgemeinen Vorschriften über die Amtsführung der Notare und die §§ 569, 581, 582 und 587 bis 591 ABGB sowie die in den §§ 72 und 73 dieses Bundesgesetzes gebotenen Förmlichkeiten zu beachten. In elektronischer Form können letztwillige Anordnungen nicht wirksam errichtet werden.
+§ 70. Bei der Aufnahme letztwilliger Anordnungen sind die allgemeinen Vorschriften über die Amtsführung der Notare und die §§ 569, 587 bis 589 und 591 ABGB sowie die in den §§ 72 und 73 dieses Bundesgesetzes gebotenen Förmlichkeiten zu beachten. In elektronischer Form können letztwillige Anordnungen nicht wirksam errichtet werden.
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR40173223","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
@@ -786,23 +786,17 @@ Der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz hat mit V
 § 72. Ist der letztwillig Verfügende blind, gehörlos, hochgradig hörbehindert oder sprachbehindert, so müssen auch in diesem Falle die in den §§. 59-61 gegebenen Vorschriften, und wenn wegen der Sprachunkenntniß desselben einer der in den §§. 62-64 bezeichneten Fälle eintritt, auch die dort gegebenen Vorschriften beobachtet werden.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40015723","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 73","id":"NOR40279842","since":"2026-08-01","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 § 73. (1) Ueber die Amtshandlung ist ein Protokoll mit Beobachtung der Bestimmungen des §. 68 aufzunehmen.
 (2) Kann die Partei auch nicht das Handzeichen beisetzen, so ist das entgegenstehende Hinderniß ausdrücklich anzuführen und von den Actszeugen zu bestätigen.
-(3) Ist die letztwillige Anordnung schriftlich übergeben worden, so steht der Partei frei, zum Verschlusse des Umschlages, in welchem die letztwillige Anordnung eingeschlossen wird, ihr eigenes Siegel beizudrücken. Ist dieß geschehen, so ist davon im Protokolle Erwähnung zu thun.
-
-## § 74
-<!-- {"label":"§ 74","id":"NOR40015724","since":"1989-08-01"} -->
-
-§ 74. (1) Eine gemäß §. 70 dem Notare schriftlich übergebene letztwillige Anordnung kann dem Uebergeber, jedoch nur auf sein persönliches Verlangen oder auf Verlangen desjenigen, welcher sich mit einer eigens zu diesem Behufe ausgestellten, amtlich beglaubigten Vollmacht ausweiset, zurückgestellt werden. Ueber die Zurückstellung ist ein Notariatsact aufzunehmen.
-(2) Durch eine solche Zurückstellung verliert die letztwillige Verfügung die Kraft einer gerichtlichen letztwilligen Anordnung.
+(Anm.: Abs. 3 aufgehoben durch Art. 20 Z 3, BGBl. I Nr. 62/2026)
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40015725","since":"1993-11-01","amended_by":"BGBl. Nr. 692/1993"} -->
+<!-- {"label":"§ 75","id":"NOR40279843","since":"2026-08-01","amended_by":"BGBl. I Nr. 62/2026"} -->
 
-§ 75. (1) Die Vorschriften der §§. 70-73 finden auch dann Anwendung, wenn die Partei eine letztwillige Anordnung mit der Kraft einer gerichtlichen letztwilligen Anordnung widerrufen will.
-(2) Ist die widerrufene letztwillige Anordnung vor dem Notare errichtet worden, so ist der Widerruf auf dem ursprünglich aufgenommenen Protokolle, und wenn der Widerruf eine dem Notare übergebene schriftliche letztwillige Anordnung betrifft, auf dieser selbst und nicht blos auf dem Umschlage anzumerken.
+§ 75. (1) Die Vorschriften der §§. 70-73 finden auch dann Anwendung, wenn die Partei eine letztwillige Anordnung mit der Kraft einer notariellen letztwilligen Anordnung widerrufen will.
+(2) Ist die widerrufene letztwillige Anordnung vor dem Notare errichtet worden, so ist der Widerruf auf dem ursprünglich aufgenommenen Protokolle anzumerken.
 (3) Die gleiche Anmerkung hat der Notar dann vorzunehmen, wenn er über den Widerruf einen Notariatsact aufnimmt, oder wenn eine letztwillige Anordnung widerrufen wird, über welche er einen Notariatsact aufgenommen hat.
 (4) Gleiches gilt, wenn dem Notar eine beglaubigte Abschrift eines in Form der §§ 70 bis 73 oder eines Notariatsakts errichteten Widerrufs übermittelt wird.
 
@@ -852,7 +846,7 @@ die Fachprüfung für Übersetzer bestanden haben, sind auch berufen, die Richti
 (4) Die Eintragung in das Geschäftsregister und die Einlegung einer Urschrift in die Acten des Notars ist nicht erforderlich.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40263750","since":"2024-07-19","amended_by":"BGBl. I Nr. 93/2024"} -->
+<!-- {"label":"§ 79","id":"NOR40280249","since":"2026-08-01","amended_by":"BGBl. I Nr. 63/2026"} -->
 
 **Beglaubigung von Unterschriften und Handzeichen sowie der Echtheit der Schrift**
 § 79. (1) Der Notar kann die Echtheit einer händischen Unterschrift (firmenmäßigen Zeichnung) oder eines Handzeichens auf einer Papierurkunde beziehungsweise die Echtheit einer elektronischen Signatur (firmenmäßigen Zeichnung) auf einer elektronisch errichteten Urkunde beurkunden, wenn die Partei
@@ -1097,9 +1091,9 @@ zu enthalten. Näheres ist durch Richtlinien der Österreichischen Notariatskamm
 (3) Dritten Personen darf die Einsichtnahme, sowie die Erhebung von einfachen oder beglaubigten Abschriften nur mit Zustimmung derjenigen Interessenten, welche selbst die Einsicht oder Abschriftnahme begehren könnten, außerdem aber dann ertheilt werden, wenn sie ein rechtliches Interesse an der Sache darthun, und zugleich ein Bedenken gegen die Bewilligung nicht besteht. Verweigert der Notar wegen eines solchen Bedenkens die Einsicht oder Abschriftnahme, so kann die Partei die Beschwerde an die Notariatskammer ergreifen.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40173225","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
+<!-- {"label":"§ 96","id":"NOR40279844","since":"2026-08-01","amended_by":"BGBl. I Nr. 62/2026"} -->
 
-§ 96. (1) Von Notariatsakten, die letztwillige Anordnungen enthalten, können Ausfertigungen sowie beglaubigte und einfache Abschriften, von den über letztwillige Anordnungen aufgenommenen Protokollen und den dem Notar übergebenen schriftlichen letztwilligen Anordnungen können Beurkundungen sowie beglaubigte und einfache Abschriften erteilt werden.
+§ 96. (1) Von Notariatsakten, die letztwillige Anordnungen enthalten, können Ausfertigungen sowie beglaubigte und einfache Abschriften, von den über letztwillige Anordnungen aufgenommenen Protokollen können Beurkundungen sowie beglaubigte und einfache Abschriften erteilt werden.
 (2) Die im ersten Absatz genannten Ausfertigungen, Beurkundungen und Abschriften dürfen erteilt werden,
 - a) bei Lebzeiten des letztwillig Verfügenden nur an ihn oder an seinen mit einer gemäß § 69 beglaubigten, auf dieses Geschäft lautenden Vollmacht versehenen Machthaber;
 - b) nach dem Tode des letztwillig Verfügenden erst dann, wenn die letztwillige Anordnung durch den Gerichtskommissär übernommen worden ist;
@@ -1226,10 +1220,10 @@ der Tag der Übernahme der letztwilligen Anordnung ist auf der Ausfertigung, Beu
 (3) Über die Vervollständigung der Akten und die Art, wie sie bewirkt wurde, ist ein Protokoll aufzunehmen und samt den die Vervollständigung betreffenden Schriftstücken den Akten beizulegen.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR40072211","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
+<!-- {"label":"§ 111","id":"NOR40279845","since":"2026-08-01","amended_by":"BGBl. I Nr. 62/2026"} -->
 
-§ 111. (1) Sobald ein Notar Kenntnis vom Tod einer Person erlangt, über deren letztwillige Anordnung (Testament, Kodizill und Widerrufserklärung), Vermächtnis-, Erb- oder Pflichtteilsvertrag beziehungsweise -verzichtsvertrag oder Aufhebung eines solchen Vertrages er einen Notariatsakt aufgenommen oder eine Urkunde gemäß § 104 oder § 5 nur in Verwahrung genommen hat, oder welche vor ihm eine solche Anordnung gemäß § 70 oder § 75 mündlich oder schriftlich errichtet hat, hat er, ohne einen Auftrag abzuwarten, die Urschrift der Urkunde, sofern es sich aber um eine notarielle Urkunde handelt eine beglaubigte Abschrift derselben, dem zuständigen Gerichtskommissär samt dem etwa gemäß § 73 aufgenommenen Protokoll zur Übernahme gegen Empfangsbestätigung zu übermitteln. Die Kosten der Abschriftnahme hat die Verlassenschaft zu tragen.
-(2) Eine Verpflichtung zur Übermittlung nach Abs. 1 besteht nicht, wenn die letztwillige Anordnung nach § 75 widerrufen, der Widerruf vom Notar angemerkt worden ist und mit dem Widerruf die ausdrückliche Erklärung verbunden wird, dass die früheren Verfügungen wieder aufleben sollen.
+§ 111. (1) Sobald ein Notar Kenntnis vom Tod einer Person erlangt, über deren letztwillige Anordnung (Testament, Kodizill und Widerrufserklärung), Vermächtnis-, Erb- oder Pflichtteilsvertrag beziehungsweise -verzichtsvertrag oder Aufhebung eines solchen Vertrages er einen Notariatsakt aufgenommen oder eine Urkunde gemäß § 104 oder § 5 nur in Verwahrung genommen hat, oder welche vor ihm eine solche Anordnung gemäß § 70 oder § 75 errichtet hat, hat er, ohne einen Auftrag abzuwarten, die Urschrift der Urkunde, sofern es sich aber um eine notarielle Urkunde handelt eine beglaubigte Abschrift derselben, dem zuständigen Gerichtskommissär samt dem etwa gemäß § 73 aufgenommenen Protokoll zur Übernahme gegen Empfangsbestätigung zu übermitteln. Die Kosten der Abschriftnahme hat die Verlassenschaft zu tragen.
+(Anm.: Abs. 2 aufgehoben durch Art. 20 Z 8, BGBl. I Nr. 62/2026)
 (3) Die gemäß § 104 oder § 5 nur in Verwahrung genommenen Urkunden sind dem Notar vom Gerichtskommissär nicht zurückzustellen.
 (4) Hat der Notar eine der in Abs. 1 genannten Urkunden im Urkundenarchiv des österreichischen Notariats gespeichert, so hat er den Gerichtskommissär auf die Einstellung in das Urkundenarchiv hinzuweisen und diesem eine wirksame Ermächtigung zum Zugang zu den Daten der gespeicherten Urkunde zu erteilen. In diesem Fall hat die nach Abs. 1 vorgesehene Übermittlung der beglaubigten Abschrift der notariellen Urkunde zu unterbleiben.
 
@@ -1620,7 +1614,7 @@ wobei die Notariatskammer in den Fällen der Z 2, in denen eine bescheidförmige
 (2) Die Österreichische Notariatskammer ist berechtigt, das Staatswappen zu führen; ihr Amtssiegel hat das Staatswappen und die Umschrift „Österreichische Notariatskammer“ zu enthalten.
 
 ## § 140a
-<!-- {"label":"§ 140a","id":"NOR40263764","since":"2025-01-01","amended_by":"BGBl. I Nr. 93/2024"} -->
+<!-- {"label":"§ 140a","id":"NOR40280250","since":"2026-08-01","amended_by":"BGBl. I Nr. 63/2026"} -->
 
 § 140a. (1) Die Österreichische Notariatskammer ist, soweit es das österreichische Notariat in seiner Gesamtheit oder über den Bereich einer einzelnen Notariatskammer hinaus betrifft, zur Wahrung seiner Rechte und Angelegenheiten sowie zu seiner Vertretung auch auf europäischer und internationaler Ebene berufen. Die Österreichische Notariatskammer hat die ihr nach diesem Bundesgesetz zukommenden Aufgaben im eigenen Wirkungsbereich zu besorgen. Die oberste Aufsicht über das Notariatswesen kommt dem Bundesminister für Justiz zu (§ 153). Diesem sind von der Österreichischen Notariatskammer die zur Wahrnehmung der Aufsicht erforderlichen Auskünfte zu erteilen. Im Rahmen der Aufsicht hat der Bundesminister für Justiz in den Angelegenheiten des Abs. 2 Z 8 gemäß § 142 auch das Recht, die Beschlüsse des Delegiertentags aufzuheben, wenn sie Gesetzen oder Verordnungen widersprechen.
 (2) Zu ihrem Wirkungsbereich gehören besonders
