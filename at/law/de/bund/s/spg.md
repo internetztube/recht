@@ -1212,13 +1212,13 @@ Namen, Geschlecht, frühere Namen, Geburtsdatum sowie Geburtsort und Wohnanschri
 (2) Die Auskunft über erkennungsdienstliche Daten gemäß §§ 42 und 44 DSG ist von jener Landespolizeidirektion zu erteilen, in deren Wirkungsbereich die erkennungsdienstlichen Daten verarbeitet werden, wurden die Daten vom Bundesminister für Inneres verarbeitet, von diesem.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40204850","since":"2018-08-15","amended_by":"BGBl. I Nr. 55/2018"} -->
+<!-- {"label":"§ 81","id":"NOR40279866","since":"2026-08-01","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **5. Teil**
 **Strafbestimmungen**
 **Störung der öffentlichen Ordnung**
-§ 81. (1) Wer durch ein Verhalten, das geeignet ist, berechtigtes Ärgernis zu erregen, die öffentliche Ordnung stört, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 500 Euro zu bestrafen, es sei denn, das Verhalten ist gerechtfertigt, insbesondere durch die Inanspruchnahme eines verfassungsgesetzlich gewährleisteten Rechts. Anstelle einer Geldstrafe kann bei Vorliegen erschwerender Umstände eine Freiheitsstrafe bis zu einer Woche, im Wiederholungsfall bis zu zwei Wochen verhängt werden.
-(1a) Wer durch sein Verhalten oder seine Anwesenheit am Ort einer ersten allgemeinen oder sonstigen Hilfeleistung oder in dessen unmittelbarer Umgebung trotz Abmahnung die öffentliche Ordnung stört, indem er die Erfüllung der ersten allgemeinen Hilfeleistungspflicht oder eine sonstige Hilfeleistung im Zusammenhang mit einem Unglücksfall behindert oder die Privatsphäre jener Menschen unzumutbar beeinträchtigt, die von dem Vorfall betroffen sind, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 500 Euro zu bestrafen. Anstelle einer Geldstrafe kann bei Vorliegen erschwerender Umstände eine Freiheitsstrafe bis zu einer Woche, im Wiederholungsfall bis zu zwei Wochen verhängt werden.
+§ 81. (1) Wer durch ein Verhalten, das geeignet ist, berechtigtes Ärgernis zu erregen, die öffentliche Ordnung stört, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 750 Euro zu bestrafen, es sei denn, das Verhalten ist gerechtfertigt, insbesondere durch die Inanspruchnahme eines verfassungsgesetzlich gewährleisteten Rechts. Anstelle einer Geldstrafe kann bei Vorliegen erschwerender Umstände eine Freiheitsstrafe bis zu einer Woche, im Wiederholungsfall bis zu zwei Wochen verhängt werden.
+(1a) Wer durch sein Verhalten oder seine Anwesenheit am Ort einer ersten allgemeinen oder sonstigen Hilfeleistung oder in dessen unmittelbarer Umgebung trotz Abmahnung die öffentliche Ordnung stört, indem er die Erfüllung der ersten allgemeinen Hilfeleistungspflicht oder eine sonstige Hilfeleistung im Zusammenhang mit einem Unglücksfall behindert oder die Privatsphäre jener Menschen unzumutbar beeinträchtigt, die von dem Vorfall betroffen sind, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 750 Euro zu bestrafen. Anstelle einer Geldstrafe kann bei Vorliegen erschwerender Umstände eine Freiheitsstrafe bis zu einer Woche, im Wiederholungsfall bis zu zwei Wochen verhängt werden.
 (2) Von der Festnahme eines Menschen, der bei einer Störung der öffentlichen Ordnung auf frischer Tat betreten wurde und der trotz Abmahnung in der Fortsetzung der strafbaren Handlung verharrt oder sie zu wiederholen sucht (§ 35 Z 3 VStG), haben die Organe des öffentlichen Sicherheitsdienstes abzusehen, wenn die Fortsetzung oder Wiederholung der Störung durch Anwendung eines oder beider gelinderer Mittel (Abs. 3) verhindert werden kann.
 (3) Als gelindere Mittel kommen folgende Maßnahmen der unmittelbaren Befehls- und Zwangsgewalt in Betracht:
 - 1. die Wegweisung des Störers vom öffentlichen Ort;
@@ -1230,31 +1230,31 @@ Namen, Geschlecht, frühere Namen, Geburtsdatum sowie Geburtsort und Wohnanschri
 (6) Wird ein Verlangen (Abs. 4) nicht binnen sechs Monaten gestellt oder unterläßt es der innerhalb dieser Zeit nachweislich hiezu aufgeforderte Berechtigte (Abs. 4 Z 1 oder 2), die Sachen von der Behörde abzuholen, so gelten sie als verfallen. Im übrigen ist § 43 Abs. 2 sinngemäß anzuwenden.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40185369","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
+<!-- {"label":"§ 82","id":"NOR40279867","since":"2026-08-01","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Aggressives Verhalten gegenüber Organen der öffentlichen Aufsicht oder gegenüber militärischen Organen im Wachdienst**
-§ 82. (1) Wer sich trotz vorausgegangener Abmahnung gegenüber einem Organ der öffentlichen Aufsicht oder gegenüber einem militärischen Organ im Wachdienst, während diese ihre gesetzlichen Aufgaben wahrnehmen, aggressiv verhält, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 500 Euro zu bestrafen. Anstelle einer Geldstrafe kann bei Vorliegen erschwerender Umstände eine Freiheitsstrafe bis zu einer Woche, im Wiederholungsfall bis zu zwei Wochen verhängt werden.
+§ 82. (1) Wer sich trotz vorausgegangener Abmahnung gegenüber einem Organ der öffentlichen Aufsicht oder gegenüber einem militärischen Organ im Wachdienst, während diese ihre gesetzlichen Aufgaben wahrnehmen, aggressiv verhält, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 750 Euro zu bestrafen. Anstelle einer Geldstrafe kann bei Vorliegen erschwerender Umstände eine Freiheitsstrafe bis zu einer Woche, im Wiederholungsfall bis zu zwei Wochen verhängt werden.
 (2) Eine Bestrafung nach Abs. 1 schließt eine Bestrafung wegen derselben Tat nach § 81 aus.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40185370","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
+<!-- {"label":"§ 83","id":"NOR40279868","since":"2026-08-01","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Begehung einer Verwaltungsübertretung in einem die Zurechnungsfähigkeit ausschließenden Rauschzustand**
-§ 83. (1) Wer sich in einen die Zurechnungsfähigkeit ausschließenden Rauschzustand versetzt und in diesem Zustand eine Tat begeht, die ihm außer diesem Zustand als Verwaltungsübertretung zugerechnet würde, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 500 Euro zu bestrafen.
+§ 83. (1) Wer sich in einen die Zurechnungsfähigkeit ausschließenden Rauschzustand versetzt und in diesem Zustand eine Tat begeht, die ihm außer diesem Zustand als Verwaltungsübertretung zugerechnet würde, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 750 Euro zu bestrafen.
 (2) Bei Vorliegen erschwerender Umstände kann anstelle einer Geldstrafe eine Freiheitsstrafe bis zu zwei Wochen verhängt werden. Die Strafe darf jedoch nach Art und Maß nicht strenger sein, als sie das Gesetz für die im Rauschzustand begangene Tat (begangenen Taten) androht.
 
 ## § 83a
-<!-- {"label":"§ 83a","id":"NOR40185371","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
+<!-- {"label":"§ 83a","id":"NOR40279869","since":"2026-08-01","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Unbefugtes Tragen von Uniformen**
-§ 83a. (1) Wer, außer für szenische Zwecke, die gemäß Abs. 2 bezeichneten Uniformen oder Uniformteile eines Organes des öffentlichen Sicherheitsdienstes des Bundesministeriums für Inneres oder der Landespolizeidirektion an einem öffentlichen Ort (§ 27 Abs. 2) trägt, ohne ein solches Organ zu sein, oder sonst durch Gesetz oder Verordnung dazu ermächtigt zu sein, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 500 Euro, im Falle der Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen. Gleiches gilt für das Tragen einer Uniform oder von Uniformteilen, die auf Grund ihrer Farbgebung und Ausführung geeignet sind, den Anschein einer gemäß Abs. 2 bezeichneten Uniform oder eines Uniformteiles zu erwecken.
+§ 83a. (1) Wer, außer für szenische Zwecke, die gemäß Abs. 2 bezeichneten Uniformen oder Uniformteile eines Organes des öffentlichen Sicherheitsdienstes des Bundesministeriums für Inneres oder der Landespolizeidirektion an einem öffentlichen Ort (§ 27 Abs. 2) trägt, ohne ein solches Organ zu sein, oder sonst durch Gesetz oder Verordnung dazu ermächtigt zu sein, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 750 Euro, im Falle der Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen. Gleiches gilt für das Tragen einer Uniform oder von Uniformteilen, die auf Grund ihrer Farbgebung und Ausführung geeignet sind, den Anschein einer gemäß Abs. 2 bezeichneten Uniform oder eines Uniformteiles zu erwecken.
 (2) Der Bundesminister für Inneres bezeichnet durch Verordnung die Uniformen oder Uniformteile im Sinne des Abs. 1.
 
 ## § 83b
-<!-- {"label":"§ 83b","id":"NOR40136972","since":"2012-04-01","amended_by":"BGBl. I Nr. 13/2012"} -->
+<!-- {"label":"§ 83b","id":"NOR40279870","since":"2026-08-01","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Unbefugtes Verwenden geschützter grafischer Darstellungen der Sicherheitsbehörden und Polizeikommanden**
-§ 83b. (1) Wer eine gemäß Abs. 2 bezeichnete grafische Darstellung der Sicherheitsbehörden oder Polizeikommanden in einer Weise verwendet, die geeignet ist, eine öffentliche Berechtigung vorzutäuschen, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 500 Euro, im Falle der Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen. Gleiches gilt für die Verwendung von Wort-Bildkombinationen, die auf Grund ihrer Farbgebung und Schriftausführung geeignet sind, den Anschein einer gemäß Abs. 2 bezeichneten Darstellung zu erwecken.
+§ 83b. (1) Wer eine gemäß Abs. 2 bezeichnete grafische Darstellung der Sicherheitsbehörden oder Polizeikommanden in einer Weise verwendet, die geeignet ist, eine öffentliche Berechtigung vorzutäuschen, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 750 Euro, im Falle der Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen. Gleiches gilt für die Verwendung von Wort-Bildkombinationen, die auf Grund ihrer Farbgebung und Schriftausführung geeignet sind, den Anschein einer gemäß Abs. 2 bezeichneten Darstellung zu erwecken.
 (2) Der Bundesminister für Inneres bezeichnet durch Verordnung die im Sinne des Abs. 1 geschützten grafischen Darstellungen.
 
 ## § 84

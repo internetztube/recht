@@ -1138,11 +1138,11 @@ Die gerichtliche Aufkündigung einer Hypothekarforderung (§. 59 allgemeines Gru
 Zur Ertheilung von Bestätigungen über die gesetzmäßige Beschaffenheit der Handelsbücher ist, wenn die Bücher an einem Orte geführt werden, an welchem ein Handelsgericht oder ein Landesgericht seinen Sitz hat, dieser Gerichtshof, sonst aber das Bezirksgericht zuständig, in dessen Sprengel die Handelsbücher geführt werden.
 
 ## § 121
-<!-- {"label":"§ 121","id":"NOR12020918","since":"1898-01-01"} -->
+<!-- {"label":"§ 121","id":"NOR40279834","since":"2026-08-01","amended_by":"BGBl. I Nr. 62/2026"} -->
 
-**Beglaubigung von Unterschriften und Abschriften, und Aufnahme letztwilliger Anordnungen.**
+**Beglaubigung von Unterschriften und Abschriften**
 **§. 121.**
-Die Beglaubigung von Unterschriften, die Vidimirung von Abschriften und die gerichtliche Aufnahme letztwilliger Anordnungen können von jedem Bezirksgerichte vorgenommen werden.
+Die Beglaubigung von Unterschriften und die Vidimirung von Abschriften können von jedem Bezirksgerichte vorgenommen werden.
 
 ## § 122
 <!-- {"label":"§ 122","id":"NOR12020919","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->

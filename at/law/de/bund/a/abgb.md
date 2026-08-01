@@ -3281,10 +3281,10 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 § 568. Wer behauptet, dass ein sonst nach § 566 testierunfähiger Verstorbener bei Erklärung des letzten Willens testierfähig war (lichter Augenblick), hat dies zu beweisen.
 
 ## § 569
-<!-- {"label":"§ 569","id":"NOR40172848","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
+<!-- {"label":"§ 569","id":"NOR40279765","since":"2026-08-01","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Alter**
-§ 569. Unmündige Personen sind testierunfähig. Mündige Minderjährige können – ausgenommen im Notfall (§ 584) – nur mündlich vor Gericht oder Notar testieren. Das Gericht oder der Notar hat sich davon zu überzeugen, dass die Erklärung des letzten Willens frei und überlegt erfolgt. Die Erklärung des letzten Willens und das Ergebnis der Erhebungen sind in einem Protokoll festzuhalten.
+§ 569. Unmündige Personen sind testierunfähig. Mündige Minderjährige können – ausgenommen im Notfall (§ 584) – nur mündlich vor einem Notar testieren. Der Notar hat sich davon zu überzeugen, dass die Erklärung des letzten Willens frei und überlegt erfolgt. Die Erklärung des letzten Willens und das Ergebnis der Erhebungen sind in einem Protokoll festzuhalten.
 
 ## § 570
 <!-- {"label":"§ 570","id":"NOR40172849","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
@@ -3316,11 +3316,11 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 § 576. Eine anfänglich ungültige letztwillige Verfügung wird durch den späteren Wegfall des Hindernisses nicht gültig. Wird in diesem Fall keine neue Verfügung getroffen, so tritt die gesetzliche Erbfolge ein.
 
 ## § 577
-<!-- {"label":"§ 577","id":"NOR40172854","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
+<!-- {"label":"§ 577","id":"NOR40279766","since":"2026-08-01","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **III. Form der letztwilligen Verfügung**
 **Arten**
-§ 577. Eine letztwillige Verfügung kann nach Maßgabe der folgenden Bestimmungen außergerichtlich oder gerichtlich, schriftlich oder mündlich und schriftlich mit oder ohne Zeugen errichtet werden.
+§ 577. Eine letztwillige Verfügung kann nach Maßgabe der folgenden Bestimmungen privat oder notariell, mündlich mit Zeugen oder schriftlich mit oder ohne Zeugen errichtet werden.
 
 ## § 578
 <!-- {"label":"§ 578","id":"NOR40172855","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
@@ -3340,20 +3340,6 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 
 § 580. (1) Wenn der letztwillig Verfügende nicht schreiben kann, muss er statt der Unterschrift und des eigenhändigen Zusatzes sein Handzeichen in Gegenwart der in § 579 genannten Zeugen eigenhändig setzen und ausdrücklich vor ihnen erklären, dass die Urkunde sein letzter Wille ist. Die Anführung des Namens des letztwillig Verfügenden durch einen Zeugen ist zwar nicht notwendig, aber ratsam.
 (2) Wer nicht lesen kann, muss sich die fremdhändige Verfügung von einem Zeugen in Gegenwart der beiden anderen Zeugen, die den Inhalt eingesehen haben, vorlesen lassen und bekräftigen, dass dieser seinem Willen entspricht.
-
-## § 581
-<!-- {"label":"§ 581","id":"NOR40172858","since":"2017-01-01"} -->
-
-**Gerichtliche Verfügung**
-§ 581. (1) Eine letztwillige Verfügung kann auch vor Gericht schriftlich oder mündlich errichtet werden.
-(2) Die schriftliche Verfügung muss der Verfügende eigenhändig unterschreiben und dem Gericht persönlich übergeben. Das Gericht hat ihn darüber zu belehren, dass die Verfügung eigenhändig unterschrieben sein muss, die Verfügung gerichtlich zu versiegeln und auf dem Umschlag anzumerken, wessen letzter Wille darin enthalten ist. Über die Amtshandlung ist ein Protokoll aufzunehmen. Die letztwillige Verfügung ist gegen Ausstellung einer Empfangsbestätigung gerichtlich zu hinterlegen.
-(3) Will der letztwillig Verfügende seinen letzten Willen mündlich erklären, so ist über die Erklärung ein Protokoll aufzunehmen und dieses versiegelt zu hinterlegen.
-
-## § 582
-<!-- {"label":"§ 582","id":"NOR40172859","since":"2017-01-01"} -->
-
-§ 582. (1) Das Gericht, das die schriftliche oder mündliche Erklärung des letzten Willens aufnimmt, muss zumindest aus zwei Gerichtsbediensteten bestehen, wobei eine Person an diesem Gericht als Richter tätig sein muss. Der zweite Gerichtsbedienstete kann durch zwei andere Zeugen ersetzt werden.
-(2) Im Notfall kann sich das Gericht zu der Person begeben, die eine letztwillige Verfügung errichten will, und seinen letzten Willen zu Protokoll nehmen.
 
 ## § 583
 <!-- {"label":"§ 583","id":"NOR40172860","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
@@ -3394,9 +3380,9 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 (2) Zeugnisunfähig sind auch gesetzliche Vertreter, vertretungsbefugte Organe, Gesellschafter, Machthaber und Dienstnehmer bedachter Personen oder rechtsfähiger Gesellschaften.
 
 ## § 589
-<!-- {"label":"§ 589","id":"NOR40172863","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
+<!-- {"label":"§ 589","id":"NOR40279767","since":"2026-08-01","amended_by":"BGBl. I Nr. 62/2026"} -->
 
-§ 589. Die Bestimmungen über die Fähigkeit und Unbefangenheit der Zeugen sind auch auf die Gerichtsbediensteten und Notare anzuwenden, die den letzten Willen aufnehmen.
+§ 589. Die Bestimmungen über die Fähigkeit und Unbefangenheit der Zeugen sind auch auf Notare anzuwenden, die den letzten Willen aufnehmen.
 
 ## § 590
 <!-- {"label":"§ 590","id":"NOR40172864","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
@@ -3921,9 +3907,9 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 § 722. Wenn die Urkunde nur zufällig zerstört wird oder verloren geht, bleibt der letzte Wille wirksam, sofern der Zufall oder Verlust und der Inhalt der Urkunde bewiesen werden.
 
 ## § 723
-<!-- {"label":"§ 723","id":"NOR40172949","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
+<!-- {"label":"§ 723","id":"NOR40279768","since":"2026-08-01","amended_by":"BGBl. I Nr. 62/2026"} -->
 
-§ 723. Hat der Verstorbene eine spätere letztwillige Verfügung zerstört, eine frühere Verfügung aber unversehrt gelassen, so tritt im Zweifel diese frühere Anordnung wieder in Kraft. Eine frühere mündliche Verfügung, ausgenommen die mündliche gerichtliche oder mündliche notarielle Verfügung, lebt dadurch aber nicht wieder auf.
+§ 723. Hat der Verstorbene eine spätere letztwillige Verfügung zerstört, eine frühere Verfügung aber unversehrt gelassen, so tritt im Zweifel diese frühere Anordnung wieder in Kraft. Eine frühere mündliche Verfügung, ausgenommen die mündliche notarielle Verfügung, lebt dadurch aber nicht wieder auf.
 
 ## § 724
 <!-- {"label":"§ 724","id":"NOR40172950","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->

@@ -315,7 +315,7 @@ aufzuheben.
 (2) Das Bezirksgericht entscheidet durch Einzelrichter.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40267154","since":"2025-01-01","amended_by":"BGBl. I Nr. 157/2024"} -->
+<!-- {"label":"§ 31","id":"NOR40279849","since":"2026-08-01","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Landesgericht**
 § 31. (1) Dem Einzelrichter des Landesgerichts obliegt im Ermittlungsverfahren
@@ -347,7 +347,7 @@ aufzuheben.
 - 4. der Verbrechen der geschlechtlichen Nötigung (§ 202 StGB), des sexuellen Missbrauchs einer wehrlosen Person (§ 205 StGB) und des sexuellen Missbrauchs von Unmündigen (§ 207 StGB),
 - 5. des Vergehens der schweren gemeinschaftlichen Gewalt und des Verbrechens oder Vergehens des Landzwangs (§§ 274 und 275 StGB),
 - 6. des Verbrechens des Missbrauchs der Amtsgewalt (§ 302 StGB),
-- 6a. des Vergehens des schweren Diebstahls (§ 128 Abs. 1 Z 5 StGB), des Verbrechens des gewerbsmäßig schweren Diebstahls (§ 130 Abs. 2 erster Fall StGB), der Vergehen der Entziehung von Energie (§ 132 Abs. 2 erster Fall StGB), der Veruntreuung (§ 133 Abs. 2 erster Fall StGB), des schweren Betrugs (§ 147 Abs. 2 StGB), des betrügerischen Datenverarbeitungsmißbrauchs (§ 148a Abs. 2 zweiter Fall StGB), der Untreue (§ 153 Abs. 3 erster Fall StGB), der Verbrechen der betrügerischen Krida (§ 156 Abs. 1 StGB) und der Schädigung fremder Gläubiger (§ 157 StGB), wenn der durch die Tat herbeigeführte Schaden 50.000 Euro übersteigt oder die Tat in Bezug auf einen 50.000 Euro übersteigenden Wert des Vorteils begangen wurde oder sich jeweils der Vorsatz darauf erstreckt,
+- 6a. des Vergehens des schweren Diebstahls (§ 128 Abs. 1 Z 5 StGB), des Verbrechens des gewerbsmäßig schweren Diebstahls (§ 130 Abs. 2 erster Fall StGB), der Vergehen der Entziehung von Energie (§ 132 Abs. 2 erster Fall StGB), der Veruntreuung (§ 133 Abs. 2 erster Fall StGB), des schweren Betrugs (§ 147 Abs. 2 StGB), des betrügerischen Datenverarbeitungsmißbrauchs (§ 148a Abs. 2 zweiter Fall StGB), der Untreue (§ 153 Abs. 3 erster Fall StGB), der Verbrechen der betrügerischen Krida (§ 156 Abs. 1 StGB) und der Schädigung fremder Gläubiger (§ 157 StGB), wenn der durch die Tat herbeigeführte Schaden 100 000 Euro übersteigt oder die Tat in Bezug auf einen 100 000 Euro übersteigenden Wert des Vorteils begangen wurde oder sich jeweils der Vorsatz darauf erstreckt,
 - 7. strafbarer Handlungen, für die es auf Grund besonderer Bestimmungen zuständig ist.
 (4) Dem Einzelrichter des Landesgerichts obliegt, soweit nicht das Landesgericht als Geschworenen- oder Schöffengericht zuständig ist, das Hauptverfahren wegen
 - 1. Straftaten, die mit einer ein Jahr übersteigenden Freiheitsstrafe bedroht sind,
@@ -362,7 +362,7 @@ aufzuheben.
 - 3. die Entscheidung über Anträge auf Fortführung (§§ 195 und 209a Abs. 6) und Anträge auf Verfolgung (§ 197c).
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40173762","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
+<!-- {"label":"§ 32","id":"NOR40279850","since":"2026-08-01","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Landesgericht als Geschworenen- und Schöffengericht**
 § 32. (1) Das Landesgericht als Geschworenengericht setzt sich aus dem Schwurgerichtshof und der Geschworenenbank zusammen. Der Schwurgerichtshof besteht aus drei Richtern, die Geschworenenbank ist mit acht Geschworenen besetzt. Das Landesgericht als Schöffengericht besteht – ausgenommen den Fall des Abs. 1a – aus einem Richter und zwei Schöffen.
@@ -372,8 +372,8 @@ aufzuheben.
 - 3. Brandstiftung (§ 169 StGB), vorsätzliche Gefährdung durch Kernenergie oder ionisierende Strahlen (§ 171 StGB), vorsätzliche Gefährdung durch Sprengmittel (§ 173 StGB), vorsätzliche Gemeingefährdung (§ 176 StGB) und Herstellung und Verbreitung von Massenvernichtungswaffen (§ 177a StGB);
 - 4. Vergewaltigung (§ 201 StGB), Schwerer sexueller Missbrauch von Unmündigen (§ 206 StGB) und die in § 31 Abs. 3 Z 4 genannten Verbrechen;
 - 5. Missbrauch der Amtsgewalt gemäß § 302 Abs. 2 zweiter Satz StGB und Straftaten nach den §§ 304 und 307 StGB, soweit dem Angeklagten die Herbeiführung eines 100 000 Euro übersteigenden Schadens oder die Begehung der Tat in Bezug auf einen 100 000 Euro übersteigenden Vorteil zur Last gelegt wird oder sich jeweils der Vorsatz darauf erstreckt;
-- 6. Finanzvergehen, soweit der angelastete strafbestimmende Wertbetrag 1 000 000 Euro übersteigt oder sich der Vorsatz darauf erstreckt sowie
-- 7. Terroristische Vereinigung (§ 278b StGB) sowie sonstige strafbare Handlungen, die qualifiziert im Rahmen oder als Mitglied einer kriminellen Vereinigung (§ 278 StGB) begangen werden;
+- 6. Finanzvergehen, soweit der angelastete strafbestimmende Wertbetrag 1 000 000 Euro übersteigt oder sich der Vorsatz darauf erstreckt;
+- 7. Terroristische Vereinigung (§ 278b StGB);
 - 8. die in die Zuständigkeit des Landesgerichts als Schöffengericht fallenden Verbrechen nach dem 25. Abschnitt des Strafgesetzbuchs.
 (1b) Ein Besetzungsmangel nach Abs. 1a kann nur geltend gemacht werden, wenn die Staatsanwaltschaft in der Anklageschrift oder der Angeklagte innerhalb der Einspruchsfrist (§ 213 Abs. 2) eine solche Besetzung verlangt hat. Wurde ein solches Verlangen rechtzeitig gestellt, so ist das Landesgericht als Schöffengericht unabhängig von den Voraussetzungen des Abs. 1a mit zwei Richtern und zwei Schöffen zu besetzen.
 (2) Liegt dem Angeklagten die Begehung einer strafbaren Handlung nach den §§ 201 bis 207 StGB zur Last, so müssen dem Geschworenengericht mindestens zwei Geschworene, dem Schöffengericht mindestens ein Richter oder Schöffe des Geschlechtes des Angeklagten sowie dem Geschworenengericht mindestens zwei Geschworene, dem Schöffengericht mindestens ein Richter oder Schöffe des Geschlechtes jener Person angehören, die durch die Straftat in ihrer Geschlechtssphäre verletzt worden sein könnte.
