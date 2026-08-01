@@ -13,11 +13,13 @@ language_status: "official"
 # Secure Electronic Prospectus Portal-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40262202","since":"2025-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40279107","since":"2026-08-01","amended_by":"BGBl. II Nr. 182/2026"} -->
 
+**1. Abschnitt**
+**Prospekte und vergleichbare bewilligungspflichtige Dokumente**
 **Secure Electronic Prospectus Portal (SEPP) und Verordnungszweck**
-§ 1. (1) Das in dieser Verordnung geregelte Secure Electronic Prospectus Portal (SEPP) ist eine webbasierte Applikation der FMA zur eindeutigen technischen Zuordnung eines Prospektes, der elektronisch mittels automationsunterstützter Datenübermittlung bei der FMA vorgelegt wird, ebenso wie der sonstigen zur Billigung vorgelegten Dokumente zu einem bestimmten Emittenten.
-(2) Die webbasierte Applikation dient der elektronischen Kommunikation zwischen demjenigen, der die Dokumente zur Billigung vorlegt (im Folgenden: Prospekteinreicher) und der FMA gemäß § 13 Abs. 4 dritter Satz des Kapitalmarktgesetzes – KMG 2019, BGBl. I Nr. 62/2019, in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2022. Sie ist über die offizielle Internetdomäne der FMA (https://www.fma.gv.at) zu nutzen.
+§ 1. (1) Das in diesem Abschnitt geregelte Secure Electronic Prospectus Portal (SEPP) ist eine webbasierte Applikation der FMA zur eindeutigen technischen Zuordnung eines Prospektes, der elektronisch mittels automationsunterstützter Datenübermittlung bei der FMA vorgelegt wird, ebenso wie der sonstigen zur Billigung vorgelegten Dokumente zu einem bestimmten Emittenten.
+(2) Die webbasierte Applikation dient der elektronischen Kommunikation zwischen demjenigen, der die Dokumente zur Billigung vorlegt (im Folgenden: Prospekteinreicher) und der FMA gemäß § 13 Abs. 4 dritter Satz des Kapitalmarktgesetzes – KMG 2019, BGBl. I Nr. 62/2019, in der Fassung des Bundesgesetzes BGBl. I Nr. 27/2026. Sie ist über die offizielle Internetdomäne der FMA (https://www.fma.gv.at/) zu nutzen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40262203","since":"2025-01-01"} -->
@@ -45,8 +47,16 @@ berufen.
 **Elektronischer Nachweis der Prospektbilligung**
 § 4. Zum elektronischen Nachweis der erfolgten Billigung des Prospektes oder sonstigen Dokuments gemäß § 13 Abs. 4 KMG hat die FMA auf dem final zur Billigung vorgelegten Dokument einen Billigungsvermerk mit Amtssignatur anzubringen.
 
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR40279109","since":"2026-08-01","amended_by":"BGBl. II Nr. 182/2026"} -->
+
+**2. Abschnitt**
+**Whitepapers, Marketingmitteilungen und vergleichbare mitteilungspflichtige Dokumente**
+**Whitepapers, Marketingmitteilungen und vergleichbare mitteilungspflichtige Dokumente**
+§ 4a. Die Übermittlungen von Whitepapers, Marketingmitteilungen und vergleichbaren mitteilungspflichtigen Dokumenten gemäß Art. 4 Abs. 3 dritter Unterabsatz, Art. 8 Abs. 1 und 2 und Art. 12 Abs. 2 der Verordnung (EU) 2023/1114 über Märkte für Kryptowerte und zur Änderung der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 1095/2010 sowie der Richtlinien 2013/36/EU und (EU) 2019/1937, ABl. Nr. L 150 vom 09.06.2023 S. 40, in der Fassung der Berichtigung ABl. Nr. L 2024/90658 vom 30.10.2024, in elektronischer Form haben im Wege der webbasierten Applikation gemäß § 1 zu erfolgen. Auf diese Übermittlungen sind die §§ 1 bis 3 mit der Maßgabe anzuwenden, dass die Nutzung der webbasierten Applikation gemäß § 1 insofern ausschließlich der elektronischen, automationsunterstützten Datenübermittlung dient und an die Stelle des Prospekteinreichers der Übermittlungspflichtige tritt.
+
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40279108","since":"2026-07-11","amended_by":"BGBl. II Nr. 182/2026"} -->
+<!-- {"label":"§ 5","id":"NOR40279110","since":"2026-08-01","amended_by":"BGBl. II Nr. 182/2026"} -->
 
 **Schlussbestimmungen**
 § 5. (1) Bei allen in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für jedes Geschlecht in gleicher Weise.
