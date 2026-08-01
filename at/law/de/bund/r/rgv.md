@@ -92,7 +92,7 @@ sie umfassen die zusätzlichen Kosten, die über die üblichen, mit der Durchfü
 (4) Der Fahrpreis wird nach den jeweils geltenden Tarifen vergütet. Von bestehenden allgemeinen Tarifermäßigungen ist Gebrauch zu machen. Für Strecken, auf denen der Beamte, aus welchem Titel immer, zur freien Fahrt mit dem benützten Massenbeförderungsmittel berechtigt ist, gebührt keine Vergütung.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40265536","since":"2025-01-01","amended_by":"BGBl. I Nr. 144/2024"} -->
+<!-- {"label":"§ 7","id":"NOR40278456","since":"2026-08-01","amended_by":"BGBl. I Nr. 43/2026"} -->
 
 § 7. (1) Die Beamtin oder der Beamte hat bei Eisenbahnfahrten Anspruch auf Ersatz der Kosten für
 - 1. die Benützung der zweiten Wagenklasse,
@@ -102,8 +102,7 @@ sie umfassen die zusätzlichen Kosten, die über die üblichen, mit der Durchfü
 (2a) Bei Eisenbahnfahrten mit Nachtzügen gebührt gegen Nachweis der Ersatz der Kosten für die Benützung eines Einzelabteils, wenn die vorgesetzte Dienststelle bestätigt, dass die Benützung des Einzelabteils im dienstlichen Interesse liegt.
 (3) Der Beamtin oder dem Beamten sind für Eisenbahnfahrten entweder die entsprechenden Fahrausweise oder, wenn dies zweckmäßiger und die Vollziehbarkeit sichergestellt ist, sonstige Tarifermäßigungen zur Verfügung zu stellen.
 (4) Auf Verlangen der Beamtin oder des Beamten ist anstelle der nachzuweisenden Auslagen für die Beförderung mit einem oder mehreren Massenbeförderungsmitteln ein Beförderungszuschuss auszuzahlen. Dieser beträgt je Wegstrecke für die ersten 50 Kilometer 0,26 Euro je Kilometer, für die weiteren 250 Kilometer 0,13 Euro je Kilometer und für jeden weiteren Kilometer 0,07 Euro. Insgesamt darf der Beförderungszuschuss 69,30 Euro nicht übersteigen. Bei Weglängen bis acht Kilometer beträgt der Beförderungszuschuss 2 Euro je Wegstrecke. Für die Ermittlung der Weglänge ist die kürzeste Wegstrecke maßgebend. Der Ersatz der Kosten für die Benützung der Massenbeförderungsmittel ist mit Ausnahme des Ersatzes der Kosten nach Abs. 2 und 2a damit abgegolten. Allfällige Ansprüche auf Ersatz von Beförderungskosten für Reise- oder Dienstgepäck werden davon nicht berührt.
-(5) Die Beträge nach Abs. 4 erhöhen sich für die ersten 50 Kilometer auf 0,50 Euro je Kilometer, für die weiteren 250 Kilometer auf 0,20 Euro je Kilometer und für jeden weiteren Kilometer auf 0,10 Euro, wenn die Beamtin oder der Beamte glaubhaft macht, dass für die Reisebewegung Massenbeförderungsmittel im Sinne des § 6 Abs. 1 benutzt wurden. Insgesamt darf der erhöhte Beförderungszuschuss 109,00 Euro nicht übersteigen.
-(6) Die Summe der Beförderungszuschüsse darf pro Kalenderjahr höchstens 2.450,00 Euro betragen.
+(5) Die Summe der Beförderungszuschüsse darf pro Kalenderjahr die Kosten einer bundesweit gültigen Jahresnetzkarte des Öffentlichen Personenverkehrs (Klimaticket) im Sinne des Klimaticketgesetzes – KlimaticketG, BGBl. I Nr. 75/2021, nicht übersteigen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40125132","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
