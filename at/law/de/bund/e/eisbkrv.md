@@ -78,11 +78,12 @@ language_status: "official"
 (4) Die Behörde kann im Einzelfall zur Erprobung innerhalb eines zu bestimmenden Zeitraumes eine dem Stand der Technik entsprechende, andere als die in Abs. 1 genannten Arten der Sicherung zulassen, wenn damit keine Änderung der Verhaltensbestimmungen für die Straßenbenützer bei der Annäherung und beim Übersetzen von Eisenbahnkreuzungen verbunden ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40140449","since":"2012-09-01"} -->
+<!-- {"label":"§ 5","id":"NOR40280412","since":"2026-08-05","amended_by":"BGBl. II Nr. 235/2026"} -->
 
 **Entscheidung über die Art der Sicherung**
 § 5. (1) Über die zur Anwendung kommende Sicherung einer Eisenbahnkreuzung hat die Behörde im Einzelfall nach Maßgabe der Zulässigkeit der einzelnen Arten der Sicherung gemäß den §§ 35 bis 39 sowie nach Maßgabe der örtlichen Verhältnisse und Verkehrserfordernisse zu entscheiden. Hierbei ist insbesondere auf die Sicherheit und Ordnung des Eisenbahnbetriebes und Eisenbahnverkehrs einerseits und auf die Leichtigkeit, Flüssigkeit und Sicherheit des Verkehrs auf der Straße andererseits Bedacht zu nehmen. Bei der Entscheidung ist auf den festgestellten Zustand und auf die absehbare Entwicklung des Verkehrs auf der Bahn und auf der Straße abzustellen.
 (2) Die für die Entscheidung gemäß Abs. 1 erforderlichen Grundlagen sind der Behörde vom jeweiligen Verkehrsträger zur Verfügung zu stellen.
+(3) Die Behörde hat in ihrer Entscheidung über die zur Anwendung kommende Sicherung einer Eisenbahnkreuzung auch eine angemessene Frist zu setzen, innerhalb der die zur Anwendung kommende Sicherung einer Eisenbahnkreuzung zu erfolgen hat. Die Behörde kann diese Frist auf rechtzeitig gestellten Antrag des Eisenbahnunternehmens verlängern.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40256166","since":"2026-01-01","amended_by":"BGBl. II Nr. 300/2023"} -->
@@ -411,7 +412,7 @@ wird.
 (3) In allen anderen Fällen sind die Schranken als zwei- oder mehrteilige Vollschranken auszuführen. Bei Lichtzeichen mit vier- oder mehrteiligen Schranken sind bei Vorliegen der in § 32 normierten Voraussetzungen hinsichtlich der Fahrbahnbreite die Schrankenbäume über die Fahrbahn versetzt zu schließen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40256205","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
+<!-- {"label":"§ 39","id":"NOR40280413","since":"2026-08-05","amended_by":"BGBl. II Nr. 235/2026"} -->
 
 **Sicherung durch Bewachung**
 § 39. (1) Eine Eisenbahnkreuzung kann durch Bewachung gesichert werden, wenn
@@ -421,9 +422,9 @@ wird.
 (2) Die Bewachung kann durch Bewachungsorgane, Bewachungsorgane mit Hilfseinrichtungen oder durch Bewachungsorgane mit Lichtzeichen erfolgen.
 (3) Die vom Bewachungsorgan gegebenen Armzeichen oder die vom Bewachungsorgan durch Armzeichen und unter Zuhilfenahme von Hilfseinrichtungen gegebenen Zeichen müssen für die Straßenbenützer leicht und rechtzeitig erkennbar sein. Diese sind dann leicht und rechtzeitig erkennbar, wenn sie von den Straßenbenützern bei gehöriger Aufmerksamkeit aus einer solchen Entfernung wahrgenommen werden können, die den Straßenbenützern ein rechtzeitiges Anhalten vor der Eisenbahnkreuzung ermöglicht.
 (4) Die erforderliche Anzahl der Bewachungsorgane richtet sich nach den Anforderungen für eine leichte und rechtzeitige Erkennbarkeit der vom Bewachungsorgan gegebenen Armzeichen oder der vom Bewachungsorgan unter Zuhilfenahme von Hilfseinrichtungen gegebenen Armzeichen und sonstigen Zeichen für die Straßenbenützer. Wird eine Eisenbahnkreuzung durch Bewachungsorgane mit Lichtzeichen gesichert, genügt ein Bewachungsorgan.
-(5) Die Sicherung einer Eisenbahnkreuzung durch Bewachung ist unabhängig von der durch der Behörde gemäß § 5 angeordneten Sicherung und den Anforderungen des Abs. 1 Z 2 zulässig
+(5) Die Sicherung einer Eisenbahnkreuzung durch Bewachung ist unabhängig von der durch die Behörde gemäß § 5 angeordneten Sicherung und den Anforderungen des Abs. 1 Z 1 und 2 zulässig:
 - 1. als Maßnahme im Störungsfall gemäß § 95 und
-- 2. bei Sicherungen gemäß § 35 und § 36, wenn über die Eisenbahnkreuzung Verschub erfolgt.
+- 2. bei Sicherungen gemäß §§ 35 und 36, wenn über die Eisenbahnkreuzung Verschub erfolgt.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40140484","since":"2012-09-01"} -->
@@ -878,7 +879,7 @@ zu verwenden.
 - 6. gegebenenfalls mit einem Fahrplan.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40256222","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
+<!-- {"label":"§ 87","id":"NOR40280414","since":"2026-08-05","amended_by":"BGBl. II Nr. 235/2026"} -->
 
 **8. Abschnitt**
 **Überwachung von Lichtzeichen und Lichtzeichen mit Schranken**
@@ -889,9 +890,9 @@ zu verwenden.
 (4) Bei der Triebfahrzeugführerüberwachung ist entweder der ordnungsgemäße Zustand oder die ordnungsgemäße Funktion anzuzeigen.
 (5) Bei Triebfahrzeugführerüberwachung, mit der der ordnungsgemäße Zustand der Lichtzeichen oder der Lichtzeichen mit Schranken überwacht wird, ist der ordnungsgemäße Zustand (die Verfügbarkeit) am Eisenbahnkreuzungsüberwachungssignal anzuzeigen. Bei Triebfahrzeugführerüberwachung, mit der die ordnungsgemäße Funktion der Lichtzeichen oder der Lichtzeichen mit Schranken überwacht wird, ist die ordnungsgemäße Funktion am Eisenbahnkreuzungsüberwachungssignal anzuzeigen.
 (6) Bei Triebfahrzeugführerüberwachung, mit der die ordnungsgemäße Funktion der Lichtzeichen oder der Lichtzeichen mit Schranken überwacht wird, ist nach einer fahrtbewirkten Einschaltung oder einer nicht fahrtbewirkten Einschaltung am Eisenbahnkreuzungsüberwachungssignal anzuzeigen, dass bei Lichtzeichen das gelbe, nicht blinkende Licht und das rote, nicht blinkende Licht leuchtet beziehungsweise, dass bei Lichtzeichen mit Schranken das gelbe, nicht blinkende Licht und das rote, nicht blinkende Licht leuchtet und die Schrankenbäume die offene Endlage verlassen haben. Reicht die Fahrzeit zwischen dem Eisenbahnkreuzungsüberwachungssignal und der Eisenbahnkreuzung nicht dafür aus, dass die Schrankenbäume beim Eintreffen des Schienenfahrzeuges auf der Eisenbahnkreuzung die geschlossene Endlage erreicht haben oder ist nicht sichergestellt, dass die Schrankenbäume die offene Endlage verlassen haben und diese beim Eintreffen des Schienenfahrzeuges auf der Eisenbahnkreuzung die geschlossene Endlage erreicht haben, ist nach einer nicht fahrtbewirkten Einschaltung anzuzeigen, dass das gelbe, nicht blinkende Licht und das rote, nicht blinkende Licht leuchtet und die Schrankenbäume die geschlossene Endlage erreicht haben.
-(7) Befinden sich Lichtzeichen oder Lichtzeichen mit Schranken unter Deckung eines Signals, ist der ordnungsgemäße Zustand gemäß Abs. 3 zu überwachen. Liegen die entsprechenden Voraussetzungen hiefür vor, ist auch die ordnungsgemäße Funktion im Sinne des Abs. 5 im deckenden Signal zu überwachen.
+(Anm.: Abs. 7 aufgehoben durch BGBl. II Nr. 235/2026)
 (8) Der nicht ordnungsgemäße Zustand oder die nicht ordnungsgemäße Funktion von Lichtzeichen und Lichtzeichen mit Schranken gemäß Abs. 3 bis 5 sind in der besetzten Überwachungsstelle oder am Eisenbahnkreuzungsüberwachungssignal als Störung anzuzeigen.
-(9) Der nicht ordnungsgemäße Zustand oder die nicht ordnungsgemäße Funktion, die nicht als Störung gemäß Abs. 7 zu behandeln sind, können zusätzlich der besetzten Überwachungsstelle oder am Eisenbahnkreuzungsüberwachungssignal als Fehler angezeigt werden.
+(Anm.: Abs. 9 aufgehoben durch BGBl. II Nr. 235/2026)
 (10) Die Fernüberwachung und die Triebfahrzeugführerüberwachung können auch nebeneinander angeordnet werden.
 
 ## § 88
@@ -1031,7 +1032,7 @@ zu verwenden.
 (3) Ist das Übersetzen einer Eisenbahnkreuzung mit einem Fahrzeug oder Fuhrwerk gemäß Abs. 2 beabsichtigt, hat der Straßenbenützer die Zustimmung des Eisenbahnunternehmens so rechtzeitig einzuholen, dass Maßnahmen für ein sicheres Übersetzen getroffen werden können. Verweigert das Eisenbahnunternehmen die Zustimmung, kann der Straßenbenützer eine Entscheidung bei der Behörde beantragen. Diese hat das Übersetzen der Eisenbahnkreuzung zu gestatten, wenn ein sicheres Übersetzen der Eisenbahnkreuzung gewährleistet ist.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR40140541","since":"2012-09-01"} -->
+<!-- {"label":"§ 97","id":"NOR40280415","since":"2026-08-05","amended_by":"BGBl. II Nr. 235/2026"} -->
 
 **Allgemeine Gebote**
 § 97. (1) Die Straßenbenützer haben sich ab dem Standort der Gefahrenzeichen „Bahnübergang ohne Schranken“ oder „Bahnübergang mit Schranken“ auf Grund der Straßen-, Verkehrs- und Sichtverhältnisse sowie der Eigenschaften von Fahrzeug und Ladung unter Beachtung vorhandener Vorschriftszeichen bei der Annäherung an eine Eisenbahnkreuzung so zu verhalten und insbesondere ihre Geschwindigkeit so zu wählen, dass sie erforderlichenfalls vor der Eisenbahnkreuzung verlässlich anhalten können.
@@ -1039,8 +1040,8 @@ zu verwenden.
 (3) In ihrer Mobilität eingeschränkte Personen haben sich der zusätzlichen Einrichtungen für die barrierefreie Ausgestaltung der Sicherung einer Eisenbahnkreuzung, soweit sie für ihre Art der Einschränkung vorhanden sind, zur Beurteilung, ob ein gefahrloses Übersetzen der Eisenbahnkreuzung möglich und erlaubt ist, zu bedienen.
 (4) Ist ein gefahrloses Übersetzen der Eisenbahnkreuzung nicht möglich oder haben die Straßenbenützer aufgrund des Vorschriftszeichens „Halt“ oder aufgrund von Lichtzeichen, von Lichtzeichen mit Schranken, von Schranken oder aufgrund eines von Bewachungsorganen gegebenen Anhaltegebotes vor der Eisenbahnkreuzung anzuhalten, haben diese, je nachdem, was sie zuerst erreichen,
 - 1. vor der Haltelinie oder Ordnungslinie, wenn eine solche vorhanden ist, oder
-- 2. vor dem Andreaskreuz, jedoch mindestens in einer Entfernung von 3 m vor der nächstgelegenen Schiene, oder
-- 3. vor dem Lichtzeichen vor der Eisenbahnkreuzung, jedoch mindestens in einer Entfernung von 3 m vor der nächstgelegenen Schiene, oder
+- 2. vor dem letzten Andreaskreuz vor der Eisenbahnkreuzung, jedoch mindestens in einer Entfernung von 3 m vor der nächstgelegenen Schiene, oder
+- 3. vor dem letzten Lichtzeichen vor der Eisenbahnkreuzung, jedoch mindestens in einer Entfernung von 3 m vor der nächstgelegenen Schiene, oder
 - 4. vor dem Schrankenbaum vor der Eisenbahnkreuzung oder
 - 5. vor dem Bewachungsorgan oder vor der Hilfseinrichtung, jedoch mindestens in einer Entfernung von 3 m vor der nächstgelegenen Schiene
 anzuhalten.
@@ -1116,21 +1117,43 @@ Das Übersetzen der Eisenbahnkreuzung hat ohne Verzögerung und so rasch wie mö
 
 § 103. Eisenbahnkreuzungen, die gemäß § 4 der Eisenbahn-Kreuzungsverordnung 1961 durch Andreaskreuze und Gewährleisten des erforderlichen Sichtraumes oder des § 6 der Eisenbahn-Kreuzungsverordnung 1961 durch Andreaskreuze und Abgabe akustischer Signale vom Schienenfahrzeug aus gesichert sind, sind bis spätestens 1. September 2029 von der Behörde gemäß § 49 Abs. 2 EisbG zu überprüfen. Diese hat über die erforderliche Art der Sicherung gemäß dieser Verordnung unter Festsetzung einer angemessenen Ausführungsfrist bis spätestens 1. September 2034 zu entscheiden.
 
-## § 104
-<!-- {"label":"§ 104","id":"NOR40256229","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
+## § 103a
+<!-- {"label":"§ 103a","id":"NOR40280419","since":"2026-08-05","amended_by":"BGBl. II Nr. 235/2026"} -->
 
-§ 104. Bestehende Lichtzeichen und Lichtzeichen mit Schranken gemäß § 4 Abs. 1 Z 3 und 4 in der Fassung der Verordnung BGBl. II Nr. 216/2012, die auf Grundlage dieser Verordnung neu errichtet wurden bzw. bereits gemäß § 102 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 216/2012 angepasst wurden, können bis zum Ablauf der technischen Nutzungsdauer beibehalten werden, sofern dem die örtlichen Verhältnisse und Verkehrserfordernisse nicht entgegenstehen.
+§ 103a. (1) Eisenbahnkreuzungen, die auf der Grundlage einer behördlichen Entscheidung gemäß § 49 Abs. 2 EisbG in Verbindung mit § 10 der Eisenbahn-Kreuzungsverordnung 1961 durch Bewachung gesichert sind, sind bis spätestens 1. September 2034 von der Behörde gemäß § 49 Abs. 2 EisbG zu überprüfen. Diese hat über die erforderliche Art der Sicherung gemäß dieser Verordnung unter Festsetzung einer angemessenen Ausführungsfrist, die spätestens am 1. September 2039 endet, zu entscheiden.
+(2) Für bestehende Lichtzeichen gemäß § 10 der Eisenbahn-Kreuzungsverordnung 1961 sind § 102 Abs. 2 und 3 sinngemäß anzuwenden.
+(3) Für folgende bestehende Einrichtungen zur Abgabe von Lichtzeichen ist § 104 sinngemäß anzuwenden:
+- 1. Einrichtungen gemäß § 84, die gemäß dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 216/2012 neu errichtet wurden; und
+- 2. Einrichtungen gemäß § 84, die gemäß dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 300/2023, neu errichtet wurden.
+
+## § 104
+<!-- {"label":"§ 104","id":"NOR40280416","since":"2026-08-05","amended_by":"BGBl. II Nr. 235/2026"} -->
+
+§ 104. Soferne dem die örtlichen Verhältnisse und Verkehrserfordernisse nicht entgegenstehen, können bis zum Ablauf ihrer technischen Nutzungsdauer beibehalten werden:
+- 1. bestehende Lichtzeichen und Lichtzeichen mit Schranken gemäß § 4 Abs. 1 Z 3 und Z 4, die gemäß dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 216/2012 neu errichtet wurden;
+- 2. bestehende Lichtzeichen und Lichtzeichen mit Schranken gemäß § 4 Abs. 1 Z 3 und Z 4, die gemäß dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 300/2023, neu errichtet wurden; und
+- 3. bestehende Lichtzeichen und Lichtzeichen mit Schranken gemäß § 4 Abs. 1 Z 3 und Z 4, die gemäß der Eisenbahnkreuzungs-Verordnung 1961 errichtet wurden und bereits gemäß § 102 Abs. 2 angepasst wurden.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40256230","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
+<!-- {"label":"§ 105","id":"NOR40280417","since":"2026-08-05","amended_by":"BGBl. II Nr. 235/2026"} -->
 
-§ 105. Bestehende Sicherungen gemäß § 4 Abs. 1 Z 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 216/2012, die auf Grundlage dieser Verordnung neu errichtet wurden, können beibehalten werden, sofern dem die örtlichen Verhältnisse und Verkehrserfordernisse nicht entgegenstehen.
+§ 105. Soferne dem die örtlichen Verhältnisse und Verkehrserfordernisse nicht entgegenstehen, können beibehalten werden:
+- 1. bestehende Sicherungen gemäß § 4 Abs. 1 Z 1 und Z 2, die gemäß dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 216/2012 neu eingerichtet wurden; und
+- 2. bestehende Sicherungen gemäß § 4 Abs. 1 Z 1 und Z 2, die gemäß dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 300/2023, neu eingerichtet wurden.
 
 ## § 106
 <!-- {"label":"§ 106","id":"NOR40256231","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
 § 106. (1) Andreaskreuze gemäß § 15 Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 216/2012 dürfen längstens bis zum Ende ihrer technischen Lebensdauer beibehalten werden.
 (2) Das Anbringen von Andreaskreuzen, die nicht den Bestimmungen des § 15 Abs. 5 entsprechen, ist ab dem 1. Jänner 2026 nicht zulässig. Werden einzelne Andreaskreuze gemäß § 15 Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 216/2012 an einer Eisenbahnkreuzung ersetzt, so sind alle Andreaskreuze dieser Eisenbahnkreuzung aus der gleichen Annäherungsrichtung zur Eisenbahnkreuzung durch Andreaskreuze gemäß § 15 Abs. 5 zu ersetzen.
+
+## § 106a
+<!-- {"label":"§ 106a","id":"NOR40280420","since":"2026-08-05","amended_by":"BGBl. II Nr. 235/2026"} -->
+
+§ 106a. (1) Sind öffentliche Eisenbahnen oder Streckenteile einer öffentlichen Eisenbahn gemäß § 28 EisbG vorübergehend oder dauernd eingestellt und ist sichergestellt, dass im Bereich der zugehörigen Eisenbahnkreuzungen keine Fahrten stattfinden, sind die zugehörigen Eisenbahnkreuzungen von der Entscheidung über ihre erforderliche Art der Sicherung gemäß § 102 Abs. 1 bis 3, § 103 und § 103a Abs. 1 ausgenommen.
+(2) Vor einer Weiterführung des Betriebes der im Abs. 1 angeführten öffentlichen Eisenbahnen oder Streckenteile einer öffentlichen Eisenbahn hat die Behörde die Überprüfungen der zugehörigen Eisenbahnkreuzungen gemäß § 102 Abs. 1 bis Abs. 3, § 103 und § 103a Abs. 1 nachzuholen.
+(3) Vor einer Weiterführung des Betriebes der im Abs. 1 angeführten öffentlichen Eisenbahnen oder Streckenteile einer öffentlichen Eisenbahn hat das Eisenbahnunternehmen die zugehörigen Eisenbahnkreuzungen nach Maßgabe dieser Verordnung unabhängig davon, in welchem Ausmaß das Eisenbahnunternehmen und der Träger der Straßenbaulast die hieraus erwachsenden Kosten zu tragen haben, zu sichern.
+(4) Die Abs. 1 bis 3 gelten sinngemäß auch für nicht-öffentliche Eisenbahnen oder Streckenteile einer nicht-öffentlichen Eisenbahn, die gemäß § 19b EisbG aus Sicherheitsgründen eingestellt wurden.
 
 ## § 107
 <!-- {"label":"§ 107","id":"NOR40256234","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
@@ -1145,15 +1168,16 @@ Das Übersetzen der Eisenbahnkreuzung hat ohne Verzögerung und so rasch wie mö
 § 108. Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften, welches das Verfahren nach der Richtlinie 83/189/EWG kodifiziert, unter der Notifikationsnummer 2012 0085 A notifiziert.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40256237","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
+<!-- {"label":"§ 109","id":"NOR40280418","since":"2026-08-05","amended_by":"BGBl. II Nr. 235/2026"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 109. (1) Diese Verordnung tritt an dem der Kundmachung dieser Verordnung folgenden dritten Monatsersten in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministeriums für Verkehr und Elektrizitätswirtschaft vom 21. Dezember 1960 über die Sicherung und Benützung schienengleicher Eisenbahnübergänge (Eisenbahn-Kreuzungsverordnung 1961), BGBl. Nr. 2/1961, zuletzt geändert durch BGBl. Nr. 123/1988, außer Kraft.
 (3) Das Inhaltsverzeichnis, § 1 Abs. 1 und 3, § 2, die Bezeichnung des § 4 Abs. 4, § 9a samt Überschrift, § 15 Abs. 2, 3 und 5, § 22 Abs. 1, § 24 Abs. 2 und 3, § 25, § 27 Abs. 1, § 28 Abs. 1 sowie die Bezeichnungen der Abs. 3 und 4, die Bezeichnungen der Abs. 4, 5, 6 und 7 des § 29, § 30 Abs. 1, § 36 Abs. 1, § 39 Abs. 1 Z 1 bis 3 und Abs. 5, § 44 Abs. 4, § 45 Abs. 4 und 8, § 48 Abs. 1, § 52 Abs. 2, § 61 Abs. 4, § 65, § 66 Abs. 1, § 69 Abs. 5 und 6, § 70 Abs. 3, § 71 Abs. 3, § 73 Abs. 1, § 75 Abs. 1 und 4, § 76 Abs. 2, § 77 Abs. 1, 3 und 4, § 82 Abs. 1 und 2 samt Überschrift, § 86, § 87 Abs. 1, 2, 3, 5, 6, 8 und 9, § 88 Abs. 1 bis 4, § 89 Abs. 1 bis 11, § 91 Abs. 4 Z 3, § 93 Abs. 1 Z 8, § 95 Abs. 1, die §§ 102 bis 107 die Bezeichnungen der §§ 108 und 109 sowie die Anlage 2 in der Fassung der Verordnung BGBl. II Nr. 300/2023 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 6 Abs. 1 in der Fassung der genannten Verordnung tritt mit 1. Jänner 2026 in Kraft.
+(4) Das Inhaltsverzeichnis, § 5 Abs. 3, § 39 Abs. 5, § 87, § 97 Abs. 4 Z 2 und 3, § 103a, § 104, § 105, § 106a, sowie Z 2 lit. a, Z 3 lit a, Z 4 lit. a und Z 5 lit. a der Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 235/2026 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40140551","since":"2012-09-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40280421","since":"2026-08-05","amended_by":"BGBl. II Nr. 235/2026"} -->
 
 **Anlage 1**
 **Ermittlung der Sperrstrecken d, d1 und dF**
@@ -1174,19 +1198,13 @@ wobei für die jeweilige Richtung der größere Wert maßgebend ist.
 wobei für die jeweilige Richtung der größere Wert maßgebend ist.
   - c) Die Sperrstrecke dF ist in Wegrichtung 60 cm vom längeren Wegrand entfernt zu erheben.
 - 2. Ermittlung der Sperrstrecke d und dF bei der Sicherung durch Lichtzeichen
-  - a) Die Sperrstrecke d für Fahrzeugverkehr beginnt
-    - – wenn das Straßenfahrzeug den auf der rechten Fahrbahnseite angeordneten Signalgeber zuerst erreicht, bei diesem Signalgeber,
-    - – wenn das Straßenfahrzeug jene Stelle, die mindestens 3,0 m vor der nächstgelegenen Schiene liegt, zuerst erreicht, bei der mindestens 3,0 m vor der nächstgelegenen Schiene entfernten Stelle,
-und endet 2 m nach der letzten Schiene jenes Gleises, das in die Berechnung der erforderlichen Annäherungszeit einbezogen ist.
+  - a) Die Sperrstrecke d für Fahrzeugverkehr beginnt an jener Stelle, an welcher Straßenbenützer gemäß § 97 Abs. 4 vor der Eisenbahnkreuzung anzuhalten haben, und endet 2 m nach der letzten Schiene jenes Gleises, das in die Berechnung der erforderlichen Annäherungszeit einbezogen ist.
   - b) Die Sperrstrecke dF für Fußgängerverkehr beginnt
     - – wenn kein Signalgeber nach der letzten Schiene (Rücklicht) angeordnet ist und der Fußgänger den letzten Signalgeber vor der ersten Schiene zuerst erreicht, bei diesem Signalgeber,
     - – wenn der Fußgänger jene Stelle, die mindestens 3,0 m vor der ersten Schiene liegt, zuerst erreicht oder ein zugehöriger Signalgeber nach der letzten Schiene (Rücklicht) angeordnet ist, bei der mindestens 3,0 m von der ersten Schiene entfernten Stelle,
 und endet 2 m nach der letzten Schiene jenes Gleises, das in die Berechnung der erforderlichen Annäherungszeit einbezogen ist.
 - 3. Ermittlung der Sperrstrecken d1 und dF bei der Sicherung durch Lichtzeichen mit Halbschranken oder bei der Sicherung durch Lichtzeichen mit Vollschranken mit versetztem Schließen der Schrankenbäume
-  - a) Der Teil d1 der Sperrstrecke d bei Fahrzeugverkehr beginnt
-    - – wenn das Straßenfahrzeug den vor dem Schrankenbaum (Halbschranken bzw. Zufahrtsschranken) auf der rechten Fahrbahnseite angeordneten Signalgeber zuerst erreicht, bei diesem Signalgeber,
-    - – wenn das Straßenfahrzeug den Zufahrtsschranken zuerst erreicht oder wenn keine Lichtzeichen als Anhaltegebot vorgesehen sind, vor dem Zufahrtsschranken
-und endet nach dem Zufahrtsschranken.
+  - a) Der Teil d1 der Sperrstrecke d bei Fahrzeugverkehr beginnt an jener Stelle, an welcher Straßenbenützer gemäß § 97 Abs. 4 vor der Eisenbahnkreuzung anzuhalten haben, und endet nach dem Zufahrtsschranken.
   - b) Die Sperrstrecke dF bei Lichtzeichen mit Halbschranken beginnt bei Fußgängerverkehr auf jener Bahnseite, die durch den Schrankenbaum des Halbschrankens nicht gesperrt wird,
     - – wenn kein Signalgeber nach der letzten Schiene (Rücklicht) angeordnet ist und der Fußgänger den vor der ersten Schiene angeordneten Signalgeber zuerst erreicht, bei diesem Signalgeber,
     - – wenn der Fußgänger jene Stelle, die mindestens 3,0 m vor der ersten Schiene liegt, zuerst erreicht oder ein zugehöriger Signalgeber nach der letzten Schiene (Rücklicht) angeordnet ist oder keine Lichtzeichen als Anhaltegebot vorgesehen sind, bei der mindestens 3,0 m von der ersten Schiene entfernten Stelle,
@@ -1196,16 +1214,13 @@ und endet nach dem Schrankenbaum nach der letzten Schiene.
     - – wenn der Fußgänger den Schrankenbaum des Ausfahrtsschrankens zuerst erreicht oder ein zugehöriger Signalgeber nach der letzten Schiene (Rücklicht) angeordnet ist oder keine Lichtzeichen als Anhaltegebot vorgesehen sind, vor dem Ausfahrtsschranken
 und endet nach dem Zufahrtsschranken.
 - 4. Ermittlung der Sperrstrecken d und dF bei der Sicherung durch Lichtzeichen mit Vollschranken
-  - a) Die Sperrstrecke d beginnt bei Fahrzeugverkehr
-    - – wenn das Straßenfahrzeug den vor dem Schrankenbaum auf der rechten Fahrbahnseite angeordneten Signalgeber zuerst erreicht, bei diesem Signalgeber,
-    - – wenn das Straßenfahrzeug den Schrankenbaum zuerst erreicht, vor dem Schrankenbaum,
-und endet nach dem nach der letzten Schiene angeordneten Schrankenbaum.
+  - a) Die Sperrstrecke d beginnt bei Fahrzeugverkehr an jener Stelle, an welcher Straßenbenützer gemäß § 97 Abs. 4 vor der Eisenbahnkreuzung anzuhalten haben, und endet nach dem nach der letzten Schiene angeordneten Schrankenbaum.
   - b) Die Sperrstrecke dF beginnt bei Fußgängerverkehr
     - – wenn kein Signalgeber nach der letzten Schiene (Rücklicht) angeordnet ist und der Fußgänger den vor dem Schrankenbaum angeordneten Signalgeber zuerst erreicht, bei diesem Signalgeber,
     - – wenn der Fußgänger den Schrankenbaum zuerst erreicht oder ein zugehöriger Signalgeber nach der letzten Schiene (Rücklicht) angeordnet ist, vor dem Schrankenbaum,
 und endet nach dem nach der letzten Schiene angeordneten Schrankenbaum.
 - 5. Ermittlung der Sperrstrecken d und dF bei der Sicherung durch Gewährleisten des erforderlichen Sichtraumes oder durch Abgabe akustischer Signale vom Schienenfahrzeug aus
-  - a) Die Sperrstrecke d beginnt auf Höhe des Standortes des Andreaskreuzes, jedoch an einer mindestens 3,0 m von der nächstgelegenen Schiene entfernten Stelle, und endet 2 m nach der letzten Schiene jenes Gleises, das in die Berechnung der erforderlichen Annäherungszeit einbezogen ist. Eine Berechnung der Sperrstrecke d ist nur zulässig, wenn der Verlauf der Straße einschließlich eines Straßenstückes beiderseits der Bahn mit einer Länge von jeweils etwa 25 m (gemessen jeweils von der nächstgelegenen Schiene) sowie der Verlauf der Bahn im Bereich der Eisenbahnkreuzung geradlinig ist. Erforderlichenfalls dürfen unterschiedliche Werte, die sich aus den Verkehrsrichtungen der Straße ergeben, berücksichtigt werden.
+  - a) Die Sperrstrecke d beginnt an jener Stelle, an welcher Straßenbenützer gemäß § 97 Abs. 4 vor der Eisenbahnkreuzung anzuhalten haben und endet 2 m nach der letzten Schiene jenes Gleises, das in die Berechnung der erforderlichen Annäherungszeit einbezogen ist. Eine Berechnung der Sperrstrecke d ist nur zulässig, wenn der Verlauf der Straße einschließlich eines Straßenstückes beiderseits der Bahn mit einer Länge von jeweils etwa 25 m (gemessen jeweils von der nächstgelegenen Schiene) sowie der Verlauf der Bahn im Bereich der Eisenbahnkreuzung geradlinig ist. Erforderlichenfalls dürfen unterschiedliche Werte, die sich aus den Verkehrsrichtungen der Straße ergeben, berücksichtigt werden.
   - b) Die Sperrstrecke dF beginnt auf Höhe des Standortes des Andreaskreuzes, jedoch an einer mindestens 3,0 m von der nächstgelegenen Schiene entfernten Stelle, und endet 2 m nach der letzten Schiene jenes Gleises, das in die Berechnung der erforderlichen Annäherungszeit einbezogen ist. Eine Berechnung der Sperrstrecke dF ist nur zulässig, wenn der Verlauf der Straße oder des Weges einschließlich eines Straßen- oder Wegstückes beiderseits der Bahn mit einer Länge von jeweils etwa 3,0 m (gemessen jeweils von der nächstgelegenen Schiene) sowie der Verlauf der Bahn im Bereich der Eisenbahnkreuzung geradlinig ist. Erforderlichenfalls dürfen unterschiedliche Werte, die sich aus den Verkehrsrichtungen der Straße ergeben, berücksichtigt werden.
 
 ## Anl. 2
