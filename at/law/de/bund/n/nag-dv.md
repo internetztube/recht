@@ -66,14 +66,14 @@ language_status: "official"
 (6) Soweit dies der Entwicklungsstand der Person oder körperliche Gegebenheiten indizieren, sind Abweichungen von Abs. 4 zulässig.
 
 ## § 2b
-<!-- {"label":"§ 2b","id":"NOR40241337","since":"2022-01-15","amended_by":"BGBl. II Nr. 13/2022"} -->
+<!-- {"label":"§ 2b","id":"NOR40278852","since":"2026-08-07","amended_by":"BGBl. II Nr. 160/2026"} -->
 
 **Papillarlinienabdrücke**
 § 2b. (1) Fremde, die einen Aufenthaltstitel beantragen, haben bei der Abnahme der Papillarlinienabdrücke mitzuwirken.
 (2) Es sind die flachen Abdrücke aller Finger der rechten und linken Hand abzunehmen, soweit nicht die Abs. 3 bis 5 zur Anwendung gelangen.
 (3) Stehen der Erfassung der Papillarlinienabdrücke aller Finger beider Hände nicht bloß für einen kurzen Zeitraum oder dauerhaft Hinderungsgründe entgegen, ist der Aufenthaltstitel ohne dieses biometrische Merkmal auszustellen.
 (4) Ist ein Hinderungsgrund gemäß Abs. 3 für die zuständige Behörde nicht offenkundig, hat der Antragsteller diesen auf Verlangen der Behörde durch amtsärztliches Gutachten glaubhaft zu machen.
-(4a) Solange auf Grund von Maßnahmen, die zur Verhinderung der Verbreitung von COVID-19 getroffen werden, die Bewegungsfreiheit oder der zwischenmenschliche Kontakt eingeschränkt ist, kann die Behörde bei Verlängerungs- und Zweckänderungsanträgen von der Abnahme der Papillarlinienabdrücke absehen und den Aufenthaltstitel ohne dieses biometrische Merkmal ausstellen, sofern kein begründeter Zweifel an der Identität des Fremden besteht.
+(Anm.: Abs. 4a aufgehoben durch Art. 3 Z 2, BGBl. II Nr. 160/2026)
 (5) Bei Minderjährigen, die das sechste Lebensjahr noch nicht vollendet haben, ist von der Abnahme der Papillarlinien Abstand zu nehmen.
 
 ## § 3
@@ -100,16 +100,18 @@ language_status: "official"
 (2) Daueraufenthaltskarten (§ 54a NAG) sind als Karten nach Maßgabe der Verordnung (EU) 2019/1157 zur Erhöhung der Sicherheit der Personalausweise von Unionsbürgern und der Aufenthaltsdokumente, die Unionsbürgern und deren Familienangehörigen ausgestellt werden, die ihr Recht auf Freizügigkeit ausüben, ABl. Nr. L 188 vom 12.7.2019 S. 67, nach dem Muster der Anlage F auszustellen. §§ 2a und 2b gelten sinngemäß.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40246946","since":"2022-10-01","amended_by":"BGBl. II Nr. 327/2022"} -->
+<!-- {"label":"§ 6","id":"NOR40278853","since":"2026-08-07","amended_by":"BGBl. II Nr. 160/2026"} -->
 
 **3. Abschnitt**
 **Zu § 19 Abs. 3 NAG**
 **Form der Urkunden und Nachweise für Aufenthaltstitel**
 § 6. (1) Die nach den §§ 7 bis 9b sowie nach § 56 NAG bei der Antragstellung erforderlichen Urkunden und Nachweise sind der Behörde oder Berufsvertretungsbehörde jeweils im Original und in Kopie vorzulegen. Bei der Beantragung eines Aufenthaltstitels „Rot-Weiß-Rot – Karte plus“ gemäß § 50a Abs. 3 NAG genügt abweichend von Satz 1 hinsichtlich der Vorlage eines gültigen Reisedokumentes (§ 7 Abs. 1 Z 1) auch eine beglaubigte Abschrift davon.
 (2) Die Behörde oder Berufsvertretungsbehörde prüft die vorgelegten, dem Antrag anzuschließenden Kopien auf ihre vollständige Übereinstimmung mit dem Original und bestätigt dies mit einem Vermerk auf der Kopie.
-(2a) Solange auf Grund von Maßnahmen, die zur Verhinderung der Verbreitung von COVID-19 getroffen werden, die Bewegungsfreiheit oder der zwischenmenschliche Kontakt eingeschränkt ist, kann die Behörde bei Verlängerungs- und Zweckänderungsanträgen von der Vorlage von Urkunden und Nachweisen im Original absehen, sofern kein begründeter Zweifel an deren Echtheit und Richtigkeit besteht.
+(Anm.: Abs. 2a aufgehoben durch Art. 3 Z 2, BGBl. II Nr. 160/2026)
 (3) Urkunden und Nachweise, die nicht in deutscher Sprache verfasst sind, sind auf Verlangen der Behörde oder Berufsvertretungsbehörde zusätzlich in einer Übersetzung ins Deutsche vorzulegen.
 (4) Urkunden und Nachweise sind auf Verlangen der Behörde nach den jeweils geltenden Vorschriften in beglaubigter Form vorzulegen.
+(5) Im Fall einer Antragstellung im Wege des Datenfernverkehrs gemäß § 19 Abs. 1a NAG sind abweichend von Abs. 1 Urkunden und Nachweise nach Maßgabe der technischen Möglichkeiten als elektronisches Original oder als elektronische Kopie (Scan) im Rahmen der Antragstellung zu übermitteln. Auf Verlangen der Behörde sind nicht im Original vorgelegte Urkunden und Nachweise im Original nachzureichen. Das gültige Reisedokument (§ 7 Abs. 1 Z 1) ist jedenfalls im Original der Behörde vor der Erteilung des Aufenthaltstitels vorzuweisen.
+(6) Im Fall eines Antrags durch den Arbeitgeber (§ 20d Ausländerbeschäftigungsgesetz – AuslBG) oder den Inhaber der aufnehmenden Niederlassung (§ 20f AuslBG) sind abweichend von Abs. 1 Urkunden und Nachweise als Kopie oder nach Maßgabe der technischen Möglichkeiten als elektronisches Original oder als elektronische Kopie (Scan) zusammen mit dem Antrag vorzulegen. Auf Verlangen der Behörde sind die Urkunden und Nachweise im Original nachzureichen. Das gültige Reisedokument (§ 7 Abs. 1 Z 1) ist jedenfalls im Original der Behörde vor der Erteilung des Aufenthaltstitels vorzuweisen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40246947","since":"2022-10-01","amended_by":"BGBl. II Nr. 327/2022"} -->
@@ -127,7 +129,7 @@ language_status: "official"
 (4) Im Fall eines Verlängerungsantrages auf Ausstellung eines weiteren Aufenthaltstitels „Daueraufenthalt – EU“ entfällt das Erfordernis der Vorlage der Urkunden und Nachweise gemäß Abs. 1 Z 3 bis 6.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40272978","since":"2025-12-01","amended_by":"BGBl. II Nr. 262/2025"} -->
+<!-- {"label":"§ 8","id":"NOR40278854","since":"2026-08-07","amended_by":"BGBl. II Nr. 160/2026"} -->
 
 **Weitere Urkunden und Nachweise für Aufenthaltsbewilligungen**
 § 8. Zusätzlich zu den in § 7 genannten Urkunden und Nachweisen sind dem Antrag auf Erteilung einer Aufenthaltsbewilligung folgende weitere Urkunden und Nachweise anzuschließen:
@@ -138,7 +140,7 @@ language_status: "official"
   - d) für Spezialisten der Nachweis der erforderlichen beruflichen Qualifikation und Erfahrung durch Nachweis des Abschlusses einer Hochschule, Fachhochschule oder sonstiger fachlich besonders anerkannten Ausbildung sowie Dienstzeugnis und Arbeitsbestätigung;
   - e) für Führungskräfte der Nachweis der Leitungsfunktion durch den Arbeitsvertrag;
   - f) gegebenenfalls Nachweis über die Zulassung zu einem in Österreich reglementierten Beruf;
-  - g) Firmenbuchauszug, der darlegt, dass der Arbeitgeber oder die aufnehmende Niederlassung eine echte Geschäftstätigkeit ausübt und sich nicht in Insolvenz befindet;
+(Anm.: lit. g aufgehoben durch Art. 3 Z 2, BGBl. II Nr. 160/2026)
 - 2. für eine Aufenthaltsbewilligung „Mobiler unternehmensintern transferierter Arbeitnehmer („mobile ICT“)“:
   - a) gültiger Aufenthaltstitel „ICT“ eines anderen Mitgliedstaats;
   - b) Arbeitsvertrag und erforderlichenfalls Abordnungsschreiben des Arbeitgebers inklusive Erklärung, dass der Drittstaatsangehörige nach Beendigung seines unternehmensinternen Transfers in eine Niederlassung zurückkehren kann, die dem gleichen Unternehmen oder der gleichen Unternehmensgruppe angehört und in einem Drittstaat ansässig ist;
@@ -146,7 +148,7 @@ language_status: "official"
   - d) für Spezialisten der Nachweis der Funktion als Spezialist durch den Arbeitsvertrag;
   - e) für Führungskräfte der Nachweis der Leitungsfunktion durch den Arbeitsvertrag;
   - f) gegebenenfalls Nachweis über die Zulassung zu einem in Österreich reglementierten Beruf;
-  - g) Firmenbuchauszug, der darlegt, dass der Arbeitgeber oder die aufnehmende Niederlassung eine echte Geschäftstätigkeit ausübt und sich nicht in Insolvenz befindet;
+(Anm.: lit. g aufgehoben durch Art. 3 Z 2, BGBl. II Nr. 160/2026)
 - 3. für eine Aufenthaltsbewilligung „Betriebsentsandter“: Sicherungsbescheinigung oder Beschäftigungsbewilligung als Betriebsentsandter oder Nachweis, dass ein Fall des § 18 Abs. 3 Z 2 oder 3, Abs. 3a oder Abs. 12 AuslBG vorliegt;
 - 4. für eine Aufenthaltsbewilligung „Selbständiger“: schriftlicher Werkvertrag über die Leistung einer bestimmten selbständigen Tätigkeit, die länger als sechs Monate bestehen wird;
 - 5. für eine Aufenthaltsbewilligung „Forscher-Mobilität“:
@@ -160,8 +162,8 @@ language_status: "official"
   - b) bei minderjährigen Schülern ein Nachweis über die Pflege und Erziehung des Schülers durch eine volljährige, in Österreich wohnhafte natürliche Person;
   - c) im Fall eines Verlängerungsantrages ein schriftlicher Nachweis der Schule oder der nichtschulischen Bildungseinrichtung über den Schulerfolg im vorangegangenen Unterrichtsjahr und in den Fällen des § 63 Abs. 1 Z 5 NAG darüber hinaus über die Aufnahme als ordentlicher Schüler;
 - 8. für eine Aufenthaltsbewilligung „Student“:
-  - a) Aufnahmebestätigung der Universität, der Fachhochschule, der akkreditierten Privatuniversität oder der öffentlichen oder privaten Pädagogischen Hochschule;
-  - b) im Fall eines Verlängerungsantrages ein schriftlicher Nachweis der Universität, der Fachhochschule, der akkreditierten Privatuniversität oder der öffentlichen oder privaten Pädagogischen Hochschule über den Studienerfolg im vorangegangenen Studienjahr, insbesondere ein Studienerfolgsnachweis gemäß § 74 Abs. 6 des Universitätsgesetzes 2002 (UG), BGBl. I Nr. 120 idF BGBl. I Nr. 56/2018 sowie ein aktuelles Studienblatt und eine Studienbestätigung gemäß § 62 Abs. 4 UG; im Fall des § 64 Abs. 1 Z 4 NAG zusätzlich ein Nachweis über die Zulassung zu einem Studium gemäß § 64 Abs. 1 Z 2 NAG innerhalb von zwei Jahren;
+  - a) Aufnahmebestätigung der Universität, der Fachhochschule, der Privathochschule, der Privatuniversität oder der öffentlichen oder privaten Pädagogischen Hochschule;
+  - b) im Fall eines Verlängerungsantrages ein schriftlicher Nachweis der Universität, der Fachhochschule, der Privathochschule, der Privatuniversität oder der öffentlichen oder privaten Pädagogischen Hochschule über den Studienerfolg im vorangegangenen Studienjahr, insbesondere ein Studienerfolgsnachweis gemäß § 74 Abs. 6 des Universitätsgesetzes 2002 (UG), BGBl. I Nr. 120 idF BGBl. I Nr. 56/2018 sowie ein aktuelles Studienblatt und eine Studienbestätigung gemäß § 62 Abs. 4 UG; im Fall des § 64 Abs. 1 Z 4 NAG zusätzlich ein Nachweis über die Zulassung zu einem Studium gemäß § 64 Abs. 1 Z 2 NAG innerhalb von zwei Jahren;
   - c) im Fall eines erstmaligen Antrages nach § 64 Abs. 1 Z 7 NAG ein schriftlicher Nachweis über den erfolgreichen Abschluss eines Studiums gemäß § 64 Abs. 1 Z 2 NAG, einen Nachweis über die Aufnahme zu einer gesetzlich verpflichtenden fachlichen Ausbildung sowie im Fall eines Verlängerungsantrages einen Nachweis über einen angemessenen Ausbildungsfortschritt nach Maßgabe der der jeweiligen Ausbildung zugrundeliegenden gesetzlichen Vorschrift;
   - d) im Fall eines Verlängerungsantrages nach § 64 Abs. 4 NAG ein schriftlicher Nachweis über den erfolgreichen Abschluss eines Studiums oder einer Ausbildung gemäß § 64 Abs. 1 Z 2, 3, 5 oder 7 NAG;
   - e) gegebenenfalls Nachweis über die Teilnahme an einem Unions- oder multilateralen Programm mit Mobilitätsmaßnahmen oder das Vorliegen einer Vereinbarung zwischen zwei oder mehreren Hochschuleinrichtungen;
@@ -176,7 +178,8 @@ language_status: "official"
 - 11. für eine Aufenthaltsbewilligung „Grenzgänger“:
   - a) Arbeitgebererklärung nach dem Ausländerbeschäftigungsgesetz;
 - 12. für eine Aufenthaltsbewilligung „Familiengemeinschaft“:
-  - a) gegebenenfalls der Nachweis, dass sich der Antragsteller als Familienangehöriger des Inhabers der Aufenthaltsbewilligung „Forscher-Mobilität“ bereits im anderen Mitgliedstaat aufgehalten hat.
+  - a) gegebenenfalls der Nachweis, dass sich der Antragsteller als Familienangehöriger des Inhabers der Aufenthaltsbewilligung „Forscher-Mobilität“ bereits im anderen Mitgliedstaat aufgehalten hat;
+  - b) gegebenenfalls eine Arbeitgebererklärung nach dem Ausländerbeschäftigungsgesetz.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40246949","since":"2022-10-01","amended_by":"BGBl. II Nr. 327/2022"} -->
@@ -322,12 +325,12 @@ Diese Bestimmung gilt auch für Fälle des § 49 Abs. 2 NAG, sofern gemäß § 4
 (3) Aus dem Sprachdiplom muss hervorgehen, dass der Fremde über Kenntnisse der deutschen Sprache zumindest auf A1-Niveau des Gemeinsamen Europäischen Referenzrahmens für Sprachen verfügt. Andernfalls gilt der Nachweis über ausreichende Deutschkenntnisse als nicht erbracht.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40115155","since":"2010-01-01","amended_by":"BGBl. II Nr. 498/2009"} -->
+<!-- {"label":"§ 10","id":"NOR40278855","since":"2026-08-07","amended_by":"BGBl. II Nr. 160/2026"} -->
 
 **4. Abschnitt**
 **Zu § 24 Abs. 1 NAG**
 **Form und Inhalt der Bestätigung über die rechtzeitige Stellung eines Verlängerungsantrages**
-§ 10. Bestätigungen über die rechtzeitige Stellung eines Verlängerungsantrages sind nach dem Muster der Anlage G in Form einer Vignette auszustellen.
+§ 10. Bestätigungen über die rechtzeitige Stellung eines Verlängerungsantrages oder eines Antrages auf Ausstellung der Daueraufenthaltskarte sind nach dem Muster der Anlage G in Form einer Vignette auszustellen.
 
 ## § 10a
 <!-- {"label":"§ 10a","id":"NOR40246951","since":"2022-10-01","amended_by":"BGBl. II Nr. 327/2022"} -->
@@ -339,21 +342,23 @@ Diese Bestimmung gilt auch für Fälle des § 49 Abs. 2 NAG, sofern gemäß § 4
 (2) Für die Ausfertigung der in Abs. 1 genannten Bestätigung dürfen nur von einem Dienstleister hergestellte Vordrucke auf Sicherheitspapier nach dem Muster der Anlage H verwendet werden. Die Vordrucke sind von den Behörden streng zu verrechnen.
 
 ## § 10b
-<!-- {"label":"§ 10b","id":"NOR40129620","since":"2011-07-01","amended_by":"BGBl. II Nr. 201/2011"} -->
+<!-- {"label":"§ 10b","id":"NOR40278856","since":"2026-08-07","amended_by":"BGBl. II Nr. 160/2026"} -->
 
 **4b. Abschnitt**
 **Zu §§ 51 bis 55 und 57 NAG**
 **Form der Urkunden und Nachweise für Dokumentationen**
 § 10b. (1) Die nach den §§ 51 bis 55 und 57 NAG bei der Antragstellung erforderlichen Urkunden und Nachweise, die nicht in deutscher Sprache verfasst sind, sind auf Verlangen der Behörde zusätzlich in einer Übersetzung ins Deutsche vorzulegen.
 (2) Urkunden und Nachweise sind auf Verlangen der Behörde nach den jeweils geltenden Vorschriften in beglaubigter Form vorzulegen.
+(3) Im Fall des Antrags auf Ausstellung einer Anmeldebescheinigung oder einer Aufenthaltskarte eines Kindes binnen sechs Monaten nach der Geburt entfällt, sofern das Kind noch nicht über einen Reisepass oder einen Personalausweis verfügt, das Erfordernis der Vorlage des gültigen Reisepasses oder Personalausweises.
+(4) Für im Wege des Datenfernverkehrs gemäß § 19 Abs. 1a NAG gestellte Anträge gemäß §§ 53a und 54a NAG gilt § 6 Abs. 5 sinngemäß mit der Maßgabe, dass das Reisedokument oder der Personalausweis vor der Ausstellung der Dokumentation der Behörde vorzuweisen ist.
 
 ## § 10c
-<!-- {"label":"§ 10c","id":"NOR40260374","since":"2024-02-16","amended_by":"BGBl. II Nr. 55/2024"} -->
+<!-- {"label":"§ 10c","id":"NOR40278857","since":"2026-08-07","amended_by":"BGBl. II Nr. 160/2026"} -->
 
 **4c. Abschnitt**
 **Zu §§ 43b und 62 NAG**
 **Weitere Tätigkeiten im Sinne der §§ 43b Abs. 1 Z 2 und 62 Abs. 1 Z 2**
-§ 10c. (1) Als weitere Tätigkeiten im Sinne des § 43b Abs. 1 Z 2 NAG gelten Tätigkeiten, die gemäß § 1 Z 1, 2, 4, 6, 7, 8, 9 oder 12 der Ausländerbeschäftigungsverordnung (AuslBVO), BGBl. Nr. 609/1990, in der Fassung der Verordnung BGBl. II Nr. 13/2024, vom sachlichen Geltungsbereich des Ausländerbeschäftigungsgesetzes ausgenommen sind.
+§ 10c. (1) Als weitere Tätigkeiten im Sinne des § 43b Abs. 1 Z 2 NAG gelten Tätigkeiten, die gemäß § 1 Z 1, 2, 4, 6, 7, 8, 9 oder 12 der Ausländerbeschäftigungsverordnung (AuslBVO), BGBl. Nr. 609/1990, in der Fassung der Verordnung BGBl. II Nr. 117/2026, vom sachlichen Geltungsbereich des Ausländerbeschäftigungsgesetzes ausgenommen sind.
 (2) Als weitere Tätigkeiten im Sinne des § 62 Abs. 1 Z 2 NAG gelten Tätigkeiten, die gemäß § 1 Z 3, 5, 10 oder 15 AuslBVO vom sachlichen Geltungsbereich des Ausländerbeschäftigungsgesetzes ausgenommen sind.
 
 ## § 11
