@@ -28,7 +28,8 @@ language_status: "official"
 (4) Die Product-ID gemäß Abs. 3 ist eine 12-stellige Identifikationsnummer, die die eindeutige Zuordnung eines Produktes erlaubt und im Zuge der erstmaligen Produktmeldung unveränderbar vergeben wird.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40275099","since":"2026-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40280484","since":"2026-08-19","amended_by":"BGBl. II Nr. 246/2026"} -->
 
 **Inkrafttreten**
-§ 3. Diese Verordnung tritt mit 1. Jänner 2026 in Kraft.
+§ 3. (1) Diese Verordnung tritt mit 1. Jänner 2026 in Kraft.
+(2) Die §§ 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 246/2026 treten mit 20. August 2026 in Kraft.
