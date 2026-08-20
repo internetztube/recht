@@ -13,16 +13,16 @@ language_status: "official"
 # Tabak- und Nichtraucherinnen- bzw. Nichtraucherschutzgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40273290","since":"2026-01-01","amended_by":"BGBl. I Nr. 109/2025"} -->
+<!-- {"label":"§ 1","id":"NOR40279770","since":"2026-08-20","amended_by":"BGBl. I Nr. 68/2026"} -->
 
 **Begriffsbestimmungen**
 § 1. Im Sinne dieses Bundesgesetzes gilt als
 - 1. „Tabakerzeugnis“ jedes Erzeugnis, das zum Rauchen, Schnupfen, Lutschen oder Kauen bestimmt ist, sofern es ganz oder teilweise aus Tabak, und zwar unabhängig davon, ob es sich um Tabak in gentechnisch veränderter oder unveränderter Form handelt, besteht,
 - 1a. „neuartiges Tabakerzeugnis“ jedes Tabakerzeugnis, das nicht in eine der Kategorien Zigaretten, Tabak zum Selbstdrehen, Pfeifentabak, Wasserpfeifentabak, Zigarren, Zigarillos, Kautabak, Schnupftabak und Tabak zum oralen Gebrauch fällt und erstmals nach dem 19. Mai 2014 in Verkehr gebracht wurde,
-- 1b. „elektronische Zigarette“ ein Erzeugnis, das zum Konsum nikotinhältigen oder nikotinfreien Dampfes (Nebels) mittels eines Mundstücks verwendet werden kann, oder jeder Bestandteil dieses Produkts, einschließlich einer Kartusche, eines Tanks, und des Gerätes ohne Kartusche oder Tank. Elektronische Zigaretten können Einwegprodukte oder mittels eines Nachfüllbehälters oder Tanks nachfüllbar sein oder mit Einwegkartuschen nachgeladen werden,
+- 1b. „elektronische Zigarette“ ein Erzeugnis, das zum Konsum nikotinhältigen oder nikotinfreien Dampfes (Nebels) mittels eines Mundstücks verwendet werden kann, oder jeder Bestandteil dieses Produkts, einschließlich einer Kartusche, eines Tanks, und des Gerätes ohne Kartusche oder Tank. Elektronische Zigaretten können Einwegprodukte oder mittels eines Nachfüllbehälters oder Tanks nachfüllbar sein oder mit Einwegkartuschen nachgeladen werden. Elektronische Zigaretten, die Einwegprodukte sind, sind nicht für die Wiederverwendung vorgesehen. Eine elektronische Zigarette ist ein Einwegprodukt, wenn sie nicht nachfüllbar oder nicht nachladbar ist. Nachfüllbehälter oder Tanks, die zum Nachfüllen bestimmt sind, sowie Einwegkartuschen, die zum Nachladen bestimmt sind, gelten nicht als elektronische Zigaretten, die Einwegprodukte sind,
 - 1c. „Nachfüllbehälter“ ein Behältnis, das eine nikotinhaltige oder nikotinfreie Flüssigkeit enthält, die zum Nachfüllen einer elektronischen Zigarette verwendet werden kann,
 - 1d. „pflanzliches Raucherzeugnis“ ein Erzeugnis auf der Grundlage von Pflanzen, Kräutern oder Früchten, das keinen Tabak enthält und mittels eines Verbrennungsprozesses konsumiert werden kann,
-- 1e. „verwandtes Erzeugnis“ jedes neuartige Tabakerzeugnis, pflanzliche Raucherzeugnis, die elektronische Zigarette und deren Liquids,
+- 1e. „verwandtes Erzeugnis“ jedes neuartige Tabakerzeugnis, pflanzliche Raucherzeugnis, die elektronische Zigarette und deren Liquids, jeder Nachfüllbehälter, jedes tabakfreie Nikotinerzeugnis sowie tabakfreie Nikotinersatzerzeugnis,
 - 1f. „Wasserpfeifentabak“ ein Tabakerzeugnis, das mit Hilfe einer Wasserpfeife verwendet werden kann. Kann ein Erzeugnis sowohl in Wasserpfeifen als auch als Tabak zum Selbstdrehen verwendet werden, so gilt es als Tabak zum Selbstdrehen,
 - 1g. „Kautabak“ ein rauchloses Tabakerzeugnis, das ausschließlich zum Kauen bestimmt ist,
 - 1h. „Tabak zum oralen Gebrauch“ ein Tabakerzeugnis zum oralen Gebrauch – mit Ausnahme eines Erzeugnisses, das zum Inhalieren oder Kauen bestimmt ist –, das ganz oder teilweise aus Tabak besteht und in Pulver- oder Granulatform oder in einer Kombination aus beiden Formen, insbesondere in Portionsbeuteln oder porösen Beuteln, angeboten wird,
@@ -31,14 +31,14 @@ language_status: "official"
 - 1k. „rauchloses Tabakerzeugnis“ ein Tabakerzeugnis, das nicht mittels eines Verbrennungsprozesses konsumiert wird, unter anderem Kautabak, Schnupftabak und Tabak zum oralen Gebrauch,
 - 1l. „Liquid“ jede nikontinhältige oder sonstige nikotinfreie Flüssigkeit, die dafür vorgesehen ist, in elektronischen Zigaretten, E-Shishas oder vergleichbaren Erzeugnissen mit derselben Funktions- und Wirkungsweise verdampft zu werden,
 - 2. „Inverkehrbringen“ die entgeltliche oder unentgeltliche Bereitstellung von Produkten – unabhängig vom Ort ihrer Herstellung – für Verbraucherinnen bzw. Verbraucher,
-- 3. „Nikotin“ das beim Konsumieren von Tabakerzeugnissen aufgenommene Hauptalkaloid der Gruppe der Tabakalkaloide,
+- 3. „Nikotin“ die Nikotinalkaloide,
 - 4. „Packung“ die kleinste Einzelverpackung eines Tabakerzeugnisses oder verwandten Erzeugnisses, die in Verkehr gebracht wird,
 - 4a. „Außenverpackung“ eine Verpackung, in der Tabakerzeugnisse oder verwandte Erzeugnisse in Verkehr gebracht werden und in der sich eine Packung oder mehrere Packungen befinden. Transparente Hüllen gelten nicht als Außenverpackung,
 - 4b. „Beutel“ eine Packung Tabak zum Selbstdrehen, entweder in Form einer rechteckigen Tasche mit einer Klappe, die die Öffnung bedeckt, oder in Form eines Standbeutels,
 - 5. Kondensat (Teer) das wasserfreie (= trockene) nikotinfreie Rauchkondensat,
-- 6. „Verbraucher“ jede natürliche Person, die das Tabakerzeugnis für den Eigenverbrauch oder die Weitergabe an bestimmte Dritte für deren Eigenverbrauch erwirbt,
-- 7. „Werbung“ jede Form der kommerziellen Kommunikation mit dem Ziel oder der direkten oder der indirekten Wirkung, den Verkauf eines Tabakerzeugnisses zu fördern,
-- 7a. „Sponsoring“ jede Form des öffentlichen oder privaten Beitrags zu einer Veranstaltung oder Aktivität oder jede Form der Unterstützung von Einzelpersonen mit dem Ziel oder der direkten oder der indirekten Wirkung, den Verkauf eines Tabakerzeugnisses zu fördern,
+- 6. „Verbraucher“ jede natürliche Person, die das Tabakerzeugnis oder das verwandte Erzeugnis für den Eigenverbrauch oder die Weitergabe an bestimmte Dritte für deren Eigenverbrauch erwirbt,
+- 7. „Werbung“ jede Form der kommerziellen Kommunikation mit dem Ziel oder der direkten oder der indirekten Wirkung, den Verkauf eines Tabakerzeugnisses oder eines verwandten Erzeugnisses zu fördern,
+- 7a. „Sponsoring“ jede Form des öffentlichen oder privaten Beitrags zu einer Veranstaltung oder Aktivität oder jede Form der Unterstützung von Einzelpersonen mit dem Ziel oder der direkten oder der indirekten Wirkung, den Verkauf eines Tabakerzeugnisses oder eines verwandten Erzeugnisses zu fördern,
 - 8. „Tabak zum Selbstdrehen“ ein Tabak, der von Verbraucherinnen bzw. Verbrauchern oder Verkaufsstellen zum Fertigen von Zigaretten verwendet werden kann,
 - 9. „Inhaltsstoff“ Tabak, ein Zusatzstoff sowie jeder in einem endgültigen Tabakerzeugnis oder verwandten Erzeugnis vorhandene Stoff oder Bestandteil, einschließlich Papier, Filter, Druckerfarben, Kapseln und Kleber,
 - 9a. „Emission“ jeder Stoff, der freigesetzt wird, wenn ein Tabakerzeugnis oder ein verwandtes Erzeugnis bestimmungsgemäß verwendet wird,
@@ -46,29 +46,38 @@ language_status: "official"
 - 9c. „Zusatzstoff“ ein Stoff mit Ausnahme von Tabak, der einem Tabakerzeugnis oder verwandtem Erzeugnis, einer Packung oder einer Außenverpackung zugesetzt wird,
 - 9d. „Aromastoff“ ein Zusatzstoff, der Geruch und/oder Geschmack verleiht,
 - 9e. „charakteristisches Aroma“ ein von Tabakgeruch bzw. -geschmack unterscheidbarer Geruch oder Geschmack, der durch einen Zusatzstoff oder eine Kombination von Zusatzstoffen erzeugt wird – unter anderem Früchte, Gewürze, Kräuter, Alkohol, Süßigkeiten, Menthol oder Vanille – und der vor oder beim Konsum des Tabakerzeugnisses oder verwandten Erzeugnisses bemerkbar ist,
-- 10. „vermarkten“ die Weitergabe von Tabakerzeugnissen durch die Herstellerin oder den Hersteller bzw. die Importeurin oder den Importeur,
+- 10. „vermarkten“ die Weitergabe von Tabakerzeugnissen oder verwandten Erzeugnissen durch die Herstellerin oder den Hersteller bzw. die Importeurin oder den Importeur,
 - 11. „öffentlicher Ort“ jeder Ort, der von einem nicht von vornherein beschränkten Personenkreis ständig oder zu bestimmten Zeiten betreten werden kann einschließlich der nicht ortsfesten Einrichtungen des öffentlichen und privaten Bus-, Schienen-, Flug- und Schiffsverkehrs,
-- 12. „Versandhandel“ (Fernabsatz) Versand und Lieferung von Tabakerzeugnissen und verwandten Erzeugnissen insbesondere durch Herstellerinnen bzw. Hersteller, Importeurinnen bzw. Importeure, Händlerinnen bzw. Händler an Verbraucherinnen bzw. Verbraucher.
+- 12. „Versandhandel“ (Fernabsatz) das Anbieten zum Versand oder zur Lieferung, der Versand oder die Lieferung von Tabakerzeugnissen oder verwandten Erzeugnissen, insbesondere durch Herstellerinnen bzw. Hersteller, Importeurinnen bzw. Importeure oder Händlerinnen bzw. Händler an Verbraucherinnen bzw. Verbraucher,
 - 13. „erhitztes Tabakerzeugnis“ ein neuartiges Tabakerzeugnis, das erhitzt wird, damit Nikotin und andere Chemikalien freigesetzt werden, die dann von der Nutzerin oder dem Nutzer inhaliert werden, und das je nach seinen Eigenschaften den rauchlosen Tabakerzeugnissen oder den Rauchtabakerzeugnissen zugerechnet wird.
+- 14. „tabakfreies Nikotinerzeugnis“ jedes tabakfreie Erzeugnis, das Nikotin enthält und zur Aufnahme in den menschlichen Körper durch Inhalieren, Schnupfen, Lutschen, Kauen, orale, dermale oder sonstige Aufnahme bestimmt ist, sofern es sich dabei nicht um eine elektronische Zigarette, einen Nachfüllbehälter, Liquids oder ein pflanzliches Raucherzeugnis handelt,
+- 15. „tabakfreies Nikotinersatzerzeugnis“ ein Erzeugnis, das weder Tabak noch Nikotin enthält, und wie ein Tabakerzeugnis gemäß § 1 Z 1 konsumiert werden kann, sofern es sich dabei nicht um ein pflanzliches Raucherzeugnis, eine elektronische Zigarette oder ein Liquid handelt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40181083","since":"2017-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40279771","since":"2026-08-20","amended_by":"BGBl. I Nr. 68/2026"} -->
 
 **Verbot des Inverkehrbringens**
 § 2. (1) Das Inverkehrbringen von
-- 1. Tabakerzeugnissen und verwandten Erzeugnissen, die den §§ 4 bis 10e oder nach diesem Bundesgesetz erlassenen Verordnungen nicht entsprechen oder
+- 1. Tabakerzeugnissen und verwandten Erzeugnissen, die den §§ 4 bis 10f, 10h bis 10i oder den nach diesem Bundesgesetz erlassenen Verordnungen nicht entsprechen oder
 - 2. Tabak zum oralen Gebrauch oder
-- 3. Kautabak
+- 3. Kautabak oder
+- 4. elektronischen Zigaretten, die Einwegprodukte sind,
 ist verboten.
 (2) Eine Zigarettenpackung muss mindestens 20 Zigaretten enthalten.
+(2a) Eine Packung eines tabakfreien Nikotinerzeugnisses muss mindestens 15 Konsumeinheiten enthalten.
 (3) Verbote des In-Verkehr-Bringens von Tabakerzeugnissen auf Grund anderer Rechtsvorschriften bleiben unberührt.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 22/2016)
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40200907","since":"2019-01-01","amended_by":"BGBl. I Nr. 13/2018"} -->
+<!-- {"label":"§ 2a","id":"NOR40279772","since":"2026-08-20","amended_by":"BGBl. I Nr. 68/2026"} -->
 
 **Verbot des Versandhandels und des Verkaufs an Jugendliche für Tabakerzeugnisse und verwandte Erzeugnisse**
-§ 2a. Der Versandhandel mit Tabakerzeugnissen gemäß § 1 Z 1 sowie von verwandten Erzeugnissen gemäß § 1 Z 1e ist verboten. Ebenso ist der Verkauf dieser Tabakerzeugnisse sowie verwandten Erzeugnisse an Personen, die das 18. Lebensjahr noch nicht vollendet haben, verboten.
+§ 2a. Der Versandhandel mit Tabakerzeugnissen gemäß § 1 Z 1 sowie von verwandten Erzeugnissen gemäß § 1 Z 1e ist verboten.
+
+## § 2b
+<!-- {"label":"§ 2b","id":"NOR40279792","since":"2026-08-20","amended_by":"BGBl. I Nr. 68/2026"} -->
+
+§ 2b. Der Verkauf von Tabakerzeugnissen gemäß § 1 Z 1 sowie von verwandten Erzeugnissen gemäß § 1 Z 1e an Personen, die das 18. Lebensjahr noch nicht vollendet haben, ist verboten.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40181071","since":"2016-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
@@ -99,7 +108,7 @@ je Zigarette nicht überschreiten.
 (2) Die Bundesministerin oder der Bundesminister für Gesundheit hat aufgrund von erwiesenen gesundheitlichen Gefahren oder, soweit dies nach Vorgabe eines aufgrund des Art. 4 Abs. 5 der Richtlinie 2014/40/EU erlassenen Rechtsaktes der Europäischen Union erforderlich ist, durch Verordnung Standards für Messverfahren festzulegen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40181073","since":"2016-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
+<!-- {"label":"§ 5","id":"NOR40279773","since":"2026-08-20","amended_by":"BGBl. I Nr. 68/2026"} -->
 
 **Allgemeine Warnhinweise und Informationsbotschaften für Rauchtabakerzeugnisse**
 § 5. (1) Jede Packung und jede Außenverpackung von Rauchtabakerzeugnissen hat den folgenden allgemeinen Warnhinweis zu tragen:
@@ -108,16 +117,18 @@ je Zigarette nicht überschreiten.
 „Tabakrauch enthält über 70 Stoffe, die erwiesenermaßen krebserregend sind.“
 (3) Bei Zigarettenpackungen und Tabak zum Selbstdrehen in quaderförmigen Packungen ist der allgemeine Warnhinweis auf dem unteren Teil einer der seitlichen Oberflächen der Packungen, die Informationsbotschaft auf dem unteren Teil der anderen seitlichen Oberfläche anzubringen. Diese gesundheitsbezogenen Warnhinweise müssen mindestens 20 mm breit sein.
 (4) Bei Zigarettenpackungen und Packungen für Tabak zum Selbstdrehen in Form einer Kappenschachtel („shoulder box“) mit Deckel, bei denen die seitlichen Oberflächen bei geöffneter Packung zweigeteilt sind, sind der allgemeine Warnhinweis und die Informationsbotschaft vollständig auf der größeren der beiden Teiloberflächen anzubringen. Der allgemeine Warnhinweis muss auch auf der Innenseite des Deckels erscheinen, die bei geöffneter Packung zu sehen ist. Die seitlichen Oberflächen dieser Art von Packung müssen mindestens 16 mm hoch sein.
+(4a) Bei Packungen für Tabak zum Selbstdrehen in Form von rechteckigen Taschen mit einer Lasche, die die Öffnung bedeckt, sind der allgemeine Warnhinweis und die Informationsbotschaft auf die beiden Flächen zu drucken, die sichtbar werden, wenn die Packung vollständig geöffnet wird. Der allgemeine Warnhinweis und die Informationsbotschaft sind am oberen Rand anzuordnen und müssen 50 % der jeweiligen Flächen einnehmen, auf denen sie gedruckt sind. Zuoberst ist der allgemeine Warnhinweis zu platzieren.
+(4b) Bei Packungen für Tabak zum Selbstdrehen in Form von Standbeuteln sind der allgemeine Warnhinweis und die Informationsbotschaft auf den Bodenflächen des Beutels anzuordnen, die sichtbar werden, wenn der Beutel auf die Rückseite gelegt wird. Der allgemeine Warnhinweis ist auf die Fläche oberhalb der Bodenfalte am Packungsboden, die Informationsbotschaft auf die Fläche unterhalb der Bodenfalte zu drucken. Der allgemeine Warnhinweis und die Informationsbotschaft müssen jeweils 50 % der Flächen einnehmen, auf denen sie gedruckt sind. Die Flächen sind anhand ihrer Abmessungen nach Versiegelung der Ränder zu berechnen.
 (5) Bei Tabak zum Selbstdrehen, der in Beuteln verkauft wird, sind der allgemeine Warnhinweis und die Informationsbotschaft auf jenen Flächen anzubringen, bei denen die volle Sichtbarkeit dieser gesundheitsbezogenen Warnhinweise gewährleistet ist. Bei Tabak zum Selbstdrehen in zylinderförmigen Packungen sind der allgemeine Warnhinweis auf der äußeren und die Information auf der inneren Fläche des Deckels anzubringen.
 (6) Sowohl der allgemeine Warnhinweis als auch die Information müssen jeweils 50 % der Flächen einnehmen, auf denen sie gedruckt werden.
 (7) Der allgemeine Warnhinweis und die Informationsbotschaft nach den Abs. 1 und 2 sind
 - 1. in Helvetika fett schwarz auf weißem Hintergrund zu drucken,
 - 2. der Text hat den größtmöglichen Anteil der für diese Warnhinweise vorgesehenen Fläche einzunehmen, sowie
 - 3. auf der für sie reservierten Fläche zu zentrieren und bei quaderförmigen Packungen und allen Außenverpackungen parallel zur Oberkante der Packung oder Außenverpackung anzubringen.
-(8) Die Bundesministerin oder der Bundesminister für Gesundheit hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen, soweit dies nach Vorgabe eines aufgrund des Art. 9 Abs. 6 der Richtlinie 2014/40/EU erlassenen Rechtsaktes der Europäischen Union erforderlich ist, durch Verordnung nähere Bestimmungen zur Positionierung der allgemeinen Warnhinweise und der Informationsbotschaft für Verpackungen von Tabak zum Selbstdrehen festzulegen.
+(8) Die Bundesministerin oder der Bundesminister für Gesundheit hat, soweit dies nach Vorgabe eines aufgrund des Art. 9 Abs. 6 der Richtlinie 2014/40/EU erlassenen Rechtsaktes der Europäischen Union erforderlich ist, durch Verordnung nähere Bestimmungen zur Positionierung der allgemeinen Warnhinweise und der Informationsbotschaft für Verpackungen von Tabak zum Selbstdrehen festzulegen.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40181086","since":"2016-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
+<!-- {"label":"§ 5a","id":"NOR40279774","since":"2026-08-20","amended_by":"BGBl. I Nr. 68/2026"} -->
 
 **Kombinierte gesundheitsbezogene Warnhinweise für Rauchtabakerzeugnisse**
 § 5a. (1) Jede Packung und jede Außenverpackung von Rauchtabakerzeugnissen hat kombinierte gesundheitsbezogene Warnhinweise zu tragen. Die kombinierten gesundheitsbezogenen Warnhinweise
@@ -133,8 +144,8 @@ www.rauchfrei.at“
   - b) mindestens eine Breite von 52 mm.
 (2) Die kombinierten gesundheitsbezogenen Warnhinweise sind in den Anlagen der gemäß Abs. 4 zu erlassenden Verordnung hinsichtlich technischer Spezifikationen für das Layout, die Gestaltung und die Form der kombinierten gesundheitsbezogenen Warnhinweise in drei Gruppen unterteilt. Jeder kombinierte gesundheitsbezogene Warnhinweis hat bei jeder Marke von Tabakerzeugnissen in gleicher Anzahl aufzuscheinen.
 (3) Die kombinierten gesundheitsbezogenen Warnhinweise sind in drei Gruppen eingeteilt. Jährlich sind aus einer der drei Gruppen, beginnend mit 20. Mai 2016 bis 19. Mai 2017 aus Gruppe 1, 20. Mai 2017 bis 19. Mai 2018 aus Gruppe 2 und vom 20. Mai 2018 bis 19. Mai 2019 aus Gruppe 3 – und dann fortlaufend im Rhythmus Gruppe 1, Gruppe 2, Gruppe 3 wieder jeweils mit 20. Mai beginnend – Bilder auszuwählen, welche bei jeder Marke eines Tabakerzeugnisses in gleicher Anzahl aufzudrucken sind.
-(4) Die Bundesministerin oder der Bundesminister für Gesundheit hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen, soweit dies nach Vorgabe eines aufgrund des Art. 10 Abs. 4 der Richtlinie 2014/40/EU erlassenen Rechtsaktes der Europäischen Union erforderlich ist, durch Verordnung Details hinsichtlich technischer Spezifikationen für das Layout, die Gestaltung und die Form der kombinierten gesundheitsbezogenen Warnhinweise festzulegen, wobei den verschiedenen Formen von Verpackungen Rechnung zu tragen ist.
-(5) Die Bundesministerin oder der Bundesminister für Gesundheit hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen, soweit dies nach Vorgabe eines aufgrund des Art. 10 Abs. 3 der Richtlinie 2014/40/EU erlassenen Rechtsaktes der Europäischen Union erforderlich ist, durch Verordnung Änderungen des Anhanges nach Abs. 1 festzulegen.
+(4) Die Bundesministerin oder der Bundesminister für Gesundheit hat, soweit dies nach Vorgabe eines aufgrund des Art. 10 Abs. 4 der Richtlinie 2014/40/EU erlassenen Rechtsaktes der Europäischen Union erforderlich ist, durch Verordnung Details hinsichtlich technischer Spezifikationen für das Layout, die Gestaltung und die Form der kombinierten gesundheitsbezogenen Warnhinweise festzulegen, wobei den verschiedenen Formen von Verpackungen Rechnung zu tragen ist.
+(5) Die Bundesministerin oder der Bundesminister für Gesundheit hat, soweit dies nach Vorgabe eines aufgrund des Art. 10 Abs. 3 der Richtlinie 2014/40/EU erlassenen Rechtsaktes der Europäischen Union erforderlich ist, durch Verordnung Änderungen des Anhanges nach Abs. 1 festzulegen.
 
 ## § 5b
 <!-- {"label":"§ 5b","id":"NOR40270516","since":"2025-07-24","amended_by":"BGBl. I Nr. 36/2025"} -->
@@ -308,11 +319,28 @@ unter Bedachtnahme auf den jeweiligen Stand der Wissenschaft und Technologie fes
 (3) Für neue oder veränderte pflanzliche Raucherzeugnisse sind die gemäß Abs. 1 vorgeschriebenen Informationen vor dem Inverkehrbringen in elektronischer Form zu übermitteln.
 (4) Das Bundesministerium für Gesundheit hat die gemäß Abs. 1 und 2 erhaltenen Daten auf der Homepage des Bundesministeriums für Gesundheit unter Wahrung der darin enthaltenen Geschäftsgeheimnisse, welche von den Herstellerinnen bzw. Herstellern oder Importeurinnen bzw. Importeuren zu bezeichnen sind, zu veröffentlichen.
 
+## § 8d
+<!-- {"label":"§ 8d","id":"NOR40279793","since":"2026-08-20","amended_by":"BGBl. I Nr. 68/2026"} -->
+
+**Meldung von Inhaltsstoffen tabakfreier Nikotinerzeugnisse und tabakfreier Nikotinersatzerzeugnisse**
+§ 8d. (1) Die Herstellerinnen bzw. Hersteller oder Importeurinnen bzw. Importeure von tabakfreien Nikotinerzeugnissen oder von tabakfreien Nikotinersatzerzeugnissen haben der Bundesministerin oder dem Bundesminister für Gesundheit jegliche derartige Erzeugnisse, die sie in Verkehr zu bringen beabsichtigen zu melden. Die Meldung muss in elektronischer Form mindestens sechs Monate vor dem beabsichtigten Inverkehrbringen erfolgen. Das Produkt darf frühestens sechs Monate nach der Meldung in Verkehr gebracht werden.
+(2) Die Meldung gemäß Abs. 1 muss die folgenden Angaben enthalten:
+- 1. den Namen und die Kontaktangaben der Herstellerin bzw. des Herstellers, einer verantwortlichen juristischen oder natürlichen Person in der Europäischen Union und gegebenenfalls der Importeurin bzw. des Importeurs, die bzw. der das Erzeugnis in die Europäische Union einführt, um den zuständigen Behörden die Wahrnehmung ihrer Aufsichts- und Kontrollaufgaben zu ermöglichen,
+- 2. eine Liste aller Inhaltsstoffe, unter Angabe der Mengen, die in dem Erzeugnis enthalten sind,
+- 3. toxikologische Daten bezüglich der Inhaltsstoffe, insbesondere unter Bezugnahme auf ihre Auswirkungen auf die Gesundheit der Verbraucherinnen und Verbraucher bei Konsum und unter Berücksichtigung insbesondere aller etwaigen suchterzeugenden Wirkungen,
+- 4. bei nikotinhältigen Erzeugnissen Informationen über die Nikotindosis und -aufnahme bei Konsum unter normalen oder vernünftigerweise vorhersehbaren Bedingungen,
+- 5. eine Erklärung, dass die Herstellerin bzw. der Hersteller und die Importeurin bzw. der Importeur die volle Verantwortung für die Qualität und Sicherheit des Erzeugnisses tragen, wenn es in Verkehr gebracht und unter normalen oder vernünftigerweise vorhersehbaren Bedingungen gebraucht wird.
+(3) Werden Inhaltsstoffe oder deren Mengen verändert, ist dies von den Herstellerinnen bzw. Herstellern oder Importeurinnen bzw. Importeuren der Bundesministerin oder dem Bundesminister für Gesundheit sechs Monate vor dem beabsichtigten Inverkehrbringen des veränderten Erzeugnisses zu melden.
+(4) Die Bundesministerin oder der Bundesminister für Gesundheit kann bei einer unvollständigen oder fehlerhaften Meldung gemäß Abs. 1 die fehlenden Unterlagen oder Richtigstellungen unter Setzung einer angemessenen Nachfrist verlangen.
+(5) Die Bundesministerin oder der Bundesminister für Gesundheit hat auf der Website des Bundesministeriums die gemäß Abs. 2 bis 4 erhaltenen Informationen zu Transparenzzwecken so zu veröffentlichen, dass Geschäftsgeheimnisse vertraulich bleiben.
+(6) Die Bundesministerin oder der Bundesminister für Gesundheit hat die gemäß Abs. 1 oder 3 erhaltenen Daten auf der Website des Bundesministeriums unter Wahrung der darin enthaltenen Geschäftsgeheimnisse, welche von den Herstellerinnen bzw. Herstellern oder Importeurinnen bzw. Importeuren zu bezeichnen sind, zu veröffentlichen.
+(7) § 10a Abs. 6a und 7 gilt.
+
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40181077","since":"2016-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
+<!-- {"label":"§ 9","id":"NOR40279777","since":"2026-08-20","amended_by":"BGBl. I Nr. 68/2026"} -->
 
 **Kontrolle**
-§ 9. (1) Die Bundesministerin oder der Bundesminister für Gesundheit hat die Einhaltung der §§ 4 bis 4c, 8 bis 8c und 10 bis 10f durch besonders geschulte Organe mit einschlägigen Kenntnissen der Warenkunde und der einschlägigen Rechtsvorschriften zu überwachen. Die Bundesministerin oder der Bundesminister für Gesundheit kann sich dabei der Mitwirkung der Österreichischen Agentur für Gesundheit- und Ernährungssicherheit GmbH bedienen und insbesondere Kontrollorgane aus dem Kreis der Beschäftigten der Agentur bestellen.
+§ 9. (1) Die Bundesministerin oder der Bundesminister für Gesundheit hat die Einhaltung der §§ 4 bis 6, 8 bis 8d, 10 bis 10f und 10h bis 10i durch besonders geschulte Organe mit einschlägigen Kenntnissen der Warenkunde und der einschlägigen Rechtsvorschriften zu überwachen. Die Bundesministerin oder der Bundesminister für Gesundheit kann sich dabei der Mitwirkung der Österreichischen Agentur für Gesundheit- und Ernährungssicherheit GmbH bedienen und insbesondere Kontrollorgane aus dem Kreis der Beschäftigten der Agentur bestellen.
 (2) Jede Herstellerin bzw. jeder Hersteller bzw. jene natürliche oder juristische Person, welche das betreffende Produkt in Österreich in Verkehr bringt, hat der Österreichischen Agentur für Gesundheit und Ernährungssicherheit GmbH einmal pro Jahr auf Verlangen Exemplare jedes Produktes zum Zwecke der behördlichen Überprüfung zu übersenden.
 (3) Die Kontrollorgane sind darüber hinaus befugt, Betriebe von Herstellerinnen bzw. Herstellern oder Importeurinnen bzw. Importeuren von Tabakerzeugnissen und verwandten Erzeugnissen und sonstige Betriebe, durch die Tabakerzeugnisse und verwandte Erzeugnisse in Verkehr gebracht werden, zu besichtigen, Produktions- und Vertriebszwecken dienende Aufzeichnungen einzusehen sowie Proben von Tabakerzeugnissen und verwandten Erzeugnissen in einem zur Überprüfung erforderlichen Ausmaß zu ziehen.
 (4) Diese Amtshandlungen sind außer bei Gefahr im Verzug während der Betriebszeiten durchzuführen. Die Kontrollorgane haben darauf Bedacht zu nehmen, dass jede nicht unbedingt erforderliche Störung oder Behinderung des Betriebes vermieden wird.
@@ -320,18 +348,20 @@ unter Bedachtnahme auf den jeweiligen Stand der Wissenschaft und Technologie fes
 (6) Eine gemäß Abs. 3 entnommene Probe ist, soweit dies der Natur nach möglich ist und dadurch nicht ihre einwandfreie Beurteilung gefährdet wird, in zwei gleiche Teile zu teilen, welche amtlich zu verschließen sind. Ein Teil der Probe ist, soweit dies zur Durchführung eines ordnungsgemäßen Ermittlungsverfahrens erforderlich ist, der amtlichen Prüfung zuzuführen, der zweite Teil verbleibt zu Beweiszwecken bei der Betriebsinhaberin bzw. dem Betriebsinhaber. Der Betriebsinhaberin bzw. dem Betriebsinhaber ist eine Bestätigung über die Probenziehung auszufolgen. Diese Bestätigung ist gebührenfrei.
 (7) Bei Nichtübereinstimmung der Probe mit den Angaben der Herstellerin bzw. des Herstellers oder der Inverkehrbringerin bzw. des Inverkehrbringers trägt die Herstellerin bzw. der Hersteller oder die Importeurin bzw. der Importeur die Kosten.
 (8) Für die entnommene amtliche Probe ist auf Verlangen der bzw. des Verfügungsberechtigten eine Entschädigung vom Bund zu leisten, sofern der Wert der Probe 150 € – bezogen auf den Einstandswert der Ware – übersteigt. Die Entschädigung entfällt, wenn es auf Grund dieser Probe zu einer Bestrafung oder Verurteilung gekommen oder auf den Verfall der betreffenden Ware erkannt worden ist. Eine Entschädigung für Gegenproben ist ausgeschlossen.
-(9) Die Bundesministerin bzw. der Bundesminister für Gesundheit hat im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Finanzen durch Verordnung eine kostendeckende Jahresgebühr auf Basis der Verkaufszahlen von verwandten Erzeugnissen und Tabakerzeugnissen des vorangegangen Wirtschaftsjahres unter Berücksichtigung des tatsächlichen finanziellen Aufwands für Kontrolltätigkeiten aus dem Vorjahr und des voraussichtlichen finanziellen Aufwands für Kontrolltätigkeiten angemessen und marktkonform festzulegen. Vor Erlassung einer Verordnung ist der Wirtschaftskammer Österreich Gelegenheit zur Stellungnahme zu geben. Diese Gebühr deckt die nach Maßgabe dieses Bundesgesetzes und der auf dessen Grundlage erlassenen Verordnungen zu erfüllenden Aufgaben, insbesondere hinsichtlich Meldetätigkeiten, Kontrolltätigkeiten, Datenanalyse und -bewertung, Laboruntersuchungen, Risikobewertung und Bewertung von Studien. Nicht von der Jahresgebühr miterfasst sind die Kosten für die Zulassung gemäß § 10a.
+(8a) Mitarbeiterinnen oder Mitarbeiter des Büros für Tabakkoordination nach § 6e des Gesundheits- und Ernährungssicherheitsgesetzes, BGBl. I Nr. 63/2002, sind befugt, unter falscher Identität Produktproben insbesondere im Wege des Fernabsatzes zu erwerben, zu analysieren und ihre Nichtkonformität festzustellen.
+(8b) Wird bei einer Kontrolle festgestellt oder erhält die Bundesministerin oder der Bundesminister für Gesundheit sonst davon Kenntnis, dass ein Erzeugnis nach diesem Bundesgesetz eine ernste Gefahr für die menschliche Gesundheit darstellen könnte, hat sie oder er geeignete vorläufige Maßnahmen zu ergreifen. Geeignete vorläufige Maßnahmen sind befristete Inverkehrbringungsverbote sowie die Beschlagnahme. Sofern mit gelinderen Maßnahmen der Schutz der menschlichen Gesundheit nicht sichergestellt werden kann, kann der Verfall der Waren ausgesprochen werden.
+(9) Die Bundesministerin bzw. der Bundesminister für Gesundheit hat im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Finanzen durch Verordnung eine kostendeckende Jahresgebühr auf Basis der Verkaufszahlen von verwandten Erzeugnissen und Tabakerzeugnissen des vorangegangen Wirtschaftsjahres unter Berücksichtigung des tatsächlichen finanziellen Aufwands für Kontrolltätigkeiten aus dem Vorjahr und des voraussichtlichen finanziellen Aufwands für Kontrolltätigkeiten angemessen und marktkonform festzulegen. Vor Erlassung einer Verordnung ist der Wirtschaftskammer Österreich Gelegenheit zur Stellungnahme zu geben. Diese Gebühr deckt die nach Maßgabe dieses Bundesgesetzes und der auf dessen Grundlage erlassenen Verordnungen zu erfüllenden Aufgaben, insbesondere hinsichtlich Meldetätigkeiten, Kontrolltätigkeiten, Datenanalyse und -bewertung, Laboruntersuchungen, Risikobewertung und Bewertung von Studien.
 (10) Die Jahresgebühr wird auf der Homepage der Österreichischen Agentur für Gesundheit und Ernährungssicherheit GmbH veröffentlicht. Die Evaluierung als Grundlage für die Anpassung findet erstmals mit 31. August 2018 statt und ist jährlich wiederkehrend unter Berücksichtigung des tatsächlichen finanziellen Aufwands für Kontrolltätigkeiten aus dem Vorjahr durchzuführen. Die erstmalige Errechnung der Jahresgebühr ist von den Herstellerinnen bzw. Herstellern oder Importeurinnen bzw. Importeuren aufgrund nachgewiesener Verkaufszahlen des Vorjahres zu ermitteln und an die Österreichische Agentur für Gesundheit und Ernährungssicherheit GmbH zu übermitteln.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40181078","since":"2016-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
+<!-- {"label":"§ 10","id":"NOR40279778","since":"2026-08-20","amended_by":"BGBl. I Nr. 68/2026"} -->
 
 **Amtliche Untersuchung**
 § 10. (1) Gemäß § 9 entnommene Proben sind, soweit dies zur Durchführung eines ordentlichen Ermittlungsverfahrens erforderlich ist, insbesondere darauf zu untersuchen, ob
 - 1. sie den §§ 4 und 4a und den auf ihrer Grundlage erlassenen Verordnungen entsprechen,
 - 2. bei der Herstellung der gemäß § 4b erlassenen Verordnung entsprochen wurde,
-- 3. den Anforderungen der §§ 8a bis 8c, sowie 10a bis 10f entsprochen wurde, und
-- 4. die Packungen der Tabakerzeugnisse und verwandten Erzeugnisse den Anforderungen der §§ 5 bis 6 entsprechen.
+- 3. den Anforderungen der §§ 8a bis 8d, 10a bis 10f und 10h bis 10i entsprochen wurde, und
+- 4. die Packungen der Tabakerzeugnisse und verwandten Erzeugnisse den Anforderungen der §§ 5 bis 6, 10c, 10f und 10h bis 10i entsprechen.
 (2) Das Bundesministerium für Gesundheit hat mit der Begutachtung und Untersuchung von Tabakerzeugnissen und verwandten Erzeugnissen gemäß Abs. 1
 - 1. die Agentur für Gesundheit und Ernährungssicherheit GmbH, oder
 - 2. vergleichbare inländische oder ausländische Einrichtungen, die jene Anforderungen erfüllen, die der ISO 17025:2005 entsprechen,
@@ -339,7 +369,7 @@ zu beauftragen.
 (3) Keine der in Abs. 2 genannten Einrichtungen darf im Besitz oder unter direkter oder indirekter Kontrolle der Tabakindustrie stehen.
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR40273291","since":"2026-01-01","amended_by":"BGBl. I Nr. 109/2025"} -->
+<!-- {"label":"§ 10a","id":"NOR40279779","since":"2026-08-20","amended_by":"BGBl. I Nr. 68/2026"} -->
 
 **Meldung neuartiger Tabakerzeugnisse**
 § 10a. (1) Die Herstellerinnen bzw. Hersteller oder Importeurinnen bzw. Importeure von neuartigen Tabakerzeugnissen haben der Bundesministerin oder dem Bundesminister für Gesundheit alle neuartigen Tabakerzeugnisse, die sie in Verkehr zu bringen beabsichtigen, zu melden. Die Meldung muss in elektronischer Form mindestens sechs Monate vor dem beabsichtigten Inverkehrbringen erfolgen und eine detaillierte Beschreibung des gemeldeten neuartigen Tabakerzeugnisses sowie eine Gebrauchsanweisung dafür und Informationen über Inhaltsstoffe und Emissionen gemäß § 8 enthalten. Das Produkt darf frühestens sechs Monate nach der Meldung in Verkehr gebracht werden.
@@ -351,10 +381,14 @@ zu beauftragen.
 (4) Die Bundesministerin oder der Bundesminister für Gesundheit kann bei einer unvollständigen oder fehlerhaften Meldung gemäß Abs. 1 die fehlenden Unterlagen oder Richtigstellungen unter Setzung einer angemessenen Nachfrist verlangen.
 (5) Die Bundesministerin oder der Bundesminister für Gesundheit hat der Europäischen Kommission alle gemäß Abs. 1 bis 4 erhaltenen Informationen elektronisch zur Verfügung zu stellen.
 (6) Neuartige Tabakerzeugnisse, die in Verkehr gebracht werden, müssen den Anforderungen dieses Bundesgesetzes genügen. Welche Bestimmungen dieses Bundesgesetzes auf neuartige Tabakerzeugnisse anwendbar sind, richtet sich danach, ob diese Erzeugnisse unter die Definition der rauchlosen Tabakerzeugnisse oder der Rauchtabakerzeugnisse fallen.
+(6a) Der Bundesministerin oder dem Bundesminister für Gesundheit sind jährlich spätestens bis zum 31. Mai des Folgejahres von den Herstellerinnen bzw. Herstellern und Importeurinnen bzw. Importeuren von neuartigen Tabakerzeugnissen folgende Informationen vorzulegen:
+- 1. umfassende Daten über die Verkaufsmengen, aufgeschlüsselt nach Markennamen und Art des Erzeugnisses,
+- 2. Informationen über die Präferenzen verschiedener Verbraucherinnen- bzw. Verbrauchergruppen, einschließlich junger Menschen, Nichtraucher bzw. Nichtraucherinnen und der wichtigsten Kategorien derzeitiger Nutzerinnen bzw. Nutzer,
+- 3. Zusammenfassungen aller diesbezüglich durchgeführten Marktstudien, einschließlich einer englischen Übersetzung.
 (7) Die Kosten der Meldung sind von den Meldepflichtigen zu tragen. Die Bundesministerin oder der Bundesminister für Gesundheit hat im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung nähere Bestimmungen hinsichtlich der kostendeckenden Gebühren für das Meldeverfahren zu erlassen.
 
 ## § 10b
-<!-- {"label":"§ 10b","id":"NOR40203729","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 10b","id":"NOR40279780","since":"2026-08-20","amended_by":"BGBl. I Nr. 68/2026"} -->
 
 **Inverkehrbringen elektronischer Zigaretten**
 § 10b. (1) Die Bestimmungen für elektronische Zigaretten und deren Nachfüllbehälter im Sinne dieses Bundesgesetzes beziehen sich nicht auf jene Produkte, die einer Genehmigungspflicht gemäß der Richtlinie 2001/83/EG zur Schaffung eines Gemeinschaftskodexes für Humanarzneimittel, ABl. Nr. L 311 vom 28.11.2001 S. 67 oder den Anforderungen der Richtlinie 93/42/EWG über Medizinprodukte, ABl. Nr. L 169 vom 12.07.1993 S. 1, zuletzt geändert durch die Richtlinie 2007/47/EG, ABl. Nr. L 247 vom 21.09.2007 S. 21 unterliegen.
@@ -371,20 +405,25 @@ zu beauftragen.
 (5) Das Bundesministerium für Gesundheit hat auf seiner Homepage die gemäß der Abs. 2 bis 4 erhaltenen Informationen zu Transparenzzwecken so zu veröffentlichen, dass Geschäftsgeheimnisse vertraulich bleiben.
 (6) Auf Antrag der Europäischen Kommission und auch anderer Mitgliedstaaten der Europäischen Union hat das Bundesministerium für Gesundheit dieser bzw. diesen alle erhaltenen Informationen – unter Wahrung von Betriebs- und Geschäftsgeheimnissen – zur Verfügung zu stellen.
 (7) Für elektronische Zigaretten gilt, dass
-- 1. nikotinhältige Flüssigkeiten nur in eigens dafür vorgesehenen Nachfüllbehältern mit einem Volumen von höchstens 10 ml bzw. in elektronischen Einwegzigaretten oder in Einwegkartuschen in Verkehr gebracht werden dürfen, wobei die Kartuschen oder Tanks ein Volumen von höchstens 2 ml haben dürfen,
-- 2. die nikotinhältige Flüssigkeit einen Nikotingehalt von höchstens 20 mg/ml aufweisen darf,
-- 3. die nikotinhältige Flüssigkeit keinen der in § 8b Abs. 2 oder 3 angeführten Zusatzstoffe enthalten darf,
-- 4. bei der Herstellung der nikotinhältigen und nikotinfreien Flüssigkeit nur Inhaltsstoffe von hoher Reinheit verwendet werden dürfen. Andere Stoffe als die in der Liste gemäß Abs. 3 Z 2 genannten Inhaltsstoffe dürfen in der Flüssigkeit nur in Spuren vorhanden sein, wenn ihr Vorhandensein während der Herstellung technisch unvermeidbar ist,
-- 5. außer Nikotin bei nikotinhältigen Flüssigkeiten nur Inhaltsstoffe verwendet werden dürfen, die in erhitzter oder nicht erhitzter Form kein Risiko für die menschliche Gesundheit darstellen,
+- 1. nikotinhaltige Liquids nur in eigens dafür vorgesehenen Nachfüllbehältern mit einem Volumen von höchstens 10 ml oder in Einwegkartuschen in Verkehr gebracht werden dürfen, wobei die Kartuschen oder Tanks ein Volumen von höchstens 2 ml haben dürfen,
+    - (Anm.: 1a.) nicht nikotinhaltige Liquids nur in eigens dafür vorgesehenen Nachfüllbehältern mit einem Volumen von höchstens 10ml, oder in eigens dafür vorgesehenen Nachfüllbehältern mit einem Volumen von höchstens 120 ml Volumen und 10 ml vorgefülltem Liquid, oder in Einwegkartuschen in Verkehr gebacht werden dürfen, wobei die Kartuschen oder Tanks ein Volumen von höchstens 2 ml haben dürfen,
+    - (Anm.: 1b.) Nachfüllbehälter für Basisstoffe für die Herstellung von Liquids, die üblicherweise auch zu anderen Zwecken als solche Basisstoffe eingesetzt werden, (insbesondere Propylenglykol oder Glyzerin – Propan1,2,3triol) von den Bestimmungen des § 10b Abs. 7 Z 1a ausgenommen sind,
+- 2. nikotinhältige Liquids einen Nikotingehalt von höchstens 20 mg/ml aufweisen dürfen,
+- 3. Liquids keinen der in § 8b Abs. 2 oder 3 angeführten Zusatzstoffe enthalten dürfen,
+- 4. bei der Herstellung der Liquids nur Inhaltsstoffe von hoher Reinheit verwendet werden dürfen. Andere Stoffe als die in der Liste gemäß Abs. 3 Z 2 genannten Inhaltsstoffe dürfen in der Flüssigkeit nur in Spuren vorhanden sein, wenn ihr Vorhandensein während der Herstellung technisch unvermeidbar ist,
+- 5. außer Nikotin bei nikotinhältigen Liquids nur Inhaltsstoffe verwendet werden dürfen, die in erhitzter oder nicht erhitzter Form kein Risiko für die menschliche Gesundheit darstellen,
 - 6. die elektronischen Zigaretten Nikotindosen auf einem gleichmäßigen Niveau unter normalen Gebrauchsbedingungen abzugeben haben,
 - 7. die elektronischen Zigaretten und Nachfüllbehälter kinder- und manipulationssicher sowie bruch- und auslaufsicher zu sein haben und über einen Mechanismus für eine auslauffreie Nachfüllung verfügen müssen.
+(8) Nachfüllbare elektronische Zigaretten und Nachfüllbehälter dürfen nur in Verkehr gebracht werden, wenn sie einen Mechanismus für das Nachfüllen der elektronischen Zigarette aufweisen, der
+- 1. über einen sicher befestigten Ausgießer von mindestens 9 mm Länge verfügt, welcher dünner ist als die Öffnung des Tanks der elektronischen Zigarette, für die er verwendet wird, und bequem dort hineinpasst, und der über einen Durchflussbegrenzungsmechanismus verfügt, welcher in senkrechter Stellung und bei atmosphärischem Druck bei 20 °C ± 5 °C höchstens 20 Tropfen Nachfüllflüssigkeit pro Minute abgibt, oder
+- 2. über ein Andocksystem verfügt, das nur dann Nachfüllflüssigkeit in die elektronische Zigarette abgibt, wenn die elektronische Zigarette und der Nachfüllbehälter miteinander verbunden sind.
 
 ## § 10c
-<!-- {"label":"§ 10c","id":"NOR40181099","since":"2016-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
+<!-- {"label":"§ 10c","id":"NOR40279781","since":"2026-08-20","amended_by":"BGBl. I Nr. 68/2026"} -->
 
 **Details zur Verpackung elektronischer Zigaretten**
-§ 10c. (1) Packungen mit elektronischen Zigaretten und Nachfüllbehältern ist ein Beipackzettel mit folgenden Informationen beizulegen:
-- 1. Gebrauchs- und Aufbewahrungsanweisungen für das Produkt, einschließlich eines Hinweises, dass das Erzeugnis nicht für den Gebrauch durch Kinder, Jugendliche und Nichtraucherinnen und Nichtraucher empfohlen wird,
+§ 10c. (1) Packungen mit elektronischen Zigaretten und Nachfüllbehältern ist ein Beipackzettel in deutscher Sprache mit folgenden Informationen beizulegen:
+- 1. Gebrauchs- und Aufbewahrungsanweisungen für das Produkt, einschließlich eines Hinweises, dass das Erzeugnis nicht für den Gebrauch durch Kinder, Jugendliche und Nichtraucherinnen und Nichtraucher empfohlen wird. Die Gebrauchsanweisungen müssen geeignete Nachfüllanweisungen und Diagramme umfassen. Bei nachfüllbaren elektronischen Zigaretten und bei Nachfüllbehältern mit einem Nachfüllmechanismus gemäß § 10b Abs. 8 Z 1 ist die Breite des Ausgießers oder der Tanköffnung in den Gebrauchsanweisungen so anzugeben, dass die Verbraucher und Verbraucherinnen feststellen können, ob Nachfüllbehälter und elektronische Zigarette miteinander kompatibel sind. Bei nachfüllbaren elektronischen Zigaretten und bei Nachfüllbehältern mit einem Nachfüllmechanismus gemäß § 10b Abs. 8 Z 2 ist in den Gebrauchsanweisungen anzugeben, welche Andocksysteme mit diesen elektronischen Zigaretten und diesen Nachfüllbehältern kompatibel sind,
 - 2. Gegenanzeigen,
 - 3. Warnungen für spezielle Risikogruppen,
 - 4. mögliche schädliche Auswirkungen,
@@ -442,13 +481,48 @@ zu beauftragen.
 (5) Es ist verboten, Packungen und Außenverpackungen zu verwenden, die den Eindruck eines wirtschaftlichen Vorteils erwecken (z. B. durch aufgedruckte Gutscheine, Ermäßigungen, 2-für-1-Angebote, kostenlose Abgabe).
 
 ## § 10g
-<!-- {"label":"§ 10g","id":"NOR40181103","since":"2016-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
+<!-- {"label":"§ 10g","id":"NOR40279782","since":"2026-08-20","amended_by":"BGBl. I Nr. 68/2026"} -->
 
 **Gebühren**
-§ 10g. Gebühren gemäß der §§ 9 Abs. 9 und 10a Abs. 7 Z 1 fließen der Österreichischen Agentur für Gesundheit und Ernährungssicherheit GmbH zu.
+§ 10g. Gebühren gemäß der §§ 9 Abs. 9 und 10a Abs. 7 fließen der Österreichischen Agentur für Gesundheit und Ernährungssicherheit GmbH zu.
+
+## § 10h
+<!-- {"label":"§ 10h","id":"NOR40279794","since":"2026-08-20","amended_by":"BGBl. I Nr. 68/2026"} -->
+
+**Tabakfreie Nikotinerzeugnisse**
+§ 10h. (1) Jedes tabakfreie Nikotinerzeugnis muss in einer Packung in Verkehr gebracht werden.
+(2) Jede Packung und jede Außenverpackung hat den gesundheitsbezogenen Warnhinweis „Dieses Produkt enthält Nikotin, einen Stoff, der sehr stark abhängig macht. Es wird nicht für den Gebrauch durch Nichtraucher empfohlen.“ und die Informationsbotschaft „Dieses Produkt ist nicht zum Konsum für Kinder und Jugendliche bestimmt.“ zu enthalten.
+(3) Der gesundheitsbezogene Warnhinweis und die Informationsbotschaft sind an der Seite oder am Boden jeder Packung und Außenverpackung unablösbar anzubringen und müssen klar und deutlich sichtbar sein.
+(4) Jede Packung und jede Außenverpackung hat
+- 1. eine Liste sämtlicher Inhaltsstoffe des Erzeugnisses in absteigender Rangfolge ihres Gewichts, wobei jedoch Inhaltsstoffe mit einem Anteil von mehr als 0,1 % der fertigen Formulierung auf jeden Fall anzugeben sind,
+- 2. das Gewicht der einzelnen Konsumeinheit,
+- 3. die Angabe des Nikotingehalts in Milligramm pro Gramm einer Konsumeinheit,
+- 4. die Nummer der Herstellungscharge und
+- 5. Kontaktinformationen der Herstellerin bzw. des Herstellers,
+zu enthalten.
+(5) Die Packung und die Außenverpackung von tabakfreien Nikotinerzeugnissen dürfen keine der in § 5d genannten Elemente oder Merkmale enthalten, wobei entgegen § 5d Abs. 1 Z 1 Informationen zum Nikotingehalt gemäß Abs. 4 Z 3 anzugeben sind.
+(6) Aromastoffe dürfen nur in der Liste der Inhaltsstoffe angegeben werden.
+(7) Tabakfreie Nikotinerzeugnisse dürfen eine Gesamtmasse von 1,6 Gramm pro Konsumeinheit nicht überschreiten und maximal 16,6 Milligramm Nikotin pro Gramm enthalten.
+(8) Das Inverkehrbringen von tabakfreien Nikotinerzeugnissen, welche die in § 8b Abs. 2 Z 5 angeführten Zusatzstoffe enthalten, ist verboten.
+
+## § 10i
+<!-- {"label":"§ 10i","id":"NOR40279795","since":"2026-08-20","amended_by":"BGBl. I Nr. 68/2026"} -->
+
+**Tabakfreie Nikotinersatzerzeugnisse**
+§ 10i. (1) Jedes tabakfreie Nikotinersatzerzeugnis muss in einer Packung in Verkehr gebracht werden.
+(2) Jede Packung und jede Außenverpackung hat den gesundheitsbezogenen Warnhinweis „Der Gebrauch dieses Produktes kann gesundheitliche Schäden verursachen.“ und die Informationsbotschaft „Dieses Produkt ist nicht zum Konsum für Kinder und Jugendliche bestimmt.“ zu enthalten.
+(3) Der gesundheitsbezogene Warnhinweis und die Informationsbotschaft sind an der Seite oder am Boden jeder Packung und Außenverpackung unablösbar anzubringen und müssen klar und deutlich sichtbar sein.
+(4) Jede Packung und jede Außenverpackung hat
+- 1. eine Liste sämtlicher Inhaltsstoffe des Erzeugnisses in absteigender Rangfolge ihres Gewichts, wobei jedoch Inhaltsstoffe mit einem Anteil von mehr als 0,1 % der fertigen Formulierung auf jeden Fall anzugeben sind,
+- 2. das Gewicht der einzelnen Konsumeinheit,
+- 3. die Nummer der Herstellungscharge und
+- 4. Kontaktinformationen der Herstellerin bzw. des Herstellers,
+zu enthalten.
+(5) Die Packung und die Außenverpackung von tabakfreien Nikotinersatzerzeugnissen dürfen keine der in § 5d genannten Elemente oder Merkmale enthalten.
+(6) Aromastoffe dürfen nur in der Liste der Inhaltsstoffe angegeben werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40181079","since":"2016-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
+<!-- {"label":"§ 11","id":"NOR40279799","since":"2026-08-20","amended_by":"BGBl. I Nr. 68/2026"} -->
 
 **Werbung und Sponsoring**
 § 11. (1) Werbung und Sponsoring für Tabakerzeugnisse und verwandte Erzeugnisse sind verboten.
@@ -459,7 +533,7 @@ zu beauftragen.
 - 2. Presse und andere gedruckte Veröffentlichungen, die in Drittländern gedruckt und herausgegeben werden, sofern diese Veröffentlichungen nicht hauptsächlich für den Markt der Europäischen Union bestimmt sind;
 - 3. die Darbietung der zum Verkauf angebotenen Tabakerzeugnisse und verwandten Erzeugnisse sowie Preisangaben für diese Tabakerzeugnisse und verwandte Erzeugnisse an allen zum Verkauf von Tabakerzeugnissen oder verwandten Erzeugnissen befugten Stellen;
 - 4. Werbung durch Tabaktrafikantinnen und Tabaktrafikanten für Tabakerzeugnisse gemäß § 39 Abs. 1 Tabakmonopolgesetz, BGBl. Nr. 830/1995, sowie Werbung für verwandte Erzeugnisse nach § 1 Z 1e in Trafiken und im darauf spezialisierten Fachhandel.
-(5) Werbung für Tabakerzeugnisse gemäß Abs. 4 Z 4 ist mit deutlich lesbarem textlichen Warnhinweis gemäß § 5 Abs. 1 oder 2 in schwarzer Schrift und auf weißem Hintergrund in Gesamtgröße von 10 % des jeweiligen Werbemittels zu versehen, der die Gesundheitsschädlichkeit des Tabakkonsums zu beinhalten hat.
+- (5) 1. Werbung für Tabakerzeugnisse gemäß Abs. 4 Z 4 ist mit deutlich lesbarem textlichen Warnhinweis gemäß § 5 Abs. 1 oder 2 bei Rauchtabakerzeugnissen und gemäß § 5c Abs. 1 bei rauchlosen Tabakerzeugnissen in schwarzer Schrift und auf weißem Hintergrund in Gesamtgröße von 10 % des jeweiligen Werbemittels zu versehen, der die Gesundheitsschädlichkeit des Tabakkonsums zu beinhalten hat.
 (6) Die Ausnahme gemäß Abs. 4 Z 4 gilt nicht hinsichtlich der Werbung für:
 - 1. filterlose Zigaretten;
 - 2. Tabakerzeugnisse unter Verwendung von Aussagen, Aufmachungen oder Darstellungen, durch die der Eindruck hervorgerufen wird, dass der Genuss von Tabakerzeugnissen gesundheitlich unbedenklich sei;
@@ -468,10 +542,10 @@ zu beauftragen.
 - 5. Tabakerzeugnisse unter Verwendung von Comics;
 - 6. Tabakerzeugnisse durch Verteilung von im Zusammenhang mit Tabakerzeugnissen stehenden Werbeartikeln an Kinder und Jugendliche oder mit Werbeartikeln, die üblicherweise für diese bestimmt sind.
 (7) Jede verbilligte Abgabe, Gratisverteilung und Zusendung von Tabakerzeugnissen und verwandten Erzeugnissen mit dem Ziel der direkten oder indirekten Verkaufsförderung ist verboten.
-(8) Ausgenommen vom Verbot des Abs. 7 ist die stückweise Gratisabgabe von Tabakerzeugnissen an Raucherinnen bzw. Raucher, die das 18. Lebensjahr vollendet haben, in Tabaktrafiken anlässlich der Neueinführung einer Marke innerhalb eines Zeitraums von sechs Monaten nach erstmaligem Inverkehrbringen dieser Marke.
+(8) Ausgenommen vom Verbot des Abs. 7 ist die stückweise Gratisabgabe von Tabakerzeugnissen und von verwandten Erzeugnissen an Raucherinnen bzw. Raucher, die das 18. Lebensjahr vollendet haben, in Tabaktrafiken anlässlich der Neueinführung einer Marke innerhalb eines Zeitraums von sechs Monaten nach erstmaligem Inverkehrbringen dieser Marke.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40216550","since":"2019-11-01","amended_by":"BGBl. I Nr. 66/2019"} -->
+<!-- {"label":"§ 12","id":"NOR40279784","since":"2026-08-20","amended_by":"BGBl. I Nr. 68/2026"} -->
 
 **Umfassender Nichtraucherinnen- und Nichtraucherschutz**
 § 12. (1) Rauchverbot gilt in Räumen für
@@ -482,25 +556,27 @@ zu beauftragen.
 (2) Rauchverbot gilt auch in Mehrzweckhallen bzw. Mehrzweckräumen. Miterfasst sind auch nicht ortsfeste Einrichtungen, insbesondere Festzelte.
 (3) Rauchverbot gilt auch in Räumen, in denen Vereinstätigkeiten im Beisein von Kindern und Jugendlichen ausgeübt werden, sowie in Räumen, in denen Vereine Veranstaltungen, auch ohne Gewinnerzielungsabsicht, abhalten. Es ist dabei unbeachtlich, ob der Zutritt nur auf einen im Vorhinein bestimmten Personenkreis beschränkt ist. Darüber hinaus gilt Rauchverbot für Vereine dann, wenn durch die Vereinsaktivitäten eine Umgehung der Bestimmungen gemäß Abs. 1 oder 2 erfolgt.
 (4) Rauchverbot gilt auch für geschlossene öffentliche und private Verkehrsmittel zur entgeltlichen oder gewerblichen Personenbeförderung. Dies gilt auch in nicht der entgeltlichen oder gewerblichen Personenbeförderung dienenden Verkehrsmitteln, wenn sich im Fahrzeug eine Person befindet, die das 18. Lebensjahr noch nicht vollendet hat.
-(5) Die Regelungen des Rauchverbotes im Sinne dieser Bestimmung erstrecken sich auch auf die Verwendung von verwandten Erzeugnissen und von Wasserpfeifen.
+(5) Die Regelungen des Rauchverbotes im Sinne dieser Bestimmung erstrecken sich auch auf die Verwendung von verwandten Erzeugnissen, die mittels Verbrennungsprozesses oder Inhalation konsumiert werden, und von Wasserpfeifen.
 (6) Abs. 1 bis 5 gelten nicht in ausschließlich privaten Zwecken dienenden Räumen.
+(7) Auf im Freien befindlichen öffentlichen Spielplätzen, die Freizeitaktivitäten von Kindern oder Jugendlichen dienen und dauerhaft als solche abgegrenzt und gekennzeichnet sind, ist das Wegwerfen von Tabakerzeugnissen und verwandten Erzeugnissen einschließlich deren Zubehör und deren Abfallprodukte verboten.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40173514","since":"2018-05-01","amended_by":"BGBl. I Nr. 101/2015"} -->
+<!-- {"label":"§ 13","id":"NOR40279785","since":"2026-08-20","amended_by":"BGBl. I Nr. 68/2026"} -->
 
 **Nichtraucherinnen- und Nichtraucherschutz in sonstigen Räumen öffentlicher Orte**
 § 13. (1) Sofern nicht arbeitsrechtliche Bestimmungen ein Rauchverbot vorsehen oder Räume von § 12 erfasst sind, gilt ein Rauchverbot auch in sonstigen Räumen öffentlicher Orte, doch kann in den allgemein zugänglichen Bereichen ein Nebenraum als Raucherraum eingerichtet werden, sofern gewährleistet ist, dass aus diesem Nebenraum weder Tabakrauch in den mit Rauchverbot belegten Bereich dringt, noch das Rauchverbot dadurch umgangen wird.
 (2) In Hotels und vergleichbaren Beherbergungsbetrieben gilt Rauchverbot. In den allgemein zugänglichen Bereichen kann, falls nicht § 12 Abs. 1 bis 3 zur Anwendung kommt, ein Nebenraum als Raucherraum eingerichtet werden, sofern gewährleistet ist, dass aus diesem Nebenraum der Tabakrauch nicht in den mit Rauchverbot belegten Bereich dringt, das Rauchverbot dadurch nicht umgangen wird und in dem Raucherraum auch keine Speisen und Getränke hergestellt, verarbeitet, verabreicht oder eingenommen werden.
 (3) Das Rauchverbot gilt nicht in Tabaktrafiken, sofern gewährleistet ist, dass Tabakrauch nicht in den mit Rauchverbot belegten Bereich dringt. Ausgenommen von der Möglichkeit, Rauchen zu erlauben, sind jene Tabaktrafiken, die Postpartner sind.
-(4) Die Regelungen des Rauchverbotes im Sinne dieser Bestimmung erstrecken sich auch auf die Verwendung von verwandten Erzeugnissen und von Wasserpfeifen.
+(4) Die Regelungen des Rauchverbotes im Sinne dieser Bestimmung erstrecken sich auch auf die Verwendung von verwandten Erzeugnissen, die mittels Verbrennungsprozesses oder Inhalation konsumiert werden, und von Wasserpfeifen.
 
 ## § 13b
-<!-- {"label":"§ 13b","id":"NOR40216551","since":"2019-11-01","amended_by":"BGBl. I Nr. 66/2019"} -->
+<!-- {"label":"§ 13b","id":"NOR40279786","since":"2026-08-20","amended_by":"BGBl. I Nr. 68/2026"} -->
 
 **Kennzeichnungspflicht**
-§ 13b. (1) Rauchverbote gemäß den §§ 12 und 13 sind in den unter das Rauchverbot fallenden Räumen und Einrichtungen durch den Rauchverbotshinweis „Rauchen verboten“ kenntlich zu machen.
+§ 13b. (1) Rauchverbote gemäß den §§ 12 und 13 sind in den unter das Rauchverbot fallenden Räumen, Einrichtungen und auf den Freiflächen durch den Rauchverbotshinweis „Rauchen verboten“ kenntlich zu machen.
 (2) Anstatt des Rauchverbotshinweises gemäß Abs. 1 können die Rauchverbote auch durch Rauchverbotssymbole, aus denen eindeutig das Rauchverbot hervorgeht, kenntlich gemacht werden.
 (3) Die Rauchverbotshinweise gemäß Abs. 1 oder die Rauchverbotssymbole gemäß Abs. 2 sind in ausreichender Zahl und Größe so anzubringen, dass sie überall im Raum oder der Einrichtung gut sichtbar sind.
+(3a) Das Wegwerfverbot gemäß § 12 Abs. 7 ist durch einen deutlich wahrnehmbaren Hinweis zu kennzeichnen.
 (Anm.: Abs. 4 aufgehoben durch Z 2, BGBl. I Nr. 66/2019)
 (5) Die Bundesministerin für Gesundheit, Familie und Jugend wird ermächtigt, Näheres über Inhalt, Art und Form der Kennzeichnung durch Verordnung festzulegen.
 
@@ -515,22 +591,26 @@ zu beauftragen.
 - 3. der Kennzeichnungspflicht gemäß § 13b entsprochen wird.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40200909","since":"2018-05-01","amended_by":"BGBl. I Nr. 13/2018"} -->
+<!-- {"label":"§ 14","id":"NOR40279787","since":"2026-08-20","amended_by":"BGBl. I Nr. 68/2026"} -->
 
 **Strafbestimmungen**
 § 14. (1) Wer
 - 1. Tabakerzeugnisse oder verwandte Erzeugnisse entgegen § 2 in Verkehr bringt,
 - 2. gegen das Versandhandelsverbot gemäß § 2a verstößt,
-- 3. gegen die Meldepflichten gemäß §§ 8, 8a, 8c, 10a und 10b verstößt,
+- 3. gegen die Meldepflichten gemäß §§ 8, 8a, 8c, 8d, 10a und 10b verstößt,
 - 4. entgegen § 11 Werbung oder Sponsoring betreibt,
-- 5. gegen die Bestimmungen hinsichtlich des Erscheinungsbildes gemäß §§ 5 bis 6, 10c und 10f verstößt,
+- 5. gegen die Bestimmungen hinsichtlich des Erscheinungsbildes gemäß §§ 5 bis 6, 10c, 10f, 10h oder 10i verstößt,
 - 6. gegen die Bestimmungen in Bezug auf Beschlagnahme, Verfall und Produktrückruf der §§ 10d oder 10e verstößt,
-- 7. gegen das Verkaufsverbot an Jugendliche gemäß § 2a verstößt,
+- 7. gegen das Verkaufsverbot an Jugendliche gemäß § 2b verstößt,
+- 8. die Marktüberwachungsbehörde an der Ausübung ihrer gemäß Artikel 14 der Verordnung (EU) 2019/1020 des Europäischen Parlaments und des Rates vom 20. Juni 2019 über Marktüberwachung und die Konformität von Produkten sowie zur Änderung der Richtlinie 2004/42/EG und der Verordnung (EG) Nr. 765/2008 und (EU) Nr. 305/2011 eingeräumten Befugnisse hindert oder nicht gehörig mitwirkt,
 begeht, sofern die Tat nicht nach anderen Verwaltungsbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 7 500 Euro, im Wiederholungsfall bis zu 15 000 Euro zu bestrafen.
-(2) Tabakerzeugnisse und verwandte Erzeugnisse, die den Gegenstand einer nach Abs. 1 strafbaren Handlung bilden, sind einzuziehen und zu vernichten. Die Regelungen der §§ 10d und 10e sind anzuwenden.
-(3) Wird in einem Verwaltungsstrafverfahren rechtskräftig festgestellt, dass die Herstellerin bzw. der Hersteller oder die Importeurin bzw. der Importeur von Tabakerzeugnissen und verwandten Erzeugnissen die Vorschriften der §§ 2, 2a 4 bis 10f oder der auf ihrer Grundlage erlassenen Verordnungen nicht eingehalten hat, so hat sie bzw. er auch die Kosten der im betreffenden Fall durchgeführten Überwachungs- und Untersuchungsmaßnahmen zu tragen.
+(2) Tabakerzeugnisse und verwandte Erzeugnisse, die den Gegenstand einer nach Abs. 1 strafbaren Handlung bilden, sind einzuziehen und zu vernichten. Die Regelungen der §§ 10d und 10e sind entsprechend anzuwenden.
+(3) Wird in einem Verwaltungsstrafverfahren rechtskräftig festgestellt, dass die Herstellerin bzw. der Hersteller oder die Importeurin bzw. der Importeur von Tabakerzeugnissen und verwandten Erzeugnissen die Vorschriften der §§ 2, 2a 4 bis 10f oder der auf ihrer Grundlage erlassenen Verordnungen nicht eingehalten hat, so hat sie bzw. er auch die Kosten der im betreffenden Fall durchgeführten Überwachungs- und Untersuchungsmaßnahmen zu tragen. (Anm. 1)
 (4) Wer als Inhaberin bzw. Inhaber gemäß § 13c Abs. 1 gegen eine Verpflichtung des § 13c verstößt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 2.000 Euro, im Wiederholungsfall bis zu 10.000 Euro zu bestrafen, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung darstellt oder nach einer anderen Verwaltungsbestimmung mit strengerer Strafe bedroht ist.
 (5) Wer an einem Ort, an dem gemäß den §§ 12 oder 13 Rauchverbot besteht oder an dem das Rauchen von der Inhaberin bzw. vom Inhaber nicht gestattet wird, raucht, begeht, sofern der Ort gemäß § 13b Abs. 1 bis 3 gekennzeichnet ist und die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach einer anderen Verwaltungsstrafbestimmung mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 100 Euro, im Wiederholungsfall bis zu 1.000 Euro zu bestrafen.
+(6) Wer gegen § 12 Abs. 7 verstößt, begeht, sofern der öffentliche Spielplatz gemäß § 13b Abs. 3a gekennzeichnet ist und die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach einer anderen Verwaltungsstrafbestimmung mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 500 Euro, im Wiederholungsfall bis zu 2.000 Euro zu bestrafen.
+(____________
+Anm. 1: Z 48 der Novelle, BGBl. I Nr. 68/2026 lautet: „In § 14 Abs. 3 wird die Zeichenfolge „§§ 2, 2a, 4 bis 10f“ durch die Zeichenfolge „§§ 2 bis 10i“ ersetzt.“. Diese Anweisung konnte nicht eingearbeitet werden.)
 
 ## § 14a
 <!-- {"label":"§ 14a","id":"NOR40173520","since":"2018-05-01","amended_by":"BGBl. I Nr. 101/2015"} -->
@@ -544,10 +624,10 @@ begeht, sofern die Tat nicht nach anderen Verwaltungsbestimmungen mit strengerer
 § 14b. Die Organe des öffentlichen Sicherheitsdienstes haben dem Bundesministerium für Gesundheit und den von diesen beauftragten Kontrollorganen über deren Ersuchen zur Sicherung der Ausübung der Befugnisse gemäß §§ 10d, 10e und 14 Abs. 2 im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten. Weiters führen die Organe des öffentlichen Sicherheitsdienstes im Auftrag der zuständigen Bundesminister Kontrollen der Einhaltung des Verbots gemäß § 12 Abs. 4, zweiter Satz, durch.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12138757","since":"1995-07-01"} -->
+<!-- {"label":"§ 15","id":"NOR40279788","since":"2026-08-20","amended_by":"BGBl. I Nr. 68/2026"} -->
 
 **Übergangs- und Schlußbestimmungen**
-§ 15. Ausgenommen vom Geltungsbereich dieses Bundesgesetzes sind Arzneimittel im Sinne des Arzneimittelgesetzes, BGBl. Nr. 185/1983.
+§ 15. Ausgenommen vom Geltungsbereich dieses Bundesgesetzes sind Arzneimittel im Sinne des Arzneimittelgesetzes, BGBl. Nr. 185/1983 sowie Lebensmittel im Sinne des Lebensmittelsicherheits- und Verbraucherschutzgesetzes, BGBl. I Nr. 13/2006.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12138758","since":"1995-07-01"} -->
@@ -572,7 +652,7 @@ begeht, sofern die Tat nicht nach anderen Verwaltungsbestimmungen mit strengerer
 (13) § 7 Abs. 2, 4, 5, 6, 8 und 11 in der Fassung BGBl. I Nr. 37/2018 tritt mit 20. Mai 2019 in Kraft. § 10b Abs. 3 Z 1 und Abs. 5 in der Fassung BGBl. I Nr. 37/2018 tritt mit 25. Mai 2018 in Kraft.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40273292","since":"2025-12-30","amended_by":"BGBl. I Nr. 109/2025"} -->
+<!-- {"label":"§ 18","id":"NOR40279789","since":"2026-08-20","amended_by":"BGBl. I Nr. 68/2026"} -->
 
 § 18. (1) Tabakerzeugnisse, die den Bestimmungen der §§ 4a bis 8 und den auf Grund dieser erlassenen Verordnungen nicht entsprechen, dürfen bis 30. September 2003 vermarktet werden.
 (2) In Abweichung zu Abs. 1 dürfen von Zigaretten verschiedene Tabakerzeugnisse, die den Bestimmungen der §§ 4a bis 8 und den auf Grund dieser erlassenen Verordnungen nicht entsprechen, bis 30. September 2004 vermarktet werden.
@@ -603,16 +683,17 @@ ist bis zum 20. Mai 2017 zulässig.
 (15) § 12 Abs. 1 Z 4 tritt mit 1. November 2019 in Kraft. § 13 a und § 13 b Abs. 4 treten mit 31. Oktober 2019 außer Kraft.
 (16) § 1 Z 13, § 5b Abs. 1 samt Überschrift, § 8b Abs. 6, § 18 Abs. 16 sowie § 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2025 treten mit dem der Kundmachung folgenden Tag in Kraft. Erhitzte Tabakerzeugnisse, die den §§ 5b Abs. 1 und 8b Abs. 6 dieses Bundesgesetzes in der Fassung BGBl. I Nr. 36/2025 nicht entsprechen und bereits vor Inkrafttreten dieses Bundesgesetzes in Verkehr gebracht wurden, dürfen noch bis zum Ablauf des 31. Mai 2026 verkauft werden.
 (17) § 1 Z 1c und § 10a samt Überschrift treten mit 1. Jänner 2026 in Kraft.
+(18) § 1 Z 1b, 1e, Z 3, Z 6, Z 7, Z 7a, Z 10, Z 12, Z 14 und Z 15, § 2 Abs. 1 Z 1, Z 3, Z 4 und Abs. 2a, § 2a, § 2b, § 5 Abs. 4a, Abs. 4b und Abs. 8, § 5a Abs. 4 und Abs. 5, § 8d, § 9 Abs. 1, Abs. 8a, Abs 8b und Abs. 9, § 10 Abs. 1 Z 3 und Z 4, § 10a Abs. 6a, § 10b Abs. 7 Z 1 Z 1a und Z 1b,, Z 2, Z 3, Z 4, Z 5 und Abs. 8, § 10c Abs. 1, § 10g, § 10h, § 10i, § 11 Abs. 5 Z 1 und Abs. 8, § 12 Abs. 5 und Abs. 7, § 13 Abs. 4, § 13b Abs. 1 und Abs. 3a, § 14 Abs. 1 Z 3, Z 5, Z 7 und Z 8, Abs. 2, Abs. 3 und Abs. 6, § 15, § 18 Abs. 18, § 19 sowie § 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2026 treten mit 20. August 2026 in Kraft. § 11 Abs. 5 Z 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2026 treten mit 31. Dezember 2026 in Kraft, § 11 Abs. 5 Z 3 tritt mit 1. März 2028 außer Kraft. Elektronische Zigaretten oder Nachfüllbehälter, die den Bestimmungen der §§ 10b Abs. 7 Z 1 Z 1a und Z 1b,, Z 2, Z 3, Z 4, Z 5, Abs. 8 Z 1, 2 und § 10c Abs. 1 Z 1 nicht entsprechen und Packungen für Tabak zum Selbstdrehen, die den Bestimmungen des § 5 Abs. 4a und 4b nicht entsprechen sowie tabakfreie Nikotinerzeugnisse und tabakfreie Nikotinersatzerzeugnisse, die diesem Bundesgesetz in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2026, nicht entsprechen, dürfen, soweit sie bereits vor dem Inkrafttreten dieses Bundesgesetzes in der Fassung BGBl. I Nr. 68/2026, hergestellt oder in Verkehr gebracht wurden, von Herstellerinnen oder Herstellern oder Großhändlerinnen oder Großhändlern bis längstens 31. Dezember 2026 an Einzelhändlerinnen oder Einzelhändlern und von diesen bis längstens 30. Juni 2027 an Verbraucherinnen oder Verbraucher abgegeben werden. Tabakfreie Nikotinerzeugnisse und tabakfreie Nikotinersatzerzeugnisse, die vor Inkrafttreten dieses Bundesgesetzes in der Fassung BGBl. I Nr. 68/2026, bereits erstmalig in Verkehr gebracht wurden, sind bis spätestens 31.12.2026 gemäß § 8d elektronisch zu melden. Elektronische Zigaretten, die Einwegprodukte sind, die diesem Bundesgesetz in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2026, nicht entsprechen, dürfen, soweit sie bereits vor dem Inkrafttreten dieses Bundesgesetzes in der Fassung BGBl. I Nr. 68/2026, hergestellt oder in Verkehr gebracht wurden, von Herstellerinnen oder Herstellern oder Großhändlerinnen oder Großhändlern bis längstens 31. August 2026 an Einzelhändlerinnen oder Einzelhändlern und von diesen bis längstens 31. Dezember 2026 an Verbraucherinnen oder Verbraucher abgegeben werden. Auf vertragliche Verpflichtungen in Bezug auf tabakfreie Nikotinerzeugnisse und tabakfreie Nikotinersatzerzeugnisse, die bereits vor Inkrafttreten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2026 rechtswirksam abgeschlossen wurden, ist § 11 bis 29. Februar 2028 nicht anwendbar.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40200913","since":"2018-04-25","amended_by":"BGBl. I Nr. 13/2018"} -->
+<!-- {"label":"§ 19","id":"NOR40279790","since":"2026-08-20","amended_by":"BGBl. I Nr. 68/2026"} -->
 
-§ 19. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin bzw. der Bundesminister für Gesundheit, hinsichtlich der §§ 5 Abs. 8, 5a Abs. 4 und 5 und 7a im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Finanzen, betraut. Mit der Vollziehung der §§ 2a und 7 ist die Bundesministerin bzw. der Bundesminister für Finanzen betraut. Hinsichtlich der Bestimmungen des § 4 Abs. 2 und 3 hat die Bundesministerin bzw. der Bundesminister für Gesundheit die Zustimmung des Hauptausschusses des Nationalrates einzuholen. Mit der Vollziehung des § 12 Abs. 4 ist die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie betraut.
+§ 19. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Gesundheit, hinsichtlich der §§ 7a Abs. 2, 9 Abs. 9 und 10a Abs. 7 im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Finanzen, betraut. Mit der Vollziehung der §§ 2a und 7 ist die Bundesministerin bzw. der Bundesminister für Finanzen betraut. Hinsichtlich der Bestimmungen des § 4 Abs. 2 und 3 hat die Bundesministerin oder der Bundesminister für Gesundheit die Zustimmung des Hauptausschusses des Nationalrates einzuholen. Mit der Vollziehung des § 12 Abs. 4 ist die Bundesministerin oder der Bundesminister für Gesundheit im Einvernehmen mit dem Bundesminister für Innovation, Mobilität und Infrastruktur betraut.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40270519","since":"2025-07-24","amended_by":"BGBl. I Nr. 36/2025"} -->
+<!-- {"label":"§ 20","id":"NOR40279791","since":"2026-08-20","amended_by":"BGBl. I Nr. 68/2026"} -->
 
-§ 20. Durch dieses Bundesgesetz werden die Richtlinie 2014/40/EU zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Herstellung, die Aufmachung und den Verkauf von Tabakerzeugnissen und verwandten Erzeugnissen und zur Aufhebung der Richtlinie 2001/37/EG, ABl. Nr. L 127 vom 29.04.2014 S. 1, geändert durch die Delegierte Richtlinie 2014/109/EU, ABl. Nr. L 360 vom 17.12.2014 S. 22, sowie die Delegierte Richtlinie (EU) 2022/2100, ABl. L 283 vom 3.11.2022 S. 4-6 und die darauf bezugnehmenden Rechtsakte der Europäischen Union umgesetzt.
+§ 20. Durch dieses Bundesgesetz werden die Richtlinie 2014/40/EU zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Herstellung, die Aufmachung und den Verkauf von Tabakerzeugnissen und verwandten Erzeugnissen und zur Aufhebung der Richtlinie 2001/37/EG, ABl. Nr. L 127 vom 29.04.2014 S. 1, geändert durch die Delegierte Richtlinie 2014/109/EU, ABl. Nr. L 360 vom 17.12.2014 S. 22, sowie der Durchführungsbeschluss (EU) 2015/1735 der Kommission vom 24. September 2015 „zur genauen Anordnung des allgemeinen Warnhinweises und der Informationsbotschaft auf in Beuteln verkauftem Tabak zum Selbstdrehen“, der Durchführungsbeschluss (EU) 2016/586 der Kommission vom 14. April 2016 „zu den technischen Normen für den Nachfüllmechanismus elektronischer Zigaretten“ und die Delegierte Richtlinie (EU) 2022/2100, ABl. L 283 vom 3.11.2022 S. 4-6 und die darauf bezugnehmenden Rechtsakte der Europäischen Union umgesetzt.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40181106","since":"2016-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
