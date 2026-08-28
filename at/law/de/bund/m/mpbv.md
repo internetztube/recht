@@ -165,11 +165,12 @@ eine wiederkehrende sicherheitstechnische Prüfung vorzunehmen oder vornehmen zu
 spätestens bis zum Ablauf des 31. März 2008 durchgeführt oder angelegt werden, soweit sich nicht für wiederkehrende sicherheitstechnische Prüfungen und messtechnische Kontrollen aus den §§ 6 und 7 anderes ergibt.
 (3) Für Medizinprodukte, die zum Zeitpunkt des In-Kraft-Tretens dieser Verordnung betrieben oder angewendet wurden und die auch noch weiterhin in Verwendung stehen, jedoch vor Ablauf des 31. März 2008 endgültig außer Betrieb genommen werden, müssen wiederkehrende sicherheitstechnische Prüfungen gemäß § 6 und messtechnische Kontrollen gemäß § 7 nur dann vorgenommen werden, wenn sich dies bis zum Zeitpunkt der endgültigen Außerbetriebnahme aus den §§ 6 und 7 ergibt. Die §§ 8 und 9 sind für diese Medizinprodukte nicht anzuwenden.
 
-## § 12
-<!-- {"label":"§ 12","id":"NOR40086864","since":"2007-04-01"} -->
+## § 13
+<!-- {"label":"§ 13","id":"NOR40280582","since":"2026-08-28","amended_by":"BGBl. II Nr. 259/2026"} -->
 
-**In-Kraft-Treten**
-§ 12. Diese Verordnung tritt mit 1. April 2007 in Kraft.
+**Inkrafttreten, Außerkrafttreten**
+§ 13. (1) Diese Verordnung tritt mit 1. April 2007 in Kraft.
+(2) Der Titel, § 1, § 2, § 3 Abs. 3 und 4, § 4 Abs. 1, 5 und 6, § 5 Abs. 1, § 6 Abs. 3 und 8 bis 10, § 7 Abs. 1, 2 und 8 bis 10, § 8 Abs. 2 Z 10 und Abs. 3, § 9 Abs. 2 Z 1, § 10, § 11 samt Überschrift und § 12 samt Überschrift sowie Anhang 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 259/2026 treten mit 1. September 2026 in Kraft; gleichzeitig tritt Anhang 5 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40088841","since":"2007-07-11","amended_by":"BGBl. II Nr. 163/2007"} -->
