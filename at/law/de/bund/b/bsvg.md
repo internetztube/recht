@@ -3282,12 +3282,13 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 708,74 €)
 § 163. Der Anspruch auf Pension wird unbeschadet eines allfälligen Ruhens nach § 57a durch die Unterbringung des Erkrankten in einer der im § 161 Abs. 2 genannten Einrichtungen nicht berührt. Familien- und Taggeld nach § 162 werden Pensionisten aus eigener Versicherung (ausgenommen Pensionsberechtigte, die in der Pensionsversicherung pflichtversichert sind oder deren Pension gemäß § 57a ruht) nicht gewährt.
 
 ## § 163a
-<!-- {"label":"§ 163a","id":"NOR40211482","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 163a","id":"NOR40278492","since":"2026-09-01","amended_by":"BGBl. I Nr. 45/2026"} -->
 
 **Kompetenzzentrum Begutachtung**
 § 163a. (1) Für die Erstellung von medizinischen und berufskundlichen Gutachten im Bereich dieses Bundesgesetzes hat der Versicherungsträger gemeinsam mit dem Träger der Pensionsversicherung nach dem GSVG ein „Kompetenzzentrum Begutachtung“ in der Rechtsform einer Gesellschaft mit beschränkter Haftung einzurichten.
 (2) Bei der Erstellung von Gutachten in Angelegenheiten der Versicherungsfälle der Erwerbsunfähigkeit und des Pflegegeldes im Sinne des Bundespflegegeldgesetzes sind die Standards der Fachgesellschaften betreffend die medizinische Begutachtung zu beachten.
 (3) Die Gutachten in Angelegenheiten der beruflichen Rehabilitation sind unter Beachtung der Grundsätze nach den Richtlinien des Dachverbandes (§ 30a Abs. 1 Z 35 ASVG) zu erstellen.
+(3a) Auf Wunsch der versicherten Person oder ihrer gesetzlichen Vertretung (§ 1034 ABGB) ist in Angelegenheiten der Versicherungsfälle der geminderten Arbeitsfähigkeit und in den damit im Zusammenhang stehenden Angelegenheiten der beruflichen Rehabilitation bei der der Gutachtenserstellung zugrunde liegenden Untersuchung die Anwesenheit einer Person ihres Vertrauens zu ermöglichen. Hieraus entstehende Kosten werden nicht ersetzt. Über die Möglichkeit der Hinzuziehung einer Vertrauensperson ist die versicherte Person oder ihre gesetzliche Vertretung rechtzeitig zu informieren.
 (4) Für die Ausbildung von Personen, die zur Erstellung von Gutachten in Angelegenheiten der Versicherungsfälle der Erwerbsunfähigkeit und des Pflegegeldes im Sinne des Bundespflegegeldgesetzes herangezogen werden dürfen, hat der Versicherungsträger – gemeinsam mit den Trägern der Pensionsversicherung nach dem ASVG und der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau – im Rahmen eines gemeinnützigen Vereines eine Akademie für ärztliche und pflegerische Begutachtung aufzubauen und zu betreiben.
 
 ## § 164
