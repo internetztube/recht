@@ -19,11 +19,11 @@ language_status: "official"
 Dieses Bundesgesetz regelt die Errichtung und Führung von Privatschulen – mit Ausnahme der land- und forstwirtschaftlichen Schulen – sowie die Verleihung des Öffentlichkeitsrechtes und die Gewährung von Subventionen an solche Privatschulen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12118582","since":"1994-01-01","amended_by":"BGBl. Nr. 448/1994"} -->
+<!-- {"label":"§ 2","id":"NOR40273746","since":"2026-09-01","amended_by":"BGBl. I Nr. 117/2025"} -->
 
 **§ 2. Begriffsbestimmungen.**
 (1) Schulen im Sinne dieses Bundesgesetzes sind Einrichtungen, in denen eine Mehrzahl von Schülern gemeinsam nach einem festen Lehrplan unterrichtet wird, wenn im Zusammenhang mit der Vermittlung von allgemeinbildenden oder berufsbildenden Kenntnissen und Fertigkeiten ein erzieherisches Ziel angestrebt wird.
-(2) Ein erzieherisches Ziel ist gegeben, wenn außer den mit der Erwerbung von Kenntnissen und Fertigkeiten an sich verbundenen Erziehungszielen die Festigung der charakterlichen Anlagen der Schüler in sittlicher Hinsicht bezweckt wird.
+(2) Ein erzieherisches Ziel ist gegeben, wenn außer den mit der Erwerbung von Kenntnissen und Fertigkeiten an sich verbundenen Erziehungszielen die Festigung der charakterlichen Anlagen der Schüler in sittlicher Hinsicht bezweckt und die kindgerechte Entwicklungs- und Entfaltungsfreiheit gefördert werden.
 (3) Privatschulen sind Schulen, die von anderen als den gesetzlichen Schulerhaltern errichtet und erhalten werden (Artikel 14 Abs. 6 und 7 des Bundes-Verfassungsgesetzes in der Fassung von 1929 und in der Fassung des Bundesverfassungsgesetzes vom 18. Juli 1962, BGBl. Nr. 215).
 (4) Eine Lehrbefähigung im Sinne dieses Bundesgesetzes liegt bei Erfüllung der für ein öffentlich-rechtliches oder ein privatrechtliches Dienstverhältnis erforderlichen besonderen Ernennungs- bzw. Anstellungserfordernisse vor.
 
@@ -31,6 +31,11 @@ Dieses Bundesgesetz regelt die Errichtung und Führung von Privatschulen – mit
 <!-- {"label":"§ 2a","id":"NOR12118583","since":"1994-01-01","amended_by":"BGBl. Nr. 448/1994"} -->
 
 § 2a. Österreichischen Staatsbürgern und inländischen juristischen Personen sind Staatsangehörige und juristische Personen eines Landes, dessen Angehörigen und juristischen Personen Österreich auf Grund eines Staatsvertrages im Rahmen der europäischen Integration dieselben Rechte zu gewähren hat wie Inländern und inländischen juristischen Personen, gleichgestellt.
+
+## § 2b
+<!-- {"label":"§ 2b","id":"NOR40273750","since":"2026-09-01","amended_by":"BGBl. I Nr. 117/2025"} -->
+
+§ 2b. § 43a des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, ist auf Privatschulen anzuwenden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12118584","since":"1962-11-01"} -->
@@ -235,12 +240,12 @@ ist sie hinsichtlich der Subventionierung auf Antrag der betreffenden gesetzlich
 (3) Die Art der Subventionierung für die im Abs. 1 genannten Schulen richtet sich nach § 19 Abs. 1. Vor Zuweisung eines Lehrers als lebende Subvention ist der Schulerhalter zu hören.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12118603","since":"1962-11-01"} -->
+<!-- {"label":"§ 22","id":"NOR40273747","since":"2026-09-01","amended_by":"BGBl. I Nr. 117/2025"} -->
 
 **ABSCHNITT V.**
 **Gemeinsame Bestimmungen.**
 **§ 22. Aufsicht über die Privatschulen.**
-(1) Die Aufsicht über die Privatschulen erstreckt sich auf die Überwachung der Erfüllung der Bestimmungen des Abschnittes I, bei Privatschulen, die zur Führung einer gesetzlich geregelten Schulartbezeichnung berechtigt sind, auch auf die Überwachung der Erfüllung der Bestimmungen des Abschnittes II und bei Privatschulen mit Öffentlichkeitsrecht überdies auf die Überwachung der Erfüllung der Bestimmungen des Abschnittes III.
+(1) Die Aufsicht über die Privatschulen erstreckt sich auf die Überwachung der Erfüllung des § 2b und der Bestimmungen des Abschnittes I, bei Privatschulen, die zur Führung einer gesetzlich geregelten Schulartbezeichnung berechtigt sind, auch auf die Überwachung der Erfüllung der Bestimmungen des Abschnittes II und bei Privatschulen mit Öffentlichkeitsrecht überdies auf die Überwachung der Erfüllung der Bestimmungen des Abschnittes III.
 (2) Die Aufsicht über private Schülerheime erstreckt sich auf die im § 10 Abs. 2 vorgesehenen Maßnahmen.
 
 ## § 23
@@ -259,10 +264,10 @@ ist sie hinsichtlich der Subventionierung auf Antrag der betreffenden gesetzlich
 (6) Im übrigen richtet sich die Zuständigkeit zur Schulaufsicht und in den Angelegenheiten, die in gleicher Weise öffentliche und private Schulen betreffen, nach den allgemeinen schulrechtlichen Vorschriften.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40019346","since":"2002-01-01","amended_by":"BGBl. I Nr. 75/2001"} -->
+<!-- {"label":"§ 24","id":"NOR40273748","since":"2026-09-01","amended_by":"BGBl. I Nr. 117/2025"} -->
 
 **§ 24. Strafbestimmungen.**
-Wer entgegen den Bestimmungen dieses Bundesgesetzes
+(1) Wer entgegen den Bestimmungen dieses Bundesgesetzes
 - a) eine Privatschule ohne Anzeige oder nach Untersagung der Errichtung eröffnet; oder nach Entzug oder Erlöschen des Rechtes zur Führung einer Privatschule diese weiterführt;
 - b) für eine Privatschule eine Bezeichnung führt, die mit der Bezeichnung einer öffentlichen Schule verwechslungsfähig ähnlich ist; oder für eine Privatschule ohne Öffentlichkeitsrecht den Anschein erweckt, als ob sie das Öffentlichkeitsrecht besitze; oder ohne Bewilligung eine gesetzlich geregelte Schulartbezeichnung oder eine mit dieser verwechslungsfähig ähnliche Bezeichnung führt;
 - c) Zeugnisse ausstellt, die mit den Zeugnissen einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schule gleich oder verwechslungsfähig ähnlich sind, ohne daß die Schule das Öffentlichkeitsrecht besitzt;
@@ -270,6 +275,13 @@ Wer entgegen den Bestimmungen dieses Bundesgesetzes
 - e) den Organen der zuständigen Schulbehörden den Zutritt zu den Schulliegenschaften, die Beobachtung des Unterrichtes und die Einsicht in die Schulakten ungerechtfertigterweise verweigert oder die nach den Bestimmungen dieses Bundesgesetzes zu erstattenden Anzeigen oder Auskünfte unterläßt;
 - f) ein privates Schülerheim nach Untersagung der Führung trotz weiteren Vorliegens der beanständeten Mängel weiterführt,
 begeht, wenn die Tat nicht nach anderen gesetzlichen Vorschriften strenger zu bestrafen ist, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 2 180 Euro, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu vier Wochen zu bestrafen.
+(2) Wer als Erziehungsberechtigter
+- 1. die Pflicht zur Teilnahme an einem Gespräch mit der Schulbehörde gemäß § 43a Abs. 3 zweiter Satz des Schulunterrichtsgesetzes nicht erfüllt oder
+- 2. die Pflicht, für die Befolgung des Verbots gemäß § 43a Abs. 1 des Schulunterrichtsgesetzes zu sorgen, nicht erfüllt, indem die Schülerin nach dem gemäß § 43a Abs. 3 zweiter Satz des Schulunterrichtsgesetzes anberaumten Gespräch
+  - a) erneut an einem Schultag oder
+  - b) erneut nach dem Verstoß gemäß lit. a an jeweils mehr als fünf aufeinander- oder nicht aufeinanderfolgenden Schultagen bis zur Vollendung des 14. Lebensjahres
+das Verbot nicht befolgt,
+begeht eine Verwaltungsübertretung, die durch die zuständige Schulbehörde bei der Bezirksverwaltungsbehörde zur Anzeige zu bringen und von dieser mit einer Geldstrafe von 150 € bis zu 800 €, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen, zu bestrafen ist.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12118606","since":"1962-11-01"} -->
