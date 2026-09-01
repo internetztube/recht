@@ -120,12 +120,6 @@ language_status: "official"
 - 2. § 3 Abs. 1 Z 6 sowie Anlage C6 treten mit Ablauf des 31. August 2025 außer Kraft.
 (33) Anlage A Sechster Teil Abschnitt c) und Zehnter Teil Abschnitt A und B in der Fassung der Verordnung BGBl. II Nr. 178/2025 tritt mit 1. September 2025 in Kraft.
 
-## Art. 1 § 6
-<!-- {"label":"Art. 1 § 6","id":"NOR40255721","since":"2023-09-16","amended_by":"BGBl. II Nr. 269/2023"} -->
-
-§ 6. (1) Bis zum Inkrafttreten gemäß § 5 Abs. 28 wird in Anlage A in der Fassung vor BGBl. II Nr. 1/2023 in den die Volksschule betreffenden Bestimmungen die Gegenstandsbezeichnung „Deutsch, Lesen, Schreiben“ durch „Deutsch“, „Musikerziehung“ durch „Musik“, „Bildnerische Erziehung“ durch „Kunst und Gestaltung“, „Verkehrserziehung“ durch „Verkehrs- und Mobilitätsbildung“ und die Gegenstandsbezeichnungen „Werkerziehung“ und „Technisches/Textiles Werken“ jeweils durch „Technik und Design“ ersetzt.
-(2) Die Verweise in den Anlagen C1 bis C6 auf Anlage A der Lehrpläne der Volksschule und der Sonderschulen, BGBl Nr. 134/1963, bzw. auf Anlage 1 der Lehrpläne der Mittelschulen, BGBl. II Nr. 185/2012 beziehen sich auf Anlage A bzw. Anlage 1 jeweils in der Fassung vor der Novelle BGBl. II Nr. 1/2023.
-
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40226167","since":"1963-06-29"} -->
 
