@@ -24,29 +24,29 @@ language_status: "official"
 (3) Nicht unter die Bestimmungen dieses Gesetzes fallen öffentliche Praxisschulen und öffentliche Praxisschülerheime, die einer öffentlichen Schule zum Zwecke lehrplanmäßig vorgesehener Übungen eingegliedert sind, sowie öffentliche Schülerheime, die ausschließlich oder vorwiegend für Schüler solcher Praxisschulen bestimmt sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40025287","since":"2023-01-26","amended_by":"LGBl. Nr. 4/2023"} -->
+<!-- {"label":"§ 2","id":"LBG40029572","since":"2026-09-01","amended_by":"LGBl. Nr. 60/2026"} -->
 
 **§ 2**
 **Gesetzliche Schulerhalter und gesetzliche Heimerhalter**
-(1) Die Errichtung, Erhaltung, Verlegung und Auflassung der öffentlichen Pflichtschulen sowie die Bestimmung und Aufhebung der Bestimmung einer öffentlichen Volksschule, Mittelschule oder Sonderschule oder einer öffentlichen Polytechnischen Schule als ganztägige Schulform obliegt den gesetzlichen Schulerhaltern. Die Errichtung, Erhaltung und Auflassung der öffentlichen Schülerheime kommt den gesetzlichen Heimerhaltern zu.
+(1) Die Errichtung, Erhaltung, Verlegung, Stilllegung und Auflassung der öffentlichen Pflichtschulen sowie die Bestimmung und Aufhebung der Bestimmung einer öffentlichen Volksschule, Mittelschule oder Sonderschule oder einer öffentlichen Polytechnischen Schule als ganztägige Schulform obliegt den gesetzlichen Schulerhaltern. Die Errichtung, Erhaltung und Auflassung der öffentlichen Schülerheime kommt den gesetzlichen Heimerhaltern zu.
 (2) Gesetzliche Schulerhalter sind
 - a) das Land für die Landesberufsschulen Eisenstadt und Pinkafeld sowie für öffentliche Sonderschulen, wenn sich deren Schulsprengel auf das gesamte Landesgebiet erstreckt;
 - b) die Gemeinde oder ein Gemeindeverband für die öffentlichen Pflichtschulen, soferne diese nicht unter lit. a fallen.
-(3) Die gesetzlichen Schulerhalter haben, vorbehaltlich anderer Formen der (gemeinsamen) Kostentragung bei in Schulclustern geführten Schulen und unbeschadet der in diesem Gesetz vorgesehenen Beitragsleistungen, für die Kosten der Errichtung, Erhaltung, Verlegung und Auflassung der öffentlichen Pflichtschulen aufzukommen.
+(3) Die gesetzlichen Schulerhalter haben, vorbehaltlich anderer Formen der (gemeinsamen) Kostentragung bei in Schulclustern geführten Schulen und unbeschadet der in diesem Gesetz vorgesehenen Beitragsleistungen, für die Kosten der Errichtung, Erhaltung, Verlegung, Stilllegung und Auflassung der öffentlichen Pflichtschulen aufzukommen.
 (4) Gesetzlicher Heimerhalter ist der gesetzliche Schulerhalter jener öffentlichen Pflichtschulen, für deren Schüler das öffentliche Schülerheim ausschließlich oder vorwiegend bestimmt ist.
 (5) Die Beistellung der für die öffentlichen Pflichtschulen erforderlichen Lehrer obliegt dem Land.
 (6) Die gesetzlichen Schulerhalter haben für die Beistellung von Schulärzten sowie an ganztägigen Schulformen für die Beistellung der für die Tagesbetreuung (ausgenommen Lernzeiten) erforderlichen Lehrerinnen und Lehrer, Erzieherinnen und Erzieher oder Erzieherinnen und Erzieher für die Lernhilfe oder Freizeitpädagoginnen und Freizeitpädagogen oder auf Grund besonderer Qualifikation zur Erfüllung der Aufgaben im Freizeitteil geeigneten Personen (§ 8 lit. j sublit. cc Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Gesetzes BGBl. I Nr. 138/2017) in einer Weise vorzusorgen, dass die ihnen auf Grund schulrechtlicher Vorschriften obliegenden Aufgaben durchgeführt werden können.
 (7) Zum Zwecke der Besorgung von Aufgaben, die ihnen als gesetzliche Schulerhalter obliegen, können sich Gemeinden durch Vereinbarung zu einem Gemeindeverband (Schulgemeinde) zusammenschließen; aus den gleichen Gründen kann die Bildungsdirektion einen solchen Gemeindeverband durch Verordnung bilden. Hiefür gelten die Bestimmungen des Gemeindeverbandsgesetzes, LGBl. Nr. 20/1987, in der jeweils geltenden Fassung sinngemäß.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40020146","since":"2019-01-01","amended_by":"LGBl. Nr. 44/2018"} -->
+<!-- {"label":"§ 3","id":"LBG40029590","since":"2026-09-01","amended_by":"LGBl. Nr. 60/2026"} -->
 
 **§ 3**
 **Allgemeine Zugänglichkeit der Pflichtschulen**
 (1) Die öffentlichen Pflichtschulen sind allgemein ohne Unterschied der Geburt, des Geschlechtes, der Rasse, des Standes, der Klasse, der Sprache und des Bekenntnisses zugänglich. Aus organisatorischen oder lehrplanmäßigen Gründen können jedoch Schulen und Klassen eingerichtet werden, die nur für Knaben oder nur für Mädchen bestimmt sind, sofern dadurch keine Minderung der Organisation eintritt.
 (2) Die Aufnahme eines Schülers in eine öffentliche Pflichtschule darf nur abgelehnt werden,
 - a) wenn der Schüler die schulrechtlichen Aufnahmsbedingungen nicht erfüllt;
-- b) wenn der Schüler dem für die Schule vorgesehenen Schulsprengel nicht angehört, soferne nicht die Voraussetzungen nach § 38 Abs. 8 letzter Satz vorliegen;
+- b) wenn der Schüler dem für die Schule vorgesehenen Schulsprengel nicht angehört, sofern nicht die Voraussetzungen nach § 38 Abs. 8 lit. a bis d vorliegen;
 - c) wenn für die Schule kein Schulsprengel vorgesehen ist, wegen Überfüllung der Schule.
 (3) Über die Geschlechtertrennung nach Abs. 1 entscheidet die Bildungsdirektion. Sie hat vor Festlegung der Geschlechtertrennung den Schulerhalter und das Schulforum bzw. den Schulgemeinschaftsausschuss zu hören.
 
@@ -72,7 +72,7 @@ language_status: "official"
 (4) Die in den Absätzen 2 und 3 angeführten Beiträge haben jene Personen zu leisten, die für den Unterhalt des Schülers aufzukommen haben.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"LBG40020185","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
+<!-- {"label":"§ 4a","id":"LBG40029573","since":"2026-09-01","amended_by":"LGBl. Nr. 60/2026"} -->
 
 **§ 4a**
 **Teilrechtsfähigkeit, Schulkonten**
@@ -84,16 +84,26 @@ entgegenzunehmen und darüber zu verfügen. Im Rahmen dieser Teilrechtsfähigkei
 (2) Zur Verwahrung der Geldmittel nach Abs. 1 und zur Abwicklung eines damit verbundenen Zahlungsverkehrs kann die Leiterin oder der Leiter ein auf die Schule lautendes Konto bei einem Bankinstitut eröffnen und bedienen. Die mit der Kontoführung allenfalls verbundenen Gebühren und Entgelte sind Teil des Betriebsaufwands der Schule.
 (3) Die Leiterin oder der Leiter hat dafür zu sorgen, dass alle verrechnungsrelevanten Unterlagen mit einer fortlaufenden Belegnummer versehen, geordnet abgelegt und mindestens sieben Jahre gesichert aufbewahrt werden.
 (4) Der Schulerhalter kann die widmungsgemäße Verwendung der Geldmittel nach Abs. 1 sowie die Kontoführung jederzeit prüfen. Die Leiterin oder der Leiter hat dem Schulerhalter auf Verlangen alle verrechnungsrelevanten Unterlagen und Kontoauszüge vorzulegen und die erforderlichen Auskünfte zu erteilen. Im Fall der Feststellung von Unregelmäßigkeiten hat der Schulerhalter unverzüglich die Landesregierung zu verständigen.
-(5) Bei Auflassung einer Schule sind allenfalls vorhandene Guthaben eines Schulkontos an den Schulerhalter zu überweisen.
+(5) Bei Stilllegung oder Auflassung einer Schule sind allenfalls vorhandene Guthaben eines Schulkontos an den Schulerhalter zu überweisen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40020750","since":"2018-09-01","amended_by":"LGBl. Nr. 25/2019"} -->
+<!-- {"label":"§ 5","id":"LBG40029574","since":"2026-09-01","amended_by":"LGBl. Nr. 60/2026"} -->
 
 **§ 5**
 **Deutschförderklassen und Deutschförderkurse**
 (1) Schülerinnen und Schülern von allgemein bildenden Pflichtschulen, die gemäß § 4 Abs. 2 lit. a oder Abs. 5 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018, wegen mangelnder Kenntnis der Unterrichtssprache als außerordentliche Schülerinnen oder Schüler aufgenommen wurden, sind nach Maßgabe der Testergebnisse gemäß den § 4 Abs. 2a und § 18 Abs. 14 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018, in Deutschförderklassen und Deutschförderkursen jene Sprachkenntnisse zu vermitteln, die sie befähigen, dem Unterricht der betreffenden Schulstufe zu folgen.
 (2) Deutschförderklassen sind der Schulleiterin oder vom Schulleiter von jedenfalls ab einer Schülerzahl von acht Schülerinnen und Schülern (auch klassen-, schulstufen- oder schulartübergreifend) einzurichten, bei denen die Feststellung der Kenntnisse der Unterrichtssprache gemäß den § 4 Abs. 2a oder § 18 Abs. 14 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018, ergeben hat, dass sie weder als ordentliche Schüler aufgenommen werden können noch über jene Kenntnisse verfügen, die eine besondere Förderung in Deutschförderkursen erlauben. Sie dauern ein Semester und sind so oft, längstens jedoch vier Mal, zu besuchen, bis auf Grund der Testergebnisse gemäß § 18 Abs. 14 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018, eine Sprachförderung in Deutschförderkursen erfolgen kann oder der Unterricht ohne besondere Sprachförderung besucht werden kann. Bei einer zu geringen Schülerzahl sind die betreffenden Schülerinnen und Schüler in der jeweiligen Klasse grundsätzlich integrativ nach dem Deutschförderplan, sechs Wochenstunden jedoch parallel zum Unterricht in der Klasse zu unterrichten. In der Primarstufe erhalten die Schülerinnen und Schüler 15 Wochenstunden und in der Sekundarstufe 20 Wochenstunden intensives Sprachtraining im Rahmen der jeweiligen Gesamtwochenstundenanzahl laut Stundentafel.
 (3) Deutschförderkurse sind von der Schulleiterin oder vom Schulleiter jedenfalls ab einer Schülerzahl von acht Schülerinnen und Schülern (auch klassen-, schulstufen- oder schulartübergreifend) einzurichten, bei denen die Feststellung der Kenntnisse der Unterrichtssprache gemäß den § 4 Abs. 2a oder § 18 Abs. 14 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018, ergeben hat, dass sie zwar nicht als ordentliche Schüler aufgenommen werden können, aber keine besondere Förderung in Deutschförderklassen benötigen. Sie dauern ein oder höchstens zwei Unterrichtsjahre und können nach Erreichen der erforderlichen Sprachkompetenz durch die Schülerin oder den Schüler auch nach kürzerer Dauer beendet werden. In Deutschförderkursen ist im Ausmaß von sechs Wochenstunden parallel zum Unterricht von Pflichtgegenständen nach dem im betreffenden Lehrplan verordneten Pflichtgegenstand Deutsch (gegebenenfalls mit den Schwerpunkten oder Lehrplan-Zusätzen „für Schülerinnen und Schüler mit nichtdeutscher Muttersprache“ oder „Deutsch als Zweitsprache“) zu unterrichten. Bei einer zu geringen Schülerzahl sind die betreffenden Schülerinnen und Schüler in der jeweiligen Klasse integrativ zu unterrichten.
+(3a) Im Rahmen der Durchführung von Deutschförderklassen und Deutschförderkursen können an einzelnen Schulen bei Vorliegen eines Sprachförderkonzepts auf Anweisung der Schulleitung in Absprache mit den beteiligten Lehrpersonen Deutschfördermaßnahmen schulautonom umgesetzt werden. Dabei gelten die Abs. 2 und 3 mit der Maßgabe, dass
+- 1. die darin vorgesehenen Mindestschülerzahlen nur als Grundlage für die Berechnung und Zuweisung der Lehrpersonalressourcen an die Schule heranzuziehen sind,
+- 2. die Deutschförderklasse und der Deutschförderkurs auch unbeschadet der darin vorgesehenen Mindestschülerzahl parallel zum Unterricht geführt werden kann,
+- 3. die darin für die parallele Führung von Deutschförderklassen bzw. Deutschförderkursen vorgesehenen Mindestwochenstundenanzahlen unterschritten werden können und
+- 4. Schüler der Deutschförderklasse und des Deutschförderkurses nach den für sie jeweils geltenden Lehrplanbestimmungen gemeinsam parallel zum Unterricht in der Regelklasse unterrichtet werden können.
+(3b) Das Sprachförderkonzept gemäß Abs. 3a ist bis spätestens 31. März des vorangehenden Schuljahres der Bildungsdirektion zur Kenntnis zu bringen und hat folgende Punkte zu umfassen:
+- 1. die organisatorische Umsetzung der Deutschförderung an der Schule,
+- 2. die pädagogische Umsetzung der Deutschförderung,
+- 3. die Qualifizierung der Lehrpersonen und
+- 4. die Zielbeschreibung und -erreichung.
 (4) Bei der Durchführung von Deutschförderklassen und Deutschförderkursen sind im Sinne der Qualitätssicherung und -entwicklung verpflichtend Diagnoseinstrumente einzusetzen, auf deren Grundlage individuelle Förderpläne zu erstellen sind. Der Einsatz von Förderinstrumenten und das Erreichen der Förderziele sind zu dokumentieren.
 (5) Abs. 1, 3 und 4 gelten für Berufsschulen mit der Maßgabe, dass
 - 1. Deutschförderkurse auch für Schülerinnen und Schüler, die als ordentliche oder gemäß § 4 Abs. 5 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018, als außerordentliche Schülerinnen und Schüler aufgenommen wurden, eingerichtet werden können und
@@ -110,7 +120,7 @@ entgegenzunehmen und darüber zu verfügen. Im Rahmen dieser Teilrechtsfähigkei
 (Anm.: entfallen mit LGBl. Nr. 44/2018)
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40020149","since":"2019-01-01","amended_by":"LGBl. Nr. 44/2018"} -->
+<!-- {"label":"§ 7","id":"LBG40029575","since":"2026-09-01","amended_by":"LGBl. Nr. 60/2026"} -->
 
 **§ 7**
 **Führung ganztägiger Schulformen (Schulen mit Tagesbetreuung)**
@@ -121,15 +131,16 @@ entgegenzunehmen und darüber zu verfügen. Im Rahmen dieser Teilrechtsfähigkei
 (2) Ganztägige Schulformen können mit verschränkter oder getrennter Abfolge des Unterrichtsteiles und der Tagesbetreuung geführt werden.
 (3) Für die Führung einer Klasse mit verschränkter Abfolge des Unterrichtsteils und der Tagesbetreuung ist erforderlich, dass alle Schülerinnen oder Schüler einer Klasse an der Tagesbetreuung während der ganzen Woche angemeldet sind und dass die Erziehungsberechtigten von mindestens zwei Drittel der betroffenen Schülerinnen oder Schüler und mindestens zwei Drittel der betroffenen Lehrerinnen oder Lehrer zustimmen.
 (4) Bei getrennter Abfolge des Unterrichtsteils und der Tagesbetreuung dürfen die Schülerinnen und Schüler für die Tagesbetreuung in klassen-, schulstufen-, schul- oder schulartenübergreifenden Gruppen zusammengefasst werden; die Tagesbetreuung darf auch an einzelnen Nachmittagen der Woche in Anspruch genommen werden. Eine schulische Tagesbetreuung darf ab einer Mindestanzahl von zehn (bei Sonderschulen: fünf) zur Tagesbetreuung angemeldeten Schülerinnen und Schülern geführt werden. Ab fünfzehn angemeldeten Schülerinnen und Schülern, bei sonstigem Nichtzustandekommen einer schulischen Tagesbetreuung auch bei schulartenübergreifender Führung ab zwölf angemeldeten Schülerinnen oder Schülern, ist jedenfalls eine Tagesbetreuung zu führen, sofern die räumlichen Voraussetzungen an der betreffenden Schule gegeben sind und in der betreffenden Gemeinde kein anderes geeignetes Betreuungsangebot (zB Hort, alterserweiterte Kindergartengruppe) bereits besteht. Die Zahl der Schülerinnen und Schüler in einer Betreuungsgruppe ist von der Schulleiterin oder vom Schulleiter unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, auf die räumlichen Möglichkeiten, auf die mögliche Belastung der Lehr- und Betreuungspersonen und nach Maßgabe der der Schule zugeteilten Lehr- und Betreuungspersonalressourcen festzulegen.
+(4a) Eine öffentliche Pflichtschule als ganztägige Schulform ist dann zum Bestand berechtigt, wenn die Voraussetzungen des Abs. 4 erfüllt sind.
 (5) Mit Genehmigung der Bildungsdirektion kann eine Tagesbetreuung auch ab einer niedrigeren Eröffnungszahl als im Abs. 4 festgelegt eingerichtet werden. Die Genehmigung darf nur erteilt werden, wenn dadurch die vom Bund zur Verfügung gestellten Lehrerinnen- und Lehrerstunden für die schulische Tagesbetreuung nicht überschritten werden.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"LBG40025573","since":"2023-05-05","amended_by":"LGBl. Nr. 36/2023"} -->
+<!-- {"label":"§ 7a","id":"LBG40029576","since":"2026-09-01","amended_by":"LGBl. Nr. 60/2026"} -->
 
 **§ 7a**
 **Sommerschule**
 (1) Die Sommerschule ist als Förderunterricht in der unterrichtsfreien Zeit zu verstehen. Es handelt sich um eine nicht zu beurteilende Unterrichtsveranstaltung, die zur Wiederholung und Vertiefung von Lehrinhalten eines oder mehrerer vergangener Unterrichtsjahre, zur Vorbereitung auf ein kommendes Schuljahr, zur Vorbereitung der Aufnahme in eine andere Schulart, zur Vorbereitung oder Durchführung eines nationalen oder internationalen Wettbewerbs sowie zur Vorbereitung auf eine abschließende Prüfung dient.
-(2) Die Durchführung von Förderunterricht in der unterrichtsfreien Zeit gemäß Abs. 1 (Sommerschule), die klassen-, schulstufen-, schulstandort- und schulartenübergreifend erfolgen kann, bedarf der Zustimmung der Bildungsdirektion und des Schulerhalters. Die Bildungsdirektion darf die Zustimmung nur erteilen, wenn zumindest sechs Schülerinnen oder Schüler bis zum Ende des Unterrichtsjahres angemeldet sind. Die Anzahl der Schülerinnen und Schüler einer Gruppe oder eines Kurses hat mindestens sechs und bis einschließlich der 8. Schulstufe höchstens 15 zu betragen. Der Unterricht kann entweder von Lehrpersonen oder von Lehramtsstudierenden unter Betreuung durch die Schulleitung oder die mit der Leitung der Sommerschule betrauten Lehrperson erteilt werden.
+(2) Die Durchführung von Förderunterricht in der unterrichtsfreien Zeit gemäß Abs. 1 (Sommerschule), die klassen-, schulstufen-, schulstandort- und schulartenübergreifend erfolgen kann, bedarf der Zustimmung der Bildungsdirektion, außer in dem Fall, in dem Schüler zur Teilnahme an der Sommerschule mit Sprachförderung in Deutsch verpflichtet sind. Die für die Einrichtung der Sommerschule notwendige Zustimmung des Schulerhalters bleibt davon unberührt. Der Unterricht kann entweder von Lehrpersonen oder von Lehramtsstudierenden unter Betreuung durch die Schulleitung oder die mit der Leitung der Sommerschule betrauten Lehrperson erteilt werden.
 (3) Die Sommerschule kann in den letzten beiden Wochen des Schuljahres durchgeführt werden.
 
 ## § 8
@@ -165,7 +176,7 @@ Mit Pflichtschulen verbundene Schulpatronate sind aufgehoben und können nicht n
 (6) Volksschulen können als ganztägige Volksschulen geführt werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40022916","since":"2020-09-01","amended_by":"LGBl. Nr. 60/2020"} -->
+<!-- {"label":"§ 11","id":"LBG40029577","since":"2026-09-01","amended_by":"LGBl. Nr. 60/2026"} -->
 
 **§ 11**
 **Organisationsformen**
@@ -182,7 +193,7 @@ zu führen.
 - 2. Volksschulen oder Klassen an Volksschulen mit
   - a) kroatischer und deutscher Unterrichtssprache oder
   - b) ungarischer und deutscher Unterrichtssprache (zweisprachige Volksschulen oder Volksschulklassen).
-(5) Über die Organisationsform gemäß Abs. 3 Z 1 und 2 und Abs. 4 entscheidet nach den örtlichen Verhältnissen die Bildungsdirektion nach Anhörung des Schulforums und des Schulerhalters. Die Festsetzung der Organisationsform gemäß Abs. 2 erfolgt nach Maßgabe des hiefür verfügbaren Lehrpersonals (Lehrerinnen- und Lehrerplanstellen) durch die Schulleitung nach Anhörung des Schulforums und nach Zustimmung des Landesschulrates. Im Falle, dass sich ein zusätzlicher Bedarf an Schulräumen ergibt, ist auch die Zustimmung des Schulerhalters erforderlich.
+(5) Über die Organisationsform gemäß Abs. 3 Z 1 und 2 und Abs. 4 entscheidet nach den örtlichen Verhältnissen die Bildungsdirektion nach Anhörung des Schulforums und des Schulerhalters. Die Festsetzung der Organisationsform gemäß Abs. 2 erfolgt nach Maßgabe des hiefür verfügbaren Lehrpersonals (Lehrerinnen- und Lehrerplanstellen) durch die Schulleitung nach Anhörung des Schulforums und nach Zustimmung der Bildungsdirektion. Im Falle, dass sich ein zusätzlicher Bedarf an Schulräumen ergibt, ist auch die Zustimmung des Schulerhalters erforderlich.
 
 ## § 12
 <!-- {"label":"§ 12","id":"LBG40020151","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
@@ -415,10 +426,10 @@ Die Schulleiterin oder der Schulleiter einer Berufsschule hat unter Bedachtnahme
 Es können Schülerinnen und Schüler mehrerer Klassen einer oder mehrerer Schulen zur Erreichung der Mindestzahl zusammengefasst werden. § 8a Abs. 2 Schulorganisationsgesetz, BGBl. Nr. 242/1962, ist anzuwenden.
 
 ## § 30
-<!-- {"label":"§ 30","id":"LBG40025288","since":"2023-01-26","amended_by":"LGBl. Nr. 4/2023"} -->
+<!-- {"label":"§ 30","id":"LBG40029578","since":"2026-09-01","amended_by":"LGBl. Nr. 60/2026"} -->
 
 **Abschnitt III**
-**Errichtung, Verlegung, Erhaltung, Auflassung, Schulcluster und Schulsprengel der öffentlichen Pflichtschulen und öffentliche Schülerheime**
+**Errichtung, Verlegung, Erhaltung, Stilllegung, Auflassung, Schulcluster und Schulsprengel der öffentlichen Pflichtschulen und öffentliche Schülerheime**
 **§ 30**
 **Errichtung**
 (1) Im Sinne dieses Gesetzes ist unter Errichtung einer Schule ihre Gründung und die Festsetzung ihrer örtlichen Lage zu verstehen.
@@ -434,42 +445,46 @@ Es können Schülerinnen und Schüler mehrerer Klassen einer oder mehrerer Schul
 (2) Bei der Errichtung, Erweiterung oder baulichen Umgestaltung einer allgemeinbildenden öffentlichen Pflichtschule ist die Bewilligung nach Anhörung der dem Pflichtsprengel angehörigen Gemeinden zu erteilen, wenn die beabsichtigten baulichen Maßnahmen den Vorschriften über die Schulerhaltung entsprechen und auf die finanzielle Leistungsfähigkeit der Gemeinden des Pflichtsprengels Bedacht nehmen. Sollte es während der Durchführung der baulichen Maßnahmen zu einem erheblichen finanziellen Mehraufwand kommen, sind die dem Pflichtsprengel angehörigen Gemeinden sowie die Bildungsdirektion für Burgenland vom gesetzlichen Schulerhalter umgehend darüber zu informieren.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40000018","since":"1999-09-01","amended_by":"LGBl. Nr. 54/1999"} -->
+<!-- {"label":"§ 32","id":"LBG40029579","since":"2026-09-01","amended_by":"LGBl. Nr. 60/2026"} -->
 
 **§ 32**
-**Errichtung öffentlicher Volksschulen**
+**Errichtung und Bestand öffentlicher Volksschulen**
 (1) Öffentliche Volksschulen haben an solchen Orten zu bestehen, wo in einer Gemeinde oder in mehreren in Nachbarschaft gelegenen Gemeinden oder in Teilen von solchen nach einem fünfjährigen Durchschnitt mindestens 120 schulpflichtige Kinder wohnen, welche sonst eine mehr als eine Gehstunde, bei Benützbarkeit von öffentlichen Verkehrsmitteln eine mehr als eine halbe Fahrstunde entfernte Volksschule besuchen müßten.
 (2) Öffentliche Volksschulen mit kroatischer oder ungarischer Unterrichtssprache haben an solchen Orten zu bestehen, daß möglichst alle Kinder österreichischer Staatsbürgerschaft, die der kroatischen oder ungarischen Volksgruppe angehören und zum Besuch einer solchen Schule angemeldet werden, diese besuchen können. Voraussetzungen für die Errichtung einer solchen Schule sind das Vorhandensein einer für die Schulführung erforderlichen Mindestschülerzahl von angemeldeten Kindern österreichischer Staatsbürgerschaft, die der kroatischen oder ungarischen Volksgruppe angehören, und der gesicherte Bestand dieser Schule.
 (3) Die im Schuljahr 1993/94 in den im Anhang A zu diesem Gesetz aufgezählten Gemeinden (Ortsteilen) gemäß § 7 des Burgenländischen Landesschulgesetzes 1937 über die Regelung des Volksschulwesens im Burgenland, LGBl. Nr. 40, geführten zweisprachigen Volksschulen sind Volksschulen gemäß § 11 Abs. 3 Z 2. Ferner sind Volksschulen gemäß § 11 Abs. 3 Z 2 in den im Anhang B zu diesem Gesetz aufgezählten Gemeinden (Ortsteilen) einzurichten, wenn sie vor dem Schuljahr 1993/94 gemäß § 7 des Burgenländischen Landesschulgesetzes 1937 als zweisprachige Schulen bestanden haben, aufgelassen worden sind und wieder errichtet werden. Die Anhänge A und B bilden einen Bestandteil dieses Gesetzes.
 (4) Neben den in Abs. 3 genannten Schulen kommen jene Schulen als für die kroatische oder ungarische Volksgruppe in Betracht, bei denen ein nachhaltiger Bedarf zum Gebrauch der kroatischen oder ungarischen Sprache als Unterrichtssprache oder zu deren Erlernen als Pflichtgegenstand besteht. Hiebei genügt für Volksschulen ein nachhaltiger Bedarf an einer Klasse (auch Schulstufen übergreifend). Eine Vorschulklasse und eine Klasse ab der ersten bis zur vierten Schulstufe dürfen jeweils ab sieben Anmeldungen geführt werden.
+(5) Eine öffentliche Volksschule ist dann zum Bestand berechtigt, wenn im Sinne einer Entwicklungsprognose in den kommenden drei Jahren eine durchschnittliche Mindestzahl von zehn Schülern pro Schuljahr diese öffentliche Volksschule besuchen wird. Stichtag für die Ermittlung der Zahl der Schüler ist der 15. März.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40022925","since":"2020-09-01","amended_by":"LGBl. Nr. 60/2020"} -->
+<!-- {"label":"§ 33","id":"LBG40029580","since":"2026-09-01","amended_by":"LGBl. Nr. 60/2026"} -->
 
 **§ 33**
-**Errichtung öffentlicher Mittelschulen**
+**Errichtung und Bestand öffentlicher Mittelschulen**
 (1) Öffentliche Mittelschulen haben an solchen Orten zu bestehen, wo in einer Gemeinde oder in mehreren in Nachbarschaft gelegenen Gemeinden oder in Teilen von solchen nach einem fünfjährigen Durchschnitt mindestens 120 für den Besuch einer Mittelschule in Betracht kommende Kinder wohnen, welche sonst eine mehr als eineinhalb Gehstunden, bei Benützbarkeit von öffentlichen Verkehrsmitteln eine mehr als dreiviertel Fahrstunden entfernte Mittelschule besuchen müssten.
 (2) Mittelschulen mit kroatischer oder ungarischer Unterrichtssprache haben an solchen Orten zu bestehen, dass möglichst alle Kinder österreichischer Staatsbürgerschaft, die der kroatischen oder ungarischen Volksgruppe angehören und zum Besuch einer solchen Schule angemeldet werden, diese besuchen können. Voraussetzung für die Errichtung einer solchen Schule ist das Vorhandensein einer für die Schulführung erforderlichen Mindestschülerinnen- und Mindestschülerzahl von angemeldeten Kindern österreichischer Staatsbürgerschaft, die der kroatischen oder ungarischen Volksgruppe angehören, und der gesicherte Bestand dieser Schule.
 (3) An den im Einzugsbereich der in § 32 Abs. 3 genannten Volksschulen liegenden Mittelschulen sind Abteilungen für den Unterricht in kroatischer oder ungarischer Sprache gemäß § 17b Abs. 3 Z 2 einzurichten. Die hiefür in Betracht kommenden Mittelschulen und die Volksschulen nach § 32 Abs. 3 erster Satz sind im Anhang C zu diesem Gesetz aufgezählt. Der Anhang C bildet einen Bestandteil dieses Gesetzes.
 (4) Neben den in Abs. 3 genannten Schulen kommen jene Schulen als für die kroatische oder ungarische Volksgruppe in Betracht, bei denen ein nachhaltiger Bedarf zum Gebrauch der kroatischen oder ungarischen Sprache als Unterrichtssprache oder zu deren Erlernen als Pflichtgegenstand besteht. Hiebei genügt ein Bedarf an einer Klasse auf jeder Schulstufe für Schulen gemäß § 17b Abs. 3 Z 1 und der Bedarf einer Abteilung auf jeder Schulstufe für Schulen gemäß § 17b Abs. 3 Z 2. Ab neun Anmeldungen darf eine Klasse und ab fünf Anmeldungen eine Abteilung geführt werden.
+(5) Eine öffentliche Mittelschule ist dann zum Bestand berechtigt, wenn jeweils zum Stichtag am 15. März des laufenden Schuljahres eine Mindestzahl von 48 Schülern auch im kommenden Schuljahr diese öffentliche Mittelschule besuchen wird.
 
 ## § 34
-<!-- {"label":"§ 34","id":"LBG40020169","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
+<!-- {"label":"§ 34","id":"LBG40029581","since":"2026-09-01","amended_by":"LGBl. Nr. 60/2026"} -->
 
 **§ 34**
-**Errichtung öffentlicher Sonderschulen**
-Öffentliche Sonderschulen haben nach Maßgabe des Bedarfes unter Bedachtnahme auf eine für die Schulführung erforderliche Mindestschülerinnen- und Mindestschülerzahl und erforderlichenfalls unter Angliederung eines Schülerheimes (§ 37) in solcher Zahl und an solchen Orten zu bestehen, dass möglichst alle Kinder mit einem sonderpädagogischen Förderbedarf (§ 8 Abs. 1 des Schulpflichtgesetzes 1985, BGBl. Nr. 76/1985, in der Fassung des Gesetzes BGBl. I Nr. 56/2016), die nicht eine allgemeine Schule besuchen, eine ihrer Behinderung entsprechende Sonderschule bei einem ihnen zumutbaren Schulweg besuchen können.
+**Errichtung und Bestand öffentlicher Sonderschulen**
+(1) Öffentliche Sonderschulen haben nach Maßgabe des Bedarfes unter Bedachtnahme auf eine für die Schulführung erforderliche Mindestschülerinnen- und Mindestschülerzahl und erforderlichenfalls unter Angliederung eines Schülerheimes (§ 37) in solcher Zahl und an solchen Orten zu bestehen, dass möglichst alle Kinder mit einem sonderpädagogischen Förderbedarf (§ 8 Abs. 1 des Schulpflichtgesetzes 1985, BGBl. Nr. 76/1985, in der Fassung des Gesetzes BGBl. I Nr. 56/2016), die nicht eine allgemeine Schule besuchen, eine ihrer Behinderung entsprechende Sonderschule bei einem ihnen zumutbaren Schulweg besuchen können.
+(2) Im Umkreis einer öffentlichen Sonderschule bedarf es zur Berechtigung des Bestandes im Sinne einer Entwicklungsprognose der kommenden drei Jahre einer durchschnittlichen Mindestzahl von sechs Schülern pro Schuljahr, die diese öffentliche Sonderschule besuchen wird. Stichtag für die Ermittlung der Zahl der Schüler ist der 15. März.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40014521","since":"2012-09-01","amended_by":"LGBl. Nr. 35/2013"} -->
+<!-- {"label":"§ 35","id":"LBG40029582","since":"2026-09-01","amended_by":"LGBl. Nr. 60/2026"} -->
 
 **§ 35**
-**Errichtung öffentlicher Polytechnischer Schulen**
+**Errichtung und Bestand öffentlicher Polytechnischer Schulen**
 (1) Öffentliche Polytechnische Schulen haben unter Bedachtnahme auf die für die Schulführung erforderliche Mindestanzahl in solcher Zahl und an solchen Orten zu bestehen, daß alle schulpflichtigen Kinder im neunten Jahr ihrer allgemeinen Schulpflicht, soweit sie diese nicht anderweitig erfüllen, bei einem ihnen zumutbaren Schulweg die Polytechnische Schule besuchen können.
 (2) (Anm.: entfallen mit LGBl. Nr. 35/2013)
 (3) Polytechnische Schulen mit kroatischer oder ungarischer Unterrichtssprache haben an solchen Orten zu bestehen, daß möglichst alle Kinder österreichischer Staatsbürgerschaft, die der kroatischen oder ungarischen Volksgruppe angehören und zum Besuch einer solchen Schule angemeldet werden, diese besuchen können. Voraussetzung für die Errichtung einer solchen Schule ist das Vorhandensein einer für die Schulführung erforderlichen Mindestschülerzahl von angemeldeten Kindern österreichischer Staatsbürgerschaft, die der kroatischen oder ungarischen Volksgruppe angehören, und der gesicherte Bestand dieser Schule.
 (4) An den im Einzugsbereich der in § 32 Abs. 3 genannten Volksschulen liegenden Polytechnischen Schulen sind Abteilungen für den Unterricht in kroatischer oder ungarischer Sprache gemäß § 23 Abs. 2 Z 2 einzurichten. Die hiefür in Betracht kommenden Polytechnischen Schulen und die Volksschulen nach § 32 Abs. 3 erster Satz sind in Anhang D zu diesem Gesetz aufgezählt. Der Anhang D bildet einen Bestandteil dieses Gesetzes.
 (5) Neben den in Abs. 4 genannten Schulen kommen jene Schulen als für die kroatische oder ungarische Volksgruppe in Betracht, bei denen ein nachhaltiger Bedarf zum Gebrauch der kroatischen oder ungarischen Sprache als Unterrichtssprache oder zu deren Erlernen als Pflichtgegenstand besteht. Hiebei genügt ein Bedarf an einer Klasse für Schulen gemäß § 23 Abs. 2 Z 1 und der Bedarf einer Abteilung für Schulen gemäß § 23 Abs. 2 Z 2. Ab neun Anmeldungen darf eine Klasse und ab fünf Anmeldungen eine Abteilung geführt werden.
+(6) Im Umkreis einer öffentlichen Polytechnischen Schule bedarf es zur Berechtigung des Bestandes im Sinne einer Entwicklungsprognose der kommenden drei Jahre einer durchschnittlichen Mindestzahl von 20 Schülern pro Schuljahr, die diese öffentliche Polytechnische Schule besuchen wird. Stichtag für die Ermittlung der Zahl der Schüler ist der 15. März.
 
 ## § 36
 <!-- {"label":"§ 36","id":"LBG40026915","since":"2024-09-06","amended_by":"LGBl. Nr. 55/2024"} -->
@@ -500,7 +515,7 @@ Es können Schülerinnen und Schüler mehrerer Klassen einer oder mehrerer Schul
 (3) Bei der Verlegung einer allgemeinbildenden öffentlichen Pflichtschule erlischt die Bewilligung der Bildungsdirektion gemäß § 31.
 
 ## § 38
-<!-- {"label":"§ 38","id":"LBG40025575","since":"2023-09-01","amended_by":"LGBl. Nr. 36/2023"} -->
+<!-- {"label":"§ 38","id":"LBG40029583","since":"2026-09-01","amended_by":"LGBl. Nr. 60/2026"} -->
 
 **§ 38**
 **Schulsprengel**
@@ -514,8 +529,9 @@ Es können Schülerinnen und Schüler mehrerer Klassen einer oder mehrerer Schul
 (7) Die Festsetzung (Bildung, Änderung und Aufhebung) der Schulsprengel erfolgt durch Verordnung der Bildungsdirektion nach Anhörung, aller betroffenen gesetzlichen Schulerhalter und Gebietskörperschaften.
 (8) Jeder Schulpflichtige ist in die für ihn nach der Schulart in Betracht kommende Schule, deren Schulsprengel er angehört, aufzunehmen. Die Aufnahme eines dem Schulsprengel nicht angehörigen Schulpflichtigen kann vom gesetzlichen Schulerhalter der um die Aufnahme ersuchten Schule verweigert werden. Nicht verwehrt werden kann die Aufnahme
 - a) einem Schulpflichtigen einer sprachlichen Minderheit, wenn die Gemeinde seines Wohnortes einem Volksschulsprengel für diese sprachliche Minderheit nicht angehört,
-- b) einem Kind mit sonderpädagogischem Förderbedarf, das die Aufnahme in eine außerhalb des eigenen Schulsprengels liegende allgemeine Schule deshalb anstrebt, weil im eigenen Schulsprengel eine allgemeine Schule, an der die entsprechende Förderung erfolgen kann, in zumutbarer Entfernung nicht besteht, und
-- c) einem Schulpflichtigen, der gemäß § 49 Abs. 1 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, vom Besuch einer Schule ausgeschlossen wurde und den Besuch einer außerhalb des eigenen Schulsprengels liegenden allgemeinen Pflichtschule anstrebt.
+- b) einem Kind mit sonderpädagogischem Förderbedarf, das die Aufnahme in eine außerhalb des eigenen Schulsprengels liegende allgemeine Schule deshalb anstrebt, weil im eigenen Schulsprengel eine allgemeine Schule, an der die entsprechende Förderung erfolgen kann, in zumutbarer Entfernung nicht besteht,
+- c) einem Schulpflichtigen, der gemäß § 49 Abs. 1 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, vom Besuch einer Schule ausgeschlossen wurde und den Besuch einer außerhalb des eigenen Schulsprengels liegenden allgemeinen Pflichtschule anstrebt und
+- d) einem Schulpflichtigen, der die Aufnahme in eine Pflichtschule außerhalb des eigenen Schulsprengels anstrebt, wenn die sprengelmäßig zuständige Pflichtschule vorübergehend stillgelegt worden ist.
 (9) Sprengelangehörig sind jene Schulpflichtigen, die im Schulsprengel, wenn auch nur zum Zwecke des Schulbesuches wohnen. Bei Lehrlingen ist statt des Wohnortes der Betriebsstandort, bei mehreren Betriebsstätten die im Lehrvertrag als Hauptbetriebsstätte genannte Betriebsstätte maßgeblich; bei berufsschulpflichtigen Personen in Ausbildungsverhältnissen sowie bei Personen, die gemäß § 20 Abs. 2 und § 21 Abs. 2 Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, zum Besuch der Berufsschule berechtigt sind, ist der Wohnort maßgeblich.
 (10) Den Schulpflichtigen sind jene Personen gleichzuhalten, die nach den die Schulpflicht regelnden Vorschriften zum freiwilligen Besuch einer Pflichtschule berechtigt sind.
 (11) Die Erziehungsberechtigten haben einen beabsichtigten sprengelfremden Schulbesuch des Schulpflichtigen an einer allgemeinbildenden Pflichtschule spätestens zwei Monate vorher der Bildungsdirektion anzuzeigen. Diese hat hiezu von der Leitung und dem Schulerhalter sowohl der sprengelmäßig zuständigen als auch der sprengelfremden Schule je eine Stellungnahme einzuholen.
@@ -524,7 +540,6 @@ Es können Schülerinnen und Schüler mehrerer Klassen einer oder mehrerer Schul
 - b) in der sprengelmäßig zuständigen Schule eine Klassenzusammenlegung eintreten,
 - c) in der sprengelmäßig zuständigen Schule die für die Führung einer Klasse erforderliche Mindestzahl an Schülerinnen und Schülern unterschritten würde oder
 - d) in der um die Aufnahme ersuchten sprengelfremden Schule eine Vermehrung der Anzahl der Klassen eintreten würde, außer, wenn das schulpflichtige Kind, aufgrund dessen die Vermehrung der Anzahl der Klassen eintreten würde, unmittelbar davor bereits eine elementarpädagogische Einrichtung der sprengelfremden Gemeinde besucht hat oder der Schülertransport unzumutbar wäre.
-würde.
 (13) Der sprengelfremde Schulbesuch nach Abs. 11 kann von der Bildungsdirektion untersagt werden, wenn der beabsichtigte Schulwechsel nicht mit dem Beginn des Schuljahres zusammenfällt oder die mit dem sprengelfremden Schulbesuch für den Schulpflichtigen verbundenen Vorteile die bei der Schulsprengelfestsetzung berücksichtigten Interessen nicht überwiegen.
 (14) Zur Entscheidung nach Abs. 12 und 13 berufen ist, auch dann, wenn sich der Schulsprengel auf den Bereich mehrerer Verwaltungsbezirke erstreckt oder die um Aufnahme ersuchte Schule in einem anderen Verwaltungsbezirk liegt, die Bildungsdirektion.
 
@@ -616,7 +631,7 @@ Im Sinne dieses Gesetzes ist unter Erhaltung einer Schule die Bereitstellung und
 (3) Zu den Schulliegenschaften im Sinne dieses Gesetzes zählen insbesondere der Schulgrund, die Schulgebäude und die zur Schule gehörenden Nebengebäude, einzelne Schulräume, Lehrwerkstätten, Schulbauplätze, Turn- und Spielplätze, Pausenhöfe, Schulgärten, die im Schulgebäude oder in einem zur Schule gehörenden Nebengebäude untergebrachten Wohnungen für die Schulleitung, für die Lehrerinnen und Lehrer, für den Schulwart sowie die öffentlichen Schülerheime.
 
 ## § 42
-<!-- {"label":"§ 42","id":"LBG40028854","since":"2026-01-01","amended_by":"LGBl. Nr. 99/2025"} -->
+<!-- {"label":"§ 42","id":"LBG40029584","since":"2026-09-01","amended_by":"LGBl. Nr. 60/2026"} -->
 
 **§ 42**
 **Schulerhaltungsbeiträge**
@@ -640,7 +655,7 @@ dies gilt auch für Schüler, deren Hauptwohnsitz in einem anderen Bundesland li
 (6) Die Aufteilung der Schulerhaltungsbeiträge nach Abs. 2 und 5 auf die beitragspflichtigen Gebietskörperschaften erfolgt im Verhältnis der Anzahl der am 1. Jänner eingeschriebenen Schülerinnen und Schüler zur Anzahl der in den beteiligten Gebietskörperschaften wohnhaften Schülerinnen und Schüler. Bei Berufsschulen ist für die Ermittlung der Schülerinnen- und Schülerzahl die Gesamtzahl der in den beteiligten Gebietskörperschaften beschäftigten Lehrlingen und wohnhaften berufsschulpflichtigen Personen in Ausbildungsverhältnissen und Personen, die zum Besuch der Berufsschule berechtigt sind, maßgeblich, die im Kalenderjahr die Berufsschule besucht haben.
 (7) Bei Mittelschulen und Klassen an Mittelschulen (§ 17b Abs. 1 bis 3) sowie bei Polytechnischen Schulen oder Klassen an Polytechnischen Schulen nach § 23 Abs. 2 mit eigenem Berechtigungssprengel sind die Beiträge zum Schulsachaufwand hinsichtlich der dem Berechtigungssprengel angehörenden Gebietskörperschaften ausgehend von einer um 50% verminderten Berechnungsquote (Abs. 6) zu ermitteln. Die gesetzlichen Schulerhalter der Schulen des Pflichtsprengels haben diesen Gebietskörperschaften gegenüber Anspruch auf zusätzliche Beiträge zum Schulsachaufwand. Diese Beiträge sind ausgehend von der Zahl der Schülerinnen und Schüler der betreffenden Schule für die die jeweilige Gebietskörperschaft beitragspflichtig ist, und der um 50% verminderten Berechnungsquote (Abs. 6) für die jeweilige Schule des Pflichtsprengels zu ermitteln. Die gesetzlichen Schulerhalter haben einander die für die Abrechnung des Schulsachaufwandes nach dieser Bestimmung erforderlichen Informationen und Daten bis spätestens 31. Jänner zur Verfügung zu stellen.
 (8) Bei ganztägigen Schulformen sind - ausgehend von der Zahl der Schülerinnen und Schüler, die am 1. Jänner für die Tagesbetreuung angemeldet waren - die Beiträge für den Schulsachaufwand, der sich im Freizeitbereich der Tagesbetreuung durch die Bereitstellung der erforderlichen Lehrerinnen oder Lehrer, Erzieherinnen oder Erzieher, Freizeitpädagoginnen oder Freizeitpädagogen und anderen auf Grund besonderer Qualifikation zur Erfüllung der Aufgaben im Freizeitteil geeigneten Personen (§ 8 lit. j sublit. cc Schulorganisationsgesetz, BGBl. Nr. 242/1962) sowie die Vorsorge für die Verpflegung abzüglich der hiefür eingehobenen Beiträge ergibt, gesondert zu ermitteln.
-(9) Die Beiträge zum Schulsachaufwand für Sonderschulen sind im Falle des Abs. 4 lit. a jeweils zur Hälfte in sinngemäßer Anwendung des Abs. 6 zu ermitteln.
+(9) Die Beiträge zum Schulsachaufwand für Sonderschulen sind im Falle des Abs. 4 lit. b jeweils zur Hälfte in sinngemäßer Anwendung des Abs. 6 zu ermitteln.
 (10) Gehört das Land ganz oder teilweise zum Sprengel einer öffentlichen Pflichtschule außerhalb des Landes, an deren gesetzliche Schulerhalterin oder gesetzlichen Schulerhalter es auf Grund von Vereinbarungen vorschussweise für die verpflichteten Gemeinden Schulerhaltungsbeiträge zum Schulsachaufwand leistet, kann es sich die vorschussweise geleisteten Beiträge von diesen Gemeinden ersetzen lassen. Die verpflichteten Gemeinden haben diesfalls innerhalb eines Monats nach Zustellung der Vorschreibung die anteiligen Beiträge zu entrichten. Im Übrigen finden die Bestimmungen dieses Gesetzes auf eine allfällige Beitragsleistung zum Schulsachaufwand für öffentliche Pflichtschulen außerhalb des Landes keine Anwendung.
 (11) Wenn für Gebietskörperschaften, die Schulerhaltungsbeiträge zum Schulsachaufwand geleistet haben, durch eine nachträgliche Änderung in der Errichtung oder Erhaltung öffentlicher Pflichtschulen eine Unbilligkeit entsteht, kann die Bildungsdirektion für Burgenland zum Ausgleich solcher Härten im Einzelfall durch Bescheid in angemessener Weise eine Rückerstattung geleisteter Schulerhaltungsbeiträge verfügen.
 
@@ -655,10 +670,14 @@ dies gilt auch für Schüler, deren Hauptwohnsitz in einem anderen Bundesland li
 (4) Soweit die Finanzierung der Kosten des Schulsachaufwandes über ein Darlehen erfolgt, kann die Vorschreibung und Abrechnung von Zinsen und Tilgungsraten (Annuitätendienst) mit Zustimmung der beitragspflichtigen Gebietskörperschaft an die Stelle der Vorschreibung und Abrechnung dieser Kosten treten.
 
 ## § 44
-<!-- {"label":"§ 44","id":"LBG40015412","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 44","id":"LBG40029585","since":"2026-09-01","amended_by":"LGBl. Nr. 60/2026"} -->
 
 **§ 44**
-(Anm.: entfallen mit LGBl. Nr. 79/2013)
+**Stilllegung**
+(1) Die Stilllegung einer öffentlichen Pflichtschule bedarf der Bewilligung der Bildungsdirektion mittels Bescheid. Sie ist vom gesetzlichen Schulerhalter zu beantragen und darf für längstens zwei Jahre gewährt werden.
+(2) Die Stilllegung einer öffentlichen Pflichtschule ist zu bewilligen, wenn die Voraussetzungen der Berechtigung zum Bestand gemäß § 32 Abs. 5, § 33 Abs. 5, § 34 Abs. 2 bzw. § 35 Abs. 6 vorübergehend nicht gegeben sind. Von einem vorübergehenden Wegfall der Berechtigung zum Bestand ist dann auszugehen, wenn sich aus der Entwicklungsprognose ergibt, dass lediglich in den kommenden drei Jahren die für die Berechtigung zum Bestand erforderliche Mindestschülerzahl unterschritten wird. Stichtag für die Ermittlung der Zahl der Schüler ist der 15. März.
+(3) Die Stilllegung ist aufzuheben, wenn die Voraussetzungen nach Abs. 2 nicht mehr vorliegen.
+(4) Auf Volksschulen gemäß § 11 Abs. 4 sowie auf Mittelschulen gemäß § 17b Abs. 3 finden die vorstehenden Absätze keine Anwendung.
 
 ## § 45
 <!-- {"label":"§ 45","id":"LBG12005276","since":"1995-06-23"} -->
@@ -676,20 +695,18 @@ dies gilt auch für Schüler, deren Hauptwohnsitz in einem anderen Bundesland li
 Wenn ein gesetzlicher Schulerhalter oder eine zur Leistung von Schulerhaltungsbeiträgen verpflichtete Gebietskörperschaft den gesetzlichen Verpflichtungen nicht nachkommt, ist nach den Bestimmungen der Gemeindeordnung sowie des Eisenstädter und Ruster Stadtrechtes vorzugehen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"LBG40022930","since":"2020-09-01","amended_by":"LGBl. Nr. 60/2020"} -->
+<!-- {"label":"§ 47","id":"LBG40029586","since":"2026-09-01","amended_by":"LGBl. Nr. 60/2026"} -->
 
 **§ 47**
 **Auflassung**
 (1) Die Auflassung einer öffentlichen Pflichtschule sowie die Aufhebung der Bestimmung einer öffentlichen Schule als ganztägige Schulform bedarf der Bewilligung der Bildungsdirektion. Im Verfahren zur Aufhebung der Bestimmung einer öffentlichen Schule als ganztägige Schulform ist überdies das Schulforum (der Schulgemeinschaftsausschuss) zu hören.
-(2) Die Bildungsdirektion hat die Auflassung einer öffentlichen Pflichtschule sowie die Aufhebung der Bestimmung einer öffentlichen Schule als ganztägige Schulform von Amts wegen anzuordnen, wenn die Voraussetzungen für deren Bestand nicht mehr gegeben sind. Abs. 1 zweiter Satz ist anzuwenden.
-(3) Die Bildungsdirektion hat die Auflassung von Volksschulen zu verfügen, wenn die Beibehaltung dieser Volksschule mittelfristig pädagogisch und organisatorisch nicht mehr zweckmäßig ist. Ausgenommen hievon sind die Volksschulen nach § 11 Abs. 4. Sofern eine Gemeinde nur mehr über einen Volksschulstandort verfügt, ist auf Antrag des Schulerhalters von der Auflassung dieser Volksschule abzusehen, sofern der gesetzliche Schulerhalter eine schriftliche Vereinbarung mit dem Land über einen Kostenbeitrag zur Erhaltung des Schulstandortes abschließt.
-(4) Die Bildungsdirektion hat die Auflassung einer Mittelschule zu verfügen, wenn die Beibehaltung dieser Mittelschule mittelfristig pädagogisch und organisatorisch nicht mehr zweckmäßig ist. Ausgenommen hievon sind die Mittelschulen nach § 17b Abs. 3. Wird in einem Verfahren hinsichtlich der Auflassung einer Mittelschule vom Schulerhalter der aufzulassenden Schule die Errichtung von Expositurklassen beantragt, kann die Bildungsdirektion bei Vorliegen der Voraussetzungen für die Errichtung von Expositurklassen (§ 17b Abs. 1 Z 2) einer in zumutbarer örtlicher Entfernung gelegenen Mittelschule die Auflassung bei gleichzeitiger Bewilligung der Expositurklassen bewilligen. § 17b Abs. 4 ist anzuwenden. Zusätzlich ist die Standortgemeinde der Expositurklassen zu hören.
+(2) Die Bildungsdirektion hat die Auflassung einer öffentlichen Pflichtschule sowie die Aufhebung der Bestimmung einer öffentlichen Pflichtschule als ganztägige Schulform von Amts wegen anzuordnen, wenn die Voraussetzungen für deren Bestand gemäß § 32 Abs. 5, § 33 Abs. 5, § 34 Abs. 2 bzw. § 35 Abs. 6 nicht mehr gegeben sind und § 44 nicht zur Anwendung kommt. Abs. 1 zweiter Satz ist anzuwenden. Ebenso hat die Bildungsdirektion die Auflassung einer öffentlichen Pflichtschule von Amts wegen anzuordnen, wenn diese gemäß § 44 stillgelegt wurde und nach Ablauf der Frist gemäß § 44 Abs. 1 nicht davon auszugehen ist, dass im Folgeschuljahr die erforderliche Mindestschülerzahl gemäß § 32 Abs. 5, § 33 Abs. 5, § 34 Abs. 2 bzw. § 35 Abs. 6 erreicht sein wird.
+(3) Auf Volksschulen gemäß § 11 Abs. 4 findet Abs. 2 keine Anwendung. Sofern eine Gemeinde nur mehr über einen Volksschulstandort verfügt und der gesetzliche Schulerhalter der Volksschule eine schriftliche Vereinbarung mit dem Land über einen Kostenbeitrag zur Erhaltung des Schulstandortes abschließt, findet Abs. 2 ebenso keine Anwendung.
+(4) Auf Mittelschulen gemäß § 17b Abs. 3 findet Abs. 2 keine Anwendung. Wird in einem Verfahren hinsichtlich der Auflassung einer Mittelschule vom Schulerhalter der aufzulassenden Schule die Errichtung von Expositurklassen beantragt, kann die Bildungsdirektion bei Vorliegen der Voraussetzungen für die Errichtung von Expositurklassen (§ 17b Abs. 1 Z 2) einer in zumutbarer örtlicher Entfernung gelegenen Mittelschule die Auflassung bei gleichzeitiger Bewilligung der Expositurklassen bewilligen. § 17b Abs. 4 ist anzuwenden. Zusätzlich ist die Standortgemeinde der Expositurklassen zu hören.
 (4a) Die Erhaltung gemäß § 41 von Expositurklassen obliegt der Standortgemeinde, in welcher sich die jeweiligen Expositurklassen befinden. Bei der Errichtung von Expositurklassen gemäß § 17b Abs. 1 Z 2 ist
 - 1. eine schriftliche Vereinbarung zwischen dem gesetzlichen Schulerhalter, der Standortgemeinde der Expositurklassen und den beitragspflichtigen Gebietskörperschaften über die Aufteilung des Schulsachaufwandes und
 - 2. eine schriftliche Vereinbarung über einen Kostenbeitrag zur Erhaltung des Schulstandortes zwischen der Standortgemeinde der Expositurklassen und dem Land
 zu treffen.
-(5) Die Bildungsdirektion hat die Auflassung einer Sonderschule zu verfügen, wenn die Voraussetzungen des § 34 nicht mehr gegeben sind.
-(6) Die Bildungsdirektion hat die Auflassung einer Polytechnischen Schule zu verfügen, wenn die Voraussetzungen des § 35 Abs. 1 nicht mehr gegeben sind.
 
 ## § 47a
 <!-- {"label":"§ 47a","id":"LBG40020188","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
@@ -830,7 +847,7 @@ Die Bildungsdirektion kann zur Erprobung von Schulzeitregelungen Schulversuche d
 Die bestehenden Hauptschulen werden beginnend mit dem Schuljahr 2012/2013 nach Maßgabe des § 130a Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Gesetzes BGBl. I Nr. 129/2017, zu Neuen Mittelschulen weiterentwickelt. Dabei ist vom Fortbestand der bestehenden Schulen (Schulstandorte) auszugehen; jeweils bestehende Bewilligungen erstrecken sich fortan auf die Neue Mittelschule. Gleiches gilt für die Überleitung einer Neuen Mittelschule in eine Mittelschule mit 1. September 2020.
 
 ## § 58
-<!-- {"label":"§ 58","id":"LBG40027455","since":"2025-01-01","amended_by":"LGBl. Nr. 98/2024"} -->
+<!-- {"label":"§ 58","id":"LBG40029587","since":"2026-09-01","amended_by":"LGBl. Nr. 60/2026"} -->
 
 **§ 58**
 **Wirksamkeitsbeginn, Außerkrafttreten früherer Rechtsvorschriften**
@@ -878,20 +895,28 @@ hinsichtlich der 4. und 8. Schulstufe mit 1. September 1997,
 (21) § 27 Abs. 2 und 2a, § 36 Abs. 2, §§ 51, 52, 53 und 59 in der Fassung des Gesetzes LGBl. Nr. 55/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (22) § 3a in der Fassung des Gesetzes LGBl. Nr. 74/2024 tritt mit 31. Dezember 2024 in Kraft.
 (23) § 31 Abs. 2, §§ 41, 41a, 42 Abs. 2, 3, 5 bis 9 und 11 sowie § 59 in der Fassung des Gesetzes LGBl. Nr. 98/2024 treten mit 1. Jänner 2025 in Kraft; gleichzeitig entfällt § 42 Abs. 12. Auf im Zeitpunkt des Inkrafttretens dieses Gesetzes bereits bei der Bildungsdirektion für Burgenland anhängige oder abgeschlossene Verfahren nach Abschnitt III sind die Bestimmungen des Burgenländischen Pflichtschulgesetzes 1995 - Bgld. PflSchG 1995, LGBl. Nr. 36/1995, in der Fassung des Gesetzes LGBl. Nr. 74/2024, weiterhin anzuwenden. Vor Inkrafttreten des Gesetzes LGBl. Nr. 98/2024 geschlossene schriftliche Vereinbarungen gemäß § 42 Abs. 1 Bgld. PflSchG 1995 bleiben unberührt.
+(24) § 2 Abs. 1 und 3, § 3 Abs. 2, § 4a Abs. 5, § 5 Abs. 3a und 3b, § 7 Abs. 4a, § 7a Abs. 2, § 11 Abs. 5, die Überschrift des Abschnitt III, die Überschrift des § 32, § 32 Abs. 5, die Überschrift des § 33, § 33 Abs. 5, die Überschrift des § 34, § 34, die Überschrift des § 35, § 35 Abs. 6, § 38 Abs. 8 und 12, § 42 Abs. 9, §§ 44, 47 Abs. 2 bis 4, §§ 59 und 60 sowie Anhang A in der Fassung des Gesetzes LGBl. Nr. 60/2026 treten mit 1. September 2026 in Kraft; gleichzeitig entfallen § 47 Abs. 5 und 6.
 
 ## § 59
-<!-- {"label":"§ 59","id":"LBG40027456","since":"2025-01-01","amended_by":"LGBl. Nr. 98/2024"} -->
+<!-- {"label":"§ 59","id":"LBG40029588","since":"2026-09-01","amended_by":"LGBl. Nr. 60/2026"} -->
 
 **§ 59**
 **Verweisungen**
 Soweit in diesem Landesgesetz auf Bundesgesetze verwiesen wird, sind diese, wenn nicht eine bestimmte Fassung angeführt ist, in folgender Fassung anzuwenden:
-- 1. Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2024;
-- 2. Pflichtschulerhaltungs-Grundsatzgesetz, BGBl. Nr. 163/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2023;
-- 3. Landeslehrer-Dienstrechtsgesetz - LDG 1984, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2024;
-- 4. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2024;
+- 1. Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2026;
+- 2. Pflichtschulerhaltungs-Grundsatzgesetz, BGBl. Nr. 163/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2025;
+- 3. Landeslehrer-Dienstrechtsgesetz - LDG 1984, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2025;
+- 4. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2025;
 - 5. Schulzeitgesetz 1985, BGBl. Nr. 77/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2022;
-- 6. Schulunterrichtsgesetz - SchUG, BGBl. Nr. 472/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2024;
+- 6. Schulunterrichtsgesetz - SchUG, BGBl. Nr. 472/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2026;
 - 7. Minderheiten-Schulgesetz für das Burgenland, BGBl. Nr. 641/1994, in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018.
+
+## § 60
+<!-- {"label":"§ 60","id":"LBG40029591","since":"2026-09-01","amended_by":"LGBl. Nr. 60/2026"} -->
+
+**§ 60**
+**Personenbezogene Begriffe**
+Soweit in diesem Gesetz personenbezogene Begriffe verwendet werden, kommt ihnen keine geschlechtsspezifische Bedeutung zu. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form zu verwenden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40016090","since":"1999-09-28","amended_by":"LGBl. Nr. 46/1996"} -->
@@ -900,52 +925,9 @@ Soweit in diesem Landesgesetz auf Bundesgesetze verwiesen wird, sind diese, wenn
 Die Bestimmungen des Artikel I Z 11 und 14 dieses Gesetzes treten hinsichtlich § 48 Abs. 2 dritter Satz und § 51 Abs. 1 vierter Satz mit 1. Februar 1997, die übrigen Bestimmungen mit Ablauf des Tages der Kundmachung im Landesgesetzblatt in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40016085","since":"1996-05-14","amended_by":"LGBl. Nr. 46/1996"} -->
+<!-- {"label":"Anl. 1","id":"LBG40029589","since":"2026-09-01","amended_by":"LGBl. Nr. 60/2026"} -->
 
-**Anhang A zum Bgld. Pflichtschulgesetz (§ 32 Abs. 3 erster Satz)**
-**Gemeinden (Ortsteile), in denen zweisprachige Volksschulen eingerichtet sind:**
-mit kroatischer und deutscher Unterrichtssprache
-- 1. im politischen Bezirk Eisenstadt-Umgebung:
-Hornstein,
-Klingenbach,
-Oslip,
-Siegendorf,
-Steinbrunn,
-Trausdorf an der Wulka,
-Wulkaprodersdorf;
-- 2. im politischen Bezirk Güssing:
-Güttenbach,
-Neuberg im Burgenland,
-Stinatz;
-- 3. im politischen Bezirk Mattersburg:
-Antau,
-Draßburg;
-- 4. im politischen Bezirk Neusiedl am See:
-Neudorf,
-Pama,
-Parndorf;
-- 5. im politischen Bezirk Oberpullendorf:
-Frankenau-Unterpullendorf
-(in den Ortsteilen Frankenau, Kleinmutschen und Unterpullendorf),
-Großwarasdorf
-(in den Ortsteilen Großwarasdorf, Kleinwarasdorf und Nebersdorf),
-Kaisersdorf,
-Nikitsch
-(mit den Ortsteilen Kroatisch Geresdorf, Kroatisch Minihof und Nikitsch),
-Weingraben;
-- 6. im politischen Bezirk Oberwart:
-Rotenturm an der Pinka
-(im Ortsteil Spitzzicken),
-Schachendorf
-(im Ortsteil Dürnbach),
-Weiden bei Rechnitz
-(im Ortsteil Weiden bei Rechnitz);
-mit ungarischer und deutscher Unterrichtssprache
-im politischen Bezirk Oberwart:
-Rotenturm an der Pinka
-(im Ortsteil Siget in der Wart),
-Unterwart
-(im Ortsteil Unterwart).
+**Anhang A**
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"LBG40016086","since":"1996-05-14","amended_by":"LGBl. Nr. 46/1996"} -->
