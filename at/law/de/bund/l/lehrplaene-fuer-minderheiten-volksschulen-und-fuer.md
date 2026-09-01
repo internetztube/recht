@@ -64,11 +64,6 @@ Ablauf des 31. August 2002 und hinsichtlich der 4. Klasse mit Ablauf des 31. Aug
 - 2. Anlage 1, Vierter Teil und Sechster Teil lit. a sowie Anlage 2, Vierter Teil, Sechster Teil lit. a und Neunter Teil sowie Anlage 3, Vierter Teil und Sechster Teil lit. a und b treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden ab dem Schuljahr 2023/24 Anwendung.
 (12) Die Anlagen 1, 2 und 3, jeweils Vierter und Fünfter Teil in der Fassung der Verordnung BGBl. II Nr. 204/2024 treten hinsichtlich der Vorschulstufe, der 1. Schulstufe sowie der 2. Schulstufe mit 1. September 2024, hinsichtlich der 3. Schulstufe mit 1. September 2025 und hinsichtlich der 4. Schulstufe mit 1. September 2026 in Kraft.
 
-## Art. 1 § 6
-<!-- {"label":"Art. 1 § 6","id":"NOR40255723","since":"2023-09-16","amended_by":"BGBl. II Nr. 269/2023"} -->
-
-§ 6. Bis zum Inkrafttreten gemäß Art. I § 5 Abs. 10 wird in den Anlagen 1 bis 3 jeweils in der Fassung vor der Novelle BGBl. II Nr. 1/2023 in den die Volksschule betreffenden Bestimmungen die Gegenstandsbezeichnung „Deutsch, Lesen, Schreiben“ durch „Deutsch“, „Musikerziehung“ durch „Musik“, „Bildnerische Erziehung“ durch „Kunst und Gestaltung“, „Verkehrserziehung“ durch „Verkehrs- und Mobilitätsbildung“ und die Gegenstandsbezeichnungen „Werkerziehung“ und „Technisches/Textiles Werken“ jeweils durch „Technik und Design“ ersetzt.
-
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40027549","since":"1966-07-16"} -->
 

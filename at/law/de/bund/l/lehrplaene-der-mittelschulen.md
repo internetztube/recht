@@ -60,11 +60,6 @@ language_status: "official"
 (12) Anlage 1 Sechster und Achter Teil in der Fassung der Verordnung BGBl. II Nr. 280/2024 tritt hinsichtlich der 1. Klassen mit 1. September 2025 und hinsichtlich der weiteren Klassen jeweils mit 1. September der Folgejahre klassenweise aufsteigend in Kraft.
 (13) Anlage 1 Sechster Teil Unterabschnitt 3 und Achter Teil Abschnitt F in der Fassung der Verordnung BGBl. II Nr. 178/2025 tritt mit 1. September 2025 in Kraft.
 
-## Art. 1 § 3
-<!-- {"label":"Art. 1 § 3","id":"NOR40255184","since":"2023-09-01","amended_by":"BGBl. II Nr. 239/2023"} -->
-
-§ 3. Bis zum Inkrafttreten gemäß § 2 Abs. 9 werden in den Anlagen 1 bis 5 in der Fassung vor der Verordnung BGBl. II Nr. 1/2023 die Gegenstandsbezeichnung „Geschichte und Sozialkunde/Geschichte und Politische Bildung“ durch „Geschichte und Politische Bildung“, die Gegenstandsbezeichnungen „Geographie und Wirtschaftskunde“ und „Geografie und Wirtschaftskunde“ jeweils durch „Geografie und wirtschaftliche Bildung“, die Gegenstandsbezeichnung „Biologie und Umweltkunde“ durch „Biologie und Umweltbildung“, die Gegenstandsbezeichnung „Musikerziehung“ durch „Musik“, die Gegenstandsbezeichnung „Bildnerische Erziehung“ durch „Kunst und Gestaltung“, die Gegenstandsbezeichnung „Technisches und textiles Werken“ durch „Technik und Design“ und die Gegenstandsbezeichnung „Berufsorientierung“ durch „Bildungs- und Berufsorientierung“ ersetzt.
-
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40140153","since":"2012-05-31"} -->
 
