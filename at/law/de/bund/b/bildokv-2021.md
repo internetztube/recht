@@ -1450,13 +1450,13 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so sind die von
 **Teil I**
 **Daten des Personalaufwands bei Bildungseinrichtungen**
 1. Gesamtdatensatz des Personalaufwandes
-1.1 Der Gesamtdatensatz besteht aus dem Kopfsatz (2.1), den Personaldatensätzen (2.2), dem Aufwandsdatensatz (2.3) und dem Stellen/Pensionierungsdatensatz (2.4). Bei der Übermittlung des Gesamtdatensatzes ist das bereitgestellte Datenformat zu verwenden.
+1.1 Der Gesamtdatensatz besteht aus dem Kopfsatz (2.1), dem Personaldatensatz (2.2), dem Personalaufwandsdatensatz (2.3) und dem Stellen/Pensionierungsdatensatz (2.4). Bei der Übermittlung des Gesamtdatensatzes ist das bereitgestellte Datenformat zu verwenden.
 2. Inhalt des Gesamtdatensatzes
 2.1 Der Kopfsatz enthält die Leitdaten der Übermittlung und hat folgenden Inhalt:
 | Merkmal | Inhalt |
 | Rechtsträger | 3.1 |
 | Erhebungszeitraum | 3.2 |
-2.2 Personaldatensätze (§ 14 Abs. 1 Z 1 lit. a und b BilDokG 2020)
+2.2 Personaldatensatz (§ 14 Abs. 1 Z 1 lit. a und b BilDokG 2020)
 2.2.1 Auszuwählen sind Bedienstete (einschließlich karenzierte Bedienstete), die Bildungseinrichtungen zur Beschäftigung zugewiesen sind. Die Eindeutigkeit des Personaldatensatzes ist durch das vbPK-BF sowie durch das vbPK-AS zu gewährleisten.
 2.2.2 Ein Personaldatensatz hat zusätzlich zu den vbPK-BF und vbPK-AS folgenden Inhalt:
 | Merkmal | Inhalt |
@@ -1524,13 +1524,13 @@ anzugeben (mit der weiteren Angabe, ob es sich um eine Vollzeit- oder Teilzeitbe
 3.5 Die Einnahmen und Ausgaben in der Bildungseinrichtungserhaltung sind bezogen auf die einzelne Bildungseinrichtung entsprechend der Systematik der Haushaltsverrechnung des Bundes (zweckgebundene und ordentliche Gebarung) darzustellen.
 **Teil III**
 1. Gesamtdatensatz des Personalaufwandes
-1.1 Der Gesamtdatensatz besteht aus dem Kopfsatz (2.1), den Personaldatensätzen (2.2) und dem Aufwandsdatensatz (2.3). Bei der Übermittlung des Gesamtdatensatzes ist das bereitgestellte Datenformat zu verwenden.
+1.1 Der Gesamtdatensatz besteht aus dem Kopfsatz (2.1), dem Personaldatensatz (2.2), dem Personalaufwandsdatensatz (2.3) und dem Stellen/Pensionierungsdatensatz (2.4). Bei der Übermittlung des Gesamtdatensatzes ist das bereitgestellte Datenformat zu verwenden.
 2. Inhalt des Gesamtdatensatzes
 2.1 Der Kopfsatz enthält die Leitdaten der Übermittlung und hat folgenden Inhalt:
 | Merkmal | Inhalt |
 | Rechtsträger | 3.1 |
 | Erhebungszeitraum | 3.2 |
-2.2 Personaldatensätze (§ 18 Abs. 4 Z 1 lit. a BilDokG 2020)
+2.2 Personaldatensatz (§ 18 Abs. 4 Z 1 lit. a BilDokG 2020)
 2.2.1 Auszuwählen sind Bedienstete (einschließlich karenzierte Bedienstete), die Bildungseinrichtungen zur Beschäftigung zugewiesen sind. Die Eindeutigkeit des Personaldatensatzes ist durch das vbPK-BF sowie durch das vbPK-AS zu gewährleisten.
 2.2.2 Ein Personaldatensatz hat zusätzlich zu den vbPK-BF und vbPK-AS folgenden Inhalt:
 | Merkmal | Inhalt |
