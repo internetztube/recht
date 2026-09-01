@@ -48,7 +48,7 @@ Als Hinterbliebene nach Opfern gelten ferner die in lit. a und b angeführten Pe
 (6) Bei Vorliegen besonderer Umstände kann auf Antrag der Opferfürsorgekommission (§ 17) der Bundesminister für Arbeit und Soziales die Nachsicht von den in Abs. 1 bis 4 und im § 4 Abs. 5 und 6 vorgesehenen Voraussetzungen erteilen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40149287","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40278465","since":"2026-09-01","amended_by":"BGBl. I Nr. 49/2026"} -->
 
 **Begünstigungen, Fürsorge- und Entschädigungsmaßnahmen.**
 § 2. (1) Bis zu dem Zeitpunkte, in dem die staatsfinanziellen Bedingungen eine endgültige, dem Verdienste, beziehungsweise den Leiden der in § 1 genannten Opfer angemessene Regelung zulassen, werden Begünstigungen und Fürsorgemaßnahmen gewährt, und zwar:
@@ -68,7 +68,7 @@ Als Hinterbliebene nach Opfern gelten ferner die in lit. a und b angeführten Pe
   - 2. entstandene Haft- und Gerichtskosten (§§ 13b und 13c);
   - 3. politische Maßregelung im öffentlichen Dienst (§ 13e);
   - 4. erlittene Freiheitsbeschränkungen und Berufsschäden (§§ 14, 14a bis c).
-(2) Die Bestimmungen der §§ 11a, 14, 18, 19 bis 22, 32, 35a, 46b, 49, 51 bis 54a, 55a bis 55c, 61, 62, 64, 91a, 91b, 93, 113 und 113a Abs. 8 und 9 des Kriegsopferversorgungsgesetzes 1957 sind sinngemäß anzuwenden.
+(2) Die Bestimmungen der §§ 11a, 14, 18, 19 bis 22, 32, 35a, 46b, 49, 51 bis 54a, 55a bis 55c, 61, 62, 64, 90a, 91a, 91b, 93, 113 und 113a Abs. 8 und 9 des Kriegsopferversorgungsgesetzes 1957 sind sinngemäß anzuwenden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40149294","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
