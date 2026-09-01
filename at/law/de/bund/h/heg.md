@@ -331,10 +331,10 @@ Für diese Leistungen gelten ab 1. Juli 2016 die Bestimmungen über die Geldleis
 § 41. Wird zum 1. Juli 2016 eine Rentenleistung im Vorschussweg erbracht, hat die Zuerkennung der Leistung im Rechtsanspruch durch das Bundesamt für Soziales und Behindertenwesen zu erfolgen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40190439","since":"2017-01-01","amended_by":"BGBl. I Nr. 18/2017"} -->
+<!-- {"label":"§ 42","id":"NOR40278490","since":"2026-09-01","amended_by":"BGBl. I Nr. 45/2026"} -->
 
 § 42. (1) Gegen Entscheidungen des Bundesamtes für Soziales und Behindertenwesen auf Grund dieses Übergangsrechtes sind die bis zum 30. Juni 2016 geltenden Bestimmungen des HVG für Rechtsmittel an das Bundesverwaltungsgericht sowie in der Folge zum Verwaltungs- bzw. Verfassungsgerichtshof anzuwenden. Für diese Verfahren gilt die Rechtslage vor dem Inkrafttreten dieses Bundesgesetzes weiter. Im Falle der Aufhebung einer Entscheidung des Bundesamtes für Soziales und Behindertenwesen oder des Bundesverwaltungsgerichtes bleiben diese für die Fortführung des Verfahrens und die Entscheidung über die Leistungen in Anwendung dieses Bundesgesetzes zuständig.
-(2) Für Verfahren der Allgemeinen Unfallversicherungsanstalt nach diesem Bundesgesetz gilt das Verfahrensrecht des ASVG, für daraus entstehende Sozialgerichtsverfahren gilt das ASGG auch für den Personenkreis nach diesem Bundesgesetz.
+(2) Für Verfahren der Allgemeinen Unfallversicherungsanstalt nach diesem Bundesgesetz gilt das Verfahrensrecht des ASVG, wobei § 307g Abs. 3a ASVG bei Gesundheitsschäden gemäß § 1 sinngemäß anzuwenden ist. Für daraus entstehende Sozialgerichtsverfahren gilt das ASGG auch für den Personenkreis nach diesem Bundesgesetz.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40178431","since":"2016-07-01"} -->
