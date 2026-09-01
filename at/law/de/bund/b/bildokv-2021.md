@@ -410,7 +410,7 @@ durchgeführt werden;
 - 2. Anlage 1 Teil I Z 5 und Teil II Z 5 sowie Anlage 3 Teil II Z 5 treten mit 1. September 2032 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40276234","since":"2026-02-19","amended_by":"BGBl. II Nr. 26/2026"} -->
+<!-- {"label":"Anl. 1","id":"NOR40279523","since":"2026-09-01","amended_by":"BGBl. II Nr. 210/2026"} -->
 
 **Anlage 1**
 **zu § 5 Abs. 1, § 7 Abs. 1 und § 25**
@@ -548,8 +548,10 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 | „daz“ | für den Unterricht ordentlicher Schülerinnen und Schüler nach dem Lehrplan Deutsch sowie allfälligen Lehrplanzusätzen und didaktischen Grundsätzen für Deutsch als Zweitsprache |
 | „kl“ | für Unterricht in einer parallel zur Stammklasse geführten Deutschförderklasse |
 | „kli“ | für Unterricht in einer integrativen Deutschförderklasse |
+| „kla“ | für Unterricht von Schülerinnen und Schülern der Deutschförderklasse in einer schulautonomen Deutschförderung |
 | „ku“ | für Unterricht in einem parallel zur Stammklasse geführten Deutschförderkurs |
 | „kui“ | für Unterricht in einem integrativen Deutschförderkurs |
+| „kua“ | für Unterricht von Schülerinnen und Schülern des Deutschförderkurses in einer schulautonomen Deutschförderung |
 | betreuung | mit der Angabe, ob zum Stichtag ein Angebot einer schulischen Nachmittagsbetreuung bzw. der Betreuungsteil ganztägiger Schulformen von der Schülerin oder vom Schüler genutzt wird, samt Angabe der angemeldeten Tage, in folgender Ausprägung: |
 | „0“ | für keine Nutzung (bzw. kein Angebot) |
 | „1“ | für Anmeldung/Nutzung für einen Tag pro Woche |
@@ -601,8 +603,10 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 | „daz“ | für den Unterricht ordentlicher Schülerinnen und Schüler nach dem Lehrplan Deutsch sowie allfälligen Lehrplanzusätzen und didaktischen Grundsätzen für Deutsch als Zweitsprache |
 | „kl“ | für Unterricht in einer parallel zur Stammklasse geführten Deutschförderklasse |
 | „kli“ | für Unterricht in einer integrativen Deutschförderklasse |
+| „kla“ | für Unterricht von Schülerinnen und Schülern der Deutschförderklasse in einer schulautonomen Deutschförderung |
 | „ku“ | für Unterricht in einem parallel zur Stammklasse geführten Deutschförderkurs |
 | „kui“ | für Unterricht in einem integrativen Deutschförderkurs |
+| „kua“ | für Unterricht von Schülerinnen und Schülern des Deutschförderkurses in einer schulautonomen Deutschförderung |
 | jahreserfolg | mit der Gesamtbeurteilung im letzten Jahreszeugnis (bzw. Semester- oder Lehrgangszeugnis) in folgender Ausprägung: |
 | „a“ | für Beurteilung mit ausgezeichnetem Erfolg (§ 22 Abs. 2 lit. g bzw. § 22a Abs. 2 Z 8 SchUG) |
 | „b“ | für berechtigt zum Aufsteigen trotz negativer oder keiner Beurteilung an Schulen für Berufstätige (§ 26 Abs. 1 erster Satz SchUG-BKV) |
@@ -1439,7 +1443,7 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so sind die von
 | „vn“ | Vollständigkeit noch nicht gegeben, da (Teil)-Prüfungen noch offen sind bzw. bei der BRP ein Teil der Prüfungen in Deutsch oder Fachbereich noch offen ist. |
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40276238","since":"2026-02-19","amended_by":"BGBl. II Nr. 26/2026"} -->
+<!-- {"label":"Anl. 5","id":"NOR40276237","since":"2026-09-01","amended_by":"BGBl. II Nr. 26/2026"} -->
 
 **Anlage 5**
 **zu § 26 Abs. 3**
