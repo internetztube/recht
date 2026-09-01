@@ -212,7 +212,7 @@ Die Einteilung der Landesvertragslehrperson als Klassenlehrerin oder als Klassen
 zu dokumentieren. Ferner soll sich die Mentorin oder der Mentor bei Bedarf mit der die pädagogisch-praktischen Studien an der Universität bzw. Pädagogischen Hochschule betreuenden Universitäts- bzw. Hochschullehrperson über die Absolvierung der pädagogisch-praktischen Studien inhaltlich abstimmen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40269705","since":"2025-09-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 8","id":"NOR40277192","since":"2026-09-01","amended_by":"BGBl. I Nr. 22/2026"} -->
 
 **Dienstpflichten**
 § 8. (1) Die Landesvertragslehrperson ist zur gewissenhaften und engagierten Wahrnehmung der pädagogischen Kernaufgaben und zur sorgfältigen Erfüllung der sonstigen sich aus der lehramtlichen Stellung ergebenden Aufgaben verpflichtet.
@@ -251,7 +251,7 @@ mit wöchentlich unterschiedlichem Beschäftigungsausmaß ist Abs. 3 zweiter Sat
 - 2. zwölf Wochenstunden, wenn die Zahl der der Schule (den Schulen) zugewiesenen Lehrkräfte 5,000 oder mehr Vollbeschäftigungsäquivalente beträgt,
 - 3. dreizehn Wochenstunden an einer Volksschule mit zweisprachigem Unterricht gemäß dem Minderheiten-Schulgesetz für Kärnten sowie dem Minderheiten-Schulgesetz für das Burgenland, wenn die Zahl der der Schule (den Schulen) zugewiesenen Lehrkräfte 5,000 oder mehr Vollbeschäftigungsäquivalente beträgt.
 Eine volle Lehrverpflichtung (§ 8 Abs. 3; § 43, §§ 52 und 53 LDG 1984) entspricht einem Vollbeschäftigungsäquivalent; allfällige dauernde Mehrdienstleistungen und Mitverwendungen sind nicht zu berücksichtigen. Stichtag für die Ermittlung der Vollbeschäftigungsäquivalente ist jeweils der 30. September des vorangegangenen Schuljahres.
-(17a) Für die verwaltungsmäßige Unterstützung der Schulleitung an allgemein bildenden Pflichtschulen kann die Schulleitung ihre Unterrichtsverpflichtung oder die Unterrichtsverpflichtung einer oder zwei diese Aufgaben übernehmenden Landeslehrpersonen nach Maßgabe der zur Verfügung stehenden Ressourcen vermindern.
+(17a) Für die verwaltungsmäßige Unterstützung der Schulleitung an allgemein bildenden Pflichtschulen mit weniger als 15 Klassen kann die Schulleitung ihre Unterrichtsverpflichtung oder die Unterrichtsverpflichtung einer oder zwei diese Aufgaben übernehmenden Landeslehrpersonen nach Maßgabe der zur Verfügung stehenden Ressourcen vermindern.
 (18) Bei Landesvertragslehrpersonen an Berufsschulen darf aus Gründen der Schulorganisation die Grenze des Abs. 5 überschritten werden. Das landesgesetzlich zuständige Organ kann für die Wahrnehmung von Tätigkeiten im Rahmen der Verbesserung der Eingliederung von benachteiligten Personen mit persönlichen Vermittlungshindernissen in das Berufsleben (§ 8b Abs. 1 und 2 des Berufsausbildungsgesetzes – BAG, BGBl. Nr. 142/1969) die Unterrichtsverpflichtung um bis zu vier Wochenstunden vermindern; weiters können Beratungsstunden im Sinne des Abs. 4 für solche Tätigkeiten verwendet werden.
 (Anm.: Abs. 19 aufgehoben durch Art. 36 Z 8, BGBl. I Nr. 138/2017)
 (20) Die Unterrichtsverpflichtung der Landesvertragslehrperson, die mit der Funktion Bereichsleitung betraut ist, vermindert sich nach Maßgabe der Zuweisung im Sinne des § 26c Abs. 7 LDG 1984.
@@ -364,23 +364,40 @@ an Dienstleistung entfallen.
 (7) Die Führung der Fort- und Weiterbildungsplanungsgespräche darf einer Berufsschulleitung-Stellvertretung ganz oder zum Teil übertragen werden. Eine Ausfertigung der Zusammenfassungen ist der Schulleitung (Schulcluster-Leitung) zu übermitteln.
 (8) Im Zuge der Planung der individuellen Fort- und Weiterbildungen hat die Schulleitung (Schulcluster-Leitung) bei Landesvertragslehrpersonen eine Beurteilung der digitalen Kompetenzen vorzunehmen und gegebenenfalls die Absolvierung entsprechender einschlägiger Fortbildungen anzuordnen.
 
+## § 16a
+<!-- {"label":"§ 16a","id":"NOR40277197","since":"2026-09-01","amended_by":"BGBl. I Nr. 22/2026"} -->
+
+**Mittleres Management an allgemeinbildenden Pflichtschulen**
+§ 16a. (1) Das mittlere Management dient der Unterstützung der Schulleitung und in weiterer Folge der Landeslehrpersonen an allgemeinbildenden Pflichtschulen.
+(2) Die Schulleitung hat die Funktion des mittleren Managements in geeigneter Weise schulintern bekannt zu machen. Die Bekanntmachung hat insbesondere die für die zu besetzende Funktion vorgesehenen Aufgaben und das für die jeweiligen Aufgaben vorgesehene Ausmaß an Einrechnungsstunden, sowie die Bewerbungsfrist zu enthalten. Voraussetzung für die Besetzung der Funktion ist eine Beschäftigung im Ausmaß von mindestens 50% einer Vollbeschäftigung.
+(3) Die Schulleitung hat in einem Organisationsplan festzulegen, wie die für das mittlere Management zur Verfügung gestellten Ressourcen einzusetzen sind, welche Landesvertragslehrpersonen mit der Funktion zu betrauen und welche Verwaltungs- und Managementaufgaben an diese zu übertragen sind.
+(Anm.: Abs. 4 tritt mit 1.9.2027 in Kraft)
+(5) Eine von der Unterrichtsverpflichtung nicht voll frei gestellte Schulleitung kann die zur Verfügung stehenden Ressourcen auch für die Verminderung ihrer Unterrichtsverpflichtung verwenden.
+(6) An allgemeinbildenden Pflichtschulen mit mindestens 15 Klassen hat die Schulleitung bis zu vier Landesvertragslehrpersonen mit der Funktion des mittleren Managements zu betrauen und die Unterrichtsverpflichtung dieser Landesvertragslehrpersonen pro Schulstandort nach Maßgabe der zur Verfügung stehenden Ressourcen für die Erfüllung der Aufgaben des mittleren Managements herabzusetzen.
+(7) Das für die Funktion des mittleren Managements gemäß Abs. 4 und 6 gebührende Ausmaß an Einrechnungsstunden verringert sich um die Anzahl an Jahresstunden, die einer oder mehrerer Landeslehrpersonen für die Wahrnehmung derselben Tätigkeit gemäß § 26g LDG 1984 zur Verminderung der Jahresnorm gegeben werden.
+(8) Die Schulleitung kann von der Betrauung eines mittleren Managements teilweise Abstand nehmen, wenn die zur Verfügung stehenden Ressourcen aufgrund des Organisationsplans nicht zweckmäßig eingesetzt werden können oder die personellen Voraussetzungen für eine sachgerechte Aufgabenwahrnehmung am Schulstandort nicht erfüllt sind.
+(9) Für die Ermittlung des je Schule gebührenden Ausmaßes an Einrechnungsstunden ist die Anzahl der gemäß Art. IV des Bundesverfassungsgesetzes BGBl. Nr. 215/1962 gemeldeten Klassen heranzuziehen.
+(10) Für einen aus allgemeinbildenden Pflichtschulen bestehenden Schulcluster sind Abs. 1 bis 9 mit der Maßgabe anzuwenden, dass an die Stelle der Schulleitung die Schulcluster-Leitung tritt. Bei einem gemischten Schulcluster gemäß § 26f LDG 1984 ist die Gesamtzahl der in den eingegliederten allgemeinbildenden Pflichtschulen geführten Klassen als Bemessungsgrundlage heranzuziehen. Die Landesvertragslehrperson, die mit der Funktion Bereichsleitung im Schulcluster betraut ist, kann auch die Funktion des mittleren Managements übernehmen.
+(11) Inwieweit die Tätigkeit der Landesvertragslehrperson oder Landesvertragslehrpersonen, die mit der Funktion des mittleren Managements betraut sind, in die Unterrichtsverpflichtung eingerechnet wird, hat die zuständige Bundesministerin bzw. der zuständige Bundesminister im Einvernehmen mit der Bundeskanzlerin bzw. dem Bundeskanzler sowie der Bundesministerin bzw. dem Bundesminister für Finanzen durch Verordnung zu bestimmen.
+
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40159346","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+<!-- {"label":"§ 17","id":"NOR40277193","since":"2026-09-01","amended_by":"BGBl. I Nr. 22/2026"} -->
 
 **Stellvertretende Leitung an Berufsschulen**
-§ 17. (1) Wenn die Zahl der an der Berufsschule geführten Klassen 29 übersteigt, ist eine Landesvertragslehrperson mit der Stellvertretung der Leitung zu betrauen. Landesvertragslehrpersonen in der Funktion Stellvertretung der Leitung an Berufsschulen haben die Schulleitung im Qualitätsmanagement zu unterstützen und nach Maßgabe der Größe und des Organisationsplans der Schule in Unterordnung unter die Schulleiterin oder den Schulleiter Leitungs- und Koordinationsaufgaben im jeweiligen Team wahrzunehmen. Sie sind Vorgesetzte der Lehrkräfte des jeweiligen Teams.
-(2) Bei Ausübung der Funktion Stellvertretung der Leitung an Berufsschulen vermindert sich die Verpflichtung in folgendem Ausmaß:
+§ 17. (1) Wenn die Zahl der an der Berufsschule geführten Klassen 29 übersteigt, ist eine Landesvertragslehrperson mit der Stellvertretung der Leitung zu betrauen. Landesvertragslehrpersonen in der Funktion Stellvertretung der Leitung an Berufsschulen haben die Schulleitung im Qualitätsmanagement zu unterstützen und nach Maßgabe der Größe und des Organisationsplans der Schule in Unterordnung unter die Schulleiterin oder den Schulleiter Leitungs- und Koordinationsaufgaben im jeweiligen Team wahrzunehmen. Sie sind Vorgesetzte der Lehrkräfte des jeweiligen Teams. Im Falle des Abs. 2 Z 1 kann die Schulleitung zusätzlich zur Stellvertretung eine weitere, im Falle des Abs. 2 Z 2 zusätzlich zur Stellvertretung bis zu drei weitere Landesvertragslehrpersonen mit der verwaltungsmäßigen Unterstützung der Schulleitung betrauen. Die Schulleitung hat im Organisationsplan festzulegen, wie die für die Stellvertretung und verwaltungsmäßige Unterstützung zur Verfügung gestellten Ressourcen einzusetzen sind, welche Landesvertragslehrpersonen mit der Funktion zu betrauen und welche Aufgaben an diese zu übertragen sind.
+(2) Für die Funktion Stellvertretung der Leitung an Berufsschulen sowie die verwaltungsmäßige Unterstützung der Schulleitung vermindert sich die Unterrichtsverpflichtung pro Schulstandort höchstens in folgendem Ausmaß:
 - 1. um zwölf Wochenstunden, wenn die Zahl der an der Berufsschule geführten Klassen 30 bis 45 beträgt,
 - 2. um 24 Wochenstunden, wenn die Zahl der an der Berufsschule geführten Klassen 46 oder mehr beträgt.
+Wird eine Landesvertragslehrperson, die der Entlohnungsgruppe pd zugeordnet ist, gemäß Abs. 1 als Stellvertretung bestellt und werden eine oder mehrere Landeslehrpersonen, die nicht der Entlohnungsgruppe pd zugeordnet sind, mit der verwaltungsmäßigen Unterstützung betraut, so kann die Unterrichtsverpflichtung höchstens um das in Z 1 und 2 vorgesehene Ausmaß an Wochenstunden vermindert werden.
 (3) Die Landesvertragslehrperson in der Funktion Stellvertretung der Leitung an Berufsschulen führt die Verwendungsbezeichnung „Berufsschuldirektorin-Stellvertreterin“ oder „Berufsschuldirektor-Stellvertreter“ oder „Berufsschuldirektor-Stellvertreterin“ oder „Berufsschuldirektorin-Stellvertreter“.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR40172148","since":"2015-09-01","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 17a","id":"NOR40277194","since":"2026-09-01","amended_by":"BGBl. I Nr. 22/2026"} -->
 
 **Mit der Leitung teilbetraute Landesvertragslehrperson**
 § 17a. (1) Wird für eine Landesvertragslehrperson in der Funktion Schulleitung die Lehrverpflichtung herabgesetzt, ist eine geeignete Landeslehrperson mit der (dem Ausmaß der Herabsetzung entsprechenden) Vertretung der Inhaberin oder des Inhabers der Leitungsfunktion zu betrauen. Die mit der Leitung teilbetraute Landesvertragslehrperson hat während der Abwesenheit der Inhaberin oder des Inhabers der Leitungsfunktion – gegebenenfalls entsprechend den von dieser oder diesem erteilten Weisungen – die anfallenden Leitungsaufgaben wahrzunehmen.
 (2) Die Inhaberin oder der Inhaber der Leitungsfunktion hat für ihre oder seine Vertretung eine Diensteinteilung dahingehend zu treffen, dass während ihrer oder seiner Abwesenheit eine dauernde Vertretung sicher gestellt ist.
-(3) Soweit für den Bereich der Berufsschulen eine Stellvertretung für die Leiterin oder den Leiter bestellt ist, übt diese oder dieser die teilweise Vertretung gemäß Abs. 1 aus. Sofern durch die Maßnahme die Stellvertreterin oder der Stellvertreter mehr als eine volle Freistellung aufweisen würde, ist für die aus Anlass der Vertretung anfallenden zusätzlichen Abzugsstunden eine Landesvertragslehrperson mit der zusätzlichen Unterstützung zu betrauen.
+(3) Soweit für den Bereich der Berufsschulen eine Stellvertretung für die Leiterin oder den Leiter bestellt ist, übt diese oder dieser die teilweise Vertretung gemäß Abs. 1 aus. Die Schulleitung kann die aus Anlass der Vertretung anfallenden zusätzlichen Abzugsstunden auf die Landesvertragslehrperson oder Landesvertragslehrpersonen verteilen, die gemäß § 17 Abs. 1 mit der Stellvertretung und verwaltungsmäßigen Unterstützung betraut sind.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40274473","since":"2026-07-01","amended_by":"BGBl. I Nr. 100/2025"} -->
@@ -563,7 +580,7 @@ Auf die Achtjahresfrist ist § 32 Abs. 3 VBG sinngemäß anzuwenden.
 (4) Die Kündigungsfrist beträgt für beide Teile einen Monat und hat mit dem Ablauf eines Kalendermonates zu enden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40274483","since":"2025-12-30","amended_by":"BGBl. I Nr. 100/2025"} -->
+<!-- {"label":"§ 26","id":"NOR40277195","since":"2026-09-01","amended_by":"BGBl. I Nr. 22/2026"} -->
 
 **3. Abschnitt**
 **Übergangsbestimmungen**
@@ -595,14 +612,15 @@ sowie § 22 Abs. 2 bis 4 des Landeslehrer-Dienstrechtsgesetzes anzuwenden sind,
 - l) abweichend von § 35 Abs. 1 Z 1 VBG sich die Zuständigkeit für die Auswahl der Mitarbeitervorsorgekasse nach § 29 richtet,
 - m) an die Stelle des Ausdrucks „Landesvertragslehrpersonen des Aktiv- und Ruhestandes“ in den §§ 109 und 110 LDG 1984 der Ausdruck „Landesvertragslehrpersonen sowie Personen, die aufgrund eines Dienstverhältnisses nach dem LVG eine Pension nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, oder nach dem Allgemeinen Pensionsgesetz, BGBl. I Nr. 142/2004, oder, wenn eine Pension gemäß § 86 Abs. 3 Z 2 letzter Satz ASVG nicht angefallen ist und sie nicht gemäß § 4 Abs. 1 Z 8 ASVG versichert sind, Übergangsgeld gemäß § 306 ASVG beziehen“ tritt,
 - n) bezüglich
-  - aa) der Bestellung von ständigen Stellvertreterinnen oder Stellvertretern der Leiterinnen oder Leiter von Berufsschulen § 52 Abs. 11 und 12,
+  - aa) der Bestellung von ständigen Stellvertreterinnen oder Stellvertretern der Leiterinnen oder Leiter von Berufsschulen sowie von mit der verwaltungsmäßigen Unterstützung der Schulleitung betrauten Landesvertragslehrpersonen § 52 Abs. 11 und 12,
   - bb) der Betrauung mit der Leitung von Pflichtschulen § 27 Abs. 2 oder mit der ständigen Stellvertretung der Leiterinnen oder Leiter von Berufsschulen § 27 Abs. 4 zweiter Satz und
   - cc) der Vertretung einer oder eines an der Ausübung seiner Dienstpflichten verhinderten Schulleiterin oder Schulleiters bzw. Direktorin-Stellvertreterin oder Direktorin-Stellvertreters oder Direktor-Stellvertreterin oder Direktor-Stellvertreters an Berufsschulen für einen längstens zweimonatigen Zeitraum § 27 Abs. 1, 3 und 4
 des Landeslehrer-Dienstrechtsgesetzes anzuwenden sind,
 - o) bezüglich der Dienstzulage der betrauten Schulleiterin oder des betrauten Schulleiters § 59 des Gehaltsgesetzes 1956 und bezüglich der Dienstzulage der Direktorin-Stellvertreterin oder des Direktorin-Stellvertreters oder der Direktor-Stellvertreterin oder des Direktor-Stellvertreters an Berufsschulen § 58 Abs. 1 Z 2 des Gehaltsgesetzes 1956 auch auf Landesvertragslehrpersonen des Entlohnungsschemas II L anzuwenden ist; für die Ermittlung der Dienstzulage ist dabei die für die Gehaltsstufen 1 bis 8 jeweils vorgesehene Dienstzulage zu Grunde zu legen,
 - p) Landesvertragslehrpersonen der Entlohnungsgruppe l 2a 2, die mit der Leitung von Pflichtschulen betraut sind (lit. n sublit. bb), abweichend von § 90e Abs. 2 VBG die Dienstzulage gemäß § 106 Abs. 2 Z 10 des Landeslehrer-Dienstrechtsgesetzes mit der Maßgabe, dass an die Stelle der jeweiligen Gehaltsstufe die entsprechende Entlohnungsstufe tritt, gebührt. Für die Ermittlung der Dienstzulage von Landesvertragslehrpersonen des Entlohnungsschemas II L ist dabei lit. o zweiter Halbsatz sinngemäß anzuwenden,
 - q) bei teilbeschäftigten Landesvertragslehrpersonen bei der Anwendung der lit. o und p das Gehalt bzw. Entgelt zu Grunde zu legen ist, welches bei Vollbeschäftigung gebühren würde,
-- r) bezüglich der Verpflichtung zu Mehrdienstleistungen der Landesvertragslehrpersonen anstelle des § 40a Abs. 7 VBG der § 31 Abs. 2 LDG 1984 anzuwenden ist.
+- r) bezüglich der Verpflichtung zu Mehrdienstleistungen der Landesvertragslehrpersonen anstelle des § 40a Abs. 7 VBG der § 31 Abs. 2 LDG 1984 anzuwenden ist,
+- s) bezüglich der Betrauung mit der Funktion mittleres Management an allgemeinbildenden Pflichtschulen gemäß § 26g LDG 1984 anzuwenden ist.
 (3) Bei der Besetzung von Leiterstellen und bezüglich deren Funktionsdauer ist das in den §§ 26 bis 26b des Landeslehrer-Dienstrechtsgesetzes 1984 vorgesehene Auswahl- und Besetzungsverfahren auf Landesvertragslehrpersonen mit der Maßgabe anzuwenden, dass Bewerbungen von Landesvertragslehrpersonen, die die Ernennungserfordernisse für die betreffende Stelle erfüllen, zulässig sind. An die Stelle des Reihungskriteriums „Leistungsfeststellung“ tritt für Landesvertragslehrpersonen die bisherige Bewährung bei der Erfüllung pädagogischer Aufgaben (Erfolge im Unterricht und in der Erziehung) und administrativer Aufgaben an Schulen.
 (4) Auf den Schutz der Sicherheit, des Lebens und der Gesundheit der Landesvertragslehrpersonen ist der 10. Abschnitt des Landeslehrer-Dienstrechtsgesetzes 1984 anzuwenden.
 (Anm.: Abs. 5 aufgehoben durch Art. 7 Z 21, BGBl. I Nr. 153/2020)
