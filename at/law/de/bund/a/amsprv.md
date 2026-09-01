@@ -35,7 +35,7 @@ umfasst den im Folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
 - 9. Arbeitsmarktservice Wien in Wien für das Bundesland Wien.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40258233","since":"2024-01-01","amended_by":"BGBl. II Nr. 398/2023"} -->
+<!-- {"label":"§ 3","id":"NOR40276383","since":"2026-09-01","amended_by":"BGBl. II Nr. 36/2026"} -->
 
 § 3. Die regionalen Geschäftsstellen (RGS) des Arbeitsmarktservice sind für folgende Bereiche zuständig:
 - 1. im Bereich der LGS Burgenland
@@ -105,18 +105,17 @@ umfasst den im Folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
   - a) Arbeitsmarktservice Bruck an der Mur in Bruck an der Mur für den Gerichtsbezirk Bruck an der Mur
   - b) Arbeitsmarktservice Deutschlandsberg in Deutschlandsberg für den politischen Bezirk Deutschlandsberg
   - c) Arbeitsmarktservice Feldbach in Feldbach für den politischen Bezirk Südoststeiermark
-  - d) Arbeitsmarktservice Gleisdorf in Gleisdorf für die Gemeinden Albersdorf-Prebuch, Gersdorf an der Feistritz, Gleisdorf, Hofstätten an der Raab, Ilztal, Ludersdorf-Wilfersdorf, Markt Hartmannsdorf, Pischelsdorf am Kulm, Sankt Margarethen an der Raab, Sankt Ruprecht an der Raab, Sinabelkirchen
-  - e) Arbeitsmarktservice Graz-Ost für die Grazer Stadtbezirke 1 (Innere Stadt), 2 (St. Leonhard), 3 (Geidorf), 6 (Jakomini), 7 (Liebenau), 8 (St. Peter), 9 (Waltendorf), 10 (Ries), 11 (Mariatrost), 12 (Andritz)
-  - f) Arbeitsmarktservice Graz-West und Umgebung für die Grazer Stadtbezirke 4 (Lend), 5 (Gries), 13 (Gösting), 14 (Eggenberg), 15 (Wetzelsdorf), 16 (Straßgang), 17 (Puntigam) sowie den politischen Bezirk Graz-Umgebung
-  - g) Arbeitsmarktservice Hartberg in Hartberg für den politischen Bezirk Hartberg-Fürstenfeld
-  - h) Arbeitsmarktservice Judenburg in Judenburg für den politischen Bezirk Murtal
-  - i) Arbeitsmarktservice Leibnitz in Leibnitz für den politischen Bezirk Leibnitz
-  - j) Arbeitsmarktservice Leoben in Leoben für den politischen Bezirk Leoben
-  - k) Arbeitsmarktservice Liezen in Liezen für den politischen Bezirk Liezen
-  - l) Arbeitsmarktservice Mürzzuschlag in Mürzzuschlag für den Gerichtsbezirk Mürzzuschlag
-  - m) Arbeitsmarktservice Murau in Murau für den politischen Bezirk Murau
-  - n) Arbeitsmarktservice Voitsberg in Voitsberg für den politischen Bezirk Voitsberg
-  - o) Arbeitsmarktservice Weiz in Weiz für die Gemeinden Anger, Birkfeld, Fischbach, Fladnitz an der Teichalm, Floing, Gasen, Gutenberg-Stenzengreith, Miesenbach bei Birkfeld, Mitterdorf an der Raab, Mortantsch, Naas, Passail, Puch bei Weiz, Ratten, Rettenegg, Sankt Kathrein am Hauenstein, Sankt Kathrein am Offenegg, Strallegg, Thannhausen, Weiz
+  - d) Arbeitsmarktservice Graz-Ost für die Grazer Stadtbezirke 1 (Innere Stadt), 2 (St. Leonhard), 3 (Geidorf), 6 (Jakomini), 7 (Liebenau), 8 (St. Peter), 9 (Waltendorf), 10 (Ries), 11 (Mariatrost), 12 (Andritz)
+  - e) Arbeitsmarktservice Graz-West und Umgebung für die Grazer Stadtbezirke 4 (Lend), 5 (Gries), 13 (Gösting), 14 (Eggenberg), 15 (Wetzelsdorf), 16 (Straßgang), 17 (Puntigam) sowie den politischen Bezirk Graz-Umgebung
+  - f) Arbeitsmarktservice Hartberg in Hartberg für den politischen Bezirk Hartberg-Fürstenfeld
+  - g) Arbeitsmarktservice Judenburg in Judenburg für den politischen Bezirk Murtal
+  - h) Arbeitsmarktservice Leibnitz in Leibnitz für den politischen Bezirk Leibnitz
+  - i) Arbeitsmarktservice Leoben in Leoben für den politischen Bezirk Leoben
+  - j) Arbeitsmarktservice Liezen in Liezen für den politischen Bezirk Liezen
+  - k) Arbeitsmarktservice Mürzzuschlag in Mürzzuschlag für den Gerichtsbezirk Mürzzuschlag
+  - l) Arbeitsmarktservice Murau in Murau für den politischen Bezirk Murau
+  - m) Arbeitsmarktservice Voitsberg in Voitsberg für den politischen Bezirk Voitsberg
+  - n) Arbeitsmarktservice Weiz in Weiz für den politischen Bezirk Weiz
 - 7. im Bereich der LGS Tirol:
   - a) Arbeitsmarktservice Imst in Imst für den politischen Bezirk Imst
   - b) Arbeitsmarktservice Innsbruck in Innsbruck für die Stadt Innsbruck und den politischen Bezirk Innsbruck-Land
