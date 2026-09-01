@@ -263,7 +263,7 @@ besteht nach Maßgabe der Festlegungen des § 8b Abs. 8 und des § 8c Abs. 8 in 
 (4) Ansuchen um Befreiung vom Besuch der Berufsschule gemäß Abs. 2a sind beim Schulleiter, allenfalls auch über den Leiter der Ausbildungseinrichtung im Zuge der Meldungspflicht gemäß § 24 Abs. 3 erster Satz, einzubringen. Zuständig zur Entscheidung ist der Leiter der Berufsschule, dessen Schulsprengel der Schüler angehört.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40264651","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
+<!-- {"label":"§ 24","id":"NOR40273740","since":"2026-09-01","amended_by":"BGBl. I Nr. 117/2025"} -->
 
 **ABSCHNITT III**
 **Gemeinsame Bestimmungen**
@@ -287,7 +287,7 @@ besteht nach Maßgabe der Festlegungen des § 8b Abs. 8 und des § 8c Abs. 8 in 
 - 14. Name, Anschrift und Firmennummer des Lehrbetriebes am Ausbildungsstandort sowie die Telefonnummer und EMail-Adresse des Lehrbetriebs und
 - 15. Branchenzugehörigkeit des Lehrbetriebs, insbesondere hinsichtlich Ausbildungseinrichtungen gemäß § 30 BAG.
 Sofern der Berufsschulpflichtige minderjährig ist und im Haushalt des Lehrberechtigten wohnt, tritt dieser hinsichtlich der im Abs. 1 genannten Pflichten an die Stelle der Eltern oder sonstigen Erziehungsberechtigten. Inwieweit der Lehrberechtigte oder der Inhaber einer Ausbildungseinrichtung ansonsten für die Erfüllung der Berufsschulpflicht verantwortlich ist, richtet sich nach dem Berufsausbildungsgesetz.
-(4) Die Nichterfüllung der in den Abs. 1 bis 3 angeführten Pflichten stellt eine Verwaltungsübertretung dar, die nach Setzung geeigneter Maßnahmen gemäß § 25 Abs. 2 und je nach Schwere der Pflichtverletzung, jedenfalls aber bei ungerechtfertigtem Fernbleiben der Schülerin oder des Schülers vom Unterricht an mehr als drei aufeinander- oder nicht aufeinanderfolgenden Schultagen der neunjährigen allgemeinen Schulpflicht, bei der Bezirksverwaltungsbehörde zur Anzeige zu bringen ist und von dieser mit einer Geldstrafe von 110 € bis zu 440 €, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen ist.
+(4) Die Nichterfüllung der in den Abs. 1 bis 3 angeführten Pflichten stellt eine Verwaltungsübertretung dar, die nach Setzung geeigneter Maßnahmen gemäß § 25 Abs. 2 und je nach Schwere der Pflichtverletzung, jedenfalls aber bei ungerechtfertigtem Fernbleiben der Schülerin oder des Schülers vom Unterricht an jeweils mehr als drei aufeinander- oder nicht aufeinanderfolgenden Schultagen der neunjährigen allgemeinen Schulpflicht, bei der Bezirksverwaltungsbehörde zur Anzeige zu bringen ist und von dieser jeweils mit einer Geldstrafe von 150 € bis zu 800 €, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen ist.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40203802","since":"2018-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
