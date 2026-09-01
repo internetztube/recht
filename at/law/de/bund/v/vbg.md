@@ -1487,7 +1487,7 @@ zu absolvieren.
 (6) Die Zeit der Freistellungen ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen.
 
 ## § 40a
-<!-- {"label":"§ 40a","id":"NOR40274525","since":"2025-09-01","amended_by":"BGBl. I Nr. 100/2025"} -->
+<!-- {"label":"§ 40a","id":"NOR40277175","since":"2026-09-01","amended_by":"BGBl. I Nr. 22/2026"} -->
 
 **Dienstpflichten**
 § 40a. (1) Die Vertragslehrperson ist zur gewissenhaften und engagierten Wahrnehmung der pädagogischen Kernaufgaben und zur sorgfältigen Erfüllung der sonstigen sich aus der lehramtlichen Stellung ergebenden Aufgaben verpflichtet.
@@ -1525,14 +1525,11 @@ mit wöchentlich unterschiedlichem Beschäftigungsausmaß ist Abs. 3 zweiter Sat
 - 1. sechs Wochenstunden, wenn die Zahl der der Schule (den Schulen) zugewiesenen Lehrkräfte bis 4,999 Vollbeschäftigungsäquivalente beträgt,
 - 2. zwölf Wochenstunden, wenn die Zahl der der Schule (den Schulen) zugewiesenen Lehrkräfte 5,000 oder mehr Vollbeschäftigungsäquivalente beträgt.
 Eine volle Lehrverpflichtung (Abs. 3; § 2 Abs. 1 BLVG) entspricht einem Vollbeschäftigungsäquivalent; allfällige dauernde Mehrdienstleistungen und Mitverwendungen sind nicht zu berücksichtigen. Stichtag für die Ermittlung der Vollbeschäftigungsäquivalente ist jeweils der 30. September des vorangegangenen Schuljahres.
-(18) Die Tätigkeit der Vertragslehrperson, die mit der verwaltungsmäßigen Unterstützung und Vertretung der Schulleitung betraut ist, ist in Abhängigkeit von der Zahl der Vollbeschäftigungsäquivalente (Abs. 17 letzter Satz) der Unterrichtserteilung in folgendem Ausmaß gleichzuhalten:
-- 1. zwölf Wochenstunden, wenn die Zahl der der Schule (den Schulen) zugewiesenen Lehrkräfte von 10,000 bis 39,999 Vollbeschäftigungsäquivalente beträgt,
-- 2. achtzehn Wochenstunden, wenn die Zahl der der Schule (den Schulen) zugewiesenen Lehrkräfte 40,000 bis 59,999 Vollbeschäftigungsäquivalente beträgt,
-- 3. zweiundzwanzig Wochenstunden (sowie zwei Wochenstunden im Sinne des Abs. 3 dritter Satz), wenn die Zahl der der Schule (den Schulen) zugewiesenen Lehrkräfte mindestens 60,000 Vollbeschäftigungsäquivalente beträgt.
-Eine Bestellung zur verwaltungsmäßigen Unterstützung und Vertretung der Schulleitung ist nur an einer höheren oder selbständig geführten mittleren Schule zulässig, die mindestens acht Klassen aufweist und an der kein Abteilungsvorstand bestellt ist; eine Bestellung ist auch zulässig zur Unterstützung und Vertretung einer Schulleitung, wenn diese mehrere solcher Schulen umfasst und diese insgesamt mindestens acht Klassen aufweisen. Eine Bestellung ist weiters zulässig an Bildungsanstalten für Elementarpädagogik und für Sozialpädagogik, wenn diese Anstalten mindestens acht Klassen aufweisen. Die Bestellung mehrerer Personen an einer Schule (zur Unterstützung und Vertretung einer Leitungsfunktion) ist unzulässig. Gruppen im Rahmen des Betreuungsteiles ganztägiger Schulformen und vergleichbarer Betreuungsteile sind bei der Ermittlung der Zahl der Klassen nicht zu berücksichtigen.
-(18a) Bei Ausübung der Funktion Administration im Schulcluster (§ 207n Abs. 7 und 8 BDG 1979) vermindert sich die Verpflichtung gemäß Abs. 3 zweiter Satz in dem Ausmaß, das sich aus § 9 Abs. 1 BLVG und der Zuweisung gemäß § 207n Abs. 8 Z 2 BDG 1979 ergibt, wobei jeder Werteinheit 1,1 Wochenstunden im Sinne des Abs. 3 zweiter Satz und 0,1 Wochenstunden im Sinne des Abs. 3 dritter Satz entsprechen.
+(Anm.: Abs. 18 aufgehoben durch Art. 3 Z 2, BGBl. I Nr. 22/2026)
+(18a) Bei Ausübung der Funktion Administration im Schulcluster (§ 207n Abs. 7 und 8 BDG 1979) vermindert sich die Verpflichtung gemäß Abs. 3 zweiter Satz in dem Ausmaß, das sich aus § 9 Abs. 1 BLVG in der Fassung der Dienstrechts-Novelle 2024, BGBl. I Nr. 143/2024, und der Zuweisung gemäß § 207n Abs. 8 Z 2 BDG 1979 ergibt, wobei jeder Werteinheit 1,1 Wochenstunden im Sinne des Abs. 3 zweiter Satz und 0,1 Wochenstunden im Sinne des Abs. 3 dritter Satz entsprechen.
 (18b) Bei Ausübung der Funktion Bereichsleitung (§ 207n Abs. 4 BDG 1979) vermindert sich die Verpflichtung gemäß Abs. 3 zweiter Satz in dem Ausmaß, das sich aus der Zuweisung gemäß § 207n Abs. 4 BDG 1979 ergibt, wobei jeder Werteinheit 1,1 Wochenstunden im Sinne des Abs. 3 zweiter Satz und 0,1 Wochenstunden im Sinne des Abs. 3 dritter Satz entsprechen.
 (18c) Die Verminderung der Unterrichtungsverpflichtung der Vertragslehrperson, die nach Beendigung der leitenden Funktion gemäß § 43b Abs. 1 die Schulcluster-Leitung in ihrem gesamten Aufgabenbereich unterstützt, beträgt im ersten Jahr nach der Beendigung 100%, im zweiten Jahr nach der Beendigung 70% und im dritten Jahr nach der Beendigung 50% des Ausmaßes, das der Minderung der Unterrichtsverpflichtung unmittelbar vor der Beendigung der leitenden Funktion entspricht.
+(18d) Für die Tätigkeit der Stellvertretung und verwaltungsmäßigen Unterstützung der Schulleitung an der Bundes-Berufsschule für Uhrmacher in Karlstein in Niederösterreich gelten sinngemäß die Bestimmungen des § 9 Abs. 1e BLVG in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2026.
 (19) Soweit dies aus zwingenden organisatorischen Gründen erforderlich ist, dürfen Vertragslehrpersonen bis zum halben Ausmaß ihrer Unterrichtsverpflichtung (Abs. 3 erster Satz) zu Erziehertätigkeiten an Internatsschulen oder Schülerheimen des Bundes oder an gleichartigen Einrichtungen herangezogen werden; die Heranziehung zu einem Nachtdienst darf nur ausnahmsweise erfolgen, sofern keine für diese Tätigkeit in Betracht kommende Erzieherin oder kein Erzieher zur Verfügung steht. Diese Erziehertätigkeiten sind wie folgt auf die Unterrichtsverpflichtung anzurechnen:
 - 1. Die Erziehertätigkeit ist, soweit in den folgenden Ziffern nicht anderes bestimmt wird, je Beschäftigungsstunde in der Woche mit 0,6 Wochenstunden (an Sonn- und Feiertagen mit 0,9 Wochenstunden) auf die Unterrichtsverpflichtung anzurechnen.
 - 2. Der neunstündige Zeitraum eines dem dienstplanmäßigen Wecken der von der Vertragslehrperson zu betreuenden Jugendlichen vorangehenden Nachtdienstes ist mit 2,7 Wochenstunden auf die Unterrichtsverpflichtung anzurechnen.
@@ -1542,6 +1539,23 @@ Eine Bestellung zur verwaltungsmäßigen Unterstützung und Vertretung der Schul
   - c) zur Gänze auf einen Sonn- beziehungsweise Feiertag fällt, mit 4,05 Wochenstunden
 auf die Unterrichtsverpflichtung anzurechnen.
 - 4. Die Aufsichtsführung an Tagesschulheimen, offenen Studiersälen und ähnlichen Einrichtungen ist für je zwei tatsächlich gehaltene Stunden als 1,26 Wochenstunden auf die Unterrichtsverpflichtung anzurechnen.
+
+## § 40b
+<!-- {"label":"§ 40b","id":"NOR40277178","since":"2026-09-01","amended_by":"BGBl. I Nr. 22/2026"} -->
+
+**Administration an höheren oder selbständig geführten mittleren Schulen**
+§ 40b. (1) An einer höheren oder selbständig geführten mittleren Schule, an der keine Abteilungsvorstehung vorgesehen ist, sowie an Bildungsanstalten für Elementarpädagogik und für Sozialpädagogik hat die Schulleitung eine Vertragslehrperson mit der Vertretung und verwaltungsmäßigen Unterstützung der Schulleitung zu betrauen. Im Falle des Abs. 2 Z 2 kann die Schulleitung eine weitere, in den Fällen der Z 3 bis 6 bis zu drei weitere Vertragslehrpersonen mit der verwaltungsmäßigen Unterstützung der Schulleitung betrauen.
+(2) Für die Vertretung und verwaltungsmäßige Unterstützung der Schulleitung ist die Unterrichtsverpflichtung abhängig von der Zahl der Vollbeschäftigungsäquivalente (§ 40a Abs. 17 letzter Satz) in Summe in folgendem Ausmaß pro Schulstandort zu reduzieren:
+- 1. für bis zu 9,999 Vollbeschäftigungsäquivalente der der Schule (den Schulen) zugewiesenen Lehrpersonen, um 1,155 Wochenstunden,
+- 2. um zwölf Wochenstunden, wenn die Zahl der der Schule (den Schulen) zugewiesenen Lehrpersonen 10,000 bis 39,999 Vollbeschäftigungsäquivalente beträgt,
+- 3. um achtzehn Wochenstunden, wenn die Zahl der der Schule (den Schulen) zugewiesenen Lehrpersonen 40,000 bis 59,999 Vollbeschäftigungsäquivalente beträgt,
+- 4. um zweiundzwanzig Wochenstunden, wenn die Zahl der der Schule (den Schulen) zugewiesenen Lehrpersonen 60,000 bis 79,999 Vollbeschäftigungsäquivalente beträgt,
+- 5. um achtundzwanzig Wochenstunden, wenn die Zahl der der Schule (den Schulen) zugewiesenen Lehrpersonen 80,000 bis 99,999 Vollbeschäftigungsäquivalente beträgt,
+- 6. um vierunddreißig Wochenstunden, wenn die Zahl der der Schule (den Schulen) zugewiesenen Lehrpersonen mindestens 100,000 Vollbeschäftigungsäquivalente beträgt.
+Bei der Vertretung und verwaltungsmäßigen Unterstützung einer Schulleitung, die mehrere Schulen gemäß Abs. 1 umfasst, sind die Vollbeschäftigungsäquivalente der Gesamtzahl der diesen Schulen zugewiesenen Lehrpersonen als Bemessungsgrundlage heranzuziehen. Für die Vertragslehrperson, der 22 Wochenstunden zur Vertretung und/oder verwaltungsmäßigen Unterstützung der Schulleitung in die Unterrichtsverpflichtung eingerechnet werden, entfällt die Verpflichtung zur Erbringung der 23. und 24. Wochenstunde.
+(3) Die Schulleitung hat in den Fällen des Abs. 2 Z 2 bis 6 in einem Organisationsplan festzulegen, wie die für die Vertretung und verwaltungsmäßige Unterstützung der Schulleitung zur Verfügung gestellten Ressourcen einzusetzen sind, welche Vertragslehrpersonen mit der Funktion zu betrauen und welche Aufgaben an diese zu übertragen sind.
+(4) Wird eine Lehrperson, die nicht dem Entlohnungsschema pd zugeordnet ist, gemäß § 9 Abs. 1 zweiter Satz BLVG mit der Vertretung und verwaltungsmäßigen Unterstützung der Schulleitung betraut, so entspricht eine Wochenstunde gemäß § 9 Abs. 1 BLVG für eine oder mehrere Vertragslehrpersonen, die mit der verwaltungsmäßigen Unterstützung betraut werden, 1,155 Wochenstunden.
+(5) Die Schulleitung kann von der Betrauung teilweise Abstand nehmen, wenn die zur Verfügung stehenden Ressourcen aufgrund des Organisationsplans nicht zweckmäßig eingesetzt werden können oderdie personellen Voraussetzungen für eine sachgerechte Aufgabenwahrnehmung am Schulstandort nicht erfüllt sind.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40265675","since":"2024-10-10","amended_by":"BGBl. I Nr. 143/2024"} -->
@@ -1723,7 +1737,7 @@ an Dienstleistung entfallen.
 (8) Die Vorrückung einer Vertragslehrperson, die das in § 38 Abs. 2 Z 2 vorgeschriebene Masterstudium für das Lehramt im Dienstverhältnis nicht innerhalb von acht Jahren ab dem Zeitpunkt der erstmaligen Anstellung erfolgreich absolviert hat, wird, sofern die Person erstmals ab dem Schuljahr 2025/26 in ein Lehrpersonendienstverhältnis aufgenommen wurde, bis zum Abschluss des Masterstudiums für das Lehramt gehemmt.
 
 ## § 46a
-<!-- {"label":"§ 46a","id":"NOR40274527","since":"2026-07-01","amended_by":"BGBl. I Nr. 100/2025"} -->
+<!-- {"label":"§ 46a","id":"NOR40277176","since":"2026-09-01","amended_by":"BGBl. I Nr. 22/2026"} -->
 
 **Dienstzulagen für bestimmte Funktionen**
 § 46a. (1) Einer Vertragslehrperson, die nach Absolvierung der einschlägigen Ausbildung mit der Wahrnehmung einer der folgenden Spezialfunktionen betraut ist, gebührt eine Dienstzulage:
@@ -1745,10 +1759,10 @@ an Dienstleistung entfallen.
 - 3. von drei Vertragslehrpersonen in der Induktionsphase 225,4 €.
 (9) Die Dienstzulage gemäß Abs. 1 Z 2 bis 6 beträgt jeweils 225,4 €.
 (10) Vertragslehrpersonen, auf die § 40a Abs. 17 Z 2 anzuwenden ist, gebührt eine Dienstzulage in Höhe von 450,7 €, ab einer Funktionsdauer von fünf Jahren in Höhe von 676,1 €.
-(11) Vertragslehrpersonen, die mit der verwaltungsmäßigen Unterstützung und Vertretung der Schulleitung betraut sind, gebührt eine Dienstzulage in der Höhe von
-- 1. im Fall des § 40a Abs. 18 Z 1: 601,0 €,
-- 2. im Fall des § 40a Abs. 18 Z 2: 900,2 €,
-- 3. im Fall des § 40a Abs. 18 Z 3: 1 080,7 €.
+(11) Die Dienstzulage für die Vertragslehrperson, die mit der Vertretung und verwaltungsmäßigen Unterstützung der Schulleitung gemäß § 40b betraut ist, beträgt
+- 1. im Fall des § 40b Abs. 2 Z 2: 581,8 €,
+- 2. im Fall des § 40b Abs. 2 Z 3: 871,4 €,
+- 3. im Fall des § 40b Abs. 2 Z 4 bis 6: 1 046,2 €.
 (11a) Einer Vertragslehrperson, die nach § 40a Abs. 18a mit der Funktion Administration im Schulcluster betraut ist, gebührt eine Dienstzulage
 - 1. im Fall einer Zuweisung von zehn bis unter 15 Werteinheiten (12,000 bis 17,999 Wochenstunden) in der Höhe von 480,8 €,
 - 2. im Fall einer Zuweisung von 15 bis unter 20 Werteinheiten (18,000 bis 23,999 Wochenstunden) in der Höhe von 719,9 € und
