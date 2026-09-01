@@ -176,7 +176,7 @@ werden in den entsprechenden Anlagen in der Fassung vor der Verordnung BGBl. II 
 Die in den Anlagen jeweils im fünften Teil wiedergegebenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 256/1993, bekannt gemacht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40264237","since":"2024-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
+<!-- {"label":"Anl. 1","id":"NOR40264238","since":"2026-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
 
 **Anlage A**
 **LEHRPLAN DER ALLGEMEINBILDENDEN HÖHEREN SCHULE**
@@ -8699,7 +8699,7 @@ Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände ist der jeweil
 Für die Freigegenstände und unverbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/ThNa
-<!-- {"label":"Anl. 1/ThNa","id":"NOR40250529","since":"2023-09-01","amended_by":"BGBl. II Nr. 1/2023"} -->
+<!-- {"label":"Anl. 1/ThNa","id":"NOR40264304","since":"2026-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
 
 **Anlage A/ThNa**
 **LEHRPLAN DES GYMNASIUMS MIT DIGITALEN, NATURWISSENSCHAFTLICHEN UND TECHNOLOGISCHEN KOMPETENZEN AM ÖFFENTLICHEN GYMNASIUM DER STIFTUNG THERESIANISCHE AKADEMIE IN WIEN**
@@ -8811,7 +8811,7 @@ Wie Anlage A.
 | Deutsch | mindestens 11 | (I) |
 | Erste lebende Fremdsprache | mindestens 11 | (I) |
 | Latein | mindestens 12 | (I) |
-| Zweite lebende Fremdsprache | mindestens 12 | (I) |
+| Zweite lebende Fremdsprache6) | mindestens 12 | (I) |
 | Geschichte und Politische Bildung | mindestens 6 | III |
 | Geographie und wirtschaftliche Bildung | mindestens 6 | (III) |
 | Mathematik | mindestens 11 | (II) |
@@ -8821,7 +8821,7 @@ Wie Anlage A.
 | Darstellende Geometrie | mindestens 4 | (II) |
 | Psychologie und Philosophie | mindestens 4 | III |
 | Informatik | mindestens 4 | II |
-| Musik | /Dokumente/Bundesnormen/NOR40250529/hauptdokument.img1is.jpg | mindestens 3 | (IVa) |
+| Musik | /Dokumente/Bundesnormen/NOR40264304/hauptdokument.img1is.jpg | mindestens 3 | (IVa) |
 | Kunst und Gestaltung | mindestens 3 | (IVa) |
 | alternativ Musik oder Kunst und Gestaltung | mindestens 4 | (IVa) |
 | Bewegung und Sport | mindestens 84) | (IVa) |
@@ -8836,6 +8836,7 @@ _________________
 3 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 4 Mindestens zwei Wochenstunden pro Klasse.
 5 Schulautonomer Bereich für zusätzliche Schwerpunktsetzung oder Erweiterung des Kernbereiches.
+6 Als Zweite lebende Fremdsprache kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
 **2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:**
 | aa) Pflichtgegenstände | Klassen und Wochenstunden | Summe Oberstufe | Lehrverpflich-tungsgruppe |
 | 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. |
@@ -8843,7 +8844,7 @@ _________________
 | Deutsch | 3 | 2 | 3 | 3 | 11 | (I) |
 | Erste lebende Fremdsprache | 2 | 3 | 3 | 3 | 11 | (I) |
 | Latein | 3 | 3 | 3 | 3 | 12 | (I) |
-| Zweite lebende Fremdsprache | 3 | 3 | 3 | 3 | 12 | (I) |
+| Zweite lebende Fremdsprache3) | 3 | 3 | 3 | 3 | 12 | (I) |
 | Geschichte und Politische Bildung | 1 | 2 | 2 | 2 | 7 | III |
 | Geographie und wirtschaftliche Bildung | 2 | 1 | 2 | 2 | 7 | (III) |
 | Mathematik | 2 | 3 | 3 | 3 | 11 | (II) |
@@ -8853,16 +8854,17 @@ _________________
 | Darstellende Geometrie | - | - | 2 | 2 | 4 | (II) |
 | Psychologie und Philosophie | - | - | 2 | 2 | 4 | III |
 | Informatik | 2 | 2 | - | - | 4 | II |
-| Musik | 2 | 1 | /Dokumente/Bundesnormen/NOR40250529/hauptdokument.img2is.jpg | 22) | 22) | 3 | /Dokumente/Bundesnormen/NOR40250529/hauptdokument.img3is.jpg +4 | (IVa) |
+| Musik | 2 | 1 | /Dokumente/Bundesnormen/NOR40264304/hauptdokument.img2is.jpg | 22) | 22) | 3 | /Dokumente/Bundesnormen/NOR40264304/hauptdokument.img3is.jpg +4 | (IVa) |
 | Kunst und Gestaltung | 2 | 1 | 3 | (IVa) |
 | Bewegung und Sport | 3 | 2 | 2 | 2 | 9 | (IVa) |
 | Summe der Pflichtgegenstände | 29 | 31 | 34 | 36 | 130 |
-| /Dokumente/Bundesnormen/NOR40250529/hauptdokument.img4is.png |
+| /Dokumente/Bundesnormen/NOR40264304/hauptdokument.img4is.png |
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 | Gesamtwochenstundenzahl aa) + bb) | 136 |
 _________________
 1 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 2 Alternative Pflichtgegenstände.
+3 Als Zweite lebende Fremdsprache kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
 bb) Wahlpflichtgegenstände:
 Wie Lehrplan des Gymnasiums, Anlage A.
 **b) FREIGEGENSTÄNDE**
@@ -9561,7 +9563,7 @@ Wie Anlage der jeweiligen Schulform.
 Wie Anlage der jeweiligen Schulform.
 
 ## Anl. 1/lF
-<!-- {"label":"Anl. 1/lF","id":"NOR40250528","since":"2023-09-01","amended_by":"BGBl. II Nr. 1/2023"} -->
+<!-- {"label":"Anl. 1/lF","id":"NOR40264303","since":"2026-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
 
 **Anlage A/lF**
 **LEHRPLAN DES GYMNASIUMS MIT DRITTER LEBENDER FREMDSPRACHE AM ÖFFENTLICHEN GYMNASIUM DER STIFTUNG THERESIANISCHE AKADEMIE IN WIEN**
@@ -9675,7 +9677,7 @@ Wie Anlage A.
 | Deutsch | mindestens 11 | (I) |
 | Erste lebende Fremdsprache | mindestens 11 | (I) |
 | Latein | mindestens 12 | (I) |
-| Zweite lebende Fremdsprache | mindestens 12 | (I) |
+| Zweite lebende Fremdsprache6) | mindestens 12 | (I) |
 | Dritte lebende Fremdsprache | mindestens 10 | (I) |
 | Geschichte und Politische Bildung | mindestens 6 | III |
 | Geographie und wirtschaftliche Bildung | mindestens 6 | (III) |
@@ -9685,7 +9687,7 @@ Wie Anlage A.
 | Physik | mindestens 5 | (III) |
 | Psychologie und Philosophie | mindestens 4 | III |
 | Informatik | mindestens 2 | II |
-| Musik Kunst und Gestaltung alternativ Musik oder Kunst und Gestaltung /Dokumente/Bundesnormen/NOR40250528/hauptdokument.img1is.jpg | mindestens 3 | (IVa) |
+| Musik Kunst und Gestaltung alternativ Musik oder Kunst und Gestaltung /Dokumente/Bundesnormen/NOR40264303/hauptdokument.img1is.jpg | mindestens 3 | (IVa) |
 | mindestens 3 | (IVa) |
 | mindestens 4 | (IVa) |
 | Bewegung und Sport | mindestens 8 4) | (IVa) |
@@ -9700,6 +9702,7 @@ __________________
 3 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 4 Mindestens zwei Wochenstunden pro Klasse.
 5 Schulautonomer Bereich für zusätzliche Schwerpunktsetzung oder Erweiterung des Kernbereiches.
+6 Als Zweite lebende Fremdsprache kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
 **2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:**
 | aa) Pflichtgegenstände | Klassen und Wochenstunden | Summe Oberstufe | Lehrver-pflichtungs-gruppe |
 | 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. |
@@ -9717,16 +9720,16 @@ __________________
 | Physik | - | 2 | 2 | 2 | 6 | (III) |
 | Psychologie und Philosophie | - | - | 2 | 2 | 4 | III |
 | Informations- und Kommunikationstechnologie | 2 | - | - | - | 2 | II |
-| Musik | 2 | 1 | /Dokumente/Bundesnormen/NOR40250528/hauptdokument.img2is.jpg | 23) | 23) | 3 | /Dokumente/Bundesnormen/NOR40250528/hauptdokument.img3is.jpg +4 | (IVa) |
+| Musik | 2 | 1 | /Dokumente/Bundesnormen/NOR40264303/hauptdokument.img2is.jpg | 23) | 23) | 3 | /Dokumente/Bundesnormen/NOR40264303/hauptdokument.img3is.jpg +4 | (IVa) |
 | Kunst und Gestaltung | 2 | 1 | 3 | (IVa) |
 | Bewegung und Sport | 3 | 2 | 2 | 2 | 9 | (IVa) |
 | Summe der Pflichtgegenstände | 29 | 31 | 34 | 36 | 130 |
-| /Dokumente/Bundesnormen/NOR40250528/hauptdokument.img4is.png |
+| /Dokumente/Bundesnormen/NOR40264303/hauptdokument.img4is.png |
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 | Gesamtwochenstundenzahl aa) + bb | 136 |
 ___________________
 1 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
-2 Typenbildender Pflichtgegenstand.
+2 Typenbildender Pflichtgegenstand. Als Zweite lebende Fremdsprache kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
 3 Alternative Pflichtgegenstände.
 bb) Wahlpflichtgegenstände
 Wie Lehrplan des Gymnasiums, Anlage A.
@@ -11708,7 +11711,7 @@ Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände sind die jewei
 Für die unverbindlichen Übungen sind die jeweiligen Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff wie in Abschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/m2
-<!-- {"label":"Anl. 1/m2","id":"NOR40264296","since":"2025-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
+<!-- {"label":"Anl. 1/m2","id":"NOR40264298","since":"2026-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
 
 **Anlage A/m2**
 **LEHRPLAN DES REALGYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER MUSISCHEN AUSBILDUNG**
@@ -12470,7 +12473,7 @@ Wie Anlage A, mit folgender Abweichung:
 Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände sind die jeweiligen Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff wie in Abschnitt A anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/m3
-<!-- {"label":"Anl. 1/m3","id":"NOR40255200","since":"2023-09-01","amended_by":"BGBl. II Nr. 239/2023"} -->
+<!-- {"label":"Anl. 1/m3","id":"NOR40264299","since":"2026-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
 
 **Anlage A/m3**
 **LEHRPLAN DES REALGYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER MUSISCHEN AUSBILDUNG FÜR STUDIERENDE DER MUSIK**
@@ -12585,7 +12588,7 @@ Wie Anlage A für das Realgymnasium.
 | Religion/Ethik3) | 2 – 2 – 2 – 2 | (III)/III |
 | Deutsch | mindestens 124) | (I) |
 | Erste lebende Fremdsprache | mindestens 124) | (I) |
-| Zweite lebende Fremdsprache/Latein | mindestens 124) | (I) |
+| Zweite lebende Fremdsprache/Latein6) | mindestens 124) | (I) |
 | Geschichte und Politische Bildung | mindestens 6 | III |
 | Geographie und wirtschaftliche Bildung | mindestens 6 | (III) |
 | Mathematik | mindestens 124) | (II) |
@@ -12604,13 +12607,14 @@ ___________________________
 3 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 4 Mindestens zwei Wochenstunden pro Klasse.
 5 Typenbildender Pflichtgegenstand.
+6 Als Zweite lebende Fremdsprache oder statt Latein kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
 **2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:**
 | Pflichtgegenstände | Klassen und Wochenstunden | Summe Oberstufe | Lehrverpflich-tungsgruppe |
 | 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. |
 | Religion/Ethik1) | 2 | 2 | 2 | 2 | 8 | (III)/III |
 | Deutsch | 3 | 3 | 3 | 3 | 12 | (I) |
 | Erste lebende Fremdsprache | 3 | 3 | 3 | 3 | 12 | (I) |
-| Zweite lebende Fremdsprache/ Latein | 3 | 3 | 3 | 3 | 12 | (I) |
+| Zweite lebende Fremdsprache/ Latein3) | 3 | 3 | 3 | 3 | 12 | (I) |
 | Geschichte und Politische Bildung | 1 | 2 | 2 | 2 | 7 | III |
 | Geographie und wirtschaftliche Bildung | 2 | 1 | 2 | 2 | 7 | (III) |
 | Mathematik | 4 | 4 | 3 | 3 | 14 | (II) |
@@ -12626,6 +12630,7 @@ ___________________________
 ____________________________
 1 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 2 Typenbildender Pflichtgegenstand.
+3 Als Zweite lebende Fremdsprache oder statt Latein kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
 **b) FREIGEGENSTÄNDE**
 Wie Anlage A.
 **c) UNVERBINDLICHE ÜBUNGEN**
@@ -13968,7 +13973,7 @@ Wie Anlage A.
 Wie Anlage A.
 
 ## Anl. 1/sp
-<!-- {"label":"Anl. 1/sp","id":"NOR40264300","since":"2025-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
+<!-- {"label":"Anl. 1/sp","id":"NOR40264301","since":"2026-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
 
 **Anlage A/sp**
 **LEHRPLAN DES REALGYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER SPORTLICHEN AUSBILDUNG**
@@ -14828,7 +14833,7 @@ Wie Anlage A, mit folgender Abweichung:
 Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände sind die jeweiligen Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff wie in Abschnitt A anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/w
-<!-- {"label":"Anl. 1/w","id":"NOR40255231","since":"2023-09-01","amended_by":"BGBl. II Nr. 239/2023"} -->
+<!-- {"label":"Anl. 1/w","id":"NOR40264295","since":"2026-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
 
 **Anlage A/w**
 **LEHRPLAN DES WERKSCHULHEIMS**
@@ -14940,7 +14945,7 @@ Wie Anlage A.
 | Religion/Ethik3) | 2 – 2 – 2 – 2 – 2 | (III)/III |
 | Deutsch | mindestens 134) | (I) |
 | Erste lebende Fremdsprache | mindestens 134) | (I) |
-| Zweite lebende Fremdsprache/Latein | mindestens 11 | (I) |
+| Zweite lebende Fremdsprache/Latein6) | mindestens 11 | (I) |
 | Geschichte und Politische Bildung | mindestens 6 | III |
 | Geographie und wirtschaftliche Bildung | mindestens 6 | (III) |
 | Mathematik | mindestens 134) | (II) |
@@ -14950,7 +14955,7 @@ Wie Anlage A.
 | Darstellende Geometrie | mindestens 4 | (II) |
 | Psychologie und Philosophie | mindestens 4 | III |
 | Informatik | mindestens 2 | II |
-| Musik | /Dokumente/Bundesnormen/NOR40255231/hauptdokument.img1is.jpg | mindestens 6 | (IVa) |
+| Musik | /Dokumente/Bundesnormen/NOR40264295/hauptdokument.img1is.jpg | mindestens 6 | (IVa) |
 | Kunst und Gestaltung |
 | Bewegung und Sport | mindestens 8 | (IVa) |
 | Summe der Pflichtgegenstände – Kernbereich | 113 |
@@ -14963,13 +14968,14 @@ ______________________
 3 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 4 Mindestens zwei Wochenstunden pro Klasse.
 5 Schulautonomer Bereich für zusätzliche Schwerpunktsetzung oder Erweiterung des Kernbereiches.
+6 Als Zweite lebende Fremdsprache oder statt Latein kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
 **2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:**
 | a) Pflichtgegenstände für die realgymnasiale Ausbildung | Klassen und Wochenstunden | Summe Oberstufe | Lehrverpflich-tungsgruppe |
 | 5. Kl. | 6. Kl. | 7. Kl. | 8 Kl. | 9. Kl. |
 | Religion/Ethik1) | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 | Deutsch | 3 | 3 | 2 | 3 | 3 | 14 | (I) |
 | Erste Lebende Fremdsprache | 3 | 3 | 3 | 2 | 3 | 14 | (I) |
-| Zweite lebende Fremdsprache/ Latein | 4 | 4 | 3 | - | - | 11 | (I) |
+| Zweite lebende Fremdsprache/ Latein3) | 4 | 4 | 3 | - | - | 11 | (I) |
 | Geschichte und Politische Bildung | - | 2 | 2 | - | 3 | 7 | III |
 | Geographie und wirtschaftliche Bildung | 3 | 2 | 2 | - | - | 7 | (III) |
 | Mathematik | 3 | 3 | 3 | 2 | 3 | 14 | (II) |
@@ -14979,16 +14985,17 @@ ______________________
 | Darstellende Geometrie | - | - | - | 1 | 3 | 4 | (II) |
 | Psychologie und Philosophie | - | - | - | 2 | 2 | 4 | III |
 | Informatik | 2 | - | - | - | - | 2 | II |
-| Musik | /Dokumente/Bundesnormen/NOR40255231/hauptdokument.img2is.jpg | - | 22) | 22) | 22) | 22) | 8 | (IVa) |
+| Musik | /Dokumente/Bundesnormen/NOR40264295/hauptdokument.img2is.jpg | - | 22) | 22) | 22) | 22) | 8 | (IVa) |
 | Kunst und Gestaltung |
 | Bewegung und Sport | 2 | 2 | 2 | 2 | 2 | 10 | (IVa) |
 | Summe der Pflichtgegenstände | 24 | 27 | 25 | 18 | 28 | 122 |
-| /Dokumente/Bundesnormen/NOR40255231/hauptdokument.img3is.png |
+| /Dokumente/Bundesnormen/NOR40264295/hauptdokument.img3is.png |
 | b) Wahlpflichtgegenstände | 8 | 8 |
 | Gesamtwochenstundenzahl a) + b) | 130 |
 ______________________
 1 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 2 Alternative Pflichtgegenstände.
+3 Als Zweite lebende Fremdsprache oder statt Latein kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
 **b) Wahlpflichtgegenstände**
 Wie Anlage A für die Oberstufe des Gymnasiums, Realgymnasiums und des wirtschaftskundlichen Realgymnasiums unter Berücksichtigung der Führung von (schulautonomen) Wahlpflichtgegenständen von der 6. bis zur 9. Klasse.
 | c) Pflichtgegenstände für die Handwerksausbildung | Klassen- und Wochenstunden | Summe | Lehrver-pflichtungs- gruppe |
@@ -17109,7 +17116,7 @@ Die Festlegung der Bildungs- und Lehraufgaben, der Didaktischen Grundsätze sowi
 Die Festlegung der Bildungs- und Lehraufgaben, der Didaktischen Grundsätze sowie des Lehrstoffes hat schulautonom unter Berücksichtigung der Zulassungsvoraussetzungen gemäß Berufsausbildungsgesetz zu erfolgen.
 
 ## Anl. 1/zbrgo
-<!-- {"label":"Anl. 1/zbrgo","id":"NOR40255196","since":"2023-09-01","amended_by":"BGBl. II Nr. 239/2023"} -->
+<!-- {"label":"Anl. 1/zbrgo","id":"NOR40264239","since":"2026-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
 
 **Anlage A/zbrgo**
 **LEHRPLAN DES ZWEISPRACHIGEN BUNDESGYMNASIUMS UND BUNDESREALGYMNASIUMS IN OBERWART**
@@ -17560,11 +17567,11 @@ ________________________________
 | Physik | – | 3 | 2 | 2 | 7 | (III) |
 | Psychologie und Philosophie | – | – | 2 | 2 | 4 | III |
 | Informatik | 2 | – | – | – | 2 | II |
-| Musik | 2 | 1 | /Dokumente/Bundesnormen/NOR40255196/hauptdokument.img1is.jpg | 22) | 22) | 3 | /Dokumente/Bundesnormen/NOR40255196/hauptdokument.img2is.jpg | +4 | (IVa) |
+| Musik | 2 | 1 | /Dokumente/Bundesnormen/NOR40264239/hauptdokument.img1is.jpg | 22) | 22) | 3 | /Dokumente/Bundesnormen/NOR40264239/hauptdokument.img2is.jpg | +4 | (IVa) |
 | Kunst und Gestaltung | 2 | 1 | 3 | (IVa) |
 | Bewegung und Sport | 3 | 2 | 2 | 2 | 9 | (IVa) |
 | Summe der Pflichtgegenstände | 31 | 29 | 31 | 33 | 124 |
-| /Dokumente/Bundesnormen/NOR40255196/hauptdokument.img3is.jpg |
+| /Dokumente/Bundesnormen/NOR40264239/hauptdokument.img3is.jpg |
 | bb) Wahlpflichtgegenstände3) | 6 | 6 |
 | Gesamtwochenstundenzahl aa) + bb) | 130 |
 _________________________
@@ -17582,7 +17589,7 @@ Dem Wahlpflichtgegenstand Deutsch gemäß sublit. bb ist voranzustellen:
 | Kroatisch/Ungarisch | mindestens 114) | I |
 | Deutsch | mindestens 114) | (I) |
 | Erste lebende Fremdsprache | mindestens 114) | (I) |
-| Zweite lebende Fremdsprache/Latein | mindestens 10 | (I) |
+| Zweite lebende Fremdsprache/Latein9) | mindestens 10 | (I) |
 | Geschichte und Politische Bildung | mindestens 6 | III |
 | Geographie und wirtschaftliche Bildung | mindestens 6 | (III) |
 | Mathematik | mindestens 124) | (II) |
@@ -17610,6 +17617,7 @@ __________________________
 6 Mit Schularbeiten in der 7. und 8. Klasse jedoch (II).
 7 In Formen mit Darstellender Geometrie mindestens vier Wochenstunden.
 8 Schulautonomer Bereich für zusätzliche Schwerpunktsetzung oder Erweiterung des Kernbereichs.
+9 Als Zweite lebende Fremdsprache oder statt Latein kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
 **2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:**
 | aa) Pflichtgegenstände | Klassen und Wochenstunden | Summe Oberstufe | Lehrver-pflichtungs-gruppe |
 | 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. |
@@ -17617,7 +17625,7 @@ __________________________
 | Kroatisch/Ungarisch | 3 | 3 | 2 | 3 | 11 | I |
 | Deutsch | 3 | 3 | 2 | 3 | 11 | (I) |
 | Erste Lebende Fremdsprache | 3 | 3 | 2 | 3 | 11 | (I) |
-| Zweite lebende Fremdsprache/Latein | 3 | 3 | 2 | 2 | 10 | (I) |
+| Zweite lebende Fremdsprache/Latein6) | 3 | 3 | 2 | 2 | 10 | (I) |
 | Geschichte und Politische Bildung | 1 | 2 | 2 | 2 | 7 | III |
 | Geographie und wirtschaftliche Bildung | 2 | 1 | 2 | 1 | 6 | (III) |
 | Mathematik | 3 | 3 | 3 | 3 | 12 | (II) |
@@ -17627,11 +17635,11 @@ __________________________
 | Darstellende Geometrie | – | – | –/2 | –/2 | –/4 | (II) |
 | Psychologie und Philosophie | – | – | 2 | 2 | 4 | III |
 | Informatik | 2 | – | – | – | 2 | II |
-| Musik | 2 | 1 | /Dokumente/Bundesnormen/NOR40255196/hauptdokument.img4is.jpg | 244) | 22) | 3 | /Dokumente/Bundesnormen/NOR40255196/hauptdokument.img5is.jpg | +4 | (IVa) |
+| Musik | 2 | 1 | /Dokumente/Bundesnormen/NOR40264239/hauptdokument.img4is.jpg | 244) | 22) | 3 | /Dokumente/Bundesnormen/NOR40264239/hauptdokument.img5is.jpg | +4 | (IVa) |
 | Kunst und Gestaltung | 2 | 1 | 3 | (IVa) |
 | Bewegung und Sport | 2 | 2 | 2 | 2 | 8 | (IVa) |
 | Summe der Pflichtgegenstände | 32 | 30 | 29 | 33 | 124 |
-| /Dokumente/Bundesnormen/NOR40255196/hauptdokument.img6is.jpg |
+| /Dokumente/Bundesnormen/NOR40264239/hauptdokument.img6is.jpg |
 | bb) Wahlpflichtgegenstände5) | 6 | 6 |
 | Gesamtwochenstundenzahl aa) + bb) | 130 |
 _______________________
@@ -17640,6 +17648,7 @@ _______________________
 3 In der Schwerpunktform 7. und 8. Klasse jedoch (II).
 4 Alternative Pflichtgegenstände.
 5 Siehe den Unterabschnitt „Wahlpflichtgegenstände“.
+6 Als Zweite lebende Fremdsprache oder statt Latein kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
 **bb) Wahlpflichtgegenstände:**
 Wie Anlage A, mit folgender Abweichung in der die Wahlpflichtgegenstände des Gymnasiums, Realgymnasiums und Wirtschaftskundlichen Realgymnasiums betreffenden Stundentafel:
 Dem Wahlpflichtgegenstand Deutsch gemäß sublit. bb ist voranzustellen:
@@ -18435,7 +18444,7 @@ Wie Anlage A.
 Wie Anlage A.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40264305","since":"2024-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
+<!-- {"label":"Anl. 2","id":"NOR40264306","since":"2026-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
 
 **Anlage B**
 **LEHRPLAN DES OBERSTUFENREALGYMNASIUMS**
@@ -19210,7 +19219,7 @@ Wie Anlage A mit folgenden Abweichungen:
 Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände ist der jeweilige Lehrstoff wie in diesem Teil anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 2/m1
-<!-- {"label":"Anl. 2/m1","id":"NOR40264307","since":"2025-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
+<!-- {"label":"Anl. 2/m1","id":"NOR40264308","since":"2026-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
 
 **Anlage B/m1**
 **LEHRPLAN DES OBERSTUFENREALGYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER MUSISCHEN AUSBILDUNG**
@@ -19342,7 +19351,7 @@ Wie Anlage A, mit folgender Abweichung:
 Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände ist der jeweilige Lehrstoff wie in Abschnitt A anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 2/m2
-<!-- {"label":"Anl. 2/m2","id":"NOR40255201","since":"2023-09-01","amended_by":"BGBl. II Nr. 239/2023"} -->
+<!-- {"label":"Anl. 2/m2","id":"NOR40264309","since":"2026-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
 
 **Anlage B/m2**
 **LEHRPLAN DES OBERSTUFENREALGYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER MUSISCHEN AUSBILDUNG FÜR STUDIERENDE DER MUSIK**
@@ -19372,7 +19381,7 @@ Wie Anlage A.
 | Religion/Ethik3) | 2 – 2 – 2 – 2 – 2 | (III)/III |
 | Deutsch | mindestens 124) | (I) |
 | Erste lebende Fremdsprache | mindestens 114) | (I) |
-| Zweite lebende Fremdsprache/ Latein | mindestens 104) | (I) |
+| Zweite lebende Fremdsprache/ Latein6) | mindestens 104) | (I) |
 | Geschichte und Politische Bildung | mindestens 6 | III |
 | Geographie und wirtschaftliche Bildung | mindestens 6 | (III) |
 | Mathematik | mindestens 124) | (II) |
@@ -19390,13 +19399,14 @@ _______________________________
 3 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 4 Mindestens zwei Wochenstunden pro Klasse.
 5 Typenbildender Pflichtgegenstand.
+6 Als Zweite lebende Fremdsprache oder statt Latein kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
 **2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:**
 | Pflichtgegenstände | Klassen und Wochenstunden | Summe Oberstufe | Lehrverpflichtungsgruppe |
 | 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. | 9. Kl. |
 | Religion/Ethik1) | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 | Deutsch | 3 | 3 | 2 | 2 | 3 | 13 | (I) |
 | Erste lebende Fremdsprache | 3 | 3 | 3 | 2 | 3 | 14 | (I) |
-| Zweite lebende Fremdsprache/ Latein | 3 | 3 | 2 | 3 | 2 | 13 | (I) |
+| Zweite lebende Fremdsprache/ Latein3) | 3 | 3 | 2 | 3 | 2 | 13 | (I) |
 | Geschichte und Politische Bildung | – | 2 | 2 | 2 | 2 | 8 | III |
 | Geographie und wirtschaftliche Bildung | 2 | 2 | 2 | 1 | – | 7 | (III) |
 | Mathematik | 3 | 2 | 2 | 3 | 3 | 13 | (II) |
@@ -19411,6 +19421,7 @@ _______________________________
 ___________________________
 1 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 2 Typenbildender Pflichtgegenstand.
+3 Als Zweite lebende Fremdsprache oder statt Latein kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
 **b) FREIGEGENSTÄNDE**
 Wie Anlage A.
 **c) UNVERBINDLICHE ÜBUNGEN**
@@ -19996,7 +20007,7 @@ Wie Anlage A/m3 für das Realgymnasium unter besonderer Berücksichtigung der mu
 Für die weiteren Pflichtgegenstände ist der jeweilige Lehrstoff wie in diesem Teil anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 2/sp
-<!-- {"label":"Anl. 2/sp","id":"NOR40264310","since":"2025-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
+<!-- {"label":"Anl. 2/sp","id":"NOR40264311","since":"2026-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
 
 **Anlage B/sp**
 **LEHRPLAN DES OBERSTUFENREALGYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER SPORTLICHEN AUSBILDUNG**
@@ -20128,7 +20139,7 @@ Wie Anlage A, mit folgender Abweichung:
 Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände ist der jeweilige Lehrstoff wie in Abschnitt A anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40250533","since":"2023-09-01","amended_by":"BGBl. II Nr. 1/2023"} -->
+<!-- {"label":"Anl. 3","id":"NOR40264312","since":"2026-09-01"} -->
 
 **Anlage C**
 **LEHRPLAN DES AUFBAUGYMNASIUMS UND DES AUFBAUREALGYMNASIUMS**
@@ -20157,7 +20168,7 @@ Wie Anlage A.
 | Deutsch | mindestens 124) | (I) |
 | Erste lebende Fremdsprache | mindestens 114) | (I) |
 | Latein | mindestens 104) | (I) |
-| Griechisch/Zweite lebende Fremdsprache | mindestens 114) | (I) |
+| Griechisch/Zweite lebende Fremdsprache6) | mindestens 114) | (I) |
 | Geschichte und Politische Bildung | mindestens 6 | III |
 | Geographie und wirtschaftliche Bildung | mindestens 6 | (III) |
 | Mathematik | mindestens 114) | (II) |
@@ -20181,6 +20192,7 @@ _________________
 3 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 4 Mindestens zwei Wochenstunden pro Klasse.
 5 Schulautonomer Bereich für zusätzliche Schwerpunktsetzung oder Erweiterung des Kernbereiches.
+6 Als Zweite lebende Fremdsprache oder statt Griechisch kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
 Freigegenstände, unverbindliche Übungen, Förderunterricht:
 Wie Anlage A.
 **2. Ermächtigung für schulautonome Lehrplanbestimmungen im Aufbaurealgymnasium:**
@@ -20188,7 +20200,7 @@ Wie Anlage A.
 | Religion/Ethik3) | 2 – 2 – 2 – 2 | (III)/III |
 | Deutsch | mindestens 114) | (I) |
 | Erste lebende Fremdsprache | mindestens 114) | (I) |
-| Zweite lebende Fremdsprache/Latein | mindestens 104) | (I) |
+| Zweite lebende Fremdsprache/Latein9) | mindestens 104) | (I) |
 | Geschichte und Politische Bildung | mindestens 6 | III |
 | Geographie und wirtschaftliche Bildung | mindestens 6 | (III) |
 | Mathematik | mindestens 134 | (II) |
@@ -20216,6 +20228,7 @@ _____________________
 6 Mit Schularbeiten in der 7. und 8. Klasse jedoch (II).
 7 In Formen mit Darstellender Geometrie mindestens vier Wochenstunden.
 8 Schulautonomer Bereich für zusätzliche Schwerpunktsetzung oder Erweiterung des Kernbereichs.
+9 Als Zweite lebende Fremdsprache oder statt Latein kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
 Freigegenstände, unverbindliche Übungen, Förderunterricht:
 Wie Anlage A.
 **3. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:**
@@ -20235,18 +20248,18 @@ Wie Anlage A.
 | Physik | – | – | 2 | 2 | 2 | 6 | (III) |
 | Psychologie und Philosophie | – | – | 2 | 2 | 4 | III |
 | Informatik | 2 | – | – | – | 2 | II |
-| Musik | (2) | 2 | 1 | /Dokumente/Bundesnormen/NOR40250533/hauptdokument.img1is.png | 3 | /Dokumente/Bundesnormen/NOR40250533/hauptdokument.img2is.png | (+2) | (IVa) |
+| Musik | (2) | 2 | 1 | /Dokumente/Bundesnormen/NOR40264312/hauptdokument.img1is.png | 3 | /Dokumente/Bundesnormen/NOR40264312/hauptdokument.img2is.png | (+2) | (IVa) |
 | 26) | 26) | +4 |
 | Kunst und Gestaltung | (2) | 2 | 1 | 3 | (+2) | (IVa) |
 | Bewegung und Sport | (2) | 3 | 2 | 2 | 2 | 9 (+2) | (IVa) |
 | Summe der Pflichtgegenstände | (31) | 30 | 30 | 32 | 33 | 125 (+31) |
-| /Dokumente/Bundesnormen/NOR40250533/hauptdokument.img3is.png |
+| /Dokumente/Bundesnormen/NOR40264312/hauptdokument.img3is.png |
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 | Gesamtwochenstundenzahl aa) + bb) | 131 (+31) |
 __________________
 1 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 2 Einschließlich 2 Wochenstunden Übungen.
-3 Am Aufbaugymnasium Latein, am Aufbaurealgymnasium alternativ.
+3 Am Aufbaugymnasium Latein, am Aufbaurealgymnasium alternativ. Als Zweite lebende Fremdsprache oder statt Latein kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
 4 Am Aufbaugymnasium.
 5 Typenbildende Pflichtgegenstände Aufbaugymnasium/Aufbaurealgymnasium.
 6 Alternative Pflichtgegenstände.
@@ -20268,18 +20281,18 @@ Wie Anlage A.
 | Darstellende Geometrie4) | – | – | – | 2/– | 2/– | 4/– | (II) |
 | Psychologie und Philosophie | – | – | – | 2 | 2 | 4 | III |
 | Informatik | 2 | – | – | – | 2 | II |
-| Musik | (2) | 2 | 1 | /Dokumente/Bundesnormen/NOR40250533/hauptdokument.img4is.png | 3 | /Dokumente/Bundesnormen/NOR40250533/hauptdokument.img5is.png | (+2) | (IVa) |
+| Musik | (2) | 2 | 1 | /Dokumente/Bundesnormen/NOR40264312/hauptdokument.img4is.png | 3 | /Dokumente/Bundesnormen/NOR40264312/hauptdokument.img5is.png | (+2) | (IVa) |
 | 27) | 27) | +4 |
 | Kunst und Gestaltung | (2) | 2 | 1 | 3 | (+2) | (IVa) |
 | Bewegung und Sport | (2) | 3 | 2 | 2 | 2 | 9 (+2) | (IVa) |
 | Summe der Pflichtgegenstände | (31) | 32 | 28 | 31 | 32 | 123 (+31) |
-| /Dokumente/Bundesnormen/NOR40250533/hauptdokument.img6is.png |
+| /Dokumente/Bundesnormen/NOR40264312/hauptdokument.img6is.png |
 | bb) Wahlpflichtgegenstände | 8 | 8 |
 | Gesamtwochenstundenzahl aa) + bb) | 131 (+31) |
 ___________________
 1 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 2 Einschließlich 2 Wochenstunden Übungen.
-3 Am Aufbaugymnasium Latein, am Aufbaurealgymnasium alternativ.
+3 Am Aufbaugymnasium Latein, am Aufbaurealgymnasium alternativ. Als Zweite lebende Fremdsprache oder statt Latein kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
 4 Typenbildende Pflichtgegenstände Aufbaugymnasium/Aufbaurealgymnasium.
 5 In der Schwerpunktform am Aufbaurealgymnasium in der 7. und 8. Klasse jedoch II.
 6 In der Schwerpunktform am Aufbaurealgymnasium in der 7. und 8. Klasse jedoch (II).
@@ -20541,7 +20554,7 @@ Wie Anlage A mit folgenden Abweichungen:
 Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände ist der jeweilige Lehrstoff wie in diesem Teil anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40255199","since":"2023-09-01","amended_by":"BGBl. II Nr. 239/2023"} -->
+<!-- {"label":"Anl. 4","id":"NOR40264313","since":"2026-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
 
 **Anlage D**
 **LEHRPLÄNE DES GYMNASIUMS, DES REALGYMNASIUMS UND DES WIRTSCHAFTSKUNDLICHEN REALGYMNASIUMS FÜR BERUFSTÄTIGE**
@@ -20813,7 +20826,7 @@ Ermächtigung für schulautonome Lehrplanbestimmungen:
 | Religion/Ethik1a) | 8 | (III)/III |
 | Deutsch | mindestens 26 | (I) |
 | Erste lebende Fremdsprache | mindestens 26 | (I) |
-| Latein/Zweite lebende Fremdsprache | mindestens 16 | (I) |
+| Latein/Zweite lebende Fremdsprache6) | mindestens 16 | (I) |
 | Geschichte und Politische Bildung | mindestens 8 | III |
 | Geographie und wirtschaftliche Bildung | mindestens 7 | (III) |
 | Mathematik4 | mindestens 29 | (II) |
@@ -20823,7 +20836,7 @@ Ermächtigung für schulautonome Lehrplanbestimmungen:
 | Physik | mindestens 8 | (III) |
 | Psychologie und Philosophie | mindestens 5 | III |
 | Informatik | mindestens 2 | II |
-| Musik5 | /Dokumente/Bundesnormen/NOR40255199/hauptdokument.img1is.png | mindestens 2 | (IVa) |
+| Musik5 | /Dokumente/Bundesnormen/NOR40264313/hauptdokument.img1is.png | mindestens 2 | (IVa) |
 | Kunst und Gestaltung5 | (IVa) |
 | Summe der Pflichtgegenstände | 157 |
 | schulautonomer Bereich | 15 |
@@ -20834,7 +20847,7 @@ Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 | Religion/Ethik1a) | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 8 | (III)/III |
 | Deutsch | 4 | 3 | 3 | 4 | 3 | 3 | 4 | 4 | 28 | (I) |
 | Erste lebende Fremdsprache | 3 | 3 | 3 | 3 | 4 | 4 | 4 | 4 | 28 | (I) |
-| Latein / Zweite lebende Fremdsprache | - | 4 | 3 | 4 | 3 | 4 | - | - | 18 | (I) |
+| Latein / Zweite lebende Fremdsprache6) | - | 4 | 3 | 4 | 3 | 4 | - | - | 18 | (I) |
 | Geschichte und Politische Bildung | - | 4 | 5 | - | - | - | - | - | 9 | III |
 | Geographie und wirtschaftliche Bildung | 4 | 4 | - | - | - | - | - | - | 8 | (III) |
 | Mathematik4 | 4 | 3 | 3 | 3 | 3 | 4 | 6 | 5 | 31 | (II) |
@@ -20844,7 +20857,7 @@ Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 | Physik | - | - | - | - | 5 | 4 | - | - | 9 | (III) |
 | Psychologie und Philosophie | 2 | - | - | - | - | 2 | 2 | - | 6 | III |
 | Informatik | 2 | - | - | - | - | - | - | - | 2 | II |
-| Musik5 | /Dokumente/Bundesnormen/NOR40255199/hauptdokument.img2is.png | - | - | - | - | - | - | 2 | 2 | (IVa) |
+| Musik5 | /Dokumente/Bundesnormen/NOR40264313/hauptdokument.img2is.png | - | - | - | - | - | - | 2 | 2 | (IVa) |
 | Kunst und Gestaltung5 | (IVa) |
 | Summe der Pflichtgegenstände | 20 | 22 | 22 | 22 | 22 | 22 | 22 | 20 | 172 |
 **3. Wirtschaftskundliches Realgymnasium für Berufstätige 1**
@@ -20853,7 +20866,7 @@ Ermächtigung für schulautonome Lehrplanbestimmungen:
 | Religion/Ethik1a) | 8 | (III)/III |
 | Deutsch | mindestens 26 | (I) |
 | Erste lebende Fremdsprache | mindestens 26 | (I) |
-| Latein/Zweite lebende Fremdsprache | mindestens 16 | (I) |
+| Latein/Zweite lebende Fremdsprache6) | mindestens 16 | (I) |
 | Geschichte und Politische Bildung | mindestens 8 | III |
 | Geographie und wirtschaftliche Bildung | mindestens 7 | (III) |
 | Mathematik | mindestens 26 | (II) |
@@ -20862,7 +20875,7 @@ Ermächtigung für schulautonome Lehrplanbestimmungen:
 | Physik | mindestens 8 | (III) |
 | Psychologie und Philosophie | mindestens 5 | III |
 | Informatik4 | mindestens 8 | II |
-| Musik5 | /Dokumente/Bundesnormen/NOR40255199/hauptdokument.img3is.png | mindestens 2 | (IVa) |
+| Musik5 | /Dokumente/Bundesnormen/NOR40264313/hauptdokument.img3is.png | mindestens 2 | (IVa) |
 | Kunst und Gestaltung5 | (IVa) |
 | Ökonomie4 | mindestens 5 | III |
 | Summe der Pflichtgegenstände | 157 |
@@ -20874,7 +20887,7 @@ Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 | Religion/Ethik1a) | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 8 | (III)/III |
 | Deutsch | 4 | 3 | 3 | 4 | 3 | 3 | 4 | 4 | 28 | (I) |
 | Erste lebende Fremdsprache | 3 | 3 | 3 | 3 | 4 | 4 | 4 | 4 | 28 | (I) |
-| Latein / Zweite lebende Fremdsprache | - | 4 | 3 | 4 | 3 | 4 | - | - | 18 | (I) |
+| Latein / Zweite lebende Fremdsprache6) | - | 4 | 3 | 4 | 3 | 4 | - | - | 18 | (I) |
 | Geschichte und Politische Bildung | - | 4 | 5 | - | - | - | - | - | 9 | III |
 | Geographie und wirtschaftliche Bildung | 4 | 4 | - | - | - | - | - | - | 8 | (III) |
 | Mathematik | 4 | 3 | 3 | 3 | 3 | 4 | 4 | 4 | 28 | (II) |
@@ -20883,7 +20896,7 @@ Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 | Physik | - | - | - | - | 5 | 4 | - | - | 9 | (III) |
 | Psychologie und Philosophie | 2 | - | - | - | - | 2 | 2 | - | 6 | III |
 | Informatik4 | 2 | - | - | - | - | - | 3 | 3 | 8 | II |
-| Musik5 | /Dokumente/Bundesnormen/NOR40255199/hauptdokument.img4is.png | - | - | - | - | - | - | 2 | 2 | (IVa) |
+| Musik5 | /Dokumente/Bundesnormen/NOR40264313/hauptdokument.img4is.png | - | - | - | - | - | - | 2 | 2 | (IVa) |
 | Kunst und Gestaltung5 | (IVa) |
 | Ökonomie4 | - | - | - | - | - | - | 4 | 2 | 6 | III |
 | Summe der Pflichtgegenstände | 20 | 22 | 22 | 22 | 22 | 22 | 22 | 20 | 172 |
@@ -20891,9 +20904,10 @@ ______________________
 1 Diese Stundentafel gilt auch für den Fernunterricht. Wird der Unterricht als Fernunterricht gestaltet, so ist das Verhältnis von Sozialphase und Individualphase so einzurichten, dass die Anzahl der Unterrichtseinheiten der Individualphase jene der Sozialphase nicht übertreffen.
 1a) Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 2 Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalunterricht, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
-3 Am Gymnasium für Berufstätige nur Latein.
+3 Am Gymnasium für Berufstätige nur Latein. Als Zweite lebende Fremdsprache oder statt Latein kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
 4 Typenbildender Pflichtgegenstand.
 5 Alternative Pflichtgegenstände.
+6 Als Zweite lebende Fremdsprache oder statt Latein kann der Pflichtgegenstand Österreichische Gebärdensprache I (Anfänger) oder der Pflichtgegenstand Österreichische Gebärdensprache II (Fortgeschrittene) geführt werden.
 **b) FREIGEGENSTÄNDE**
 **1. Ermächtigung für schulautonome Lehrplanbestimmungen:**
 Durch schulautonome Lehrplanbestimmungen kann das Ausmaß der Wochenstunden geändert werden und es dürfen in Übereinstimmung mit dem allgemeinen Bildungsziel zusätzliche Freigegenstände zur Ergänzung, Vertiefung oder Erweiterung im Hinblick auf die besonderen Interessen und Begabungen der Studierenden vorgesehen werden. Das Angebot soll möglichst vielfältig sein.
@@ -22079,11 +22093,11 @@ Sicherung der Nachhaltigkeit
 Funktionsbegriff, Darstellungsformen, Eigenschaften
 - – Einen Überblick über die wichtigsten Typen mathematischer Funktionen geben, ihre Eigenschaften vergleichen
 Exponentialfunktion [
-/Dokumente/Bundesnormen/NOR40255199/hauptdokument.img5is.png
+/Dokumente/Bundesnormen/NOR40264313/hauptdokument.img5is.png
 bzw.
-/Dokumente/Bundesnormen/NOR40255199/hauptdokument.img6is.png
+/Dokumente/Bundesnormen/NOR40264313/hauptdokument.img6is.png
 mit
-/Dokumente/Bundesnormen/NOR40255199/hauptdokument.img7is.png
+/Dokumente/Bundesnormen/NOR40264313/hauptdokument.img7is.png
 ]
 - – Verbal, tabellarisch, grafisch oder durch eine Gleichung (Formel) gegebene exponentielle Zusammenhänge als Exponentialfunktion erkennen bzw. betrachten; zwischen diesen Darstellungsformen wechseln; die Angemessenheit einer Beschreibung mittels Exponentialfunktion bewerten
 - – Aus Tabellen, Graphen und Gleichungen von Exponentialfunktionen Werte(paare) sowie die Parameter a und b (bzw. eλ) ermitteln und im Kontext interpretieren, Logarithmen definieren
@@ -22091,13 +22105,13 @@ mit
 - – Charakteristische Eigenschaft (f(x + 1) = b ∙ f(x)) kennen und im Kontext interpretieren
 - – Die Begriffe Halbwertszeit und Verdoppelungszeit kennen, die entsprechenden Werte berechnen und im Kontext interpretieren
 - – Geometrische Folgen als exponentielle Funktionen mit
-/Dokumente/Bundesnormen/NOR40255199/hauptdokument.img8is.png
+/Dokumente/Bundesnormen/NOR40264313/hauptdokument.img8is.png
   als Definitionsbereich auffassen und anwenden
 Sinusfunktion, Cosinusfunktion
 - – Grafisch oder durch eine Gleichung (Formel) gegebene Zusammenhänge der Art f(x)=a
-/Dokumente/Bundesnormen/NOR40255199/hauptdokument.img9is.png
+/Dokumente/Bundesnormen/NOR40264313/hauptdokument.img9is.png
   sin(b
-/Dokumente/Bundesnormen/NOR40255199/hauptdokument.img10is.png
+/Dokumente/Bundesnormen/NOR40264313/hauptdokument.img10is.png
   x) als allgemeine Sinusfunktion erkennen bzw. betrachten; zwischen diesen Darstellungsformen wechseln
 - – Aus Graphen und Gleichungen von allgemeinen Sinusfunktionen Werte(paare) sowie die Parameter a und b ermitteln und im Kontext interpretieren
 - – Die Wirkung der Parameter a und b kennen und im Kontext interpretieren
@@ -22162,8 +22176,8 @@ Integralrechnung
 - – Den Begriff des bestimmten Integrals als Grenzwert einer Summe von Produkten interpretieren und beschreiben
 - – Das bestimmte Integral in verschiedenen Kontexten interpretieren und entsprechende Sachverhalte durch Integrale beschreiben (insbesondere Flächeninhalte, Volumina, Weglängen, Geschwindigkeiten, Arbeit und Energie; allenfalls weitere physikalische Deutungen)
 - – Einfache Regeln des Integrierens kennen und anwenden : Potenzregel, Summenregel
-/Dokumente/Bundesnormen/NOR40255199/hauptdokument.img11is.png
-/Dokumente/Bundesnormen/NOR40255199/hauptdokument.img12is.png
+/Dokumente/Bundesnormen/NOR40264313/hauptdokument.img11is.png
+/Dokumente/Bundesnormen/NOR40264313/hauptdokument.img12is.png
   ; bestimmte Integrale von Polynomfunktionen ermitteln
 7. Semester – Kompetenzmodul 7 („Stochastik“)
 Sicherung der Nachhaltigkeit
