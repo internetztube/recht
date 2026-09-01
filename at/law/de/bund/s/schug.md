@@ -968,8 +968,17 @@ Die Bestimmungen des § 36 Abs. 2 Z 1 und 1a sowie Abs. 3 bleiben unberührt. Di
 § 43. (1) Die Schüler sind verpflichtet, durch ihre Mitarbeit und ihre Einordnung in die Gemeinschaft der Klasse und der Schule an der Erfüllung der Aufgabe der österreichischen Schule (§ 2 des Schulorganisationsgesetzes) mitzuwirken und die Unterrichtsarbeit (§ 17) zu fördern. Sie haben den Unterricht (und den Betreuungsteil an ganztägigen Schulformen, zu dem sie angemeldet sind) regelmäßig und pünktlich zu besuchen, die erforderlichen Unterrichtsmittel mitzubringen und die Schulordnung bzw. die Hausordnung einzuhalten. Sie haben weiters Anordnungen und Aufträgen im Rahmen der individuellen Lernbegleitung Folge zu leisten und Vereinbarungen, die gemäß § 19 Abs. 3a im Rahmen des Frühwarnsystems getroffen wurden, zu erfüllen.
 (2) Der Schüler ist über Auftrag des Schulleiters, eines Abteilungsvorstandes, eines Fachvorstandes oder eines Lehrers verpflichtet, vorsätzlich durch ihn herbeigeführte Beschädigungen oder Beschmutzungen der Schulliegenschaft und schulischer Einrichtungen zu beseitigen, sofern dies zumutbar ist.
 
+## § 43a
+<!-- {"label":"§ 43a","id":"NOR40273735","since":"2026-09-01","amended_by":"BGBl. I Nr. 117/2025"} -->
+
+**Schutz der kindgerechten Entwicklungs- und Entfaltungsfreiheit**
+§ 43a. (1) Um die bestmögliche Entwicklung und Entfaltung aller Schülerinnen und Schüler im Sinne des Kindeswohls sicherzustellen und insbesondere die Selbstbestimmung, Gleichberechtigung und Sichtbarkeit von Mädchen zu fördern, ist es Schülerinnen bis zur Vollendung des 14. Lebensjahrs untersagt, ein Kopftuch, welches das Haupt nach islamischen Traditionen verhüllt, zu tragen. Das Verbot gilt in der Schule, nicht jedoch im dislozierten Unterricht oder bei Schulveranstaltungen und schulbezogenen Veranstaltungen außerhalb der Schule. Die Erziehungsberechtigen sind verpflichtet, für die Befolgung des Verbots zu sorgen.
+(2) Bei einem erstmaligen Verstoß gegen das Verbot gemäß Abs. 1 hat die Schulleitung unverzüglich mit der betroffenen Schülerin sowie deren Erziehungsberechtigten ein Gespräch zu führen, um die Hintergründe des Verstoßes zu klären. Die Schulleitung kann sich dabei von einer Lehrperson vertreten lassen und unter Berücksichtigung der Umstände des Einzelfalls weitere Lehrpersonen oder andere geeignete Personen beiziehen. Im Rahmen des Gesprächs ist auch ein Informationsschreiben für die Erziehungsberechtigten über das Verbot gemäß Abs. 1 und die Konsequenzen bei weiteren Verstößen nachweislich zu übergeben.
+(3) Kommt es nach dem Gespräch gemäß Abs. 2 zu einem erneuten Verstoß gegen das Verbot gemäß Abs. 1, hat die Schulleitung die zuständige Schulbehörde zu verständigen. Diese hat die Schülerin sowie deren Erziehungsberechtigte unverzüglich und nachweislich zu einem verpflichtenden Gespräch zu laden. In der Ladung ist auf die Konsequenzen bei ungerechtfertigter Nichtteilnahme am Gespräch und bei weiteren Verstößen gegen das Verbot gemäß Abs. 1 hinzuweisen. Die zuständige Schulbehörde hat dem Gespräch die Schulleitung oder eine von dieser bestimmten Vertretung beizuziehen, weitere Personen können beigezogen werden. Mit der Schülerin und den Erziehungsberechtigten sind die Gründe für den erneuten Verstoß gegen das Verbot gemäß Abs. 1 zu erheben. Weiters sind die Erziehungsberechtigten nachweislich über ihre Verpflichtung zur Mitwirkung an Bildung und Erziehung und über die Pflicht, für die Befolgung des Verbotes gemäß Abs. 1 zu sorgen, aufzuklären. Das Stattfinden des Gesprächs ist zu dokumentieren.
+(4) Wird nach dem gemäß Abs. 3 anberaumten Gespräch weiterhin gegen das Verbot gemäß Abs. 1 verstoßen, auch an einer anderen Schule, so hat die Schulleitung dies der zuständigen Schulbehörde mitzuteilen. Ein weiteres Gespräch gemäß Abs. 3 ist nicht mehr erforderlich. In diesem Fall hat die zuständige Schulbehörde auch den zuständigen Kinder- und Jugendhilfeträger gemäß § 37 des Bundes-Kinder- und Jugendhilfegesetzes 2013, BGBl. I Nr. 69/2013, zu verständigen.
+
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40256598","since":"2024-09-01","amended_by":"BGBl. I Nr. 140/2023"} -->
+<!-- {"label":"§ 44","id":"NOR40273727","since":"2026-09-01","amended_by":"BGBl. I Nr. 117/2025"} -->
 
 **Gestaltung des Schullebens, Sicherheit in der Schule einschließlich Kinderschutz und Qualitätssicherung**
 § 44. (1) Der zuständige Bundesminister hat durch Verordnung die näheren Vorschriften über das Verhalten, über Maßnahmen zur Sicherheit einschließlich Kinderschutz und zur Ermöglichung eines ordnungsgemäßen Schul- und Unterrichtsbetriebes in der Schule, bei Unterricht außerhalb einer für schulische Zwecke gewidmeten Liegenschaft (dislozierter Unterricht), bei Schulveranstaltungen (§ 13) und bei schulbezogenen Veranstaltungen (§ 13a), zu erlassen. Das Schulforum (§ 63a) bzw. der Schulgemeinschaftsausschuß (§ 64) kann darüber hinaus, soweit es die besonderen Verhältnisse erfordern, eine Hausordnung erlassen; sie ist der zuständigen Schulbehörde zur Kenntnis zu bringen und durch Anschlag in der Schule kundzumachen. In der Hausordnung können je nach der Aufgabe der Schule (Schulart, Schulform), dem Alter der Schüler sowie nach den sonstigen Voraussetzungen am Standort (zB Zusammensetzung der Klasse, schulautonome Profilbildung, Beteiligung an Projekten bzw. Schulpartnerschaften, regionale Gegebenheiten) schuleigene Verhaltensvereinbarungen für Schüler, Lehrer und Erziehungsberechtigte als Schulgemeinschaft und Maßnahmen zur Förderung der Schulqualität festgelegt werden, wobei das Einvernehmen aller Schulpartner anzustreben ist. Die Hausordnung einer Privatschule darf deren besondere Zielsetzung nicht beeinträchtigen.
@@ -989,6 +998,26 @@ Die Bestimmungen des § 36 Abs. 2 Z 1 und 1a sowie Abs. 3 bleiben unberührt. Di
 - 4. Regelungen über den Umgang mit möglichen Beeinträchtigungen des Schutzes im Sinne der Z 1, insbesondere zur Anbringung von Sachverhalten, und
 - 5. für die regelmäßig durchzuführende Evaluierung eine Frist, die höchstens drei Schuljahre betragen darf
 enthalten.
+(5) Bei Gefahr in Verzug hat die zuständige Schulbehörde eine Schülerin bzw. einen Schüler auf Antrag der Schulleitung unverzüglich vom weiteren Schulbesuch zu suspendieren. Gefahr im Verzug liegt dann vor, wenn die Schülerin oder der Schüler insbesondere
+- 1. gegenüber anderen Schülerinnen, Schülern, Lehrpersonen oder anderen im Schulwesen tätigen Personen
+  - a) einen vorsätzlichen tätlichen Angriff begeht,
+  - b) eine Drohung äußert, die geeignet ist, andere in Furcht und Unruhe zu versetzen,
+  - c) beharrliche Verfolgung, Herabwürdigung oder Verächtlichmachung begeht oder
+  - d) eine vorsätzliche Schädigung in ihrem Eigentum herbeiführt oder
+- 2. Schuleigentum vorsätzlich beschädigt
+und weiterhin eine unmittelbare Gefährdung von ihr oder ihm ausgeht. Die Schulleitung hat unverzüglich einen Antrag auf Suspendierung zu stellen und zu prüfen, ob ein Antrag auf Ausschluss gemäß § 49 zu stellen ist.
+(6) Die Suspendierung hat mit Bescheid der zuständigen Schulbehörde zu erfolgen. Darin sind auch Art und Umfang der Mitwirkungspflichten der Erziehungsberechtigten zur Unterstützung der Reintegration bekannt zu geben, beispielsweise die Vorlage von Dokumenten, Abgabe von Erklärungen oder Teilnahme an Terminen. Eine Suspendierung darf mit höchstens vier Wochen bemessen werden. Wenn ein Antrag auf Ausschluss gestellt wurde, dann kann die Suspendierung einmalig um bis zu zwei Wochen verlängert werden. Eine Suspendierung ist unverzüglich aufzuheben, sobald sich ergibt, dass von der Schülerin oder dem Schüler keine Gefährdung mehr ausgeht. Einem Rechtsmittel gegen die Suspendierung kommt keine aufschiebende Wirkung zu.
+(7) Suspendierte Schülerinnen und Schüler sind vom weiteren Schulbesuch ausgeschlossen und haben stattdessen an einer Reintegrationsmaßnahme teilzunehmen (Suspendierungsbegleitung). Letzteres gilt nicht, wenn die Suspendierung mit weniger als vier Tagen bemessen wurde oder seitens der Bildungsdirektion anlässlich des der Suspendierung zugrundeliegenden Sachverhalts ein Verfahren zur Feststellung des sonderpädagogischen Förderbedarfes gemäß § 8 Abs. 1 des Schulpflichtgesetzes 1985 eingeleitet wurde. Die Reintegrationsmaßnahme kann zur Gänze, zeit- oder teilweise sowohl disloziert, ortsungebunden als auch an der Schule oder in schul- und schulartübergreifenden Gruppen durchgeführt werden. Jede Bildungsdirektion kann für die Schulen, an welchen diese Gruppen eingerichtet werden, ein Einzugsgebiet durch Verordnung festlegen.
+(8) Suspendierte Schülerinnen und Schüler und deren Erziehungsberechtigte sind verpflichtet, an der Reintegrationsmaßnahme mitzuwirken. Ihnen ist durch die Schulbehörde binnen vier Schultagen ab Zustellung des Suspendierungsbescheides
+- 1. mitzuteilen, an welcher Schule oder an welchem sonstigen Ort die Schülerin oder der Schüler sich einzufinden hat und
+- 2. der insgesamt zumindest 8 und höchstens 20 Stunden je ganzer Woche der Suspendierung umfassende anzuwendende Förderplan bekanntzugeben, der
+  - a) psychosoziale oder diesen vergleichbare Maßnahmen, einschließlich außerschulischer, und
+  - b) nicht zu beurteilende Unterrichtseinheiten bis höchstens zum gleichen zeitlichen Ausmaß wie die Maßnahmen gemäß lit. a vorzusehen hat.
+Die Schülerin bzw. der Schüler ist berechtigt, sich während der Suspendierung über den durchgenommenen Lehrstoff regelmäßig zu informieren. Am Ende eines Unterrichtsjahres ist der Schülerin bzw. dem Schüler Gelegenheit zur Ablegung einer Feststellungsprüfung gemäß § 20 Abs. 2 zu geben, soweit eine Beurteilung wegen der Dauer der Suspendierung sonst nicht möglich wäre. Wenn Erziehungsberechtigte ihre Mitwirkungspflichten verletzen, ist ein Gesprächstermin durch die Schulbehörde, insbesondere mit einer Person aus dem Bereich der psychosozialen Unterstützung, anzuberaumen; dabei sind sie über ihre Pflichten zu belehren und ist ihnen eine angemessene Frist für das Nachholen der versäumten Pflichten zu setzen.
+(9) Wenn der Schulbesuch einer Schülerin oder eines Schülers der zumindest neunten Schulstufe einer mittleren oder höheren Schule gemäß § 33 Abs. 2 lit. a oder lit. e beendet wird, hat die Schülerin oder der Schüler an einem durch die Schulleitung der bisherigen Schule festgelegten Termin an einem Gespräch über die Gründe für die Beendigung des Schulbesuches (Perspektivengespräch) teilzunehmen. Ist die Schülerin oder der Schüler minderjährig, hat zumindest auch einer der Erziehungsberechtigten an dem Gespräch teilzunehmen. Das Gespräch ist seitens der Schule von zumindest einer mit der Schülerin oder dem Schüler vertrauten Lehrperson zu führen, und es kann eine weitere, von der Schule ausgewählte Person, die nicht dem Personalstand der Schule angehören muss, hinzugezogen werden. Gegenstand des Gesprächs, dessen Stattfinden zu dokumentieren ist, ist eine Analyse über die Gründe der Beendigung des Schulbesuchs
+- 1. zum Zweck einer Beratung über den weiteren Bildungsweg und allenfalls einer Information über die Ausbildungspflicht sowie
+- 2. zur Rückmeldung über förderliche und hinderliche Bildungsfaktoren an der Schule.
+Bleiben die Erziehungsberechtigten dem Termin ungerechtfertigt fern oder verweigern sie die Mitwirkung daran, so ist ein weiterer Gesprächstermin durch die Schulbehörde, insbesondere mit einer Person aus dem Bereich der psychosozialen Unterstützung, unter Beiziehung einer mit der Schülerin oder dem Schüler vertrauten Lehrperson anzuberaumen. In allen anderen Fällen der vorzeitigen Beendigung des Schulbesuchs gemäß § 33 Abs. 2 und bei Schülerinnen und Schülern bis einschließlich der achten Schulstufe sowie der neunten Schulstufe einer allgemein bildenden Pflichtschule kann ein Perspektivengespräch geführt werden.
 
 ## § 44a
 <!-- {"label":"§ 44a","id":"NOR40196956","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -1026,33 +1055,38 @@ enthalten.
 (3) In der Schule, bei Schulveranstaltungen und bei schulbezogenen Veranstaltungen darf für schulfremde Zwecke nur dann geworben werden, wenn die Erfüllung der Aufgaben der österreichischen Schule (§ 2 des Schulorganisationsgesetzes) hiedurch nicht beeinträchtigt wird.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40163295","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 47","id":"NOR40273728","since":"2026-09-01","amended_by":"BGBl. I Nr. 117/2025"} -->
 
 **Mitwirkung der Schule an der Erziehung**
 § 47. (1) Im Rahmen der Mitwirkung der Schule an der Erziehung der Schüler (§ 2 des Schulorganisationsgesetzes) hat der Lehrer in seiner Unterrichts- und Erziehungsarbeit die der Erziehungssituation angemessenen persönlichkeits- und gemeinschaftsbildenden Erziehungsmittel anzuwenden, die insbesondere Anerkennung, Aufforderung oder Zurechtweisung sein können. Diese Maßnahmen können auch vom Klassenvorstand und vom Schulleiter (Abteilungsvorstand), in besonderen Fällen auch von der zuständigen Schulbehörde ausgesprochen werden. Der erste Satz gilt auch für Erzieher und Freizeitpädagogen im Betreuungsteil an ganztägigen Schulformen.
-(2) Wenn es aus erzieherischen Gründen oder zur Aufrechterhaltung der Ordnung notwendig erscheint, kann der Schulleiter einen Schüler in eine Parallelklasse, bei lehrgangsmäßigen Berufsschulen auch in einen anderen Lehrgang versetzen. Wenn mit einer solchen Maßnahme nicht das Auslangen gefunden werden kann, kann die Schulkonferenz (bei Schulen, die in Fachabteilungen gegliedert sind, die Abteilungskonferenz) die Stellung eines Antrages auf Ausschluß des Schülers (§ 49 Abs. 2) androhen.
+(2) Wenn es aus erzieherischen Gründen oder zur Aufrechterhaltung der Ordnung notwendig erscheint, kann der Schulleiter einen Schüler in eine Parallelklasse, bei lehrgangsmäßigen Berufsschulen auch in einen anderen Lehrgang versetzen.
 (3) Körperliche Züchtigung, beleidigende Äußerungen und Kollektivstrafen sind verboten.
 (4) Im Rahmen der Mitwirkung an der Erziehung kann das Verhalten des Schülers außerhalb der Schule berücksichtigt werden; hiebei dürfen nur Maßnahmen gemäß Abs. 1 und § 48 gesetzt werden. Eine Bestrafung für ein Verhalten, das Anlaß zu Maßnahmen der Erziehungsberechtigten, der Kinder- und Jugendhilfe, sonstiger Verwaltungsbehörden oder der Gerichte ist, ist unzulässig.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40163296","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 48","id":"NOR40273729","since":"2026-09-01","amended_by":"BGBl. I Nr. 117/2025"} -->
 
-**Verständigungspflichten der Schule**
-§ 48. Wenn es die Erziehungssituation eines Schülers erfordert, haben der Klassenvorstand oder der Schulleiter (der Abteilungsvorstand) das Einvernehmen mit den Erziehungsberechtigten zu pflegen. Wenn die Erziehungsberechtigten ihre Pflichten offenbar nicht erfüllen oder in wichtigen Fragen uneinig sind, hat der Schulleiter dies dem zuständigen Jugendwohlfahrtsträger gemäß § 37 des Bundes-Kinder- und Jugendhilfegesetzes 2013, BGBl. I Nr. 69/2013, mitzuteilen.
+**Verständigungspflichten**
+§ 48. (1) Wenn es die Erziehungssituation erfordert, haben Klassenvorstand oder Schulleitung (die Abteilungsleitung) das Einvernehmen mit den Erziehungsberechtigten zu pflegen.
+(2) Wenn die Erziehungsberechtigten ihre Pflichten offenbar nicht erfüllen oder in wichtigen Fragen uneinig sind, so hat die Schulleitung dies dem zuständigen Kinder- und Jugendhilfeträger gemäß § 37 des Bundes-Kinder- und Jugendhilfegesetzes 2013 mitzuteilen.
+(3) Die Schulbehörde hat unverzüglich über den erfolgten Ausschluss von der Schule
+- 1. von schulpflichtigen Kindern nach der Bestimmung des § 49 Abs. 1 Z 2 den zuständigen Kinder- und Jugendhilfeträger unter Anschluss des ergangenen rechtskräftigen Bescheides zum Zweck der Abwägung eines allfälligen Handlungsbedarfes,
+- 2. nach der Bestimmung des § 49 Abs. 1 Z 2 die für die Schule örtlich zuständige Landespolizeidirektion unter Anschluss des ergangenen rechtskräftigen Bescheides zum Zweck einer allfälligen Einleitung einzelfallbezogener Maßnahmen wie insbesondere einer Normverdeutlichung gemäß § 38b des Sicherheitspolizeigesetzes – SPG, BGBl. Nr. 566/1991, sowie
+- 3. gegebenenfalls die für Aufenthalts- und Niederlassungsbewilligungen zuständigen Behörden unter Anschluss des ergangenen rechtskräftigen Bescheides zum Zweck der Miteinbeziehung der Information in ein Verfahren gemäß §§ 11ff des Niederlassungs- und Aufenthaltsgesetzes – NAG, BGBl. I Nr. 100/2005,
+zu informieren. Dabei sind der Name der Schülerin bzw. des Schülers sowie ihrer bzw. seiner Erziehungsberechtigten, die Wohnadresse, die Schule des Ausschlusses, der Sachverhalt, der Ausschlussgrund und das Datum des Ausschlusses zu verarbeiten.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40150916","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 49","id":"NOR40273730","since":"2026-09-01","amended_by":"BGBl. I Nr. 117/2025"} -->
 
-**Ausschluß eines Schülers**
-§ 49. (1) Wenn ein Schüler seine Pflichten (§ 43) in schwer wiegender Weise verletzt und die Anwendung von Erziehungsmitteln gemäß § 47 oder von Maßnahmen gemäß der Hausordnung erfolglos bleibt oder wenn das Verhalten eines Schülers eine dauernde Gefährdung von Mitschülern oder anderer an der Schule tätigen Personen hinsichtlich ihrer Sittlichkeit, körperlichen Sicherheit oder ihres Eigentums darstellt, ist der Schüler von der Schule auszuschließen. An allgemein bildenden Pflichtschulen ist ein Ausschluss nur zulässig, wenn das Verhalten des Schülers eine dauernde Gefährdung von Mitschülern oder anderer an der Schule tätigen Personen hinsichtlich ihrer Sittlichkeit, körperlichen Sicherheit oder ihres Eigentums darstellt und die Erfüllung der Schulpflicht gesichert ist.
-(2) Bei Vorliegen der Voraussetzungen nach Abs. 1 hat die Schulkonferenz (bei Schulen, die in Fachabteilungen gegliedert sind, die Abteilungskonferenz) einen Antrag auf Ausschluß des Schülers an die zuständige Schulbehörde zu stellen. Dem Schüler ist vor der Beschlußfassung über die Antragstellung Gelegenheit zur Rechtfertigung zu geben. Überdies ist den Erziehungsberechtigten Gelegenheit zur Stellungnahme zu geben. Die Schulkonferenz hat bei ihrer Beratung die für und gegen den Ausschluß sprechenden Gründe zu berücksichtigen und ihren Antrag zu begründen. Eine Zweitschrift des Antrages ist dem Schüler zuzustellen.
-(3) Die zuständige Schulbehörde hat bei Gefahr im Verzug auszusprechen, daß der Schüler vom weiteren Schulbesuch suspendiert wird. Die Suspendierung darf mit höchstens vier Wochen bemessen werden; sie ist unverzüglich aufzuheben, sobald sich im Zuge des Verfahrens ergibt, daß die Voraussetzungen nach Abs. 1 nicht oder nicht mehr gegeben sind. Der Schüler ist berechtigt, sich während der Suspendierung über den durchgenommenen Lehrstoff regelmäßig zu informieren. Am Ende eines Unterrichtsjahres ist dem Schüler Gelegenheit zur Ablegung einer Feststellungsprüfung gemäß § 20 Abs. 2 zu geben, soweit eine Beurteilung wegen der Dauer der Suspendierung sonst nicht möglich wäre.
-(4) Die zuständige Schulbehörde hat nach Durchführung des Ermittlungsverfahrens die Beendigung des Ausschlußverfahrens festzustellen, wenn die Voraussetzungen im Sinne des Abs. 1 für einen Ausschluß nicht vorliegen. Sie kann zugleich dem Schüler eine Rüge erteilen oder eine Maßnahme nach § 47 Abs. 2 anordnen, wenn sein Verhalten zwar einen Ausschluß nicht begründet, er aber sonst gegen seine Pflichten verstoßen hat. Andernfalls hat die zuständige Schulbehörde den Ausschluß des Schülers mit Bescheid auszusprechen.
-(5) Der Ausschluß kann sich auf die betreffende Schule oder auf alle Schulen in einem näher zu bestimmenden Umkreis erstrecken. Von den verschiedenen Formen des Ausschlusses ist jeweils nur jene Form auszusprechen, mit der der angestrebte Sicherungszweck im Sinne des Abs. 1 bereits erreicht werden kann.
-(6) (Anm.: aufgehoben durch BGBl. I Nr. 75/2013)
-(7) Im Falle eines Ausschlusses ist die Aufnahme in eine Schule, auf die sich der Ausschluß erstreckt, weder als ordentlicher noch als außerordentlicher Schüler zulässig. Die Zulassung zu einer Externistenprüfung (§ 42) wird davon nicht berührt.
-(8) Der Ausschluß kann von jener Schulbehörde, die ihn rechtskräftig ausgesprochen hat, auf Antrag des Schülers eingeschränkt oder aufgehoben werden, wenn und soweit die Gründe für seine Verhängung wegfallen oder der Sicherungszweck auf andere Weise erreicht werden kann.
-(9) Sollten für Schüler allgemeinbildender Pflichtschulen Maßnahmen nach Abs. 1 nicht zielführend sein, so tritt an die Stelle des Ausschlusses eine Maßnahme nach Abs. 3 (Suspendierung) und die Einleitung eines Verfahrens gemäß § 8 des Schulpflichtgesetzes 1985.
+**Ausschluss einer Schülerin bzw. eines Schülers**
+§ 49. (1) Eine Schülerin bzw. ein Schüler ist von der Schule auszuschließen, wenn
+- 1. sie oder er ihre bzw. seine Pflichten (§ 43) in schwerwiegender Weise verletzt und die Anwendung von Erziehungsmitteln gemäß § 47 oder von Maßnahmen gemäß der Hausordnung erfolglos bleibt oder
+- 2. ihr bzw. sein Verhalten eine dauernde Gefährdung der Sittlichkeit, der physischen oder psychischen Sicherheit oder des Eigentums von Mitschülerinnen und Mitschülern oder anderen an der Schule tätigen Personen darstellt.
+An allgemein bildenden Pflichtschulen ist ein Ausschluss nur nach Z 2 zulässig und wenn die Erfüllung der Schulpflicht gesichert ist.
+(2) Bei Vorliegen der Voraussetzungen nach Abs. 1 hat die Schulleitung einen begründeten Antrag auf Ausschluss der Schülerin bzw. des Schülers an die zuständige Schulbehörde zu stellen. Der Schülerin bzw. dem Schüler ist vor Antragstellung Gelegenheit zur Rechtfertigung zu geben. Überdies ist den Erziehungsberechtigten Gelegenheit zur Stellungnahme zu geben. Eine Zweitschrift des Antrages ist der Schülerin bzw. dem Schüler zuzustellen.
+(3) Die zuständige Schulbehörde hat nach Durchführung des Ermittlungsverfahrens die Beendigung des Ausschlussverfahrens festzustellen, wenn die Voraussetzungen gemäß Abs. 1 für einen Ausschluss nicht vorliegen. Sie kann jedoch aufgrund der vorgefallenen Pflichtverletzung zugleich der Schülerin bzw. dem Schüler eine Rüge erteilen oder eine Maßnahme nach § 47 Abs. 2 anordnen. Andernfalls hat die zuständige Schulbehörde den Ausschluss der Schülerin bzw. des Schülers mit Bescheid auszusprechen.
+(4) Der Ausschluss kann sich auf die betreffende Schule oder auf alle Schulen in einem näher zu bestimmenden Umkreis erstrecken, wobei nur jene Form auszusprechen ist, mit der der angestrebte Sicherungszweck im Sinne des Abs. 1 bereits erreicht werden kann. An der bzw. den vom Ausschluss betroffenen Schule bzw. Schulen ist die Aufnahme weder als ordentliche noch als außerordentliche Schülerin bzw. weder als ordentlicher noch als außerordentlicher Schüler zulässig. Die Zulassung zu einer Externistenprüfung (§ 42) wird davon nicht berührt.
+(5) Der Ausschluss kann von jener Schulbehörde, die ihn rechtskräftig ausgesprochen hat, auf Antrag der Schülerin bzw. des Schülers oder deren bzw. dessen Erziehungsberechtigten eingeschränkt oder aufgehoben werden, wenn und soweit die Gründe für seine Verhängung wegfallen oder der Sicherungszweck auf andere Weise erreicht werden kann.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12121785","since":"1986-09-06"} -->
@@ -1201,7 +1235,7 @@ Die den Fachkoordinatoren im einzelnen obliegenden Pflichten sind durch Dienstan
 (5) Zum Zweck der Eintragung der in Abs. 1 genannten Daten in die Personenbindung gemäß § 4 Abs. 2 EGovG sowie zum Zweck des Nachweises deren Bestands in vereinfachter Form gemäß § 4 Abs. 6 EGovG sind diese aus dem Datenverbund der Schulen gemäß § 6 BilDokG 2020 der Stammzahlenregisterbehörde zugänglich zu machen.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40212107","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 58","id":"NOR40273731","since":"2026-09-01","amended_by":"BGBl. I Nr. 117/2025"} -->
 
 **Schülermitverwaltung**
 § 58. (1) Die Schüler einer Schule haben das Recht der Schülermitverwaltung in Form der Vertretung ihrer Interessen und der Mitgestaltung des Schullebens. Die Schüler haben sich bei dieser Tätigkeit von der Aufgabe der österreichischen Schule (§ 2 des Schulorganisationsgesetzes) leiten zu lassen.
@@ -1212,12 +1246,13 @@ Die den Fachkoordinatoren im einzelnen obliegenden Pflichten sind durch Dienstan
   - c) das Recht auf Abgabe von Vorschlägen und Stellungnahmen,
   - d) das Recht auf Teilnahme an Lehrerkonferenzen, ausgenommen Beratungen und Beschlußfassungen über Angelegenheiten der Leistungsbeurteilung einzelner Schüler und des § 20 Abs. 6, § 25 und § 31b sowie über dienstrechtliche Angelegenheiten der Lehrer und ausgenommen die Teilnahme an Lehrerkonferenzen zur Wahl von Lehrervertretern,
   - e) das Recht auf Mitsprache bei der Gestaltung des Unterrichtes im Rahmen des Lehrplanes,
-  - f) das Recht auf Beteiligung an der Wahl der Unterrichtsmittel;
+  - f) das Recht auf Beteiligung an der Wahl der Unterrichtsmittel,
+  - g) das Recht auf Anhörung im Verfahren über den Ausschluss eines Schülers;
 - 2. Mitbestimmungsrechte:
   - a) das Recht auf Mitentscheidung bei der Anwendung von Erziehungsmitteln gemäß § 47 Abs. 2,
-  - b) das Recht auf Mitentscheidung bei der Antragstellung auf Ausschluß eines Schülers;
+(Anm.: lit. b aufgehoben durch Art. 1 Z 7, BGBl. I Nr. 117/2025)
   - c) das Recht auf Mitentscheidung bei der Festlegung von Unterrichtsmitteln.
-Die in Z 1 lit. d und Z 2 genannten Rechte stehen erst ab der 9. Schulstufe zu.
+Die in Z1 lit. d und g sowie Z 2 genannten Rechte stehen erst ab der 9. Schulstufe zu.
 (3) Im Rahmen der Mitgestaltung haben die Schüler gemeinsam jene Aufgaben wahrzunehmen, die über die Mitarbeit des einzelnen Schülers hinausreichen. Als solche kommen Vorhaben in Betracht, die der politischen, staatsbürgerlichen und kulturellen Bildung der Schüler im Sinne demokratischer Grundsätze dienen, ihr soziales Verhalten entwickeln und festigen und ihren Neigungen entsprechende Betätigungsmöglichkeiten in der Freizeit bieten.
 (4) Veranstaltungen der Schülermitverwaltung (Abs. 3) unterliegen nicht der Aufsichtspflicht des Lehrers (des Schulleiters). Die Befugnis der Lehrer (des Schulleiters), an diesen Veranstaltungen teilzunehmen, wird davon nicht berührt.
 (5) Die Schulleiter haben die Tätigkeit der Schülervertreter zu unterstützen und zu fördern.
@@ -1286,7 +1321,7 @@ Angelegenheiten, die nur einzelne Klassen (oder Abteilungen) betreffen, dürfen 
 (2) Steht das Erziehungsrecht hinsichtlich eines Schülers mehr als einer Person zu, so ist jeder von ihnen mit Wirkung auch für den anderen handlungsbefugt.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40212109","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 61","id":"NOR40273732","since":"2026-09-01","amended_by":"BGBl. I Nr. 117/2025"} -->
 
 **Rechte und Pflichten der Erziehungsberechtigten**
 § 61. (1) Die Erziehungsberechtigten haben das Recht und die Pflicht, die Unterrichts- und Erziehungsarbeit der Schule zu unterstützen. Sie haben das Recht auf Anhörung sowie auf Abgabe von Vorschlägen und Stellungnahmen. Sie sind verpflichtet, die Schüler mit den erforderlichen Unterrichtsmitteln auszustatten und auf die gewissenhafte Erfüllung der sich aus dem Schulbesuch ergebenden Pflichten des Schülers hinzuwirken sowie zur Förderung der Schulgemeinschaft (§ 2) beizutragen. Weiters haben sie die Schüler bei der Befolgung von Anordnungen und Aufträgen im Rahmen der individuellen Lernbegleitung bestmöglich zu unterstützen und sie selbst betreffende Vereinbarungen, die gemäß § 19 Abs. 3a im Rahmen des Frühwarnsystems mit ihnen getroffen wurden, zu erfüllen.
@@ -1296,10 +1331,10 @@ Angelegenheiten, die nur einzelne Klassen (oder Abteilungen) betreffen, dürfen 
   - b) das Recht auf Information über alle Angelegenheiten, die die Eltern und Schüler allgemein betreffen,
   - c) das Recht auf Abgabe von Vorschlägen und Stellungnahmen,
   - d) das Recht auf Teilnahme an Lehrerkonferenzen, ausgenommen Beratungen und Beschlußfassungen über Angelegenheiten der Leistungsbeurteilung einzelner Schüler und des § 20 Abs. 6, § 25 und § 31b sowie über dienstrechtliche Angelegenheiten der Lehrer und ausgenommen die Teilnahme an Lehrerkonferenzen zur Wahl von Lehrervertretern; dieses Recht besteht nicht an Schulen, an denen Klassenforen einzurichten sind (§ 63a Abs. 1),
-  - e) das Recht auf Stellungnahme bei der Wahl von Unterrichtsmitteln;
+  - e) das Recht auf Stellungnahme bei der Wahl von Unterrichtsmitteln,
+  - f) das Recht auf Anhörung im Verfahren über den Ausschluss eines Schülers;
 - 2. Mitbestimmungsrechte:
-  - a) das Recht auf Mitentscheidung bei der Androhung des Antrages auf Ausschluß,
-  - b) das Recht auf Mitentscheidung bei der Antragstellung auf Ausschluß eines Schülers;
+(Anm.: lit. a und b aufgehoben durch Art. 1 Z 10, BGBl. I Nr. 117/2025)
   - c) das Recht auf Mitentscheidung bei der Festlegung von Unterrichtsmitteln.
 (3) Die Erziehungsberechtigten haben die für die Führung der Amtsschriften der Schule erforderlichen Dokumente vorzulegen und Auskünfte zu geben sowie erhebliche Änderungen dieser Angaben unverzüglich der Schule mitzuteilen.
 
@@ -1618,13 +1653,13 @@ Wenn eine Einigung über die Beurteilung des Ergebnisses dieser Prüfung nicht z
 (3) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung ist ermächtigt, vorzusehen, dass die Echtheit der über das Bildungsportal amtssignierten Urkunden mit Hilfe eines Codes in einem Urkundenarchiv des Bildungsportals gemäß § 6e BilDokG 2020 überprüft werden kann. Personen können aus diesem Urkundenarchiv ihnen zugeordnete Urkunden auch zu einem späteren Zeitpunkt im Wege des Bildungsportals erneut übermittelt bekommen. Die näheren technischen Verfahren sind durch die Bundesministerin oder durch den Bundesminister für Bildung, Wissenschaft und Forschung im Verordnungsweg festzulegen.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40252106","since":"2023-04-21","amended_by":"BGBl. I Nr. 37/2023"} -->
+<!-- {"label":"§ 73","id":"NOR40273733","since":"2026-09-01","amended_by":"BGBl. I Nr. 117/2025"} -->
 
 **Entscheidungspflicht**
 § 73. (1) In den Fällen des § 70 Abs. 1 haben die zuständigen Organe über Ansuchen des Schülers (Aufnahmsbewerbers, Prüfungskandidaten) spätestens vier Wochen nach deren Einlangen, in den Fällen des § 70 Abs. 1 lit. a spätestens zwei Wochen nach Erfüllung sämtlicher Aufnahmsvoraussetzungen, die Entscheidung zu erlassen. Bei Nichteinhalten dieser Fristen geht die Zuständigkeit zur Entscheidung auf schriftliches Verlangen des Schülers (Aufnahmsbewerbers, Prüfungskandidaten) auf die zuständige Schulbehörde über. Ein solches Verlangen ist unmittelbar bei der zuständigen Schulbehörde einzubringen. Das Verlangen ist abzuweisen, wenn die Verzögerung der Entscheidung nicht ausschließlich auf ein Verschulden des zuständigen Organes zurückzuführen ist.
 (2) Die Fristen des Abs. 1 werden für die Dauer der Hauptferien, der Weihnachtsferien, der Semesterferien, der Osterferien und der Pfingstferien gehemmt.
 (3) Die Schulbehörden haben über Ansuchen und Widersprüche des Schülers (Aufnahmsbewerbers, Prüfungskandidaten) spätestens, soweit im Abs. 4 nicht anderes bestimmt ist, drei Monate nach deren Einbringung die Entscheidung zu erlassen.
-(3a) Die Schulbehörden haben über Anträge auf Suspendierung gemäß § 49 Abs. 3 binnen zwei Tagen zu entscheiden.
+(3a) Die Schulbehörden haben über Anträge auf Suspendierung gemäß § 44 Abs. 6 binnen zwei Tagen zu entscheiden.
 (4) In den Fällen des § 71 Abs. 2 hat die zuständige Schulbehörde über die eingelangten Widersprüche binnen drei Wochen bescheidmäßig zu entscheiden. In den Fällen des § 71 Abs. 2 lit. c und gegen das Ergebnis einer Externistenprüfung zum Nachweis des zureichenden Erfolges gemäß § 11 Abs. 4 des Schulpflichtgesetzes 1985 hat die zuständige Schulbehörde über die eingelangten Widersprüche binnen zwei Wochen bescheidmäßig zu entscheiden. Bis zur bescheidmäßigen Entscheidung der zuständigen Schulbehörde im Widerspruchsverfahren in den Fällen des § 71 Abs. 2 lit. c und gegen das Ergebnis einer Externistenprüfung zum Nachweis des zureichenden Erfolges gemäß § 11 Abs. 4 des Schulpflichtgesetzes 1985 ist der Schüler zum Besuch des Unterrichtes in der nächsten Schulstufe berechtigt.
 (5) Die Frist zur Erhebung der Beschwerde beim Verwaltungsgericht beträgt vier Wochen. In den Fällen des § 71 Abs. 2 lit. c und gegen das Ergebnis einer Externistenprüfung zum Nachweis des zureichenden Erfolges gemäß § 11 Abs. 4 des Schulpflichtgesetzes 1985 beträgt sie grundsätzlich zwei Wochen, in den Fällen der Entscheidung nach Ablegung von einer oder zwei Wiederholungsprüfungen (jeweils in Verbindung mit § 25) fünf Tage. Das Verwaltungsgericht hat über Beschwerden aufgrund dieses Bundesgesetzes ab Beschwerdevorlage binnen drei Monaten zu entscheiden. In den Fällen des § 71 Abs. 2 lit. c und gegen das Ergebnis einer Externistenprüfung zum Nachweis des zureichenden Erfolges gemäß § 11 Abs. 4 des Schulpflichtgesetzes 1985 hat das Verwaltungsgericht grundsätzlich ab Beschwerdevorlage binnen vier Wochen, in den Fällen der Entscheidung nach Ablegung von einer oder zwei Wiederholungsprüfungen (jeweils in Verbindung mit § 25) binnen drei Wochen zu entscheiden. Bis zur Entscheidung des Verwaltungsgerichtes im Beschwerdeverfahren in den Fällen des § 71 Abs. 2 lit. c und gegen das Ergebnis einer Externistenprüfung zum Nachweis des zureichenden Erfolges gemäß § 11 Abs. 4 des Schulpflichtgesetzes 1985 ist der Schüler zum Besuch des Unterrichtes in der nächsten Schulstufe berechtigt.
 
@@ -1748,6 +1783,20 @@ Protokolle und Aufzeichnungen sind unter Beachtung der Zugriffsbeschränkungen u
 
 **Geltung und Wirksamkeit anderer Rechtsvorschriften**
 § 80a. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 80b
+<!-- {"label":"§ 80b","id":"NOR40273736","since":"2026-09-01","amended_by":"BGBl. I Nr. 117/2025"} -->
+
+**Strafbestimmungen**
+§ 80b. (1) Verwaltungsübertretungen nach diesem Bundesgesetz sind durch die zuständige Schulbehörde bei der Bezirksverwaltungsbehörde zur Anzeige zu bringen und von dieser mit einer Geldstrafe von 150 € bis zu 800 €, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen, zu bestrafen.
+(2) Eine Verwaltungsübertretung nach diesem Bundesgesetz begeht, wer als Erziehungsberechtigter
+- 1. bekanntgegebene Pflichten gemäß § 44 Abs. 6 zweiter Satz zur Vorlage von Dokumenten, Abgabe von Erklärungen oder Teilnahme an einem bestimmten Termin trotz Setzung einer Nachfrist gemäß § 44 Abs. 8 letzter Satz nicht erfüllt oder
+- 2. die Pflicht zur Teilnahme an einem Perspektivengespräch mit der Schulbehörde gemäß § 44 Abs. 9 nicht erfüllt oder
+- 3. die Pflicht zur Teilnahme an einem Gespräch mit der Schulbehörde gemäß § 43a Abs. 3 zweiter Satz nicht erfüllt oder
+- 4. die Pflicht, für die Befolgung des Verbots gemäß § 43a Abs. 1 zu sorgen, nicht erfüllt, indem die Schülerin nach dem gemäß § 43a Abs. 3 zweiter Satz anberaumten Gespräch
+  - a) erneut an einem Schultag oder
+  - b) erneut nach dem Verstoß gemäß lit. a an jeweils mehr als fünf aufeinander- oder nicht aufeinanderfolgenden Schultagen bis zur Vollendung des 14. Lebensjahres
+das Verbot nicht befolgt.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR12121801","since":"1986-09-06"} -->
@@ -2009,15 +2058,6 @@ Anwendung.
 **Übergangsrecht betreffend die Neue Mittelschule**
 § 82h. (1) Sofern in Bestimmungen gemäß dem Bundesgesetz BGBl. I Nr. 101/2018 auf die Mittelschule abgestellt wird, tritt bis zum Ablauf des 31. August 2020 die Neue Mittelschule an die Stelle der Mittelschule.
 (2) Für Aufnahmsbewerberinnen und Aufnahmsbewerber an allgemeinbildenden höheren und berufsbildenden mittleren und höheren Schulen, die die Hauptschule bis Ablauf des Schuljahres 2018/19 oder die Neue Mittelschule bis Ablauf des Schuljahres 2019/20 oder die Pflichtschulabschluss-Prüfung nach dem Pflichtschulabschluss-Prüfungs-Gesetz, BGBl. I Nr. 72/2012, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017 oder einer früheren Fassung, bis Ablauf des Schuljahres 2022/23 abgeschlossen haben, gelten die Bestimmungen über die Aufnahme in diese Schulen in der Fassung vor dem Bundesgesetz BGBl. I Nr. 101/2018.
-
-## § 82j
-<!-- {"label":"§ 82j","id":"NOR40273737","since":"2026-02-01","amended_by":"BGBl. I Nr. 117/2025"} -->
-
-**Übergangsbestimmung betreffend Perspektivengespräch**
-§ 82j. Wenn der Schulbesuch einer Schülerin oder eines Schülers der zumindest neunten Schulstufe einer mittleren oder höheren Schule gemäß § 33 Abs. 2 lit. a oder lit. e endet, können Schulleitungen Gespräche über die Gründe der Beendigung des Schulbesuchs mit der Schülerin oder dem Schüler und den Erziehungsberechtigten
-- 1. zum Zweck einer Beratung über den weiteren Bildungsweg und allenfalls einer Information über die Ausbildungspflicht sowie
-- 2. zur Rückmeldung über förderliche und hinderliche Bildungsfaktoren an der Schule
-führen. Seitens der Schule haben das Gespräch zwei Personen, davon zumindest eine mit der Schülerin oder dem Schüler vertraute Lehrperson, zu führen und es kann eine weitere, von der Schule ausgewählte Person, die nicht dem Personalstand der Schule angehören muss, hinzugezogen werden.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40203780","since":"2018-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
