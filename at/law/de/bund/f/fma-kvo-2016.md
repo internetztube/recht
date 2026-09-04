@@ -405,7 +405,7 @@ bis zum 30. Juni des Folgejahres zu übermitteln. Etwaige Fremdwährungsbeträge
 - 11. soweit auf Bestimmungen der Verordnung (EU) 2023/1114, in dieser Verordnung MiCAR genannt, verwiesen wird, ist die Verordnung (EU) 2023/1114 über Märkte für Kryptowerte und zur Änderung der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 1095/2010 sowie der Richtlinien 2013/36/EU und (EU) 2019/1937, ABl. Nr. L 150 vom 09.06.2023 S. 40, in der Fassung der Verordnung (EU) 2023/2869, ABl. Nr. L 2023/2869 vom 20.12.2023 anzuwenden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40271759","since":"2025-09-17","amended_by":"BGBl. II Nr. 201/2025"} -->
+<!-- {"label":"§ 23","id":"NOR40280654","since":"2026-09-04","amended_by":"BGBl. II Nr. 266/2026"} -->
 
 **Inkrafttreten, Außerkrafttreten und Übergangsbestimmungen**
 § 23. (1) Diese Verordnung tritt mit 1. Jänner 2016 in Kraft.
@@ -430,3 +430,4 @@ bis zum 30. Juni des Folgejahres zu übermitteln. Etwaige Fremdwährungsbeträge
 (16) (Zum Entfall von § 3 Abs. 1 Z 5, § 6 Abs. 1 Z 5, § 7 Abs. 4 Z 11 und § 21b): Auf FMA-Geschäftsjahre, die vor dem 31. Dezember 2024 beginnen, sind § 3 Abs. 1 Z 5, § 6 Abs. 1 Z 5 und Abs. 2, § 7 Abs. 4 Z 11 und § 21b in der Fassung der Verordnung BGBl. II Nr. 264/2024 weiterhin anzuwenden. Für das FMA-Geschäftsjahr 2025 gelten Dienstleister, welche vor dem 30. Dezember 2024 als Dienstleister in Bezug auf virtuelle Währungen gemäß § 32a FM-GwG in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2021 registriert wurden, in dieser Verordnung als CASP. Die für das FMA-Geschäftsjahr 2025 vorgeschriebenen Vorauszahlungen dieser Dienstleister in Bezug auf virtuelle Währungen sind als Vorausleistungen auf ihre Kostenpflicht im Subrechnungskreis gemäß § 13 Abs. 1 Z 9 zu behandeln.
 (17) § 3 Abs. 1 Z 4 und § 6 Abs. 1 Z 4 und Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 387/2024 treten mit 30. Dezember 2024 in Kraft. § 1 Z 2 in der Fassung der Verordnung BGBl. II Nr. 387/2024 tritt mit 1. Jänner 2026 in Kraft. § 3 Abs. 1 Z 5, § 6 Abs. 1 Z 5, § 7 Abs. 4 Z 11 und 2. Hauptstück 4. Abschnitt treten mit Ablauf des 29. Dezember 2024 außer Kraft.
 (18) § 3 Abs. 1 Z 1 lit. a sublit. dd zweiter Anstrich und sublit. ee, Z 3 lit. g, § 13 Abs. 3, § 17a, § 21 und § 22 in der Fassung der Verordnung BGBl. II Nr. 201/2025 treten mit 30. September 2025 in Kraft. Auf FMA-Geschäftsjahre, die vor dem 31. Dezember 2025 beginnen, sind § 3 Abs. 1 Z 3 lit. g und § 21 in der Fassung der Verordnung BGBl. II Nr. 387/2024 weiterhin anzuwenden.
+(19) § 17a und § 22 in der Fassung der Verordnung BGBl. II Nr. 266/2026 treten mit 30. September 2026 in Kraft.
