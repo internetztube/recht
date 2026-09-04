@@ -45,13 +45,14 @@ zu erfassen. Die „für die Inanspruchnahme spezifischen sonstigen verfügbaren
 (3) Die Meldungen sind in standardisierter Form mittels elektronischer Übermittlung innerhalb der in § 33 Abs. 1 ESAEG genannten Fristen an die Oesterreichische Nationalbank zu erstatten. Die Übermittlung muss bestimmten, von der FMA nach Anhörung der Oesterreichischen Nationalbank bekannt gegebenen Mindestanforderungen entsprechen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40262387","since":"2024-06-08","amended_by":"BGBl. II Nr. 144/2024"} -->
+<!-- {"label":"§ 3","id":"NOR40280650","since":"2026-09-04","amended_by":"BGBl. II Nr. 264/2026"} -->
 
 **Inkrafttreten**
 § 3. (1) Diese Verordnung tritt mit 31. Dezember 2015 in Kraft und ist erstmals auf Meldungen zum Stichtag 31. Dezember 2015 anzuwenden.
 (2) § 2 Abs. 1 und 3 sowie die Anlage in der Fassung der Verordnung BGBl. II Nr. 257/2016 treten mit dem der Kundmachung folgenden Tag in Kraft und sind erstmals auf die Meldungen zum Stichtag 31. Dezember 2016 anzuwenden.
 (3) § 1a samt Überschrift und die Anlage in der Fassung der Verordnung BGBl. II Nr. 359/2022 treten mit 1. Oktober 2022 in Kraft und sind erstmalig auf Meldungen zum Stichtag 31. Dezember 2022 anzuwenden.
 (4) Die Anlage in der Fassung der Verordnung BGBl. II Nr. 144/2024 ist erstmalig auf Meldungen zum Stichtag 31. Dezember 2024 anzuwenden.
+(5) Die Meldepositionen 4.4.1, 4.4.2 und 4.5.1 der Anlage in der Fassung der Verordnung BGBl. II Nr. 264/2026 treten mit 1. Oktober 2026 in Kraft und sind erstmalig auf Meldungen zum Stichtag 31. Dezember 2026 anzuwenden. Die Meldeposition 4.2.3 der Anlage in der Fassung der Verordnung BGBl. II Nr. 144/2024 tritt mit Ablauf des 30. September 2026 außer Kraft und ist letztmalig auf Meldungen zum Stichtag 31. Dezember 2025 anzuwenden.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40262388","since":"2024-06-08","amended_by":"BGBl. II Nr. 144/2024"} -->
