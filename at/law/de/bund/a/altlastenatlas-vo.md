@@ -117,7 +117,7 @@ _____________________
 | Datum der Prioritätenklassifizierung: | 1.12.2020 |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40273065","since":"2025-12-15","amended_by":"BGBl. II Nr. 269/2025"} -->
+<!-- {"label":"Anl. 2","id":"NOR40280730","since":"2026-09-15","amended_by":"BGBl. II Nr. 279/2026"} -->
 
 **Anhang 2**
 | Kärnten |
@@ -255,11 +255,11 @@ _____________________
 | Prioritätenklasse: | gesichert |
 | Datum der Prioritätenklassifizierung: | 1.3.2006 |
 | ALTLAST K22: Lederfabrik Neuner |
-| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Klagenfurt Klagenfurt Klagenfurt (72127) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/K22 QnIbmJvTGPAUz0bdX79zKXQpg8ugGeRBG2gJSU6R96U= |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Klagenfurt Klagenfurt Klagenfurt (72127) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/K22 QnIbmJvTGPAUz0bdX79zKXQpg8ugGeRBG2gJSU6R96U= |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 28.11.2000 |
-| Prioritätenklasse: | 2 |
-| Datum der Prioritätenklassifizierung: | 14.4.2003 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 15.09.2026 |
 | ALTLAST K23: Pale |
 | Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Wolfsberg Wolfsberg St. Stefan (77247) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/K23 sF_2VJ1hmGYlGUo5WOYCy54D_LD5BFQLabPcPvfGUpk= |
 | Art der Altlast: | Altstandort |
@@ -346,7 +346,7 @@ _____________________
 | Datum der Prioritätenklassifizierung: | 15.1.2024 |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40273066","since":"2025-12-15","amended_by":"BGBl. II Nr. 269/2025"} -->
+<!-- {"label":"Anl. 3","id":"NOR40280731","since":"2026-09-15","amended_by":"BGBl. II Nr. 279/2026"} -->
 
 **Anhang 3**
 | Niederösterreich |
@@ -679,11 +679,11 @@ _____________________
 | Prioritätenklasse: | 1 |
 | Datum der Prioritätenklassifizierung: | 1.11.2012 |
 | ALTLAST N54: Beizschlammdeponie Ternitz |
-| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Neunkirchen Ternitz Dunkelstein (23303) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/N54 O8XqwRUEq2NQj3baCW73i0m1SDbXpHLkV_Pzzs0p8R0= |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Neunkirchen Ternitz Dunkelstein (23303) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/N54 O8XqwRUEq2NQj3baCW73i0m1SDbXpHLkV_Pzzs0p8R0= |
 | Art der Altlast: | Altablagerung |
 | Datum der Altlastausweisung: | 15.9.2004 |
-| Prioritätenklasse: | 2 |
-| Datum der Prioritätenklassifizierung: | 15.9.2004 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 15.09.2026 |
 | ALTLAST N55: Betongrubenfelder – Grube 1 |
 | Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Wiener Neustadt Land Eggendorf Obereggendorf (23426) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/N55 DycuduAVb8VIkAjsGCowkpUPAWmjq9pYKPmXDggCuLQ= |
 | Art der Altlast: | Altablagerung |
@@ -903,11 +903,11 @@ _____________________
 | Prioritätenklasse: | 3 |
 | Datum der Prioritätenklassifizierung: | 15.7.2020 |
 | ALTLAST N90: Galvanik Metallwarenfabrik Kromag |
-| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Baden Hirtenberg Hirtenberg (04312) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/N90 i8UJBlW-Oa1PC_6urH0uhr446Ur5hHVmhKs6D14dzs4= |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Baden Hirtenberg Hirtenberg (04312) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/N90 i8UJBlW-Oa1PC_6urH0uhr446Ur5hHVmhKs6D14dzs4= |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 1.12.2020 |
-| Prioritätenklasse: | - |
-| Datum der Prioritätenklassifizierung: | - |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 15.09.2026 |
 | ALTLAST N91: Metallwarenerzeugung Häusermann |
 | Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Horn Gars am Kamp Zitternberg (10071) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/N91 XObjux26Q9cClylDXpio6zEyDaZKBXRXAgCY_HHzbNc= |
 | Art der Altlast: | Altlast |
@@ -969,11 +969,11 @@ _____________________
 | Prioritätenklasse: | 2 |
 | Datum der Prioritätenklassifizierung: | 15.1.2024 |
 | ALTLAST N101: Chemische Reinigung Irei Hollabrunn |
-| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Hollabrunn Hollabrunn Hollabrunn (09028) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/N101 UXo0uwKZ7_mRbmJOi5_4D1zFO3I7r8R94Ip1Z47a9mE= |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Hollabrunn Hollabrunn Hollabrunn (09028) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/N101 UXo0uwKZ7_mRbmJOi5_4D1zFO3I7r8R94Ip1Z47a9mE= |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 15.9.2024 |
-| Prioritätenklasse: | 3 |
-| Datum der Prioritätenklassifizierung: | 15.9.2024 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 15.09.2026 |
 | ALTLAST N102: Chemische Reinigung Schöberl |
 | Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Hollabrunn Hollabrunn Hollabrunn (09028) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/N102 14eoZYmn-jxpPv9IPHjXPPc9FiCebX6fDq25LI4nIuE= |
 | Art der Altlast: | Altstandort |
@@ -986,9 +986,39 @@ _____________________
 | Datum der Altlastausweisung: | 15.12.2025 |
 | Prioritätenklasse: | 3 |
 | Datum der Prioritätenklassifizierung: | 15.12.2025 |
+| ALTLAST N104: Ebreichsdorfer Filzhutfabrik – Alte Produktion |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Baden Ebreichsdorf Ebreichsdorf (04102) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/N104 c2rMnXo4ye3kP_AT1-_f197TxE0XbLaEwbMp5oC2PKE= |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 15.09.2026 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 15.09.2026 |
+| ALTLAST N105: Deponie OMV Arbesthal |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Bruck an der Leitha Göttlesbrunn-Arbesthal Arbesthal (05001) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/N105 FrReyWqN5X7QwND2bs_8ShF8nIcVwJcan4j4rvDq7Gk= |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 15.09.2026 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 15.09.2026 |
+| ALTLAST N106: Deponie Föhrenwald |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Wiener Neustadt Wiener Neustadt Wiener Neustadt (23443) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/N106 6loNMn3BS1rJJgu5E7COq2S7-jHgCrWwg8ieOLH8e-s= |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 15.09.2026 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 15.09.2026 |
+| ALTLAST N107: VEW/Schoeller-Bleckmann – Rohrentfettungsanlage |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Neunkirchen Ternitz (31839) Dunkelstein (23303) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/N107 yDMa0KNeLnORAgACS3y3iuU-zVQ0xl4YJAMCtMg5i74= |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 15.09.2026 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 15.09.2026 |
+| ALTLAST N108: Säureteersee Drösing |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Gänserndorf Drösing Drösing (06105) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/N108 LKB5j4g2TZRshJthp_INfATjdAjiu1ub-BpL4n26DGI= |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 15.09.2026 |
+| Prioritätenklasse: | 1 |
+| Datum der Prioritätenklassifizierung: | 15.09.2026 |
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40273067","since":"2025-12-15","amended_by":"BGBl. II Nr. 269/2025"} -->
+<!-- {"label":"Anl. 4","id":"NOR40280732","since":"2026-09-15","amended_by":"BGBl. II Nr. 279/2026"} -->
 
 **Anhang 4**
 | Oberösterreich |
@@ -1113,11 +1143,11 @@ _____________________
 | Prioritätenklasse: | dekontaminiert |
 | Datum der Prioritätenklassifizierung: | 23.3.2004 |
 | ALTLAST O21: Wozabal Textilservice |
-| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Linz Linz Katzbach (45214) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/O21 kAcmHj-cY4jHJdQtN5b1HwKRKC-jy4XXGrJi-ZiQOaM= |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Linz Linz Katzbach (45214) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/O21 ApTX1cGszT3Fl5v_5X1j_u09ujyMiVN9aF-eQMlFww0= |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 22.11.1994 |
-| Prioritätenklasse: | 1 |
-| Datum der Prioritätenklassifizierung: | 4.5.2001 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 15.09.2026 |
 | ALTLAST O22: Eucalora |
 | Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Kirchdorf an der Krems Ried im Traunkreis Voitsdorf (51025) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/O22 esFAPHkK1LahQug6dI0mDN8-l6T5BPWsJ7SCu6xNxus= |
 | Art der Altlast: | Altstandort |
@@ -1534,11 +1564,11 @@ _____________________
 | Prioritätenklasse: | 2 |
 | Datum der Prioritätenklassifizierung: | 15.12.2025 |
 | ALTLAST O92: Chemische Reinigung Jäger Klammstraße |
-| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Linz Linz (40101) Linz (45203) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/O92 orcTxfrFOZGEu6By7kCoqSsho9kmrxPvAupoo0rnIco= |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Linz Linz (40101) Linz (45203) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/O92 orcTxfrFOZGEu6By7kCoqSsho9kmrxPvAupoo0rnIco= |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 15.12.2025 |
-| Prioritätenklasse: | - |
-| Datum der Prioritätenklassifizierung: | - |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 15.09.2026 |
 | ALTLAST O93: Rekord Kleiderreinigung Museumstraße |
 | Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Linz Linz (40101) Linz (45203) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/O93 1iStf8fOojpC20xLz7f5w0fT1O80O2-pkBitLwKaoMU= |
 | Art der Altlast: | Altstandort |
@@ -1551,9 +1581,21 @@ _____________________
 | Datum der Altlastausweisung: | 15.12.2025 |
 | Prioritätenklasse: | - |
 | Datum der Prioritätenklassifizierung: | - |
+| ALTLAST O95: Solvay-Werke Ebensee – Produktionsrückstände |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Gmunden Ebensee Ebensee (42003) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/O95 mbCFpUEK0owbUcat2igOAGhvXqA3CJfmHmWaIUzOXDw= |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 15.09.2026 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 15.09.2026 |
+| ALTLAST O96: Chemische Reinigung Wurm Pregarten |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Freistadt Pregarten Pregarten (41110) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/O96 eI-Bj9WaUKSHXFKCEEDTLrCLomkxnQRz4z9QHqGKGOQ= |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 15.09.2026 |
+| Prioritätenklasse: | - |
+| Datum der Prioritätenklassifizierung: | - |
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40273068","since":"2025-12-15","amended_by":"BGBl. II Nr. 269/2025"} -->
+<!-- {"label":"Anl. 5","id":"NOR40280733","since":"2026-09-15","amended_by":"BGBl. II Nr. 279/2026"} -->
 
 **Anhang 5**
 | Salzburg |
@@ -1690,14 +1732,26 @@ _____________________
 | Prioritätenklasse: | - |
 | Datum der Prioritätenklassifizierung: | - |
 | ALTLAST S23: Flughafen Salzburg – Feuerlöschübungsgelände |
-| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Salzburg Salzburg Maxglan (56531) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/S23 CYVn4wQU6BdnEJWiGVBe1kFXcSXv3RqPHvP2BQHCcB8= |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Salzburg Salzburg Maxglan (56531) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/S23 UK1e0eednQ2pzqh0hkc47yNmdKTmBPs2mxtNxIHDla8= |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 15.12.2022 |
 | Prioritätenklasse: | 1 |
 | Datum der Prioritätenklassifizierung: | 15.12.2022 |
+| ALTLAST S24: Solvay Hallein – Choralkali-Elektrolyse |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Hallein Hallein Oberalm II (56233) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/S24 gzYclHYs1CP932oR9wHr6plOvqDnorYy3cHH-8Kkf_c= |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 15.09.2026 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 15.09.2026 |
+| ALTLAST S25: Gaswerk Bahnhof Salzburg – Grünanlage |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Salzburg Salzburg Salzburg (56537) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/S25 o-L0hyv8cviA5oFzIQRKK0BhTulMTB48tQJF8ETWlTU= |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 15.09.2026 |
+| Prioritätenklasse: | 1 |
+| Datum der Prioritätenklassifizierung: | 15.09.2026 |
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40273069","since":"2025-12-15","amended_by":"BGBl. II Nr. 269/2025"} -->
+<!-- {"label":"Anl. 6","id":"NOR40280734","since":"2026-09-15","amended_by":"BGBl. II Nr. 279/2026"} -->
 
 **Anhang 6**
 | Steiermark |
@@ -1923,15 +1977,21 @@ _____________________
 | Datum der Altlastausweisung: | 15.12.2025 |
 | Prioritätenklasse: | 1 |
 | Datum der Prioritätenklassifizierung: | 15.12.2025 |
-| ALTLAST ST38: Binder Magnete |
-| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Deutschlandsberg Eibiswald (60345) Eibiswald (61112) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/ST38 ukIyXzvOwWHgp0Gl_3fpzcAmIEwTV_gmowqOsJQSftU= |
+| ALTLAST ST38: Binder Magnete – Galvanik |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Deutschlandsberg Eibiswald (60345) Eibiswald (61112) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/ST38 ukIyXzvOwWHgp0Gl_3fpzcAmIEwTV_gmowqOsJQSftU= |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 15.12.2025 |
-| Prioritätenklasse: | - |
-| Datum der Prioritätenklassifizierung: | - |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 15.09.2026 |
+| ALTLAST ST39: Filterstaubablagerung Bergla |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Deutschlandsberg Sankt Martin im Sulmtal Bergla (61077) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/ST39 XRX07km_AiWoPMa1acNfgj58H-AUh9GgrRxwbDHU1iU= |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 15.09.2026 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 15.09.2026 |
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR40273070","since":"2025-12-15","amended_by":"BGBl. II Nr. 269/2025"} -->
+<!-- {"label":"Anl. 7","id":"NOR40280735","since":"2026-09-15","amended_by":"BGBl. II Nr. 279/2026"} -->
 
 **Anhang 7**
 | Tirol |
@@ -2002,16 +2062,16 @@ _____________________
 | Prioritätenklasse: | gesichert |
 | Datum der Prioritätenklassifizierung: | 15.10.2008 |
 | ALTLAST T12: Deponie Jungbrunntobel |
-| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Landeck St. Anton am Arlberg St. Anton am Arlberg (84010) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/T12 Jje7TGmhhtdeEJ5uKnYUQflqDlGIs_Nk4oow0WOFTrU= |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Landeck St. Anton am Arlberg St. Anton am Arlberg (84010) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/T12 _cNatXmyl4R04hMo1QWQ4R8GHO5ma9WgzGp9t1dsQY8= |
 | Art der Altlast: | Altablagerung |
 | Datum der Altlastausweisung: | 24.2.1997 |
-| Prioritätenklasse: | gesichert |
+| Prioritätenklasse | gesichert |
 | Datum der Prioritätenklassifizierung: | 1.1.2012 |
 | ALTLAST T13: Deponie Kleinsöll-Unterholzen |
-| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Kufstein Breitenbach am Inn Breitenbach (83104) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/T13 oLcAeKimIvD3ozXcUkk8aIN7ZtnDCRzzyKpZ0ZnrT6E= |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Kufstein Breitenbach am Inn Breitenbach (83104) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/T13 dyHoUH71GIOJjSt7Qjdad4HVCw8HUXzimjhcMFrbD68= |
 | Art der Altlast: | Altablagerung |
 | Datum der Altlastausweisung: | 3.9.1997 |
-| Prioritätenklasse: | gesichert |
+| Prioritätenklasse | gesichert |
 | Datum der Prioritätenklassifizierung: | 1.3.2008 |
 | ALTLAST T14: Deponie Ochsentanne |
 | Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Innsbruck Land Leutasch Leutasch (81118) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/T14 wiQ80bBQRPzdj_6u9TfAHFkB47JP5-x6UQiMIULpjkU= |
@@ -2043,6 +2103,12 @@ _____________________
 | Datum der Altlastausweisung: | 1.7.2017 |
 | Prioritätenklasse: | 2 |
 | Datum der Prioritätenklassifizierung: | 1.7.2017 |
+| ALTLAST T19: Mineralölkontamination Möbelhaus Reiter |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Innsbruck-Land Rum Rum (81014) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/T19 lrVDe7RikeyMo-ken9TsEPl0MJb9mxqRCB45s5fwQ3E= |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 15.09.2026 |
+| Prioritätenklasse | 3 |
+| Datum der Prioritätenklassifizierung: | 15.09.2026 |
 
 ## Anl. 8
 <!-- {"label":"Anl. 8","id":"NOR40273071","since":"2025-12-15","amended_by":"BGBl. II Nr. 269/2025"} -->
@@ -2099,7 +2165,7 @@ _____________________
 | Datum der Prioritätenklassifizierung: | 15.1.2024 |
 
 ## Anl. 9
-<!-- {"label":"Anl. 9","id":"NOR40273072","since":"2025-12-15","amended_by":"BGBl. II Nr. 269/2025"} -->
+<!-- {"label":"Anl. 9","id":"NOR40280736","since":"2026-09-15","amended_by":"BGBl. II Nr. 279/2026"} -->
 
 **Anhang 9**
 | Wien |
@@ -2281,11 +2347,11 @@ _____________________
 | Prioritätenklasse: | - |
 | Datum der Prioritätenklassifizierung: | - |
 | ALTLAST W30: Frachtenbahnhof Praterstern – Bereich Ölgasanstalt |
-| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Leopoldstadt Wien, Leopoldstadt Leopoldstadt (01657) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/W30 4qkI7S-iknKUHhC1897fg7MLXIpaAxeZ021YjKi0TWc= |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Leopoldstadt Wien, Leopoldstadt Leopoldstadt (01657) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/W30 4qkI7S-iknKUHhC1897fg7MLXIpaAxeZ021YjKi0TWc= |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 1.7.2018 |
-| Prioritätenklasse: | 3 |
-| Datum der Prioritätenklassifizierung: | 1.7.2018 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 15.09.2026 |
 | ALTLAST W31: Glühstrumpf-Fabrik Auer von Welsbach |
 | Bezirk: Gemeinde: Katastralgemeinden: Link: Hash-Wert: | Liesing Wien, Liesing Atzgersdorf (01801), Inzersdorf (01803) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-1/W31 qsgpgMj31NJU-VSCuj5TEmEewdOJg9PyJVohS3zSbqA= |
 | Art der Altlast: | Altstandort |
@@ -2310,3 +2376,15 @@ _____________________
 | Datum der Altlastausweisung: | 1.6.2022 |
 | Prioritätenklasse: | 2 |
 | Datum der Prioritätenklassifizierung: | 1.6.2022 |
+| ALTLAST W35: Putzerei Phoebus Brünner Straße |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Floridsdorf Wien, Floridsdorf Großjedlersdorf (01607) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/W35 nQgkZXi35HLpXjlmfsAIL73Kxx_fgY2lWn77Tbp5boE= |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 15.09.2026 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 15.09.2026 |
+| ALTLAST W36: Vereinigte Wiener Seidenfärbereien – Chemikalienlager |
+| Bezirk: Gemeinde: Katastralgemeinde: Link: Hash-Wert: | Donaustadt Wien, Donaustadt Stadlau (01665) https://altlasten.umweltbundesamt.at/altlasten/gis/VO2025-2/W36 JHG3vN_JBgCk-EEEoa-EJgN1VCv1MI4rg0AGQquR1F0= |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 15.09.2026 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 15.09.2026 |
