@@ -22,7 +22,7 @@ _____________________
 1 In den Hash-Werten wurden die Koordinaten des jeweiligen Altlastenpolygons im GeoJSON-Format mittels der standardisierten Hashfunktion SHA-256 des National Institute of Standards and Technology (NIST) zu einer Prüfsumme verarbeitet, welche anschließend mittels Base64-URL kodiert wurde. Die Polygon-Geometrie kann über den Link zur Altlast im Altlasten-GIS heruntergeladen werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40273063","since":"2025-12-03","amended_by":"BGBl. II Nr. 269/2025"} -->
+<!-- {"label":"§ 2","id":"NOR40280729","since":"2026-09-17","amended_by":"BGBl. II Nr. 279/2026"} -->
 
 § 2. (1) Die Verordnung tritt mit 1. Juli 2004 in Kraft.
 (2) Die Anhänge 3 und 4 in der Fassung der Verordnung BGBl. II Nr. 341/2004 treten mit 15. September 2004 in Kraft.
@@ -61,6 +61,7 @@ _____________________
 (35) Die Anhänge 2, 3, 4, 6 und 8 in der Fassung der Verordnung BGBl. II Nr. 406/2023 treten mit 15.1.2024 in Kraft.
 (36) Die Anhänge 3, 4 und 6 in der Fassung der Verordnung BGBl. II Nr. 234/2024 treten mit 15.09.2024 in Kraft.
 (37) Die Promulgationsklausel, § 1 Abs. 2 und 3 und die Anhänge 1 bis 9 in der Fassung der Verordnung BGBl. II Nr. 269/2025 treten mit 15.12.2025 in Kraft.
+(38) Die Anhänge 2, 3, 4, 5, 6, 7 und 9 in der Fassung der Verordnung BGBl. II Nr. 279/2026 treten mit 15.09.2026 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40273064","since":"2025-12-15","amended_by":"BGBl. II Nr. 269/2025"} -->
