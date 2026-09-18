@@ -42,19 +42,19 @@ language_status: "official"
 - 4. Die Zurechnung der Erlöse auf die Kostenträger hat stets direkt zu erfolgen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40191597","since":"2017-03-01"} -->
+<!-- {"label":"§ 4","id":"NOR40280741","since":"2026-09-18","amended_by":"BGBl. II Nr. 281/2026"} -->
 
-§ 4. (1) Die im Rahmen der Gewinn- und Verlustrechnung der Universitäten erfassten Aufwendungen gemäß § 3 Z 5 bis 8 der Verordnung über den Rechnungsabschluss der Universitäten (Univ. RechnungsabschlussVO), BGBl. II Nr. 292/2003, in der jeweils geltenden Fassung sowie die Ausgaben aus Vorhaben gemäß § 26 UG zur Erbringung der Leistungen gemäß § 16 Abs. 2 sind als Kosten in der Kosten- und Leistungsrechnung auszuweisen, wobei die Höhe der Kosten grundsätzlich jener der Aufwendungen bzw. der Ausgaben aus Vorhaben gemäß § 26 UG entspricht.
+§ 4. (1) Die im Rahmen der Gewinn- und Verlustrechnung der Universitäten erfassten Aufwendungen gemäß § 3 Z 5 bis 8 der Verordnung über den Rechnungsabschluss der Universitäten (URAV), BGBl. II Nr. 292/2003, in der jeweils geltenden Fassung sowie die Ausgaben aus Vorhaben gemäß § 26 UG zur Erbringung der Leistungen gemäß § 16 Abs. 2 sind als Kosten in der Kosten- und Leistungsrechnung auszuweisen, wobei die Höhe der Kosten grundsätzlich jener der Aufwendungen bzw. der Ausgaben aus Vorhaben gemäß § 26 UG entspricht.
 (2) Neutrale Aufwendungen sind auszuscheiden. Kalkulatorische Anders- und Zusatzkosten sind nur gemäß § 9 anzusetzen.
-(3) Aufwendungen gemäß § 3 Z 11 lit. b der Univ. RechnungsabschlussVO sind bei der Ermittlung der Kosten der Leistungen gemäß § 16 Abs. 2 ebenfalls zu berücksichtigen. Die Aufwendungen sind als Kosten gemäß § 6 Abs. 1 Z 2 auszuweisen, sofern nicht wesentliche und relevante Kosten sinngemäß einer der Kostenarten gemäß § 6 Abs. 1 Z 1 oder Z 3 bis 6 zugeordnet werden können.
+(3) Aufwendungen gemäß § 3 Z 11 lit. b der URAV sind bei der Ermittlung der Kosten der Leistungen gemäß § 16 Abs. 2 ebenfalls zu berücksichtigen. Die Aufwendungen sind als Kosten gemäß § 6 Abs. 1 Z 2 auszuweisen, sofern nicht wesentliche und relevante Kosten sinngemäß einer der Kostenarten gemäß § 6 Abs. 1 Z 1 oder Z 3 bis 6 zugeordnet werden können.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40214057","since":"2019-03-01","amended_by":"BGBl. II Nr. 104/2019"} -->
+<!-- {"label":"§ 5","id":"NOR40280742","since":"2026-09-18","amended_by":"BGBl. II Nr. 281/2026"} -->
 
-§ 5. (1) Die im Rahmen der Gewinn- und Verlustrechnung der Universitäten erfassten Erträge (Umsatzerlöse und Erträge gemäß § 3 Z 1 bis 4 Univ. RechnungsabschlussVO) sowie die Einnahmen aus Vorhaben gemäß § 26 UG für Leistungen gemäß § 16 Abs. 2 Z 3 bis 11 sind als Erlöse in der Kosten- und Leistungsrechnung auszuweisen, wobei die Höhe der Erlöse jener der Erträge gemäß Univ. RechnungsabschlussVO sowie den Einnahmen aus Vorhaben gemäß § 26 UG entspricht. Davon ausgenommen sind neutrale Erträge und Erträge aus der Auflösung von Investitionszuschüssen gemäß § 3 Z 4c Univ. RechnungsabschlussVO, außer die Investitionszuschüsse wurden unmittelbar für Leistungen gemäß § 16 Abs. 2 Z 3 bis 11 gewährt.
+§ 5. (1) Die im Rahmen der Gewinn- und Verlustrechnung der Universitäten erfassten Erträge (Umsatzerlöse und Erträge gemäß § 3 Z 1 bis 4 URAV) sowie die Einnahmen aus Vorhaben gemäß § 26 UG für Leistungen gemäß § 16 Abs. 2 Z 3 bis 11 sind als Erlöse in der Kosten- und Leistungsrechnung auszuweisen, wobei die Höhe der Erlöse jener der Erträge gemäß URAV sowie den Einnahmen aus Vorhaben gemäß § 26 UG entspricht. Davon ausgenommen sind neutrale Erträge und Erträge aus der Auflösung von Investitionszuschüssen gemäß § 3 Z 4c URAV, außer die Investitionszuschüsse wurden unmittelbar für Leistungen gemäß § 16 Abs. 2 Z 3 bis 11 gewährt.
 (2) Erhöhungen des Bestands an noch nicht abrechenbaren Leistungen im Auftrag Dritter sind als Erlöse und Verminderungen des Bestands an noch nicht abrechenbaren Leistungen im Auftrag Dritter als Erlösminderungen auszuweisen.
 (3) Erlöse für die Erbringung von Leistungen gemäß § 16 Abs. 2 Z 3 bis 11 sind auf den Kostenträgern gesondert auszuweisen (Bruttoprinzip).
-(4) Geringfügige Erlöse, die die Universitäten zum Ausgleich von Kosten erzielen, welche den Leistungen der Universitäten gemäß § 16 Abs. 2 Z 3 bis 11 nur mit unverhältnismäßig hohem Aufwand verursachungsgerecht zugerechnet werden können, sowie Erträge gemäß § 3 Z 3 Univ. RechnungsabschlussVO sind als Kostenminderung zu verrechnen.
+(4) Geringfügige Erlöse, die die Universitäten zum Ausgleich von Kosten erzielen, welche den Leistungen der Universitäten gemäß § 16 Abs. 2 Z 3 bis 11 nur mit unverhältnismäßig hohem Aufwand verursachungsgerecht zugerechnet werden können, sowie Erträge gemäß § 3 Z 3 URAV sind als Kostenminderung zu verrechnen.
 (5) Auf den Kostenträgern gemäß § 16 Abs. 2 Z 1 und 2 sind keine Erlöse auszuweisen.
 
 ## § 6
@@ -71,7 +71,7 @@ language_status: "official"
 (2) Die sekundären Kostenarten entstehen durch die Verrechnungen innerhalb der Kosten- und Leistungsrechnung. Es muss zumindest eine sekundäre Kostenart mit der Bezeichnung „Dienstleistungen, Universitätsmanagement und Bibliotheken“ verwendet werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40271458","since":"2025-01-01","amended_by":"BGBl. II Nr. 176/2025"} -->
+<!-- {"label":"§ 7","id":"NOR40280743","since":"2026-09-18","amended_by":"BGBl. II Nr. 281/2026"} -->
 
 § 7. (1) Die Personalkosten gemäß § 6 Abs. 1 Z 1 sind nach den folgenden Personalkategorien zu untergliedern, wobei den einzelnen Personalkategorien folgende Verwendungen gemäß Z 3.6 der Anlage 9 der Universitäts- und Hochschulstatistik- und Bildungsdokumentationsverordnung – UHSBV, BGBl. II Nr. 216/2019, in der jeweils geltenden Fassung zuzuordnen sind:
 | Personalkategorie | Verwendung gemäß Z 3.6 der Anlage 9 UHSBV |
@@ -80,7 +80,7 @@ language_status: "official"
 | 3. Wissenschaftliche /künstlerische Mitarbeiter/innen | – 16 [wissenschaftliche/r und künstlerische/r Mitarbeiter/in mit selbständiger Lehre und Forschung oder Entwicklung und Erschließung der Künste] – 17 [ nebenberuflich tätige/r Lektor/in (§ 100 Abs. 4 UG)] – 18 [Lektor/in (§ 107 Abs. 2 Z 1 UG), ausgenommen Verwendung 17] – 21 [wissenschaftliche/r und künstlerische/r Mitarbeiter/in ohne selbständige Lehre] – 24 [wissenschaftliche/r und künstlerische/r Projektmitarbeiter/in an Vorhaben gemäß § 26 Abs. 6 UG] – 25 [wissenschaftliche/r und künstlerische/r Projektmitarbeiter/in an Vorhaben gemäß § 27 Abs. 1 Z 3 UG] – 26 [Senior Scientist/Artist (KV), ausgenommen Verwendungen 24 und 25] – 27 [Universitätsassistent/in (KV)] – 28 [Universitätsassistent/in (KV) auf Laufbahnstelle gemäß § 13b Abs. 3 UG] – 30 [Studentische/r Mitarbeiter/in] – 83 [Assistenzprofessor/in (KV)] – 84 [Senior Lecturer (KV)] |
 | 4. Ärztinnen und Ärzte (in Facharztausbildung bzw. zur ausschließlichen Erfüllung von Aufgaben einer öffentlichen Krankenanstalt) | – 23 [Ärztin/Arzt in Facharztausbildung] – 61 [Ärztin/Arzt zur ausschließlichen Erfüllung von Aufgaben im Rahmen einer öffentlichen Krankenanstalt] |
 | 5. Allgemeines Personal | – 40 [professionelle Unterstützung der Studierenden in Gesundheits- und Sozialbelangen] – 50 [Universitätsmanagement] – 60 [Verwaltung] – 62 [Krankenpflege im Rahmen einer öffentlichen Krankenanstalt und Tierpflege in medizinischen Einrichtungen] – 64 [Projektmitarbeiter/in an Vorhaben gemäß § 26 Abs. 6 oder § 27 Abs. 1 Z 3 UG, die/der keine wissenschaftlichen oder künstlerischen Tätigkeiten verrichtet] – 65 [Technisches Personal] – 66 [Bibliothekspersonal] – 70 [Wartung, Betrieb und Aufsicht] |
-(2) Die Personalkosten umfassen die Personalaufwendungen gemäß § 3 Z 6 Univ. RechnungsabschlussVO.
+(2) Die Personalkosten umfassen die Personalaufwendungen gemäß § 3 Z 6 URAV.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40191601","since":"2017-03-01"} -->
@@ -88,33 +88,33 @@ language_status: "official"
 § 8. Als laufende Sachkosten gemäß § 6 Abs. 1 Z 2 sind die zur Erstellung und Erbringung der Leistungen und zur Aufrechterhaltung der Leistungsbereitschaft erforderlichen Kosten anzusetzen, sofern sie nicht anderen Kostenartengruppen zuzuordnen sind.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40227966","since":"2020-12-01","amended_by":"BGBl. II Nr. 533/2020"} -->
+<!-- {"label":"§ 9","id":"NOR40280744","since":"2026-09-18","amended_by":"BGBl. II Nr. 281/2026"} -->
 
 § 9. Als Kosten für Mieten und Abschreibungen für Gebäude gemäß § 6 Abs. 1 Z 3 sind anzusetzen:
-- 1. die Aufwendungen gemäß § 11 Abs. 2 Z 12 Spiegelstrich 7 (Mieten Gebäude) Univ. RechnungsabschlussVO,
-- 2. die Aufwendungen gemäß § 3 Z 7 Univ. RechnungsabschlussVO mit den auf Gebäude, Einbauten auf fremdem Grund und geringwertige Wirtschaftsgüter für Gebäudeausstattung entfallenden Abschreibungen,
-- 3. die Aufwendungen gemäß § 11 Abs. 2 Z 12 Spiegelstrich 8 (sonstige Miet-, Leasing- und Lizenzgebühren) Univ. RechnungsabschlussVO, sofern sie durch die langfristige Nutzung von Gebäuden verursacht werden, sowie
+- 1. die Aufwendungen gemäß § 11 Abs. 2 Z 12 Spiegelstrich 7 (Mieten Gebäude) URAV,
+- 2. die Aufwendungen gemäß § 3 Z 7 URAV mit den auf Gebäude, Einbauten auf fremdem Grund und geringwertige Wirtschaftsgüter für Gebäudeausstattung entfallenden Abschreibungen,
+- 3. die Aufwendungen gemäß § 11 Abs. 2 Z 12 Spiegelstrich 8 (sonstige Miet-, Leasing- und Lizenzgebühren) URAV, sofern sie durch die langfristige Nutzung von Gebäuden verursacht werden, sowie
 - 4. Aufwendungen gemäß § 4 Abs. 3, sofern sie durch die Nutzung von Gebäuden verursacht werden.
 Entsprechen die Aufwendungen gemäß Z 1 bis 4 nicht dem Ressourcenverbrauch der Abrechnungsperiode, können entsprechende Zusatz- und Anderskosten angesetzt werden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40191603","since":"2017-03-01"} -->
+<!-- {"label":"§ 10","id":"NOR40280745","since":"2026-09-18","amended_by":"BGBl. II Nr. 281/2026"} -->
 
-§ 10. Als Kosten für die Bewirtschaftung und Instandhaltung von Gebäuden gemäß § 6 Abs. 1 Z 4 ist der auf die Bewirtschaftung und Instandhaltung von Gebäuden entfallende Anteil der Aufwendungen gemäß § 3 Z 5 bis 8 Univ. RechnungsabschlussVO anzusetzen. Die Kosten für die Bewirtschaftung und Instandhaltung von Freiflächen sind als Kosten für die Bewirtschaftung und Instandhaltung von Gebäuden anzusetzen.
+§ 10. Als Kosten für die Bewirtschaftung und Instandhaltung von Gebäuden gemäß § 6 Abs. 1 Z 4 ist der auf die Bewirtschaftung und Instandhaltung von Gebäuden entfallende Anteil der Aufwendungen gemäß § 3 Z 5 bis 8 URAV anzusetzen. Die Kosten für die Bewirtschaftung und Instandhaltung von Freiflächen sind als Kosten für die Bewirtschaftung und Instandhaltung von Gebäuden anzusetzen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40191604","since":"2017-03-01"} -->
+<!-- {"label":"§ 11","id":"NOR40280746","since":"2026-09-18","amended_by":"BGBl. II Nr. 281/2026"} -->
 
-§ 11. Als Kosten für Abschreibungen gemäß § 6 Abs. 1 Z 5 sind die Abschreibungen gemäß § 3 Z 7 Univ. RechnungsabschlussVO ohne die Abschreibungen für Gebäude, Abschreibungen für Einbauten auf fremdem Grund und geringwertige Wirtschaftsgüter für Gebäudeausstattung sowie ohne die Abschreibungen, die unter den Kosten für die Bewirtschaftung und Instandhaltung von Gebäuden (§ 10) oder unter den Kosten für den Klinischen Mehraufwand (§ 12) verrechnet werden, anzusetzen.
+§ 11. Als Kosten für Abschreibungen gemäß § 6 Abs. 1 Z 5 sind die Abschreibungen gemäß § 3 Z 7 URAV ohne die Abschreibungen für Gebäude, Abschreibungen für Einbauten auf fremdem Grund und geringwertige Wirtschaftsgüter für Gebäudeausstattung sowie ohne die Abschreibungen, die unter den Kosten für die Bewirtschaftung und Instandhaltung von Gebäuden (§ 10) oder unter den Kosten für den Klinischen Mehraufwand (§ 12) verrechnet werden, anzusetzen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40191605","since":"2017-03-01"} -->
+<!-- {"label":"§ 12","id":"NOR40280747","since":"2026-09-18","amended_by":"BGBl. II Nr. 281/2026"} -->
 
 § 12. (1) Kosten aufgrund des Klinischen Mehraufwands der Krankenanstaltenträger gemäß § 6 Abs. 1 Z 6 sind zu untergliedern in:
 - 1. Kosten aufgrund der Verpflichtungen gemäß § 55 Z 1 des Bundesgesetzes über Krankenanstalten und Kuranstalten (KAKuG), BGBl. Nr. 1/1957, in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2016 und
 - 2. Kosten aufgrund der Verpflichtungen gemäß § 55 Z 2 und Z 3 KAKuG.
 (2) Als Kosten des Klinischen Mehraufwands nach § 55 Z 1 KAKuG sind die Abschreibungen des Nutzungsrechts der Medizinischen Universitäten und der Universitäten, an denen eine Medizinische Fakultät eingerichtet ist, am Anlagevermögen der Krankenanstalten sowie ein gegebenenfalls verbleibender nicht aktivierungsfähiger Restbetrag anzusetzen. Abschreibungen für die Nutzungsrechte an Gebäuden sind als Kosten gemäß § 6 Abs. 1 Z 3 auszuweisen.
-(3) Als Kosten des Klinischen Mehraufwands gemäß § 55 Z 2 und 3 KAKuG sind die in der Gewinn- und Verlustrechnung gemäß § 3 Z 8 lit. b Univ. RechnungsabschlussVO dafür ausgewiesenen Aufwände anzusetzen.
+(3) Als Kosten des Klinischen Mehraufwands gemäß § 55 Z 2 und 3 KAKuG sind die in der Gewinn- und Verlustrechnung gemäß § 3 Z 8 lit. b URAV dafür ausgewiesenen Aufwände anzusetzen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40191606","since":"2017-03-01"} -->
@@ -215,7 +215,7 @@ Entsprechen die Aufwendungen gemäß Z 1 bis 4 nicht dem Ressourcenverbrauch der
 § 21. Die Kosten der Lehre sind zumindest auf jene KLR-Disziplinengruppen gemäß Anlage 2 zu verrechnen, für die sie abgehalten wird. Die Aufteilung der Kosten von Lehrveranstaltungen, die für mehrere KLR-Disziplinengruppen angeboten werden, erfolgt anhand der positiv und negativ abgelegten Prüfungen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40227969","since":"2020-12-01","amended_by":"BGBl. II Nr. 533/2020"} -->
+<!-- {"label":"§ 22","id":"NOR40280753","since":"2026-09-18","amended_by":"BGBl. II Nr. 281/2026"} -->
 
 **Drittinformationspflicht – Berichtswesen**
 § 22. (1) Die für die Kostenträger gemäß § 16 ermittelten Kosten und Erlöse des Rechnungsjahres sind von jeder Universität als Rohdaten jährlich bis zum 31. August des Folgejahres im Wege einer Schnittstelle an die Bundesministerin oder den Bundesminister für Bildung, Wissenschaft und Forschung zu übermitteln. Dies betrifft auch die Kosten und Erlöse des Kostenträgers gemäß § 16 Abs. 2 Z 11 vor der Verrechnung der Kosten gemäß § 19 auf die Kostenträger gemäß § 16 Abs. 2 Z 1 bis 9. Die Darstellung und Übermittlung der Daten hat den Vorgaben des Bundesministeriums für Wissenschaft, Forschung und Wirtschaft zu entsprechen (Datenstruktur). Die Kostenarten sind dabei pro Kostenträger gemäß § 17 zu gliedern und zu berichten. Eine Ausnahme stellen die Kosten der Personalkategorien gemäß § 7 Abs. 1 Z 1 bis 2 dar; sie sind zu einer Kostenart zusammenzufassen.
@@ -239,34 +239,38 @@ Entsprechen die Aufwendungen gemäß Z 1 bis 4 nicht dem Ressourcenverbrauch der
 | Personalkategorie | Summe der Jahresvollzeitäquivalente der Personalkategorien gemäß § 7 Abs. 1 Z 1 bis 2 (Professor/innen und Äquivalente) |
 | Zählkategorie | – Kosten absolut – Kosten je Professor/in und Äquivalent |
 Die Darstellung und Übermittlung der Kennzahlen hat den Vorgaben des Bundesministeriums für Bildung, Wissenschaft und Forschung zu entsprechen (Berichtsstruktur). Die Kennzahlen werden von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung pro Universität über das hochschulstatistische Informationssystem unidata veröffentlicht.
-(5) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung kann aggregierte Ergebnisse der Kostenträgerrechnung veröffentlichen. Darunter werden Ergebnisse verstanden, die zwar Aussagen über die Kostenstruktur der Universitäten insgesamt bzw. von Gruppen von Universitäten, nicht aber über die Kosten einzelner Universitäten zulassen.
-(6) Die Universitäten sind darüber hinaus verpflichtet, der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung gemäß § 16 Abs. 6 UG anlassbezogen weitere für die Planung und Steuerung relevante Daten aus der Kosten- und Leistungsrechnung zur Verfügung zu stellen. Für Daten zu den Personalkosten ist § 17 Abs. 4 anzuwenden.
+(5) Die Bundesministerin oder der Bundesminister für Frauen, Wissenschaft und Forschung kann aggregierte Ergebnisse der Kostenträgerrechnung veröffentlichen. Darunter werden Ergebnisse verstanden, die zwar Aussagen über die Kostenstruktur der Universitäten insgesamt bzw. von Gruppen von Universitäten, nicht aber über die Kosten einzelner Universitäten zulassen.
+(6) Die Universitäten sind darüber hinaus verpflichtet, der Bundesministerin oder dem Bundesminister für Frauen, Wissenschaft und Forschung gemäß § 16 Abs. 6 UG anlassbezogen weitere für die Planung und Steuerung relevante Daten aus der Kosten- und Leistungsrechnung zur Verfügung zu stellen. Für Daten zu den Personalkosten ist § 17 Abs. 4 anzuwenden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40227970","since":"2020-12-01","amended_by":"BGBl. II Nr. 533/2020"} -->
+<!-- {"label":"§ 23","id":"NOR40280754","since":"2026-09-18","amended_by":"BGBl. II Nr. 281/2026"} -->
 
 **Prüfung**
 § 23. Die Kosten- und Leistungsrechnung ist nach Maßgabe der folgenden Bestimmungen von einer unabhängigen beeideten Wirtschaftsprüferin oder einem Wirtschaftsprüfer oder einer Wirtschaftsprüfungsgesellschaft zu prüfen:
 - 1. Die Prüfung ist eine Überprüfung der Prozesse der Kosten- und Leistungsrechnung. Es ist zu prüfen, ob die methodischen und organisatorischen Voraussetzungen für eine funktionsfähige Kosten- und Leistungsrechnung im Sinne dieser Verordnung bestehen, insbesondere hinsichtlich der Erhebung und Zuordnung der Leistungszeitanteile gemäß § 20, der Mindeststandards zur Verrechnung der Kostenträgergemeinkosten gemäß § 18 Abs. 1 sowie der Regelungen zu den Gebäudekosten gemäß § 18 Abs. 2.
-- 2. Die Beauftragung der Wirtschaftsprüferin oder des Wirtschaftsprüfers oder der Wirtschaftsprüfungsgesellschaft erfolgt durch das Rektorat. Der Prüfbericht ist dem Rektorat vorzulegen und von diesem bis zum 31. August des dem Rechnungsjahr nachfolgenden Jahres der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung zu übermitteln.
-- 3. Insoweit die Prüfung der Kosten- und Leistungsrechnung auf Sachverhalten aufbaut, die im Rechnungsabschluss erfasst und somit Inhalt der Prüfung gemäß § 14 Univ. RechnungsabschlussVO sind, darf die oder der mit der Prüfung der Kosten- und Leistungsrechnung betraute Wirtschaftsprüferin oder Wirtschaftsprüfer bzw. die Wirtschaftsprüfungsgesellschaft auf die Richtigkeit dieser Information vertrauen, sofern ihr oder ihm keine abweichenden Informationen bekannt sind.
+- 2. Die Beauftragung der Wirtschaftsprüferin oder des Wirtschaftsprüfers oder der Wirtschaftsprüfungsgesellschaft erfolgt durch das Rektorat. Der Prüfbericht ist dem Rektorat vorzulegen und von diesem bis zum 31. August des dem Rechnungsjahr nachfolgenden Jahres der Bundesministerin oder dem Bundesminister für Frauen, Wissenschaft und Forschung zu übermitteln.
+- 3. Insoweit die Prüfung der Kosten- und Leistungsrechnung auf Sachverhalten aufbaut, die im Rechnungsabschluss erfasst und somit Inhalt der Prüfung gemäß § 14 URAV sind, darf die oder der mit der Prüfung der Kosten- und Leistungsrechnung betraute Wirtschaftsprüferin oder Wirtschaftsprüfer bzw. die Wirtschaftsprüfungsgesellschaft auf die Richtigkeit dieser Information vertrauen, sofern ihr oder ihm keine abweichenden Informationen bekannt sind.
 - 4. Prüfungen gemäß dieser Bestimmung sind in einem Abstand von jeweils drei Jahren durchzuführen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40271460","since":"2025-08-06","amended_by":"BGBl. II Nr. 176/2025"} -->
+<!-- {"label":"§ 24","id":"NOR40280755","since":"2026-09-18","amended_by":"BGBl. II Nr. 281/2026"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 24. (1) Diese Verordnung tritt – mit Ausnahme des § 20 Abs. 8 – mit 1. März 2017 in Kraft.
 (2) Das Inhaltsverzeichnis, § 5 Abs. 1, 3 und 4, § 16 Abs. 2 Z 4 bis 11, § 17 Abs. 2 und 3, § 19, § 20 Abs. 5 und 8, § 22 Abs. 1, 2, 4, 5 und 6, § 23 Z 2 sowie die Anlagen 1, 2 und 3 in der Fassung der Verordnung BGBl. II Nr. 104/2019, treten mit 1. März 2019 in Kraft.
 (3) Die Verordnung über die Grundsätze für eine Kostenrechnung an den Universitäten und den Universitäten der Künste (Kostenrechnungsverordnung), BGBl. II Nr. 255/1999, tritt mit Ablauf des 28. Februar 2017 außer Kraft.
 (4) Eine Kosten- und Leistungsrechnung gemäß den Anforderungen dieser Verordnung ist bis spätestens zum Ablauf des 31. Dezember 2019 an allen vom Geltungsbereich dieser Verordnung umfassten Universitäten zu implementieren.
-(5) Es ist in Zusammenarbeit zwischen den Universitäten und dem Bundesministerium für Wissenschaft, Forschung und Wirtschaft sowie dem Bundesministerium für Finanzen ein Prozess zur gemeinsamen Validierung der Daten der Kosten- und Leistungsrechnung zu erarbeiten, um die Qualität der Daten zu erhöhen und vergleichbare Kostendaten sicherzustellen.
+(5) Es ist in Zusammenarbeit zwischen den Universitäten und dem Bundesministerium für Frauen, Wissenschaft und Forschung sowie dem Bundesministerium für Finanzen ein Prozess zur gemeinsamen Validierung der Daten der Kosten- und Leistungsrechnung zu erarbeiten, um die Qualität der Daten zu erhöhen und vergleichbare Kostendaten sicherzustellen.
 (6) Die Lieferung der Rohdaten gemäß § 22 Abs. 1 sowie die Übermittlung der Kennzahlen gemäß § 22 Abs. 3 hat erstmals für das Rechnungsjahr 2020 zu erfolgen. Die Rohdaten gemäß § 22 Abs. 2 werden den Universitäten erstmalig für das Rechnungsjahr 2020 zur Verfügung gestellt. Die erstmalige Veröffentlichung der Kennzahlen über das hochschulstatistische Informationssystem unidata erfolgt für das Rechnungsjahr 2021.
 (7) Die ersten beiden Prüfungen gemäß § 23 haben für die Rechnungsjahre 2020 und 2021 zu erfolgen.
-(8) Die Normkosten pro Quadratmeter der Raumkategorien mit Gewichtungsfaktor 1 gemäß Anlage 1 werden für die Rechnungsjahre 2020 und 2021 auf Basis der gemäß § 15 Univ. RechnungsabschlussVO im Mitteilungsblatt kundgemachten Daten der Gewinn- und Verlustrechnung sowie der ergänzenden Angaben und Erläuterungen für die Rechnungsjahre 2018 und 2019 gemäß Anlage 1 berechnet.
+(8) Die Normkosten pro Quadratmeter der Raumkategorien mit Gewichtungsfaktor 1 gemäß Anlage 1 werden für die Rechnungsjahre 2020 und 2021 auf Basis der gemäß § 15 URAV im Mitteilungsblatt kundgemachten Daten der Gewinn- und Verlustrechnung sowie der ergänzenden Angaben und Erläuterungen für die Rechnungsjahre 2018 und 2019 gemäß Anlage 1 berechnet.
 (9) § 1, § 9 Z 3, § 18 Abs. 2 Z 1 erster Satz, § 20 Abs. 2, § 22 Abs. 2, Abs. 4 Schlussteil, Abs. 5 und 6, § 23 Z 2 sowie Anlage 2 in der Fassung der Verordnung BGBl. II Nr. 533/2020 treten mit 1. Dezember 2020 in Kraft.
 (10) Die Anlage 2 in der Fassung der Verordnung BGBl. II Nr. 397/2021 tritt mit 1. Jänner 2022 in Kraft.
 (11) § 7, § 17 Abs. 4 sowie Anlage 2 in der Fassung der Verordnung BGBl. II Nr. 176/2025 treten mit 1. Jänner 2025 in Kraft. § 1 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(12) In der Fassung der Verordnung BGBl. II Nr. 281/2026 treten in Kraft:
+- 1. das Inhaltsverzeichnis, § 4 Abs. 1 und 3, § 5 Abs. 1 und 4, § 7 Abs. 2, § 9 Z 1 bis 3, §§ 10 und 11, § 12 Abs. 3, § 22 Abs. 5 und 6, § 23 Z 2 und 3 sowie § 24 Abs. 5 und 8 mit Ablauf des Tages der Kundmachung;
+- 2. § 2, § 13, § 17 Abs. 1a und 2, § 18 Abs. 1, § 19, § 20 Abs. 2 bis 5, 8 und 11, § 22 Abs. 1 bis 4, § 23 Z 1, Anlage 1 und 2 mit Beginn des Rechnungsjahrs 2027 und
+- 3. § 23 Z 4 in der Fassung der Verordnung BGBl. II Nr. 281/2026 mit 1. Oktober 2028.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40227972","since":"2020-12-01","amended_by":"BGBl. II Nr. 533/2020"} -->
