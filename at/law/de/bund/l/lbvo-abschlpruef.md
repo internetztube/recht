@@ -27,14 +27,18 @@ language_status: "official"
 (3) Zulässige Hilfsmittel sind in den Prüfungsordnungen festgelegt. Wenn die Klausurarbeit im Schreibmodus „digital“ verfasst wird, kann ein Textverarbeitungsprogramm verwendet werden. Der Einsatz des Korrekturmodus eines Textverarbeitungsprogrammes widerspricht nicht der eigenständigen Leistung, wobei die Prüfungskandidatin oder der Prüfungskandidat darauf hinzuweisen ist, dass auch unrichtige automatische Korrekturen der Leistung zugerechnet werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40244000","since":"2022-05-03","amended_by":"BGBl. II Nr. 175/2022"} -->
+<!-- {"label":"§ 3","id":"NOR40280779","since":"2026-09-25","amended_by":"BGBl. II Nr. 283/2026"} -->
 
 **Gesamthafte Beurteilung**
-§ 3. (1) Die gesamthafte Beurteilung der in den Anwendungsbereich dieser Verordnung fallenden Prüfungsgebiete ergibt sich aus den Leistungen bei der Klausurprüfung oder der mündlichen Prüfung und den Leistungen der lehrplanmäßig letzten Schulstufe, in welcher der entsprechende Unterrichtsgegenstand oder die entsprechenden Unterrichtsgegenstände unterrichtet wurden. Bei Klausurarbeiten darf eine gesamthafte Beurteilung nur erfolgen, wenn eine Prüfungskandidatin oder ein Prüfungskandidat die in der Klausurarbeit gestellten Aufgabenstellungen zumindest zu 30 vH erfüllt hat. Bei mündlichen Teilprüfungen ist die Anwendung der gesamthaften Beurteilung ausgeschlossen, wenn eine Prüfungskandidatin oder ein Prüfungskandidat an der jeweiligen Teilprüfung nicht mitgewirkt hat oder, wenn auch nur fahrlässig, eine Situation herbeigeführt hat, die eine Mitwirkung an der Prüfung verhindert hat. Über den Ausschluss der gesamthaften Beurteilung bei mündlichen Teilprüfungen entscheidet die Prüfungskommission. Prüfungskandidatinnen und Prüfungskandidaten der Externistenprüfung haben die Leistungen der lehrplanmäßig letzten Schulstufe gemäß § 1 bei der Anmeldung zur Prüfung nachzuweisen.
-(2) Die Erfüllung der gestellten Aufgaben von zumindest 30 vH einer Klausurarbeit gemäß Abs. 1 ist jedenfalls gegeben, wenn
-- 1. eine Kompensationsprüfung im jeweiligen Prüfungsgebiet positiv abgelegt wurde,
-- 2. im standardisierten Prüfungsgebiet „Deutsch“ sowie „Slowenisch“, „Kroatisch“, „Ungarisch“ als Unterrichtssprache die Dimension Inhalt in einer der beiden Aufgaben des gewählten Themenpakets überwiegend erfüllt wurde oder
-- 3. in nichtstandardisierten Prüfungsgebieten die durch die (Fach-)Lehrerkonferenz festgelegten Anforderungen erfüllt wurden.
+§ 3. (1) Die gesamthafte Beurteilung der in den Anwendungsbereich dieser Verordnung fallenden Prüfungsgebiete ergibt sich aus den Leistungen bei der Klausurprüfung oder der mündlichen Prüfung und den Leistungen der lehrplanmäßig letzten Schulstufe, in welcher der entsprechende Unterrichtsgegenstand oder die entsprechenden Unterrichtsgegenstände unterrichtet wurden. Eine gesamthafte Beurteilung darf nur erfolgen, wenn die Prüfungskandidatin bzw. der Prüfungskandidat die in der Klausurarbeit oder mündlichen Teilprüfung gestellten Aufgabenstellungen jeweils zumindest zu 30 vH erfüllt hat. Prüfungskandidatinnen und Prüfungskandidaten der Externistenprüfung haben allfällige Leistungen der lehrplanmäßig letzten Schulstufe gemäß § 1 bei der Anmeldung zur Prüfung nachzuweisen.
+(2) Die Erfüllung der gestellten Aufgaben von zumindest 30 vH gemäß Abs. 1 ist jedenfalls gegeben, wenn
+- 1. bei einer Klausurarbeit
+  - a) eine Kompensationsprüfung im jeweiligen Prüfungsgebiet positiv abgelegt wurde,
+  - b) im standardisierten Prüfungsgebiet „Deutsch“ sowie „Slowenisch“, „Kroatisch“, „Ungarisch“ als Unterrichtssprache die Dimension Inhalt in einer der beiden Aufgaben des gewählten Themenpakets überwiegend erfüllt wurde oder
+  - c) in nichtstandardisierten Prüfungsgebieten die durch die (Fach-)Lehrerkonferenz festgelegten Anforderungen erfüllt wurden,
+- 2. bei einer mündlichen Teilprüfung
+  - a) eine von mehreren voneinander unabhängigen Aufgaben innerhalb der Aufgabenstellung erfüllt wurde oder
+  - b) wenn die Aufgabenstellung nicht in voneinander unabhängigen Aufgaben gegliedert ist, einer von mehreren Anforderungsbereichen erfüllt wurde.
 (3) Die Leistungen im Rahmen der abschließenden Prüfung und die Leistungen der lehrplanmäßig letzten Schulstufe der mittleren oder höheren Schule, in der der Unterrichtsgegenstand unterrichtet wurde, sind gleichwertig. Ergibt sich dabei keine eindeutige Beurteilungsstufe, so ist den Leistungen im Rahmen der abschließenden Prüfungen das größere Gewicht zuzumessen.
 (4) Bei Schulen mit Semesterbeurteilung bilden die Leistungsbeurteilungen der beiden lehrplanmäßig letzten Semester, in welchen der Unterrichtsgegenstand unterrichtet wurde, die Leistungen der letzten Schulstufe aufgrund der gutachterlichen Beurteilung durch die Lehrperson.
 (5) Besteht ein Prüfungsgebiet aus mehreren Unterrichtsgegenständen und sind die Leistungen der lehrplanmäßig letzten Schulstufe, in welcher der entsprechende Unterrichtsgegenstand unterrichtet wurde, zu berücksichtigen, sind für die Beurteilung die Leistungen in den einzelnen Unterrichtsgegenständen entsprechend dem Stundenausmaß anteilsmäßig zu gewichten.
@@ -67,8 +71,9 @@ der vollständigen Erfüllung der gestellten Anforderungen gemäß § 4.
 § 6. Die Anwendung anderer Regelungen, insbesondere der Prüfungsordnungen einzelner Schularten, bleibt von dieser Verordnung unberührt. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40244001","since":"2022-05-03","amended_by":"BGBl. II Nr. 175/2022"} -->
+<!-- {"label":"§ 7","id":"NOR40280780","since":"2026-09-25","amended_by":"BGBl. II Nr. 283/2026"} -->
 
 **Inkrafttreten**
 § 7. (1) Diese Verordnung tritt mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (2) § 1 und § 3 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 175/2022 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(3) § 3 Abs. 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 283/2026 tritt mit Ablauf des Tages der Kundmachung in Kraft und findet abweichend davon auf abschließende Prüfungen mit Haupttermin ab 2027 Anwendung. Bis zum Wirksamwerden sind die genannten Bestimmungen in der Fassung vor der Verordnung BGBl. II Nr. 283/2026 sowie für die Wiederholungen der bis vor dem Haupttermin im Schuljahr 2027 stattgefundenen abschließenden Prüfungen auch über diesen Zeitpunkt hinaus anzuwenden.
