@@ -84,7 +84,7 @@ language_status: "official"
 (2) Wird dem Vertrag ein Kostenvoranschlag des Unternehmers zugrunde gelegt, so gilt dessen Richtigkeit als gewährleistet, wenn nicht das Gegenteil ausdrücklich erklärt ist.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40245466","since":"2022-07-20","amended_by":"BGBl. I Nr. 109/2022"} -->
+<!-- {"label":"§ 5a","id":"NOR40279527","since":"2026-09-27","amended_by":"BGBl. I Nr. 59/2026"} -->
 
 **Allgemeine Informationspflichten des Unternehmers**
 § 5a. (1) Bevor der Verbraucher durch einen Vertrag oder seine Vertragserklärung gebunden ist, muss ihn der Unternehmer in klarer und verständlicher Weise über Folgendes informieren, soweit sich diese Informationen nicht bereits unmittelbar aus den Umständen ergeben:
@@ -92,10 +92,16 @@ language_status: "official"
 - 2. den Namen oder die Firma und die Telefonnummer des Unternehmers sowie die Anschrift seiner Niederlassung,
 - 3. den Gesamtpreis der Ware oder Dienstleistung einschließlich aller Steuern und Abgaben, wenn aber der Preis aufgrund der Beschaffenheit der Ware oder Dienstleistung vernünftigerweise nicht im Voraus berechnet werden kann, die Art der Preisberechnung und gegebenenfalls alle zusätzlichen Fracht-, Liefer- oder Versandkosten oder, wenn diese Kosten vernünftigerweise nicht im Voraus berechnet werden können, das allfällige Anfallen solcher zusätzlicher Kosten,
 - 4. gegebenenfalls die Zahlungs-, Liefer- und Leistungsbedingungen, den Zeitraum, innerhalb dessen nach der Zusage des Unternehmers die Ware geliefert oder die Dienstleistung erbracht wird, sowie ein allenfalls vorgesehenes Verfahren beim Umgang des Unternehmers mit Beschwerden,
-- 5. zusätzlich zu dem Hinweis auf das Bestehen eines gesetzlichen Gewährleistungsrechts für die Ware oder die digitale Leistung gegebenenfalls das Bestehen und die Bedingungen von Kundendienstleistungen nach dem Verkauf und von gewerblichen Garantien,
+- 5. das Bestehen eines gesetzlichen Gewährleistungsrechts für Waren und seine wichtigsten Elemente, einschließlich seiner Mindestdauer von zwei Jahren gemäß der Richtlinie (EU) 2019/771 über bestimmte vertragsrechtliche Aspekte des Warenkaufs, zur Änderung der Verordnung (EU) 2017/2394 und der Richtlinie 2009/22/EG sowie zur Aufhebung der Richtlinie 1999/44/EG, ABl. Nr. L 136 vom 22.05.2019 S. 28, in hervorgehobener Weise unter Verwendung der harmonisierten Mitteilung laut Anhang II des Fern- und Auswärtsgeschäfte-Gesetzes,
+- 5a. wenn der Hersteller dem Verbraucher eine gewerbliche Haltbarkeitsgarantie für die gesamte Ware ohne zusätzliche Kosten und mit einer Dauer von mehr als zwei Jahren gewährt und diese Informationen dem Unternehmer zur Verfügung stellt, die Information, dass für diese Ware eine solche Garantie gilt, deren Dauer und einen Hinweis auf das Bestehen des gesetzlichen Gewährleistungsrechts, in hervorgehobener Weise unter Verwendung der harmonisierten Kennzeichnung laut Anhang III des Fern- und Auswärtsgeschäfte-Gesetzes,
+- 5b. das Bestehen eines gesetzlichen Gewährleistungsrechts für digitale Leistungen,
+- 5c. gegebenenfalls das Bestehen und die Bedingungen von Kundendienstleistungen und gewerblichen Garantien,
+- 5d. für Waren mit digitalen Elementen und für digitale Leistungen den Mindestzeitraum, ausgedrückt als Zeitraum oder durch Angabe eines Datums, in dem der Hersteller oder der Anbieter Softwareaktualisierungen (§ 3 Z 20 FAGG) bereitstellt, sofern der Hersteller oder der Anbieter dem Unternehmer die Informationen zur Verfügung stellt,
 - 6. gegebenenfalls die Laufzeit des Vertrags oder die Bedingungen für die Kündigung unbefristeter Verträge oder sich automatisch verlängernder Verträge,
 - 7. gegebenenfalls die Funktionalität von Waren mit digitalen Elementen (§ 2 Z 4 VGG) und von digitalen Leistungen einschließlich anwendbarer technischer Schutzmaßnahmen und
-- 8. gegebenenfalls – soweit wesentlich – die Kompatibilität und Interoperabilität von Waren mit digitalen Elementen und von digitalen Leistungen, soweit sie dem Unternehmer bekannt sind oder vernünftigerweise bekannt sein müssen.
+- 8. gegebenenfalls – soweit wesentlich – die Kompatibilität und Interoperabilität von Waren mit digitalen Elementen und von digitalen Leistungen, soweit sie dem Unternehmer bekannt sind oder vernünftigerweise bekannt sein müssen,
+- 9. gegebenenfalls den Reparierbarkeitswert der Waren,
+- 10. wenn die Z 9 nicht anwendbar ist und sofern der Hersteller dem Unternehmer die Informationen zur Verfügung stellt, Informationen über die Verfügbarkeit, die geschätzten Kosten und das Verfahren für die Bestellung von Ersatzteilen, die für den Erhalt der Vertragsmäßigkeit der Waren erforderlich sind, über die Verfügbarkeit von Reparatur- und Wartungsanleitungen und über Reparatureinschränkungen.
 (2) Die in Abs. 1 festgelegten Informationspflichten gelten nicht für Verträge
 - 1. über Geschäfte des täglichen Lebens, die zum Zeitpunkt des Vertragsabschlusses sofort erfüllt werden,
 - 2. die dem Fern- und Auswärtsgeschäfte-Gesetz unterliegen,
