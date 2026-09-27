@@ -13,7 +13,7 @@ language_status: "official"
 # Bundesgesetz gegen den unlauteren Wettbewerb
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40245447","since":"2022-07-20","amended_by":"BGBl. I Nr. 110/2022"} -->
+<!-- {"label":"§ 1","id":"NOR40279746","since":"2026-09-27","amended_by":"BGBl. I Nr. 58/2026"} -->
 
 **I. ABSCHNITT**
 **ZIVILRECHTLICHE UND STRAFRECHTLICHE BESTIMMUNGEN**
@@ -38,8 +38,20 @@ sind.
 - 7. „geschäftliche Entscheidung eines Verbrauchers“ jede Entscheidung dessen darüber, ob, wie und unter welchen Bedingungen er einen Kauf tätigen, eine Zahlung insgesamt oder teilweise leisten, ein Produkt behalten oder abgeben oder ein vertragliches Recht im Zusammenhang mit dem Produkt ausüben will, unabhängig davon, ob der Verbraucher beschließt, tätig zu werden oder ein Tätigwerden zu unterlassen;
 - 8. „berufliche Sorgfalt“ den Standard an Fachkenntnissen und Sorgfalt, bei dem billigerweise davon ausgegangen werden kann, dass ihn der Unternehmer gemäß den anständigen Marktgepflogenheiten in seinem Tätigkeitsbereich anwendet;
 - 9. „Ranking“ die relative Hervorhebung von Produkten, wie sie vom Unternehmer dargestellt, organisiert oder kommuniziert wird, unabhängig von den technischen Mitteln, die für die Darstellung, Organisation oder Kommunikation verwendet werden;
-- 10. „Online-Marktplatz“ ein Dienst, der es Verbrauchern durch die Verwendung von Software, einschließlich einer Website, eines Teils einer Website oder einer Anwendung, die vom oder im Namen des Unternehmers betrieben wird, ermöglicht, Fernabsatzverträge mit anderen Unternehmern oder Verbrauchern, abzuschließen.
+- 10. „Online-Marktplatz“ ein Dienst, der es Verbrauchern durch die Verwendung von Software, einschließlich einer Website, eines Teils einer Website oder einer Anwendung, die vom oder im Namen des Unternehmers betrieben wird, ermöglicht, Fernabsatzverträge mit anderen Unternehmern oder Verbrauchern, abzuschließen;
+- 11. „Umweltaussage“ unabhängig von ihrer Form, eine Aussage oder Darstellung, die nach Unionsrecht oder nationalem Recht nicht verpflichtend ist, einschließlich Darstellungen durch Text, Bilder, grafische Elemente oder Symbole wie beispielsweise Etiketten, Markennamen, Firmennamen oder Produktbezeichnungen, im Kontext einer kommerziellen Kommunikation, und in der ausdrücklich oder stillschweigend angegeben wird, dass ein Produkt, eine Produktkategorie, eine Marke oder ein Unternehmer eine positive oder keine Auswirkung auf die Umwelt hat oder weniger schädlich für die Umwelt ist als andere Produkte, Produktkategorien, Marken bzw. Unternehmer oder seine bzw. ihre Auswirkung im Laufe der Zeit verbessert wurde;
+- 12. „allgemeine Umweltaussage“ eine schriftlich oder mündlich getätigte Umweltaussage, einschließlich über audiovisuelle Medien, die nicht auf einem Nachhaltigkeitssiegel enthalten ist und bei der die Spezifizierung der Aussage nicht auf demselben Medium klar und in hervorgehobener Weise angegeben ist;
+- 13. „Nachhaltigkeitssiegel“ ein freiwilliges öffentliches oder privates Vertrauenssiegel, Gütezeichen oder Ähnliches, mit dem Ziel, ein Produkt, ein Verfahren oder eine Geschäftstätigkeit gegenüber Verbrauchern in Bezug auf ihre ökologischen oder sozialen Merkmale oder beides hervorzuheben oder zu fördern, ausgenommen alle verpflichtenden Kennzeichnungen gemäß Unionsrecht oder nationalem Recht;
+- 14. „Zertifizierungssystem“ ein System der Überprüfung durch Dritte, mit dem zertifiziert wird, dass ein Produkt, ein Verfahren oder eine Geschäftstätigkeit bestimmte Anforderungen erfüllt, das die Verwendung eines entsprechenden Nachhaltigkeitssiegels ermöglicht, und dessen Bedingungen, einschließlich seiner Anforderungen, öffentlich einsehbar sind und folgende Kriterien erfüllen:
+  - a) das System steht allen Unternehmern, die bereit und in der Lage sind, die Anforderungen des Systems zu erfüllen, unter transparenten, lauteren und diskriminierungsfreien Bedingungen offen;
+  - b) die Anforderungen des Systems werden vom Systeminhaber in Absprache mit einschlägigen Sachverständigen und Interessenträgern ausgearbeitet;
+  - c) in dem System sind Verfahren für den Umgang mit Verstößen gegen die Anforderungen des Systems festgelegt und es ist der Entzug oder die Aussetzung der Verwendung des Nachhaltigkeitssiegels durch den Unternehmer im Falle von Verstößen gegen die Anforderungen des Systems vorgesehen; und
+  - d) die Überwachung der Einhaltung der Anforderungen des Systems durch einen Unternehmer unterliegt einem objektiven Verfahren und wird von einem Dritten durchgeführt, dessen Kompetenz und Unabhängigkeit sowohl vom Systeminhaber als auch vom Unternehmer auf internationalen, unionsweiten oder nationalen Normen und Verfahren beruht;
+- 15. „anerkannte hervorragende Umweltleistung“ die Umweltleistung im Einklang mit der Verordnung (EG) Nr. 66/2010 über das EUUmweltzeichen, ABl. Nr. L 27 vom 30.01.2010 S. 1, mit nationalen oder regionalen Umweltkennzeichenregelungen nach EN ISO 14024 Typ I, die in den Mitgliedstaaten offiziell anerkannt sind, oder mit Umwelthöchstleistungen nach sonstigem geltenden Unionsrecht;
+- 16. „Softwareaktualisierung“ eine Aktualisierung, einschließlich einer Sicherheitsaktualisierung, die für den Erhalt der Vertragsmäßigkeit von Waren mit digitalen Elementen, digitalen Inhalten und digitalen Dienstleistungen nach der Richtlinie (EU) 2019/770 über bestimmte vertragsrechtliche Aspekte der Bereitstellung digitaler Inhalte und digitaler Dienstleistungen, ABl. Nr. L 136 vom 22.05.2019 S. 1, und der Richtlinie (EU) 2019/771 über bestimmte vertragsrechtliche Aspekte des Warenkaufs, zur Änderung der Verordnung (EU) 2017/2394 und der Richtlinie 2009/22/EG sowie zur Aufhebung der Richtlinie 1999/44/EG, ABl. Nr. L 136 vom 22.05.2019 S. 28, erforderlich ist, oder eine Funktionsaktualisierung;
+- 17. „Betriebsstoff“ jeden Bestandteil einer Ware, der wiederholt verbraucht wird und ersetzt oder aufgefüllt werden muss, damit die Ware bestimmungsgemäß funktioniert.
 (5) Der Unternehmer hat in Verfahren auf Unterlassung oder Schadenersatz nach Abs. 1 bis 3 die Richtigkeit der Tatsachenbehauptungen im Zusammenhang mit einer Geschäftspraktik zu beweisen, wenn ein solches Verlangen unter Berücksichtigung der berechtigten Interessen des Unternehmers und anderer Marktteilnehmer wegen der Umstände des Einzelfalls angemessen erscheint.
+(6) Kollidieren die Bestimmungen über unlautere Geschäftspraktiken dieses Bundesgesetzes mit anderen Unionsrechtsvorschriften sowie deren nationalen Umsetzung, die besondere Aspekte unlauterer Geschäftspraktiken regeln, so gehen die Letzteren vor und sind für diese besonderen Aspekte maßgebend.
 
 ## § 1a
 <!-- {"label":"§ 1a","id":"NOR40279747","since":"2026-07-29","amended_by":"BGBl. I Nr. 58/2026"} -->
@@ -57,7 +69,7 @@ abzustellen.
 (4) Jedenfalls als aggressiv gilt auch die im Anhang unter Z 32 genannte Geschäftspraktik. Vereinbarungen darüber sind absolut nichtig.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40245448","since":"2022-07-20","amended_by":"BGBl. I Nr. 110/2022"} -->
+<!-- {"label":"§ 2","id":"NOR40279748","since":"2026-09-27","amended_by":"BGBl. I Nr. 58/2026"} -->
 
 **Irreführende Geschäftspraktiken**
 § 2. (1) Eine Geschäftspraktik gilt als irreführend, wenn sie unrichtige Angaben (§ 39) enthält oder sonst geeignet ist, einen Marktteilnehmer in Bezug auf das Produkt über einen oder mehrere der folgenden Punkte derart zu täuschen, dass dieser dazu veranlasst wird, eine geschäftliche Entscheidung zu treffen, die er andernfalls nicht getroffen hätte:
@@ -68,13 +80,15 @@ abzustellen.
 - 5. die Notwendigkeit einer Leistung, eines Ersatzteils, eines Austauschs oder einer Reparatur;
 - 6. die Person, die Eigenschaften oder die Rechte des Unternehmers oder seines Vertreters, wie Identität und Vermögen, seine Befähigungen, sein Status, seine Zulassung, Mitgliedschaften oder Beziehungen sowie gewerbliche oder kommerzielle Eigentumsrechte oder Rechte an geistigem Eigentum oder seine Auszeichnungen und Ehrungen;
 - 7. die Rechte des Verbrauchers aus Gewährleistung und Garantie oder die Risiken, denen er sich möglicherweise aussetzt.
-(2) Jedenfalls als irreführend gelten die im Anhang unter Z 1 bis 23c angeführten Geschäftspraktiken.
+(2) Jedenfalls als irreführend gelten die im Anhang unter Z 1 bis 23j angeführten Geschäftspraktiken.
 (3) Eine Geschäftspraktik gilt ferner als irreführend, wenn sie geeignet ist, einen Marktteilnehmer zu einer geschäftlichen Entscheidung zu veranlassen, die er andernfalls nicht getroffen hätte und das Folgende enthält:
 - 1. jegliche Vermarktung eines Produkts einschließlich vergleichender Werbung, die eine Verwechslungsgefahr mit einem Produkt oder Unternehmenskennzeichen eines Mitbewerbers begründet;
 - 2. das Nichteinhalten von Verpflichtungen, die der Unternehmer im Rahmen eines Verhaltenskodex, auf den er sich verpflichtet hat, eingegangen ist, sofern
   - a) es sich nicht um eine Absichtserklärung, sondern um eine eindeutige Verpflichtung handelt, deren Einhaltung nachprüfbar ist, und
   - b) der Unternehmer im Rahmen einer Geschäftspraktik darauf hinweist, dass er durch den Kodex gebunden ist;
-- 3. jegliche Vermarktung einer Ware in einem Mitgliedstaat als identisch mit einer in anderen Mitgliedstaaten vermarkteten Ware, obgleich sich diese Waren in ihrer Zusammensetzung oder ihren Merkmalen wesentlich voneinander unterscheiden, sofern dies nicht sachlich gerechtfertigt ist.
+- 3. jegliche Vermarktung einer Ware in einem Mitgliedstaat als identisch mit einer in anderen Mitgliedstaaten vermarkteten Ware, obgleich sich diese Waren in ihrer Zusammensetzung oder ihren Merkmalen wesentlich voneinander unterscheiden, sofern dies nicht sachlich gerechtfertigt ist;
+- 4. das Treffen einer Umweltaussage gegenüber Verbrauchern über die künftige Umweltleistung ohne klare, objektive, öffentlich einsehbare und überprüfbare Verpflichtungen, die in einem detaillierten und realistischen Umsetzungsplan festgelegt sind, der messbare und zeitgebundene Ziele sowie weitere relevante Elemente umfasst, die zur Unterstützung seiner Umsetzung erforderlich sind, wie die Zuweisung von Ressourcen, und der regelmäßig von einem unabhängigen externen Sachverständigen überprüft wird, dessen Erkenntnisse Verbrauchern zur Verfügung gestellt werden;
+- 5. die Werbung mit Vorteilen für Verbraucher, die irrelevant sind und sich nicht aus einem Merkmal des Produkts oder der Geschäftstätigkeit ergeben.
 (4) Eine Geschäftspraktik gilt auch als irreführend, wenn sie
 - 1. unter Berücksichtigung aller tatsächlichen Umstände und der Beschränkungen des Kommunikationsmediums wesentliche Informationen vorenthält, die der Marktteilnehmer benötigt, um eine informierte geschäftliche Entscheidung zu treffen, oder
 - 2. wesentliche Informationen gemäß Z 1 unter Berücksichtigung der darin beschriebenen Einzelheiten verheimlicht, oder auf unklare, unverständliche, zweideutige Weise oder nicht rechtzeitig bereitstellt oder ihren kommerziellen Zweck nicht kenntlich macht, sofern dieser sich nicht unmittelbar aus den Umständen ergibt
@@ -90,6 +104,7 @@ und somit geeignet ist, einen Marktteilnehmer zu einer geschäftlichen Entscheid
 - 7. bei Anbieten von Produkten auf Online-Marktplätzen die Information des Anbieters eines Online-Marktplatzes, ob es sich bei einem Dritten, der Produkte auf diesem Online-Marktplatz anbietet, um einen Unternehmer handelt oder nicht, auf der Grundlage der Erklärung dieses Dritten gegenüber dem Anbieter des Online-Marktplatzes.
 (6a) Wenn Verbrauchern die Möglichkeit geboten wird, mithilfe eines Stichworts, einer Wortgruppe oder einer anderen Eingabe nach Produkten zu suchen, die von verschiedenen Unternehmern oder von Verbrauchern angeboten werden, gelten unabhängig davon, wo Rechtsgeschäfte letztendlich abgeschlossen werden, allgemeine Informationen, die die Hauptparameter für die Festlegung des Rankings der dem Verbraucher im Ergebnis der Suche vorgeschlagenen Produkte, sowie die relative Gewichtung dieser Parameter im Vergleich zu anderen Parametern betreffen, als wesentlich im Sinne des Abs. 4. Diese Informationen sind in einem Bereich der Online-Benutzeroberfläche zur Verfügung zu stellen, der von der Seite, auf der die Suchergebnisse angezeigt werden, unmittelbar und leicht zugänglich ist.
 (6b) Wenn ein Unternehmer Verbraucherbewertungen von Produkten zugänglich macht, gelten Informationen darüber, ob und wie der Unternehmer sicherstellt, dass die veröffentlichten Bewertungen von Verbrauchern stammen, die die Produkte tatsächlich verwendet oder erworben haben, als wesentlich im Sinne des Abs. 4.
+(6c) Wenn ein Unternehmer einen Dienst anbietet, der Produkte vergleicht und dem Verbraucher Informationen über ökologische oder soziale Merkmale oder über Zirkularitätsaspekte wie Haltbarkeit, Reparierbarkeit oder Recyclingfähigkeit der Produkte oder der Anbieter dieser Produkte bereitstellt, gelten Informationen über die Vergleichsmethode, die betreffenden Produkte und die Anbieter dieser Produkte sowie die bestehenden Maßnahmen, um die Informationen auf dem neuesten Stand zu halten, als wesentlich im Sinne des Abs. 4.
 (7) Der Anspruch auf Schadenersatz kann gegen Personen, die sich gewerbsmäßig mit der Verbreitung öffentlicher Ankündigungen befassen, nur geltend gemacht werden, wenn sie die Unrichtigkeit der Angaben kannten, gegen ein Medienunternehmen nur, wenn dessen Verpflichtung bestand, die Ankündigung auf ihre Wahrheit zu prüfen (§ 4 Abs. 2).
 
 ## § 2a
@@ -134,6 +149,19 @@ und somit geeignet ist, einen Marktteilnehmer zu einer geschäftlichen Entscheid
 **Herabsetzung eines Unternehmens**
 § 7. (1) Wer zu Zwecken des Wettbewerbes über das Unternehmen eines anderen, über die Person des Inhabers oder Leiters des Unternehmens, über die Waren oder Leistungen eines anderen Tatsachen behauptet oder verbreitet, die geeignet sind, den Betrieb des Unternehmens oder den Kredit des Inhabers zu schädigen, ist, sofern die Tatsachen nicht erweislich wahr sind, dem Verletzten zum Schadenersatz im Sinne des § 16 Abs. 2 verpflichtet. Der Verletzte kann auch den Anspruch geltend machen, daß die Behauptung oder Verbreitung der Tatsachen unterbleibe. Er kann ferner den Widerruf und dessen Veröffentlichung verlangen.
 (2) Handelt es sich um vertrauliche Mitteilungen und hat der Mitteilende oder der Empfänger der Mitteilung an ihr ein berechtigtes Interesse, so ist der Anspruch auf Unterlassung nur zulässig, wenn die Tatsachen der Wahrheit zuwider behauptet oder verbreitet sind. Der Anspruch auf Schadenersatz kann nur geltend gemacht werden, wenn der Mitteilende die Unrichtigkeit der Tatsachen kannte oder kennen mußte.
+
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR40279753","since":"2026-09-27","amended_by":"BGBl. I Nr. 58/2026"} -->
+
+**Rechtsmissbräuchliche Abmahnung**
+§ 7a. (1) Wer eine rechtsmissbräuchliche Abmahnung vornimmt, kann auf Unterlassung und bei Verschulden auf Schadenersatz in Anspruch genommen werden.
+(2) Eine rechtsmissbräuchliche Abmahnung liegt vor, wenn
+- 1. eine größere Zahl von inhaltlich sehr ähnlichen Abmahnungen durchgeführt wird,
+- 2. keine oder im Verhältnis zu den Abmahnungen nur eine geringfügige Anzahl von Klagen erhoben wird, wenn eine gütliche Lösung abgelehnt wird, und
+- 3. die Abmahnung vorwiegend dazu dient, wirtschaftliche Einnahmen zu erzielen, ohne die bewirkten Rechtsverletzungen konkret bekämpfen zu wollen.
+(3) Bei einer rechtsmissbräuchlichen Abmahnung steht dem Abmahnenden kein Ersatz der Kosten für die Abmahnung zu.
+(4) Der Anspruch auf Unterlassung nach Abs. 1 kann von der Bundeskammer für Arbeiter und Angestellte, der Wirtschaftskammer Österreich, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, vom Österreichischen Gewerkschaftsbund, von der Bundeswettbewerbsbehörde, von dem Verein für Konsumenteninformation sowie von Vereinigungen zur Förderung wirtschaftlicher Interessen von Unternehmern, soweit diese Vereinigungen Interessen vertreten, die durch die Handlung berührt werden, geltend gemacht werden.
+(5) Bei Abmahnung durch eine gemäß Abs. 4 oder gemäß § 29 des Konsumentenschutzgesetzes (KSchG), BGBl. Nr. 140/1979, in der jeweils geltenden Fassung, klageberechtigte Einrichtung sowie eine gemäß den § 1 bis 3 und § 5 Abs. 5 des Qualifizierte-Einrichtungen-Gesetzes (QEG), BGBl. I Nr. 85/2024, klageberechtigte Qualifizierte Einrichtung liegt keine rechtsmissbräuchliche Abmahnung nach Abs. 2 vor.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40091894","since":"2007-12-12","amended_by":"BGBl. I Nr. 79/2007"} -->
@@ -492,7 +520,7 @@ zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwa
 (6) Einer gegen die Beschlagnahme (Abs. 4 oder 5) erhobenen Beschwerde kommt keine aufschiebende Wirkung zu.
 
 ## § 33a
-<!-- {"label":"§ 33a","id":"NOR40152568","since":"2013-07-12","amended_by":"BGBl. I Nr. 112/2013"} -->
+<!-- {"label":"§ 33a","id":"NOR40279749","since":"2026-09-27","amended_by":"BGBl. I Nr. 58/2026"} -->
 
 **4a. Ankündigung von Ausverkäufen aus besonderen Gründen**
 § 33a. (1) Die Ankündigung eines Ausverkaufs mit der Behauptung, der Unternehmer werde demnächst sein Geschäft aufgeben oder seine Geschäftsräume verlegen, ist nur mit Bewilligung der nach dem Standort des Ausverkaufs zuständigen Bezirksverwaltungsbehörde zulässig. Das Ansuchen um die Bewilligung ist schriftlich einzubringen und hat nachstehende Angaben samt Unterlagen für die Glaubhaftmachung der Gründe zu enthalten:
@@ -510,7 +538,7 @@ zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwa
 - 4. den Grund, aus dem der Ausverkauf stattfinden soll.
 (5) Jede Ankündigung eines Ausverkaufs gemäß Abs. 1 hat insbesondere die Gründe des Ausverkaufs, den Zeitraum, währenddessen der Ausverkauf stattfinden soll, und eine allgemeine Bezeichnung der zum Verkauf gelangenden Waren zu enthalten. Diese Angaben müssen dem Bewilligungsbescheid entsprechen.
 (6) Die Ankündigung eines Ausverkaufs wegen eines Elementarereignisses ist vor Beginn des beabsichtigten Ausverkaufs bei der nach dem Standort des Ausverkaufs zuständigen Bezirksverwaltungsbehörde anzuzeigen. Bei der Anzeige sind die Angaben gemäß Abs. 1 Z 1 bis 3 samt Unterlagen für die Glaubhaftmachung der Gründe für das konkrete Elementarereignis, wie Hochwasser, Brand und dergleichen, beizubringen.
-(7) Stellt die Bezirksverwaltungsbehörde fest, dass die tatsächliche Ankündigung eines Ausverkaufs gemäß Abs. 1 oder 6 gegen die §§ 1, 1a oder 2 oder den Anhang verstößt, so hat sie, unbeschadet der Bestrafung, dem Gewerbetreibenden unverzüglich die Unterlassung jeder weiteren Ankündigung eines Ausverkaufs gemäß Abs. 1 oder 6 aufzutragen.
+(7) Stellt die Bezirksverwaltungsbehörde fest, dass die tatsächliche Ankündigung eines Ausverkaufs gemäß Abs. 1 oder 6 gegen die §§ 1, 1a oder 2 oder den Anhang verstößt, so hat sie, unbeschadet der Bestrafung, dem Unternehmer unverzüglich die Unterlassung jeder weiteren Ankündigung eines Ausverkaufs gemäß Abs. 1 oder 6 aufzutragen.
 
 ## § 33b
 <!-- {"label":"§ 33b","id":"NOR40152569","since":"2013-07-12","amended_by":"BGBl. I Nr. 112/2013"} -->
@@ -648,7 +676,7 @@ zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwa
 Mit diesem Bundesgesetz werden die Richtlinie 97/7/EG über den Verbraucherschutz bei Vertragsabschlüssen im Fernabsatz, ABl. Nr. L 144 vom 4. Juni 1997, S 19, die Richtlinie 97/55/EG zur Änderung der Richtlinie 84/450/EWG über irreführende Werbung zwecks Einbeziehung der vergleichenden Werbung, ABl. Nr. L 290 vom 23. Oktober 1997, S 18, die Richtlinie 98/27/EG über Unterlassungsklagen zum Schutz der Verbraucherinteressen, ABl. Nr. L 166 vom 11. Juni 1998, S 51, und die Richtlinie 99/34/EG zur Änderung der Richtlinie 85/374/EWG des Rates zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Haftung für fehlerhafte Produkte umgesetzt.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40279752","since":"2026-07-29","amended_by":"BGBl. I Nr. 58/2026"} -->
+<!-- {"label":"Anl. 1","id":"NOR40279754","since":"2026-09-27","amended_by":"BGBl. I Nr. 58/2026"} -->
 
 **Anhang**
 **Geschäftspraktiken, die unter allen Umständen als unlauter gelten**
