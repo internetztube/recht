@@ -46,7 +46,7 @@ language_status: "official"
 § 2. Soweit Vereinbarungen zum Nachteil des Verbrauchers von den Bestimmungen dieses Bundesgesetzes abweichen, sind sie unwirksam.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40279248","since":"2026-07-29","amended_by":"BGBl. I Nr. 59/2026"} -->
+<!-- {"label":"§ 3","id":"NOR40279249","since":"2026-09-27","amended_by":"BGBl. I Nr. 59/2026"} -->
 
 **Begriffsbestimmungen**
 § 3. In diesem Bundesgesetz bezeichnet der Ausdruck
@@ -74,7 +74,7 @@ jeweils einschließlich solcher Dienstleistungen, die nach den Anweisungen des V
 - 15. „akzessorischer Vertrag“ einen Vertrag, mit dem der Verbraucher Waren oder Dienstleistungen erwirbt, die im Zusammenhang mit einem Fern- oder Auswärtsgeschäft stehen und bei dem diese Waren oder Dienstleistungen von dem Unternehmer oder einem Dritten auf der Grundlage einer Vereinbarung zwischen diesem Dritten und dem Unternehmer geliefert oder erbracht werden;
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40279251","since":"2026-07-29","amended_by":"BGBl. I Nr. 59/2026"} -->
+<!-- {"label":"§ 4","id":"NOR40279252","since":"2026-09-27","amended_by":"BGBl. I Nr. 59/2026"} -->
 
 **2. Abschnitt**
 **Informationspflichten**
@@ -146,10 +146,10 @@ jeweils einschließlich solcher Dienstleistungen, die nach den Anweisungen des V
 (3) Der Unternehmer hat dem Verbraucher innerhalb einer angemessenen Frist nach dem Vertragsabschluss, spätestens jedoch mit der Lieferung der Waren oder vor dem Beginn der Dienstleistungserbringung, eine Bestätigung des geschlossenen Vertrags auf einem dauerhaften Datenträger zur Verfügung zu stellen, die die in § 4 Abs. 1 genannten Informationen enthält, sofern er diese Informationen dem Verbraucher nicht schon vor Vertragsabschluss auf einem dauerhaften Datenträger bereitgestellt hat. Gegebenenfalls muss die Vertragsbestätigung auch eine Bestätigung der Zustimmung und Kenntnisnahme des Verbrauchers nach § 18 Abs. 1 Z 11 enthalten.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40162353","since":"2015-07-01"} -->
+<!-- {"label":"§ 8","id":"NOR40279254","since":"2026-09-27","amended_by":"BGBl. I Nr. 59/2026"} -->
 
 **Besondere Erfordernisse bei elektronisch geschlossenen Verträgen**
-§ 8. (1) Wenn ein elektronisch, jedoch nicht ausschließlich im Weg der elektronischen Post oder eines damit vergleichbaren individuellen elektronischen Kommunikationsmittels geschlossener Fernabsatzvertrag den Verbraucher zu einer Zahlung verpflichtet, hat der Unternehmer den Verbraucher, unmittelbar bevor dieser seine Vertragserklärung abgibt, klar und in hervorgehobener Weise auf die in § 4 Abs. 1 Z 1, 4, 5, 14 und 15 genannten Informationen hinzuweisen.
+§ 8. (1) Wenn ein elektronisch, jedoch nicht ausschließlich im Weg der elektronischen Post oder eines damit vergleichbaren individuellen elektronischen Kommunikationsmittels geschlossener Fernabsatzvertrag den Verbraucher zu einer Zahlung verpflichtet, hat der Unternehmer den Verbraucher, unmittelbar bevor dieser seine Vertragserklärung abgibt, klar und in hervorgehobener Weise auf die in § 4 Abs. 1 Z 1, 4, 5, 12a, 14 und 15 genannten Informationen hinzuweisen.
 (2) Der Unternehmer hat dafür zu sorgen, dass der Verbraucher bei der Bestellung ausdrücklich bestätigt, dass die Bestellung mit einer Zahlungsverpflichtung verbunden ist. Wenn der Bestellvorgang die Aktivierung einer Schaltfläche oder die Betätigung einer ähnlichen Funktion erfordert, muss diese Schaltfläche oder Funktion gut lesbar ausschließlich mit den Worten „zahlungspflichtig bestellen“ oder einer gleichartigen, eindeutigen Formulierung gekennzeichnet sein, die den Verbraucher darauf hinweist, dass die Bestellung mit einer Zahlungsverpflichtung gegenüber dem Unternehmer verbunden ist. Kommt der Unternehmer den Pflichten nach diesem Absatz nicht nach, so ist der Verbraucher an den Vertrag oder seine Vertragserklärung nicht gebunden.
 (3) Auf Websites für den elektronischen Geschäftsverkehr ist spätestens bei Beginn des Bestellvorgangs klar und deutlich anzugeben, ob Lieferbeschränkungen bestehen und welche Zahlungsmittel akzeptiert werden.
 (4) Die Abs. 1 bis 3 gelten auch für die in § 1 Abs. 2 Z 8 genannten Verträge. Die Regelungen in Abs. 2 zweiter und dritter Satz gelten auch für die in § 1 Abs. 2 Z 2 und 3 genannten Verträge, sofern diese auf die in Abs. 1 angeführte Weise geschlossen werden.
@@ -380,3 +380,17 @@ Gestaltungshinweise:
 - – Unterschrift des/der Verbraucher(s) (nur bei Mitteilung auf Papier)
 - – Datum
 (*) Unzutreffendes streichen.
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR40279265","since":"2026-09-27","amended_by":"BGBl. I Nr. 59/2026"} -->
+
+**Anhang II**
+**Harmonisierte Mitteilung über das gesetzliche Gewährleistungsrecht**
+(Anm.: Anhang II als PDF dokumentiert)
+
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"NOR40279266","since":"2026-09-27","amended_by":"BGBl. I Nr. 59/2026"} -->
+
+**Anhang III**
+**Harmonisierte Kennzeichnung der gewerblichen Haltbarkeitsgarantie**
+(Anm.: Anhang III als PDF dokumentiert)
