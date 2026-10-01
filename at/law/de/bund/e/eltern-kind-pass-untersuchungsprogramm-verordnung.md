@@ -114,6 +114,12 @@ language_status: "official"
 (6) Diese Untersuchungen sind nicht Voraussetzung für die Weitergewährung des Kinderbetreuungsgeldes in voller Höhe.
 (7) Bei den Untersuchungen ist auf die in dem jeweiligen Alter erreichte Entwicklung des Kindes Bedacht zu nehmen.
 
+## § 13
+<!-- {"label":"§ 13","id":"NOR40281001","since":"2026-10-01","amended_by":"BGBl. II Nr. 287/2026"} -->
+
+**Hörscreening des Kindes**
+§ 13. In der ersten bis spätestens in der 4. Lebenswoche des Kindes ist ein Hörscreening gemäß Anlage B in einer Krankenanstalt vorgesehen.
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40280454","since":"2026-10-01"} -->
 
@@ -125,6 +131,14 @@ language_status: "official"
 
 **Augenfachärztliche Untersuchung des Kindes**
 § 15. Ab dem 22. bis spätestens im 36. Lebensmonat des Kindes ist eine Untersuchung der Augen durch eine Fachärztin / einen Facharzt für Augenheilkunde und Optometrie gemäß Anlage B vorgesehen.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40281002","since":"2026-10-01","amended_by":"BGBl. II Nr. 287/2026"} -->
+
+**4. Abschnitt**
+**In- und Außerkrafttreten**
+§ 16. (1) Diese Verordnung tritt mit 1. Oktober 2026 in Kraft und ist auf Schwangerschaften und Geburten nach dem 30. September 2026 anzuwenden. Diese Verordnung ist auch für Schwangere und Kinder anzuwenden, die bis zu diesem Zeitpunkt vom Anwendungsbereich der Mutter-Kind-Pass-Verordnung 2002 (MuKiPassV), BGBl. II Nr. 470/2001, erfasst waren. Gleichzeitig tritt die Mutter-Kind-Pass-Verordnung 2002 außer Kraft.
+(2) § 13 in der Fassung der Verordnung BGBl. II Nr. 287/2026 tritt mit 1. Oktober 2026 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40280457","since":"2026-10-01"} -->
