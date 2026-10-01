@@ -372,7 +372,7 @@ einen Antrag auf internationalen Schutz oder einen Antrag gemäß Art. 23 Abs. 1
 (5) Familienangehörige im Sinne dieser Bestimmung sind Drittstaatsangehörige, die zu einem Fremden, dem internationaler Schutz zuerkannt worden ist, oder einem Antragsteller in einem Angehörigenverhältnis gemäß Art. 3 Z 9 der Statusverordnung stehen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40278125","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
+<!-- {"label":"§ 36","id":"NOR40278126","since":"2026-10-01","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **5. Abschnitt**
 **Sonderbestimmungen zur Aufrechterhaltung der öffentlichen Ordnung und des Schutzes der inneren Sicherheit**
@@ -381,16 +381,6 @@ einen Antrag auf internationalen Schutz oder einen Antrag gemäß Art. 23 Abs. 1
 (1a) In der Verordnung der Bundesregierung (Abs. 1) ist festzulegen, welche Regelungen der §§ 36a bis 41 während ihrer Gültigkeitsdauer Anwendung finden. Finden während der Gültigkeitsdauer der Verordnung Grenzkontrollen an der Binnengrenze nicht oder nur an bestimmten Abschnitten statt, so ist ausschließlich § 36a anwendbar.
 (2) Die Feststellung, dass die Aufrechterhaltung der öffentlichen Ordnung und der Schutz der inneren Sicherheit gefährdet sind, hat die Bundesregierung gegenüber dem Hauptausschuss des Nationalrates schriftlich zu begründen. Dabei ist besonders auf die Anzahl von Fremden, die einen Antrag auf internationalen Schutz oder auf Einreise gemäß § 35 stellen, und auf jene staatlichen Systeme einzugehen, deren Funktionieren durch die aktuellen Migrationsbewegungen beeinträchtigt wird.
 (3) Die Verordnung nach Abs. 1 kann für eine Gültigkeitsdauer von bis zu sechs Monaten erlassen und höchstens drei Mal um jeweils bis zu sechs Monate verlängert werden.
-
-## § 36a
-<!-- {"label":"§ 36a","id":"NOR40269276","since":"2025-05-24","amended_by":"BGBl. I Nr. 17/2025"} -->
-
-**Anträge auf Einreise gemäß § 35**
-§ 36a. (1) Der Lauf der Frist und die Pflicht zur Entscheidung über Anträge gemäß § 35 sind während der Gültigkeitsdauer einer Verordnung der Bundesregierung nach § 36 Abs. 1 gehemmt, soweit in Abs. 2 nichts anderes bestimmt ist.
-(2) Die Hemmung gemäß Abs. 1 tritt nicht ein, wenn eine Erledigung des Antrags innerhalb von sechs Monaten (§ 73 Abs. 1 AVG) gemäß Art. 8 EMRK (§ 9 Abs. 2 BFA-VG) dringend geboten ist. Die Mitteilung des Bundesamts gemäß § 35 Abs. 4 hat eine Einschätzung zu enthalten, ob diese Voraussetzung zutrifft.
-(3) Die für den Entfall der Hemmung nach Abs. 2 sprechenden Gründe sind bereits in dem Antrag auf Einreise gemäß § 35 genau zu bezeichnen. Auf gesonderten Antrag des Fremden hat die Vertretungsbehörde binnen acht Wochen mit Feststellungsbescheid zu entscheiden, ob die Voraussetzungen des Abs. 2 erster Satz vorliegen. Ein solcher Antrag, eine gegen dessen Zurück- oder Abweisung erhobene Beschwerde und eine wegen dessen nicht rechtzeitiger Erledigung erhobene Säumnisbeschwerde werden gegenstandslos, sobald über den Antrag auf Einreise gemäß § 35 entschieden ist.
-(4) Die Minderjährigkeit der Person, von welcher der Status des Asyl- oder subsidiär Schutzberechtigten im Familienverfahren (§ 34) abgeleitet werden soll (§ 35 Abs. 5 erster Fall), ist anhand des Zeitpunktes der Stellung des Antrages gemäß § 35 zu beurteilen.
-(5) Dem Antragsteller ist anlässlich der Antragstellung ein Merkblatt insbesondere zu den Rechtsfolgen gemäß Abs. 1 und 2 sowie zu der ihn treffenden Obliegenheit und seinem Antragsrecht gemäß Abs. 3 oder § 75 Abs. 28 in einer ihm verständlichen Sprache zu übergeben. Dieses Merkblatt ist in jenen Sprachen bereitzuhalten, von denen anzunehmen ist, dass die Antragsteller sie verstehen.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40180789","since":"2016-05-21","amended_by":"BGBl. I Nr. 24/2016"} -->
