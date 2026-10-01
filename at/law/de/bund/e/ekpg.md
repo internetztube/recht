@@ -226,6 +226,8 @@ gegenüber dem für das Gesundheitswesen zuständigen Bundesminister/ der für d
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40254560","since":"2026-10-01"} -->
 
+**5. Abschnitt**
+**Schlussbestimmungen**
 **Umsetzung der eEKP-Anwendung**
 § 11. (1) Der Dachverband hat im übertragenen Wirkungsbereich die eEKPAnwendung umzusetzen und laufend bereitzustellen.
 (2) Bei der Vollziehung des Abs. 1 ist der Dachverband an die Weisungen des für das Gesundheitswesen zuständigen Bundesministers/ der für das Gesundheitswesen zuständigen Bundesministerin gebunden.
