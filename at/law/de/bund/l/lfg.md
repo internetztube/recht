@@ -306,7 +306,7 @@ der von der ausführenden Festlegung umfassten Luftfahrzeuge sowie die genaue Be
 (7) Die gemäß Abs. 1, 2 und 5 abgeschlossenen Vereinbarungen sind gemäß Art. 83bis (b) AIZ im Falle von Rahmenvereinbarungen vom Bundesminister für Verkehr, Innovation und Technologie und in allen anderen Fällen von der Austro Control GmbH entweder dem Rat der Internationalen Zivilluftfahrtorganisation zur Registrierung mitzuteilen oder den Behörden eines anderen betroffenen Vertragsstaates oder anderer betroffener Vertragsstaaten bekannt zu geben.
 
 ## § 24f
-<!-- {"label":"§ 24f","id":"NOR40236145","since":"2021-08-01","amended_by":"BGBl. I Nr. 151/2021"} -->
+<!-- {"label":"§ 24f","id":"NOR40280129","since":"2026-10-01","amended_by":"BGBl. I Nr. 80/2026"} -->
 
 **4. Abschnitt**
 **Unbemannte Luftfahrzeuge**
@@ -318,7 +318,7 @@ der von der ausführenden Festlegung umfassten Luftfahrzeuge sowie die genaue Be
 (3) Die Bewilligung gemäß Abs. 2 ist insoweit bedingt, befristet und mit Auflagen zu erteilen, als dies im Interesse der Sicherheit der Luftfahrt oder zur Vermeidung einer Lärmbelästigung erforderlich ist. Die Bewilligung ist zu widerrufen, wenn einer der Bewilligungsvoraussetzungen nicht oder nicht mehr gegeben ist oder gegen Auflagen verstoßen worden ist. Bewilligungen oder Zertifizierungen, die von einem Mitgliedstaat der europäischen Union oder einem durch zwischenstaatliche Vereinbarung gleichgestellten Staat ausgestellt worden sind, sind von der Austro Control GmbH oder der auf Grund einer Übertragung gemäß § 140b zuständigen Behörde anzuerkennen, soweit in dem jeweiligen Staat zumindest die gleichen Lufttüchtigkeits- und Betriebstüchtigkeitsanforderungen gestellt werden.
 (4) Die Bestimmungen des § 13 und § 17 sowie die für Luftfahrzeuge geltenden Bestimmungen über die Haftung und Versicherung gemäß den §§ 146 bis 168 sind anzuwenden. Weiters ist § 136 anzuwenden, wobei das unbemannte Luftfahrzeug der Klasse 1 als Zivilluftfahrzeug im Sinne dieser Bestimmung gilt. Die Bestimmung des § 171 ist sinngemäß anzuwenden.
 (5) Etwaige vom Bundesminister für Verkehr, Innovation und Technologie in einer Verordnung gemäß § 124 erlassene Bestimmungen über den Betrieb von unbemannten Luftfahrzeugen der Klasse 1 bleiben unberührt.
-(6) Der Betrieb eines unbemannten Luftfahrzeuges der Klasse 1 innerhalb von Sicherheitszonen bei Militärflugplätzen ist nur mit Bewilligung des Bundesministers für Landesverteidigung und Sport zulässig. Diese Bewilligung ist insoweit bedingt, befristet oder mit Auflagen zu erteilen, als dies im Interesse der Sicherheit der Luftfahrt bzw. im Interesse der Landesverteidigung erforderlich ist. Die Bewilligung ist zu widerrufen, wenn einer der Bewilligungsvoraussetzungen nicht oder nicht mehr gegeben ist oder gegen Auflagen verstoßen worden ist.
+(Anm.: Abs. 6 aufgehoben durch Z 19, BGBl. I Nr. 80/2026)
 
 ## § 24g
 <!-- {"label":"§ 24g","id":"NOR40236146","since":"2021-08-01","amended_by":"BGBl. I Nr. 151/2021"} -->
@@ -341,7 +341,7 @@ der von der ausführenden Festlegung umfassten Luftfahrzeuge sowie die genaue Be
 § 24i. Abweichend von § 24g Abs. 2 dürfen unbemannte Wetter- und Forschungsballone nach Maßgabe der vom Bundesminister für Verkehr, Innovation und Technologie diesbezüglich unter Bedachtnahme auf das öffentliche Interesse der Sicherheit der Luftfahrt in einer Verordnung gemäß § 124 erlassenen Bestimmungen betrieben werden. Die für selbständig im Fluge verwendbares Luftfahrtgerät geltenden Bestimmungen über die Haftung und Versicherung gemäß den §§ 146 bis 168 sind für unbemannte Wetter- und Forschungsballone anzuwenden.
 
 ## § 24j
-<!-- {"label":"§ 24j","id":"NOR40280130","since":"2026-09-01","amended_by":"BGBl. I Nr. 80/2026"} -->
+<!-- {"label":"§ 24j","id":"NOR40280183","since":"2026-10-01","amended_by":"BGBl. I Nr. 80/2026"} -->
 
 **Unionsrechtliche Bestimmungen**
 § 24j. (1) Soweit Bestimmungen über die Lufttüchtigkeit, die Lärmzulässigkeit, die Aufrechterhaltung der Lufttüchtigkeit, den Flugbetrieb, die Konstruktion, die Herstellung sowie Piloten von unbemannten Luftfahrzeugen bzw. unbemannten Luftfahrzeugsystemen in der Verordnung (EU) 2018/1139 sowie in den Verordnungen (EU) Nr. 748/2012 und (EU) Nr. 1321/2014, in der Durchführungsverordnung (EU) Nr. 923/2012 zur Festlegung gemeinsamer Luftverkehrsregeln und Betriebsvorschriften für Dienste und Verfahren der Flugsicherung, ABl. Nr. L 281 vom 13.10.2012 S. 1, in der delegierten Verordnung (EU) 2019/945 über unbemannte Luftfahrzeugsysteme und Drittlandsbetreiber unbemannter Luftfahrzeugsysteme, ABl. Nr. L 152 vom 11.6.2019 S. 1, in der Durchführungsverordnung (EU) 2019/947 über die Vorschriften und Verfahren für den Betrieb unbemannter Luftfahrzeuge, ABl. Nr. L 152 vom 11.6.2019 S. 45, und in anderen delegierten Rechtsakten und Durchführungsrechtsakten zur Verordnung (EU) 2018/1139 festgelegt sind, sind diese in der jeweils geltenden Fassung verbindlich. Zuständige nationale Behörde sowie die notifizierende Behörde und die Marktüberwachungsbehörde im Sinne dieser Bestimmungen ist die Austro Control GmbH oder eine auf Grund einer Übertragung gemäß § 140b zuständige Behörde. Genehmigungen, die aufgrund der unionsrechtlichen Regelungen erteilt werden, sind insoweit bedingt, befristet oder mit Auflagen zu erteilen, als dies im Interesse der Sicherheit der Luftfahrt erforderlich ist und nicht Unionsrecht anwendbar ist oder entgegensteht. Diese Genehmigungen sind zu widerrufen, wenn eine der Bewilligungsvoraussetzungen nicht oder nicht mehr vorliegt oder gegen Auflagen oder Verpflichtungen verstoßen worden ist, insoweit nicht Unionsrecht anwendbar ist. Gemäß Art. 2 Abs. 6 der Verordnung (EU) 2018/1139 wird festgelegt, dass die unionsrechtlichen Regelungen über die Anforderungen an die Konstruktion und Herstellung unbemannter Luftfahrzeugsysteme sowie über die Vorschriften und Verfahren für den Betrieb unbemannter Luftfahrzeugsysteme anzuwenden sind, insoweit die unbemannten Luftfahrzeugsysteme für den Such- und Rettungsdienst, im Dienste der Brandbekämpfung und der Katastrophenhilfe sowie für Tätigkeiten oder Dienste für das Zollamt Österreich und das Amt für Betrugsbekämpfung eingesetzt werden.
@@ -366,6 +366,12 @@ der von der ausführenden Festlegung umfassten Luftfahrzeuge sowie die genaue Be
 
 **Persönlichkeitsrechte und Datenschutz**
 § 24l. Die Zulässigkeit bzw. Genehmigung des Betriebes von unbemannten Luftfahrzeugen der Klasse 1 und 2 gemäß den §§ 24f bis 24k entbinden die Betreiber bzw. Piloten nicht von ihrer Verpflichtung zur Wahrung der Persönlichkeitsrechte Dritter, wie zB zum Schutz personenbezogener Daten nach den Art. 5 ff der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1.
+
+## § 24m
+<!-- {"label":"§ 24m","id":"NOR40280184","since":"2026-10-01","amended_by":"BGBl. I Nr. 80/2026"} -->
+
+**Sicherheitszonen bei Militärflugplätzen**
+§ 24m. Der Betrieb unbemannter Luftfahrzeuge in Sicherheitszonen bei Militärflugplätzen ist nur mit Zustimmung der örtlich zuständigen Militärflugleitung zulässig.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40151574","since":"2013-10-01","amended_by":"BGBl. I Nr. 108/2013"} -->
