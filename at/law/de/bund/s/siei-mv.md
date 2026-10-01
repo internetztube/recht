@@ -55,7 +55,7 @@ zu erfassen. Die „für die Inanspruchnahme spezifischen sonstigen verfügbaren
 (5) Die Meldepositionen 4.4.1, 4.4.2 und 4.5.1 der Anlage in der Fassung der Verordnung BGBl. II Nr. 264/2026 treten mit 1. Oktober 2026 in Kraft und sind erstmalig auf Meldungen zum Stichtag 31. Dezember 2026 anzuwenden. Die Meldeposition 4.2.3 der Anlage in der Fassung der Verordnung BGBl. II Nr. 144/2024 tritt mit Ablauf des 30. September 2026 außer Kraft und ist letztmalig auf Meldungen zum Stichtag 31. Dezember 2025 anzuwenden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40262388","since":"2024-06-08","amended_by":"BGBl. II Nr. 144/2024"} -->
+<!-- {"label":"Anl. 1","id":"NOR40280651","since":"2026-10-01","amended_by":"BGBl. II Nr. 264/2026"} -->
 
 **Anlage**
 **zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) über die Meldungen von Sicherungseinrichtungen (Sicherungseinrichtungen-Meldeverordnung – SiEi-MV)**
@@ -77,14 +77,14 @@ zu erfassen. Die „für die Inanspruchnahme spezifischen sonstigen verfügbaren
 | 4.2 | Angewandte Liquiditätsindikatoren |
 | 4.2.1 | Mindestliquiditätsquote (LCR) |
 | 4.2.2 | Strukturelle Liquiditätsquote (NSFR) |
-| 4.2.3 | Sonstige Liquiditätsquote |
+| (Anm.: 4.2.3 aufgehoben durch Z 2, BGBl. II Nr. 264/2026) |
 | 4.3 | Angewandte Indikatoren zur Qualität der Aktiva |
 | 4.3.1 | Quote notleidender Kredite (NPL-Quote) |
 | 4.4 | Angewandte Indikatoren zu Geschäftsmodell und Geschäftsleitung |
-| 4.4.1 | Verhältnis der risikogewichteten Aktiva (RWA) zur Summe der Aktiva |
-| 4.4.2 | Vermögensrendite (RoA) |
+| 4.4.1 | Verhältnis des Gesamtrisikobetrages (TREA) zu den Gesamtaktiva |
+| 4.4.2 | Gesamtkapitalrendite (RoA) |
 | 4.5 | Angewandte Indikatoren zum potentiellen Verlust für die Einlagensicherung |
-| 4.5.1 | Verhältnis der unbelasteten Aktiva zu den gedeckten Einlagen |
+| 4.5.1 | Verhältnis der gedeckten Einlagen zu den unbelasteten Vermögenswerten |
 | 5. | ZUSÄTZLICHE INDIKATOREN | Kategorie | Beschreibung | Gewichtung | Anmerkungen |
 | 5.1 | Zusätzlicher Indikator 1 |
 | B.2 Informationen im Zusammenhang mit der Ermittlung der Risikogewichtung zur Berechnung der Beiträge und Sonderbeiträge gemäß 3. Hauptstück 2. Abschnitt ESAEG |
