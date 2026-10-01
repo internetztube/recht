@@ -138,7 +138,7 @@ Hat der verhinderte Elternteil bereits Kinderbetreuungsgeld für dieses Kind bez
 (3) Der Anspruch auf Leistungen nach diesem Bundesgesetz ruht, sofern Anspruch auf ausländische Familienleistungen besteht, in der Höhe der ausländischen Leistungen. Der Differenzbetrag zwischen den ausländischen Familienleistungen und den Leistungen nach diesem Bundesgesetz wird nach Ende der ausländischen Familienleistungen auf die laufenden Leistungen nach diesem Bundesgesetz angerechnet. Das Ruhen und die Anrechnung erfolgen jedoch jeweils nur in der Höhe, in der sie nicht bereits eine andere österreichische Familienleistung zum Ruhen gebracht und auf diese angerechnet wurden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40254080","since":"2024-01-01","amended_by":"BGBl. I Nr. 82/2023"} -->
+<!-- {"label":"§ 7","id":"NOR40254086","since":"2026-10-01","amended_by":"BGBl. I Nr. 82/2023"} -->
 
 **Eltern-Kind-Pass-Untersuchungen**
 § 7. (1) Im Zusammenhang mit der Geburt eines Kindes sowie der Gewährung des Kinderbetreuungsgeldes hat der für das Gesundheitswesen zuständige Bundesminister im Einvernehmen mit der für Familienagenden zuständigen Bundesministerin ein Eltern-Kind-Pass-Untersuchungsprogramm für die Schwangere und das Kind mittels Verordnung festzulegen und einen Eltern-Kind-Pass aufzulegen. Die Verordnung hat den Umfang, die Art und den Zeitpunkt der ärztlichen Untersuchungen und der Hebammenberatungen festzulegen, wobei auf den jeweiligen Stand der medizinischen Erkenntnisse zur Sicherung der Gesundheit der Schwangeren und des Kindes Bedacht zu nehmen ist. Für den Nachweis der ärztlichen Untersuchungen hat der Eltern-Kind-Pass einen entsprechenden Vordruck zu enthalten.
@@ -149,12 +149,6 @@ Hat der verhinderte Elternteil bereits Kinderbetreuungsgeld für dieses Kind bez
 - 1. die Vornahme oder der Nachweis der Untersuchungen nur aus Gründen, die nicht von den Eltern zu vertreten sind, unterbleibt oder
 - 2. die jeweiligen Nachweise bis spätestens zur Vollendung des 18. Lebensmonates des Kindes nachgebracht werden.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 53/2016)
-
-## § 7a
-<!-- {"label":"§ 7a","id":"NOR40254085","since":"2024-01-01","amended_by":"BGBl. I Nr. 82/2023"} -->
-
-**Sonstige Beratungen**
-§ 7a. Im Zusammenhang mit der Geburt eines Kindes können mittels Verordnung gemäß § 7 Abs. 1 weitere Beratungsleistungen für Schwangerschaft, Geburt und Elternschaft (zB Eltern-, Gesundheits- oder Ernährungsberatung) vorgesehen werden.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40182283","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
@@ -292,7 +286,7 @@ Die Berechnung des fiktiven Wochengeldes nach Z 3 und 4 erfolgt mit der Maßgabe
 (8) Der Anspruch auf Kinderbetreuungsgeld endet spätestens mit Ablauf jenes Tages, welcher der Geburt eines weiteren Kindes bzw. der Adoption (In-Pflege-Nahme) eines jüngeren Kindes vorangeht. Endet der Anspruch für das weitere Kind vorzeitig, lebt der Anspruch für jenes Kind, für welches davor Kinderbetreuungsgeld bezogen wurde, wieder auf.
 
 ## § 24c
-<!-- {"label":"§ 24c","id":"NOR40255888","since":"2024-01-01","amended_by":"BGBl. I Nr. 115/2023"} -->
+<!-- {"label":"§ 24c","id":"NOR40255889","since":"2026-10-01","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Eltern-Kind-Pass-Untersuchungen**
 § 24c. (1) Anspruch auf Kinderbetreuungsgeld in voller Höhe besteht nur, sofern
@@ -311,7 +305,7 @@ Die Berechnung des fiktiven Wochengeldes nach Z 3 und 4 erfolgt mit der Maßgabe
 (3) Ist ein Elternteil aufgrund eines unabwendbaren und unvorhersehbaren Ereignisses, dessen Dauer den Wegfall des gemeinsamen Haushaltes mit dem Kind bewirkt, am Bezug des Kinderbetreuungsgeldes als Ersatz des Erwerbseinkommens für dieses Kind verhindert, so verlängert sich die Bezugsdauer des anderen Elternteiles im Zeitraum der Verhinderung auf Antrag um die Anzahl der Verhinderungstage, maximal aber um 61 Tage. Das Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens entspricht im Verlängerungszeitraum der Höhe der Sonderleistung gemäß Abs. 1. § 5c Abs. 1 ist sinngemäß anzuwenden.
 
 ## § 24e
-<!-- {"label":"§ 24e","id":"NOR40254083","since":"2024-01-01","amended_by":"BGBl. I Nr. 82/2023"} -->
+<!-- {"label":"§ 24e","id":"NOR40254088","since":"2026-10-01","amended_by":"BGBl. I Nr. 82/2023"} -->
 
 **Anzuwendende Bestimmungen**
 § 24e. § 1, § 2 Abs. 6 bis 8, § 4, § 4a, § 5b, § 6, § 7 Abs. 1, § 7a, § 8, § 8a Abs. 1 sowie Abschnitte 5a bis 12 sind neben dem pauschalen Kinderbetreuungsgeld als Konto auch auf das Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens anzuwenden. Ein Umstieg von Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens auf das pauschale Kinderbetreuungsgeld als Konto oder umgekehrt ist ausgenommen im Fall des § 26a dritter Satz nicht möglich. Abweichend von § 42 gilt das Kinderbetreuungsgeld nach diesem Abschnitt als Einkommen des beziehenden Elternteiles und mindert dessen Unterhaltsansprüche.
@@ -434,25 +428,6 @@ Dabei sind die §§ 72 bis 74 des Bundeshaushaltsgesetzes 2013 (BHG 2013), BGBl.
 **Besondere Umstände**
 § 34. (1) Ist der Bezugsberechtigte handlungsunfähig, so ist die Leistung dessen gesetzlichem Vertreter oder dessen Bevollmächtigtem zur Verwendung für das Kind, für welches Kinderbetreuungsgeld bezogen wird, auszuzahlen.
 (2) Ist der Bezugsberechtigte trunk-, spiel- oder rauschgiftsüchtig, so kann die Leistung verlässlichen Familienangehörigen oder der Aufenthaltsgemeinde zur Verwendung für das Kind, für das Kinderbetreuungsgeld bezogen wird, ausgezahlt werden.
-
-## § 35
-<!-- {"label":"§ 35","id":"NOR40254084","since":"2024-01-01","amended_by":"BGBl. I Nr. 82/2023"} -->
-
-**Abschnitt 9**
-**Eltern-Kind-Pass-Verfahren**
-§ 35. (1) Die gemäß § 7 vorgesehenen ärztlichen Untersuchungen sind von den Trägern der gesetzlichen Krankenversicherung durchzuführen, und zwar
-- 1. bei Personen, die in der gesetzlichen Krankenversicherung pflichtversichert oder freiwillig versichert sind, vom Träger dieser Krankenversicherung, bei mehrfacher Krankenversicherung von dem Versicherungsträger, der zuerst in Anspruch genommen wird;
-- 2. bei Personen, für die als Angehörige ein Anspruch auf Leistungen der gesetzlichen Krankenversicherung besteht, von dem Versicherungsträger, gegen den sich dieser Leistungsanspruch richtet;
-- 3. bei allen übrigen Personen von der Österreichischen Gesundheitskasse.
-(2) Für die Durchführung der Untersuchungen kommen insbesondere Vertragsärzte, Einrichtungen der Vertragsärzte oder sonstige Vertragspartner, Schwangeren- oder Mütter- und Elternberatungsstellen der Länder oder eigene Einrichtungen der Krankenversicherungsträger in Betracht.
-(3) Zwischen dem Dachverband der Sozialversicherungsträger und der Österreichischen Ärztekammer mit Vollmacht und mit Zustimmung der Ärztekammern in den Bundesländern ist ein Gesamtvertrag abzuschließen, der die Durchführung der gemäß § 7 vorgesehenen ärztlichen Untersuchungen und die Vergütung der ärztlichen Leistungen regelt. Der Gesamtvertrag bedarf nicht der Zustimmung der Träger der gesetzlichen Krankenversicherung. Die Bestimmungen der §§ 338 bis 351 ASVG, des § 181 BSVG, des § 193 GSVG und des § 128 B-KUVG gelten sinngemäß. Der Gesamtvertrag bedarf zu seiner Gültigkeit der Genehmigung der Bundesministerin für Gesundheit im Einvernehmen mit der Bundesministerin für Familien und Jugend. Die Genehmigung ist zu versagen, wenn die im Vertrag vorgesehene Vergütung der ärztlichen Leistungen, gemessen an der Vergütung vergleichbarer Leistungen in der gesetzlichen Krankenversicherung, unangemessen ist. Bis zum Abschluss eines neuen Vertrages gilt der bezugnehmend auf § 39e Abs. 6 FLAG 1967 in der am 31. Dezember 2001 geltenden Fassung abgeschlossene Gesamtvertrag weiter.
-(3a) Zwischen dem Dachverband der Sozialversicherungsträger und dem Österreichischen Hebammengremium ist ein Gesamtvertrag abzuschließen, der die Durchführung der gemäß § 7 vorgesehenen Hebammenberatung und deren Vergütung regelt. Der Gesamtvertrag bedarf nicht der Zustimmung der Träger der gesetzlichen Krankenversicherung. Die Bestimmungen des § 349 ASVG, des § 181 BSVG, des § 193 GSVG und des § 128 B-KUVG gelten sinngemäß. Der Gesamtvertrag bedarf zu seiner Gültigkeit der Genehmigung der Bundesministerin für Gesundheit im Einvernehmen mit der Bundesministerin für Familien und Jugend. Die Genehmigung ist zu versagen, wenn die im Vertrag vorgesehene Vergütung, gemessen an der Vergütung vergleichbarer Leistungen in der gesetzlichen Krankenversicherung, unangemessen ist. Bis zum Abschluss einer entsprechenden Vereinbarung gilt § 131b ASVG sinngemäß.
-(4) Die Kosten für die gemäß § 7 vorgesehenen ärztlichen Untersuchungen sind für die im Abs. 1 Z 3 genannten Personen zur Gänze vom Ausgleichsfonds für Familienbeihilfen zu tragen; für die übrigen Personen sind die Untersuchungskosten zu zwei Dritteln vom Ausgleichsfonds für Familienbeihilfen und zu einem Drittel von den Trägern der gesetzlichen Krankenversicherung zu tragen. Die vom Ausgleichsfonds für Familienbeihilfen zu tragenden Kosten sind gegen Rechnungslegung dem Dachverband der Sozialversicherungsträger zu überweisen, welcher die Aufteilung auf die einzelnen Träger der gesetzlichen Krankenversicherung vorzunehmen hat. Der vom Ausgleichsfonds für Familienbeihilfen zu leistende Kostenersatz kann pauschaliert werden. Auf den Kostenersatz können angemessene Vorschüsse geleistet werden.
-(5) Die gemäß § 7 vorgesehenen ärztlichen Untersuchungen können bei den im § 2 Abs. 1 Z 2 B-KUVG genannten Personen und deren Angehörigen, für die Krankenfürsorge seitens einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers vorgesehen ist, auch von dieser durchgeführt werden. Die Kosten für die Untersuchungen werden den Krankenfürsorgeeinrichtungen zu zwei Dritteln vom Ausgleichsfonds für Familienbeihilfen ersetzt, soweit sie die zwischen dem Dachverband der Sozialversicherungsträger und der Österreichischen Ärztekammer vereinbarten Untersuchungskosten nicht überschreiten (Abs. 3). Der vom Ausgleichsfonds für Familienbeihilfen zu leistende Kostenersatz kann pauschaliert werden. Auf den Kostenersatz können angemessene Vorschüsse geleistet werden.
-(6) Die Kosten für den Eltern-Kind-Pass (§ 7) sind vom Ausgleichsfonds für Familienbeihilfen zu tragen.
-(7) Die Bundesministerin für Gesundheit und die Bundesministerin für Familien und Jugend sowie von diesen beauftragte Experten sind im Sinne des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, zur Ermittlung und Verarbeitung von persönlichen gesundheitsbezogenen Daten von Müttern und Kindern im Zusammenhang mit dem Eltern-Kind-Pass-Untersuchungsprogramm ermächtigt. Dabei können zum ausschließlichen Zweck der Evaluierung Auskünfte über die Eltern-Kind-Pass-Untersuchungen einschließlich der Vorlage des Eltern-Kind-Passes verlangt werden. Eine Weitergabe personenbezogener Daten ist untersagt.
-(8) Der Dachverband der Sozialversicherungsträger hat auf Verlangen die in seinem Wirkungsbereich befindlichen Daten betreffend das Eltern-Kind-Pass-Untersuchungsprogramm der Bundesministerin für Gesundheit und der Bundesministerin für Familien und Jugend oder von diesen Bundesministerinnen beauftragten Experten für den ausschließlichen Zweck der Evaluierung des Eltern-Kind-Pass-Untersuchungsprogrammes zur Verfügung zu stellen. Eine Weitergabe personenbezogener Daten ist untersagt.
-(9) Die Träger der gesetzlichen Krankenversicherung haben Personen gemäß § 35 Abs. 1 Beratungen mit einer Hebamme gemäß § 7 Abs. 1 insbesondere durch Vertragshebammen zu ermöglichen. Die Kosten für die Beratungen sind zu zwei Dritteln vom Familienlastenausgleichsfonds und zu einem Drittel von den Trägern der gesetzlichen Krankenversicherung zu tragen. Die vom Familienlastenausgleichsfonds zu tragenden Kosten sind dem Dachverband der Sozialversicherungsträger gegen Rechnungslegung zu überweisen.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40210512","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
