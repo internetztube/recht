@@ -100,7 +100,7 @@ language_status: "official"
 (Anm.: Abs. 2 bis 6 aufgehoben durch Art. 1 Z 2, BGBl. I Nr. 51/2018)
 
 ## § 5c
-<!-- {"label":"§ 5c","id":"NOR40244230","since":"2022-08-01","amended_by":"BGBl. I Nr. 70/2022"} -->
+<!-- {"label":"§ 5c","id":"NOR40279617","since":"2026-10-01","amended_by":"BGBl. I Nr. 59/2026"} -->
 
 **Rücktrittsrecht**
 § 5c. (1) Der Versicherungsnehmer kann vom Versicherungsvertrag innerhalb von 14 Tagen, bei Lebensversicherungen innerhalb von 30 Tagen, ohne Angabe von Gründen zurücktreten.
@@ -117,7 +117,10 @@ Die Rücktrittsbelehrung genügt jedenfalls diesen Anforderungen, wenn das Muste
 (4) Der Rücktritt ist in geschriebener Form gegenüber dem Versicherer zu erklären. § 45 Abs. 1 Z 2 bleibt unberührt. Die Rücktrittsfrist ist gewahrt, wenn die Rücktrittserklärung innerhalb der Frist abgesendet wird.
 (5) Das Rücktrittsrecht erlischt spätestens einen Monat nach Zugang des Versicherungsscheins einschließlich einer Belehrung über das Rücktrittsrecht. Abs. 3 letzter Satz ist anzuwenden.
 (6) Hat der Versicherer vorläufige Deckung gewährt, so gebührt ihm die der Dauer der Deckung entsprechende Prämie.
-(7) Die vorstehenden Absätze gelten nicht für Versicherungsverträge über Großrisiken gemäß § 5 Z 34 VAG 2016.
+(7) Die vorstehenden Absätze gelten nicht
+- 1. für Versicherungsverträge über Großrisiken gemäß § 5 Z 34 VAG 2016;
+- 2. für im Fernabsatz geschlossene Versicherungsverträge von Verbrauchern im Sinne des § 1a Fern- und Auswärtsgeschäfte-Gesetzes (FAGG), BGBl. I Nr. 33/2014, es sei denn, es handelt sich um eine Lebensversicherung.
+Auf Verträge nach Z 2 sind § 13a, § 18b und § 18c FAGG anzuwenden, auf Lebensversicherungen nur § 13a FAGG.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40138451","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
