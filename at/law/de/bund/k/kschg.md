@@ -132,6 +132,34 @@ language_status: "official"
 **Verbindlichkeit von Gewinnzusagen**
 § 5c. Unternehmer, die Gewinnzusagen oder andere vergleichbare Mitteilungen an bestimmte Verbraucher senden und durch die Gestaltung dieser Zusendungen den Eindruck erwecken, daß der Verbraucher einen bestimmten Preis gewonnen habe, haben dem Verbraucher diesen Preis zu leisten; er kann auch gerichtlich eingefordert werden.
 
+## § 5d
+<!-- {"label":"§ 5d","id":"NOR40279532","since":"2026-10-01","amended_by":"BGBl. I Nr. 60/2026"} -->
+
+**Europäisches Formular für Reparaturinformationen**
+§ 5d. (1) Reparaturbetriebe können Verbrauchern das Europäische Formular für Reparaturinformationen (Anhang I) zur Verfügung stellen.
+(2) Ein Reparaturbetrieb im Sinne dieser Bestimmung ist jede natürliche oder juristische Person, die im Zusammenhang mit ihrer gewerblichen, geschäftlichen, handwerklichen oder beruflichen Tätigkeit eine Reparaturdienstleistung erbringt. Dazu gehören Hersteller und Verkäufer, die Reparaturdienstleistungen erbringen, sowie Reparaturdienstleister, unabhängig davon, ob sie mit Herstellern oder Verkäufern verbunden sind oder nicht.
+(3) Stellt ein Reparaturbetrieb einem Verbraucher ein Europäisches Formular für Reparaturinformationen zur Verfügung, dann hat der Reparaturbetrieb folgende Vorgaben einzuhalten:
+- 1. Der Reparaturbetrieb hat das Europäische Formular für Reparaturinformationen auf einem dauerhaften Datenträger und innerhalb einer angemessenen Frist nach der Anfrage und bevor der Verbraucher durch einen Vertrag über die Erbringung von Reparaturdienstleistungen gebunden ist zur Verfügung zu stellen.
+- 2. Der Reparaturbetrieb hat das Europäische Formular für Reparaturinformationen kostenlos zur Verfügung zu stellen. Nur wenn eine Diagnosedienstleistung, sei es vor Ort oder im Rahmen einer Fernüberprüfung, erforderlich ist, um die Art des Defekts und die Art der Reparatur zu bestimmen und die Kosten für die Reparatur zu schätzen, kann der Reparaturbetrieb vom Verbraucher verlangen, dass dieser die erforderlichen Kosten für diese Dienstleistung trägt. Unbeschadet der Anforderungen des Fern- und Auswärtsgeschäfte-Gesetzes und des § 5a hat der Reparaturbetrieb den Verbraucher vorab über die Kosten der Diagnosedienstleistung zu informieren.
+- 3. Im Europäischen Formular für Reparaturinformationen sind die folgenden Bedingungen für die Reparatur klar und verständlich anzugeben:
+  - a) die Identität des Reparaturbetriebs,
+  - b) die Anschrift, an der der Reparaturbetrieb niedergelassen ist, sowie seine Telefonnummer und EMail-Adresse und gegebenenfalls andere Online-Kommunikationsmittel, die es dem Verbraucher ermöglichen, schnell, effizient und auf zugängliche Weise mit dem Reparaturbetrieb Kontakt aufzunehmen und mit ihm zu kommunizieren,
+  - c) die zu reparierende Ware,
+  - d) die Art des Defekts und die Art der vorgeschlagenen Reparatur,
+  - e) der Preis oder, falls der Preis vernünftigerweise nicht im Voraus berechnet werden kann, die Art und Weise, wie der Preis berechnet wird, und der Höchstpreis für die Reparatur,
+  - f) die Dauer der Reparatur,
+  - g) die Verfügbarkeit vorübergehender Ersatzwaren während der Reparatur und gegebenenfalls die Kosten des vorübergehenden Ersatzes für den Verbraucher,
+  - h) der Ort, an dem der Verbraucher die Ware zur Reparatur übergibt,
+  - i) gegebenenfalls die Verfügbarkeit der vom Reparaturbetrieb angebotenen Nebenleistungen, wie Entfernung, Montage und Transport, und gegebenenfalls die Aufstellung der Kosten dieser Dienstleistungen für den Verbraucher,
+  - j) die Gültigkeitsdauer des Europäischen Formulars für Reparaturinformationen sowie
+  - k) gegebenenfalls zusätzliche Informationen.
+- 4. Der Reparaturbetrieb darf die im Europäischen Formular für Reparaturinformationen angegebenen Bedingungen für die Reparatur während eines Zeitraums von 30 Kalendertagen ab dem Tag, an dem das Formular einem Verbraucher zur Verfügung gestellt wurde, nicht ändern. Der Reparaturbetrieb und der Verbraucher können eine längere Gültigkeitsdauer für das Europäische Formular für Reparaturinformationen vereinbaren. Wenn der Verbraucher innerhalb der Gültigkeitsdauer die Bedingungen, die in dem Europäischen Formular für Reparaturinformationen festgelegt sind, akzeptiert, kommt der Vertrag über die Reparaturdienstleistung mit dem darin angegebenen Inhalt zustande.
+(4) Hat der Reparaturbetrieb dem Verbraucher ein vollständiges und korrektes Europäisches Formular für Reparaturinformationen zur Verfügung gestellt, so gelten folgende Anforderungen als erfüllt:
+- 1. Informationspflichten in Bezug auf die wesentlichen Merkmale der Reparaturdienstleistung gemäß § 5a Abs. 1 Z 1 KSchG, § 4 Abs. 1 Z 1 des Fern- und Auswärtsgeschäfte-Gesetzes (FAGG) und § 22 Abs. 1 Z 10 des Dienstleistungsgesetzes (DLG),
+- 2. Informationspflichten in Bezug auf die Identität des Reparaturbetriebs und die Kontaktdaten gemäß § 5a Abs. 1 Z 2 KSchG, § 4 Abs. 1 Z 2 und 3 lit. a FAGG, § 22 Abs. 1 Z 1 DLG sowie § 5 Abs. 1 Z 1 bis 3 des E-Commerce-Gesetzes,
+- 3. Informationspflichten in Bezug auf den Preis gemäß § 5a Abs. 1 Z 3 KSchG, § 4 Abs. 1 Z 4 und 5 FAGG sowie § 22 Abs. 1 Z 9 und Abs. 3 Z 1 DLG und
+- 4. Informationspflichten in Bezug auf die Modalitäten der Leistung und den Zeitpunkt der Erbringung der Reparaturdienstleistung gemäß § 5a Abs. 1 Z 4 KSchG und § 4 Abs. 1 Z 7 FAGG.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40274264","since":"2026-01-01","amended_by":"BGBl. I Nr. 110/2025"} -->
 
@@ -241,6 +269,38 @@ language_status: "official"
 (2) Hat der Hersteller einer Sache dem Verbraucher eine Garantie über die Haltbarkeit der Sache für einen bestimmten Zeitraum gegeben, so hat der Verbraucher während dieses Zeitraums einen unmittelbaren Anspruch gegen den Hersteller auf Verbesserung oder Austausch der Sache.
 (3) Die Garantieerklärung muss dem Verbraucher spätestens bei Übergabe der Sache auf einem dauerhaften Datenträger zur Verfügung gestellt werden. Sie muss klar und verständlich formuliert sein. Sie muss auf die gesetzliche Gewährleistungspflicht des Übergebers und darauf hinweisen, dass diese durch die Garantie nicht eingeschränkt wird. Zudem muss die Garantieerklärung den Namen und die Anschrift des Garanten, die Sache, auf die sich die Garantie bezieht, die Garantiebestimmungen sowie das zur Inanspruchnahme der Garantie einzuhaltende Vorgehen enthalten.
 (4) Ein Verstoß des Garanten gegen Abs. 3 berührt die Verbindlichkeit der Garantie nicht. Der Garant haftet überdies dem Verbraucher für den durch den Verstoß verschuldeten Schaden.
+
+## § 9b
+<!-- {"label":"§ 9b","id":"NOR40279534","since":"2026-10-01","amended_by":"BGBl. I Nr. 60/2026"} -->
+
+**Reparaturverpflichtung des Herstellers**
+§ 9b. (1) Der Hersteller einer Ware, für die in den in Anhang II der Richtlinie (EU) 2024/1799 aufgeführten Rechtsakten der Europäischen Union Anforderungen an die Reparierbarkeit festgelegt sind, hat mit einem Verbraucher auf dessen Verlangen einen Vertrag über die Reparatur dieser Ware in dem in diesen Rechtsakten festgelegten Umfang abzuschließen, es sei denn, eine Reparatur ist nicht möglich. Eine Verpflichtung zum Vertragsabschluss besteht nur, soweit und solange der Hersteller die Reparierbarkeit der Ware nach dem dafür geltenden Rechtsakt der Europäischen Union sicherstellen muss.
+(2) Unter „Hersteller“ ist jede natürliche oder juristische Person zu verstehen, die ein Produkt herstellt bzw. entwickeln oder herstellen lässt und dieses unter ihrem eigenen Namen oder ihrer eigenen Marke vermarktet. Unter „Anforderungen an die Reparierbarkeit“ sind die in den in Anhang II der Richtlinie (EU) 2024/1799 aufgeführten Rechtsakten der Europäischen Union festgelegten Anforderungen zu verstehen, die die Reparatur einer Ware ermöglichen, einschließlich der Anforderungen zur Erleichterung der Demontage, sowie der Anforderungen in Bezug auf den Zugang zu Ersatzteilen, reparaturbezogenen Informationen und Werkzeugen, die für Waren oder spezifische Bestandteile von Waren gelten. Unter „Reparatur“ ist eine oder mehrere Maßnahmen zu verstehen, die durchgeführt werden, um ein fehlerhaftes Produkt in einen Zustand zurückzuversetzen, in dem der vorgesehene Verwendungszweck erfüllt wird.
+(3) Die Verpflichtung nach Abs. 1 setzt voraus, dass
+- 1. die Ware von einem Verbraucher erworben wurde und
+- 2. der Defekt der Ware außerhalb der Gewährleistungspflicht des Verkäufers eintritt oder offenbar wird.
+(4) Eine Reparatur nach Abs. 1 hat
+- 1. entweder unentgeltlich oder zu einem angemessenen Preis und
+- 2. innerhalb eines angemessenen Zeitraums ab dem Zeitpunkt, ab dem der Hersteller die Ware physisch in Besitz hat, die Ware erhalten hat oder vom Verbraucher Zugang zu der Ware erhalten hat,
+zu erfolgen.
+(5) Der Hersteller kann dem Verbraucher für die Dauer der Reparatur unentgeltlich oder gegen ein angemessenes Entgelt eine Ersatzware zur Verfügung stellen, und er kann in Fällen, in denen die Reparatur unmöglich ist, dem Verbraucher eine überholte Ware anbieten.
+(6) Der Hersteller darf die Reparatur von Waren, die unter die in Anhang II der Richtlinie (EU) 2024/1799 aufgeführten Rechtsakte der Europäischen Union fallen, nicht allein deshalb ablehnen, weil eine frühere Reparatur von anderen Reparaturbetrieben oder anderen Personen vorgenommen wurde.
+
+## § 9c
+<!-- {"label":"§ 9c","id":"NOR40279535","since":"2026-10-01","amended_by":"BGBl. I Nr. 60/2026"} -->
+
+**Reparaturverpflichtung des Bevollmächtigten, des Importeurs und des Vertreibers**
+§ 9c. (1) Hat der gemäß § 9b zur Reparatur verpflichtete Hersteller seinen Sitz außerhalb der Europäischen Union, so hat sein Bevollmächtigter in der Europäischen Union die Verpflichtung des Herstellers zu erfüllen. Ein „Bevollmächtigter“ ist eine in der Europäischen Union ansässige natürliche oder juristische Person, die vom Hersteller schriftlich beauftragt wurde, in dessen Namen bestimmte Aufgaben in Erfüllung der Pflichten des Herstellers gemäß der Verordnung (EU) 2024/1781 zur Schaffung eines Rahmens für die Festlegung von Ökodesign-Anforderungen für nachhaltige Produkte, zur Änderung der Richtlinie (EU) 2020/1828 und der Verordnung (EU) 2023/1542 und zur Aufhebung der Richtlinie 2009/125/EG, ABl. Nr. L 2024/1781 vom 28.06.2024, wahrzunehmen.
+(2) Hat der Hersteller in der Europäischen Union auch keinen Bevollmächtigten, so hat der Importeur der betreffenden Ware die Verpflichtung des Herstellers zu erfüllen. „Importeur“ ist jede in der Europäischen Union ansässige natürliche oder juristische Person, die ein Produkt aus einem Drittstaat auf dem Unionsmarkt in Verkehr bringt.
+(3) Gibt es überdies keinen Importeur, so hat der Vertreiber der betreffenden Ware die Verpflichtung des Herstellers zu erfüllen. „Vertreiber“ ist jede natürliche oder juristische Person in der Lieferkette mit Ausnahme des Herstellers und des Importeurs, die ein Produkt auf dem Markt bereitstellt.
+
+## § 9d
+<!-- {"label":"§ 9d","id":"NOR40279536","since":"2026-10-01","amended_by":"BGBl. I Nr. 60/2026"} -->
+
+**Informationspflichten betreffend Reparaturdienstleistungen**
+§ 9d. (1) Der Hersteller hat zumindest für die gesamte Dauer seiner Reparaturverpflichtung nach § 9b Informationen über seine Reparaturdienstleistungen in leicht zugänglicher, klarer und verständlicher Weise kostenlos bereitzustellen.
+(2) Der Hersteller hat zudem sicherzustellen, dass die Verbraucher über eine frei zugängliche Website auf Informationen über die Richtpreise zugreifen können, die für die typische Reparatur von Waren, die unter die in Anhang II der Richtlinie (EU) 2024/1799 aufgeführten Rechtsakte der Europäischen Union fallen, berechnet werden.
+(3) Wenn für den Bevollmächtigten, den Importeur oder den Vertreiber eine Reparaturverpflichtung nach § 9c besteht, hat auch dieser insoweit die Informationspflichten nach Abs. 1 und 2 zu erfüllen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12031492","since":"1979-10-01"} -->
@@ -456,7 +516,7 @@ Wenn und soweit der Heimträger solche Leistungen nicht erbringt, vermittelt ode
 ## § 28a
 <!-- {"label":"§ 28a","id":"NOR40279533","since":"2026-10-01","amended_by":"BGBl. I Nr. 60/2026"} -->
 
-§ 28a. (1) Wer im geschäftlichen Verkehr mit Verbrauchern im Zusammenhang mit Haustürgeschäften, außerhalb von Geschäftsräumen geschlossenen Verträgen, den allgemeinen Informationspflichten des Unternehmers (§ 5a), Verbraucherkreditverhältnissen, Pauschalreiseverträgen und Verträgen über die Vermittlung verbundener Reiseleistungen, Teilzeitnutzungsrechtsverhältnissen, Abschlüssen im Fernabsatz, der Vereinbarung von missbräuchlichen Vertragsklauseln, der Gewährleistung oder Garantie beim Kauf oder bei der Herstellung beweglicher körperlicher Sachen sowie bei der Bereitstellung digitaler Leistungen, der Forderung von Telefonkosten (§ 6b) oder zusätzlichen Zahlungen (§ 6c), der Leistungsfrist (§ 7a), dem Gefahrenübergang (§ 7b) oder dem Verzug (§§ 7c und 7d), im Zusammenhang mit Diensten der Informationsgesellschaft im elektronischen Geschäftsverkehr, Wertpapierdienstleistungen, Dienstleistungen der Vermögensverwaltung, Zahlungsdiensten, Schwarmfinanzierungsdienstleistungen, der Herstellung und dem Vertrieb eines Paneuropäischen Privaten Pensionsproduktes (PEPP), der Ausgabe von E-Geld oder Verbraucherzahlungskonten gegen ein gesetzliches Gebot oder Verbot verstößt, im Zusammenhang mit der alternativen Streitbeilegung (§ 19 AStG), der Online-Streitbeilegung (Artikel 14 Abs. 1 und 2 der Verordnung (EU) Nr. 524/2013) oder der Offenlegung von Nachhaltigkeitsinformationen nach der Verordnung (EU) Nr. 2019/2088 Informationspflichten verletzt oder gegen ein gesetzliches Gebot oder Verbot auf Grund der Richtlinie 2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom 27. 12. 2006, S. 36, bei der Erbringung von Dienstleistungen im Binnenmarkt verstößt und dadurch jeweils die allgemeinen Interessen der Verbraucher beeinträchtigt, kann unbeschadet des § 28 Abs. 1 auf Unterlassung geklagt werden.
+§ 28a. (1) Wer im geschäftlichen Verkehr mit Verbrauchern im Zusammenhang mit Haustürgeschäften, außerhalb von Geschäftsräumen geschlossenen Verträgen, den allgemeinen Informationspflichten des Unternehmers (§ 5a), Verbraucherkreditverhältnissen, Pauschalreiseverträgen und Verträgen über die Vermittlung verbundener Reiseleistungen, Teilzeitnutzungsrechtsverhältnissen, Abschlüssen im Fernabsatz, der Vereinbarung von missbräuchlichen Vertragsklauseln, der Gewährleistung oder Garantie beim Kauf oder bei der Herstellung beweglicher körperlicher Sachen sowie bei der Bereitstellung digitaler Leistungen, der Forderung von Telefonkosten (§ 6b) oder zusätzlichen Zahlungen (§ 6c), der Leistungsfrist (§ 7a), dem Gefahrenübergang (§ 7b) oder dem Verzug (§§ 7c und 7d), im Zusammenhang mit Diensten der Informationsgesellschaft im elektronischen Geschäftsverkehr, Wertpapierdienstleistungen, Dienstleistungen der Vermögensverwaltung, Zahlungsdiensten, Schwarmfinanzierungsdienstleistungen, der Herstellung und dem Vertrieb eines Paneuropäischen Privaten Pensionsproduktes (PEPP), der Ausgabe von E-Geld oder Verbraucherzahlungskonten gegen ein gesetzliches Gebot oder Verbot verstößt, im Zusammenhang mit der alternativen Streitbeilegung (§ 19 AStG) oder der Offenlegung von Nachhaltigkeitsinformationen nach der Verordnung (EU) Nr. 2019/2088 Informationspflichten verletzt oder gegen ein gesetzliches Gebot oder Verbot auf Grund der Richtlinie 2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom 27. 12. 2006, S. 36, bei der Erbringung von Dienstleistungen im Binnenmarkt verstößt und dadurch jeweils die allgemeinen Interessen der Verbraucher beeinträchtigt, kann unbeschadet des § 28 Abs. 1 auf Unterlassung geklagt werden.
 (1a) Abs. 1 ist auch anzuwenden, wenn ein Unternehmer im geschäftlichen Verkehr mit Verbrauchern im Zusammenhang mit Heimverträgen gegen ein gesetzliches Gebot oder Verbot verstößt und dadurch die allgemeinen Interessen der Verbraucher beeinträchtigt.
 (2) § 28 Abs. 2 ist anzuwenden.
 
@@ -716,3 +776,10 @@ Mit diesem Bundesgesetz werden die Richtlinie 2011/7/EU zur Bekämpfung von Zahl
 (Anm.: Z 3 bis 7 ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
 - 8. Die Art. VI Z 1 bis 9 lit. a (§§ 7a, 27a, 28, 29, 32, 42 bis 44 und 49 Abs. 1 JN), 10 bis 12 (§§ 51, 52 und 56 JN) und 14 (§ 104 JN), VII Z 1 und 2 (§§ 27 und 29 ZPO), 11 bis 18 (§§ 182, 230, 230a, 239, 240, 243, 260 und 261 ZPO), 24 und 25 (§§ 448 und 451 ZPO), 29, 31 und 32 (§§ 471, 475 und 477 ZPO), 35 (§ 501 ZPO), 44 und 45 (§§ 517 und 518 ZPO) und 49 (§ 550 ZPO), VIII Z 1 bis 3 (§§ 38, 54b und 66 EO), XIII (§ 15b VersVG), XV Z 1 (§ 2 GEG 1962), XVIII (§ 1 des Bundesgesetzes über die Bestimmung der Kosten, die einem durch die Bezirksverwaltungsbehörde vertretenen Minderjährigen in gerichtlichen Verfahren zu ersetzen sind), XXIII (§ 14 KSchG), XXVI Z 1, 3 und 4 (§§ 9, 38 und 44 ASGG – soweit sich dessen Abs. 1 nicht auf den § 508 ZPO bezieht), XXVII Z 2 (§ 32 UVG 1985) und XXVIII (§§ 19 und 22 RpflG) sind auf Verfahren anzuwenden, in denen die Klagen oder verfahrenseinleitenden Anträge bei Gericht nach dem 31. Dezember 1997 angebracht werden.
 (Anm.: Z 9 bis 20 ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40279537","since":"2026-10-01","amended_by":"BGBl. I Nr. 60/2026"} -->
+
+**Anhang I**
+**Europäisches Formular für Reparaturinformationen**
+(Anm.: Anhang I als PDF dokumentiert)
