@@ -31,15 +31,15 @@ Mit diesem Bundesgesetz wird die Richtlinie (EU) 2015/2366 über Zahlungsdienste
 (2) Die Gebühren sind entweder feste Gebühren oder Hundert(Tausend)satzgebühren. Als feste Gebühren gelten auch die mit einem bestimmten Betrag festgesetzten Pauschalgebühren. Die Gebühren für Abfragen aus öffentlichen Büchern, Urkundensammlungen sowie einsichtsfähigen Registern und anderen IT-Anwendungen aus dem Tarif sind so zu bemessen, dass sie wenigstens die laufenden Kosten sowie einen angemessenen Zuschlag zu den Wartungs-, Sicherungs- und Weiterentwicklungskosten decken.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR40243688","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40279819","since":"2026-10-01","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Entstehung der Gebührenpflicht**
 § 2. Der Anspruch des Bundes auf die Gebühr wird, soweit im folgenden nichts anderes bestimmt wird, begründet:
 - 1. hinsichtlich der Pauschalgebühren
-  - a) für das zivilgerichtliche Verfahren erster Instanz mit der Überreichung der Klage, in den in den Anmerkungen 1 und 2 zur Tarifpost 1 angeführten Verfahren mit der Überreichung des Antrags, bei Protokollaranträgen mit dem Beginn der Niederschrift, für Vergleiche in allen Verfahren mit der Beurkundung durch das Entscheidungsorgan;
+  - a) für das zivilgerichtliche Verfahren erster Instanz mit der Überreichung der Klage, in den in den Anmerkungen 1 und 2 zur Tarifpost 1 angeführten Verfahren, außer im Fall der lit. d, mit der Überreichung des Antrags, bei Protokollaranträgen mit dem Beginn der Niederschrift, für Vergleiche in allen Verfahren mit der Beurkundung durch das Entscheidungsorgan;
   - b) für das zivilgerichtliche Verfahren, wenn das Klagebegehren erweitert wird, mit dem Zeitpunkt der Überreichung des Schriftsatzes; wird das Klagebegehren erweitert, ohne daß vorher die Klagserweiterung mit einem Schriftsatz dem Gericht mitgeteilt worden ist, so entsteht eine allfällige zusätzliche Pauschalgebühr mit dem Beginn der Protokollierung;
-  - c) für das zivilgerichtliche Verfahren zweiter und dritter Instanz sowie für die in der Anmerkung 1a zur Tarifpost 2 und in der Anmerkung 1a zur Tarifpost 3 angeführten Verfahren mit der Überreichung der Rechtsmittelschrift, für das sozialgerichtliche Verfahren (Tarifpost 1 Z II) mit der Zustellung der Entscheidung jener Instanz, in der der Dolmetscher gemäß § 75 Abs. 4 ASGG beigezogen wurde, an den Versicherungsträger;
-(Anm.: lit. d aufgehoben durch BGBl. I Nr. 1/2013)
+  - c) für das zivilgerichtliche Verfahren zweiter und dritter Instanz sowie für die in der Anmerkung 1a zur Tarifpost 2 und in der Anmerkung 1a zur Tarifpost 3 angeführten Verfahren, außer im Fall der lit. d, mit der Überreichung der Rechtsmittelschrift, für das sozialgerichtliche Verfahren (Tarifpost 1 Z II) mit der Zustellung der Entscheidung jener Instanz, in der der Dolmetscher gemäß § 75 Abs. 4 ASGG beigezogen wurde, an den Versicherungsträger; wird eine Berufung nach mündlicher Verkündung des Urteils angemeldet, so entsteht ein Viertel der Pauschalgebühr für das zivilgerichtliche Verfahren zweiter Instanz bereits mit der Anmeldung der Berufung. Dieser Betrag ist aber nur dann zu entrichten, wenn die Berufung nicht erhoben wird, und wird mit Verstreichen der vierwöchigen Berufungsfrist ab Zustellung des vollschriftlichen Urteils fällig;
+  - d) für Verfahren über die Erlassung einstweiliger Verfügungen nach den §§ 382b, 382c und 382d EO, sobald die Entscheidung der jeweiligen Instanz rechtskräftig ist;
   - e) für das Exekutionsverfahren mit der Überreichung des Exekutionsantrags, für das Verfahren nach § 419 EO und für Einwendungen nach § 35 Abs. 2 und § 36 Abs. 2 EO in Verfahren außer Streitsachen gegen Exekutionstitel in Unterhaltssachen und Unterhaltsvorschusssachen jeweils mit der Überreichung des Antrags, bei Protokollaranträgen mit dem Beginn der Niederschrift;
   - f) für das Insolvenz-, Reorganisations- und Restrukturierungsverfahren erster Instanz:
     - aa) für das Insolvenzverfahren mit der Verkündung, ohne Verkündung mit der Zustellung des in § 22 angeführten Beschlusses an den Zahlungspflichtigen;
@@ -109,13 +109,14 @@ sind von jedem Rechtsmittelwerber nur einmal zu entrichten; dies gilt auch dann,
 (3) Wenn ein Betrag in anderer Währung als Euro die Grundlage für die Gebührenermittlung bildet, so ist der entsprechende Eurobetrag nach den für den Bereich der Verkehrsteuern vom Bundesminister für Finanzen verlautbarten Umrechnungswerten zu ermitteln.
 
 ## Art. 1 § 7
-<!-- {"label":"Art. 1 § 7","id":"NOR40248541","since":"2022-12-01","amended_by":"BGBl. I Nr. 186/2022"} -->
+<!-- {"label":"Art. 1 § 7","id":"NOR40279820","since":"2026-10-01","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **IV. Zahlungspflicht**
 § 7. (1) Zahlungspflichtig sind, soweit für die einzelnen Verfahrensarten nicht besondere Bestimmungen bestehen:
 - 1. bei zivilgerichtlichen Verfahren und Exekutionsverfahren der Antragsteller (Kläger, Rechtsmittelwerber, betreibender Gläubiger);
 bei prätorischen Vergleichen (§ 433 ZPO), Mediationsvergleichen, Vergleichen nach dem Alternative-Streitbeilegung-Gesetz (§ 433a ZPO) und Vereinbarungen nach § 55a Abs. 2 EheG jedoch beide vertragschließenden Parteien ohne Rücksicht auf entgegenstehende Abreden; bei sonstigen Vergleichen über Ansprüche, die im außerstreitigen Verfahren geltend zu machen sind, welche aber in einem anderen außerstreitigen oder streitigen Verfahren verglichen werden, jene Person, die die Entscheidungs-, Verfahrens-, Eingaben- oder Vergleichsgebühren zu tragen gehabt hätte, wären die Ansprüche in jenem außerstreitigen Verfahren geltend gemacht worden, das zur Durchsetzung dieser Ansprüche vorgesehen ist; in sozialgerichtlichen Verfahren (TP 1 Z II) entsprechend der Kostentragungsregel des § 77 Abs. 1 ASGG die Versicherungsträger mit Ausnahme der Träger der Sozialversicherung;
-- 1a. bei sonstigen Rechtsmittelverfahren (Anmerkung 1a zur Tarifpost 2 und Tarifpost 3, Tarifpost 5 Z II und III, Tarifpost 6 Z II und III, Tarifpost 12a, Tarifpost 13 lit. d und Tarifpost 13a) der Rechtsmittelwerber;
+- 1a. für die Gebühr nach Tarifpost 1 Anmerkung 9 dritter Satz der Gegner der gefährdeten Partei, wenn die einstweilige Verfügung erlassen wurde; wenn keine einstweilige Verfügung erlassen wurde, entfällt eine Gebührenpflicht; für die Gebühren nach Tarifpost 2 Anmerkung 6 dritter Satz und Tarifpost 3 Anmerkung 6 dritter Satz die Rechtsmittel erhebende Partei, wenn ihr Rechtsmittel oder zumindest eines ihrer Rechtsmittel auch nur zum Teil erfolglos geblieben sind; ist sie hingegen mit ihrem Begehren zur Gänze durchgedrungen, entfällt eine Gebührenpflicht;
+- 1b. bei sonstigen Rechtsmittelverfahren (Anmerkung 1a zur Tarifpost 2 und Tarifpost 3, Tarifpost 5 Z II und III, Tarifpost 6 Z II und III, Tarifpost 12a, Tarifpost 13 lit. d und Tarifpost 13a) der Rechtsmittelwerber;
 - 2. bei Eingaben und den die Eingaben vertretenden Protokollen die einschreitende Partei;
 (Anm.: Z 2a und 2b aufgehoben durch Art. 7 Z 2, BGBl. I Nr. 186/2022)
 - 3. bei Kopien oder Ausdrucken, Auszügen, Amtsbestätigungen, Registerauskünften und Apostillen derjenige, der diese bestellt, veranlasst beziehungsweise selbst herstellt oder in dessen Interesse die Ausstellung erfolgt;
@@ -229,7 +230,7 @@ bei prätorischen Vergleichen (§ 433 ZPO), Mediationsvergleichen, Vergleichen n
 - b) bei den zur Zuständigkeit der Gerichtshöfe gehörigen Streitigkeiten ein Betrag von 6 500 Euro.
 
 ## Art. 1 § 18
-<!-- {"label":"Art. 1 § 18","id":"NOR40263865","since":"2024-07-18","amended_by":"BGBl. I Nr. 85/2024"} -->
+<!-- {"label":"Art. 1 § 18","id":"NOR40279822","since":"2026-10-01","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Wertänderungen**
 § 18. (1) Die Bemessungsgrundlage bleibt für das ganze Verfahren gleich.
@@ -239,6 +240,7 @@ bei prätorischen Vergleichen (§ 433 ZPO), Mediationsvergleichen, Vergleichen n
 (Anm.: Z 2a aufgehoben durch Art. 6 Z 14, BGBl. I Nr. 61/2022)
 - 3. Betrifft das Rechtsmittelverfahren oder das Verfahren über eine Wiederaufnahms- oder Nichtigkeitsklage nur einen Teil des ursprünglichen Streitgegenstandes, so ist in diesem Verfahren für die Berechnung nur der Wert dieses Teiles maßgebend. Bei wechselseitig erhobenen Rechtsmitteln sind die Pauschalgebühren nach Maßgabe der Anträge eines jeden der beiden Streitteile gesondert zu berechnen und vom jeweiligen Rechtsmittelwerber zu entrichten. Ist der von der Anfechtung betroffene Teil nicht nur ein Geldanspruch, so hat ihn der Rechtsmittelwerber in der Rechtsmittelschrift zu bewerten; unterläßt er dies, ist der Bemessung der Pauschalgebühr für das Rechtsmittelverfahren der ganze Wert des ursprünglichen Streitgegenstandes zugrunde zu legen.
 - 4. Wenn ausschließlich der Ausspruch über die Zinsen angefochten wird, ist als Endzeitpunkt für die Zinsenberechnung der Zeitpunkt maßgebend, zu dem dem Rechtsmittelwerber die angefochtene Entscheidung zugestellt worden ist.
+- 5. Im Fall der Vorschreibung eines Viertels der Pauschalgebühr bei Anmeldung einer Berufung, die nicht erhoben wird, bemisst sich die Pauschalgebühr nach dem Teil des Streitwerts, mit dem die die Berufung anmeldende Partei unterlegen ist.
 (3) Eine Änderung des Streitwertes für die Pauschalgebühren tritt nicht ein, wenn das Klagebegehren zurückgezogen oder eingeschränkt wird oder wenn ein Teil- oder Zwischenurteil gefällt wird.
 
 ## Art. 1 § 19
@@ -433,7 +435,7 @@ gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 30 Euro)
 (3) Wenn die Pauschalgebühr unter Zugrundelegung eines höheren Streitwerts oder einer geänderten Bemessungsgrundlage neu berechnet wird, und die Gebühr zwischen der ersten Entrichtung auf Basis der ursprünglichen Bemessungsgrundlage und dem Zeitpunkt der Neuberechnung aufgrund des Abs. 1 erhöht wurde, so ist bei der Ermittlung der Ergänzungsgebühr anstelle der tatsächlich entrichteten Pauschalgebühr jener Gebührenbetrag einzurechnen, der dem entrichteten Betrag nach der Erhöhung entsprechen würde.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40280378","since":"2026-08-01","amended_by":"BGBl. I Nr. 62/2026"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40280379","since":"2026-10-01","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes.
