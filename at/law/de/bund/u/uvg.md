@@ -259,15 +259,15 @@ language_status: "official"
 (BGBl. Nr. 278/1980, Art. I Z 19)
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40047144","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
+<!-- {"label":"§ 32","id":"NOR40279830","since":"2026-10-01","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 § 32. (1) Der Präsident des Oberlandesgerichts hat die im § 102 Abs. 1 und Abs. 2 erster und zweiter Satz AußStrG dem Gericht eingeräumten Auskunftsrechte, ausgenommen das in dessen Abs. 2 letzter Satz genannte Recht.
-(2) Für den Präsidenten des Oberlandesgerichts gelten – soweit ihm ein Kostenersatzanspruch zusteht – die Regelungen nach dem Bundesgesetz vom 22. Mai 1969, BGBl. Nr. 190, über die Bestimmung der Kosten, die einem durch die Bezirksverwaltungsbehörde vertretenen Minderjährigen in gerichtlichen Verfahren zu ersetzen sind, einschließlich dessen § 1 Abs. 3 sinngemäß.
+(2) Für den Präsidenten des Oberlandesgerichts gilt – soweit ihm ein Kostenersatzanspruch zusteht – § 74b EO entsprechend.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40108929","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
+<!-- {"label":"§ 33","id":"NOR40279831","since":"2026-10-01","amended_by":"BGBl. I Nr. 62/2026"} -->
 
-§ 33. (1) Beeinträchtigt die Durchsetzung des Anspruchs des Bundes an den Unterhaltsschuldner dessen wirtschaftliche Fähigkeit, die Unterhaltsbeiträge an den Bund oder künftig unmittelbar an das Kind zu leisten, so kann mit dem Unterhaltsschuldner die Erfüllung seiner Zahlungspflicht in Teilbeträgen unter Vorbehalt des Rechtes vereinbart werden, im Fall des Ausbleibens einer Teilzahlung die sofortige Entrichtung aller noch aushaftenden Teilzahlungen zu fordern (Terminsverlust). Reicht dies nicht aus, so kann die Erfüllung der auf den Bund übergegangenen Unterhaltsforderungen längstens bis zu acht Jahren gestundet werden. Als letztes Mittel der Abhilfe kann im Einvernehmen mit dem Bundesminister für Wirtschaft, Familie und Jugend sowie mit Zustimmung des Bundesministers für Finanzen auf die Forderung ganz oder teilweise verzichtet werden.
+§ 33. (1) Beeinträchtigt die Durchsetzung des Anspruchs des Bundes an den Unterhaltsschuldner dessen wirtschaftliche Fähigkeit, die Unterhalts- bzw. Rückersatzbeiträge an den Bund oder künftig unmittelbar an das Kind zu leisten, so kann mit dem Unterhaltsschuldner die Erfüllung seiner Zahlungspflicht in Teilbeträgen unter Vorbehalt des Rechtes vereinbart werden, im Fall des Ausbleibens einer Teilzahlung die sofortige Entrichtung aller noch aushaftenden Teilzahlungen zu fordern (Terminsverlust). Reicht dies nicht aus, so kann die Erfüllung der auf den Bund übergegangenen Unterhaltsforderungen bzw. der Rückersatzforderungen des Bundes längstens bis zu acht Jahren gestundet werden. Als letztes Mittel der Abhilfe kann der Präsident des Oberlandesgerichts im Einvernehmen mit der für die Angelegenheiten des Familienlastenausgleichs zuständigen Bundesministerin sowie mit Zustimmung des Bundesministers für Finanzen auf die Forderung ganz oder teilweise verzichten.
 (2) Der Unterhaltsschuldner hat keinen Rechtsanspruch auf Zahlungserleichterungen nach Abs. 1.
 
 ## § 34
@@ -301,12 +301,12 @@ language_status: "official"
 § 35. (Entfällt samt Überschrift; Art. III der Kundmachung)
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40108931","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
+<!-- {"label":"§ 36","id":"NOR40279832","since":"2026-10-01","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Vollziehung**
 § 36. (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit Abs. 2 nicht anderes bestimmt, der Bundesminister für Justiz betraut.
 (2) Mit der Vollziehung sind betraut:
-- 1. des § 17 Abs. 1 und des § 33 der Bundesminister für Justiz im Zusammenwirken mit dem Bundesminister für Wirtschaft, Familie und Jugend und mit dem Bundesminister für Finanzen,
+- 1. des § 17 Abs. 1 und des § 33 die Bundesministerin für Justiz im Zusammenwirken mit der für die Angelegenheiten des Familienlastenausgleichs zuständigen Bundesministerin und mit dem Bundesminister für Finanzen,
 - 2. des § 32 hinsichtlich der Auskunftserteilung durch die Träger der Sozialversicherung der Bundesminister für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Justiz und
 - 3. des § 34a Abs. 2 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen.
 
