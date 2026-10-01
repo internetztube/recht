@@ -459,18 +459,18 @@ gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 30 Euro)
 | II. Pauschalgebühren im sozialgerichtlichen Verfahren für die Beiziehung eines vom Bundesministerium für Justiz (Justizbetreuungsagentur) zur Verfügung gestellten Dolmetschers | 196 Euro (Anm. 14) je Sprache |
 **Anmerkungen**
 1. Der Pauschalgebühr nach Tarifpost 1 unterliegen alle mittels Klage einzuleitenden gerichtlichen Verfahren in bürgerlichen Rechtssachen, Verfahren über Nichtigkeitsbeschwerden gegen Erkenntnisse der Börsenschiedsgerichte, Bestandverfahren, Verfahren über Anträge auf Erlass eines Europäischen Zahlungsbefehls und Verfahren über Beweissicherungsanträge.
-2. Die Pauschalgebühr nach Tarifpost 1 ist auch für prätorische Vergleiche (§ 433 ZPO), Mediationsvergleiche und Vergleiche nach dem Alternative-Streitbeilegung-Gesetz (§ 433a ZPO) sowie für Verfahren zur Erlassung einstweiliger Verfügungen und Europäischer Beschlüsse zur vorläufigen Kontenpfändung außerhalb eines Zivilprozesses zu entrichten; in diesen Fällen ermäßigt sich die Pauschalgebühr nach Tarifpost 1 auf die Hälfte. Für Verfahren zur Erlassung einstweiliger Verfügungen nach den §§ 382b, 382c und 382d EO fallen keine Gebühren nach Tarifpost 1 an.
+2. Die Pauschalgebühr nach Tarifpost 1 ist auch für prätorische Vergleiche (§ 433 ZPO), Mediationsvergleiche und Vergleiche nach dem Alternative-Streitbeilegung-Gesetz (§ 433a ZPO) sowie für Verfahren zur Erlassung einstweiliger Verfügungen und Europäischer Beschlüsse zur vorläufigen Kontenpfändung außerhalb eines Zivilprozesses zu entrichten; in diesen Fällen ermäßigt sich die Pauschalgebühr nach Tarifpost 1 auf die Hälfte.
 2a. Die Pauschalgebühr nach Tarifpost 1 Anmerkung 2 ist auch für einen Vergleich zu entrichten, dessen Gegenstand – allein oder neben anderen Vergleichsinhalten – eine bei selbständiger Geltendmachung im streitigen Verfahren zu begehrende Leistung ist, der aber gemäß § 30 Abs. 1 AußStrG dennoch in einem Verfahren außer Streitsachen geschlossen wird; die für das Außerstreitverfahren entrichtete Pauschalgebühr ist dabei nicht einzurechnen.
 3. Wird die Klage oder ein in den Anmerkungen 1 oder 2 zur Tarifpost 1 angeführter Antrag vor Zustellung an den Verfahrensgegner zurückgezogen, so ermäßigen sich die Pauschalgebühren auf ein Viertel. Das gleiche gilt auch, wenn die Klage oder der Antrag – ausgenommen den Fall einer Überweisung nach § 230a ZPO – von vornherein zurückgewiesen wird. Bereits entrichtete Mehrbeträge sind zurückzuzahlen.
 4. Die Pauschalgebühren nach Tarifpost 1 ermäßigen sich auf die Hälfte, wenn entweder
 - a. die Klage nach Zustellung, aber noch vor oder in der ersten Tagsatzung zurückgezogen wird, oder
 - b. die Rechtssache in der ersten Tagsatzung oder infolge einer spätestens in dieser Tagsatzung angeregten Mediation zu Beginn der zweiten Tagsatzung verglichen wird und dieser Vergleich rechtswirksam wird.
 Bereits entrichtete Mehrbeträge sind zurückzuzahlen. Die Durchführung der Mediation ist schriftlich nachzuweisen.
-5. Für Verfahren erster Instanz über Klagen mit einem auf die Abwehr oder Unterlassung einer störenden Handlung mittels eines Kraftfahrzeugs gerichteten Rechtsschutzziel betragen die Pauschalgebühren 70 Euro (Anm. 16). Die Anmerkung 3 ist mit der Maßgabe anzuwenden, dass sich die Pauschalgebühren auf die Hälfte ermäßigen. Die Anmerkung 4 ist nicht anzuwenden. Endet ein solches Verfahren nicht spätestens in der ersten Tagsatzung zur mündlichen Streitverhandlung durch ein Versäumungs- oder Anerkenntnisurteil oder einen Versäumungs- oder Anerkenntnisendbeschluss, den Abschluss eines Vergleichs oder eine Klagsrückziehung, so erhöhen sich die Pauschalgebühren auf die nach dem Tarif zu leistende Gebühr. Der Erhöhungsbetrag wird mit Beendigung der ersten Tagsatzung zur mündlichen Streitverhandlung fällig.
+5. Für Verfahren erster Instanz über Klagen mit einem auf die Abwehr oder Unterlassung einer störenden Handlung mittels eines Kraftfahrzeugs gerichteten Rechtsschutzziel betragen die Pauschalgebühren 70 Euro (Anm. 15). Die Anmerkung 3 ist mit der Maßgabe anzuwenden, dass sich die Pauschalgebühren auf die Hälfte ermäßigen. Die Anmerkung 4 ist nicht anzuwenden. Endet ein solches Verfahren nicht spätestens in der ersten Tagsatzung zur mündlichen Streitverhandlung durch ein Versäumungs- oder Anerkenntnisurteil oder einen Versäumungs- oder Anerkenntnisendbeschluss, den Abschluss eines Vergleichs oder eine Klagsrückziehung, so erhöhen sich die Pauschalgebühren auf die nach dem Tarif zu leistende Gebühr. Der Erhöhungsbetrag wird mit Beendigung der ersten Tagsatzung zur mündlichen Streitverhandlung fällig.
 (Anm.: Z 6 aufgehoben durch BGBl. I Nr. 156/2015)
 7. In einem Verfahren über eine Nichtigkeits- oder Wiederaufnahmsklage ist die Pauschalgebühr nach Tarifpost 1 nur einmal zu entrichten; für das infolge der Nichtigerklärung oder der Bewilligung der Wiederaufnahme durchgeführte weitere Verfahren ist keine zusätzliche Gebühr zu entrichten.
 8. Gebührenfrei sind arbeitsrechtliche Streitigkeiten (einschließlich Mahnklagen und gerichtliche Aufkündigungen) bei einem Wert des Streitgegenstandes bis 2 500 Euro.
-9. Für Verfahren erster Instanz, die sich auf die in § 49 Abs. 2 Z 2a und 2b JN angeführten Streitigkeiten beziehen, betragen die Pauschalgebühren 333 Euro (Anm. 15). Die Anmerkungen 1 bis 7 gelten auch für diese Verfahren.
+9. Für Verfahren erster Instanz, die sich auf die in § 49 Abs. 2 Z 2a bis 2d JN angeführten Streitigkeiten beziehen, betragen die Pauschalgebühren 410 Euro. Die Anmerkungen 1 bis 7 gelten auch für diese Verfahren. Für Verfahren zur Erlassung einstweiliger Verfügungen nach den §§ 382b, 382c und 382d EO außerhalb eines Zivilprozesses betragen abweichend von Anmerkung 2 die Pauschalgebühren 205 Euro.
 (_______________
 Anm. 1: gemäß BGBl. II Nr. 51/2025 ab 1.4.2025: 31 Euro
 gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 33 Euro
@@ -500,9 +500,7 @@ Anm. 13: ab 1.4.2025: 6 964 Euro
 ab 1.8.2026: 7 908 Euro
 Anm. 14: ab 1.4.2025: 241 Euro
 ab 1.8.2026: 255 Euro
-Anm. 15: ab 1.4.2025: 410 Euro
-ab 1.8.2026: 433 Euro
-Anm. 16: ab 1.8.2026: 74 Euro)
+Anm. 15: ab 1.8.2026: 74 Euro)
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 2 | Pauschalgebühren für das Rechtsmittelverfahren zweiter Instanz bei einem Berufungsinteresse |
 | bis | 150 Euro | 20 Euro (Anm. 1) |
@@ -520,10 +518,10 @@ Anm. 16: ab 1.8.2026: 74 Euro)
 | über | 350 000 Euro | 1,8% vom jeweiligen Berufungsinteresse zuzüglich 6 071 Euro (Anm. 13) |
 **Anmerkungen**
 1. Der Pauschalgebühr nach Tarifpost 2 unterliegen folgende Rechtsmittelverfahren: Berufungsverfahren, Verfahren über Rekurse gegen Endbeschlüsse in Besitzstörungsverfahren (§ 459 ZPO), über Rekurse in Beweissicherungsverfahren und über Rekurse gegen Beschlüsse, mit denen über Nichtigkeitsbeschwerden gegen Erkenntnisse der Börsenschiedsgerichte (Artikel XXIII EGZPO) entschieden wird.
-1a. Die Pauschalgebühr nach Tarifpost 2 ist auch für Verfahren zweiter Instanz über die Erlassung einstweiliger Verfügungen und Europäischer Beschlüsse zur vorläufigen Kontenpfändung in einem und außerhalb eines Zivilprozesses zu entrichten; in diesen Fällen ermäßigt sich die Pauschalgebühr nach Tarifpost 2 auf die Hälfte. Für Verfahren zur Erlassung einstweiliger Verfügungen nach den §§ 382b, 382c und 382d EO fallen keine Gebühren nach Tarifpost 2 an.
+1a. Die Pauschalgebühr nach Tarifpost 2 ist auch für Verfahren zweiter Instanz über die Erlassung einstweiliger Verfügungen und Europäischer Beschlüsse zur vorläufigen Kontenpfändung in einem und außerhalb eines Zivilprozesses zu entrichten; in diesen Fällen ermäßigt sich die Pauschalgebühr nach Tarifpost 2 auf die Hälfte.
 (Anm.: Z 2 bis 4 aufgehoben durch BGBl. I Nr. 156/2015)
 5. Gebührenfrei sind arbeitsrechtliche Rechtsmittelverfahren zweiter Instanz bei einem Berufungsinteresse bis 2 500 Euro.
-6. Für Verfahren zweiter Instanz, die sich auf die in § 49 Abs. 2 Z 2a und 2b JN angeführten Streitigkeiten beziehen, betragen die Pauschalgebühren 365 Euro (Anm. 14). Die Anmerkungen 1 bis 4 gelten auch für diese Verfahren.
+6. Für Verfahren zweiter Instanz, die sich auf die in § 49 Abs. 2 Z 2a bis 2d JN angeführten Streitigkeiten beziehen, betragen die Pauschalgebühren 449 Euro. Die Anmerkungen 1 und 1a gelten auch für diese Verfahren. Für Verfahren zweiter Instanz über die Erlassung einstweiliger Verfügungen nach den §§ 382b, 382c und 382d EO betragen abweichend von Anmerkung 1a die Pauschalgebühren 224 Euro.
 (____________
 Anm. 1: gemäß BGBl. II Nr. 51/2025 ab 1.4.2025: 25 Euro
 gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 26 Euro
@@ -550,9 +548,7 @@ ab 1.8.2026: 11 908 Euro
 Anm. 12: ab 1.4.2025: 14 083 Euro
 ab 1.8.2026: 14 887 Euro
 Anm. 13: ab 1.4.2025: 10 106 Euro
-ab 1.8.2026: 11 487 Euro
-Anm. 14: ab 1.4.2025: 449 Euro
-ab 1.8.2026: 475 Euro)
+ab 1.8.2026: 11 487 Euro)
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 3 | Pauschalgebühren a) für das Rechtsmittelverfahren dritter Instanz bei einem Revisionsinteresse |
 | bis | 2 000 Euro | 228 Euro (Anm. 1) |
@@ -568,10 +564,10 @@ ab 1.8.2026: 475 Euro)
 | b) für Klagen, die gemäß § 615 ZPO in die Zuständigkeit des Obersten Gerichtshofs fallen | 5% vom jeweiligen Streitwert, mindestens jedoch 5 884 Euro (Anm. 11) |
 **Anmerkungen**
 1. Der Pauschalgebühr nach Tarifpost 3 lit. a unterliegen Revisionsverfahren und Verfahren über Rekurse nach § 519 Abs. 1 Z 2 ZPO.
-1a. Die Pauschalgebühr nach Tarifpost 3 lit. a ist auch für Verfahren dritter Instanz über die Erlassung einstweiliger Verfügungen und Europäischer Beschlüsse zur vorläufigen Kontenpfändung in einem und außerhalb eines Zivilprozesses zu entrichten; in diesen Fällen ermäßigt sich die Pauschalgebühr nach Tarifpost 3 lit. a auf die Hälfte. Für Verfahren zur Erlassung einstweiliger Verfügungen nach den §§ 382b, 382c und 382d EO fallen keine Gebühren nach Tarifpost 3 lit. a an.
+1a. Die Pauschalgebühr nach Tarifpost 3 lit. a ist auch für Verfahren dritter Instanz über die Erlassung einstweiliger Verfügungen und Europäischer Beschlüsse zur vorläufigen Kontenpfändung in einem und außerhalb eines Zivilprozesses zu entrichten; in diesen Fällen ermäßigt sich die Pauschalgebühr nach Tarifpost 3 lit. a auf die Hälfte.
 (Anm.: Z 2 bis 4 aufgehoben durch BGBl. I Nr. 156/2015)
 5. Gebührenfrei sind arbeitsrechtliche Rechtsmittelverfahren dritter Instanz bei einem Revisionsinteresse bis 2 500 Euro.
-6. Für Verfahren dritter Instanz, die sich auf die in § 49 Abs. 2 Z 2a und 2b JN angeführten Streitigkeiten beziehen, betragen die Pauschalgebühren 545 Euro (Anm. 12). Die Anmerkung 1 gilt auch für diese Verfahren.
+6. Für Verfahren dritter Instanz, die sich auf die in § 49 Abs. 2 Z 2a bis 2d JN angeführten Streitigkeiten beziehen, betragen die Pauschalgebühren 671 Euro. Die Anmerkungen 1 und 1a gelten auch für diese Verfahren. Für Verfahren dritter Instanz über die Erlassung einstweiliger Verfügungen nach den §§ 382b, 382c und 382d EO betragen abweichend von Anmerkung 1a die Pauschalgebühren 335 Euro.
 7. Für Klagen nach Tarifpost 3 lit. b gelten die Anmerkungen 3 und 4 zur Tarifpost 1.
 8. In einem Verfahren über eine Nichtigkeits- oder Wiederaufnahmsklage ist die Pauschalgebühr nach Tarifpost 3 lit. b nur einmal zu entrichten; für das infolge der Nichtigerklärung oder der Bewilligung der Wiederaufnahme durchgeführte weitere Verfahren ist keine zusätzliche Gebühr zu entrichten.
 (____________
@@ -596,9 +592,7 @@ ab 1.8.2026: 19 851 Euro
 Anm. 10: ab 1.4.2025: 13 477 Euro
 ab 1.8.2026: 15 318 Euro
 Anm. 11: ab 1.4.2025: 7 239 Euro
-ab 1.8.2026: 7 652 Euro
-Anm. 12: ab 1.4.2025: 671 Euro
-ab 1.8.2026: 709 Euro)
+ab 1.8.2026: 7 652 Euro)
 **II. Exekutionsverfahren**
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 4 | I. Pauschalgebühren |
@@ -850,7 +844,7 @@ Für solche Eintragungen fallen auch keine Gebühren nach lit. b Z 5 an.
 14. Die Voraussetzungen zur Beauftragung als Übermittlungs- und Verrechnungsstelle für geeignete Rechtsträger legt die Bundesministerin für Justiz im Vertragsweg fest. Die Bundesrechenzentrum GmbH fungiert als Übermittlungs- und Verrechnungsstelle für die Körperschaften öffentlichen Rechts und hat die Gebühr nach Tarifpost 9 lit. e Z 17 auf Grund der Verrechnungsvorgabe der Bundesministerin für Justiz an den Bund zu entrichten.
 15. Auszüge aus dem Hauptbuch des Grundbuchs und aus dessen Hilfsverzeichnissen werden erst ausgefolgt, wenn die Gebühr hierfür beigebracht oder die Ermächtigung zum Gebühreneinzug erteilt ist.
 16. Bei unmittelbaren elektronischen Abfragen über JustizOnline entfällt die Gebühr nach Tarifpost 9 lit. e Z 16.
-(Anm.: Z 17 aufgehoben durch BGBl. I Nr. 112/2011)
+17. Wenn Eigentümer Einlagezahlen unmittelbar elektronisch über JustizOnline abfragen, bei denen sie selbst im B-Blatt aufscheinen, entfällt die Gebühr nach Tarifpost 9 lit. e Z 1. Bei Miteigentum an der Liegenschaft setzt dies voraus, dass die Abfrage auf den eigenen Eigentümernamen eingeschränkt wird.
 (____________
 Anm. 1: gemäß BGBl. II Nr. 51/2025 ab 1.4.2025: 58 Euro
 gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 61 Euro
