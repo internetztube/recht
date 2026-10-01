@@ -26,7 +26,7 @@ language_status: "official"
 - 3. die Vorgangsweise im Zusammenhang mit der außerstaatlichen Kontrolle von Konzessionsvergabeverfahren sowie bestimmte zivilrechtliche Konsequenzen (3. Teil).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40275969","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
+<!-- {"label":"§ 2","id":"NOR40276024","since":"2026-10-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Geltungsbereich dieses Bundesgesetzes sind folgende Begriffsbestimmungen maßgebend:
@@ -469,34 +469,36 @@ Im Fall der Z 1 hat der Auftraggeber der Kommission auf Verlangen einen Bericht 
 § 29. Ist eine Berichtigung einer Bekanntmachung erforderlich, so ist diese ebenso bekannt zu machen wie die ursprüngliche Bekanntmachung.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40206698","since":"2018-10-18"} -->
+<!-- {"label":"§ 30","id":"NOR40275976","since":"2026-10-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
-**Veröffentlichung und Standardisierung von Meta- bzw. Kerndaten**
-§ 30. (1) Der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz kann im Einvernehmen mit dem Bundesminister für Digitalisierung und Wirtschaftsstandort durch Verordnung nähere Festlegungen hinsichtlich der Standardisierung des Kerndatenformates insbesondere in Bezug auf Darstellung, Struktur und Form der Kerndaten gemäß Anhang VII sowie hinsichtlich der Befüllung der Metadatenfelder erlassen.
-(2) Das Unternehmensserviceportal hat Informationen gemäß Anhang VII in einer für natürliche Personen les- und suchbaren Weise anzubieten, wobei insbesondere die Suche nach einzelnen Kerndatenfeldern und nach einer Kombination derselben möglich sein muss. Dieser Dienst ist vom Unternehmensserviceportal im Internet kostenlos, direkt, uneingeschränkt und vollständig sowie grundsätzlich jederzeit zur Verfügung zu stellen. Das Unternehmensserviceportal hat die Informationen gemäß Anhang VII mindestens einmal täglich aktualisiert anzubieten und die Zeitpunkte der Aktualisierungen auf der Internet-Adresse des Dienstes gemäß dem zweiten Satz bekannt zu machen.
+**Veröffentlichung und Standardisierung von Metadaten, der Kerndatenquelle und von Standardformularen**
+§ 30. (1) Die Bundesministerin für Justiz kann im Einvernehmen mit dem Bundeskanzler durch Verordnung
+- 1. nähere Festlegungen hinsichtlich der Darstellung, Struktur und Form der Kerndatenquelle sowie der Standardformulare und der Befüllung der Metadatenfelder erlassen, und
+- 2. zu den in der Durchführungsverordnung (EU) 2019/1780 angeführten Feldern und Standardformularen ergänzende Felder und Standardformulare, soweit diese vom Amt für Veröffentlichungen zur Verfügung gestellt werden, festlegen und die Verwendung derartiger Felder und Standardformulare für Bekanntmachungen und Bekanntgaben gemäß diesem Abschnitt vorschreiben.
+(2) Das Unternehmensserviceportal hat Standardformulare, die über die Metadaten und die Kerndatenquellen zugänglich sind, in einer für natürliche Personen les- und suchbaren Weise anzubieten, wobei insbesondere die Suche nach einzelnen Kerndatenfeldern und nach einer Kombination derselben möglich sein muss. Dieser Dienst ist vom Unternehmensserviceportal im Internet kostenlos, direkt, uneingeschränkt und vollständig sowie grundsätzlich jederzeit zur Verfügung zu stellen. Das Unternehmensserviceportal hat die Standardformulare mindestens einmal täglich aktualisiert anzubieten und die Zeitpunkte der Aktualisierungen auf der Internet-Adresse des Dienstes gemäß dem zweiten Satz bekannt zu machen. Die Bundesministerin für Justiz kann im Einvernehmen mit dem Bundeskanzler durch Verordnung nähere Vorgaben zur Darstellung der Standardformulare und der Suchfunktion festlegen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40206590","since":"2018-08-21"} -->
+<!-- {"label":"§ 31","id":"NOR40275977","since":"2026-10-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **2. Unterabschnitt**
 **Besondere Bekanntmachungsbestimmungen für den Oberschwellenbereich**
 **Bekanntmachungen auf Unionsebene**
-§ 31. Der Auftraggeber hat Bekanntmachungen auf Unionsebene gemäß Anhang VI zu erstellen und dem Amt für Veröffentlichungen der Europäischen Union (Amt für Veröffentlichungen) unter Verwendung des einschlägigen Standardformulars für Bekanntmachungen elektronisch zu übermitteln. Als Übermittlung gilt auch die Zur-Verfügung-Stellung der Daten der Bekanntmachungen und Mitteilungen im Online-Verfahren. Der Auftraggeber muss den Tag der Absendung der Bekanntmachung nachweisen können. Falls Daten online zur Verfügung gestellt werden, gilt als Absendung die Eintragung der Daten im Online-System.
+§ 31. Der Auftraggeber hat Bekanntmachungen auf Unionsebene gemäß Anhang VII zu erstellen und dem Amt für Veröffentlichungen der Europäischen Union (Amt für Veröffentlichungen) unter Verwendung des einschlägigen Standardformulars unter Beachtung der Vorgaben gemäß Anhang VI elektronisch zu übermitteln. Als Übermittlung gilt auch die Zur-Verfügung-Stellung der Daten der Bekanntmachungen im Online-Verfahren. Der Auftraggeber muss den Tag der Absendung der Bekanntmachung nachweisen können. Falls Daten online zur Verfügung gestellt werden, gilt als Absendung die Eintragung der Daten im Online-System.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40206591","since":"2018-08-21"} -->
+<!-- {"label":"§ 32","id":"NOR40275978","since":"2026-10-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Freiwillige Bekanntmachung eines Konzessionsvergabeverfahrens auf Unionsebene**
-§ 32. Sofern der Auftraggeber der Ansicht ist, dass die Durchführung eines Konzessionsvergabeverfahrens ohne vorherige Bekanntmachung im Oberschwellenbereich zulässig ist, kann der Auftraggeber dem Amt für Veröffentlichungen unter Verwendung des einschlägigen Standardformulars für Bekanntmachungen die Entscheidung bekannt geben, welchem Bieter der Zuschlag erteilt werden soll.
+§ 32. Sofern der Auftraggeber der Ansicht ist, dass die Durchführung eines Konzessionsvergabeverfahrens ohne vorherige Bekanntmachung im Oberschwellenbereich zulässig ist, kann der Auftraggeber eine freiwillige Bekanntmachung gemäß § 31 bekanntmachen und darin die Entscheidung bekannt geben, welchem Bieter der Zuschlag erteilt werden soll.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40207107","since":"2019-03-01"} -->
+<!-- {"label":"§ 33","id":"NOR40275979","since":"2026-10-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Bekanntmachungen in Österreich**
-§ 33. (1) Der Auftraggeber hat Bekanntmachungen im Oberschwellenbereich zu veröffentlichen, indem er die Metadaten der Kerndaten von Konzessionsvergabeverfahren https://www.data.gv.at/ zur Verfügung stellt bzw. übermittelt und darin auf die Informationen gemäß dem 1. Abschnitt des Anhanges VII (Kerndaten für Bekanntmachungen) verweist. Der Auftraggeber hat diese Kerndaten in einem offenen und maschinenlesbaren standardisierten Format unter einer freien Lizenz vollständig zur Verfügung zu stellen.
-(2) Die Verfügbarkeit der Metadaten der Kerndaten von Konzessionsvergabeverfahren und der Kerndaten für Bekanntmachungen muss zumindest bis zum Ablauf der Angebotsfrist gewährleistet sein.
+§ 33. (1) Der Auftraggeber hat Bekanntmachungen im Oberschwellenbereich zu veröffentlichen, indem er die Metadaten bereitstellt sowie die Kerndatenquelle und das einschlägige Standardformular unter Beachtung der Vorgaben gemäß Anhang VI zur Verfügung stellt. Der Auftraggeber hat die Kerndatenquelle und das Standardformular in einem offenen und maschinenlesbaren standardisierten Format unter einer freien Lizenz vollständig zur Verfügung zu stellen.
+(2) Die Verfügbarkeit der Bekanntmachung gemäß Abs. 1 muss zumindest bis zum Ablauf der Angebotsfrist gewährleistet sein.
 (3) Weitere Bekanntmachungen in sonstigen geeigneten Publikationsmedien stehen dem Auftraggeber frei.
-(4) Sofern der Auftraggeber der Ansicht ist, dass die Durchführung eines Konzessionsvergabeverfahrens ohne vorherige Bekanntmachung im Oberschwellenbereich zulässig ist, kann der Auftraggeber die Entscheidung, welchem Bieter der Zuschlag erteilt werden soll, bekanntmachen. Die Verfügbarkeit der Metadaten der Kerndaten von Konzessionsvergabeverfahren und der Kerndaten für Bekanntmachungen muss zumindest für zehn Tage gewährleistet sein.
+(4) Sofern der Auftraggeber der Ansicht ist, dass die Durchführung eines Konzessionsvergabeverfahrens ohne vorherige Bekanntmachung im Oberschwellenbereich zulässig ist, kann der Auftraggeber die Entscheidung, welchem Bieter der Zuschlag erteilt werden soll, gemäß Abs. 1 bekanntmachen. Die Verfügbarkeit der Bekanntmachung muss zumindest für zehn Tage gewährleistet sein.
 (5) Eine Bekanntmachung gemäß Abs. 1, 3 oder 4 darf nicht vor dem Tag der Veröffentlichung durch das Amt für Veröffentlichungen veröffentlicht werden. Die Veröffentlichung darf jedoch jedenfalls dann erfolgen, wenn der Auftraggeber nicht binnen 48 Stunden nach Bestätigung des Einganges der Bekanntmachung beim Amt für Veröffentlichungen über die Veröffentlichung unterrichtet wurde. Die Bekanntmachung darf ausschließlich jene Informationen enthalten, die in der an das Amt für Veröffentlichungen abgesendeten Bekanntmachung enthalten sind. Die Bekanntmachung hat das Datum der Absendung der Bekanntmachung an das Amt für Veröffentlichungen anzugeben.
 
 ## § 34
@@ -508,7 +510,7 @@ Im Fall der Z 1 hat der Auftraggeber der Kommission auf Verlangen einen Bericht 
 (3) Abweichend zu Abs. 1 dürfen bestimmte Angaben über die Konzessionsvergabe dann nicht veröffentlicht werden, wenn deren Bekanntgabe die Vollziehung von Gesetzen behindern, dem öffentlichen Interesse zuwiderlaufen, die berechtigten geschäftlichen Interessen eines Unternehmers schädigen oder den freien und lauteren Wettbewerb zwischen Unternehmern beeinträchtigen würde.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40275981","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
+<!-- {"label":"§ 35","id":"NOR40276025","since":"2026-10-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Bekanntgaben in Österreich**
 § 35. (1) Der Auftraggeber hat nach Durchführung eines Konzessionsvergabeverfahrens jeden vergebenen Konzessionsvertrag bekannt zu geben, indem er die Metadaten der Kerndaten von Konzessionsvergabeverfahren https://www.data.gv.at/ bereitstellt und darin auf die Informationen gemäß dem 2. Abschnitt des Anhanges VII (Kerndaten für Bekanntgaben) verweist. Der Auftraggeber hat die Metadaten der Kerndaten von Konzessionsvergabeverfahren für mindestens 5 Jahre bereitzustellen und die Kerndaten für Bekanntgaben in einem offenen und maschinenlesbaren standardisierten Format unter einer freien Lizenz vollständig für mindestens 5 Jahre zur Verfügung zu stellen. Die Bekanntgabe hat spätestens 48 Tage nach Zuschlagserteilung zu erfolgen.
@@ -516,17 +518,17 @@ Im Fall der Z 1 hat der Auftraggeber der Kommission auf Verlangen einen Bericht 
 (3) Abweichend zu Abs. 1 dürfen bestimmte Angaben über die Konzessionsvergabe dann nicht veröffentlicht werden, wenn deren Bekanntgabe die Vollziehung von Gesetzen behindern, dem öffentlichen Interesse zuwiderlaufen, die berechtigten geschäftlichen Interessen eines Unternehmers schädigen oder den freien und lauteren Wettbewerb zwischen Unternehmern beeinträchtigen würde.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40207108","since":"2019-03-01"} -->
+<!-- {"label":"§ 36","id":"NOR40275982","since":"2026-10-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **3. Unterabschnitt**
 **Besondere Bekanntmachungsbestimmungen für den Unterschwellenbereich**
 **Bekanntmachungen in Österreich**
-§ 36. (1) Der Auftraggeber hat Bekanntmachungen im Unterschwellenbereich zu veröffentlichen, indem er die Metadaten der Kerndaten von Konzessionsvergabeverfahren https://www.data.gv.at/ zur Verfügung stellt bzw. übermittelt und darin auf die Kerndaten für Bekanntmachungen verweist. Der Auftraggeber hat diese Kerndaten in einem offenen und maschinenlesbaren standardisierten Format unter einer freien Lizenz vollständig zur Verfügung zu stellen. Eine Bekanntmachung im Beschafferprofil darf nicht vor Verfügbarkeit der Metadaten der Kerndaten von Konzessionsvergabeverfahren und der Kerndaten für Bekanntmachung erfolgen.
-(2) Die Verfügbarkeit der Metadaten der Kerndaten von Konzessionsvergabeverfahren und der Kerndaten für Bekanntmachungen muss zumindest bis zum Ablauf der Angebotsfrist gewährleistet sein.
-(3) Sofern der Auftraggeber der Ansicht ist, dass die Durchführung eines Konzessionsvergabeverfahrens ohne vorherige Bekanntmachung im Unterschwellenbereich zulässig ist, kann der Auftraggeber die Entscheidung, welchem Bieter der Zuschlag erteilt werden soll, bekanntmachen.
+(1) Der Auftraggeber hat Bekanntmachungen im Unterschwellenbereich zu veröffentlichen, indem er die Metadaten bereitstellt sowie die Kerndatenquelle und das einschlägige Standardformular unter Beachtung der Vorgaben gemäß Anhang VI zur Verfügung stellt. Der Auftraggeber hat die Kerndatenquelle und das Standardformular in einem offenen und maschinenlesbaren standardisierten Format unter einer freien Lizenz vollständig zur Verfügung zu stellen. Eine Bekanntmachung im Beschafferprofil darf nicht vor Verfügbarkeit der Bekanntmachung gemäß dem ersten Satz erfolgen. Im Beschafferprofil ist das Datum der Zur-Verfügung-Stellung des Standardformulars anzugeben.
+(2) Die Verfügbarkeit der Bekanntmachung gemäß Abs. 1 muss zumindest bis zum Ablauf der Angebotsfrist gewährleistet sein.
+(3) Sofern der Auftraggeber der Ansicht ist, dass die Durchführung eines Konzessionsvergabeverfahrens ohne vorherige Bekanntmachung im Unterschwellenbereich zulässig ist, kann der Auftraggeber die Entscheidung, welchem Bieter der Zuschlag erteilt werden soll, gemäß Abs. 1 bekanntmachen. Die Verfügbarkeit der Bekanntmachung muss zumindest für zehn Tage gewährleistet sein.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40275983","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
+<!-- {"label":"§ 37","id":"NOR40276026","since":"2026-10-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Bekanntgaben in Österreich**
 § 37. (1) Ein Auftraggeber im Vollziehungsbereich des Bundes hat nach Durchführung eines Konzessionsvergabeverfahrens, dessen Wert mindestens 50 000 Euro beträgt, jeden vergebenen Konzessionsvertrag bekannt zu geben, indem er die Metadaten der Kerndaten von Konzessionsvergabeverfahren https://www.data.gv.at/ bereitstellt und darin auf die Kerndaten für Bekanntgaben verweist. Der Auftraggeber hat die Metadaten der Kerndaten von Konzessionsvergabeverfahren für mindestens 5 Jahre bereitzustellen und die Kerndaten für Bekanntgaben in einem offenen und maschinenlesbaren standardisierten Format unter einer freien Lizenz vollständig für mindestens 5 Jahre zur Verfügung zu stellen. Die Bekanntgabe hat spätestens 48 Tage nach Zuschlagserteilung zu erfolgen.
@@ -1241,7 +1243,7 @@ Bis zur Stellung eines Antrages gemäß dem ersten Satz ruht das Verfahren. Ein 
 (2) Über einen Antrag auf Feststellung gemäß § 97 Abs. 1 und 2 ist unverzüglich, längstens jedoch binnen sechs Wochen nach Einlangen des Antrages zu entscheiden. Im Fall einer Aufforderung an den Auftraggeber gemäß § 80 Abs. 3 verlängert sich die Frist um 14 Tage.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40276007","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
+<!-- {"label":"§ 100","id":"NOR40276028","since":"2026-10-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Feststellung von Rechtsverstößen, Nichtigerklärung und Verhängung von Sanktionen**
 § 100. (1) Das Bundesverwaltungsgericht hat eine Feststellung gemäß § 78 Abs. 3 Z 1 und Abs. 4 Z 1 nur dann zu treffen, wenn die Rechtswidrigkeit für den Ausgang des Konzessionsvergabeverfahrens von wesentlichem Einfluss war.
@@ -2058,10 +2060,10 @@ Sektorentätigkeiten sind Tätigkeiten zur Nutzung eines geographisch abgegrenzt
 * Die Vergabe der im Anhang angeführten Dienstleistungen unterliegt nicht dem Anwendungsbereich dieses Bundesgesetzes, wenn sie als nichtwirtschaftliche Dienstleistungskonzessionen von allgemeinem Interesse organisiert sind oder unter eine andere Ausnahmebestimmung dieses Bundesgesetzes fallen.
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40206687","since":"2018-08-21"} -->
+<!-- {"label":"Anl. 5","id":"NOR40276021","since":"2026-10-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Anhang V**
-**In die Bekanntmachung gemäß § 31 und in die Bekanntgabe gemäß § 34 aufzunehmende Angaben**
+**In die Bekanntmachung gemäß den §§ 31 und 33 sowie in die Bekanntgabe gemäß den §§ 34 und 35 aufzunehmende Angaben**
 **TEIL A**
 **In der Bekanntmachung aufzuführende Angaben**
 - 1. Name, Identifikationsnummer (soweit nach nationalem Recht vorgesehen), Anschrift einschließlich NUTS-Code, Telefon- und Fax-Nummer, E-Mail- und Internet-Adresse des Auftraggebers und, falls abweichend, der Dienststelle, bei der weitere Informationen erhältlich sind.
@@ -2149,98 +2151,48 @@ Sektorentätigkeiten sind Tätigkeiten zur Nutzung eines geographisch abgegrenzt
 - 8. Sonstige einschlägige Auskünfte.
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40206688","since":"2018-08-21"} -->
+<!-- {"label":"Anl. 6","id":"NOR40276031","since":"2026-10-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Anhang VI**
+**Weitere Vorgaben für die Bekanntmachung und Bekanntgabe**
+**1. Verpflichtungen zur Befüllung der Standardformulare im Ober- und Unterschwellenbereich**
+  - a) Folgende Felder bzw. Kerndaten sind, sofern diese im einschlägigen Standardformular verfügbar sind, im Ober- und Unterschwellenbereich verpflichtend auszufüllen:
+    - aa) „BT-06 Strategische Beschaffung“
+    - bb) „BT-777 Strategische Beschaffung – Beschreibung“ ist verpflichtend auszufüllen, außer in „BT-06 Strategische Beschaffung“ wird angegeben, dass keine strategische Beschaffung vorliegt
+    - cc) „BT-805 Grüne Beschaffung – Kriterien“ ist verpflichtend auszufüllen, wenn in „BT-06 Strategische Beschaffung“ die Vornahme grüner Beschaffung angegeben wird
+    - dd) „BT-774 Grüne Beschaffung“ ist verpflichtend auszufüllen, wenn in „BT-06 Strategische Beschaffung“ die Vornahme grüner Beschaffung angegeben wird
+    - ee) „BT-775 Soziale Beschaffung“ ist verpflichtend auszufüllen, wenn in „BT-06 Strategische Beschaffung“ die Vornahme sozialer Beschaffung angegeben wird
+    - ff) „BT-776 Innovationsfördernde Auftragsvergabe“ ist verpflichtend auszufüllen, wenn in „BT-06 Strategische Beschaffung“ die Vornahme innovativer Beschaffung angegeben wird
+    - gg) „BT-754 Zugänglichkeit“ ist verpflichtend auszufüllen, wenn in „BT-06 Strategische Beschaffung“ die Vornahme sozialer Beschaffung angegeben wird und Anforderungen der Barrierefreiheit berücksichtigt werden
+    - hh) „BT-755 Zugänglichkeit – Begründung“ ist verpflichtend auszufüllen, wenn die gegenständliche Leistung zur Nutzung durch natürliche Personen vorgesehen ist, aber von der Verpflichtung gemäß § 60 Abs. 1 abgesehen wird bzw. wurde
+    - ii) Bei einem Vergabeverfahren, bei dem Straßenfahrzeuge im Geltungsbereich des Straßenfahrzeug-Beschaffungsgesetzes, BGBl. I Nr. 163/2021 bzw. eingesetzt werden: „BT-717 Richtlinie zur Förderung sauberer Fahrzeuge“, „BT-735 CVD – Vertragsart“, „BT-723 Fahrzeugklasse“, „BT-715 Fahrzeuge“, „BT-725 Emissionsfreie Fahrzeuge“ sowie „BT-716 Saubere Fahrzeuge“
+    - jj) „BT-151 Auftrag – URL“ ist verpflichtend auszufüllen, sofern der Vertrag veröffentlicht wurde
+  - b) Folgende Felder bzw. Kerndaten sind, sofern diese im einschlägigen Standardformular verfügbar sind, wie folgt zu befüllen:
+    - aa) „BT-501 Organisation – Kennung“ mit der Stammzahl des Auftraggebers bzw. des Konzessionärs gemäß § 6 Abs. 3 E-GoVG, wobei bei Arbeits- oder Bietergemeinschaften die Stammzahl jedes an dieser beteiligten Unternehmens anzugeben ist; die Stammzahl ist bei natürlichen Personen nicht anzugeben
+    - bb) „BT-777 Strategische Beschaffung – Beschreibung“ gegebenenfalls auch mit der Angabe, nach welchem Kriterienkatalog beschafft wird bzw. wurde (naBe-Aktionsplan Bund, NÖ Fahrplan Nachhaltige Beschaffung, Ökoleitfaden Land OÖ, ÖkoBeschaffungsService Vbg, ÖkoKauf Wien, sonstiger)
+    - cc) Sind Anträge auf Nachprüfung im Rahmen der Vergabe von Aufträgen vor Zuschlagserteilung vom Antragsteller zurückgezogen worden und gab es in diesem Zusammenhang Vereinbarungen, Übereinkünfte, Zusagen, Absprachen, Versprechungen oder dergleichen mit dem Auftraggeber (insbesondere im Hinblick auf eine Änderung oder Berichtigung der Ausschreibungsunterlagen, einen Ersatz der Pauschalgebühren, einen Kostenersatz oder sonstige Zahlungen), sind deren wesentliche Details bei der Bekanntgabe gemäß den §§ 35 oder 37 in „BT-798 Nachprüfung – Antrag zurückgezogen, Begründung“ offenzulegen und ist „BT-796 Nachprüfung – Antrag zurückgezogen“ zu befüllen. Eine Unterlassung der Bekanntgabe dieser Informationen kann nicht mit einer Vertraulichkeitsvereinbarung zwischen Antragsteller und Auftraggeber gerechtfertigt werden.
+**2. Zusätzliche Vorgaben für Bekanntmachungen und Bekanntgaben im Unterschwellenbereich in Österreich**
+  - a) Bei einer Bekanntmachung bzw. Bekanntgabe im Unterschwellenbereich in Österreich kann entweder das einschlägige Standardformular gemäß der Durchführungsverordnung (EU) 2019/1780 oder folgendes Standardformular verwendet werden:
+    - aa) bei einer Bekanntmachung gemäß § 36 das Standardformular E3 gemäß Tabelle 2 des Anhanges der Durchführungsverordnung (EU) 2019/1780;
+    - bb) bei einer Bekanntgabe gemäß § 37 das Standardformular E4 gemäß Tabelle 2 des Anhanges der Durchführungsverordnung (EU) 2019/1780.
+  - b) Folgende Kerndaten sind, sofern diese im einschlägigen Standardformular verfügbar sind, verpflichtend auszufüllen:
+    - aa) „BT-105 Verfahren – Art“
+    - bb) Sofern das Vergabeverfahren nicht widerrufen wurde: „BT-161 Bekanntmachung – Wert“.
+**3. Geheimhaltung bei einer Bekanntgabe in Österreich im Ober- und Unterschwellenbereich**
+Bei Kerndaten, die aus den in §§ 35 Abs. 3 bzw. § 37 Abs. 3 angeführten Gründen zunächst nicht veröffentlicht werden können, sind diese bei Bekanntgaben in Österreich zunächst nicht anzugeben und es sind die Kerndaten „BT-195 Keine Veröffentlichung – Kennung“, „BT-196 Keine Veröffentlichung – Begründung: Beschreibung“, „BT-197 Keine Veröffentlichung – Begründungscode“ und „BT-198 Keine Veröffentlichung – Zugriffsdatum“ auszufüllen. Mit dem im Kerndatum „BT-198 Keine Veröffentlichung – Zugriffsdatum“ angegebenen Zeitpunkt sind die betroffenen Kerndaten auszufüllen und das Standardformular ist aktualisiert bekannt zu geben.
+**4. Technische Vorgaben bei Bekanntmachungen und Bekanntgaben in Österreich im Ober- und Unterschwellenbereich**
+Bei Bekanntmachungen und Bekanntgaben in Österreich im Ober- und Unterschwellenbereich sind nur jene Versionen des Software Development Kit zu verwenden, die auf europäischer Ebene vom Amt für Veröffentlichungen akzeptiert werden und die nach der Durchführungsverordnung (EU) 2019/1780 und nach diesem Bundesgesetz verpflichtend zu befüllenden Felder enthalten. Dabei ist die verwendete Version im Feld „OPT-002-notice“ anzugeben.
+
+## Anl. 7
+<!-- {"label":"Anl. 7","id":"NOR40276030","since":"2026-10-01","amended_by":"BGBl. I Nr. 8/2026"} -->
+
+**Anhang VII**
 **Vorgaben für die Veröffentlichung**
-**1. Veröffentlichung der Bekanntmachungen**
+**1. Veröffentlichung der Bekanntmachungen auf Unionsebene**
 - Die Standardformulare für Bekanntmachungen sind vom Auftraggeber an das Amt für Veröffentlichungen zu übermitteln. Die Bekanntmachungen werden vom Amt für Veröffentlichungen veröffentlicht.
 - Das Amt für Veröffentlichungen stellt dem Auftraggeber eine Bescheinigung über die Veröffentlichung der Bekanntmachung aus.
 **2. Format und Verfahren für die elektronische Übermittlung der Bekanntmachungen**
-- Format und Verfahren für die elektronische Übermittlung von Bekanntmachungen sind unter der Internetadresse „http://simap.europa.eu“ abrufbar.
-
-## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR40206699","since":"2018-10-18"} -->
-
-**Anhang VII**
-**Kerndaten**
-**1. Abschnitt**
-**Kerndaten für die Bekanntmachung**
-- 1. Kerndaten für die Bekanntmachung von zu vergebenden Konzessionen
-  - a) Name des Auftraggebers (alle für das Verfahren verantwortlichen Auftraggeber und deren Informationen gemäß lit. b und c sind in den entsprechenden Kerndatenfeldern anzugeben)
-  - b) Stammzahl des Auftraggebers gemäß § 6 EGovG sowie eine eindeutige, vom Auftraggeber vergebene Geschäftszahl des Konzessionsvergabeverfahrens (Stammzahl-Geschäftszahl)
-  - c) Kontaktstelle des Auftraggebers (Name bzw. Bezeichnung, Telefonnummer, E-Mail-Adresse)
-  - d) Angabe, ob Angebote in elektronischer Form zu übermitteln sind (auch bei teilweise elektronischer Angebotsabgabe zu bejahen)
-  - e) gegebenenfalls URL auf Kommunikationsplattform
-  - f) URL auf Konzessionsunterlagen oder auf Informationen, wie Konzessionsunterlagen zur Verfügung gestellt werden (soweit bekannt)
-  - g) CPV-Code Hauptteil bzw. Hauptteile
-  - h) CPV-Code Zusatzteil bzw. Zusatzteile (sofern vorhanden)
-  - i) Art der Konzession (Bau- oder Dienstleistungskonzession)
-  - j) Bezeichnung der Konzession
-  - k) Kurze Beschreibung der Konzession
-  - l) NUTSCode des Erfüllungsortes bzw. des Hauptortes der Ausführung
-  - m) Angabe, ob Konzession in Lose aufgeteilt wird
-  - n) Laufzeit der Konzession (in Monaten oder Tagen; Angabe nur, soweit bekannt)
-  - o) Angabe des geplanten Ausführungsbeginns (TT/MM/JJJJ; Angabe nur, soweit bekannt)
-  - p) Angabe, ob die Konzession Unternehmen gemäß § 16 vorbehalten ist bzw. gemäß dieser Bestimmung im Rahmen von Programmen mit geschützten Beschäftigungsverhältnissen zu erbringen ist
-  - q) gegebenenfalls Angabe, ob das Erfordernis einer behördlichen Entscheidung für die Zulässigkeit der Ausübung einer Tätigkeit besteht
-  - r) Kurze Beschreibung des Verfahrensablaufes
-  - s) Schlusstermin für den Eingang der Angebote oder Teilnahmeanträge (TT/MM/JJJJ, hh:mm)
-  - t) Gegebenenfalls URL auf Widerruf
-  - u) Gegebenenfalls Tag der Absendung der Bekanntmachung an das Amt für Veröffentlichungen (TT/MM/JJJJ)
-  - v) Tag der erstmaligen Verfügbarkeit der Bekanntmachung (TT/MM/JJJJ)
-  - w) Angabe des Zeitpunktes der letzten Änderung der Ausschreibung (TT/MM/JJJJ, hh:mm)
-- 2. Kerndaten für die freiwillige Bekanntmachung eines Konzessionsvergabeverfahrens ohne vorherige Bekanntmachung
-  - a) Name des Auftraggebers (alle für das Verfahren verantwortlichen Auftraggeber und deren Informationen gemäß lit. b und c sind in den entsprechenden Kerndatenfeldern anzugeben)
-  - b) Stammzahl des Auftraggebers gemäß § 6 EGovG sowie eine eindeutige, vom Auftraggeber vergebene Geschäftszahl des Konzessionsvergabeverfahrens (Stammzahl-Geschäftszahl)
-  - b) Kontaktstelle des Auftraggebers (Name bzw. Bezeichnung, Telefonnummer, E-Mail-Adresse)
-  - c) CPV-Code Hauptteil bzw. Hauptteile
-  - d) CPV-Code Zusatzteil bzw. Zusatzteile (sofern vorhanden)
-  - e) Art der Konzession (Bau- oder Dienstleistungskonzession)
-  - f) Bezeichnung der Konzession
-  - g) NUTSCode des Erfüllungsortes bzw. des Hauptortes der Ausführung
-  - h) Kurze Beschreibung der Konzession
-  - i) Laufzeit der Konzession (in Monaten oder Tagen)
-  - j) Name des Bieters, welchem der Zuschlag erteilt werden soll
-  - k) Beschreibung der maßgeblichen Gründe für die Durchführung eines Konzessionsvergabeverfahrens ohne vorherige Bekanntmachung oder URL auf eine solche Beschreibung
-  - l) Gegebenenfalls Tag der Absendung der Bekanntmachung an das Amt für Veröffentlichungen (TT/MM/JJJJ)
-  - m) Tag der erstmaligen Verfügbarkeit der Bekanntmachung (TT/MM/JJJJ)
-  - n) Angabe des Zeitpunktes der letzten Änderung der Ausschreibung (TT/MM/JJJJ, hh:mm)
-**2. Abschnitt**
-**Kerndaten für die Bekanntgabe**
-- 1. Kerndaten für die Bekanntgabe von vergebenen Konzessionen
-  - a) Name des Auftraggebers, der die Konzession vergeben hat (alle Auftraggeber, die die Konzession vergeben haben und deren Informationen gemäß lit. b und c sind in den entsprechenden Kerndatenfeldern anzugeben)
-  - b) Stammzahl des Auftraggebers gemäß § 6 EGovG sowie eine eindeutige, vom Auftraggeber vergebene Geschäftszahl des Konzessionsvergabeverfahrens (Stammzahl-Geschäftszahl)
-  - c) Angabe des Vollziehungsbereiches, dem der Auftraggeber zuzurechnen ist (Bund, Bgld, Ktn, NÖ, OÖ, Sbg, Stmk, T, Vbg, W)
-  - d) Angabe, ob der geschätzte Wert im Ober- oder im Unterschwellenbereich lag (OSB, USB)
-  - e) Name des Konzessionärs
-  - f) Stammzahl des Konzessionärs gemäß § 6 EGovG (wenn vorhanden; nicht anzugeben bei natürlichen Personen)
-  - g) CPV-Code Hauptteil bzw. Hauptteile
-  - h) CPV-Code Zusatzteil bzw. Zusatzteile (sofern vorhanden)
-  - i) Art der Konzession (Bau- oder Dienstleistungskonzession)
-  - j) Bezeichnung der Konzession
-  - k) Kurze Beschreibung der Konzession
-  - l) Wert der Konzession ohne Umsatzsteuer in Euro
-  - m) Tag des Vertragsabschlusses (TT/MM/JJJJ)
-  - n) Laufzeit des Vertrages bzw. Laufzeit der Verträge (in Monaten oder Tagen)
-  - o) Kurze Beschreibung des Verfahrensablaufes
-  - p) Anzahl der eingegangenen Angebote
-  - q) Im Oberschwellenbereich: Anzahl der Klein- und Mittelunternehmen (KMU) gemäß der Empfehlung 2003/361/EG betreffend die Definition der Kleinstunternehmen sowie der kleinen und mittleren Unternehmen, ABl. Nr. L 124 vom 20.05.2003 S. 36, die Angebote abgegeben haben (einschließlich KMU in Arbeits- oder Bietergemeinschaften)
-  - r) Angabe, ob der bzw. zumindest ein Konzessionär ein KMU ist
-- 2. Kerndaten für die Bekanntgabe der Änderung von vergebenen Konzessionen gemäß § 108 Abs. 4
-  - a) Name des Auftraggebers, der die Konzession vergeben hat (alle Auftraggeber, die die Konzession vergeben haben und deren Informationen gemäß lit. b sind in den entsprechenden Kerndatenfeldern anzugeben)
-  - b) Stammzahl des Auftraggebers gemäß § 6 EGovG sowie eine eindeutige, vom Auftraggeber vergebene Geschäftszahl des Konzessionsvergabeverfahrens (Stammzahl-Geschäftszahl)
-  - c) Name des Konzessionärs der zusätzlichen bzw. der geänderten Leistung
-  - d) Stammzahl des Konzessionärs gemäß § 6 EGovG (wenn vorhanden; nicht anzugeben bei natürlichen Personen)
-  - e) CPV-Code Hauptteil bzw. Hauptteile der zusätzlichen bzw. der geänderten Konzessionsleistung
-  - f) CPV-Code Zusatzteil bzw. Zusatzteile der zusätzlichen bzw. der geänderten Leistung (sofern vorhanden)
-  - g) Art der zusätzlichen bzw. geänderten Konzession (Bau- oder Dienstleistungskonzession)
-  - h) Bezeichnung der Konzession und der zusätzlichen bzw. geänderten Leistungen
-  - i) Kurze Beschreibung der Konzession und der zusätzlichen bzw. geänderten Leistungen
-  - j) Beschreibung der Gründe für die Notwendigkeit zusätzlicher bzw. geänderter Leistungen
-  - k) Wert der Konzession ohne Umsatzsteuer in Euro, vor der Änderung
-  - l) Wert der zusätzlichen bzw. der geänderten Leistung
-  - m) Angabe, ob der bzw. zumindest ein Konzessionär der zusätzlichen bzw. geänderten Leistung ein KMU ist
+- Format und Verfahren für die elektronische Übermittlung von Bekanntmachungen sind unter der Internetadresse „https://ted.europa.eu“ abrufbar.
 
 ## Anl. 8
 <!-- {"label":"Anl. 8","id":"NOR40276032","since":"2026-03-01","amended_by":"BGBl. I Nr. 8/2026"} -->
