@@ -623,7 +623,7 @@ Die Maßnahmen sind auch auf jene Personen anzuwenden, die der Verpflichtung zur
 (2) Wenn die EBA gemäß Art. 27 Abs. 2 der Richtlinie (EU) 2015/2366 tätig wird, hat die FMA ihre Entscheidung bis zu einer Beilegung gemäß Art. 19 der Verordnung (EU) Nr. 1093/2010 zurückzustellen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40201175","since":"2018-06-01"} -->
+<!-- {"label":"§ 32","id":"NOR40279578","since":"2026-10-01","amended_by":"BGBl. I Nr. 59/2026"} -->
 
 **3. Hauptstück**
 **Transparenz der Vertragsbedingungen und Informationspflichten für Zahlungsdienste**
@@ -632,8 +632,8 @@ Die Maßnahmen sind auch auf jene Personen anzuwenden, die der Verpflichtung zur
 **Anwendungsbereich des Hauptstücks**
 § 32. (1) Dieses Hauptstück gilt für Einzelzahlungen sowie für Rahmenverträge und die von ihnen erfassten Zahlungsvorgänge. Die Parteien können vereinbaren, dass dieses Hauptstück insgesamt oder teilweise nicht anzuwenden ist, wenn es sich bei dem Zahlungsdienstnutzer nicht um einen Verbraucher handelt.
 (2) Soweit in Vereinbarungen zum Nachteil eines Verbrauchers von den Transparenz- und Informationspflichten dieses Hauptstücks abgewichen wird, sind diese abweichenden Bestimmungen unwirksam.
-(3) § 5 Abs. 1 Z 1, Z 2 lit. a und b, Z 3 lit. b, c, f und g sowie Z 4 lit. a des Fern-Finanzdienstleistungs-Gesetzes – FernFinG, BGBl. I Nr. 62/2004, über gewisse Vertriebsinformationen betreffend den Unternehmer, die Finanzdienstleistung, den Fernabsatzvertrag und Rechtsbehelfe sind auf Zahlungsdienste nicht anzuwenden. Andere Bestimmungen bleiben durch dieses Bundesgesetz unberührt, insbesondere:
-- 1. die übrigen Bestimmungen des FernFinG betreffend vorvertragliche Informationspflichten,
+(3) § 18a Abs. 1 Z 1 bis 9, Z 15, Z 17, Z 18 und Z 20 bis 22 des Fern- und Auswärtsgeschäfte-Gesetzes – FAGG, BGBl. I Nr. 33/2014, über gewisse Vertriebsinformationen betreffend den Unternehmer, die Finanzdienstleistung, den Fernabsatzvertrag und Rechtsbehelfe sind auf Zahlungsdienste nicht anzuwenden. Andere Bestimmungen bleiben durch dieses Bundesgesetz unberührt, insbesondere:
+- 1. die übrigen Bestimmungen des FAGG betreffend vorvertragliche Informationspflichten bei Fernabsatzverträgen über Finanzdienstleistungen,
 - 2. die Bestimmungen des Allgemeinen Bürgerlichen Gesetzbuches – ABGB, JGS Nr. 946/1811 und des Konsumentenschutzgesetzes – KSchG, BGBl. Nr. 140/1979, betreffend vorvertragliche Informationspflichten sowie betreffend den Verbraucherkredit und
 - 3. die Bestimmungen des Verbraucherkreditgesetzes – VKrG, BGBl. I Nr. 28/2010.
 
