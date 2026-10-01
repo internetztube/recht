@@ -65,6 +65,7 @@ language_status: "official"
   - d) der auf einem Ausflug geschlossen wird, der von einem Unternehmer oder von dessen Beauftragten in der Absicht oder mit dem Ergebnis organisiert wurde, dass der Unternehmer für den Verkauf von Waren oder die Erbringung von Dienstleistungen beim Verbraucher wirbt oder werben lässt und entsprechende Verträge mit dem Verbraucher abschließt;
 - 2. „Fernabsatzvertrag“ jeden Vertrag, der zwischen einem Unternehmer und einem Verbraucher ohne gleichzeitige körperliche Anwesenheit des Unternehmers und des Verbrauchers im Rahmen eines für den Fernabsatz organisierten Vertriebs- oder Dienstleistungssystems geschlossen wird, wobei bis einschließlich des Zustandekommens des Vertrags ausschließlich Fernkommunikationsmittel verwendet werden;
 - 3. „Geschäftsräume“ unbewegliche Gewerberäume, in denen der Unternehmer seine Tätigkeit dauerhaft ausübt, oder bewegliche Gewerberäume, in denen der Unternehmer seine Tätigkeit für gewöhnlich ausübt;
+- 3a. „Finanzdienstleistung“ jede Bankdienstleistung sowie jede Dienstleistung im Zusammenhang mit einer Kreditgewährung, Versicherung, Altersversorgung von Einzelpersonen, Geldanlage oder Zahlung;
 - 4. „digitale Leistungen“ digitale Inhalte oder digitale Dienstleistungen;
 - 5. „digitale Inhalte“ Daten, die in digitaler Form erstellt und bereitgestellt werden, einschließlich solcher, die nach den Anweisungen des Verbrauchers entwickelt werden;
 - 6. „digitale Dienstleistung“
@@ -104,7 +105,7 @@ jeweils einschließlich solcher Dienstleistungen, die nach den Anweisungen des V
 - 5. bei einem unbefristeten Vertrag oder einem Abonnementvertrag die für jeden Abrechnungszeitraum anfallenden Gesamtkosten, wenn für einen solchen Vertrag Festbeträge in Rechnung gestellt werden, die monatlichen Gesamtkosten, wenn aber die Gesamtkosten vernünftigerweise nicht im Voraus berechnet werden können, die Art der Preisberechnung,
 - 6. die Kosten für den Einsatz der für den Vertragsabschluss genutzten Fernkommunikationsmittel, sofern diese nicht nach dem Grundtarif berechnet werden,
 - 7. die Zahlungs-, Liefer- und Leistungsbedingungen, einschließlich, sofern verfügbar, umweltfreundlicher Liefermöglichkeiten, den Zeitraum, innerhalb dessen nach der Zusage des Unternehmers die Ware geliefert oder die Dienstleistung erbracht wird, sowie ein allenfalls vorgesehenes Verfahren beim Umgang des Unternehmers mit Beschwerden,
-- 8. bei Bestehen eines Rücktrittsrechts die Bedingungen, die Fristen und die Vorgangsweise für die Ausübung dieses Rechts, dies unter Zurverfügungstellung des Muster-Widerrufsformulars gemäß Anhang I Teil B,
+- 8. bei Bestehen eines Rücktrittsrechts die Bedingungen, die Fristen und die Vorgangsweise für die Ausübung dieses Rechts, dies unter Zurverfügungstellung des Muster-Widerrufsformulars gemäß Anhang I Teil B und gegebenenfalls Informationen über das Bestehen und die Platzierung der Rücktrittsfunktion nach § 13a,
 - 9. gegebenenfalls die den Verbraucher im Fall seines Rücktritts vom Vertrag gemäß § 15 treffende Pflicht zur Tragung der Kosten für die Rücksendung der Ware sowie bei Fernabsatzverträgen über Waren, die wegen ihrer Beschaffenheit üblicherweise nicht auf dem Postweg versendet werden, die Höhe der Rücksendungskosten,
 - 10. gegebenenfalls die den Verbraucher im Fall seines Rücktritts vom Vertrag gemäß § 16 treffende Pflicht zur Zahlung eines anteiligen Betrags für die bereits erbrachten Leistungen,
 - 11. gegebenenfalls über das Nichtbestehen eines Rücktrittsrechts nach § 18 oder über die Umstände, unter denen der Verbraucher sein Rücktrittsrecht verliert,
@@ -402,7 +403,11 @@ Hat der Verbraucher die Vertragsbedingungen und die Informationen gemäß § 18a
 - 5. ein Ferngespräch beginnt, ohne zu Beginn des Gesprächs den Namen (die Firma) des Unternehmers, gegebenenfalls den Namen der Person, in deren Auftrag er handelt, sowie den geschäftlichen Zweck des Gesprächs gemäß § 9 Abs. 1 offenzulegen;
 - 5a. es unterlässt, den Verbraucher nach § 10 aufzufordern, ein auf die vorzeitige Vertragserfüllung gerichtetes Verlangen zu erklären;
 - 6. es unterlässt, dem Verbraucher gemäß § 13 Abs. 2 eine Bestätigung über den Eingang der Rücktrittserklärung auf einem dauerhaften Datenträger zu übermitteln;
+- 6a. für die Ausübung des Rücktrittsrechts bei Fernabsatzverträgen, die über eine Online-Benutzeroberfläche geschlossen werden, nicht die in § 13a vorgeschriebene und den Anforderungen des § 13a entsprechende Rücktrittsfunktion zur Verfügung stellt;
 - 7. gegen seine Erstattungspflicht nach § 14 Abs. 1 verstößt;
+- 8. in die gemäß § 18a Abs. 1 gebotenen vorvertraglichen Informationen falsche Angaben aufnimmt oder die Informationspflichten gemäß § 18a Abs. 1 nicht oder nicht vollständig erfüllt;
+- 9. dem Verbraucher keine den Anforderungen von § 18a Abs. 4 entsprechende Erinnerung an das Rücktrittsrecht übermittelt;
+- 10. dem Verbraucher nicht die nach § 18d gebotenen angemessenen Erläuterungen gibt.
 (2) Bei der Strafbemessung sind insbesondere zu berücksichtigen:
 - 1. die Art, die Schwere, der Umfang und die Dauer des Verstoßes,
 - 2. Maßnahmen des Unternehmers zur Minderung oder Beseitigung des Schadens, der Verbrauchern entstanden ist,
