@@ -36,7 +36,7 @@ language_status: "official"
 (3) Die Entscheidung über die Vergabe eines einzigen Vertrages darf nicht mit der Zielsetzung erfolgen, die Anwendung des BVergG 2018 oder dieses Bundesgesetzes zu umgehen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40275245","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
+<!-- {"label":"§ 3","id":"NOR40275246","since":"2026-10-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Begriffsbestimmungen**
 § 3. Im Geltungsbereich dieses Bundesgesetzes sind folgende Begriffsbestimmungen maßgebend:
@@ -439,7 +439,7 @@ anzugeben.
 § 29. Die für die Durchführung eines Verhandlungsverfahrens ohne vorherige Bekanntmachung oder eines wettbewerblichen Dialoges maßgeblichen Gründe sind schriftlich festzuhalten.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40275255","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
+<!-- {"label":"§ 30","id":"NOR40275256","since":"2026-10-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **3. Abschnitt**
 **Nur im Unterschwellenbereich zugelassene Vergabeverfahren**
@@ -539,13 +539,13 @@ nicht erreicht.
 § 37. Soweit dieses Bundesgesetz, mit Ausnahme des § 138, Mitteilungs- oder Berichtspflichten an die Kommission oder Vertragsparteien des EWR-Abkommens vorsieht, hat der Auftraggeber bei Vergabeverfahren – bei jenen, die in den Vollziehungsbereich eines Landes fallen, im Wege der jeweiligen Landesregierung – der Bundesministerin für Justiz die erforderlichen Unterlagen zur Verfügung zu stellen. Diese hat die Unterlagen an die Kommission und an die anderen Vertragsparteien des EWR-Abkommens weiterzuleiten.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40136390","since":"2012-04-01"} -->
+<!-- {"label":"§ 38","id":"NOR40275264","since":"2026-10-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **2. Abschnitt**
 **Bekanntmachungen**
 **1. Unterabschnitt**
 **Allgemeine Bestimmungen über Bekanntmachungen**
-**Bekanntmachung der Vergabe von Leistungen**
+**Bekanntmachung der beabsichtigten Vergabe von Leistungen**
 § 38. (1) Bekannt zu machen sind:
 - 1. die beabsichtigte Vergabe eines Bau-, Liefer- oder Dienstleistungsauftrages im nicht offenen Verfahren mit vorheriger Bekanntmachung oder im Verhandlungsverfahren mit vorheriger Bekanntmachung;
 - 2. – sofern nicht von der Möglichkeit der Anwendung des Verhandlungsverfahrens ohne vorherige Bekanntmachung zum Abschluss einer Rahmenvereinbarung Gebrauch gemacht wird – der beabsichtigte Abschluss einer Rahmenvereinbarung;
@@ -569,20 +569,45 @@ nicht erreicht.
 (2) Das Beschafferprofil kann Bekanntmachungen, Angaben über laufende Vergabeverfahren, geplante Aufträge, vergebene Aufträge, widerrufene Verfahren sowie alle sonstigen Informationen betreffend ein Vergabeverfahren oder Informationen von allgemeinem Interesse wie Kontaktstelle, Telefon- oder Faxnummer, Postanschrift und elektronische Adresse enthalten.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40207156","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
+<!-- {"label":"§ 41","id":"NOR40275263","since":"2026-10-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
-**Freiwillige Bekanntmachungen auf Unionsebene**
-§ 41. (1) Der Auftraggeber kann Bekanntmachungen und Mitteilungen, die nicht einer Bekanntmachungsverpflichtung gemäß diesem Bundesgesetz unterliegen, der Kommission unter Verwendung allenfalls existierender einschlägiger Standardformulare für Bekanntmachungen übermitteln.
-(2) Sofern ein Auftraggeber der Ansicht ist, dass die Durchführung eines Vergabeverfahrens ohne vorherige Bekanntmachung im Oberschwellenbereich zulässig ist, kann der Auftraggeber der Kommission unter Verwendung des einschlägigen Standardformulars für Bekanntmachungen die Entscheidung bekannt geben, welchem Bieter der Zuschlag erteilt werden soll.
-(3) Die Übermittlung der Bekanntmachungen und Mitteilungen gemäß Abs. 1 und 2 hat auf elektronischem Weg nach den vom Bundesminister für Verfassung, Reformen, Deregulierung und Justiz gemäß § 42 kundgemachten Verfahren für die Übermittlung von Bekanntmachungen und Mitteilungen zu erfolgen. Der Auftraggeber muss den Tag der Absendung der Bekanntmachung nachweisen können.
+**Zusätzliche Bekanntmachung auf Unionsebene**
+§ 41. Der Auftraggeber kann Bekanntmachungen, die nicht einer Bekanntmachungsverpflichtung gemäß diesem Bundesgesetz unterliegen, dem Amt für Veröffentlichungen der Europäischen Union (Amt für Veröffentlichungen) unter Verwendung allenfalls existierender einschlägiger Standardformulare für Bekanntmachungen bekannt geben.
+
+## § 41a
+<!-- {"label":"§ 41a","id":"NOR40275274","since":"2026-10-01","amended_by":"BGBl. I Nr. 8/2026"} -->
+
+**Veröffentlichung und Standardisierung von Metadaten, der Kerndatenquelle und von Standardformularen**
+§ 41a. (1) Die Bundesministerin für Justiz kann im Einvernehmen mit dem Bundeskanzler durch Verordnung
+- 1. nähere Festlegungen hinsichtlich der Darstellung, Struktur und Form der Kerndatenquelle sowie der Standardformulare und der Befüllung der Metadatenfelder erlassen, und
+- 2. zu den in der Durchführungsverordnung (EU) 2019/1780 angeführten Feldern und Standardformularen ergänzende Felder und Standardformulare, soweit diese vom Amt für Veröffentlichungen zur Verfügung gestellt werden, festlegen und die Verwendung derartiger Felder und Standardformulare für Bekanntmachungen und Bekanntgaben gemäß diesem Abschnitt vorschreiben.
+(2) Das Unternehmensserviceportal hat Standardformulare, die über die Metadaten und die Kerndatenquellen zugänglich sind, in einer für natürliche Personen les- und suchbaren Weise anzubieten, wobei insbesondere die Suche nach einzelnen Kerndaten und nach einer Kombination derselben möglich sein muss. Dieser Dienst ist vom Unternehmensserviceportal im Internet kostenlos, direkt, uneingeschränkt und vollständig sowie grundsätzlich jederzeit zur Verfügung zu stellen. Das Unternehmensserviceportal hat die Standardformulare mindestens einmal täglich aktualisiert anzubieten und die Zeitpunkte der Aktualisierungen auf der Internet-Adresse des Dienstes gemäß dem zweiten Satz bekannt zu machen. Die Bundesministerin für Justiz kann im Einvernehmen mit dem Bundeskanzler durch Verordnung nähere Vorgaben zur Darstellung der Standardformulare und der Suchfunktion festlegen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40207157","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
+<!-- {"label":"§ 42","id":"NOR40275266","since":"2026-10-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **2. Unterabschnitt**
 **Besondere Bekanntmachungsbestimmungen für den Oberschwellenbereich**
 **Bekanntmachungen auf Unionsebene**
-§ 42. Der Auftraggeber hat Bekanntmachungen und Mitteilungen der Kommission unter Verwendung der einschlägigen Standardformulare für Bekanntmachungen und gemäß den Anforderungen des Anhanges IX zu übermitteln. Als Übermittlung gilt auch die zur Verfügung Stellung der Daten der Bekanntmachungen und Mitteilungen im online-Verfahren. Die Übermittlung der Bekanntmachungen und Mitteilungen hat auf elektronischem Weg, in Ausnahmefällen auch per Fax, zu erfolgen. Der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz hat die von der Kommission festgelegten Verfahren für die Übermittlung von Bekanntmachungen und Mitteilungen im Bundesgesetzblatt kundzumachen. Der Auftraggeber muss den Tag der Absendung der Bekanntmachung nachweisen können. Falls Daten online zur Verfügung gestellt werden, gilt als Absendung die Eintragung der Daten im online-System.
+§ 42. Der Auftraggeber hat Bekanntmachungen auf Unionsebene gemäß Anhang IX zu erstellen und dem Amt für Veröffentlichungen unter Verwendung des einschlägigen Standardformulars unter Beachtung der Vorgaben gemäß Anhang VIII elektronisch zu übermitteln. Als Übermittlung gilt auch die Zur-Verfügung-Stellung der Daten der Bekanntmachungen im Online-Verfahren. Der Auftraggeber muss den Tag der Absendung der Bekanntmachung nachweisen können. Falls Daten online zur Verfügung gestellt werden, gilt als Absendung die Eintragung der Daten im Online-System.
+
+## § 42a
+<!-- {"label":"§ 42a","id":"NOR40275275","since":"2026-10-01","amended_by":"BGBl. I Nr. 8/2026"} -->
+
+**Bekanntmachung einer Vorinformation auf Unionsebene**
+§ 42a. (1) Sofern der Auftraggeber von der Möglichkeit der Verkürzung der Angebotsfrist gemäß § 53 Gebrauch machen möchte, muss er eine Vorinformation gemäß § 42 bekanntmachen. Die Vorinformation kann überdies im Beschafferprofil des Auftraggebers veröffentlicht werden. Die Vorinformation darf nicht im Beschafferprofil veröffentlicht werden, bevor der Auftraggeber unter Verwendung des einschlägigen Standardformulars eine entsprechende Bekanntmachung über die Veröffentlichung der Vorinformation an das Amt für Veröffentlichungen abgesendet hat. Im Beschafferprofil ist das Datum der Absendung der Bekanntmachung an das Amt für Veröffentlichungen anzugeben.
+(2) Die Vorinformation hat folgende Angaben zu enthalten:
+- 1. bei Lieferaufträgen, aufgeschlüsselt nach Warengruppen gemäß den Positionen des CPV, den geschätzten Gesamtwert aller Aufträge oder Rahmenvereinbarungen, die der Auftraggeber in den nächsten zwölf Monaten zu vergeben oder abzuschließen beabsichtigt;
+- 2. bei Dienstleistungsaufträgen, aufgeschlüsselt nach den Kategorien der Dienstleistungen gemäß Anhang III, den geschätzten Gesamtwert aller Aufträge oder Rahmenvereinbarungen, die der Auftraggeber in den nächsten zwölf Monaten zu vergeben oder abzuschließen beabsichtigt;
+- 3. bei Bauaufträgen die wesentlichen Merkmale aller Aufträge oder Rahmenvereinbarungen, die der Auftraggeber zu vergeben oder abzuschließen beabsichtigt;
+Die Vorinformation ist so bald als möglich nach Genehmigung des Vorhabens, für das der Auftraggeber die Aufträge zu vergeben oder die Rahmenvereinbarungen abzuschließen beabsichtigt, an das Amt für Veröffentlichungen zur Bekanntmachung zu übermitteln oder im Beschafferprofil bekanntzumachen.
+(3) In der Vorinformation ist auf das allfällige Erfordernis einer behördlichen Entscheidung für die Zulässigkeit der Ausübung einer Tätigkeit in Österreich sowie auf die Verpflichtung gemäß § 18 Abs. 1 ausdrücklich hinzuweisen.
+
+## § 42b
+<!-- {"label":"§ 42b","id":"NOR40275276","since":"2026-10-01","amended_by":"BGBl. I Nr. 8/2026"} -->
+
+**Freiwillige Bekanntmachung eines Vergabeverfahrens auf Unionsebene**
+§ 42b. Sofern der Auftraggeber der Ansicht ist, dass die Durchführung eines Vergabeverfahrens ohne vorherige Bekanntmachung im Oberschwellenbereich zulässig ist, kann der Auftraggeber eine freiwillige Bekanntmachung gemäß § 42 bekanntmachen und darin die Entscheidung bekannt geben, welchem Bieter der Zuschlag erteilt werden soll.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40136395","since":"2012-04-01"} -->
@@ -591,48 +616,61 @@ nicht erreicht.
 § 43. Bei Bekanntmachungen haben die Auftraggeber zur Beschreibung des Auftragsgegenstandes die Bezeichnungen und Codes des Gemeinsamen Vokabulars für das öffentliche Auftragswesen (CPV) zu verwenden.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40207158","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
+<!-- {"label":"§ 44","id":"NOR40275267","since":"2026-10-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
-**Bekanntmachungen in Österreich und in sonstigen Medien**
-§ 44. (1) Der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz und die Landesregierungen haben für den jeweiligen Vollziehungsbereich durch Verordnung jeweils ein elektronisches Publikationsmedium festzulegen, in welchem die Auftraggeber zusätzliche Bekanntmachungen im Oberschwellenbereich veröffentlichen können oder jedenfalls zu veröffentlichen haben. In dieser Verordnung sind nähere Festlegungen hinsichtlich der Übermittlung der Bekanntmachungen an das Publikationsmedium sowie der im Zuge der Übermittlung und der Veröffentlichung der Bekanntmachungen zu beachtenden Modalitäten und zu erbringenden Leistungen zu treffen.
-(2) Bei einer Bekanntmachung gemäß Abs. 1 muss die Verfügbarkeit der Inhalte zumindest bis zum Ablauf der Bewerbungs- oder Angebotsfrist gewährleistet sein.
-(3) Weitere Bekanntmachungen in sonstigen geeigneten Publikationsmedien stehen den Auftraggebern frei.
-(4) Bekanntmachungen gemäß Abs. 1 oder 3 in amtlichen oder privaten Publikationsmedien dürfen nicht vor dem Tag der Absendung der Bekanntmachung an die Kommission veröffentlicht werden. Die Bekanntmachungen dürfen ausschließlich jene Informationen enthalten, die in den an die Kommission abgesendeten Bekanntmachungen enthalten sind oder die als Vorinformation in einem Beschafferprofil veröffentlicht wurden. Die Bekanntmachungen haben das Datum der Absendung der Bekanntmachung an die Kommission bzw. das Datum der Veröffentlichung im Beschafferprofil anzugeben.
+**Bekanntmachungen in Österreich**
+§ 44. (1) Der Auftraggeber hat Bekanntmachungen im Oberschwellenbereich zu veröffentlichen, indem er die Metadaten bereitstellt sowie die Kerndatenquelle und das einschlägige Standardformular unter Beachtung der Vorgaben gemäß Anhang VIII zur Verfügung stellt. Der Auftraggeber hat die Kerndatenquelle und das Standardformular in einem offenen und maschinenlesbaren standardisierten Format unter einer freien Lizenz vollständig zur Verfügung zu stellen.
+(2) Die Verfügbarkeit der Bekanntmachungen gemäß Abs. 1 muss zumindest bis zum Ablauf der Angebotsfrist gewährleistet sein.
+(3) Weitere Bekanntmachungen in sonstigen geeigneten Publikationsmedien stehen dem Auftraggeber frei.
+(4) Sofern der Auftraggeber der Ansicht ist, dass die Durchführung eines Vergabeverfahrens ohne vorherige Bekanntmachung im Oberschwellenbereich zulässig ist, kann der Auftraggeber die Entscheidung, welchem Bieter der Zuschlag erteilt werden soll, gemäß Abs. 1 bekanntmachen. Die Verfügbarkeit der Bekanntmachung muss zumindest für zehn Tage gewährleistet sein.
+(5) Eine Bekanntmachung gemäß Abs. 1, 3 oder 4 darf nicht vor dem Tag der Absendung der Bekanntmachung an das Amt für Veröffentlichungen veröffentlicht werden. Die Bekanntmachung darf ausschließlich jene Informationen enthalten, die in der an das Amt für Veröffentlichungen abgesendeten Bekanntmachung enthalten sind oder die in einer Vorinformation in einem Beschafferprofil veröffentlicht wurden. Die Bekanntmachung hat das Datum der Absendung der Bekanntmachung an das Amt für Veröffentlichungen bzw. das Datum der Veröffentlichung im Beschafferprofil anzugeben.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40136397","since":"2012-04-01"} -->
+<!-- {"label":"§ 45","id":"NOR40275268","since":"2026-10-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
-**Bekanntmachung einer Vorinformation**
-§ 45. (1) Sofern der Auftraggeber von der Möglichkeit der Verkürzung der Angebotsfrist gemäß § 53 Gebrauch machen möchte, muss er eine Vorinformation gemäß Abs. 2 oder 3 bekanntmachen.
-(2) Die Vorinformation kann der Kommission unter Verwendung des einschlägigen Standardformulars zur Bekanntmachung übermittelt werden. Der Auftraggeber muss den Tag der Absendung der Vorinformation nachweisen können.
-(3) Die Vorinformation kann ferner im Beschafferprofil des Auftraggebers veröffentlicht werden. Die Vorinformation darf nicht im Beschafferprofil veröffentlicht werden, bevor der Auftraggeber unter Verwendung des einschlägigen Standardformulars eine entsprechende Bekanntmachung über die Veröffentlichung der Vorinformation an die Kommission abgesendet hat. Im Beschafferprofil ist das Datum der Absendung der Bekanntmachung an die Kommission anzugeben.
-(4) Die Vorinformation hat folgende Angaben zu enthalten:
+**Bekanntmachung einer Vorinformation in Österreich**
+§ 45. (1) Sofern der Auftraggeber von der Möglichkeit der Verkürzung der Angebotsfrist gemäß § 53 Gebrauch machen möchte, muss er eine Vorinformation in Österreich gemäß § 44 bekanntmachen.
+(2) Die Vorinformation hat folgende Angaben zu enthalten:
 - 1. bei Lieferaufträgen, aufgeschlüsselt nach Warengruppen gemäß den Positionen des CPV, den geschätzten Gesamtwert aller Aufträge oder Rahmenvereinbarungen, die der Auftraggeber in den nächsten zwölf Monaten zu vergeben oder abzuschließen beabsichtigt;
 - 2. bei Dienstleistungsaufträgen, aufgeschlüsselt nach den Kategorien der Dienstleistungen gemäß Anhang III, den geschätzten Gesamtwert aller Aufträge oder Rahmenvereinbarungen, die der Auftraggeber in den nächsten zwölf Monaten zu vergeben oder abzuschließen beabsichtigt;
-- 3. bei Bauaufträgen die wesentlichen Merkmale aller Aufträge oder Rahmenvereinbarungen, die der Auftraggeber zu vergeben oder abzuschließen beabsichtigt;
-Die Vorinformation ist so bald als möglich nach Genehmigung des Vorhabens für das der Auftraggeber die Aufträge zu vergeben oder die Rahmenvereinbarungen abzuschließen beabsichtigt, an die Kommission zur Bekanntmachung zu übermitteln oder im Beschafferprofil bekanntzumachen.
-(5) In der Vorinformation ist auf das allfällige Erfordernis einer behördlichen Entscheidung für die Zulässigkeit der Ausübung einer Tätigkeit in Österreich sowie auf die Verpflichtung gemäß § 18 Abs. 1 ausdrücklich hinzuweisen.
+- 3. bei Bauaufträgen die wesentlichen Merkmale aller Aufträge oder Rahmenvereinbarungen, die der Auftraggeber zu vergeben oder abzuschließen beabsichtigt.
+Eine zusätzliche Veröffentlichung im Beschafferprofil ist zulässig.
+(3) In der Vorinformation ist auf das allfällige Erfordernis einer behördlichen Entscheidung für die Zulässigkeit der Ausübung einer Tätigkeit in Österreich sowie auf die Verpflichtung gemäß § 18 Abs. 1 ausdrücklich hinzuweisen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40136398","since":"2012-04-01"} -->
+<!-- {"label":"§ 46","id":"NOR40275269","since":"2026-10-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
-**Bekanntgabe von vergebenen Aufträgen und abgeschlossenen Rahmenvereinbarungen**
-§ 46. (1) Der Auftraggeber hat der Kommission jeden vergebenen Bau-, Liefer- oder Dienstleistungsauftrag und jede abgeschlossene Rahmenvereinbarung bekannt zu geben. Die Informationen sind der Kommission unter Verwendung des einschlägigen Standardformulars spätestens 48 Tage nach Zuschlagserteilung bzw. nach Abschluss einer Rahmenvereinbarung zu übermitteln. Der Auftraggeber ist nicht verpflichtet, die auf Grund der Rahmenvereinbarung vergebenen Bau-, Liefer- oder Dienstleistungsaufträge bekannt zu geben.
-(2) Angaben über die Auftragsvergabe oder den Abschluss von Rahmenvereinbarungen müssen jedoch dann nicht veröffentlicht werden, wenn deren Bekanntgabe die Vollziehung von Gesetzen behindern, dem öffentlichen Interesse, insbesondere den Verteidigungs- und/oder Sicherheitsinteressen des Bundes oder eines Landes zuwiderlaufen oder die berechtigten geschäftlichen Interessen öffentlicher oder privater Unternehmer schädigen oder den freien und lauteren Wettbewerb zwischen den Unternehmern beeinträchtigen würde.
-(3) Der Auftraggeber kann der Kommission einen Auftrag, den er in einem Vergabeverfahren ohne vorherige Bekanntmachung vergeben hat, oder eine Rahmenvereinbarung, die er nach Durchführung eines Vergabeverfahrens ohne vorherige Bekanntmachung abgeschlossen hat, unter Verwendung des einschlägigen Standardformulars für Bekanntmachungen im Oberschwellenbereich bekannt geben. Darin sind Name und Anschrift des Auftraggebers und des erfolgreichen Bieters, eine Beschreibung des Auftragsgegenstandes, der Gesamtpreis sowie die für die Durchführung eines Vergabeverfahrens ohne vorherige Bekanntmachung maßgeblichen Gründe festzuhalten.
+**Bekanntgaben auf Unionsebene**
+§ 46. (1) Der Auftraggeber hat nach Durchführung eines Vergabeverfahrens dem Amt für Veröffentlichungen jeden vergebenen Auftrag gemäß § 42 bekannt zu geben; davon ausgenommen sind Aufträge, die aufgrund von Rahmenvereinbarungen vergeben wurden und deren Auftragswert 100 000 Euro nicht erreicht. Die Bekanntgabe ist dem Amt für Veröffentlichungen unter Verwendung des einschlägigen Standardformulars spätestens 48 Tage nach Zuschlagserteilung zu übermitteln.
+(2) Hat der Auftraggeber eine Bekanntmachung im Wege einer Vorinformation gemäß § 45 Abs. 2 veröffentlicht und beschließt er, auf Grundlage dieser Vorinformation während ihrer Gültigkeitsdauer keine weitere Auftragsvergabe mehr vorzunehmen, so hat er dies in der Bekanntgabe gemäß Abs. 1 anzugeben.
+(3) Abweichend zu Abs. 1 dürfen bestimmte Angaben über die Auftragsvergabe dann nicht veröffentlicht werden, wenn deren Bekanntgabe die Vollziehung von Gesetzen behindern, dem öffentlichen Interesse, insbesondere den Verteidigungs- oder Sicherheitsinteressen des Bundes oder eines Landes zuwiderlaufen oder die berechtigten geschäftlichen Interessen öffentlicher oder privater Unternehmer schädigen oder den freien und lauteren Wettbewerb zwischen den Unternehmern beeinträchtigen würde.
+
+## § 46a
+<!-- {"label":"§ 46a","id":"NOR40275277","since":"2026-10-01","amended_by":"BGBl. I Nr. 8/2026"} -->
+
+**Bekanntgaben in Österreich**
+§ 46a. (1) Der Auftraggeber hat nach Durchführung eines Vergabeverfahrens jeden vergebenen Auftrag bekannt zu geben, indem er die Metadaten bereitstellt sowie die Kerndatenquelle und das einschlägige Standardformular unter Beachtung der Vorgaben gemäß Anhang VIII zur Verfügung stellt; davon ausgenommen sind Aufträge, die aufgrund von Rahmenvereinbarungen vergeben wurden und deren Auftragswert 100 000 Euro nicht erreicht. Der Auftraggeber hat die Metadaten für mindestens 5 Jahre bereitzustellen und die Kerndatenquelle sowie das Standardformular in einem offenen und maschinenlesbaren standardisierten Format unter einer freien Lizenz vollständig für mindestens 5 Jahre zur Verfügung zu stellen. Die Bekanntgabe hat spätestens 48 Tage nach Zuschlagserteilung zu erfolgen.
+(2) Abweichend zu Abs. 1 letzter Satz kann der Auftraggeber Aufträge, die aufgrund einer Rahmenvereinbarung vergeben worden sind, gebündelt spätestens 48 Tage nach Ende des jeweiligen Jahresquartals gemäß Abs. 1 bekannt geben.
+(3) Abweichend zu Abs. 1 dürfen bestimmte Angaben über die Auftragsvergabe oder den Abschluss von Rahmenvereinbarungen dann nicht veröffentlicht werden, wenn deren Bekanntgabe die Vollziehung von Gesetzen behindern, dem öffentlichen Interesse, insbesondere den Verteidigungs- und/oder Sicherheitsinteressen des Bundes oder eines Landes zuwiderlaufen, die berechtigten geschäftlichen Interessen eines Unternehmers schädigen oder den freien und lauteren Wettbewerb zwischen Unternehmern beeinträchtigen würde.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40180233","since":"2016-03-01","amended_by":"BGBl. I Nr. 7/2016"} -->
+<!-- {"label":"§ 47","id":"NOR40275270","since":"2026-10-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **3. Unterabschnitt**
 **Besondere Bekanntmachungsbestimmungen für den Unterschwellenbereich**
-**Bekanntmachungen in Österreich und in sonstigen Medien**
-§ 47. (1) Bekanntmachungen haben zumindest die in Anhang VIII angeführten Angaben zu enthalten, sofern diese Angaben nicht bereits in elektronisch unmittelbar abrufbaren Ausschreibungsunterlagen enthalten und zur Verfügung gestellt worden sind.
-(2) Die Auftraggeber haben Bekanntmachungen im Unterschwellenbereich jedenfalls in dem gemäß § 44 Abs. 1 für den jeweiligen Vollziehungsbereich festgelegten Publikationsmedium zu veröffentlichen.
-(3) Die Verfügbarkeit der Inhalte von Bekanntmachungen gemäß Abs. 2 und von gemäß Abs. 1 elektronisch unmittelbar abrufbaren Ausschreibungsunterlagen muss zumindest bis zum Ablauf der Bewerbungs- oder Angebotsfrist gewährleistet sein.
-(4) Weitere Bekanntmachungen in sonstigen geeigneten Publikationsmedien stehen den Auftraggebern frei.
-(5) Sofern ein Auftraggeber der Ansicht ist, dass die Durchführung eines Vergabeverfahrens ohne vorherige Bekanntmachung im Unterschwellenbereich zulässig ist, kann der Auftraggeber die Entscheidung, welchem Bieter der Zuschlag erteilt werden soll, in dem gemäß § 44 Abs. 1 für den jeweiligen Vollziehungsbereich festgelegten Publikationsmedium bekanntmachen. In dieser Bekanntmachung sind jedenfalls der Name und die Anschrift des Auftraggebers, eine Beschreibung des Auftragsgegenstandes, Name und Anschrift des erfolgreichen Bieters sowie die für die Durchführung eines Vergabeverfahrens ohne vorherige Bekanntmachung maßgeblichen Gründe festzuhalten.
-(6) Der Auftraggeber kann einen Auftrag, den er in einem Vergabeverfahren ohne vorherige Bekanntmachung vergeben hat, oder eine Rahmenvereinbarung, die er nach Durchführung eines Vergabeverfahrens ohne vorherige Bekanntmachung abgeschlossen hat, in dem gemäß § 44 Abs. 1 für den jeweiligen Vollziehungsbereich festgelegten Publikationsmedium bekanntmachen. In dieser Bekanntmachung sind Name und Anschrift des Auftraggebers und des erfolgreichen Bieters bzw. der erfolgreichen Bieter, eine Beschreibung des Auftragsgegenstandes, der Gesamtpreis sowie die für die Durchführung eines Vergabeverfahrens ohne vorherige Bekanntmachung maßgeblichen Gründe festzuhalten.
+**Bekanntmachungen in Österreich**
+§ 47. (1) Der Auftraggeber hat Bekanntmachungen im Unterschwellenbereich zu veröffentlichen, indem er die Metadaten bereitstellt sowie die Kerndatenquelle und das einschlägige Standardformular unter Beachtung der Vorgaben gemäß Anhang VIII zur Verfügung stellt. Der Auftraggeber hat die Kerndatenquelle und das Standardformular in einem offenen und maschinenlesbaren standardisierten Format unter einer freien Lizenz vollständig zur Verfügung zu stellen. Eine Bekanntmachung im Beschafferprofil darf nicht vor Verfügbarkeit der Bekanntmachung gemäß dem ersten Satz erfolgen. Im Beschafferprofil ist das Datum der Zur-Verfügung-Stellung des Standardformulars anzugeben.
+(2) Die Verfügbarkeit der Bekanntmachung muss zumindest bis zum Ablauf der Angebotsfrist gewährleistet sein.
+(3) Weitere Bekanntmachungen in sonstigen geeigneten Publikationsmedien stehen dem Auftraggeber frei.
+(4) Sofern der Auftraggeber der Ansicht ist, dass die Durchführung eines Vergabeverfahrens ohne vorherige Bekanntmachung im Unterschwellenbereich zulässig ist, kann der Auftraggeber die Entscheidung, welchem Bieter der Zuschlag erteilt werden soll, gemäß Abs. 1 bekanntmachen. Die Verfügbarkeit der Bekanntmachung muss zumindest für zehn Tage gewährleistet sein.
+
+## § 47a
+<!-- {"label":"§ 47a","id":"NOR40275278","since":"2026-10-01","amended_by":"BGBl. I Nr. 8/2026"} -->
+
+**Bekanntgaben in Österreich**
+§ 47a. (1) Ein Auftraggeber im Vollziehungsbereich des Bundes hat nach Durchführung eines Vergabeverfahrens, dessen Auftragswert oder Wertumfang mindestens 100 000 Euro beträgt, jeden vergebenen Auftrag bekannt zu geben, indem er die Metadaten bereitstellt sowie die Kerndatenquelle und das Standardformular unter Beachtung der Vorgaben gemäß Anhang VIII zur Verfügung stellt; davon ausgenommen sind Aufträge, die aufgrund von Rahmenvereinbarungen vergeben wurden und deren Auftragswert 100 000 Euro nicht erreicht. Der Auftraggeber hat die Metadaten für mindestens 5 Jahre bereitzustellen und die Kerndatenquelle sowie das Standardformular für Bekanntgaben in einem offenen und maschinenlesbaren standardisierten Format unter einer freien Lizenz vollständig für mindestens 5 Jahre zur Verfügung zu stellen. Die Bekanntgabe hat spätestens 48 Tage nach Zuschlagserteilung zu erfolgen.
+(2) Abweichend zu Abs. 1 letzter Satz kann der Auftraggeber Aufträge, die aufgrund einer Rahmenvereinbarung vergeben worden sind, gebündelt spätestens 48 Tage nach Ende des jeweiligen Jahresquartals gemäß Abs. 1 bekannt geben.
+(3) Abweichend zu Abs. 1 dürfen bestimmte Angaben über die Auftragsvergabe oder den Abschluss von Rahmenvereinbarungen dann nicht veröffentlicht werden, wenn deren Bekanntgabe die Vollziehung von Gesetzen behindern, dem öffentlichen Interesse, insbesondere den Verteidigungs- und/oder Sicherheitsinteressen des Bundes oder eines Landes zuwiderlaufen, die berechtigten geschäftlichen Interessen eines Unternehmers schädigen oder den freien und lauteren Wettbewerb zwischen Unternehmern beeinträchtigen würde.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40180234","since":"2016-03-01","amended_by":"BGBl. I Nr. 7/2016"} -->
@@ -680,28 +718,28 @@ Die Vorinformation ist so bald als möglich nach Genehmigung des Vorhabens für 
 § 52. Beim nicht offenen Verfahren mit vorheriger Bekanntmachung beträgt die vom Auftraggeber festzusetzende Frist für den Eingang der Angebote mindestens 40 Tage. Sie beginnt mit dem Tag der Absendung der Aufforderung zur Abgabe von Angeboten und endet mit dem Zeitpunkt, bis zu dem die Angebote spätestens eingehen müssen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40136405","since":"2012-04-01"} -->
+<!-- {"label":"§ 53","id":"NOR40275271","since":"2026-10-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **3. Unterabschnitt**
 **Verkürzte Fristen für Vergabeverfahren im Oberschwellenbereich**
 **Angebotsfristen im beschleunigten Verfahren nach Vorinformation**
-§ 53. Die in § 52 vorgesehene Frist für den Eingang der Angebote im nicht offenen Verfahren mit vorheriger Bekanntmachung kann auf 22 Tage verkürzt werden, sofern der Auftraggeber mindestens 52 Tage, höchstens aber zwölf Monate vor dem Zeitpunkt der Absendung einer Bekanntmachung gemäß den §§ 38 und 42 der Kommission eine Vorinformation gemäß § 45 zur Veröffentlichung übermittelt hat. Die Angebotsfrist beginnt bei nicht offenen Verfahren mit vorheriger Bekanntmachung mit dem Tag der Absendung der Aufforderung zur Abgabe von Angeboten. Die Vorinformation muss die in Anhang VI angeführten Angaben für die Bekanntmachung einer Vorinformation enthalten, soweit diese zum Zeitpunkt der Veröffentlichung der Vorinformation vorliegen.
+§ 53. Die in § 52 vorgesehene Frist für den Eingang der Angebote im nicht offenen Verfahren mit vorheriger Bekanntmachung kann auf 22 Tage verkürzt werden, sofern der Auftraggeber mindestens 52 Tage, höchstens aber zwölf Monate vor dem Zeitpunkt der Absendung einer Bekanntmachung gemäß § 42 eine Vorinformation gemäß den §§ 42a Abs. 1 und 45 Abs. 1 bekannt gemacht hat. Die Angebotsfrist beginnt bei nicht offenen Verfahren mit vorheriger Bekanntmachung mit dem Tag der Absendung der Aufforderung zur Abgabe von Angeboten. Die Vorinformation muss die in Anhang VI angeführten Angaben für die Bekanntmachung einer Vorinformation enthalten, soweit diese zum Zeitpunkt der Veröffentlichung der Vorinformation vorliegen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40207159","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
+<!-- {"label":"§ 54","id":"NOR40275272","since":"2026-10-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Verkürzte Angebots- und Teilnahmefristen bei Verwendung elektronischer Medien**
-§ 54. (1) Sofern Bekanntmachungen unter Verwendung des einschlägigen Standardformulars elektronisch erstellt und auf elektronischem Weg nach den vom Bundesminister für Verfassung, Reformen, Deregulierung und Justiz gemäß § 42 kundgemachten Verfahren für die Übermittlung von Bekanntmachungen und Mitteilungen übermittelt werden, kann im nicht offenen Verfahren mit vorheriger Bekanntmachung, im Verhandlungsverfahren mit vorheriger Bekanntmachung und beim wettbewerblichen Dialog die Frist für den Eingang der Anträge auf Teilnahme am Vergabeverfahren (§ 51) um sieben Tage verkürzt werden.
+§ 54. (1) Sofern Bekanntmachungen unter Verwendung des einschlägigen Standardformulars elektronisch erstellt und auf elektronischem Weg übermittelt werden, kann im nicht offenen Verfahren mit vorheriger Bekanntmachung, im Verhandlungsverfahren mit vorheriger Bekanntmachung und beim wettbewerblichen Dialog die Frist für den Eingang der Anträge auf Teilnahme am Vergabeverfahren (§ 51) um sieben Tage verkürzt werden.
 (2) Die Angebotsfristen im nicht offenen Verfahren mit vorheriger Bekanntmachung (§ 52) kann um fünf Tage verkürzt werden, wenn der Auftraggeber ab dem Zeitpunkt der erstmaligen Verfügbarkeit der jeweiligen Bekanntmachung die Ausschreibungsunterlagen und alle zusätzlichen das Vergabeverfahren betreffende Unterlagen auf elektronischem Weg frei, direkt und vollständig verfügbar gemacht hat. In der Bekanntmachung ist die Internet-Adresse anzugeben, unter der diese Unterlagen abrufbar sind.
 (3) Die Fristverkürzungen gemäß Abs. 1 und 2 sind kumulierbar.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40207160","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
+<!-- {"label":"§ 55","id":"NOR40275273","since":"2026-10-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Verkürzte Teilnahme- und Angebotsfristen im beschleunigten Verfahren bei Dringlichkeit**
 § 55. Der Auftraggeber kann, sofern aus Gründen der Dringlichkeit die Einhaltung der regulären oder der verkürzten Fristen gemäß den §§ 51 bis 54 nicht möglich ist, im nicht offenen Verfahren mit vorheriger Bekanntmachung und im Verhandlungsverfahren mit vorheriger Bekanntmachung folgende Fristen vorsehen:
 - 1. mindestens 15 Tage für den Eingang der Anträge auf Teilnahme am Vergabeverfahren, gerechnet vom Tag der Absendung der Bekanntmachung;
-- 2. mindestens 10 Tage für den Eingang der Anträge auf Teilnahme am Vergabeverfahren, gerechnet vom Tag der Absendung der Bekanntmachung, sofern die Bekanntmachung unter Verwendung des einschlägigen Standardformulars elektronisch erstellt und auf elektronischem Weg nach den vom Bundesminister für Verfassung, Reformen, Deregulierung und Justiz gemäß § 42 kundgemachten Verfahren für die Übermittlung von Bekanntmachungen und Mitteilungen übermittelt wurde;
+- 2. mindestens 10 Tage für den Eingang der Anträge auf Teilnahme am Vergabeverfahren, gerechnet vom Tag der Absendung der Bekanntmachung, sofern die Bekanntmachung unter Verwendung des einschlägigen Standardformulars elektronisch erstellt und auf elektronischem Weg übermittelt wurde;
 - 3. im nicht offenen Verfahren mit vorheriger Bekanntmachung mindestens 10 Tage für den Eingang der Angebote, gerechnet vom Tag der Absendung der Aufforderung zur Angebotsabgabe.
 
 ## § 56
@@ -1090,10 +1128,10 @@ Der Auftraggeber kann in den Ausschreibungsunterlagen angeben, dass bei Waren od
 (4) Von den in Aussicht genommenen Unternehmern sind Angebote einzuholen.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40136439","since":"2012-04-01"} -->
+<!-- {"label":"§ 87","id":"NOR40275284","since":"2026-10-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Teilnehmer im nicht offenen Verfahren mit vorheriger Bekanntmachung und im Verhandlungsverfahren mit vorheriger Bekanntmachung**
-§ 87. (1) Nicht offene Verfahren mit vorheriger Bekanntmachung und Verhandlungsverfahren mit vorheriger Bekanntmachung sind in den einschlägigen Publikationsmedien gemäß den §§ 38, 42 bis 44 und 47 bekannt zu machen.
+§ 87. (1) Nicht offene Verfahren mit vorheriger Bekanntmachung und Verhandlungsverfahren mit vorheriger Bekanntmachung sind gemäß den §§ 38, 42 bis 44 und 47 bekannt zu machen.
 (2) Anträge auf Teilnahme können elektronisch oder mittels Telefax gestellt werden.
 (3) Unternehmern, die auf Grund der Bekanntmachung rechtzeitig Teilnahmeanträge gestellt haben und die gemäß den §§ 57 bis 66 als befugt, leistungsfähig und zuverlässig anzusehen sind, ist unter Bedachtnahme auf Abs. 5 und 6 Gelegenheit zur Beteiligung am nicht offenen Verfahren mit vorheriger Bekanntmachung und am Verhandlungsverfahren mit vorheriger Bekanntmachung zu geben.
 (4) Der Auftraggeber darf vom Inhalt der Teilnahmeanträge erst nach Ablauf der Frist für deren Einreichung Kenntnis erhalten. Über die Prüfung der Teilnahmeanträge ist eine Niederschrift zu verfassen, in welcher alle für die Beurteilung der Teilnahmeanträge wesentlichen Umstände festzuhalten sind. Der Bewerber kann in den seinen Teilnahmeantrag betreffenden Teil der Niederschrift beim Auftraggeber Einsicht nehmen. Bei der Gestaltung der Niederschrift ist darauf Bedacht zu nehmen.
@@ -1452,12 +1490,11 @@ ab 1.1.2024: 5 538 000 Euro
 ab 1.1.2026: 5 404 000 Euro)
 
 ## § 118
-<!-- {"label":"§ 118","id":"NOR40136470","since":"2012-04-01"} -->
+<!-- {"label":"§ 118","id":"NOR40275288","since":"2026-10-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
-**Bestimmungen über Bekanntmachungen**
-§ 118. (1) Bekanntmachungen über die Vergabe von Subaufträgen haben die in Anhang VII genannten Informationen sowie sämtliche andere vom erfolgreichen Bieter für sinnvoll erachteten Angaben zu enthalten. Erforderlichenfalls ist die Zustimmung des Auftraggebers zur Veröffentlichung bestimmter Informationen einzuholen. Bekanntmachungen über Subaufträge sind unter Verwendung der einschlägigen Standardformulare für Bekanntmachungen der Kommission zu übermitteln.
-(2) Bekanntmachungen über die Vergabe von Subaufträgen werden gemäß den §§ 42 bis 44 und 47 veröffentlicht.
-(3) Eine Bekanntmachung über die Vergabe von Subaufträgen ist nicht erforderlich, wenn die Voraussetzungen des § 25 erfüllt sind. Für freiwillige Bekanntmachungen gilt § 41.
+**Bestimmungen über Bekanntmachungen von Subaufträgen**
+§ 118. (1) Bekanntmachungen über die Vergabe von Subaufträgen haben gemäß den §§ 42, 43 44 und gegebenenfalls 47 zu erfolgen. Der erfolgreiche Bieter hat in den Bekanntmachungen sämtliche andere von ihm für sinnvoll erachteten Angaben anzugeben. Erforderlichenfalls ist die Zustimmung des Auftraggebers zur Veröffentlichung bestimmter Informationen einzuholen.
+(2) Eine Bekanntmachung über die Vergabe von Subaufträgen ist nicht erforderlich, wenn die Voraussetzungen des § 25 erfüllt sind. Für freiwillige Bekanntmachungen gelten die §§ 41 und 42b.
 
 ## § 119
 <!-- {"label":"§ 119","id":"NOR40136471","since":"2012-04-01"} -->
@@ -1492,15 +1529,15 @@ die in der Bekanntmachung über die Vergabe des Subauftrages genannten Kriterien
 § 122. Die zivilrechtlichen Bestimmungen über den Schadenersatz bleiben von den Regelungen dieses Abschnittes unberührt.
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR40136475","since":"2012-04-01"} -->
+<!-- {"label":"§ 123","id":"NOR40275289","since":"2026-10-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **2. Abschnitt**
 **Vergabe von nicht prioritären Dienstleistungsaufträgen**
 **Nicht prioritäre Dienstleistungsaufträge**
-§ 123. (1) Für die Vergabe von nicht prioritären Dienstleistungsaufträgen durch Auftraggeber gelten ausschließlich die Bestimmungen dieses Abschnittes, der 1. Teil mit Ausnahme des § 3 Z 16, die §§ 4, 7 bis 11, 14, 16, 17, 18 Abs. 1 bis 3 und 5, 19, 35 bis 37, 40, 41, 43, 83, und 115 sowie der 3. und 4. Teil dieses Bundesgesetzes.
+§ 123. (1) Für die Vergabe von nicht prioritären Dienstleistungsaufträgen durch Auftraggeber gelten ausschließlich die Bestimmungen dieses Abschnittes, der 1. Teil mit Ausnahme des § 3 Z 16, die §§ 4, 7 bis 11, 14, 16, 17, 18 Abs. 1 bis 3 und 5, 19, 35 bis 37, 40, 42, 42b, 43, 83, und 115 sowie der 3. und 4. Teil dieses Bundesgesetzes.
 (2) Nicht prioritäre Dienstleistungsaufträge sind von Auftraggebern unter Beachtung der unionsrechtlichen Grundfreiheiten und Grundsätze sowie des Diskriminierungsverbotes zu vergeben. Soweit dies auf Grund des Wertes und des Gegenstandes des Auftrages erforderlich erscheint, sind nicht prioritäre Dienstleistungsaufträge grundsätzlich in einem Verfahren mit mehreren Unternehmern, durch das ein angemessener Grad von Öffentlichkeit gewährleistet ist und das dem Grundsatz des freien und lauteren Wettbewerbes entspricht, zu vergeben. Von einer Bekanntmachung eines Verfahrens kann insbesondere Abstand genommen werden, wenn eine der in den §§ 25 bzw. 31 genannten Voraussetzungen vorliegt.
 (3) Die Vergabe von nicht prioritären Dienstleistungsaufträgen in einem formfreien Verfahren unmittelbar an einen ausgewählten Unternehmer (Direktvergabe) ist nur bis zu einem geschätzten Auftragswert von 75 000 Euro zulässig.
-(4) Sofern eine Bekanntmachung zur Gewährleistung eines angemessenen Grades von Öffentlichkeit geboten ist, sind Bekanntmachungen in dem gemäß § 44 Abs. 1 für den jeweiligen Vollziehungsbereich festgelegten Publikationsmedium zu veröffentlichen. Im Oberschwellenbereich sind vergebene nicht prioritäre Dienstleistungsaufträge gemäß § 46 bekannt zu geben.
+(4) Sofern eine Bekanntmachung zur Gewährleistung eines angemessenen Grades von Öffentlichkeit geboten ist, ist diese gemäß § 44 bekanntzumachen. Im Oberschwellenbereich sind vergebene nicht prioritäre Dienstleistungsaufträge gemäß den §§ 46 und 46a bekanntzugeben.
 (5) Als gesondert anfechtbare Entscheidung gilt jede nach außen in Erscheinung tretende Festlegung des Auftraggebers.
 (6) Der Auftraggeber hat den im Vergabeverfahren verbliebenen Bietern nachweislich mitzuteilen, welchem Bieter der Zuschlag erteilt werden soll. In dieser Mitteilung sind den verbliebenen Bietern das jeweilige Ende der Stillhaltefrist gemäß Abs. 7, die Gründe für die Ablehnung ihres Angebotes, der Gesamtpreis sowie die Merkmale und Vorteile des erfolgreichen Angebotes bekannt zu geben, sofern nicht die Bekanntgabe dieser Informationen öffentlichen Interessen oder den berechtigten Geschäftsinteressen von Unternehmern widersprechen oder dem freien und lauteren Wettbewerb schaden würde. Eine Verpflichtung zur Mitteilung der Zuschlagsentscheidung besteht nicht, wenn
 - 1. der Zuschlag dem einzigen bzw. dem einzigen im Vergabeverfahren verbliebenen Bieter erteilt werden soll, oder
@@ -1821,7 +1858,7 @@ Dies gilt auch für die in § 139 Abs. 3 genannten Ansprüche sowie für Ansprü
 § 147. Soweit in anderen Rechtsvorschriften des Bundes auf Bestimmungen des BVergG 2006 verwiesen wird, treten für Verfahren im Anwendungsbereich dieses Bundesgesetzes an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## § 148
-<!-- {"label":"§ 148","id":"NOR40275262","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
+<!-- {"label":"§ 148","id":"NOR40275294","since":"2026-10-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Vollziehung**
 § 148. (1) Soweit die Vollziehung der in diesem Bundesgesetz geregelten Angelegenheiten nicht Landessache ist, ist mit der Vollziehung
@@ -1850,7 +1887,7 @@ im Anwendungsbereich dieses Bundesgesetzes abzuschließen.
 (2) Alle in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für alle Geschlechter.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR40275298","since":"2026-02-28","amended_by":"BGBl. I Nr. 8/2026"} -->
+<!-- {"label":"§ 150","id":"NOR40275299","since":"2026-10-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Bezugnahme auf Rechtsakte der Union**
 § 150. Durch dieses Bundesgesetz werden folgende Rechtsakte der Union umgesetzt bzw. berücksichtigt:
@@ -2092,10 +2129,10 @@ _________________
 - – für die Slowakei das „Obchodný register“.
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40136508","since":"2012-04-01"} -->
+<!-- {"label":"Anl. 6","id":"NOR40275301","since":"2026-10-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Anhang VI**
-**Angaben, die im Oberschwellenbereich in Bekanntmachungen gemäß den §§ 38, 45, 46, 53 und 112 enthalten sein müssen**
+**Angaben, die im Oberschwellenbereich in Bekanntmachungen gemäß den §§ 38, 42, 44 bis 46, 53 und 112 enthalten sein müssen**
 **ANKÜNDIGUNG DER VERÖFFENTLICHUNG EINER VORINFORMATION ÜBER EIN BESCHAFFERPROFIL**
 - 1. Land des Auftraggebers
 - 2. Name des Auftraggebers
@@ -2192,43 +2229,43 @@ Dienstleistungsaufträge: Kategorie der Dienstleistung und Beschreibung; Referen
   - 9. Datum und Absendung der Bekanntmachung.
 
 ## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR40136510","since":"2012-04-01"} -->
+<!-- {"label":"Anl. 8","id":"NOR40275302","since":"2026-10-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Anhang VIII**
-**Muster für die Bekanntmachung von Vergabeverfahren im Unterschwellenbereich**
-**A. Die Bekanntmachung hat jedenfalls zu enthalten (zwingende Angaben):**
-- 1. Bezeichnung des Auftraggebers.
-- 2. Kategorie (Bauleistung, Lieferung, Dienstleistung) sowie Gegenstand der Leistung mit möglichst genauer Angabe von Art und Umfang der Leistung (gegebenenfalls Teilleistung) sowie Erfüllungsort und Leistungsfrist; Umstände, die eine besondere Eignung erfordern.
-- 3. Hinweis auf das allfällige Erfordernis einer behördlichen Entscheidung für die Zulässigkeit der Ausübung einer Tätigkeit in Österreich sowie auf die Verpflichtung gemäß § 18 Abs. 1.
-- 4. bei Verfahren gemäß den §§ 30 und 33 gegebenenfalls Angaben über den Verfahrensablauf und Hinweis, wo und wann nähere Informationen über die zu vergebende Leistung eingesehen oder beschafft werden können.
-**B. Im nicht offenen oder im Verhandlungsverfahren hat die Bekanntmachung weiters insbesondere folgende Angaben zu enthalten:**
-- 1. Termin, bis zu dem die Teilnahmeanträge eingelangt sein müssen.
-- 2. Angaben, welche Unterlagen dem Teilnahmeantrag beizuschließen sind.
-- 3. Stelle, bei der genauere Informationen (Bewerbungsunterlagen) über die gewünschte Leistung erhältlich sind.
-- 4. Begrenzung der Anzahl der auszuwählenden Bewerber.
-- 5. Auswahlkriterien.
-- 6. Hinweise auf automationsunterstützte Angebotslegung, für die Abgabe von elektronischen Angeboten erforderliche Angaben.
-**C. In der Bekanntmachung kann enthalten sein:**
-- 1. Termin, bis zu dem die Teilnahmeanträge eingelangt sein müssen.
-- 2. Angaben, welche Unterlagen dem Teilnahmeantrag beizuschließen sind (insbesondere Nachweise gemäß den §§ 59 ff).
-- 3. Stelle, bei der genauere Informationen (Bewerbungsunterlagen) über die gewünschte Leistung erhältlich sind.
-- 4. Begrenzung der Anzahl der auszuwählenden Bewerber.
-- 5. Zuschlagskriterien.
+**Weitere Vorgaben für die Bekanntmachung und Bekanntgabe**
+**1. Verpflichtungen zur Befüllung der Standardformulare im Ober- und Unterschwellenbereich**
+  - a) Folgende Felder bzw. Kerndaten sind, sofern diese im einschlägigen Standardformular verfügbar sind, im Ober- und Unterschwellenbereich verpflichtend auszufüllen:
+    - aa) Bei einem Vergabeverfahren zum Abschluss einer Rahmenvereinbarung: „BT-271 Rahmenvereinbarung – Höchstwert“; gegebenenfalls „BT-557 Rahmenvereinbarung – Höchstwert – Loskennung“ sowie „BT-157 Rahmenvereinbarung – Höchstwert“
+  - b) Folgende Felder bzw. Kerndaten sind, sofern diese im einschlägigen Standardformular verfügbar sind, wie folgt zu befüllen:
+    - aa) „BT-501 Organisation – Kennung“ mit der Stammzahl des Auftraggebers bzw. des Auftragnehmers bzw. der Partei der Rahmenvereinbarung, gemäß § 6 Abs. 3 E-GoVG, wobei bei Arbeits- oder Bietergemeinschaften die Stammzahl jedes an dieser beteiligten Unternehmens anzugeben ist; die Stammzahl ist bei natürlichen Personen nicht anzugeben
+    - bb) Sind Anträge auf Nachprüfung im Rahmen der Vergabe von Aufträgen vor Zuschlagserteilung vom Antragsteller zurückgezogen worden und gab es in diesem Zusammenhang Vereinbarungen, Übereinkünfte, Zusagen, Absprachen, Versprechungen oder dergleichen mit dem Auftraggeber (insbesondere im Hinblick auf eine Änderung oder Berichtigung der Ausschreibungsunterlagen, einen Ersatz der Pauschalgebühren, einen Kostenersatz oder sonstige Zahlungen), sind deren wesentliche Details bei der Bekanntgabe gemäß den §§ 46a oder 47a in „BT-798 Nachprüfung – Antrag zurückgezogen, Begründung“ offenzulegen und ist „BT-796 Nachprüfung – Antrag zurückgezogen“ zu befüllen. Eine Unterlassung der Bekanntgabe dieser Informationen kann nicht mit einer Vertraulichkeitsvereinbarung zwischen Antragsteller und Auftraggeber gerechtfertigt werden.
+**2. Zusätzliche Vorgaben für Bekanntmachungen und Bekanntgaben im Unterschwellenbereich in Österreich**
+  - a) Bei einer Bekanntmachung bzw. Bekanntgabe im Unterschwellenbereich in Österreich kann entweder das einschlägige Standardformular gemäß der Durchführungsverordnung (EU) 2019/1780 oder folgendes Standardformular verwendet werden:
+    - aa) bei einer Bekanntmachung gemäß den §§ 33 Abs. 3 und 47 das Standardformular E3 gemäß Tabelle 2 des Anhanges der Durchführungsverordnung (EU) 2019/1780;
+    - bb) bei einer Bekanntgabe gemäß den §§ 33 Abs. 3 und 47a das Standardformular E4 gemäß Tabelle 2 des Anhanges der Durchführungsverordnung (EU) 2019/1780.
+  - b) Folgende Kerndaten sind, sofern diese im einschlägigen Standardformular verfügbar sind, verpflichtend auszufüllen:
+    - aa) „BT-105 Verfahren – Art“ mit einem der folgenden Werte: nicht offenes Verfahren mit vorheriger Bekanntmachung, Verhandlungsverfahren mit vorheriger Bekanntmachung, Verhandlungsverfahren ohne vorherige Bekanntmachung, Rahmenvereinbarung, wettbewerblicher Dialog, Direktvergabe, Direktvergabe mit vorheriger Bekanntmachung
+    - bb) „BT-765 Rahmenvereinbarung“
+    - cc) Sofern das Vergabeverfahren nicht widerrufen wurde: „BT-161 Bekanntmachung – Wert“.
+**3. Geheimhaltung bei einer Bekanntgabe in Österreich im Ober- und Unterschwellenbereich**
+Bei Kerndaten, die aus den in §§ 46 Abs. 3 bzw. 47a Abs. 3 angeführten Gründen zunächst nicht veröffentlicht werden können, sind diese bei Bekanntgaben in Österreich zunächst nicht anzugeben und es sind die Kerndaten „BT-195 Keine Veröffentlichung – Kennung“, „BT-196 Keine Veröffentlichung – Begründung: Beschreibung“, „BT-197 Keine Veröffentlichung – Begründungscode“ und „BT-198 Keine Veröffentlichung – Zugriffsdatum“ auszufüllen. Mit dem im Kerndatum „BT-198 Keine Veröffentlichung – Zugriffsdatum“ angegebenen Zeitpunkt sind die betroffenen Kerndaten auszufüllen und das Standardformular ist aktualisiert bekannt zu geben.
+**4. Technische Vorgaben bei Bekanntmachungen und Bekanntgaben in Österreich im Ober- und Unterschwellenbereich**
+Bei Bekanntmachungen und Bekanntgaben in Österreich im Ober- und Unterschwellenbereich sind nur jene Versionen des Software Development Kit zu verwenden, die auf europäischer Ebene vom Amt für Veröffentlichungen akzeptiert werden und die nach der Durchführungsverordnung (EU) 2019/1780 und nach diesem Bundesgesetz verpflichtend zu befüllenden Felder enthalten. Dabei ist die verwendete Version im Feld „OPT-002-notice“ anzugeben.
 
 ## Anl. 9
-<!-- {"label":"Anl. 9","id":"NOR40136511","since":"2012-04-01"} -->
+<!-- {"label":"Anl. 9","id":"NOR40275303","since":"2026-10-01","amended_by":"BGBl. I Nr. 8/2026"} -->
 
 **Anhang IX**
-**Merkmale für die Veröffentlichung**
-**1. Veröffentlichung der Bekanntmachungen**
-- a) Die Standardformulare für Bekanntmachungen sind vom Auftraggeber an das Amt für amtliche Veröffentlichungen der Europäischen Union zu übermitteln. Dies gilt auch für die Bekanntmachung einer Vorinformation, die über ein Beschafferprofil veröffentlicht wird, sowie für die Bekanntmachung, in der die Veröffentlichung eines Beschafferprofils angekündigt wird.
-Die Bekanntmachungen werden vom Amt für Veröffentlichungen der Europäischen Union oder im Fall der Vorinformation über ein Beschafferprofil vom Auftraggeber veröffentlicht.
-Der Auftraggeber kann alle Bekanntmachungen im Internet in seinem „Beschafferprofil“ gemäß Z 2 veröffentlichen.
-- b) Das Amt für amtliche Veröffentlichungen der Europäischen Union stellt dem Auftraggeber eine Bescheinigung über die Veröffentlichung der Bekanntmachung aus.
+**Vorgaben für die Veröffentlichung**
+**1. Veröffentlichung der Bekanntmachungen auf Unionsebene**
+  - a) Die Standardformulare für Bekanntmachungen sind vom Auftraggeber an das Amt für Veröffentlichungen zu übermitteln. Sie werden gemäß den folgenden Bestimmungen veröffentlicht:
+    - aa) Die Bekanntmachungen werden vom Amt für Veröffentlichungen oder im Fall der Vorinformation bzw. einer regelmäßigen nichtverbindlichen Bekanntmachung in einem Beschafferprofil vom Auftraggeber veröffentlicht.
+    - bb) Der Auftraggeber kann alle Bekanntmachungen im Internet in einem „Beschafferprofil“ gemäß Z 2 lit. b veröffentlichen.
+    - cc) Das Amt für Veröffentlichungen stellt dem Auftraggeber eine Bescheinigung über die Veröffentlichung der Bekanntmachung aus.
 **2. Veröffentlichung zusätzlicher Informationen**
-Das Beschafferprofil kann Vorinformationen, Angaben über laufende Ausschreibungen, geplante Aufträge, vergebene Aufträge, widerrufene Verfahren sowie alle sonstigen Informationen von allgemeinem Interesse wie Kontaktstelle, Telefon- und Faxnummer, Postanschrift und EMail-Adresse enthalten.
-**3. Muster und Verfahren bei der elektronischen Übermittlung der Bekanntmachungen**
-Das Muster und die Modalitäten für die elektronische Übermittlung der Bekanntmachungen sind unter der Internetadresse „http://simap.europa.eu“ abrufbar.
+Das Beschafferprofil kann Vorinformationen, Angaben über laufende Ausschreibungen, geplante Aufträge, vergebene Aufträge, widerrufene Verfahren sowie alle sonstigen Informationen von allgemeinem Interesse wie Kontaktstelle, Telefon- und Faxnummer, Postanschrift und E-Mail-Adresse enthalten.
+**3. Format und Verfahren für die elektronische Übermittlung der Bekanntmachungen**
+Format und Verfahren für die elektronische Übermittlung von Bekanntmachungen sind unter der Internetadresse „https://ted.europa.eu“ abrufbar.
 
 ## Anl. 10
 <!-- {"label":"Anl. 10","id":"NOR40136512","since":"2012-04-01"} -->
