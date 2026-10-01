@@ -265,13 +265,13 @@ language_status: "official"
 (2) Hat der Dienstgeber dem Unternehmer oder einem Dritten auf Grund einer entgegen dem Abs. 1 abgetretenen Lohn- oder Gehaltsforderung Beträge mit der Wirkung gezahlt, daß er von der Lohn- oder Gehaltsforderung des Verbrauchers befreit worden ist, so hat der Verbraucher an den Unternehmer einen Anspruch auf Ersatz dieses Betrages, soweit nicht der Unternehmer beweist, daß der Verbraucher durch die Abtretung oder die Bezahlung der Lohn- oder Gehaltsforderung von einer Schuld befreit worden ist.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR40237228","since":"2022-01-01","amended_by":"BGBl. I Nr. 175/2021"} -->
+<!-- {"label":"§ 13a","id":"NOR40279528","since":"2026-10-01","amended_by":"BGBl. I Nr. 59/2026"} -->
 
 **Verbraucherverträge mit Auslandsbezug**
 § 13a. (1) Haben die Parteien eines Verbrauchervertrags mit Auslandsbezug das Recht eines Staates gewählt, der nicht Vertragsstaat des EWR-Abkommens ist, so ist diese Rechtswahl für die Beurteilung
 - 1. der Gültigkeit und der Folgen der Ungültigkeit einer Vertragsbestimmung, die nicht eine der beiderseitigen Hauptleistungen festlegt,
-- 2. der Folgen einer unklar und unverständlich abgefaßten Vertragsbestimmung,
-- 3. des Schutzes bei Vertragsabschlüssen im Sinn der Bestimmungen des Fern-Finanzdienstleistungs-Gesetzes, BGBl. I Nr. 62/2004, und
+- 2. der Folgen einer unklar und unverständlich abgefaßten Vertragsbestimmung und
+(Anm.: Z 3 aufgehoben durch Art. 2 Z 4, BGBl. I Nr. 59/2026)
 - 4. des Schutzes bei Verbraucherkreditverträgen und anderen Formen der Kreditierung im Sinn der Richtlinie 2008/48/EG
 insoweit unbeachtlich, als das gewählte Recht für den Verbraucher nachteiliger ist als das Recht, das ohne die Rechtswahl maßgebend wäre. Dies gilt nur, wenn ohne die Rechtswahl das Recht eines Staates anzuwenden wäre, der Vertragsstaat des EWR-Abkommens ist.
 (2) § 6 und die §§ 864a und 879 Abs. 3 ABGB sind zum Schutz des Verbrauchers ohne Rücksicht darauf anzuwenden, welchem Recht der Vertrag unterliegt, wenn dieser im Zusammenhang mit einer in Österreich entfalteten, auf die Schließung solcher Verträge gerichteten Tätigkeit des Unternehmers oder der von ihm hiefür verwendeten Personen zustande gekommen ist.
@@ -454,7 +454,7 @@ Wenn und soweit der Heimträger solche Leistungen nicht erbringt, vermittelt ode
 (3) Wer Allgemeine Geschäftsbedingungen oder Formblätter für Verträge verwendet oder empfiehlt, hat diese einer nach § 29 klagebefugten Einrichtung auf deren Verlangen binnen vier Wochen auszufolgen, sofern die Einrichtung glaubhaft macht, dass die Kenntnis der Geschäftsbedingungen oder Formblätter zur Wahrnehmung der Interessen der Verbraucher erforderlich ist.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"NOR40244518","since":"2022-06-11","amended_by":"BGBl. I Nr. 74/2022"} -->
+<!-- {"label":"§ 28a","id":"NOR40279533","since":"2026-10-01","amended_by":"BGBl. I Nr. 60/2026"} -->
 
 § 28a. (1) Wer im geschäftlichen Verkehr mit Verbrauchern im Zusammenhang mit Haustürgeschäften, außerhalb von Geschäftsräumen geschlossenen Verträgen, den allgemeinen Informationspflichten des Unternehmers (§ 5a), Verbraucherkreditverhältnissen, Pauschalreiseverträgen und Verträgen über die Vermittlung verbundener Reiseleistungen, Teilzeitnutzungsrechtsverhältnissen, Abschlüssen im Fernabsatz, der Vereinbarung von missbräuchlichen Vertragsklauseln, der Gewährleistung oder Garantie beim Kauf oder bei der Herstellung beweglicher körperlicher Sachen sowie bei der Bereitstellung digitaler Leistungen, der Forderung von Telefonkosten (§ 6b) oder zusätzlichen Zahlungen (§ 6c), der Leistungsfrist (§ 7a), dem Gefahrenübergang (§ 7b) oder dem Verzug (§§ 7c und 7d), im Zusammenhang mit Diensten der Informationsgesellschaft im elektronischen Geschäftsverkehr, Wertpapierdienstleistungen, Dienstleistungen der Vermögensverwaltung, Zahlungsdiensten, Schwarmfinanzierungsdienstleistungen, der Herstellung und dem Vertrieb eines Paneuropäischen Privaten Pensionsproduktes (PEPP), der Ausgabe von E-Geld oder Verbraucherzahlungskonten gegen ein gesetzliches Gebot oder Verbot verstößt, im Zusammenhang mit der alternativen Streitbeilegung (§ 19 AStG), der Online-Streitbeilegung (Artikel 14 Abs. 1 und 2 der Verordnung (EU) Nr. 524/2013) oder der Offenlegung von Nachhaltigkeitsinformationen nach der Verordnung (EU) Nr. 2019/2088 Informationspflichten verletzt oder gegen ein gesetzliches Gebot oder Verbot auf Grund der Richtlinie 2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom 27. 12. 2006, S. 36, bei der Erbringung von Dienstleistungen im Binnenmarkt verstößt und dadurch jeweils die allgemeinen Interessen der Verbraucher beeinträchtigt, kann unbeschadet des § 28 Abs. 1 auf Unterlassung geklagt werden.
 (1a) Abs. 1 ist auch anzuwenden, wenn ein Unternehmer im geschäftlichen Verkehr mit Verbrauchern im Zusammenhang mit Heimverträgen gegen ein gesetzliches Gebot oder Verbot verstößt und dadurch die allgemeinen Interessen der Verbraucher beeinträchtigt.
