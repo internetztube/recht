@@ -50,13 +50,13 @@ erbringen. Als freiwilliges Engagement gelten auch Maßnahmen zur persönlichen 
 - 2. wenn sie den Freiwilligen zur Nutzbarmachung der durch das freiwillige Engagement erworbenen Kompetenzen und Qualifikationen auf deren Verlangen binnen sechs Monaten nach Beendigung ihrer Tätigkeit den Österreichischen Freiwilligenpass ausstellen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40254760","since":"2023-09-01","amended_by":"BGBl. I Nr. 105/2023"} -->
+<!-- {"label":"§ 4","id":"NOR40280199","since":"2026-10-01","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Freiwilligenbericht, Internetportal, Freiwilligenpass und Staatspreis für freiwilliges und ehrenamtliches Engagement in Österreich**
 § 4. (1) Der Bundesminister bzw. die Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz erstellt unter Mitwirkung des Österreichischen Freiwilligenrates und im Einvernehmen mit dem Bundeskanzler bzw. der Bundeskanzlerin alle fünf Jahre einen Bericht über die Lage und Entwicklung des freiwilligen Engagements in Österreich.
 (2) Als behördliches Informationsmedium über und für das freiwillige Engagement in Österreich dient das beim Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz eingerichtete Internetportal Freiwilligenweb.
 (3) Als zentrale Bestätigung über freiwillige Tätigkeiten und freiwilliges Engagement dient in Österreich der Freiwilligenpass. Der Freiwilligenpass beinhaltet dabei einen eigenständigen Pass als Nachweis über freiwillige Tätigkeiten, einen Begleitbrief, die Anleitung zur Nachweiserstellung sowie Arbeitsblätter zu geleisteten Tätigkeiten und erworbenen Kompetenzen.
-(4) Zur Anerkennung und öffentlichen Würdigung von freiwilligem und ehrenamtlichem Engagement wird seitens des Bundesministers bzw. der Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz gemeinsam mit dem Bundeskanzler bzw. der Bundeskanzlerin jährlich ein Staatspreis für freiwilliges und ehrenamtliches Engagement in Österreich verliehen.
+(4) Zur Anerkennung und öffentlichen Würdigung von freiwilligem und ehrenamtlichem Engagement wird seitens des Bundesministers bzw. der Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz gemeinsam mit dem Bundeskanzler bzw. der Bundeskanzlerin ein Staatspreis für freiwilliges und ehrenamtliches Engagement in Österreich verliehen.
 
 ## § 4a
 <!-- {"label":"§ 4a","id":"NOR40254796","since":"2023-09-01","amended_by":"BGBl. I Nr. 105/2023"} -->
