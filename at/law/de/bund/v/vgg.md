@@ -80,7 +80,7 @@ jeweils einschließlich solcher Dienstleistungen, die nach den Anweisungen des V
 - 4. wie im Vertrag bestimmt, aktualisiert werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40237867","since":"2022-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40279638","since":"2026-10-01","amended_by":"BGBl. I Nr. 60/2026"} -->
 
 **Objektiv erforderliche Eigenschaften**
 § 6. (1) Der Unternehmer haftet überdies dafür, dass die Ware oder die digitale Leistung zusätzlich zu den vertraglich vereinbarten Eigenschaften die objektiv erforderlichen Eigenschaften (Abs. 2, 3 und 4) hat. Das gilt nicht, soweit der Verbraucher bei Vertragsabschluss der Abweichung eines bestimmten Merkmals von den objektiv erforderlichen Eigenschaften ausdrücklich und gesondert zustimmt, nachdem er von dieser Abweichung eigens in Kenntnis gesetzt wurde.
@@ -89,7 +89,7 @@ jeweils einschließlich solcher Dienstleistungen, die nach den Anweisungen des V
 - 2. wenn der Unternehmer dem Verbraucher vor Vertragsabschluss eine Warenprobe oder ein Warenmuster zur Verfügung gestellt hat, der Qualität und der Beschreibung dieser Probe oder dieses Musters entsprechen,
 - 3. wenn der Unternehmer dem Verbraucher vor Vertragsabschluss eine Testversion oder eine Vorschau der digitalen Leistung zur Verfügung gestellt hat, dieser Testversion oder dieser Vorschau entsprechen,
 - 4. soweit zutreffend, mit jenem Zubehör – einschließlich Verpackung, Montage- oder Installationsanleitungen und anderen Anleitungen – ausgestattet sein, dessen Erhalt der Verbraucher vernünftigerweise erwarten kann, und
-- 5. die Menge, Qualität, Haltbarkeit, Funktionalität, Kompatibilität, Zugänglichkeit, Kontinuität, Sicherheit und sonstigen Merkmale aufweisen, die bei derartigen Waren oder digitalen Leistungen üblich sind und die der Verbraucher aufgrund der Art der Ware oder der digitalen Leistung und unter Berücksichtigung von öffentlichen Erklärungen, die vom Unternehmer oder einem seiner Vormänner oder in deren Auftrag, insbesondere in der Werbung oder auf dem Etikett, abgegeben wurden, vernünftigerweise erwarten kann.
+- 5. die Menge, Qualität, Haltbarkeit, Reparierbarkeit, Funktionalität, Kompatibilität, Zugänglichkeit, Kontinuität, Sicherheit und sonstigen Merkmale aufweisen, die bei derartigen Waren oder digitalen Leistungen üblich sind und die der Verbraucher aufgrund der Art der Ware oder der digitalen Leistung und unter Berücksichtigung von öffentlichen Erklärungen, die vom Unternehmer oder einem seiner Vormänner oder in deren Auftrag, insbesondere in der Werbung oder auf dem Etikett, abgegeben wurden, vernünftigerweise erwarten kann.
 (3) Eine öffentliche Erklärung (Abs. 2 Z 5) ist nicht zu berücksichtigen, wenn der Unternehmer beweist, dass
 - 1. er sie nicht kannte und vernünftigerweise nicht kennen konnte,
 - 2. sie bis Vertragsabschluss in derselben Weise wie jener, in der sie abgegeben wurde, oder in einer vergleichbaren Weise berichtigt wurde oder
@@ -126,11 +126,12 @@ jeweils einschließlich solcher Dienstleistungen, die nach den Anweisungen des V
 (3) Auf körperliche Datenträger, die nur als Träger digitaler Inhalte dienen, ist dieser Abschnitt nicht anzuwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40237871","since":"2022-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40279639","since":"2026-10-01","amended_by":"BGBl. I Nr. 60/2026"} -->
 
 **Gewährleistungsumfang und Gewährleistungsfrist**
 § 10. (1) Der Unternehmer leistet Gewähr für jeden Mangel, der bei Übergabe der Ware vorliegt und innerhalb von zwei Jahren nach diesem Zeitpunkt hervorkommt.
 (2) Wenn bei einer Ware mit digitalen Elementen die digitale Leistung nach dem Vertrag fortlaufend über einen bestimmten oder unbestimmten Zeitraum bereitzustellen ist, leistet der Unternehmer auch Gewähr für jeden Mangel der digitalen Leistung, der während der Dauer dieser Bereitstellungspflicht auftritt oder hervorkommt, im Fall einer Bereitstellungspflicht von weniger als zwei Jahren jedoch für jeden Mangel der digitalen Leistung, der innerhalb von zwei Jahren nach Übergabe der Ware auftritt oder hervorkommt.
+(2a) Kommt es nach § 12 Abs. 2 zu einer Verbesserung, um den mangelfreien Zustand der Ware herzustellen, so verlängert sich die Gewährleistungsfrist einmal um ein Jahr.
 (3) Bei Rechtsmängeln leistet der Unternehmer Gewähr, wenn der Mangel bei Übergabe der Ware vorliegt. Im Fall des Abs. 2 leistet der Unternehmer auch Gewähr für jeden Rechtsmangel an der digitalen Leistung, der zu Beginn oder während des Bereitstellungszeitraums beziehungsweise – im Fall einer Bereitstellungspflicht von weniger als zwei Jahren – zu einem Zeitpunkt innerhalb von zwei Jahren nach Übergabe der Ware vorliegt.
 (4) Bei gebrauchten Waren kann die Gewährleistungsfrist vertraglich auf ein Jahr verkürzt werden, sofern dies im Einzelnen ausgehandelt wird. Bei Kraftfahrzeugen ist eine solche Verkürzung nur dann wirksam, wenn seit dem Tag der ersten Zulassung mehr als ein Jahr verstrichen ist.
 
@@ -142,11 +143,12 @@ jeweils einschließlich solcher Dienstleistungen, die nach den Anweisungen des V
 (2) Wenn bei einer Ware mit digitalen Elementen die digitale Leistung nach dem Vertrag fortlaufend über einen bestimmten oder unbestimmten Zeitraum bereitzustellen ist, so trägt bei Hervorkommen eines Mangels während des in § 10 Abs. 2 genannten Zeitraums der Unternehmer die Beweislast dafür, dass die digitale Leistung während dieses Zeitraums dem Vertrag entsprochen hat.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40237873","since":"2022-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40279640","since":"2026-10-01","amended_by":"BGBl. I Nr. 60/2026"} -->
 
 **Rechte aus der Gewährleistung**
 § 12. (1) Wenn die Ware mangelhaft ist, kann der Verbraucher unter den in dieser Bestimmung genannten Voraussetzungen entweder die Herstellung des mangelfreien Zustands verlangen oder den Preis mindern oder den Vertrag auflösen.
 (2) Der Verbraucher kann – vorbehaltlich der Abs. 3 und 4 – zunächst nur die Herstellung des mangelfreien Zustands verlangen. Dabei kann der Verbraucher zwischen Verbesserung (Nachbesserung oder Nachtrag des Fehlenden) und Austausch der Ware wählen, es sei denn, die gewählte Abhilfe wäre unmöglich oder für den Unternehmer, verglichen mit der anderen Abhilfe, mit einem unverhältnismäßig hohen Aufwand verbunden. Bei der Beurteilung der Unverhältnismäßigkeit sind unter anderem der Wert der mangelfreien Ware, die Schwere des Mangels und die mit der anderen Abhilfe für den Verbraucher verbundenen Unannehmlichkeiten zu berücksichtigen.
+(2a) Bevor der Unternehmer die Abhilfe erbringt, um den mangelfreien Zustand herzustellen, hat er den Verbraucher über dessen Recht, zwischen Verbesserung und Austausch zu wählen, sowie über die mögliche Verlängerung der Gewährleistungsfrist nach § 10 Abs. 2a zu informieren.
 (3) Der Unternehmer kann die Herstellung des mangelfreien Zustands verweigern, wenn ihm sowohl die Verbesserung als auch der Austausch unmöglich oder für ihn mit einem unverhältnismäßig hohen Aufwand verbunden wären. Bei der Beurteilung der Unverhältnismäßigkeit sind unter anderem der Wert der mangelfreien Ware und die Schwere des Mangels zu berücksichtigen.
 (4) Das Recht, den Preis zu mindern oder den Vertrag aufzulösen, hat der Verbraucher nur dann, wenn
 - 1. der Mangel derart schwerwiegend ist, dass eine sofortige Preisminderung oder Vertragsauflösung gerechtfertigt ist,
@@ -157,11 +159,12 @@ jeweils einschließlich solcher Dienstleistungen, die nach den Anweisungen des V
 (5) Der Verbraucher kann den Vertrag nicht auflösen, wenn der Mangel nur geringfügig ist. Zweifel über die Geringfügigkeit des Mangels gehen zu Lasten des Unternehmers.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40237874","since":"2022-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40279641","since":"2026-10-01","amended_by":"BGBl. I Nr. 60/2026"} -->
 
 **Verbesserung und Austausch**
 § 13. (1) Der Unternehmer hat die Verbesserung oder den Austausch innerhalb einer angemessenen Frist ab dem Zeitpunkt, zu dem ihn der Verbraucher vom Mangel verständigt hat, und ohne Kosten oder erhebliche Unannehmlichkeiten für den Verbraucher vorzunehmen, wobei die Art der Ware sowie der Zweck, für den der Verbraucher die Ware benötigt, zu berücksichtigen sind.
-(2) Im Fall des Austausches hat der Unternehmer die mangelhafte Ware auf seine Kosten zurückzunehmen.
+(1a) Während der Verbesserung darf der Unternehmer, abhängig von den besonderen Eigenschaften der entsprechenden Warenkategorie, insbesondere dem Bedarf des Verbrauchers, solche Waren ständig verfügbar zu haben, dem Verbraucher unentgeltlich eine Ersatzware, auch eine überholte Ware, leihweise zur Verfügung stellen.
+(2) Im Fall des Austausches hat der Unternehmer die mangelhafte Ware auf seine Kosten zurückzunehmen. Auf ausdrückliches Verlangen des Verbrauchers darf im Fall des Austausches der Unternehmer die Ware durch eine überholte Ware austauschen.
 (3) Wenn die Ware vor Hervorkommen des Mangels entsprechend ihrer Art und ihrem Zweck montiert oder installiert wurde, so umfasst die Pflicht des Unternehmers zur Herstellung des mangelfreien Zustands bei Austausch und erforderlichenfalls auch bei Verbesserung die Entfernung der Ware und die Montage oder Installation der Ersatzware oder der verbesserten Ware oder die Übernahme der Kosten dafür.
 (4) Der Verbraucher schuldet kein Entgelt für den gewöhnlichen Gebrauch einer in der Folge ausgetauschten Ware.
 
@@ -323,10 +326,10 @@ jeweils einschließlich solcher Dienstleistungen, die nach den Anweisungen des V
 § 30. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Justiz betraut.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40237892","since":"2022-01-01"} -->
+<!-- {"label":"§ 31","id":"NOR40279643","since":"2026-10-01","amended_by":"BGBl. I Nr. 60/2026"} -->
 
 **Umsetzungshinweis**
-§ 31. Mit diesem Bundesgesetz werden die Richtlinie (EU) 2019/770 über bestimmte vertragsrechtliche Aspekte der Bereitstellung digitaler Inhalte und digitaler Dienstleistungen, ABl. Nr. L 136 vom 22.5.2019 S. 1, und die Richtlinie (EU) 2019/771 über bestimmte vertragsrechtliche Aspekte des Warenkaufs, zur Änderung der Verordnung (EU) 2017/2394 und der Richtlinie 2009/22/EG sowie zur Aufhebung der Richtlinie 1999/44/EG, ABl. Nr. L 136 vom 22.5.2019 S. 28, umgesetzt.
+§ 31. Mit diesem Bundesgesetz werden die Richtlinie (EU) 2019/770 über bestimmte vertragsrechtliche Aspekte der Bereitstellung digitaler Inhalte und digitaler Dienstleistungen, ABl. Nr. L 136 vom 22.5.2019 S. 1, und die Richtlinie (EU) 2019/771 über bestimmte vertragsrechtliche Aspekte des Warenkaufs, zur Änderung der Verordnung (EU) 2017/2394 und der Richtlinie 2009/22/EG sowie zur Aufhebung der Richtlinie 1999/44/EG, ABl. Nr. L 136 vom 22.5.2019 S. 28, in der Fassung der Richtlinie (EU) 2024/1799 über gemeinsame Vorschriften zur Förderung der Reparatur von Waren und zur Änderung der Verordnung (EU) 2017/2394 und der Richtlinien (EU) 2019/771 und (EU) 2020/1828, ABl. Nr. L 2024/1799 vom 10.07.2024, umgesetzt.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR40279644","since":"2026-07-30"} -->
