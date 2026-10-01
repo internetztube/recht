@@ -13,7 +13,7 @@ language_status: "official"
 # Fern- und Auswärtsgeschäfte-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40245428","since":"2022-07-20","amended_by":"BGBl. I Nr. 109/2022"} -->
+<!-- {"label":"§ 1","id":"NOR40279239","since":"2026-10-01","amended_by":"BGBl. I Nr. 59/2026"} -->
 
 **1. Abschnitt**
 **Allgemeines**
@@ -26,7 +26,7 @@ language_status: "official"
 - 2. über soziale Dienstleistungen einschließlich der Bereitstellung und Vermietung von Sozialwohnungen, der Kinderbetreuung oder der Unterstützung von dauerhaft oder vorübergehend hilfsbedürftigen Familien oder Personen einschließlich Langzeitpflege,
 - 3. über Gesundheitsdienstleistungen gemäß Artikel 3 Buchstabe a der Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl. Nr. L 88 vom 4.4.2011 S. 45, unabhängig davon, ob sie von einer Einrichtung des Gesundheitswesens erbracht werden, dies mit Ausnahme des Vertriebs von Arzneimitteln und Medizinprodukten im Fernabsatz,
 - 4. über Glücksspiele, die einen geldwerten Einsatz verlangen, einschließlich Lotterien, Glücksspiele in Spielkasinos und Wetten,
-- 5. über Finanzdienstleistungen,
+- 5. über Finanzdienstleistungen, soweit sie nicht unter § 1a fallen,
 - 6. über die Begründung, den Erwerb oder die Übertragung von Eigentum oder anderen Rechten an unbeweglichen Sachen,
 - 7. über den Bau von neuen Gebäuden, erhebliche Umbaumaßnahmen an bestehenden Gebäuden oder die Vermietung von Wohnraum,
 - 8. über Pauschalreisen im Sinn von Art. 3 Z 2 der Richtlinie (EU) 2015/2302 über Pauschalreisen und verbundene Reiseleistungen, zur Änderung der Verordnung (EG) Nr. 2006/2004 und der Richtlinie 2011/83/EU sowie zur Aufhebung der Richtlinie 90/314/EWG, ABl. Nr. L 326 vom 11.12.2015 S. 1,
@@ -39,6 +39,14 @@ language_status: "official"
 (3) Für Verträge über die Beförderung von Personen ist nur § 8 anzuwenden.
 (4) Soweit eine Bestimmung dieses Bundesgesetzes zu einer anderen Gesetzesbestimmung, die der Umsetzung eines sektorspezifischen Unionsrechtsakts dient, oder zu einem innerstaatlich unmittelbar anwendbaren Unionsrechtsakt in einem unlösbaren inhaltlichen Widerspruch steht, ist sie auf die von der kollidierenden Vorschrift erfassten Verträge nicht anzuwenden.
 
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR40279247","since":"2026-10-01","amended_by":"BGBl. I Nr. 59/2026"} -->
+
+**Geltungsbereich für Finanzdienstleistungen**
+§ 1a. (1) Für Fernabsatzverträge über die Erbringung von Finanzdienstleistungen, die zwischen einem Unternehmer und einem Verbraucher geschlossen werden, sind nur § 1 Abs. 4, die §§ 1a bis 3, § 4a, § 13a, die §§ 18a bis 18d und die §§ 19 bis 21 dieses Bundesgesetzes anzuwenden.
+(2) Bei Verträgen über Finanzdienstleistungen, die eine Grundvereinbarung mit daran anschließenden aufeinander folgenden Leistungen oder einer daran anschließenden Reihe von zeitlich zusammenhängenden Leistungen der gleichen Art umfassen, gelten die in Abs. 1 genannten Bestimmungen nur für die Grundvereinbarung.
+(3) Sofern die Vertragsparteien zwar keine Grundvereinbarung abgeschlossen haben, aber zwischen ihnen aufeinander folgende oder getrennte und zeitlich zusammenhängende Leistungen der gleichen Art erbracht werden, gelten die §§ 18a und 18d nur für den ersten Vorgang. Wenn jedoch länger als ein Jahr keine Leistung der gleichen Art erbracht wird, so gilt der nächste Vorgang als der erste einer neuen Reihe von Vorgängen, sodass die §§ 18a und 18d anzuwenden sind.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40162328","since":"2014-06-13"} -->
 
@@ -46,7 +54,7 @@ language_status: "official"
 § 2. Soweit Vereinbarungen zum Nachteil des Verbrauchers von den Bestimmungen dieses Bundesgesetzes abweichen, sind sie unwirksam.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40279249","since":"2026-09-27","amended_by":"BGBl. I Nr. 59/2026"} -->
+<!-- {"label":"§ 3","id":"NOR40279250","since":"2026-10-01","amended_by":"BGBl. I Nr. 59/2026"} -->
 
 **Begriffsbestimmungen**
 § 3. In diesem Bundesgesetz bezeichnet der Ausdruck
@@ -79,7 +87,7 @@ jeweils einschließlich solcher Dienstleistungen, die nach den Anweisungen des V
 - 20. „Softwareaktualisierung“ eine kostenfreie Aktualisierung, einschließlich einer Sicherheitsaktualisierung, die notwendig ist, damit die Ware oder die digitale Leistung weiterhin dem Vertrag entspricht.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40279252","since":"2026-09-27","amended_by":"BGBl. I Nr. 59/2026"} -->
+<!-- {"label":"§ 4","id":"NOR40279253","since":"2026-10-01","amended_by":"BGBl. I Nr. 59/2026"} -->
 
 **2. Abschnitt**
 **Informationspflichten**
@@ -209,6 +217,20 @@ jeweils einschließlich solcher Dienstleistungen, die nach den Anweisungen des V
 § 13. (1) Die Erklärung des Rücktritts ist an keine bestimmte Form gebunden. Der Verbraucher kann dafür das Muster-Widerrufsformular gemäß Anhang I Teil B verwenden. Die Rücktrittsfrist ist gewahrt, wenn die Rücktrittserklärung innerhalb der Frist abgesendet wird.
 (2) Der Unternehmer kann dem Verbraucher auch die Möglichkeit einräumen, das Muster-Widerrufsformular gemäß Anhang I Teil B oder eine anders formulierte Rücktrittserklärung auf der Website des Unternehmers elektronisch auszufüllen und abzuschicken. Gibt der Verbraucher eine Rücktrittserklärung auf diese Weise ab, so hat ihm der Unternehmer unverzüglich eine Bestätigung über den Eingang der Rücktrittserklärung auf einem dauerhaften Datenträger zu übermitteln.
 
+## § 13a
+<!-- {"label":"§ 13a","id":"NOR40279256","since":"2026-10-01","amended_by":"BGBl. I Nr. 59/2026"} -->
+
+**Ausübung des Rücktrittsrechts bei Fernabsatzverträgen, die über eine Online-Benutzeroberfläche geschlossen werden**
+§ 13a. (1) Bei Fernabsatzverträgen, die über eine Online-Benutzeroberfläche geschlossen werden, hat der Unternehmer sicherzustellen, dass dem Verbraucher für den Rücktritt vom Vertrag auch eine Rücktrittsfunktion zur Verfügung steht, die den in Abs. 2 bis 4 festgelegten Anforderungen entspricht.
+(2) Die Rücktrittsfunktion ist gut lesbar mit den Worten „Vertrag widerrufen“ oder einer entsprechenden eindeutigen Formulierung zu kennzeichnen, während der gesamten Rücktrittsfrist durchgehend verfügbar zu halten und auf der Online-Benutzeroberfläche hervorgehoben und für Verbraucher leicht zugänglich zu platzieren.
+(3) Die Rücktrittsfunktion muss dem Verbraucher die Versendung einer Online-Rücktrittserklärung ermöglichen, mit der der Unternehmer von der Entscheidung des Verbrauchers, vom Vertrag zurückzutreten, in Kenntnis gesetzt wird. Folgende Informationen muss der Verbraucher über die Online-Rücktrittserklärung ohne Weiteres bereitstellen oder bestätigen können:
+- 1. seinen Namen;
+- 2. Angaben zur Identifizierung des Vertrags, von dem der Verbraucher zurücktritt;
+- 3. Angaben zu dem elektronischen Kommunikationsmittel, mit dem dem Verbraucher die Eingangsbestätigung für die Rücktrittserklärung übermittelt werden soll.
+(4) Sobald der Verbraucher die Online-Rücktrittserklärung gemäß Abs. 3 ausgefüllt hat, muss er die Möglichkeit haben, dem Unternehmer diese Erklärung mittels einer Bestätigungsfunktion zu übermitteln, wobei diese Bestätigungsfunktion gut lesbar und ausschließlich mit den Worten „Widerruf bestätigen“ oder einer entsprechenden eindeutigen Formulierung gekennzeichnet sein muss.
+(5) Sobald der Verbraucher die Bestätigungsfunktion aktiviert hat, hat der Unternehmer dem Verbraucher auf einem dauerhaften Datenträger unverzüglich eine Eingangsbestätigung zu übermitteln, die unter anderem den Inhalt der Rücktrittserklärung sowie das Datum und die Uhrzeit ihres Eingangs enthält.
+(6) Das Rücktrittsrecht des Verbrauchers gilt als innerhalb der Rücktrittsfrist ausgeübt, wenn der Verbraucher die Online-Rücktrittserklärung vor Ablauf dieser Frist abgegeben hat.
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40245433","since":"2022-07-20","amended_by":"BGBl. I Nr. 109/2022"} -->
 
@@ -280,8 +302,93 @@ jeweils einschließlich solcher Dienstleistungen, die nach den Anweisungen des V
 - 3. der Verbraucher am Tag des Vertragsabschlusses im Beisein des Unternehmers ein Entgelt von mehr als 250 Euro zahlt oder
 - 4. der Unternehmer mit dem Besuch oder dem Ausflug gegen § 54 Abs. 1 zweiter Satz GewO 1994 oder gegen § 57 Abs 1 oder 4 GewO 1994 verstößt.
 
+## § 18a
+<!-- {"label":"§ 18a","id":"NOR40279257","since":"2026-10-01","amended_by":"BGBl. I Nr. 59/2026"} -->
+
+**3a. Abschnitt**
+**Fernabsatzverträge über Finanzdienstleistungen**
+**Informationspflichten bei Fernabsatzverträgen über Finanzdienstleistungen**
+§ 18a. (1) Rechtzeitig bevor der Verbraucher durch einen Fernabsatzvertrag oder seine auf Abschluss eines Fernabsatzvertrags gerichtete Vertragserklärung gebunden ist, muss ihn der Unternehmer in klarer und verständlicher Weise über Folgendes informieren:
+- 1. die Identität und die Hauptgeschäftstätigkeit des Unternehmers und gegebenenfalls die Identität und die Hauptgeschäftstätigkeit des Unternehmers, in dessen Auftrag er handelt,
+- 2. die Anschrift des Ortes, an dem der Unternehmer niedergelassen ist, sowie seine Telefonnummer und EMail-Adresse oder Angaben zu anderen Kommunikationsmitteln, die der Unternehmer bzw. gegebenenfalls der Unternehmer, in dessen Auftrag er handelt, anbietet, wobei all diese Kommunikationsmittel es dem Verbraucher ermöglichen müssen, schnell Kontakt zum Unternehmer aufzunehmen und effizient mit ihm zu kommunizieren, und der Verbraucher etwaige schriftliche Korrespondenz mit dem Unternehmer auf einem dauerhaften Datenträger speichern können muss,
+- 3. einschlägige Kontaktangaben, die es dem Verbraucher ermöglichen, Beschwerden an den Unternehmer sowie gegebenenfalls an den Unternehmer, in dessen Auftrag er handelt, zu richten,
+- 4. wenn der Unternehmer in das Firmenbuch oder ein vergleichbares ausländisches öffentliches Register eingetragen ist, die Firmenbuchnummer und das Firmenbuchgericht oder das vergleichbare ausländische öffentliche Register und die in diesem Register verwendete Kennung,
+- 5. soweit für die Tätigkeit des Unternehmers eine Zulassung erforderlich ist, den Namen, die Anschrift, die Website und etwaige andere Kontaktangaben der zuständigen Aufsichtsbehörde,
+- 6. eine Beschreibung der wesentlichen Merkmale der Finanzdienstleistung,
+- 7. den Gesamtpreis, den der Verbraucher dem Unternehmer für die Finanzdienstleistung schuldet, einschließlich aller damit verbundenen Provisionen, Gebühren, und Abgaben sowie aller über den Unternehmer abgeführten Steuern, oder, wenn kein genauer Preis angegeben werden kann, die Grundlage für seine Berechnung, die dem Verbraucher eine Überprüfung des Preises ermöglicht,
+- 8. gegebenenfalls Informationen zu den Konsequenzen bei Zahlungsverzug oder Zahlungsausfall,
+- 9. gegebenenfalls den Hinweis, dass der Preis auf der Grundlage einer automatisierten Entscheidungsfindung personalisiert worden ist,
+- 10. gegebenenfalls einen Hinweis, dass sich die Finanzdienstleistung auf Finanzinstrumente bezieht, die wegen ihrer spezifischen Merkmale oder der durchzuführenden Vorgänge mit speziellen Risiken behaftet sind oder deren Preis Schwankungen auf dem Finanzmarkt unterliegt, auf die der Unternehmer keinen Einfluss hat, und einen Hinweis, dass in der Vergangenheit erwirtschaftete Erträge kein Indikator für künftige Erträge sind,
+- 11. einen Hinweis auf mögliche weitere Steuern oder Kosten, die nicht über den Unternehmer abgeführt oder von ihm in Rechnung gestellt werden,
+- 12. etwaige Beschränkungen des Zeitraums, in dem die gemäß diesem Absatz zur Verfügung gestellten Informationen gültig sind,
+- 13. Einzelheiten der Zahlung und der Erfüllung,
+- 14. etwaige spezifische zusätzliche Kosten, die der Verbraucher für die Benutzung des Fernkommunikationsmittels zu tragen hat, wenn solche zusätzlichen Kosten in Rechnung gestellt werden,
+- 15. wenn ökologische oder soziale Faktoren in die Anlagestrategie der Finanzdienstleistung eingebunden werden, Informationen über ökologische oder soziale Ziele, die mit der Finanzdienstleistung verfolgt werden,
+- 16. das Bestehen oder Nichtbestehen eines Rücktrittsrechts und für den Fall, dass ein Rücktrittsrecht besteht, Angaben zur Rücktrittsfrist und zu den Modalitäten für die Ausübung des Rücktrittsrechts, einschließlich des Betrags, den der Verbraucher gegebenenfalls zu entrichten hat, sowie die Folgen der Nichtausübung dieses Rechts,
+- 17. die Mindestlaufzeit des Fernabsatzvertrags, wenn dieser die Erbringung einer dauerhaften oder regelmäßig wiederkehrenden Finanzdienstleistung zum Inhalt hat,
+- 18. Angaben zum Recht der Parteien, den Fernabsatzvertrag vorzeitig oder einseitig aufgrund der Vertragsbedingungen zu kündigen, einschließlich aller Vertragsstrafen, die in einem solchen Fall auferlegt werden;
+- 19. praktische Hinweise und Verfahren zur Ausübung des Rücktrittsrechts nach § 18b Abs. 1 und 2, darunter Telefonnummer und EMail-Adresse des Unternehmers oder Angaben zu anderen einschlägigen Kommunikationsmitteln für die Übermittlung der Rücktrittserklärung, und bei über eine Online-Benutzeroberfläche geschlossenen Finanzdienstleistungsverträgen Informationen über das Bestehen und die Platzierung der Rücktrittsfunktion nach § 13a;
+- 20. etwaige Vertragsklauseln, die das auf den Fernabsatzvertrag anwendbare Recht oder das zuständige Gericht bestimmen;
+- 21. in welcher Sprache oder in welchen Sprachen die Vertragsbedingungen und die in diesem Artikel genannten Vorabinformationen mitgeteilt werden sowie über die Sprache oder die Sprachen, zu deren Benutzung sich der Unternehmer mit Zustimmung des Verbrauchers für die Kommunikation während der Laufzeit des Fernabsatzvertrags verpflichtet;
+- 22. gegebenenfalls die Möglichkeit des Zugangs zu einem außergerichtlichen Beschwerde- und Rechtsbehelfsverfahren, dem der Unternehmer unterworfen ist, und die Voraussetzungen für diesen Zugang;
+- 23. das Bestehen eines Garantiefonds oder anderer Entschädigungsregelungen, die nicht unter die Richtlinie 2014/49/EU über Einlagensicherungssysteme, ABl. Nr. L 173 vom 12.6.2014 S. 149, oder die Richtlinie 97/9/EG über Systeme für die Entschädigung der Anleger, ABl. Nr. L 84 vom 26.3.1997 S. 22, fallen.
+(2) Bei Ferngesprächen mit Verbrauchern sind die Identität des Unternehmers und der geschäftliche Zweck eines von diesem initiierten Anrufs zu Beginn eines jeden Anrufs klar und verständlich ausdrücklich offenzulegen. Wenn ein Anruf aufgezeichnet wird oder aufgezeichnet werden könnte, hat der Unternehmer den Verbraucher davon in Kenntnis zu setzen.
+(3) Sofern der Verbraucher dem ausdrücklich zugestimmt hat, müssen ihm bei Ferngesprächen abweichend von Abs. 1 nur die in Abs. 1 Z 1, 6, 7, 11 und 16 genannten Informationen bereitgestellt werden, bevor er durch den Fernabsatzvertrag gebunden ist. In diesem Fall hat der Unternehmer den Verbraucher über Art und Verfügbarkeit der übrigen in Abs. 1 genannten Informationen zu informieren und diese übrigen gemäß Abs. 1 geforderten Informationen nach Abschluss des Fernabsatzvertrags unverzüglich auf einem dauerhaften Datenträger bereitzustellen.
+(4) Wenn die in Abs. 1 genannten Informationen weniger als einen Tag vor dem Zeitpunkt bereitgestellt werden, zu dem der Verbraucher durch den Fernabsatzvertrag gebunden ist, hat der Unternehmer den Verbraucher an die Möglichkeit des Rücktritts vom Fernabsatzvertrag nach § 18b sowie an das Verfahren für den Rücktritt zu erinnern. Diese Erinnerung ist dem Verbraucher zwischen einem und sieben Tagen nach Abschluss des Fernabsatzvertrags auf einem dauerhaften Datenträger zu übermitteln.
+(5) Die in Abs. 1 genannten Informationen sind dem Verbraucher auf einem dauerhaften Datenträger zur Verfügung zu stellen und müssen leicht lesbar sein. Verbrauchern mit Behinderungen, etwa Verbrauchern mit einer Sehbehinderung, müssen diese Informationen auf Verlangen in einem geeigneten barrierefreien Format zur Verfügung gestellt werden.
+(6) Die in Abs. 1 Z 1, 6, 7, 11 und 16 genannten Informationen dürfen bei Bereitstellung auf elektronischem Wege nicht geschichtet werden. Eine Schichtung der sonstigen Informationen ist zulässig, es muss aber möglich sein, die in Abs. 1 genannten Informationen in einem einzigen Dokument einzusehen, zu speichern und auszudrucken. Überdies hat der Unternehmer sicherzustellen, dass dem Verbraucher vor Abschluss des Fernabsatzvertrags alle in Abs. 1 genannten vorvertraglichen Informationen zur Verfügung gestellt werden.
+(7) Die Beweislast für die Erfüllung der in diesem Paragraphen genannten Informationspflichten obliegt dem Unternehmer.
+(8) Enthält eine Rechtsvorschrift, die spezifische Finanzdienstleistungen regelt und auf Vorgaben der Europäischen Union beruht oder unmittelbar anwendbares Recht der Union darstellt, Regelungen über die Informationen, die dem Verbraucher vor Abschluss des Vertrags zur Verfügung zu stellen sind, so gelten für Verträge über diese spezifischen Finanzdienstleistungen nicht die Abs. 1 bis 7, sondern – unabhängig von ihrem Detaillierungsgrad – nur die Regelungen dieser anderen Rechtsvorschrift, sofern in dieser anderen Rechtsvorschrift nichts anderes bestimmt ist. Sofern in dieser anderen Rechtsvorschrift keine Information zum Rücktrittsrecht vorgesehen ist, hat der Unternehmer den Verbraucher im Einklang mit Abs. 1 Z 16 über das Bestehen oder Nichtbestehen eines Rücktrittsrechts zu informieren.
+
+## § 18b
+<!-- {"label":"§ 18b","id":"NOR40279258","since":"2026-10-01","amended_by":"BGBl. I Nr. 59/2026"} -->
+
+**Rücktrittsrecht bei Fernabsatzverträgen über Finanzdienstleistungen**
+§ 18b. (1) Der Verbraucher kann von einem Fernabsatzvertrag über Finanzdienstleistungen binnen 14 Tagen ohne Angabe von Gründen zurücktreten. Bei Fernabsatzverträgen über die Altersversorgung von Einzelpersonen verlängert sich diese Frist auf 30 Tage.
+(2) Die Rücktrittsfrist beginnt
+- 1. am Tag des Abschlusses des Fernabsatzvertrags oder
+- 2. an dem Tag, an dem der Verbraucher die Vertragsbedingungen und die Informationen nach § 18a erhält, sofern dieser nach dem unter Z 1 genannten Tag liegt.
+Hat der Verbraucher die Vertragsbedingungen und die Informationen gemäß § 18a nicht erhalten, so endet die Rücktrittsfrist jedenfalls zwölf Monate und 14 Tage nach Abschluss des Fernabsatzvertrags. Dies gilt nicht, wenn der Verbraucher nicht über sein Rücktrittsrecht gemäß § 18a Abs. 1 Z 16 belehrt wurde.
+(3) Das Rücktrittsrecht des Verbrauchers gilt als innerhalb der Rücktrittsfrist ausgeübt, wenn er die Mitteilung über die Ausübung des Rücktrittsrechts vor Ablauf dieser Frist abgesandt hat.
+(4) Innerhalb der Rücktrittsfrist darf mit der Erfüllung des Vertrags erst auf Verlangen des Verbrauchers begonnen werden.
+(5) Der Verbraucher hat kein Rücktrittsrecht bei
+- 1. Verträgen über Finanzdienstleistungen, deren Preis auf dem Finanzmarkt Schwankungen unterliegt, auf die der Unternehmer keinen Einfluss hat und die innerhalb der Rücktrittsfrist auftreten könnten, insbesondere über Dienstleistungen im Zusammenhang mit
+  - a) Devisen,
+  - b) Geldmarktinstrumenten,
+  - c) handelbaren Wertpapieren,
+  - d) Anteilen an Anlagegesellschaften,
+  - e) Finanztermingeschäften (Futures) einschließlich gleichwertiger Instrumente mit Barzahlung,
+  - f) Zinstermingeschäften (FRA),
+  - g) Zins- und Devisenswaps sowie Swaps auf Aktien- oder Aktienindexbasis („Equity Swaps“) sowie
+  - h) Kauf- oder Verkaufsoptionen auf alle in lit. a bis g genannten Instrumente, einschließlich gleichwertiger Instrumente mit Barzahlung, wie insbesondere Devisen- und die Zinsoptionen;
+- 2. Verträgen über Reise- und Gepäckversicherungen oder ähnliche kurzfristige Versicherungen mit einer Laufzeit von weniger als einem Monat und
+- 3. Verträgen, die auf ausdrückliches Verlangen des Verbrauchers von beiden Seiten bereits voll erfüllt wurden, bevor der Verbraucher sein Rücktrittsrecht ausübt.
+(6) Übt der Verbraucher sein Rücktrittsrecht aus, so gilt der Rücktritt kostenfrei auch für eine Vereinbarung über eine Nebenleistung, die im Zusammenhang mit dem Fernabsatzvertrag über Finanzdienstleistungen vom Unternehmer selbst oder auf Grund einer Vereinbarung mit dem Unternehmer von einem Dritten erbracht wird.
+(7) Enthält eine Rechtsvorschrift, die spezifische Finanzdienstleistungen regelt und auf Vorgaben der Europäischen Union beruht oder unmittelbar anwendbares Recht der Union darstellt, Regelungen über das Rücktrittsrecht, so gelten für Verträge über diese spezifischen Finanzdienstleistungen nicht die Abs. 1 bis 6, sondern nur die Regelungen dieser anderen Rechtsvorschrift, sofern in dieser anderen Rechtsvorschrift nichts anderes bestimmt ist. Das gilt auch dann, wenn in dieser Rechtsvorschrift im Einklang mit den Vorgaben der Europäischen Union anstelle eines Rücktrittsrechts eine Bedenkzeit oder eine sonstige Alternative zum Rücktrittsrecht vorgesehen ist. Abs. 1 bis 6 gelten insbesondere nicht für Verträge über die Erbringung von Finanzdienstleistungen, für die der § 25 Verbraucherkreditgesetz 2026 oder der § 12 Hypothekar- und Immobilienkreditgesetz anwendbar ist.
+
+## § 18c
+<!-- {"label":"§ 18c","id":"NOR40279259","since":"2026-10-01","amended_by":"BGBl. I Nr. 59/2026"} -->
+
+**Zahlung für eine vor Rücktritt vom Vertrag erbrachte Dienstleistung**
+§ 18c. (1) Tritt der Verbraucher nach § 18b zurück, so kann der Unternehmer von ihm lediglich die unverzügliche Zahlung des Entgelts für die vertragsgemäß tatsächlich bereits erbrachte Dienstleistung verlangen. Der zu zahlende Betrag darf nicht höher sein, als es dem Anteil der bereits erbrachten Dienstleistungen im Verhältnis zum Gesamtumfang der vertraglich vereinbarten Dienstleistungen entspricht. Der Unternehmer kann die Zahlung dieses Entgelts nur verlangen, wenn er die Informationspflicht nach § 18a Abs. 1 Z 16 erfüllt hat und wenn der Verbraucher eine Erfüllung des Vertrags vor Ende der Rücktrittsfrist verlangt hat.
+(2) Tritt der Verbraucher nach § 18b vom Vertrag zurück, so hat
+- 1. der Unternehmer dem Verbraucher unverzüglich, spätestens aber binnen 30 Tagen nach Erhalt der Rücktrittserklärung, jeden Betrag, den er von diesem vertragsgemäß erhalten hat, abzüglich des in Abs. 1 genannten Betrags, zu erstatten,
+- 2. der Verbraucher unverzüglich, spätestens aber innerhalb von 30 Tagen ab dem Tag des Rücktritts, dem Unternehmer jeden von diesem erhaltenen Betrag zu erstatten.
+
+## § 18d
+<!-- {"label":"§ 18d","id":"NOR40279260","since":"2026-10-01","amended_by":"BGBl. I Nr. 59/2026"} -->
+
+**Angemessene Erläuterungen**
+§ 18d. (1) Der Unternehmer hat dem Verbraucher angemessene Erläuterungen zu den angebotenen Finanzdienstleistungsverträgen zu geben, damit der Verbraucher beurteilen kann, ob der angebotene Vertrag und die Nebenleistungen seinen Bedürfnissen und seiner finanziellen Situation entsprechen. Diese Erläuterungen müssen dem Verbraucher vor Vertragsabschluss und kostenlos zur Verfügung gestellt werden. Sie müssen Folgendes umfassen:
+- 1. die erforderlichen vorvertraglichen Informationen,
+- 2. die Hauptmerkmale des angebotenen Vertrags, einschließlich möglicher Nebenleistungen,
+- 3. die besonderen Folgen, die sich aus dem angebotenen Vertrag für den Verbraucher ergeben können, gegebenenfalls einschließlich der Konsequenzen bei Zahlungsausfall oder Zahlungsverzug des Verbrauchers.
+(2) Falls der Unternehmer Online-Tools verwendet, hat der Verbraucher in der vorvertraglichen Phase sowie in begründeten Fällen auch nach Abschluss des Fernabsatzvertrags das Recht, in der Sprache der vorvertraglichen Informationen nach § 18a Abs. 1 menschliches Eingreifen zu verlangen und zu erwirken.
+(3) Die Beweislast für die Erfüllung der in Abs. 1 und 2 genannten Anforderungen bezüglich angemessener Erläuterungen obliegt dem Unternehmer.
+(4) Enthält eine Rechtsvorschrift, die spezifische Finanzdienstleistungen regelt und auf Vorgaben der Europäischen Union beruht oder unmittelbar anwendbares Recht der Union darstellt, Regelungen über angemessene Erläuterungen, die dem Verbraucher zur Verfügung zu stellen sind, so gelten für Verträge über diese spezifischen Finanzdienstleistungen nicht die Abs. 1 bis 3, sondern nur die Regelungen dieser anderen Rechtsvorschrift, sofern in dieser anderen Rechtsvorschrift nichts anderes bestimmt ist.
+
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40279255","since":"2026-07-29","amended_by":"BGBl. I Nr. 59/2026"} -->
+<!-- {"label":"§ 19","id":"NOR40279261","since":"2026-10-01","amended_by":"BGBl. I Nr. 59/2026"} -->
 
 **4. Abschnitt**
 **Strafbestimmungen**
@@ -324,10 +431,10 @@ jeweils einschließlich solcher Dienstleistungen, die nach den Anweisungen des V
 § 21. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40245438","since":"2022-07-20","amended_by":"BGBl. I Nr. 109/2022"} -->
+<!-- {"label":"§ 22","id":"NOR40279263","since":"2026-10-01","amended_by":"BGBl. I Nr. 59/2026"} -->
 
 **Umsetzungshinweis**
-§ 22. Mit diesem Bundesgesetz wird die Richtlinie 2011/83/EU über die Rechte der Verbraucher, zur Abänderung der Richtlinie 93/13/EWG und der Richtlinie 1999/44/EG sowie zur Aufhebung der Richtlinie 85/577/EWG und der Richtlinie 97/7/EG, ABl. Nr. L 304 vom 22.11.2011 S. 64, in der Fassung der Richtlinie (EU) 2019/2161 zur Änderung der Richtlinien 93/13/EWG, 98/6/EG, 2005/29/EG und 2011/83/EU zur besseren Durchsetzung und Modernisierung der Verbraucherschutzvorschriften der Union, ABl. Nr. L 328 vom 18.12.2019, S. 7, umgesetzt.
+§ 22. Mit diesem Bundesgesetz wird die Richtlinie 2011/83/EU über die Rechte der Verbraucher, zur Abänderung der Richtlinie 93/13/EWG und der Richtlinie 1999/44/EG sowie zur Aufhebung der Richtlinie 85/577/EWG und der Richtlinie 97/7/EG, ABl. Nr. L 304 vom 22.11.2011 S. 64, in der Fassung der Richtlinie (EU) 2019/2161 zur Änderung der Richtlinien 93/13/EWG, 98/6/EG, 2005/29/EG und 2011/83/EU zur besseren Durchsetzung und Modernisierung der Verbraucherschutzvorschriften der Union, ABl. Nr. L 328 vom 18.12.2019, S. 7, in der Fassung der Richtlinie (EU) 2023/2673 zur Änderung der Richtlinie 2011/83/EU in Bezug auf im Fernabsatz geschlossene Finanzdienstleistungsverträge und zur Aufhebung der Richtlinie 2002/65/EG, ABl. Nr. L 2023/2673 vom 28.11.2023, und in der Fassung der Richtlinie (EU) 2024/825 zur Änderung der Richtlinien 2005/29/EG und 2011/83/EU hinsichtlich der Stärkung der Verbraucher für den ökologischen Wandel durch besseren Schutz gegen unlautere Praktiken und durch bessere Informationen, ABl. Nr. L 2024/825 vom 06.03.2024, umgesetzt.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR40245441","since":"2022-07-20"} -->
@@ -346,7 +453,7 @@ Mit Artikel 1, 2 und 3 dieses Bundesgesetzes wird die Richtlinie (EU) 2019/2161 
 Mit Artikel 1, 3 und 6 dieses Bundesgesetzes wird die Richtlinie (EU) 2023/2673 zur Änderung der Richtlinie 2011/83/EU in Bezug auf im Fernabsatz geschlossene Finanzdienstleistungsverträge und zur Aufhebung der Richtlinie 2002/65/EG, ABl. Nr. L 2023/2673 vom 28.11.2023, umgesetzt. Mit Artikel 1 und 2 dieses Bundesgesetzes wird die Richtlinie (EU) 2024/825 zur Änderung der Richtlinien 2005/29/EG und 2011/83/EU hinsichtlich der Stärkung der Verbraucher für den ökologischen Wandel durch besseren Schutz gegen unlautere Praktiken und durch bessere Informationen, ABl. Nr. L 2024/825 vom 06.03.2024, umgesetzt.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40245439","since":"2022-07-20","amended_by":"BGBl. I Nr. 109/2022"} -->
+<!-- {"label":"Anl. 1","id":"NOR40279264","since":"2026-10-01","amended_by":"BGBl. I Nr. 59/2026"} -->
 
 ANHANG I
 **Informationen zur Ausübung des Widerrufsrechts**
@@ -368,7 +475,7 @@ Gestaltungshinweise:
   - d) im Falle eines Vertrags über die Lieferung einer Ware in mehreren Teilsendungen oder Stücken: „, an dem Sie oder ein von Ihnen benannter Dritter, der nicht der Beförderer ist, die letzte Teilsendung oder das letzte Stück in Besitz genommen haben bzw. hat.“;
   - e) im Falle eines Vertrags zur regelmäßigen Lieferung von Waren über einen festgelegten Zeitraum hinweg: „, an dem Sie oder ein von Ihnen benannter Dritter, der nicht der Beförderer ist, die erste Ware in Besitz genommen haben bzw. hat.“
 [2.] Fügen Sie Ihren Namen, Ihre Anschrift, Ihre Telefonnummer und Ihre E-Mail-Adresse ein.
-- [3.] Wenn Sie dem Verbraucher die Wahl einräumen, die Information über seinen Widerruf des Vertrags auf Ihrer Webseite elektronisch auszufüllen und zu übermitteln, fügen Sie Folgendes ein: „Sie können das Muster-Widerrufsformular oder eine andere eindeutige Erklärung auch auf unserer Webseite [Internet-Adresse einfügen] elektronisch ausfüllen und übermitteln. Machen Sie von dieser Möglichkeit Gebrauch, so werden wir Ihnen unverzüglich (z. B. per E-Mail) eine Bestätigung über den Eingang eines solchen Widerrufs übermitteln.“
+- [3.] Wenn Sie dazu verpflichtet sind, eine Funktion bereitzustellen, mit der der Verbraucher den online geschlossenen Vertrag widerrufen kann, fügen Sie Folgendes ein: „Sie können Ihr Widerrufsrecht auch online unter [Internetadresse oder anderen geeigneten Hinweis darüber eingeben, wo die Widerrufsfunktion verfügbar ist] ausüben. Wenn Sie diese Online-Funktion nutzen, übermitteln wir Ihnen auf einem dauerhaften Datenträger (z. B. durch eine EMail) unverzüglich eine Eingangsbestätigung mit Informationen zum Inhalt der Widerrufserklärung sowie dem Datum und der Uhrzeit ihres Eingangs.“ Wenn Sie dem Verbraucher die Wahl einräumen, die Information über seinen Widerruf des Vertrags auf Ihrer Webseite elektronisch auszufüllen und zu übermitteln, fügen Sie Folgendes ein: „Sie können das Muster-Widerrufsformular oder eine andere eindeutige Erklärung auch auf unserer Webseite [Internet-Adresse einfügen] elektronisch ausfüllen und übermitteln. Machen Sie von dieser Möglichkeit Gebrauch, so werden wir Ihnen unverzüglich (z. B. per EMail) eine Bestätigung über den Eingang eines solchen Widerrufs übermitteln.“
 - [4.] Im Falle von Kaufverträgen, in denen Sie nicht angeboten haben, im Fall des Widerrufs die Waren selbst abzuholen, fügen Sie Folgendes ein: „Wir können die Rückzahlung verweigern, bis wir die Waren wieder zurückerhalten haben oder bis Sie den Nachweis erbracht haben, dass Sie die Waren zurückgesandt haben, je nachdem, welches der frühere Zeitpunkt ist.“
 - [5.] Wenn der Verbraucher Waren im Zusammenhang mit dem Vertrag erhalten hat:
 - a) Fügen Sie ein:
