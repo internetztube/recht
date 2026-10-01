@@ -871,6 +871,18 @@ Ersuchen an eine Behörde.
 **Barauslagen**
 § 74a. Der betreibende Gläubiger, der einen Antrag im elektronischen Rechtsverkehr einbringt, braucht Barauslagen, wenn sie den Betrag von 30 Euro nicht übersteigen, nur auf Aufforderung des Gerichts zu belegen. Diese Aufforderung ist bei Bedenken gegen die Richtigkeit der verzeichneten Barauslagen oder auf Verlangen des Verpflichteten zu erlassen. § 54b Abs. 2 Z 3 und §§ 54c ff sind sinngemäß anzuwenden, wobei der Verpflichtete im Einspruch nur geltend machen kann, dass die vom betreibenden Gläubiger verzeichneten Barauslagen diesem nicht oder nicht in der geltend gemachten Höhe entstanden sind.
 
+## § 74b
+<!-- {"label":"§ 74b","id":"NOR40279798","since":"2026-10-01","amended_by":"BGBl. I Nr. 62/2026"} -->
+
+**Barauslagen des Kinder- und Jugendhilfeträgers**
+§ 74b. (1) Vertritt ein Kinder- und Jugendhilfeträger einen Minderjährigen als betreibenden Gläubiger in einem Exekutionsverfahren zur Hereinbringung einer Unterhaltsforderung, so sind die dem Minderjährigen zu ersetzenden, durch die Führung der Exekution verursachten notwendigen Barauslagen mangels Nachweises höherer Kosten mit einem Pauschalbetrag zu bestimmen.
+(2) Der Pauschalbetrag beträgt
+- 1. bei Exekutionen bis zu einem Gesamtbetrag der vollstreckbaren Forderung von 5 000 Euro 100 Euro,
+- 2. darüber hinaus zuzüglich pro angefangene 1 000 Euro 20 Euro,
+höchstens jedoch 500 Euro. Der Gesamtbetrag der vollstreckbaren Forderung ist durch Zusammenrechnung des Rückstandes und, sofern künftig fällig werdende Forderungen in Exekution gezogen werden, deren einfachen Jahresbetrages zu ermitteln.
+(3) Sind an ein und demselben gerichtlichen Verfahren mehrere Minderjährige beteiligt, so gebührt der Pauschalbetrag (Abs. 2) jedem von ihnen.
+(4) Bei Exekutionen von Vereinbarungen nach § 42 des Bundes-Kinder- und Jugendhilfegesetzes 2013 (BKJHG), BGBl. I Nr. 69/2013, gerichtlichen Entscheidungen nach § 43 BKJHG und Rechtsansprüchen, die auf den Kinder- und Jugendhilfeträger übergegangen sind, und damit zusammenhängenden Rechtsstreitigkeiten gelten für den Ersatz der Kosten des Kinder- und Jugendhilfeträgers – sofern ihm ein Kostenersatzanspruch zusteht – die Pauschalbeträge nach Abs. 2 und 3.
+
 ## § 75
 <!-- {"label":"§ 75","id":"NOR40233591","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
 
