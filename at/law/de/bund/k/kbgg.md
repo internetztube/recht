@@ -141,14 +141,14 @@ Hat der verhinderte Elternteil bereits Kinderbetreuungsgeld für dieses Kind bez
 <!-- {"label":"§ 7","id":"NOR40254086","since":"2026-10-01","amended_by":"BGBl. I Nr. 82/2023"} -->
 
 **Eltern-Kind-Pass-Untersuchungen**
-§ 7. (1) Im Zusammenhang mit der Geburt eines Kindes sowie der Gewährung des Kinderbetreuungsgeldes hat der für das Gesundheitswesen zuständige Bundesminister im Einvernehmen mit der für Familienagenden zuständigen Bundesministerin ein Eltern-Kind-Pass-Untersuchungsprogramm für die Schwangere und das Kind mittels Verordnung festzulegen und einen Eltern-Kind-Pass aufzulegen. Die Verordnung hat den Umfang, die Art und den Zeitpunkt der ärztlichen Untersuchungen und der Hebammenberatungen festzulegen, wobei auf den jeweiligen Stand der medizinischen Erkenntnisse zur Sicherung der Gesundheit der Schwangeren und des Kindes Bedacht zu nehmen ist. Für den Nachweis der ärztlichen Untersuchungen hat der Eltern-Kind-Pass einen entsprechenden Vordruck zu enthalten.
+§ 7. (1) Für die Gewährung des Kinderbetreuungsgeldes in voller Höhe findet das mittels Verordnung des für das Gesundheitswesen zuständigen Bundesministers im Einvernehmen mit der für Familienagenden zuständigen Bundesministerin festgelegte Untersuchungsprogramm gemäß eEltern-Kind-Pass-Gesetz (EKPG), BGBl. I Nr. 82/2023, Anwendung.
 (2) Anspruch auf Kinderbetreuungsgeld in voller Höhe besteht nur, sofern
 - 1. die fünf Untersuchungen während der Schwangerschaft sowie die erste Untersuchung des Kindes nach der in Abs. 1 genannten Verordnung vorgenommen und bei der Beantragung des Kinderbetreuungsgeldes durch Vorlage der entsprechenden Untersuchungsbestätigungen nachgewiesen werden und
 - 2. die zweite bis fünfte Untersuchung des Kindes bis zur Vollendung des 14. Lebensmonates nach der in Abs. 1 genannten Verordnung vorgenommen und spätestens bis zur Vollendung des 15. Lebensmonates des Kindes durch Vorlage der entsprechenden Untersuchungsbestätigungen nachgewiesen werden.
 (3) Ungeachtet des Abs. 2 besteht Anspruch auf Kinderbetreuungsgeld in voller Höhe, wenn
 - 1. die Vornahme oder der Nachweis der Untersuchungen nur aus Gründen, die nicht von den Eltern zu vertreten sind, unterbleibt oder
 - 2. die jeweiligen Nachweise bis spätestens zur Vollendung des 18. Lebensmonates des Kindes nachgebracht werden.
-(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 53/2016)
+(4) In jenen Fällen, in denen die Nachweise erfolgreich elektronisch durch den eEKP gemäß § 6 Abs. 2 EKPG erfolgt sind, entfällt die Nachweispflicht der antragstellenden Elternteile, sofern seitens des Krankenversicherungsträgers keine gegenteilige Information ergeht.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40182283","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
@@ -295,6 +295,7 @@ Die Berechnung des fiktiven Wochengeldes nach Z 3 und 4 erfolgt mit der Maßgabe
 (2) Ungeachtet des Abs. 1 besteht Anspruch auf Kinderbetreuungsgeld in voller Höhe, wenn
 - 1. die Vornahme oder der Nachweis der Untersuchungen nur aus Gründen, die nicht von den Eltern zu vertreten sind, unterbleibt oder
 - 2. die jeweiligen Nachweise bis spätestens zur Vollendung des 18. Lebensmonates des Kindes nachgebracht werden.
+(3) In jenen Fällen, in denen die Nachweise erfolgreich elektronisch durch den eEKP gemäß § 6 Abs. 2 EKPG erfolgt sind, entfällt die Nachweispflicht der antragstellenden Elternteile, sofern seitens des Krankenversicherungsträgers keine gegenteilige Information ergeht.
 
 ## § 24d
 <!-- {"label":"§ 24d","id":"NOR40269657","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
@@ -308,7 +309,7 @@ Die Berechnung des fiktiven Wochengeldes nach Z 3 und 4 erfolgt mit der Maßgabe
 <!-- {"label":"§ 24e","id":"NOR40254088","since":"2026-10-01","amended_by":"BGBl. I Nr. 82/2023"} -->
 
 **Anzuwendende Bestimmungen**
-§ 24e. § 1, § 2 Abs. 6 bis 8, § 4, § 4a, § 5b, § 6, § 7 Abs. 1, § 7a, § 8, § 8a Abs. 1 sowie Abschnitte 5a bis 12 sind neben dem pauschalen Kinderbetreuungsgeld als Konto auch auf das Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens anzuwenden. Ein Umstieg von Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens auf das pauschale Kinderbetreuungsgeld als Konto oder umgekehrt ist ausgenommen im Fall des § 26a dritter Satz nicht möglich. Abweichend von § 42 gilt das Kinderbetreuungsgeld nach diesem Abschnitt als Einkommen des beziehenden Elternteiles und mindert dessen Unterhaltsansprüche.
+§ 24e. § 1, § 2 Abs. 6 bis 8, § 4, § 4a, § 5b, § 6, § 7 Abs. 1, § 8, § 8a Abs. 1 sowie Abschnitte 5a bis 12 sind neben dem pauschalen Kinderbetreuungsgeld als Konto auch auf das Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens anzuwenden. Ein Umstieg von Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens auf das pauschale Kinderbetreuungsgeld als Konto oder umgekehrt ist ausgenommen im Fall des § 26a dritter Satz nicht möglich. Abweichend von § 42 gilt das Kinderbetreuungsgeld nach diesem Abschnitt als Einkommen des beziehenden Elternteiles und mindert dessen Unterhaltsansprüche.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40210508","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
