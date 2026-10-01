@@ -64,14 +64,97 @@ language_status: "official"
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40280230","since":"2026-10-01","amended_by":"BGBl. I Nr. 62/2026"} -->
 
+**4. Abschnitt**
+**Elektronischer Eltern-Kind-Pass (eEKP)**
+**eEKP**
 § 4. (1) Der für das Gesundheitswesen zuständige Bundesminister/ Die für das Gesundheitswesen zuständige Bundesministerin hat zu
 - 1. der Dokumentation von Beratungen sowie der Untersuchungsergebnisse von Schwangeren und Kindern für eine verbesserte, schnellere Verfügbarkeit medizinischer Informationen, die zu einer Qualitätssteigerung diagnostischer und therapeutischer Entscheidungen sowie der Behandlung und Betreuung führt,
 - 2. der Stärkung der Rechte von Schwangeren, Kindern und Obsorgeberechtigten, insbesondere der Informationsrechte und des Rechtsschutzes bei der Verarbeitung von personenbezogenen Daten sowie
 - 3. dem Nachweis für den Erhalt des Kinderbetreuungsgeldes in voller Höhe gemäß § 7 und 24c KBGG
 eine eEKPAnwendung zu betreiben und kann sich für deren Betrieb, Wartung und technischer Weiterentwicklung eines oder mehrerer Auftragsverarbeiter (Art. 4 Z 8 der Verordnung [EU] 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG [Datenschutz-Grundverordnung], ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 074 vom 04.03.2021 S. 35 [im Folgenden: DSGVO]) bedienen.
-(Anm.: Abs. 2 bis 4 treten mit 1.10.2026 in Kraft
-Anm.: Abs. 4a tritt mit 1.3.2029 in Kraft
-Anm.: Abs. 5 bis 8 treten mit 1.10.2026 in Kraft)
+(2) Art und Umfang der im Rahmen des Eltern-Kind-Pass-Untersuchungsprogrammes vorgesehenen ärztlichen Untersuchungen und die wesentlichen Inhalte und besonderen Feststellungen der Beratungen sind im eEKP festzuhalten. Für die Schwangere und jedes Kind sind voneinander unabhängige eEKP anzulegen. Zu diesem Zweck haben
+- 1. Ärzte und Ärztinnen für Allgemeinmedizin, Fachärzte und ärztinnen für Frauenheilkunde und Geburtshilfe sowie Krankenanstalten die Schwangere und
+- 2. Ärzte und Ärztinnen für Allgemeinmedizin, Fachärzte und ärztinnen für Kinder- und Jugendheilkunde, Hebammen sowie Krankenanstalten das lebend geborene Kind
+im eEKP unter Verwendung von Name, Geburtsdatum und Geschlecht oder unter Verwendung der Sozialversicherungsnummer zu registrieren. Der für das Gesundheitswesen zuständige Bundesminister/ Die für das Gesundheitswesen zuständige Bundesministerin ermittelt aus den registrierten Daten im Wege der Abfrage des Patient/inn/en/index (§ 4 in Verbindung mit § 18 Gesundheitstelematikgesetzes 2012 [GTelG 2012], BGBl. I Nr. 111/2012) oder – im Falle des Fehlens der Sozialversicherungsnummer – im Wege der Stammzahlenregisterbehörde das bereichsspezifische Personenkennzeichen Gesundheit (bPKGH). Der für das Gesundheitswesen zuständige Bundesminister/ Die für das Gesundheitswesen zuständige Bundesministerin hat sicherzustellen, dass die Schwangere und die Obsorgeberechtigten des Kindes weitere Kontaktdaten (Telefonnummer und EMail-Adresse), Notfallkontakte und die Krankenanstalt, in der sich die Schwangere zur Geburt angemeldet hat oder die Hebamme bei geplanter Hausgeburt oder Geburt in der Hebammenpraxis, selbstständig in den eEKP eintragen können. Diese weiteren selbstständig eingetragenen Daten dürfen von den Gesundheitsdiensteanbietern nur gelesen, nicht aber eingetragen werden.
+(3) Zur Erreichung der in Abs. 1 genannten Ziele und zur Erfüllung der in § 5 Abs. 2 genannten Zwecke haben Gesundheitsdiensteanbieter (§ 2 Z 2 GTelG 2012), die Untersuchungen oder Beratungen im Rahmen des Eltern-Kind-Pass-Untersuchungsprogramms durchführen (§ 2 Abs. 3) folgende, in der Verordnung gemäß § 2 Abs. 2 zu konkretisierende, Daten im Rahmen ihrer Berufspflichten zu erheben und im eEKP zu speichern:
+- 1. In den eEKP der Schwangeren:
+  - a) Angaben zur Schwangeren wie Name, Geburtsdatum, Geschlecht, Sozialversicherungsnummer,
+  - b) Anamnese der Schwangeren und der familiären Vorbelastungen sowie allgemeine Befunde,
+  - c) Angaben zur derzeitigen Schwangerschaft und zu vorausgegangenen Schwangerschaften und Entbindungen,
+  - d) besondere Befunde in der Schwangerschaft,
+  - e) Angaben zu den Hebammenberatungen,
+  - f) Angaben zu Untersuchungen während der Schwangerschaft,
+  - g) Angaben zur Geburt,
+  - h) Angaben zum Wochenbett sowie
+  - i) Angaben zu in der Verordnung gemäß § 2 Abs. 2 festgelegten Beratungen und Angaben zum Gesundheitsgespräch
+- 2. In den eEKP des Kindes:
+  - a) Angaben zum Kind wie Name, Geburtsdatum, Geschlecht, Sozialversicherungsnummer,
+  - b) Angaben zur Geburt,
+  - c) Angaben zum Kind nach der Geburt,
+  - d) Angaben zu Kindesuntersuchungen sowie
+  - e) die in § 4 Abs. 5 genannten besonderen Befunde in der Schwangerschaft
+(3a) In der eEKPAnwendung sind zusätzlich zu den in Abs. 3 angeführten Daten zu jeder Schwangeren und jedem Kind die zugehörige Gemeindekennziffer, die Staatsbürgerschaft und der Geburtsort zu speichern. Weiters ist zum Kind das jeweilige bPKGH der Schwangeren zu speichern, die das Kind geboren hat sofern das bPK-GH verfügbar ist. Diese Daten werden automatisiert aus dem Patient/inn/en/index oder dem Zentralen Melderegister (§ 16 Meldegesetz 1991 [MeldeG], BGBl. Nr. 9/1992) erhoben.
+(3b) Solange der eEKP des Kindes technisch noch nicht angelegt wurde, sind Daten gemäß Abs. 3 Z 2 lit. b, c und d durch Gesundheitsdiensteanbieter, die Untersuchungen oder Beratungen im Rahmen des Eltern-Kind-Pass-Untersuchungsprogramms durchführen, im eEKP der Schwangeren zu speichern. Sobald der eEKP des Kindes angelegt ist, sind die Daten aus dem eEKP der Schwangeren automatisiert in den eEKP des Kindes zu übertragen und aus dem eEKP der Schwangeren zu löschen.
+(3c) Zusätzlich zu den in Abs. 3 genannten Daten können Gesundheitsdiensteanbieter, die eine Schwangere im Rahmen des Eltern-Kind-Pass-Untersuchungsprogramms betreuen,
+- 1. Ergebnisse von Ultraschalluntersuchungen und Schwangerenuntersuchungen sowie Laborbefunde auch dann speichern, wenn es sich zwar nicht um Untersuchungen im Rahmen des Eltern-Kind-Pass-Untersuchungsprogramms handelt, die Ergebnisse dieser Untersuchungen aber eine erhöhte Aufmerksamkeit auf den Gesundheitszustand der Schwangeren im Rahmen des weiteren Schwangerschaftsverlaufes erfordern (kurative Untersuchungsergebnisse) und
+- 2. dokumentieren, ob eine freiwillige Elternberatung durch Familienberatungsstellen stattgefunden hat.
+(4) Zu den Gesundheitsdiensteanbietern werden im eEKP der Schwangeren und des Kindes folgende Daten verarbeitet: Name des Gesundheitsdiensteanbieters; bei Gesundheitsdiensteanbietern, die keine natürlichen Personen sind, zusätzlich die Bezeichnung des Rechtsträgers, OID und die nach einer Verordnung nach § 28 Abs. 1 GTelG 2012 festgelegte Rolle, derer sich der Gesundheitsdiensteanbieter bei der Datenverarbeitung bedient. Diese Daten werden nach erfolgter Identifizierung und Authentifizierung automatisiert aus dem eHealth-Verzeichnisdienst (§ 4 Abs. 4 Z 2 und § 5 Abs. 1 in Verbindung mit § 9 GTelG 2012) ermittelt; sowie der Name der natürlichen Person, welche die Daten im Auftrag des Gesundheitsdiensteanbieters tatsächlich verarbeitet hat. Der Name des Gesundheitsdiensteanbieters, die OID und der Name der natürlichen Person, welche die Daten im Auftrag des Gesundheitsdiensteanbieters tatsächlich verarbeitet hat, sind jeweils im eEKP der Schwangeren und des Kindes zu speichern.
+(Anm.: Abs. 4a tritt mit 1.3.2029 in Kraft)
+(5) Nach der Registrierung des Kindes sind die bei der Untersuchung der Schwangeren erhobenen besonderen Befunde, die medizinische Relevanz für das Kind haben und in der Anlage 2 genannt sind, von dem für das Gesundheitswesen zuständigen Bundesminister/ der für das Gesundheitswesen zuständigen Bundesministerin in den eEKP des Kindes zu übernehmen. Diese übernommenen besonderen Befunde dürfen keinen direkten Rückschluss auf die Identität der Schwangeren zulassen.
+(5a) Besondere Befunde sind die in Anlage 1 genannten Untersuchungs- und Beratungsergebnisse, die eine weitere Behandlung der Schwangeren oder eine erhöhte Aufmerksamkeit auf ihren Gesundheitszustand oder auf den Gesundheitszustand des (ungeborenen) Kindes erfordern.
+(6) Der eEKP der Schwangeren oder eines Kindes sind nach deren Tod zu schließen. Zu diesem Zweck ermittelt der für das Gesundheitswesen zuständige Bundesminister/ die für das Gesundheitswesen zuständige Bundesministerin die Sterbedaten im Wege der automationsunterstützten Abfrage des Patient/inn/enindex (§ 4 in Verbindung mit § 18 GTelG 2012). Hiefür ist das bereichsspezifische Personenkennzeichen Gesundheit (bPK GH) zu verwenden. Die Übermittlung hat auf elektronischem Weg in geeigneter Form zu erfolgen. Der für das Gesundheitswesen zuständige Bundesminister/ Die für das Gesundheitswesen zuständige Bundesministerin hat sicherzustellen, dass die zu Lebzeiten des Kindes Obsorgeberechtigten gemäß § 8 Abs. 5 auch nach dessen Ableben auf die Daten des verstorbenen Kindes zugreifen können.
+(7) Der eEKP des Kindes ist automatisiert zehn Tage nach Ablauf des Zeitraums, in dem die neunte Kindesuntersuchung durchgeführt werden kann, zu schließen. Die im eEKP des Kindes gespeicherten Daten sind von dem für das Gesundheitswesen zuständigen Bundesminister/ der für das Gesundheitswesen zuständigen Bundesministerin 30 Jahre nach Ablauf des Zeitraums, in dem die neunte Kindesuntersuchung durchgeführt werden kann, zu löschen.
+(8) Der eEKP der Schwangeren ist automatisiert 83 Tage nach der Geburt des Kindes zu schließen. Wird keine Geburt erfasst, so ist der eEKP der Schwangeren automatisiert 83 Tage nach dem errechneten Geburtstermin zu schließen. Bei vorzeitiger Beendigung der Schwangerschaft ist der eEKP der Schwangeren, ohne Angabe eines Grundes, durch Ärzte und Ärztinnen für Allgemeinmedizin sowie Fachärzte und Fachärztinnen für Allgemeinmedizin und Familienmedizin, Fachärzte und –ärztinnen für Frauenheilkunde und Geburtshilfe oder Krankenanstalten zu schließen. Die im eEKP der Schwangeren gespeicherten Daten sind von dem für das Gesundheitswesen zuständigen Bundesminister oder von der zuständigen Bundesministerin 30 Jahre nach Geburt des Kindes, oder sofern keine Geburt erfasst wird, 30 Jahre nach errechnetem Geburtstermin zu löschen..
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40280232","since":"2026-10-01","amended_by":"BGBl. I Nr. 62/2026"} -->
+
+**Grundsätze der Datenverarbeitung**
+§ 5. (1) Der für das Gesundheitswesen zuständige Bundesminister/ Die für das Gesundheitswesen zuständige Bundesministerin, der Dachverband, die Gesundheitsdiensteanbieter, die Untersuchungen oder Beratungen im Rahmen des Eltern-Kind-Pass-Programmes durchführen sowie die Österreichische Gesundheitskasse in ihrer Funktion als Kompetenzzentrum Kinderbetreuungsgeld (§ 36 Abs. 3 KBGG) sind gemeinsam für die Verarbeitung Verantwortliche gemäß Art. 4 Z 7 in Verbindung mit Art. 26 DSGVO. Die Aufteilung der Pflichten gemäß Art. 26 DSGVO hat durch Verordnung des für das Gesundheitswesen zuständigen Bundesministers/ der für das Gesundheitswesen zuständigen Bundesministerin im Einvernehmen mit dem Dachverband zu erfolgen.
+(2) Die im eEKP gespeicherten Daten dürfen personenbezogenen ausschließlich
+- 1. von den Gesundheitsdiensteanbietern gemäß § 2 Abs. 3
+  - a) zur Registrierung der Schwangeren und Eintragung der Schwangerschaft in den eEKP,
+  - b) zur Eintragung des Neugeborenen und Ein- und Nachtragungen von Kindern in den eEKP,
+  - c) zur Dokumentation der Geburt,
+  - d) zur Untersuchung der Schwangeren, des Neugeborenen nach der Geburt, des Säuglings und des Kleinkinds und zur Eintragung der jeweiligen Untersuchungsergebnisse sowie
+  - e) zur Dokumentation von in der Verordnung gemäß § 2 Abs. 2 genannten Beratungen,
+- 2. von den Schwangeren oder deren gesetzlichen Vertretung zur Wahrnehmung ihrer Rechte gemäß § 8 Abs. 2,
+- 3. von den Obsorgeberechtigten zur Wahrnehmung der Rechte gemäß § 8 Abs. 3,
+- 4. von dem Kind zur Wahrnehmung seiner Rechte gemäß § 9,
+- 5. von einer von dem für das Gesundheitswesen zuständigen Bundesminister/ der für das Gesundheitswesen zuständigen Bundesministerin einzurichtenden Servicestelle für die Erfüllung der Aufgaben gemäß § 8 Abs. 7 und § 9 Abs. 3,
+- 6. von der mit dem Vollzug des Kinderbetreuungsgeldgesetzes betrauten Stelle als elektronischer Nachweis der für den Erhalt des Kinderbetreuungsgeldes in voller Höhe erforderlichen Informationen,
+- 7. von dem für das Gesundheitswesen zuständigen Bundesminister/ der für das Gesundheitswesen zuständigen Bundesministerin
+  - a) für Betrieb, Wartung und technische Weiterentwicklung des eEKP und
+  - b) für Auswertungen im Rahmen des § 7 Abs. 1 durch die Gesundheit Österreich GmbH (im Folgenden: GÖG),
+- 8. von Fachärzten/Fachärztinnen, die gemäß einer Verordnung nach § 3 Abs. 3 Mutterschutzgesetz 1979 (MSchG), BGBl. Nr. 221/1979 idF BGBl. Nr. 577/1980, zur Ausstellung fachärztlicher Freistellungszeugnisse ermächtigt sind, zur Beurteilung der Gefährdung des Lebens oder der Gesundheit von Mutter oder Kind bei Fortdauer einer Beschäftigung,
+- 9. vom Dachverband für Auswertungen im Zusammenhang mit der Wahrnehmung der Aufgaben gemäß § 3 Abs. 3 und 4 sowie zur Erfüllung seiner ihm gesetzlich übertragenen Aufgaben,
+- 10. von Ärzten und Ärztinnen für Allgemeinmedizin sowie Fachärzten und Fachärztinnen für Allgemeinmedizin und Familienmedizin, Fachärzten und -ärztinnen für Frauenheilkunde und Geburtshilfe sowie Krankenanstalten zur Deaktivierung des eEKP,
+- 11. von der Bundesanstalt „Statistik Österreich“ (im Folgenden: Bundesanstalt) für Auswertungen im Rahmen des § 7 Abs. 2.
+verarbeitet werden.
+(3) Zugriffsberechtigungen auf die im eEKP gespeicherten Daten haben:
+- 1. Gesundheitsdiensteanbieter gemäß § 2 Abs. 3 Z 1 bis 4, sofern ein Behandlungs- oder Betreuungszusammenhang besteht, auf die Daten gemäß § 4 Abs. 3, Abs 3c und Abs. 4 und auf die gemäß § 4 Abs. 2 jeweils selbstständig von der Schwangeren oder den Obsorgeberechtigten eingetragenen Daten,
+- 2. lesend Fachärzte/Fachärztinnen gemäß einer Verordnung nach § 3 Abs. 3 MSchG zur Ausstellung fachärztlicher Freistellungszeugnisse auf die Daten gemäß § 4 Abs. 3 Z 1, Abs. 3c und Abs. 4 und in Fällen des § 4 Abs. 3b auch auf Daten des § 4 Abs. 3 Z 2 lit. b, c und d,
+- 4. Schwangere oder deren gesetzliche Vertretung auf die Daten gemäß § 4 Abs. 3 Z 1, Abs. 3c und Abs. 4 und in Fällen des § 4 Abs. 3b auch auf Daten des § 4 Abs. 3 Z 2 lit. b, c und d und auf die gemäß § 4 Abs. 2 jeweils selbstständig von der Schwangeren eingetragenen Daten,
+- 5. Obsorgeberechtigte auf die Daten gemäß § 4 Abs. 3 Z 2 und Abs. 4 und auf die gemäß § 4 Abs. 2 jeweils selbstständig von den Obsorgeberechtigten eingetragenen Daten,
+- 6. das Kind auf die Daten gemäß § 4 Abs. 3 Z 2 und Abs. 4 und auf die gemäß § 4 Abs. 2 jeweils selbstständig von den Obsorgeberechtigten eingetragenen Daten,
+- 7. eine von dem für das Gesundheitswesen zuständigen Bundesminister/ der für das Gesundheitswesen zuständigen Bundesministerin einzurichtenden Servicestelle auf die Daten gemäß § 4 Abs. 3, Abs. 3c und Abs. 4 und auf die gemäß § 4 Abs. 2 jeweils selbstständig von der Schwangeren oder den Obsorgeberechtigten eingetragenen Daten,
+- 8. die mit dem Vollzug des Kinderbetreuungsgeldgesetzes betraute Stelle auf die Daten gemäß Anlage 3,
+- 9. der für das Gesundheitswesen zuständige Bundesminister/ die für das Gesundheitswesen zuständige Bundesministerin auf die Daten gemäß § 4 Abs. 3, Abs. 3a, Abs. 3c und Abs. 4 und auf die gemäß § 4 Abs. 2 jeweils selbstständig von der Schwangeren oder den Obsorgeberechtigten eingetragenen Daten und
+- 10. der Dachverband auf Daten gemäß § 4 Abs. 3, 3c und 4.
+Die Zugriffsberechtigungen können mittels Verordnung des für das Gesundheitswesen zuständigen Bundesministers/ der für das Gesundheitswesen zuständigen Bundesministerin weiter konkretisiert werden.
+(4) Der elektronische Nachweis für den Erhalt des Kinderbetreuungsgeldes in voller Höhe gemäß § 7 und § 24c KBGG ist automatisch nach dem jeweiligen Untersuchungstermin zu erstellen.
+(5) Eine Verarbeitung der personenbezogenen Daten zu anderen als in diesem Bundesgesetz vorgesehenen Zwecken ist unzulässig.
+(6) Der für das Gesundheitswesen zuständige Bundesminister/ Die für das Gesundheitswesen zuständige Bundesministerin, der Dachverband, die Gesundheitsdiensteanbieter, die Untersuchungen oder Beratungen im Rahmen des Eltern-Kind-Pass-Programmes durchführen, die Krankenanstalten sowie die Österreichische Gesundheitskasse in ihrer Funktion als Kompetenzzentrum Kinderbetreuungsgeld haben geeignete Datensicherheitsmaßnahmen zu ergreifen, insbesondere
+- 1. sind von Gesundheitsdiensteanbietern die im 2. Abschnitt des GTelG 2012 festgelegten Datensicherheitsmaßnahmen einzuhalten;
+- 2. ist sicherzustellen, dass ein Zugriff auf die im eEKP gespeicherten Daten nur gemäß Abs. 2 in Verbindung mit Abs. 3 erfolgt, wobei durch Gesundheitsdiensteanbieter die Überprüfung der Identität in elektronischer Form unter Mitwirkung der Schwangeren oder des Kindes zu erfolgen hat. Dabei sind die im Patient/inn/en/index gespeicherten Identitätsdaten mit den im Rahmen der Identifikation erhobenen Identitätsdaten zu vergleichen. Die Erhebung der Identitätsdaten kann erfolgen durch
+  - a) eine elektronische Prüfung der Gültigkeit der ecard und dem Auslesen von Daten der ecard mittels ecard-System (§§ 31a ff ASVG), oder
+  - b) Verwenden eines EID (§ 2 Z 10 EGovG) der Schwangeren oder des Kindes, oder
+  - c) Verarbeiten von Identitätsdaten einer gemäß § 4 Abs. 2 GTelG 2012 eindeutig identifizierten natürlichen Person, die bei einem Gesundheitsdiensteanbieter gemäß § 2 Abs. 3 Z 4 gespeichert ist wobei das ITSicherheitskonzept gemäß § 8 GTelG 2012 die Überprüfung der Identität der Schwangeren oder des Kindes technisch abzusichern hat, oder
+  - d) Verarbeiten von Daten einer elektronischen oder sonst eindeutig identifizierbaren Verordnung oder Zuweisung, sofern die Erhebung der Identitätsdaten nicht gemäß lit. a bis c erfolgt, oder
+  - e) wenn eine Identifikation gemäß lit. a bis d nicht möglich ist – Verwenden eines Einmal-Codes, der dem Gesundheitsdiensteanbieter von der Schwangeren, dem Kind oder einer obsorgeberechtigten Person bekannt gegeben wird. Einmal-Codes können von der Schwangeren, dem Kind oder den Obsorgeberechtigten in der eEKPAnwendung abgerufen werden und sie sind auf Nachfrage von der einzurichtenden Servicestelle oder von jedem Gesundheitsdiensteanbieter im Zuge einer elektronischen Identitätsüberprüfung gemäß § 5 Abs. 6 Z 2 lit. a auszustellen;
+- 3. sind die Zugriffe auf den eEKP zu protokollieren; das Protokoll ist den Schwangeren und deren gesetzlichen Vertretungen, den Obsorgeberechtigten des Kinders und dem Kind über das eEKPPortal (§ 8 Abs. 2 Z 1 und Abs. 3 Z 1) oder eine von dem für das Gesundheitswesen zuständigen Bundesminister/ der für das Gesundheitswesen zuständigen Bundesministerin einzurichtenden Servicestelle (§ 8 Abs. 7) zur Verfügung zu stellen;
+- 4. ist sicherzustellen, dass Gesundheitsdiensteanbieter auf die Daten der Schwangeren und des Kindes ab Überprüfung der eindeutigen Identität nur eine Woche Zugriff haben.
+(7) Die aufgrund dieser Bestimmung vorzunehmenden Datenverarbeitungen erfüllen die Voraussetzungen des Art. 35 Abs. 10 DSGVO für einen Entfall der Datenschutz-Folgenabschätzung, sodass insbesondere die in Abs. 2 genannten Gesundheitsdiensteanbieter keine Datenschutz-Folgenabschätzung durchführen müssen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40275000","since":"2026-10-01","amended_by":"BGBl. I Nr. 115/2025"} -->
@@ -79,6 +162,22 @@ Anm.: Abs. 5 bis 8 treten mit 1.10.2026 in Kraft)
 **Zurverfügungstellung von Daten aus dem eEKP**
 § 6. (Anm.: Abs. 1 tritt mit 1.1.2028 in Kraft)
 (2) Der für das Gesundheitswesen zuständige Bundesminister/ Die für das Gesundheitswesen zuständige Bundesministerin hat eine standardisierte elektronische Schnittstelle zur Verfügung zu stellen, über die die notwendigen Daten (Anlage 3) für den elektronischen Nachweis der fristgerechten Durchführung und Bestätigung der für den Erhalt des Kinderbetreuungsgeldes in voller Höhe notwendigen Untersuchungen von der Österreichischen Gesundheitskasse in ihrer Funktion als Kompetenzzentrum Kinderbetreuungsgeld in Echtzeit abgerufen werden können.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40280233","since":"2026-10-01","amended_by":"BGBl. I Nr. 62/2026"} -->
+
+**Auswertungen**
+§ 7. (1) Für die Beantwortung gesundheitspolitischer Fragestellungen sowie die Auswertungen der Untersuchungs- und Beratungsergebnisse und der Evaluierung des Nutzungsverhaltens dürfen gemäß Art. 89 DSGVO die im eEKP gespeicherten Daten
+- 1. zu den Schwangeren (§ 4 Abs. 3 Z 1 und Abs. 3c),
+- 2. zu den Kindern (§ 4 Abs. 3 Z 2) und
+- 3. zu den Gesundheitsdiensteanbietern (§ 4 Abs. 4) sowie
+- 4. die in der eEKPAnwendung gespeicherten Daten (§ 4 Abs. 3a)
+von dem für das Gesundheitswesen zuständigen Bundesminister/ der für das Gesundheitswesen zuständigen Bundesministerin ausgewertet werden. Zu diesem Zwecke dürfen auch Daten gemäß § 10 GTelG 2012 aus dem eHealth-Verzeichnisdienst verarbeitet werden. Die Sozialversicherungsnummer und der Name der Schwangeren und des Kindes dürfen für diese Auswertungen nicht verarbeitet werden.
+(1a) Der für das Gesundheitswesen zuständige Bundesminister/ Die für das Gesundheitswesen zuständige Bundesministerin kann sich für die Durchführung der nach Abs. 1 vorgesehenen Auswertungen der GÖG als dessen/ deren Auftragsverarbeiterin (Art. 4 Z 8 DSGVO) bedienen und hat ihr für diese Zwecke die Daten zur Verfügung zu stellen. Die Auswertungsergebnisse sind dem für das Gesundheitswesen zuständigen Bundesminister/ der für das Gesundheitswesen zuständigen Bundesministerin sowie dem für die Familienagenden zuständigen Bundesminister/ der für die Familienagenden zuständigen Bundesministerin auf dessen/ deren Verlangen zur Verfügung zu stellen. Die GÖG kann vom für das Gesundheitswesen zuständigen Bundesminister/ von der für das Gesundheitswesen zuständigen Bundesministerin mit der Erstellung von Berichten auf Basis der nach Abs. 1 durchgeführten Auswertungen beauftragt werden.
+(2) Der für das Gesundheitswesen zuständige Bundesminister/ Die für das Gesundheitswesen zuständige Bundesministerin ist ermächtigt, zum Zweck der Erstellung von Statistiken zur Beantwortung gesundheitspolitischer Fragestellungen die im eEKP gespeicherten Daten mit dem verschlüsselten bereichsspezifischen Personenkennzeichen Statistik (vbPKAS) auszustatten und die mit dem vbPKAS ausgestatteten Daten der Bundesanstalt jährlich zu übermitteln. Die Sozialversicherungsnummer und der Name der Schwangeren und des Kindes dürfen für diese Auswertungen nicht verarbeitet werden. Die Bundesanstalt hat aus den ihr übermittelten Daten eine Statistik zu erstellen (§ 4 in Verbindung mit § 23 Abs. 1 Z 1 des Bundesstatistikgesetzes 2000, BGBl. I Nr. 163/1999). Die näheren Bestimmungen gemäß § 4 Abs. 3 Bundesstatistikgesetzes 2000 sind durch den für das Gesundheitswesen zuständigen Bundesminister/ die für das Gesundheitswesen zuständige Bundesministerin in einer Verordnung im Einvernehmen mit dem Bundeskanzler/ der Bundeskanzlerin festzulegen..
+(2a) Für die Wahrnehmung der Aufgaben gemäß § 3 Abs. 3 und 4 dürfen die im eEKP gespeicherten Daten zu den durchgeführten Untersuchungen und Beratungen gemäß § 4 Abs. 3, 3c und 4 vom Dachverband pseudonymisiert ausgewertet werden. Die Pseudonymisierung erfolgt im Wege der Pseudonymisierungsstelle (§ 30c Abs. 1 Z 7 ASVG).
+(3) Hinsichtlich der Verarbeitungen nach dieser Bestimmung bestehen kein Widerspruchsrecht gemäß Art. 21 Abs. 6 in Verbindung mit Art. 89 Abs. 2 DSGVO sowie kein Recht auf Einschränkung der Verarbeitung gemäß Art. 18 Abs. 1 lit. d DSGVO. Die betroffenen Personen sind von dem für das Gesundheitswesen zuständigen Bundesminister/ der für das Gesundheitswesen zuständigen Bundesministerin in geeigneter Weise darüber zu informieren (§ 8 Abs. 6).
+(4) Die in Abs. 1 und 2 genannten Daten dürfen für die dort genannten Zwecke gemäß Art. 5 Abs. 1 lit. e DSGVO und Art. 89 DSGVO gespeichert und gemäß Art. 5 Abs. 1 lit. b DSGVO und Art. 89 DSGVO weiterverarbeitet werden. Sobald der Personenbezug für die Zwecke des Abs. 1 und 2 nicht mehr erforderlich ist, spätestens jedoch 50 Jahre nach der Speicherung, sind die Daten zu anonymisieren.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40275002","since":"2026-10-01","amended_by":"BGBl. I Nr. 115/2025"} -->
@@ -141,6 +240,13 @@ gegenüber dem für das Gesundheitswesen zuständigen Bundesminister/ der für d
 - 2. § 4 Abs. 1, § 8 Abs. 1 und § 11 samt Überschrift mit 30. Juni 2023,
 - 3. § 4 Abs. 4a mit 1. März 2029,
 - 4. alle übrigen Bestimmungen mit 1. Oktober 2026.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40280236","since":"2026-10-01","amended_by":"BGBl. I Nr. 62/2026"} -->
+
+**Übergangsbestimmung**
+§ 13. (1) Ab dem 1. Oktober 2027 sind die nach diesem Bundesgesetz zu speichernden Daten zu Schwangerschaften, die ab diesem Tag ärztlich festgestellt werden und den daraus hervorgehenden Kindern sowie die Daten zu Kindern, die ab dem 1.März 2028 geboren werden ausschließlich im eEKP zu dokumentieren. Mittels Verordnung des für das Gesundheitswesen zuständigen Bundesministers/ der für das Gesundheitswesen zuständigen Bundesministerin können davon abweichend für bestimmte Regionen frühere Verpflichtungstermine (Pilotphasen) festgelegt werden. Die Verarbeitung von Daten im eEKP gemäß § 5 Abs. 2 ist ab 1. Oktober 2026 auch vor den Verpflichtungsterminen elektronisch zulässig. Der für das Gesundheitswesen zuständige Bundesminister/ die für das Gesundheitswesen zuständige Bundesministerin hat ein Steuerungsgremium einzurichten, welches die Pilotphasen begleitet und evaluiert sowie die bundesweite Ausrollung steuert. Mittels Verordnung des für das Gesundheitswesen zuständigen Bundesministers/ der für das Gesundheitswesen zuständigen Bundesministerin im Einvernehmen mit dem für Familienangenden zuständigen Bundesminister/ der für Familienagenden zuständigen Bundesministerin ist jedenfalls bis zum bundesweiten Vollbetrieb ein Eltern-Kind-Pass aufzulegen.
+(2) Der für das Gesundheitswesen zuständige Bundesminister/ Die für das Gesundheitswesen zuständige Bundesministerin kann mit Verordnung einen Tag festlegen, ab dem Daten gemäß § 4 Abs. 2 und Abs. 3 von Kindern, die an diesem Tag bereits geboren waren, auf Verlangen der Obsorgeberechtigten des Kindes entweder ausschließlich im eEKP oder ausschließlich im Eltern-Kind-Pass zu dokumentieren sind. Es besteht kein Rechtsanspruch der Obsorgeberechtigten auf Übertragung der bereits im Eltern-Kind-Pass dokumentierten Daten in den eEKP.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40254563","since":"2026-10-01"} -->
