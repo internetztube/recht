@@ -41,9 +41,9 @@ language_status: "official"
 (2) Das Bundesamt für Sicherheit im Gesundheitswesen hat bei Wegfall einer sonstigen Einschränkung gemäß Abs. 1 nach Überprüfung eine amtswegige Löschung der betreffenden Arzneispezialität aus der Liste gemäß § 1 Abs. 3 vorzunehmen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40220867","since":"2020-04-01"} -->
+<!-- {"label":"§ 5","id":"NOR40281051","since":"2026-10-09","amended_by":"BGBl. II Nr. 294/2026"} -->
 
-§ 5. (1) Aus Gründen des Schutzes der öffentlichen Gesundheit ist der Export der in der Liste des Bundesamtes für Sicherheit im Gesundheitswesen gemäß § 1 Abs. 3 veröffentlichten verschreibungspflichtigen Arzneispezialitäten in eine andere Vertragspartei des Europäischen Wirtschaftsraums verboten.
+§ 5. (1) Aus Gründen des Schutzes der öffentlichen Gesundheit ist der Export der in der Liste des Bundesamtes für Sicherheit im Gesundheitswesen gemäß § 1 Abs. 3 veröffentlichten verschreibungspflichtigen Arzneispezialitäten verboten.
 (2) Auf Antrag des Zulassungsinhabers hat das Bundesamt für Sicherheit im Gesundheitswesen einen Bescheid über das Exportverbot gemäß Abs. 1 zu erlassen.
 
 ## § 6
@@ -52,6 +52,7 @@ language_status: "official"
 § 6. Diese Verordnung wurde einem Informationsverfahren im Sinne der Richtlinie (EU) 2015/1535 des Europäischen Parlaments und des Rates vom 9. September 2015 über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.9.2015, S 1, unterzogen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40220869","since":"2020-04-01"} -->
+<!-- {"label":"§ 7","id":"NOR40281052","since":"2026-10-09","amended_by":"BGBl. II Nr. 294/2026"} -->
 
-§ 7. Diese Verordnung tritt mit 1. April 2020 in Kraft.
+§ 7. (1) Diese Verordnung tritt mit 1. April 2020 in Kraft.
+(2) § 5 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 294/2026 tritt mit dem der Kundmachung folgenden Tag in Kraft.
