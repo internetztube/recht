@@ -5093,7 +5093,7 @@ binnen sechs Wochen ab Kenntnis von der Übertretung und der Person der Täterin
 - 2. soweit sie dem Land zukommt, die Landesregierung.
 
 ## § 430
-<!-- {"label":"§ 430","id":"NOR40273799","since":"2025-12-30","amended_by":"BGBl. I Nr. 111/2025"} -->
+<!-- {"label":"§ 430","id":"NOR40280861","since":"2026-10-17","amended_by":"BGBl. I Nr. 88/2026"} -->
 
 **Inkrafttreten**
 § 430. (1) Dieses Bundesgesetz tritt mit 1. Juli 2021 in Kraft. Abweichend davon tritt § 107 mit 1. Oktober 2021 in Kraft und ist nur auf Kündigungen anzuwenden, die nach dem 30. September 2021 ausgesprochen werden.
@@ -5132,6 +5132,7 @@ binnen sechs Wochen ab Kenntnis von der Übertretung und der Person der Täterin
 - 1. Der Geltungsbereich einer derartigen abweichenden Regelung kann nach dem Zeitpunkt der ordnungsgemäßen Kundmachung des Kollektivvertrags nicht mehr ausgedehnt werden.
 - 2. Befristet vereinbarte abweichende Regelungen können durch Kollektivvertrag rechtswirksam auch nach dem 30. Juni 2025 verlängert werden.
 - 3. Sieht ein Kollektivvertrag rechtswirksam kürzere Kündigungsfristen und abweichende Kündigungstermine vor, können innerhalb desselben fachlichen und persönlichen Geltungsbereichs durch dieselben Kollektivvertragsparteien oder deren Rechtsnachfolger auch nach dem 30. Juni 2025 abweichende Regelungen von § 107 Abs. 2 und 4 festgelegt werden; diese dürfen jedoch für die Arbeitnehmerin bzw. den Arbeitnehmer nicht ungünstiger sein als die vorherige Regelung.
+(23) § 95 Abs. 1 Z 4 lit. a und Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2026 tritt mit 1. Jänner 2028 in Kraft.
 
 ## § 431
 <!-- {"label":"§ 431","id":"NOR40233050","since":"2021-07-01"} -->
