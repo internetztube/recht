@@ -1586,7 +1586,7 @@ Die Frist für die Übermittlung der Daten betreffend das Geschäftsjahr 2019 be
 - 4. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40275769","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
+<!-- {"label":"§ 51","id":"NOR40280844","since":"2026-10-17","amended_by":"BGBl. I Nr. 88/2026"} -->
 
 **Inkrafttreten; Außerkrafttreten**
 § 51. (1) Dieses Bundesgesetz tritt mit 1. Juli 1990 in Kraft, die §§ 2 Abs. 2, 24 Abs. 1, 3, 4, 6 und 7 sowie 48 in der Fassung des Bundesgesetzes BGBl. Nr. 20/1992 treten mit 1. Jänner 1991 in Kraft.
@@ -1635,6 +1635,7 @@ Die Frist für die Übermittlung der Daten betreffend das Geschäftsjahr 2019 be
 (44) § 7 Abs. 2, Z 9 Z 10, § 19 Abs. 2 Z 2 und 2a, § 30 Abs. 3, § 33 Abs. 2c und 2d, § 46a Abs. 1, § 49b Abs. 1 Z 9 bis 11 und § 49c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2022 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 12a Abs. 1 Z 8 tritt mit Ablauf des Tages der Kundmachung außer Kraft.
 (45) § 11e Abs. 5, § 49b Abs. 1a Z 11 und 12 und § 49c Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2024 treten mit 17. Jänner 2025 in Kraft.
 (46) § 5 Z 8 bis 12, § 11g Abs. 4, § 25a Abs. 4, § 30a Abs. 4, § 36a, § 36b, § 36c, § 46a Abs. 1 Z 19 bis 23, § 46a Abs. 1 Schlussteil, § 47b Abs. 6 und 7, § 49b Abs. 1a Z 1, 8, 10, 12 bis 14 und § 49c Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 11g Abs. 4, § 25a Abs. 4, § 30a Abs. 4, § 36b Abs. 1 und 2 und § 47b Abs. 6 in der Fassung BGBl. I Nr. 5/2026 sind ab 10. Jänner 2030 anzuwenden. Die FMA hat der Europäische Wertpapier- und Marktaufsichtsbehörde (ESMA) bis zum 9. Jänner 2028 mitzuteilen, dass sie ESAPSammelstelle gemäß Art. 18a Abs. 3 der Verordnung (EU) 2019/2088 für Pensionskassen ist und bis zum 9. Jänner 2030 mitzuteilen, dass sie ESAP-Sammelstelle für die Informationen gemäß Art. 63a Abs. 3 der Richtlinie (EU) 2016/2341 ist und dass sie ESAPSammelstelle gemäß Art. 3 Abs. 2 der Verordnung (EU) 2023/2859 für die Erhebung freiwillig übermittelter, in der Richtlinie (EU) 2016/2341, sowie für die Erhebung freiwillig übermittelter, in der Verordnung (EU) 2019/2088 angeführter Informationen, sofern sie von Pensionskassen übermittelt werden, ist.
+(47) § 1 Abs. 2 Z 1, § 1 Abs. 2a, § 12 Abs. 6, § 12 Abs. 7 Z 2, § 12b samt Überschrift, § 19c samt Überschrift und § 36 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2026 treten mit 1. Jänner 2028 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40209190","since":"2018-12-01"} -->
