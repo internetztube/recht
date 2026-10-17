@@ -3662,7 +3662,7 @@ haben dies binnen vier Wochen der FMA anzuzeigen. Die FMA hat in diesen Fällen 
 (3) § 99b, § 99d Abs. 5 und § 103 Z 9a in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit Ablauf des 2. Jänner 2018 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40278037","since":"2026-06-11","amended_by":"BGBl. I Nr. 36/2026"} -->
+<!-- {"label":"§ 107","id":"NOR40280869","since":"2026-10-17","amended_by":"BGBl. I Nr. 88/2026"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3799,6 +3799,7 @@ haben dies binnen vier Wochen der FMA anzuzeigen. Die FMA hat in diesen Fällen 
 (119) § 38 Abs. 2 Z 10 und 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2025 sind erstmals ab dem 1. Jänner 2026 anzuwenden.
 (120) § 3 Abs. 4a Z 2, § 21b Abs. 1, § 23i samt Überschrift, § 69a Abs. 6, § 105 Abs. 5 Z 1 und Abs. 20 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 treten mit Ablauf des Tages der Kundmachung in Kraft. § 30 Abs. 7b in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 tritt mit 1. Jänner 2025 in Kraft. Das Inhaltsverzeichnis hinsichtlich § 77d und § 77e samt Überschriften, § 77 Abs. 4, § 77e samt Überschrift, § 103z2, § 105 Abs. 26 und § 109 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 63 Abs. 4 Z 8 tritt mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 5/2026 außer Kraft. Die FMA hat der ESMA bis zum 9. Jänner 2030 mitzuteilen, dass sie Sammelstelle gemäß Art. 3 Abs. 2 der Verordnung (EU) 2023/2859 für die Erhebung freiwillig übermittelter, in der Verordnung (EU) Nr. 575/2013 und der Richtlinie 2013/36/EU angeführter Informationen ist.
 (121) Das Inhaltsverzeichnis hinsichtlich § 33a, § 3 Abs. 9, § 33 Abs. 6, § 33a samt Überschrift, § 98 Abs. 5a Z 12, § 105 Abs. 29 und § 109 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2026 treten mit Ablauf des Tages der Kundmachung in Kraft und sind ab dem 20. November 2026 anzuwenden.
+(122) § 3 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2026 tritt mit 1. Jänner 2028 in Kraft. Die § 1 Abs. 1 Z 21, § 2 Z 59 und 59a und § 3 Abs. 7 treten mit Ablauf des 31. Dezember 2027 außer Kraft.
 ______________
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
