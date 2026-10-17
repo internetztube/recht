@@ -6017,6 +6017,29 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 **Schlussbestimmung zu Art. 3 des Bundesgesetzes BGBl. I Nr. 105/2025**
 § 418. Die §§ 57 samt Überschrift, 57a erster Satz, 78 Abs. 6a, 123 Abs. 5, Abs. 6 erster Satz und Z 2 sowie Abs. 7 erster Satz, 337 Abs. 1a und 416 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2025 treten mit 1. Jänner 2026 in Kraft.
 
+## § 419
+<!-- {"label":"§ 419","id":"NOR40280825","since":"2026-10-17","amended_by":"BGBl. I Nr. 88/2026"} -->
+
+**Schlussbestimmungen zu Art. 3 des Bundesgesetzes BGBl. I Nr. 88/2026**
+§ 419. (1) § 419a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2026 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(2) § 24 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2026 tritt mit 1. Jänner 2027 in Kraft.
+(3) § 134 samt Überschrift tritt mit Ablauf des 31. Dezember 2026 außer Kraft.
+(4) § 134 in der am 31. Dezember 2026 geltenden Fassung ist auf Zeiten einer die Pflichtversicherung begründenden Erwerbstätigkeit vor dem 1. Jänner 2027 weiterhin anzuwenden.
+(5) Die Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz hat gemeinsam mit dem Bundesminister für Finanzen unter Einbeziehung des Dachverbandes der Sozialversicherungsträger im Jahr 2030 eine Evaluierung der Maßnahmen der Beitragszahlung nach § 24 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2026 sowie der Aufhebung der besonderen Höherversicherung durch BGBl. I Nr. 88/2026 hinsichtlich ihrer Wirkung auf den Arbeitsmarkt (Ausweitung der Beschäftigungsquote Älterer) sowie hinsichtlich Einkommensgruppen, Branchen, Geschlecht und budgetären Effekten vorzunehmen. Der Evaluierungsbericht ist dem Nationalrat vorzulegen. Wird im Rahmen der Evaluierung festgestellt, dass die wesentlichen Zielsetzungen der Maßnahmen nicht erreicht werden, sind diese Maßnahmen entsprechend anzupassen.
+(6) § 26 Abs. 2 ist für die Kalenderjahre 2027 bis 2031 so anzuwenden, dass an die Stelle des Prozentsatzes von 387 der Prozentsatz von 357 tritt.
+
+## § 419a
+<!-- {"label":"§ 419a","id":"NOR40280826","since":"2026-10-17","amended_by":"BGBl. I Nr. 88/2026"} -->
+
+**Beitragsgutschrift**
+§ 419a. (1) Die nach § 2 Abs. 1 vollversicherten BetriebsführerInnen sowie die persönlich haftenden GesellschafterInnen haben Anspruch auf Gutschrift eines Teiles folgender Beiträge, wenn diese für die im vierten Quartal 2026 nach § 2 Abs. 1 Z 1, 1a und 2 bis 4 pflichtversicherten Personen zu entrichten sind:
+- 1. Beiträge zur Krankenversicherung nach diesem Bundesgesetz einschließlich des Zusatzbeitrages für Angehörige nach § 24b;
+- 2. Beiträge zur Pensions- und Unfallversicherung nach diesem Bundesgesetz.
+(2) Der Anspruch auf Beitragsgutschrift besteht für die im Abs. 1 genannten Beiträge, die für das vierte Quartal 2026 für die Kalendermonate Oktober und November zu entrichten sind und bis zum 31. Jänner 2027 fällig werden.
+(3) Nachträgliche Sachverhaltsänderungen haben keinen Einfluss auf die Höhe der Beitragsgutschrift.
+(4) Durch die Beitragsgutschrift gelten die im Abs. 1 genannten Beiträge als im Sinne des § 33 entrichtet, und zwar im Ausmaß nach Abs. 2.
+(5) Der Bund hat der Sozialversicherungsanstalt die Aufwendungen für die Gutschrift der Beiträge zur Kranken- und Unfallversicherung aus Mitteln der Untergliederung 24 (UG 24) in Höhe von 50 Millionen Euro in zwei Teilleistungen zu ersetzen, wobei eine Teilleistung in Höhe von 20 Millionen Euro bis zum 28. Februar 2027 und eine Teilleistung in Höhe von 30 Millionen bis 29. Februar 2028 zu erbringen ist.
+
 ## § 420
 <!-- {"label":"§ 420","id":"NOR40278493","since":"2026-07-02","amended_by":"BGBl. I Nr. 45/2026"} -->
 
