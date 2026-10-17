@@ -566,10 +566,11 @@ anzuschließen.
 § 47. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden; soweit auf Bestimmungen der IO verwiesen wird, sind diese nur sinngemäß anzuwenden.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40236839","since":"2021-07-17"} -->
+<!-- {"label":"§ 48","id":"NOR40280791","since":"2026-10-17","amended_by":"BGBl. I Nr. 87/2026"} -->
 
 **Inkrafttreten**
-§ 48. Dieses Bundesgesetz tritt am 17. Juli 2021 in Kraft.
+§ 48. (1) Dieses Bundesgesetz tritt am 17. Juli 2021 in Kraft.
+(2) § 2 Abs. 1 Z 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2026 tritt mit 1. Jänner 2028 in Kraft.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40236840","since":"2021-07-17"} -->
