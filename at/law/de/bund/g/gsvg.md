@@ -5663,6 +5663,15 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 **Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 107/2025**
 § 424. Die §§ 7a und 229h in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2025 treten mit 1. Jänner 2026 in Kraft.
 
+## § 425
+<!-- {"label":"§ 425","id":"NOR40280815","since":"2026-10-17","amended_by":"BGBl. I Nr. 88/2026"} -->
+
+**Schlussbestimmungen zu Art. 2 des Bundesgesetzes BGBl. I Nr. 88/2026**
+§ 425. (1) § 27 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2026 tritt mit 1. Jänner 2027 in Kraft.
+(2) § 143 samt Überschrift tritt mit Ablauf des 31. Dezember 2026 außer Kraft.
+(3) § 143 in der am 31. Dezember 2026 geltenden Fassung ist auf Zeiten einer die Pflichtversicherung begründenden Erwerbstätigkeit vor dem 1. Jänner 2027 weiterhin anzuwenden.
+(4) Die Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz hat gemeinsam mit dem Bundesminister für Finanzen unter Einbeziehung des Dachverbandes der Sozialversicherungsträger im Jahr 2030 eine Evaluierung der Maßnahmen der Beitragszahlung nach § 27 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2026 sowie der Aufhebung der besonderen Höherversicherung durch BGBl. I Nr. 88/2026 hinsichtlich ihrer Wirkung auf den Arbeitsmarkt (Ausweitung der Beschäftigungsquote Älterer) sowie hinsichtlich Einkommensgruppen, Branchen, Geschlecht und budgetären Effekten vorzunehmen. Der Evaluierungsbericht ist dem Nationalrat vorzulegen. Wird im Rahmen der Evaluierung festgestellt, dass die wesentlichen Zielsetzungen der Maßnahmen nicht erreicht werden, sind diese Maßnahmen entsprechend anzupassen.
+
 ## § 426
 <!-- {"label":"§ 426","id":"NOR40278481","since":"2026-07-02","amended_by":"BGBl. I Nr. 45/2026"} -->
 
