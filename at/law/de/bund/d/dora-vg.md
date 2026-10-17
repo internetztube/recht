@@ -166,11 +166,12 @@ zuzuordnen, dem die Kosten für die Wahrnehmung von Aufsichtsaufgaben nach den i
 § 15. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40264172","since":"2025-01-17"} -->
+<!-- {"label":"§ 16","id":"NOR40280876","since":"2026-10-17","amended_by":"BGBl. I Nr. 88/2026"} -->
 
 **Inkrafttreten**
 § 16. (1) Dieses Bundesgesetz tritt mit Ausnahme der in Abs. 2 genannten Bestimmungen am 17. Jänner 2025 in Kraft.
 (2) § 6 Abs. 3 Z 4 tritt mit 30. September 2024 in Kraft. § 6 Abs. 3 Z 5 tritt mit 1. Jänner 2026 in Kraft.
+(3) § 3 Abs. 3 und § 8 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2026 treten mit 1. Jänner 2028 in Kraft.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40264173","since":"2025-01-17"} -->
