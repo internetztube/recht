@@ -38,7 +38,7 @@ language_status: "official"
 § 2. Für Arbeitsverhältnisse, die dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz (BUAG), BGBl. Nr. 414/1972, unterliegen, gelten die Bestimmungen des 1. Teiles sowie §§ 46, 48 und 49 dieses Bundesgesetzes nach Maßgabe der Bestimmungen des BUAG.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40263083","since":"2024-10-01","amended_by":"BGBl. I Nr. 119/2024"} -->
+<!-- {"label":"§ 3","id":"NOR40280884","since":"2026-10-17","amended_by":"BGBl. I Nr. 88/2026"} -->
 
 **Begriffsbestimmungen**
 § 3. Im Sinne dieses Bundesgesetzes sind:
@@ -53,7 +53,7 @@ die in einer BV-Kasse verwalteten Ansprüche eines Anwartschaftsberechtigten; di
   - – der allenfalls aus einer anderen BV-Kasse in diese BV-Kasse übertragenen Abfertigungsanwartschaft zuzüglich
   - – der zugewiesenen Veranlagungsergebnisse;
 - 4. dauerhafter Datenträger: ein Medium, das es dem Anwartschaftsberechtigten gestattet, an ihn persönlich gerichtete Informationen derart zu speichern, dass er sie in der Folge für eine für die Zwecke der Informationen angemessene Dauer einsehen kann, und das die unveränderte Wiedergabe der gespeicherten Informationen ermöglicht;
-- 5. Nachhaltigkeitsrisiko: ein Nachhaltigkeitsrisiko im Sinne von Art. 2 Nr. 22 der Verordnung (EU) 2019/2088, ABl. Nr. L 317 vom 09.12.2019 S. 1, in der Fassung der Verordnung (EU) 2023/2869, ABl. Nr. L 2023/2869 vom 20.12.2023.
+- 5. Nachhaltigkeitsrisiko: ein Nachhaltigkeitsrisiko im Sinne von Art. 2 Nr. 22 der Verordnung (EU) 2019/2088, ABl. Nr. L 317 vom 09.12.2019 S. 1, in der Fassung der Verordnung (EU) 2023/2869, ABl. Nr. L 2023/2869 vom 20.12.2023;
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40033020","since":"2002-07-01"} -->
@@ -710,7 +710,7 @@ es sei denn, es liegt eine Vereinbarung im Sinne des § 47 Abs. 1 vor.
 (4) § 27a ist mit der Maßgabe anzuwenden, dass jene Bestimmungen, die auf die Schlichtungsstelle verweisen, nicht gelten.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40263093","since":"2024-10-01","amended_by":"BGBl. I Nr. 119/2024"} -->
+<!-- {"label":"§ 51","id":"NOR40280885","since":"2026-10-17","amended_by":"BGBl. I Nr. 88/2026"} -->
 
 **Begriffsbestimmungen**
 § 51. Im Sinne des 4. Teiles ist
@@ -718,7 +718,7 @@ es sei denn, es liegt eine Vereinbarung im Sinne des § 47 Abs. 1 vor.
 jene Person im Sinne des § 49 Abs. 2, die Beiträge nach § 52 an die BV-Kasse zu leisten hat;
 - 2. eine Anwartschaft auf eine Selbständigenvorsorge:
 die in einer BV-Kasse verwalteten Ansprüche eines Anwartschaftsberechtigten; diese setzen sich aus den in diese BV-Kasse eingezahlten Beiträgen abzüglich der einbehaltenen Verwaltungskosten, der allenfalls aus einer anderen BV-Kasse in diese BV-Kasse übertragenen Anwartschaft und den zugewiesenen Veranlagungsergebnissen zusammen;
-- 3. dauerhafter Datenträger: ein Medium, das es dem Anwartschaftsberechtigten gestattet, an ihn persönlich gerichtete Informationen derart zu speichern, dass er sie in der Folge für eine für die Zwecke der Informationen angemessene Dauer einsehen kann, und das die unveränderte Wiedergabe der gespeicherten Informationen ermöglicht.
+- 3. dauerhafter Datenträger: ein Medium, das es dem Anwartschaftsberechtigten gestattet, an ihn persönlich gerichtete Informationen derart zu speichern, dass er sie in der Folge für eine für die Zwecke der Informationen angemessene Dauer einsehen kann, und das die unveränderte Wiedergabe der gespeicherten Informationen ermöglicht;
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40210216","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -858,7 +858,7 @@ Der Selbständige kann sich im Rahmen der Selbständigenvorsorge nach diesem Tei
 (5) (Verfassungsbestimmung) Die Erlassung, Änderung und Aufhebung von Vorschriften, wie sie im 5. Teil dieses Bundesgesetzes enthalten sind, sowie die Vollziehung dieser Vorschriften sind auch in jenen Belangen Bundessache, hinsichtlich deren das B-VG etwas anderes vorsieht. Die in diesen Bestimmungen geregelten Angelegenheiten können unmittelbar von Bundesbehörden vollzogen werden.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40263096","since":"2024-10-01","amended_by":"BGBl. I Nr. 119/2024"} -->
+<!-- {"label":"§ 63","id":"NOR40280886","since":"2026-10-17","amended_by":"BGBl. I Nr. 88/2026"} -->
 
 **Begriffsbestimmungen**
 § 63. Im Sinne des 5. Teiles ist
@@ -866,7 +866,7 @@ Der Selbständige kann sich im Rahmen der Selbständigenvorsorge nach diesem Tei
 jene Person nach § 62 Abs. 1, die Beiträge nach § 64 an die BV-Kasse leistet;
 - 2. eine Anwartschaft auf eine Selbständigenvorsorge:
 die in einer BV-Kasse verwalteten Ansprüche eines Anwartschaftsberechtigten; diese setzen sich aus den in diese BV-Kasse eingezahlten Beiträgen abzüglich der einbehaltenen Verwaltungskosten, der allenfalls aus einer anderen BV-Kasse in diese BV-Kasse übertragenen Anwartschaft und den zugewiesenen Veranlagungsergebnissen zusammen;
-- 3. dauerhafter Datenträger: ein Medium, das es dem Anwartschaftsberechtigten gestattet, an ihn persönlich gerichtete Informationen derart zu speichern, dass er sie in der Folge für eine für die Zwecke der Informationen angemessene Dauer einsehen kann, und das die unveränderte Wiedergabe der gespeicherten Informationen ermöglicht.
+- 3. dauerhafter Datenträger: ein Medium, das es dem Anwartschaftsberechtigten gestattet, an ihn persönlich gerichtete Informationen derart zu speichern, dass er sie in der Folge für eine für die Zwecke der Informationen angemessene Dauer einsehen kann, und das die unveränderte Wiedergabe der gespeicherten Informationen ermöglicht;
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR40210220","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -986,7 +986,7 @@ Nach Zustimmung des Anwartschaftsberechtigten können die Informationen gemäß 
 - 8. des 4. und 5. Teiles der Bundesminister für Wirtschaft und Arbeit und der Bundesminister für Finanzen im Rahmen ihres Wirkungsbereiches betraut.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40270656","since":"2025-07-25","amended_by":"BGBl. I Nr. 47/2025"} -->
+<!-- {"label":"§ 73","id":"NOR40280923","since":"2026-10-17","amended_by":"BGBl. I Nr. 88/2026"} -->
 
 **Inkrafttreten**
 § 73. (1) § 30 Abs. 2 Z 6, § 30 Abs. 3 Z 9, § 31 Abs. 1 Z 5 und die Anlagen 1 und 2 zu § 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2003 treten mit 1. September 2003 in Kraft.
@@ -1032,6 +1032,10 @@ Nach Zustimmung des Anwartschaftsberechtigten können die Informationen gemäß 
 (40) § 30 Abs. 3 Z 8 lit. f tritt mit Ablauf des 30. September 2024 außer Kraft.
 (41) § 6 Abs. 4 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025 tritt mit 1. April 2025 in Kraft. § 6 Abs. 4 erster Satz in der Fassung vor dem Bundesgesetz BGBl. I Nr. 7/2025 findet weiter auf vor Ablauf des 31. März 2025 vereinbarte Bildungsteilzeiten Anwendung, für die nach § 81 Abs. 19 AlVG Bildungsteilzeitgeld nach § 26a AlVG bezogen wird. § 7 Abs. 6a tritt mit Ablauf des 31. März 2025 mit der Maßgabe außer Kraft, dass diese Bestimmung weiter auf vor Ablauf des 31. März 2025 vereinbarte Bildungskarenzen Anwendung findet, für die nach § 81 Abs. 19 AlVG Weiterbildungsgeld nach § 26 AlVG bezogen wird. § 7 Abs. 7 erster Satz und Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2025 tritt mit 1. April 2025 in Kraft. § 7 Abs. 7 erster Satz und Abs. 8 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 7/2025 findet weiter auf vor Ablauf des 31. März 2025 vereinbarte Bildungskarenzen Anwendung, für die nach § 81 Abs. 19 AlVG Weiterbildungsgeld nach § 26 AlVG bezogen wird.
 (42) § 14 Abs. 4 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2025 tritt mit 1. Jänner 2026 in Kraft.
+(43) Das Inhaltsverzeichnis, § 3 Z 6 bis 9, § 17 Abs. 1 Z 4 lit. a und Abs. 4, § 18 Abs. 1, § 19 Abs. 1, 2 und 4, § 19a samt Überschrift, § 20a bis § 20d samt Überschriften, § 21 Abs. 5 bis 7, § 23a bis § 23h samt Überschriften, § 26 Abs. 1 und § 26 Abs. 3 Z 2, § 27c samt Überschrift, § 28 Abs. 2 und 3, §§ 29 und 29a samt Überschriften, § 30, § 31 Abs. 1 Z 3, 3a, 4a, 4b, 5 und 6, § 32, § 33a samt Überschrift, § 35 Abs. 2 und 4, § 36, § 37 Abs. 1 und 3, § 38 Abs. 1 und 3, § 39 samt Überschrift, § 40, § 40a bis § 40j samt Überschriften, § 41 Abs. 1, 2 und 3, § 41a samt Überschrift, § 42, der 6. Abschnitt des 2. Teils (§ 43 bis § 45a samt Überschriften), § 47 Abs. 7, § 51 Z 4 und § 63 Z 4 und § 72 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2026 treten mit 1. Jänner 2028 in Kraft; zugleich treten § 22a Abs. 4, § 26a, §§ 42a bis 45a und Anlage 1 und 2 zu § 40 außer Kraft. § 27b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2026 tritt mit 1. Jänner 2028 mit der Maßgabe in Kraft, dass
+- 1. bis zum 31. Dezember 2028 nur beitragsfrei gestellte Konten nach Maßgabe des § 27b mit dem aktiven Konto zusammenzuführen sind, die seit mindestens 31. Dezember 2017 beitragsfrei gestellt sind,
+- 2. bis zum 31. Dezember 2029 nur beitragsfrei gestellte Konten nach Maßgabe des § 27b mit dem aktiven Konto zusammenzuführen sind, die seit mindestens 31. Dezember 2022 beitragsfrei gestellt sind,
+- 3. bis zum 31. Dezember 2030 nur beitragsfrei gestellte Konten nach Maßgabe des § 27b mit dem aktiven Konto zusammenzuführen sind, die seit mindestens 31. Dezember 2025 beitragsfrei gestellt sind.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195793","since":"2017-07-27"} -->
