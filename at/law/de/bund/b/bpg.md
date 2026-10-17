@@ -360,6 +360,12 @@ Für die Dauer einer Karenz im Sinne des MSchG oder des VKG, einer Bildungskaren
 (3) Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen noch nicht geschlechtsneutral formuliert sind, gilt die gewählte Form für beide Geschlechter.
 (4) Im Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. Nr. 754/1996 bestehende, für die Arbeitnehmer günstigere Regelungen in Betriebsvereinbarungen oder Einzelvereinbarungen für die Übertragung eines Unverfallbarkeitsbetrages gemäß § 5 Abs. 2 werden durch die Bestimmungen des Bundesgesetzes BGBl. Nr. 754/1996 nicht berührt, sofern diese Betriebsvereinbarungen (Einzelvereinbarung) im Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. Nr. 754/1996 für den Arbeitnehmer gegolten haben (hat).
 
+## § 21
+<!-- {"label":"§ 21","id":"NOR40280851","since":"2026-10-17","amended_by":"BGBl. I Nr. 88/2026"} -->
+
+**In- und Außerkrafttretens- sowie Übergangsbestimmungen ab der Novelle BGBl. I Nr. 88/2026**
+§ 21. § 3 Abs. 1 erster Satz und Abs. 1 Z 2, § 5 Abs. 4, § 6a, § 6c Abs. 4 und § 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2026 treten mit 1. Jänner 2028 in Kraft. Gleichzeitig tritt § 3 Abs. 1a mit Ablauf des 31. Dezember 2027 außer Kraft, auf Grundlage des § 3 Abs. 1a in der Fassung vor dem Bundesgesetz BGBl. I Nr. 88/2026 geschlossene kollektivvertragliche Pensionskassenzusagen behalten ihre Gültigkeit.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40168647","since":"2015-02-21"} -->
 
