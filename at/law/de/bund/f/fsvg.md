@@ -375,6 +375,12 @@ Die §§ 119 und 119a Abs. 2 GSVG (§ 233 Abs. 2 ASVG, § 110a Abs. 2 BSVG) sind
 **Schlussbestimmung zu Art. 19 des Bundesgesetzes BGBl. I Nr. 110/2023**
 § 37. § 2 Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2023 tritt mit 1. Jänner 2024 in Kraft.
 
+## § 38
+<!-- {"label":"§ 38","id":"NOR40280820","since":"2026-10-17","amended_by":"BGBl. I Nr. 88/2026"} -->
+
+**Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 88/2026**
+§ 38. § 8 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2026 tritt mit 1. Jänner 2027 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161953","since":"1985-01-01","amended_by":"BGBl. Nr. 114/1986"} -->
 
