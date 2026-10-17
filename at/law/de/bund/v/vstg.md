@@ -170,11 +170,11 @@ erlitten hat.
 (2) Hat jemand durch mehrere selbstständige Taten mehrere Verwaltungsübertretungen begangen oder fällt eine Tat unter mehrere einander nicht ausschließende Strafdrohungen, so sind die Strafen nebeneinander zu verhängen. Dasselbe gilt bei einem Zusammentreffen von Verwaltungsübertretungen mit anderen von einer Verwaltungsbehörde zu ahndenden strafbaren Handlungen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40205629","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
+<!-- {"label":"§ 24","id":"NOR40280807","since":"2026-10-17","amended_by":"BGBl. I Nr. 86/2026"} -->
 
 **II. Teil: Verwaltungsstrafverfahren**
 **1. Abschnitt: Allgemeine Bestimmungen**
-§ 24. Soweit sich aus diesem Bundesgesetz nicht anderes ergibt, gilt das AVG auch im Verwaltungsstrafverfahren. Die §§ 2, 3, 4, 11, 12, 13 Abs. 8, 14 Abs. 3 zweiter Satz, 37 zweiter Satz, § 39 Abs. 3 bis 5, 41, 42, 44a bis 44g, 51, 57, 68 Abs. 2 und 3, 75 und 78 bis 82 AVG sind im Verwaltungsstrafverfahren nicht anzuwenden.
+§ 24. Soweit sich aus diesem Bundesgesetz nicht anderes ergibt, gilt das AVG auch im Verwaltungsstrafverfahren. Die §§ 2, 3, 4, 11, 12, 13 Abs. 8, 14 Abs. 3 zweiter Satz, 18a, 37 zweiter Satz, § 39 Abs. 3 bis 5, 41, 42, 44a bis 44g, 51, 57 bis 57b, 68 Abs. 2 bis 3, 75, 78 bis 79, 81 und 82 AVG sind im Verwaltungsstrafverfahren nicht anzuwenden.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40147709","since":"2013-07-01","amended_by":"BGBl. I Nr. 33/2013"} -->
@@ -476,18 +476,18 @@ Anstatt die Einstellung zu verfügen, kann die Behörde dem Beschuldigten im Fal
 (3) Wird über einen Soldaten eine Strafe verhängt, so ist davon dem Disziplinarvorgesetzten Mitteilung zu machen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40205646","since":"2019-01-01","amended_by":"BGBl. I Nr. 57/2018"} -->
+<!-- {"label":"§ 47","id":"NOR40280808","since":"2026-10-17","amended_by":"BGBl. I Nr. 86/2026"} -->
 
 **4. Abschnitt: Abgekürztes Verfahren**
 **Strafverfügung**
-§ 47. (1) Wenn von einem Gericht, einer Verwaltungsbehörde, einem Organ der öffentlichen Aufsicht oder einem militärischen Organ im Wachdienst auf Grund eigener dienstlicher Wahrnehmung oder eines vor ihnen abgelegten Geständnisses eine Verwaltungsübertretung angezeigt oder wenn das strafbare Verhalten auf Grund von Verkehrsüberwachung mittels bildverarbeitender technischer Einrichtungen festgestellt wird, dann kann die Behörde ohne weiteres Verfahren durch Strafverfügung eine Geldstrafe bis zu 600 Euro festsetzen. In der Strafverfügung kann auch auf den Verfall beschlagnahmter Sachen oder ihres Erlöses erkannt werden, wenn der Wert der beschlagnahmten Sachen 200 Euro nicht übersteigt.
+§ 47. (1) Wenn von einem Gericht, einer Verwaltungsbehörde, einem Organ der öffentlichen Aufsicht oder einem militärischen Organ im Wachdienst auf Grund eigener dienstlicher Wahrnehmung oder eines vor ihnen abgelegten Geständnisses eine Verwaltungsübertretung angezeigt oder wenn das strafbare Verhalten auf Grund von Verkehrsüberwachung mittels bildverarbeitender technischer Einrichtungen festgestellt wird, dann kann die Behörde ohne weiteres Verfahren durch Strafverfügung eine Geldstrafe bis zu 600 Euro festsetzen. In der Strafverfügung kann auch auf den Verfall beschlagnahmter Sachen oder ihres Erlöses erkannt werden, wenn der Wert der beschlagnahmten Sachen 200 Euro nicht übersteigt. § 18a AVG ist sinngemäß anzuwenden.
 (2) Das oberste Organ kann, soweit die Verwaltungsvorschriften nicht anderes bestimmen, durch Verordnung zur Verfahrensbeschleunigung einzelne Tatbestände von Verwaltungsübertretungen bestimmen, für die die Behörde durch Strafverfügung eine unter Bedachtnahme auf § 19 Abs. 1 im Vorhinein festgesetzte Geldstrafe bis zu 500 Euro verhängen darf.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40191005","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 48","id":"NOR40280809","since":"2026-10-17","amended_by":"BGBl. I Nr. 86/2026"} -->
 
 § 48. In der Strafverfügung müssen angegeben sein:
-- 1. die Behörde, die die Strafverfügung erläßt;
+- 1. die Behörde, die die Strafverfügung erlässt;
 - 2. der Vorname und der Familienname sowie der Wohnort des Beschuldigten;
 - 3. die Tat, die als erwiesen angenommen ist, ferner die Zeit und der Ort ihrer Begehung;
 - 4. die Verwaltungsvorschrift, die durch die Tat verletzt worden ist;
@@ -503,39 +503,46 @@ Anstatt die Einstellung zu verfügen, kann die Behörde dem Beschuldigten im Fal
 (3) Wenn ein Einspruch nicht oder nicht rechtzeitig erhoben oder zurückgezogen wird, ist die Strafverfügung zu vollstrecken.
 
 ## § 49a
-<!-- {"label":"§ 49a","id":"NOR40205648","since":"2019-01-01","amended_by":"BGBl. I Nr. 57/2018"} -->
+<!-- {"label":"§ 49a","id":"NOR40280810","since":"2026-10-17","amended_by":"BGBl. I Nr. 86/2026"} -->
 
 **Anonymverfügung**
 § 49a. (1) Das oberste Organ kann, soweit die Verwaltungsvorschriften nicht anderes bestimmen, durch Verordnung zur Verfahrensbeschleunigung einzelne Tatbestände von Verwaltungsübertretungen bestimmen, für die die Behörde durch Anonymverfügung eine unter Bedachtnahme auf § 19 Abs. 1 im Vorhinein festgesetzte Geldstrafe bis zu 365 Euro vorschreiben darf.
-(2) Hat das oberste Organ durch Verordnung gemäß Abs. 1 eine Geldstrafe im Vorhinein festgesetzt und beruht die Anzeige auf der dienstlichen Wahrnehmung eines Organs der öffentlichen Aufsicht oder auf Verkehrsüberwachung mittels bildverarbeitender technischer Einrichtungen, so kann die Behörde die Geldstrafe ohne Festsetzung einer Ersatzfreiheitsstrafe durch Anonymverfügung vorschreiben.
+(2) Hat das oberste Organ durch Verordnung gemäß Abs. 1 eine Geldstrafe im Vorhinein festgesetzt und beruht die Anzeige auf der dienstlichen Wahrnehmung eines Organs der öffentlichen Aufsicht oder auf Verkehrsüberwachung mittels bildverarbeitender technischer Einrichtungen, so kann die Behörde die Geldstrafe ohne Festsetzung einer Ersatzfreiheitsstrafe durch Anonymverfügung vorschreiben. § 18a AVG ist sinngemäß anzuwenden.
 (3) In der Anonymverfügung müssen angegeben sein:
-- 1. die Behörde, die sie erläßt, und das Datum der Ausfertigung;
+- 1. die Behörde, die sie erlässt, und das Datum der Ausfertigung;
 - 2. die Tat, die als erwiesen angenommen ist, ferner die Zeit und der Ort ihrer Begehung;
 - 3. die Verwaltungsvorschrift, die durch die Tat verletzt worden ist;
 - 4. die verhängte Strafe und die angewendete Gesetzesbestimmung;
 - 5. die Belehrung über die in Abs. 6 getroffene Regelung.
-(4) Der Anonymverfügung ist ein zur postalischen Einzahlung des Strafbetrages geeigneter Beleg beizugeben. Der Beleg hat eine Identifikationsnummer zu enthalten, die automationsunterstützt gelesen werden kann. § 50 Abs. 5 gilt sinngemäß.
-(5) Die Anonymverfügung ist einer Person zuzustellen, von der die Behörde mit Grund annehmen kann, daß sie oder ein für sie gemäß § 9 verantwortliches Organ den Täter kennt oder leicht feststellen kann.
-(6) Die Anonymverfügung ist keine Verfolgungshandlung. Gegen sie ist kein Rechtsmittel zulässig. Sie wird gegenstandslos, wenn nicht binnen vier Wochen nach Ausfertigung die Einzahlung des Strafbetrages mittels Beleges (Abs. 4) erfolgt. Ist die Anonymverfügung gegenstandslos geworden, so hat die Behörde den Sachverhalt möglichst zu klären und Nachforschungen nach dem unbekannten Täter einzuleiten. Als fristgerechte Einzahlung des Strafbetrages mittels Beleges (Abs. 4) gilt auch die Überweisung des vorgeschriebenen Strafbetrages oder eines höheren Betrages auf das im Beleg angegebene Konto, wenn der Überweisungsauftrag die automationsunterstützt lesbare, vollständige und richtige Identifikationsnummer des Beleges enthält und der Strafbetrag dem Konto des Überweisungsempfängers fristgerecht gutgeschrieben wird.
-(7) Wird der Strafbetrag mittels Beleges (Abs. 4) fristgerecht eingezahlt, so hat die Behörde von der Ausforschung des unbekannten Täters endgültig Abstand zu nehmen und jede Verfolgungshandlung zu unterlassen.
-(8) Die Anonymverfügung darf weder in amtlichen Auskünften erwähnt noch bei der Strafbemessung im Verwaltungsstrafverfahren berücksichtigt werden. Jede über Abs. 5 und 6 hinausgehende Verknüpfung von Daten mit jenen einer Anonymverfügung im automationsunterstützten Datenverkehr ist unzulässig. Die Daten einer solchen Anonymverfügung sind spätestens sechs Monate nach dem Zeitpunkt, in dem sie gegenstandslos geworden oder die Einzahlung des Strafbetrages erfolgt ist, physisch zu löschen.
-(9) Wird der Strafbetrag nach Ablauf der in Abs. 6 bezeichneten Frist oder nicht mittels Beleges (Abs. 4) bezahlt und weist der Beschuldigte die Zahlung im Zuge des Verwaltungsstrafverfahrens nach, so ist der Strafbetrag zurückzuzahlen oder anzurechnen.
-(10) Wird binnen der in Abs. 6 bezeichneten Frist mittels Beleges (Abs. 4) ein höherer Betrag als der durch die Anonymverfügung vorgeschriebene Strafbetrag eingezahlt, so ist ein Betrag in der Höhe des Differenzbetrages abzüglich zwei Euro zurückzuzahlen; übersteigt dieser Betrag zwei Euro nicht, hat keine Rückzahlung zu erfolgen.
+(4) Die Anonymverfügung oder eine Beilage zu dieser hat die folgenden für die Zahlung des Strafbetrages maßgeblichen Daten als Text und als QRCode zu enthalten:
+- 1. die Bezeichnung des Überweisungsempfängers;
+- 2. die internationale Kontonummer (IBAN) und die internationale Bankleitzahl (BIC) des Überweisungsempfängers;
+- 3. eine Identifikationsnummer.
+§ 50 Abs. 5 gilt sinngemäß.
+(5) Die Anonymverfügung ist einer Person zuzustellen, von der die Behörde mit Grund annehmen kann, dass sie oder ein für sie gemäß § 9 verantwortliches Organ den Täter kennt oder leicht feststellen kann. Die Behörde kann dem Adressaten der Anonymverfügung zur erleichterten Feststellung des Täters die Anzeige gemäß Abs. 2 oder Teile davon übermitteln oder im elektronischen Verkehr zugänglich machen, soweit dem nicht die in § 17 Abs. 3 AVG genannten Gründe entgegenstehen.
+(6) Die Anonymverfügung ist keine Verfolgungshandlung. Gegen sie ist kein Rechtsmittel zulässig. Sie wird gegenstandslos, wenn der vorgeschriebene Strafbetrag nicht binnen vier Wochen nach Ausfertigung gezahlt wird. Der vorgeschriebene Strafbetrag ist durch dessen Überweisung auf das angegebene Konto unter vollständiger und richtiger Angabe der Identifikationsnummer zu zahlen. Die Zahlung gilt als rechtzeitig, wenn der Strafbetrag oder ein höherer Betrag dem Konto des Überweisungsempfängers fristgerecht gutgeschrieben wird. Ist die Anonymverfügung gegenstandslos geworden, so hat die Behörde den Sachverhalt möglichst zu klären und Nachforschungen nach dem unbekannten Täter einzuleiten.
+(7) Wird der Strafbetrag gemäß Abs. 6 gezahlt, so hat die Behörde von der Ausforschung des unbekannten Täters endgültig Abstand zu nehmen und jede Verfolgungshandlung zu unterlassen.
+(8) Die Anonymverfügung darf weder in amtlichen Auskünften erwähnt noch bei der Strafbemessung im Verwaltungsstrafverfahren berücksichtigt werden. Jede über Abs. 5 und 6 hinausgehende Verknüpfung von Daten mit jenen einer Anonymverfügung im elektronischen Datenverkehr ist unzulässig. Die Daten einer solchen Anonymverfügung sind spätestens sechs Monate nach dem Zeitpunkt, in dem sie gegenstandslos geworden oder der Strafbetrag gezahlt worden ist, physisch zu löschen.
+(9) Wird der Strafbetrag nicht gemäß Abs. 6 gezahlt und weist der Beschuldigte die Zahlung im Zuge des Verwaltungsstrafverfahrens nach, so ist der Strafbetrag zurückzuzahlen oder anzurechnen. Wird der Strafbetrag gemäß Abs. 6 nicht rechtzeitig, jedoch vor der Einleitung von Nachforschungen nach dem unbekannten Täter gezahlt, hat die Behörde die Verfolgung zu unterlassen.
+(10) Wird bei der Zahlung gemäß Abs. 6 oder 9 zweiter Satz ein höherer Betrag als der durch die Anonymverfügung vorgeschriebene Strafbetrag gezahlt, so ist ein Betrag in der Höhe des Differenzbetrages abzüglich vier Euro zurückzuzahlen; übersteigt dieser Betrag vier Euro nicht, ist er nicht zurückzuzahlen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40205649","since":"2019-01-01","amended_by":"BGBl. I Nr. 57/2018"} -->
+<!-- {"label":"§ 50","id":"NOR40280811","since":"2026-10-17","amended_by":"BGBl. I Nr. 86/2026"} -->
 
 **Organstrafverfügung**
 § 50. (1) Die Behörde kann besonders geschulte Organe der öffentlichen Aufsicht ermächtigen, wegen bestimmter von ihnen dienstlich wahrgenommener oder vor ihnen eingestandener Verwaltungsübertretungen mit Organstrafverfügung Geldstrafen einzuheben. Das oberste Organ kann, soweit die Verwaltungsvorschriften nicht anderes bestimmen, durch Verordnung zur Verfahrensbeschleunigung einzelne Tatbestände von Verwaltungsübertretungen bestimmen, für die durch Organstrafverfügung eine unter Bedachtnahme auf § 19 Abs. 1 im Vorhinein festgesetzte Geldstrafe bis zu 90 Euro eingehoben werden darf.
-(2) Die Behörde kann die Organe (Abs. 1) ferner ermächtigen, dem Beanstandeten einen zur postalischen Einzahlung des Strafbetrages geeigneten Beleg zu übergeben, oder, wenn keine bestimmte Person beanstandet wird, am Tatort zu hinterlassen. Der Beleg hat eine Identifikationsnummer zu enthalten, die automationsunterstützt gelesen werden kann.
+(2) Die Behörde kann die Organe (Abs. 1) ferner ermächtigen, eine schriftliche Aufforderung zur Zahlung des Strafbetrages (Zahlungsaufforderung) entweder dem Beanstandeten zu übergeben oder, wenn keine bestimmte Person beanstandet wird, am Tatort zu hinterlassen. Die Zahlungsaufforderung hat die folgenden für die Zahlung des Strafbetrages maßgeblichen Daten als Text und als QRCode zu enthalten:
+- 1. die Bezeichnung des Überweisungsempfängers;
+- 2. die internationale Kontonummer (IBAN) und die internationale Bankleitzahl (BIC) des Überweisungsempfängers;
+- 3. eine Identifikationsnummer.
 (3) Die Behörde kann einem Organ (Abs. 1) die Ermächtigung entziehen, wenn sie dies für erforderlich erachtet.
-(4) Eine Organstrafverfügung hat die Tat, die Zeit und den Ort ihrer Begehung, den Strafbetrag und die Behörde, in deren Namen eingeschritten wurde, anzugeben. Falls ein Beleg gemäß Abs. 2 verwendet wird, hat das Organ zusätzlich jene Daten festzuhalten, die für eine allfällige Anzeigenerstattung an die Behörde erforderlich sind.
+(4) Eine Organstrafverfügung hat die Tat, die Zeit und den Ort ihrer Begehung, den Strafbetrag und die Behörde, in deren Namen eingeschritten wurde, anzugeben. Falls eine Zahlungsaufforderung gemäß Abs. 2 verwendet wird, hat das Organ zusätzlich jene Daten festzuhalten, die für eine allfällige Anzeigenerstattung an die Behörde erforderlich sind.
 (5) Die Gestaltung der für die Organstrafverfügung zu verwendenden Drucksorten, die Art ihrer Ausstellung und die Gebarung mit diesen Drucksorten sowie mit den eingehobenen Strafbeträgen sind durch Verordnung der Bundesregierung zu regeln.
 (5a) Das Organ (Abs. 1) kann von der Einhebung einer Geldstrafe mit Organstrafverfügung absehen, wenn die Bedeutung des strafrechtlich geschützten Rechtsgutes und die Intensität seiner Beeinträchtigung durch die Tat und das Verschulden des Beanstandeten gering sind; eine Anzeige an die Behörde ist in diesem Fall nicht zu erstatten. Das Organ kann jedoch den Beanstandeten in einem solchen Fall in geeigneter Weise auf die Rechtswidrigkeit seines Verhaltens aufmerksam machen.
-(6) Gegen die Organstrafverfügung ist kein Rechtsmittel zulässig. Verweigert der Beanstandete die Zahlung des Strafbetrages oder die Entgegennahme des Beleges (Abs. 2), so ist die Organstrafverfügung gegenstandslos. Die Unterlassung der Einzahlung mittels Beleges (Abs. 2) binnen einer Frist von zwei Wochen gilt als Verweigerung der Zahlung des Strafbetrages; der Lauf der Frist beginnt mit Ablauf des Tages, an dem der Beleg am Tatort hinterlassen oder dem Beanstandeten übergeben wurde. Im Fall der Verweigerung der Zahlung des Strafbetrages oder der Entgegennahme des Beleges (Abs. 2) ist die Anzeige an die Behörde zu erstatten. Als fristgerechte Einzahlung des Strafbetrages mittels Beleges (Abs. 2) gilt auch die Überweisung des einzuhebenden Strafbetrages oder eines höheren Betrages auf das im Beleg angegebene Konto, wenn der Überweisungsauftrag die automationsunterstützt lesbare, vollständige und richtige Identifikationsnummer des Beleges enthält und der Strafbetrag dem Konto des Überweisungsempfängers fristgerecht gutgeschrieben wird.
-(7) Wird der Strafbetrag nach Ablauf der in Abs. 6 bezeichneten Frist oder nicht mittels Beleges (Abs. 2) bezahlt und weist der Beschuldigte die Zahlung im Zuge des Verwaltungsstrafverfahrens nach, so ist der Strafbetrag zurückzuzahlen oder anzurechnen.
-(7a) Wird binnen der in Abs. 6 bezeichneten Frist mittels Beleges (Abs. 2) ein höherer Betrag als der durch die Organstrafverfügung eingehobene Strafbetrag eingezahlt, so ist ein Betrag in der Höhe des Differenzbetrages abzüglich zwei Euro zurückzuzahlen; übersteigt dieser Betrag zwei Euro nicht, hat keine Rückzahlung zu erfolgen.
-(8) Die Behörde kann die Organe (Abs. 1) ermächtigen, dem Beanstandeten zu gestatten, den einzuhebenden Strafbetrag auch in bestimmten fremden Währungen oder mit Scheck oder Kreditkarte zu entrichten. Wird der Strafbetrag mit Kreditkarte entrichtet, so ist der mit dem Kreditkartenunternehmen vereinbarte Abschlag von demjenigen zu tragen, dem die Geldstrafe gewidmet ist.
+(6) Gegen die Organstrafverfügung ist kein Rechtsmittel zulässig. Verweigert der Beanstandete die Zahlung des Strafbetrages oder die Entgegennahme der Zahlungsaufforderung (Abs. 2), so ist die Organstrafverfügung gegenstandslos. In diesem Fall hat das Organ (Abs. 1) Anzeige an die Behörde zu erstatten. Hat der Beanstandete die Zahlungsaufforderung entgegengenommen oder das Organ diese am Tatort hinterlassen, ist der Strafbetrag durch dessen Überweisung auf das angegebene Konto unter vollständiger und richtiger Angabe der Identifikationsnummer binnen einer Frist von zwei Wochen zu zahlen. Der Lauf der Frist beginnt mit Ablauf des Tages, an dem das Organ die Zahlungsaufforderung dem Beanstandeten übergeben oder am Tatort hinterlassen hat. Die Zahlung gilt als rechtzeitig, wenn der Strafbetrag oder ein höherer Betrag dem Konto des Überweisungsempfängers fristgerecht gutgeschrieben wird. Wird der Strafbetrag nicht rechtzeitig unter vollständiger und richtiger Angabe der Identifikationsnummer gezahlt, gilt die Zahlung des Strafbetrages als verweigert.
+(7) Wird der Strafbetrag nicht gemäß Abs. 6 gezahlt und weist der Beschuldigte die Zahlung im Zuge des Verwaltungsstrafverfahrens nach, so ist der Strafbetrag zurückzuzahlen oder anzurechnen. Wird der Strafbetrag gemäß Abs. 6 zwar nicht rechtzeitig, jedoch bevor die Behörde Verfahrenshandlungen gesetzt hat, gezahlt, hat die Behörde die Verfolgung zu unterlassen.
+(7a) Wird bei der Zahlung gemäß Abs. 6 oder Abs. 7 zweiter Satz ein höherer Betrag als der durch die Organstrafverfügung eingehobene Strafbetrag gezahlt, so ist ein Betrag in der Höhe des Differenzbetrages abzüglich vier Euro zurückzuzahlen; übersteigt dieser Betrag vier Euro nicht, ist er nicht zurückzuzahlen.
+(8) Die Behörde kann die Organe (Abs. 1) ermächtigen, dem Beanstandeten zu gestatten, den einzuhebenden Strafbetrag auch in bestimmten fremden Währungen oder mit bestimmten unbaren Zahlungsmitteln zu zahlen oder zahlen zu lassen. Bei einer Zahlung mit unbaren Zahlungsmitteln anfallende zusätzliche Kosten (wie Gebühren, Spesen oder Abschläge) sind von demjenigen zu tragen, dem die Geldstrafe gewidmet ist.
 (9) Die Organe des öffentlichen Sicherheitsdienstes sind zur Vornahme von Handlungen im Sinne der Abs. 1, 2 und 8 ermächtigt.
 
 ## § 52
@@ -620,10 +627,10 @@ Anstatt die Einstellung zu verfügen, kann die Behörde dem Beschuldigten im Fal
 (4) Liegen die Voraussetzungen des § 53b Abs. 2 zweiter Satz vor, darf der Aufschub oder die Unterbrechung des Strafvollzuges nicht bewilligt werden oder ist dessen bzw. deren Bewilligung von Amts wegen zu widerrufen.
 
 ## § 54b
-<!-- {"label":"§ 54b","id":"NOR40205657","since":"2019-01-01","amended_by":"BGBl. I Nr. 57/2018"} -->
+<!-- {"label":"§ 54b","id":"NOR40280812","since":"2026-10-17","amended_by":"BGBl. I Nr. 86/2026"} -->
 
 **Vollstreckung von Geldstrafen**
-§ 54b. (1) Rechtskräftig verhängte Geldstrafen oder sonstige in Geld bemessene Unrechtsfolgen sind binnen zwei Wochen nach Eintritt der Rechtskraft zu bezahlen. Erfolgt binnen dieser Frist keine Zahlung, kann sie unter Setzung einer angemessenen Frist von höchstens zwei Wochen eingemahnt werden. Nach Ablauf dieser Frist ist die Unrechtsfolge zu vollstrecken. Ist mit Grund anzunehmen, dass der Bestrafte zur Zahlung nicht bereit ist oder die Unrechtsfolge uneinbringlich ist, hat keine Mahnung zu erfolgen und ist sofort zu vollstrecken oder nach Abs. 2 vorzugehen.
+§ 54b. (1) Rechtskräftig verhängte Geldstrafen oder sonstige in Geld bemessene Unrechtsfolgen sind binnen zwei Wochen nach Eintritt der Rechtskraft zu zahlen. Erfolgt binnen dieser Frist keine Zahlung, kann sie unter Setzung einer angemessenen Frist von höchstens zwei Wochen eingemahnt werden. Nach Ablauf dieser Frist ist die Unrechtsfolge zu vollstrecken. Ist mit Grund anzunehmen, dass der Bestrafte zur Zahlung nicht bereit ist oder die Unrechtsfolge uneinbringlich ist, hat keine Mahnung zu erfolgen und ist sofort zu vollstrecken oder nach Abs. 2 vorzugehen.
 (1a) Im Fall einer Mahnung gemäß Abs. 1 ist ein pauschalierter Kostenbeitrag in der Höhe von fünf Euro zu entrichten. Der Kostenbeitrag fließt der Gebietskörperschaft zu, die den Aufwand der Behörde zu tragen hat.
 (1b) Als Grundlage für die Einbringung der vollstreckbar gewordenen Mahngebühr ist ein Rückstandsausweis auszufertigen, der den Namen und die Anschrift des Bestraften, den pauschalierten Kostenbeitrag und den Vermerk zu enthalten hat, dass der Kostenbeitrag vollstreckbar geworden ist. Der Rückstandsausweis ist Exekutionstitel im Sinne des § 1 der Exekutionsordnung, RGBl. Nr. 79/1896.
 (2) Soweit eine Geldstrafe uneinbringlich ist oder dies mit Grund anzunehmen ist, ist die dem ausstehenden Betrag entsprechende Ersatzfreiheitsstrafe zu vollziehen. Der Vollzug der Ersatzfreiheitsstrafe hat zu unterbleiben, soweit die ausstehende Geldstrafe erlegt wird. Darauf ist in der Aufforderung zum Strafantritt hinzuweisen.
@@ -732,7 +739,7 @@ Anstatt die Einstellung zu verfügen, kann die Behörde dem Beschuldigten im Fal
 (4) § 34a in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2018 dient der Umsetzung der Richtlinie 2016/343/EU über die Stärkung bestimmter Aspekte der Unschuldsvermutung und des Rechts auf Anwesenheit in der Verhandlung in Strafverfahren, ABl. Nr. L 65 vom 11.3.2016 S. 1.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40270758","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 69","id":"NOR40280813","since":"2026-10-17","amended_by":"BGBl. I Nr. 86/2026"} -->
 
 **Inkrafttreten**
 § 69. (1) § 50 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 867/1992 tritt mit 1. Jänner 1993 in Kraft.
@@ -766,6 +773,7 @@ Anstatt die Einstellung zu verfügen, kann die Behörde dem Beschuldigten im Fal
 (22) § 42 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2023 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
 (23) § 33 Abs. 2, § 36 Abs. 1 dritter Satz und § 68 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (24) § 34a Abs. 2 und 3 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
+(25) § 24, § 47 Abs. 1, § 48 Z 1, § 49a Abs. 2 bis 10, § 50 Abs. 2, 4 und 6 bis 8 und § 54b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2026 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40206172","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->

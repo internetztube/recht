@@ -98,28 +98,29 @@ language_status: "official"
 § 12. Die Vorschriften dieses Bundesgesetzes über die Beteiligten sind auch auf deren gesetzliche Vertreter und Bevollmächtigte zu beziehen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40205604","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
+<!-- {"label":"§ 13","id":"NOR40280794","since":"2026-10-17","amended_by":"BGBl. I Nr. 86/2026"} -->
 
 **3. Abschnitt: Verkehr zwischen Behörden und Beteiligten**
 **Anbringen**
-§ 13. (1) Soweit in den Verwaltungsvorschriften nicht anderes bestimmt ist, können Anträge, Gesuche, Anzeigen, Beschwerden und sonstige Mitteilungen bei der Behörde schriftlich, mündlich oder telefonisch eingebracht werden. Rechtsmittel und Anbringen, die an eine Frist gebunden sind oder durch die der Lauf einer Frist bestimmt wird, sind schriftlich einzubringen. Erscheint die telefonische Einbringung eines Anbringens der Natur der Sache nach nicht tunlich, so kann die Behörde dem Einschreiter auftragen, es innerhalb einer angemessenen Frist schriftlich oder mündlich einzubringen.
-(2) Schriftliche Anbringen können der Behörde in jeder technisch möglichen Form übermittelt werden, mit E-Mail jedoch nur insoweit, als für den elektronischen Verkehr zwischen der Behörde und den Beteiligten nicht besondere Übermittlungsformen vorgesehen sind. Etwaige technische Voraussetzungen oder organisatorische Beschränkungen des elektronischen Verkehrs zwischen der Behörde und den Beteiligten sind im Internet bekanntzumachen.
+§ 13. (1) Anträge, Gesuche, Anzeigen, Beschwerden und sonstige Mitteilungen können bei der Behörde, soweit in den Verwaltungsvorschriften nicht anderes bestimmt ist, schriftlich oder in gesprochener Form eingebracht werden. Rechtsmittel und Anbringen, die an eine Frist gebunden sind oder durch die der Lauf einer Frist bestimmt wird, sind schriftlich einzubringen.
+(2) Schriftliche Anbringen können der Behörde in jeder technisch möglichen Form übermittelt werden, mit E-Mail jedoch nur insoweit, als für den elektronischen Verkehr zwischen der Behörde und den Beteiligten nicht besondere Übermittlungsformen vorgesehen sind. Anbringen in gesprochener Form können der Behörde, soweit in den Verwaltungsvorschriften nicht anderes bestimmt ist, mündlich, telefonisch oder in den für den elektronischen Verkehr zwischen der Behörde und den Beteiligten vorgesehenen Übermittlungsformen übermittelt werden. Erscheint die telefonische oder elektronische Übermittlung eines Anbringens in gesprochener Form der Natur der Sache nach nicht tunlich, kann die Behörde dem Einschreiter auftragen, das Anbringen innerhalb einer angemessenen Frist mündlich zu übermitteln oder schriftlich einzubringen. Etwaige technische Voraussetzungen oder organisatorische Beschränkungen des elektronischen Verkehrs zwischen der Behörde und den Beteiligten sind im Internet unter der Adresse der Behörde bekanntzumachen.
+(2a) Stellt die Behörde für die Übermittlung von Anbringen im elektronischen Verkehr ein automatisiertes Dialogsystem zur Verfügung, hat sie den Einschreiter zu Beginn dieses elektronischen Verkehrs über die sonstigen Möglichkeiten des Verkehrs mit der Behörde zu informieren.
 (3) Mängel schriftlicher Anbringen ermächtigen die Behörde nicht zur Zurückweisung. Die Behörde hat vielmehr von Amts wegen unverzüglich deren Behebung zu veranlassen und kann dem Einschreiter die Behebung des Mangels innerhalb einer angemessenen Frist mit der Wirkung auftragen, dass das Anbringen nach fruchtlosem Ablauf dieser Frist zurückgewiesen wird. Wird der Mangel rechtzeitig behoben, so gilt das Anbringen als ursprünglich richtig eingebracht.
 (4) Bei Zweifeln über die Identität des Einschreiters oder die Authentizität eines Anbringens gilt Abs. 3 mit der Maßgabe sinngemäß, dass das Anbringen nach fruchtlosem Ablauf der Frist als zurückgezogen gilt.
-(5) Die Behörde ist nur während der Amtsstunden verpflichtet, schriftliche Anbringen entgegenzunehmen oder Empfangsgeräte empfangsbereit zu halten, und, außer bei Gefahr im Verzug, nur während der für den Parteienverkehr bestimmten Zeit verpflichtet, mündliche oder telefonische Anbringen entgegenzunehmen. Die Amtsstunden und die für den Parteienverkehr bestimmte Zeit sind im Internet und an der Amtstafel bekanntzumachen.
+(5) Die Behörde ist nur während der Amtsstunden verpflichtet, schriftliche Anbringen entgegenzunehmen oder Empfangsgeräte empfangsbereit zu halten, und, außer bei Gefahr im Verzug, nur während der für den Parteienverkehr bestimmten Zeit verpflichtet, mündliche oder telefonische Anbringen entgegenzunehmen. Die Amtsstunden und die für den Parteienverkehr bestimmte Zeit sind im Internet unter der Adresse der Behörde und an der Amtstafel bekanntzumachen.
 (6) Die Behörde ist nicht verpflichtet, Anbringen, die sich auf keine bestimmte Angelegenheit beziehen, in Behandlung zu nehmen.
 (7) Anbringen können in jeder Lage des Verfahrens zurückgezogen werden.
 (8) Der verfahrenseinleitende Antrag kann in jeder Lage des Verfahrens bis zu einer allfälligen Schließung des Ermittlungsverfahrens (§ 39 Abs. 3) geändert werden. Durch die Antragsänderung darf die Sache ihrem Wesen nach nicht geändert und die sachliche und örtliche Zuständigkeit nicht berührt werden.
-(9) (Anm.: aufgehoben durch BGBl. I Nr. 10/2004)
+(Anm.: Abs. 9 aufgehoben durch BGBl. I Nr. 10/2004)
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR12063000","since":"1991-02-01"} -->
+<!-- {"label":"§ 13a","id":"NOR40280795","since":"2026-10-17","amended_by":"BGBl. I Nr. 86/2026"} -->
 
 **Rechtsbelehrung**
-§ 13a. Die Behörde hat Personen, die nicht durch berufsmäßige Parteienvertreter vertreten sind, die zur Vornahme ihrer Verfahrenshandlungen nötigen Anleitungen in der Regel mündlich zu geben und sie über die mit diesen Handlungen oder Unterlassungen unmittelbar verbundenen Rechtsfolgen zu belehren.
+§ 13a. Die Behörde hat Personen, die nicht durch berufsmäßige Parteienvertreter vertreten sind, in möglichst einfacher Sprache die zur Vornahme ihrer Verfahrenshandlungen nötigen Anleitungen in der Regel mündlich zu geben und sie über die mit diesen Handlungen oder Unterlassungen unmittelbar verbundenen Rechtsfolgen zu belehren. Im elektronischen Verkehr über ein automatisiertes Dialogsystem kann die Behörde auch durch dieses System anleiten und belehren.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40095819","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
+<!-- {"label":"§ 14","id":"NOR40280796","since":"2026-10-17","amended_by":"BGBl. I Nr. 86/2026"} -->
 
 **Niederschriften**
 § 14. (1) Mündliche Anbringen von Beteiligten sind erforderlichenfalls ihrem wesentlichen Inhalt nach in einer Niederschrift festzuhalten. Niederschriften über Verhandlungen (Verhandlungsschriften) sind derart abzufassen, daß bei Weglassung alles nicht zur Sache Gehörigen der Verlauf und Inhalt der Verhandlung richtig und verständlich wiedergegeben wird.
@@ -129,7 +130,7 @@ language_status: "official"
 (Anm.: Z 3 aufgehoben durch BGBl. I Nr. 5/2008)
 (3) Die Niederschrift ist den vernommenen oder sonst beigezogenen Personen, wenn sie nicht darauf verzichten, zur Durchsicht vorzulegen oder vorzulesen; wenn ein Schallträger verwendet (Abs. 7) oder die Niederschrift elektronisch erstellt wird, kann ihr Inhalt auch auf andere Weise wiedergegeben werden. Der Leiter der Amtshandlung kann auch ohne Verzicht von einer Wiedergabe absehen; die beigezogenen Personen können diesfalls bis zum Schluß der Amtshandlung die Zustellung einer Ausfertigung verlangen und binnen zwei Wochen ab Zustellung Einwendungen wegen behaupteter Unvollständigkeit oder Unrichtigkeit der Niederschrift erheben.
 (4) In dem einmal Niedergeschriebenen darf nichts Erhebliches ausgelöscht, zugesetzt oder verändert werden. Durchgestrichene Stellen sollen noch lesbar bleiben. Erhebliche Zusätze oder Einwendungen der beigezogenen Personen wegen behaupteter Unvollständigkeit oder Unrichtigkeit der Niederschrift sind in einen Nachtrag aufzunehmen und gesondert zu unterfertigen.
-(5) Die Niederschrift ist vom Leiter der Amtshandlung und den beigezogenen Personen zu unterschreiben; bei Amtshandlungen, denen mehr als drei Beteiligte beigezogen wurden, genügt es jedoch, wenn die Niederschrift von der Partei, die den verfahrenseinleitenden Antrag gestellt hat, und zwei weiteren Beteiligten, in Abwesenheit dieser Partei von mindestens drei Beteiligten, sowie von den sonstigen beigezogenen Personen unterschrieben wird. Kann dem nicht entsprochen werden, so sind die dafür maßgeblichen Gründe in der Niederschrift festzuhalten. Wird die Niederschrift elektronisch erstellt, so kann an die Stelle der Unterschriften des Leiters der Amtshandlung und der beigezogenen Personen ein Verfahren zum Nachweis der Identität (§ 2 Z 1 E-GovG) des Leiters der Amtshandlung und der Authentizität (§ 2 Z 5 E-GovG) der Niederschrift treten.
+(5) Die Niederschrift ist vom Leiter der Amtshandlung und den beigezogenen Personen zu unterschreiben; bei Amtshandlungen, denen mehr als drei Beteiligte beigezogen wurden, genügt es jedoch, wenn die Niederschrift von der Partei, die den verfahrenseinleitenden Antrag gestellt hat, und zwei weiteren Beteiligten, in Abwesenheit dieser Partei von mindestens drei Beteiligten, sowie von den sonstigen beigezogenen Personen unterschrieben wird. Kann dem nicht entsprochen werden, so sind die dafür maßgeblichen Gründe in der Niederschrift festzuhalten. Wird die Niederschrift elektronisch erstellt, so kann an die Stelle der Unterschriften des Leiters der Amtshandlung und der beigezogenen Personen ein Verfahren zum Nachweis der Identität (§ 2 Z 1 des EGovernment-Gesetzes – EGovG, BGBl. I Nr. 10/2004) des Leiters der Amtshandlung und der Authentizität (§ 2 Z 5 E-GovG) der Niederschrift treten.
 (6) Den beigezogenen Personen ist auf Verlangen eine Ausfertigung der Niederschrift auszufolgen oder zuzustellen.
 (7) Die Niederschrift oder Teile davon können unter Verwendung eines Schallträgers oder in Kurzschrift aufgenommen werden. Die Angaben gemäß Abs. 2, die Feststellung, daß für die übrigen Teile der Niederschrift ein Schallträger verwendet wird, und die Tatsache der Verkündung eines mündlichen Bescheides sind in Vollschrift festzuhalten. Die Aufzeichnung und die in Kurzschrift aufgenommenen Teile der Niederschrift sind unverzüglich in Vollschrift zu übertragen. Die beigezogenen Personen können bis zum Schluß der Amtshandlung die Zustellung einer Ausfertigung der Übertragung verlangen und binnen zwei Wochen ab Zustellung Einwendungen wegen behaupteter Unvollständigkeit oder Unrichtigkeit der Übertragung erheben. Wird eine solche Zustellung beantragt, so darf die Aufzeichnung frühestens einen Monat nach Ablauf der Einwendungsfrist, ansonsten frühestens einen Monat nach erfolgter Übertragung gelöscht werden.
 (Anm.: Abs. 8 aufgehoben durch BGBl. I Nr. 10/2004)
@@ -140,11 +141,12 @@ language_status: "official"
 § 15. Soweit nicht Einwendungen erhoben wurden, liefert eine gemäß § 14 aufgenommene Niederschrift über den Verlauf und den Gegenstand der betreffenden Amtshandlung vollen Beweis. Der Gegenbeweis der Unrichtigkeit des bezeugten Vorganges bleibt zulässig.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40095820","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
+<!-- {"label":"§ 16","id":"NOR40280797","since":"2026-10-17","amended_by":"BGBl. I Nr. 86/2026"} -->
 
 **Aktenvermerke**
 § 16. (1) Amtliche Wahrnehmungen, mündliche oder telefonische Anbringen oder sonstige Mitteilungen an die Behörde, mündliche oder telefonische Belehrungen, Aufforderungen, Anordnungen und sonstige Äußerungen, schließlich Umstände, die nur für den inneren Dienst der Behörde in Betracht kommen, sind, wenn nicht anderes bestimmt ist und kein Anlass zur Aufnahme einer Niederschrift besteht, erforderlichenfalls in einem Aktenvermerk kurz festzuhalten.
 (2) Der Aktenvermerk ist vom Amtsorgan unter Beisetzung des Datums zu unterschreiben; wurde der Aktenvermerk elektronisch erstellt, kann an die Stelle dieser Unterschrift ein Verfahren zum Nachweis der Identität (§ 2 Z 1 E-GovG) des Amtsorgans und der Authentizität (§ 2 Z 5 E-GovG) des Aktenvermerks treten.
+(3) Bei Anbringen im elektronischen Verkehr über ein automatisiertes Dialogsystem und bei Rechtsbelehrungen gemäß § 13a hat die Behörde den gesamten Inhalt des elektronischen Verkehrs in einem Verfahren zum Nachweis der Authentizität (§ 2 Z 5 EGovG) dieses Inhalts zu speichern. Die gespeicherten Daten gelten als Aktenvermerk gemäß Abs. 2. Das Anbringen und die gespeicherten Daten sind dem Einschreiter unverzüglich zu übermitteln oder im elektronischen Verkehr zugänglich zu machen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40148215","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
@@ -162,14 +164,30 @@ language_status: "official"
 § 17a. Blinden oder hochgradig sehbehinderten Beteiligten, die eines Vertreters entbehren, hat die Behörde auf Verlangen den Inhalt von Akten oder Aktenteilen durch Verlesung oder nach Maßgabe der vorhandenen technischen Möglichkeiten in sonst geeigneter Weise zur Kenntnis zu bringen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40095822","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
+<!-- {"label":"§ 18","id":"NOR40280798","since":"2026-10-17","amended_by":"BGBl. I Nr. 86/2026"} -->
 
 **Erledigungen**
 § 18. (1) Die Behörde hat die Sache möglichst zweckmäßig, rasch, einfach und kostensparend zu erledigen und den wesentlichen Inhalt der Amtshandlung erforderlichenfalls in einer Niederschrift oder einem Aktenvermerk festzuhalten.
 (2) Erledigungen haben jedenfalls schriftlich zu ergehen, wenn dies in den Verwaltungsvorschriften ausdrücklich angeordnet ist oder von der Partei verlangt wird.
 (3) Schriftliche Erledigungen sind vom Genehmigungsberechtigten mit seiner Unterschrift zu genehmigen; wurde die Erledigung elektronisch erstellt, kann an die Stelle dieser Unterschrift ein Verfahren zum Nachweis der Identität (§ 2 Z 1 E-GovG) des Genehmigenden und der Authentizität (§ 2 Z 5 E-GovG) der Erledigung treten.
-(4) Jede schriftliche Ausfertigung hat die Bezeichnung der Behörde, das Datum der Genehmigung und den Namen des Genehmigenden zu enthalten. Ausfertigungen in Form von elektronischen Dokumenten müssen mit einer Amtssignatur (§ 19 E-GovG) versehen sein; Ausfertigungen in Form von Ausdrucken von mit einer Amtssignatur versehenen elektronischen Dokumenten oder von Kopien solcher Ausdrucke brauchen keine weiteren Voraussetzungen zu erfüllen. Sonstige Ausfertigungen haben die Unterschrift des Genehmigenden zu enthalten; an die Stelle dieser Unterschrift kann die Beglaubigung der Kanzlei treten, dass die Ausfertigung mit der Erledigung übereinstimmt und die Erledigung gemäß Abs. 3 genehmigt worden ist. Das Nähere über die Beglaubigung wird durch Verordnung geregelt.
+(4) Jede schriftliche Ausfertigung hat die Bezeichnung der Behörde und das Datum der Genehmigung zu enthalten. Ausfertigungen in Form von elektronischen Dokumenten müssen mit einer Amtssignatur (§ 19 E-GovG) versehen sein; Ausfertigungen in Form von Ausdrucken von mit einer Amtssignatur versehenen elektronischen Dokumenten oder von Kopien solcher Ausdrucke brauchen keine weiteren Voraussetzungen zu erfüllen. Sonstige Ausfertigungen haben den Namen und die Unterschrift des Genehmigenden zu enthalten; an die Stelle dieser Unterschrift kann die Beglaubigung der Kanzlei treten, dass die Ausfertigung mit der Erledigung übereinstimmt und die Erledigung gemäß Abs. 3 genehmigt worden ist. Das Nähere über die Beglaubigung wird durch Verordnung geregelt.
 (5) Für Bescheide gilt der III. Teil, für Ladungsbescheide überdies § 19.
+
+## § 18a
+<!-- {"label":"§ 18a","id":"NOR40280804","since":"2026-10-17","amended_by":"BGBl. I Nr. 86/2026"} -->
+
+**Vollständig automatisierte schriftliche Erledigungen**
+§ 18a. (1) Soweit in den Verwaltungsvorschriften nicht anderes bestimmt ist, kann die sachlich in Betracht kommende oberste Behörde durch Verordnung Sachen bestimmen, in denen vollständig automatisierte schriftliche Erledigungen zulässig sind. Soweit eine solche Verordnung nicht besteht und in den Verwaltungsvorschriften nicht anderes bestimmt ist, kann die Behörde durch Verordnung Sachen nach dem ersten Satz bestimmen. Vollständig automatisierte schriftliche Erledigungen gemäß dem IV. Teil sind von der bestimmten Sache nicht erfasst.
+(2) Die Sache muss im Hinblick auf den maßgeblichen Sachverhalt, die zu lösenden Rechtsfragen und den Stand der Technik für eine vollständig automatisierte schriftliche Erledigung geeignet sein. In einer Sache, deren Erledigung auf besonderen Kategorien personenbezogener Daten gemäß Art. 9 Abs. 1 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung – DSGVO), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 74 vom 04.03.2021 S. 35, beruht, muss die Verarbeitung dieser Daten gemäß Art. 9 Abs. 2 lit. a oder g DSGVO zulässig sein.
+(3) Vollständig automatisierte schriftliche Erledigungen gemäß Abs. 1 bedürfen keiner Genehmigung (§ 18 Abs. 3). Jede schriftliche Ausfertigung hat eine Amtssignatur (§ 19 EGovG) zu enthalten. Darüber hinaus hat die Ausfertigung die Bezeichnung der Behörde, das Datum der Erledigung und den Hinweis zu enthalten, dass es sich um eine vollständig automatisierte Erledigung handelt.
+(4) Eine vollständig automatisierte schriftliche Erledigung ist nur zulässig, wenn durch technische und organisatorische Maßnahmen sichergestellt ist, dass der Behörde ein bestimmender Einfluss auf den Vorgang der vollständig automatisierten schriftlichen Erledigung zukommt. Jedenfalls erforderlich sind
+- 1. die hinreichende technische Nachvollziehbarkeit des eingesetzten Systems,
+- 2. eine von einer sachlich zuständigen Behörde oder einer sachlich in Betracht kommenden Oberbehörde vor dem Einsatz des Systems durchgeführte und dokumentierte Testphase,
+- 3. die Möglichkeit der Behörde, in den Vorgang der vollständig automatisierten schriftlichen Erledigung einzugreifen, und
+- 4. laufende Kontrollen, die
+  - a) die Rechtmäßigkeit der vollständig automatisierten schriftlichen Erledigungen gewährleisten und
+  - b) eine effektive Anwendung des § 68 Abs. 2a ermöglichen.
+(5) Die Behörde hat jene Sachen gemäß Abs. 1, die sie in ihrem Wirkungsbereich vollständig automatisiert schriftlich erledigt, und die in Art. 13 Abs. 2 lit. f DSGVO genannten Informationen über das Bestehen einer automatisierten Entscheidungsfindung im Internet unter der Adresse der Behörde bekanntzumachen. Eine vollständig automatisierte schriftliche Erledigung ist nur in Verfahren zulässig, die nach der Bekanntmachung gemäß dem ersten Satz eingeleitet werden.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40148216","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
@@ -544,18 +562,34 @@ language_status: "official"
 § 55a. Soweit dies für die Durchführung des Ermittlungsverfahrens erforderlich und nicht unverhältnismäßig ist, kann die Behörde die Kriminalpolizei, die Staatsanwaltschaften und die Gerichte um die Übermittlung von nach der Strafprozessordnung 1975 – StPO, BGBl. Nr. 631/1975, ermittelten personenbezogenen Daten ersuchen und die ihr übermittelten personenbezogenen Daten verarbeiten. Ein solches Ersuchen hat alle erforderlichen Angaben, einschließlich des Zwecks der Datenverarbeitung, zu enthalten und ist zu begründen. Dem Ersuchen ist ehestmöglich zu entsprechen oder es sind entgegenstehende Hindernisse unverzüglich bekannt zu geben.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12066813","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 56","id":"NOR40280799","since":"2026-10-17","amended_by":"BGBl. I Nr. 86/2026"} -->
 
 **III. Teil: Bescheide**
 **Erlassung von Bescheiden**
-§ 56. Der Erlassung eines Bescheides hat, wenn es sich nicht um eine Ladung (§ 19) oder einen Bescheid nach § 57 handelt, die Feststellung des maßgebenden Sachverhaltes, soweit er nicht von vornherein klar gegeben ist, nach den §§ 37 und 39 voranzugehen.
+§ 56. Der Erlassung eines Bescheides hat, wenn es sich nicht um eine Ladung (§ 19) oder einen Bescheid nach § 57 oder § 57a handelt, die Feststellung des maßgebenden Sachverhaltes, soweit er nicht von vornherein klar gegeben ist, nach den §§ 37 und 39 voranzugehen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12063047","since":"1991-02-01"} -->
+<!-- {"label":"§ 57","id":"NOR40280800","since":"2026-10-17","amended_by":"BGBl. I Nr. 86/2026"} -->
 
 § 57. (1) Wenn es sich um die Vorschreibung von Geldleistungen nach einem gesetzlich, statutarisch oder tarifmäßig feststehenden Maßstab oder bei Gefahr im Verzug um unaufschiebbare Maßnahmen handelt, ist die Behörde berechtigt, einen Bescheid auch ohne vorausgegangenes Ermittlungsverfahren zu erlassen.
-(2) Gegen einen nach Abs. 1 erlassenen Bescheid kann bei der Behörde, die den Bescheid erlassen hat, binnen zwei Wochen Vorstellung erhoben werden. Die Vorstellung hat nur dann aufschiebende Wirkung, wenn sie gegen die Vorschreibung einer Geldleistung gerichtet ist.
+(2) Gegen einen nach Abs. 1 erlassenen Bescheid kann bei der Behörde, die den Bescheid erlassen hat, binnen zwei Wochen Vorstellung erhoben werden, soweit es sich nicht um einen Bescheid gemäß § 18a handelt. Die Vorstellung hat nur dann aufschiebende Wirkung, wenn sie gegen die Vorschreibung einer Geldleistung gerichtet ist.
 (3) Die Behörde hat binnen zwei Wochen nach Einlangen der Vorstellung das Ermittlungsverfahren einzuleiten, widrigenfalls der angefochtene Bescheid von Gesetzes wegen außer Kraft tritt. Auf Verlangen der Partei ist das Außerkrafttreten des Bescheides schriftlich zu bestätigen.
+
+## § 57a
+<!-- {"label":"§ 57a","id":"NOR40280805","since":"2026-10-17","amended_by":"BGBl. I Nr. 86/2026"} -->
+
+§ 57a. (1) Wenn
+- 1. die Verwaltungsvorschriften bestimmen, dass ein Verfahren ohne Antrag eingeleitet werden kann,
+- 2. das Verfahren nur mit einer Partei zu führen ist und
+- 3. die Behörde automationsunterstützt Kenntnis von sämtlichen Umständen erlangen kann, die den Rechtsanspruch der Partei betreffen,
+ist die Behörde berechtigt, einen Bescheid auch ohne vorausgegangenes Ermittlungsverfahren zu erlassen.
+(2) Gegen einen gemäß Abs. 1 erlassenen Bescheid kann bei der Behörde, die den Bescheid erlassen hat, binnen zwei Wochen Vorstellung erhoben werden. Der angefochtene Bescheid tritt durch die Vorstellung außer Kraft. Auf die Erlassung eines neuen Bescheides sind Abs. 1 und, wenn es sich beim angefochtenen Bescheid um einen Bescheid gemäß § 18a handelt, § 18a nicht anzuwenden.
+(3) Die Behörde hat jene Sachen, in denen sie in ihrem Wirkungsbereich gemäß Abs. 1 Bescheide ohne vorausgegangenes Ermittlungsverfahren erlässt, im Internet unter der Adresse der Behörde bekanntzumachen.
+
+## § 57b
+<!-- {"label":"§ 57b","id":"NOR40280806","since":"2026-10-17","amended_by":"BGBl. I Nr. 86/2026"} -->
+
+§ 57b. Soweit es sich nicht um einen Bescheid gemäß § 57a handelt, kann gegen einen Bescheid gemäß § 18a bei der Behörde, die den Bescheid erlassen hat, binnen zwei Wochen Vorstellung erhoben werden. Der angefochtene Bescheid tritt durch die Vorstellung außer Kraft. Auf die Erlassung eines neuen Bescheides sind die §§ 18a und 57 nicht anzuwenden.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR12063048","since":"1991-02-01"} -->
@@ -591,12 +625,12 @@ language_status: "official"
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 158/1998)
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12063053","since":"1991-02-01"} -->
+<!-- {"label":"§ 62","id":"NOR40280801","since":"2026-10-17","amended_by":"BGBl. I Nr. 86/2026"} -->
 
 § 62. (1) Wenn in den Verwaltungsvorschriften nicht anderes bestimmt ist, können Bescheide sowohl schriftlich als auch mündlich erlassen werden.
 (2) Der Inhalt und die Verkündung eines mündlichen Bescheides ist, wenn die Verkündung bei einer mündlichen Verhandlung erfolgt, am Schluß der Verhandlungsschrift, in anderen Fällen in einer besonderen Niederschrift zu beurkunden.
 (3) Eine schriftliche Ausfertigung des mündlich verkündeten Bescheides ist den bei der Verkündung nicht anwesenden und jenen Parteien zuzustellen, die spätestens drei Tage nach der Verkündung eine Ausfertigung verlangen; über dieses Recht ist die Partei bei Verkündung des mündlichen Bescheides zu belehren.
-(4) Schreib- und Rechenfehler oder diesen gleichzuhaltende, offenbar auf einem Versehen oder offenbar ausschließlich auf technisch mangelhaftem Betrieb einer automationsunterstützten Datenverarbeitungsanlage beruhende Unrichtigkeiten in Bescheiden kann die Behörde jederzeit von Amts wegen berichtigen.
+(4) Schreib- und Rechenfehler oder diesen gleichzuhaltende, offenbar auf einem Versehen oder offenbar ausschließlich auf technisch mangelhaftem Betrieb einer elektronischen Datenverarbeitungsanlage beruhende Unrichtigkeiten in Bescheiden kann die Behörde jederzeit von Amts wegen berichtigen.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40148227","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
@@ -641,13 +675,14 @@ language_status: "official"
 § 67. Der III. Teil gilt auch für die Bescheide der Berufungsbehörde, doch ist der Spruch auch dann zu begründen, wenn dem Berufungsantrag stattgegeben wird.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40148229","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 68","id":"NOR40280802","since":"2026-10-17","amended_by":"BGBl. I Nr. 86/2026"} -->
 
 **2. Abschnitt: Sonstige Abänderung von Bescheiden**
 **Abänderung und Behebung von Amts wegen**
-§ 68. (1) Anbringen von Beteiligten, die außer den Fällen der §§ 69 und 71 die Abänderung eines der Berufung nicht oder nicht mehr unterliegenden Bescheides begehren, sind, wenn die Behörde nicht den Anlaß zu einer Verfügung gemäß den Abs. 2 bis 4 findet, wegen entschiedener Sache zurückzuweisen.
+§ 68. (1) Anbringen von Beteiligten, die außer den Fällen der §§ 69 und 71 die Abänderung eines der Berufung nicht oder nicht mehr unterliegenden Bescheides begehren, sind, wenn die Behörde nicht den Anlass zu einer Verfügung gemäß den Abs. 2 bis 4 findet, wegen entschiedener Sache zurückzuweisen.
 (2) Von Amts wegen können Bescheide, aus denen niemandem ein Recht erwachsen ist, sowohl von der Behörde, die den Bescheid erlassen hat, als auch in Ausübung des Aufsichtsrechtes von der sachlich in Betracht kommenden Oberbehörde aufgehoben oder abgeändert werden.
-(3) Andere Bescheide kann die Behörde, die den Bescheid in letzter Instanz erlassen hat, oder die sachlich in Betracht kommende Oberbehörde im öffentlichen Interesse insoweit abändern, als dies zur Beseitigung von das Leben oder die Gesundheit von Menschen gefährdenden Mißständen oder zur Abwehr schwerer volkswirtschaftlicher Schädigungen notwendig und unvermeidlich ist. In allen Fällen hat die Behörde mit möglichster Schonung erworbener Rechte vorzugehen.
+(2a) Von Amts wegen können Bescheide gemäß § 18a sowohl von der Behörde, die den Bescheid erlassen hat, als auch in Ausübung des Aufsichtsrechtes von der sachlich in Betracht kommenden Oberbehörde innerhalb von zwei Monaten nach ihrer Erlassung aufgehoben oder abgeändert werden. Dabei hat die Behörde mit möglichster Schonung erworbener Rechte vorzugehen. Auf die Erlassung eines neuen Bescheides ist § 18a nicht anzuwenden.
+(3) Andere Bescheide kann die Behörde, die den Bescheid in letzter Instanz erlassen hat, oder die sachlich in Betracht kommende Oberbehörde im öffentlichen Interesse insoweit abändern, als dies zur Beseitigung von das Leben oder die Gesundheit von Menschen gefährdenden Missständen oder zur Abwehr schwerer volkswirtschaftlicher Schädigungen notwendig und unvermeidlich ist. In allen Fällen hat die Behörde mit möglichster Schonung erworbener Rechte vorzugehen.
 (4) Außerdem können Bescheide von Amts wegen in Ausübung des Aufsichtsrechtes von der sachlich in Betracht kommenden Oberbehörde als nichtig erklärt werden, wenn der Bescheid
 - 1. von einer unzuständigen Behörde oder von einer nicht richtig zusammengesetzten Kollegialbehörde erlassen wurde,
 - 2. einen strafgesetzwidrigen Erfolg herbeiführen würde,
@@ -784,7 +819,7 @@ language_status: "official"
 § 81. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40272703","since":"2025-12-13","amended_by":"BGBl. I Nr. 82/2025"} -->
+<!-- {"label":"§ 82","id":"NOR40280803","since":"2026-10-17","amended_by":"BGBl. I Nr. 86/2026"} -->
 
 **Inkrafttreten**
 § 82. (1) § 78 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 866/1992 tritt mit 1. Jänner 1993 in Kraft.
@@ -827,6 +862,8 @@ language_status: "official"
 (27) Für das Inkrafttreten der durch das Bundesgesetz BGBl. I Nr. 82/2025 geschaffenen Rechtslage und den Übergang zu dieser gilt Folgendes:
 - 1. § 39a Abs. 1, § 44a Abs. 1, § 44b Abs. 1 und 3, § 44d Abs. 3, § 44e Abs. 3, § 44f Abs. 1 letzter Satz und Abs. 2 erster Satz, § 44g zweiter und dritter Satz, § 52 Abs. 2, die Absatzbezeichnung des § 52 Abs. 3 und § 76 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2025 treten mit 1. Jänner 2026 in Kraft. Gleichzeitig tritt § 44a Abs. 3 letzter Satz außer Kraft. Diese Rechtslage ist auf zum genannten Zeitpunkt anhängige Verfahren nicht anzuwenden, wenn bereits eine Kundmachung des Antrages oder der Anträge gemäß § 44a Abs. 1 erfolgt ist.
 - 2. Die Verfügbarkeit der Verlautbarung im Rechtsinformationssystem des Bundes gemäß § 41 Abs. 1 Z 1, § 44a Abs. 3 erster Satz, § 44c Abs. 1, § 44d Abs. 1 und § 44f Abs. 1 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2025 ist vom Bundeskanzler im Bundesgesetzblatt I kundzumachen. Mit dem Ablauf des Tages dieser Kundmachung treten § 41 Abs. 1, § 44a Abs. 2 Z 4 und Abs. 3 erster Satz, § 44c Abs. 1, § 44d Abs. 1 und § 44f Abs. 1 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2025 in Kraft. Gleichzeitig tritt § 44g erster Satz außer Kraft. Diese Rechtslage ist auf zum genannten Zeitpunkt anhängige Verfahren nicht anzuwenden, wenn bereits eine Kundmachung des Antrages oder der Anträge gemäß § 44a Abs. 1 in einer vor diesem Zeitpunkt maßgeblichen Fassung erfolgt ist.
+(28) § 44f Abs. 1 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2025 tritt zum in § 82 Abs. 27 Z 2 zweiter Satz angegebenen Zeitpunkt mit der Maßgabe in Kraft, dass die Wortfolge „gemäß § 44a Abs. 3 zu verlautbaren, daß“ durch die Wortfolge „im Rechtsinformationssystem des Bundes zu verlautbaren, dass“ ersetzt wird.
+(29) § 13 Abs. 1 bis 2a und 5, § 13a, § 14 Abs. 5, § 16 Abs. 3, § 18 Abs. 4, § 18a samt Überschrift, § 56, § 57 Abs. 2, § 57a, § 57b, § 62 Abs. 4 und § 68 Abs. 1, 2a und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2026 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR40095853","since":"2008-01-05"} -->
