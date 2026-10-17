@@ -814,7 +814,7 @@ Insbesondere sollen sie
 (Anm.: Abs. 7 Vollziehungsklausel)
 
 ## Art. 3 § 25
-<!-- {"label":"Art. 3 § 25","id":"NOR40278483","since":"2026-07-02","amended_by":"BGBl. I Nr. 45/2026"} -->
+<!-- {"label":"Art. 3 § 25","id":"NOR40280787","since":"2026-10-17","amended_by":"BGBl. I Nr. 85/2026"} -->
 
 **Artikel III**
 **Übergangs- und Schlußbestimmungen**
@@ -852,6 +852,7 @@ Insbesondere sollen sie
 (30) § 22c und § 22d Abs. 2 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
 (31) § 22g samt Überschrift in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft; gleichzeitig tritt § 20 samt Überschrift außer Kraft.
 (32) § 14 Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2026 tritt mit 1. September 2026 in Kraft.
+(32) § 10 Abs. 1d in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2026 tritt mit 01.09.2026 in Kraft.
 
 ## Art. 3 § 25a
 <!-- {"label":"Art. 3 § 25a","id":"NOR40264120","since":"2024-07-19","amended_by":"BGBl. I Nr. 98/2024"} -->
