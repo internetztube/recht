@@ -18,7 +18,7 @@ language_status: "official"
 § 1. Zur Herbeiführung eines Lastenausgleiches im Interesse der Familie werden die nach diesem Bundesgesetz vorgesehenen Leistungen gewährt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40240736","since":"2022-06-01","amended_by":"BGBl. I Nr. 220/2021"} -->
+<!-- {"label":"§ 2","id":"NOR40280887","since":"2026-10-17","amended_by":"BGBl. I Nr. 84/2026"} -->
 
 **ABSCHNITT I**
 **Familienbeihilfe**
@@ -63,6 +63,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 - b) für volljährige Kinder, die eine in § 3 des Studienförderungsgesetzes genannte Einrichtung besuchen, abweichend von lit. a über die Altersgrenze und die Studiendauer, für die nach Abs. 1 Anspruch auf Familienbeihilfe besteht, hinaus um ein weiteres Semester oder um ein weiteres Ausbildungsjahr, bei einem vor Erreichung der Altersgrenze begonnenem Studium infolge der COVID-19-Krise,
 - c) für volljährige Kinder, die eine Berufsausbildung beginnen oder fortsetzen möchten (Abs. 1 lit. d bis g), über die Altersgrenze hinaus um längstens sechs Monate, wenn zum Zeitpunkt der Erreichung der Altersgrenze der Beginn oder die Fortsetzung der Berufsausbildung infolge der COVID-19-Krise nicht möglich ist,
 - d) für volljährige Kinder, die eine in § 3 des Studienförderungsgesetzes genannte Einrichtung besuchen möchten (Abs. 1 lit. d bis g), abweichend von lit. a über die Altersgrenze und die Studiendauer, für die nach Abs. 1 Anspruch auf Familienbeihilfe besteht, hinaus um ein Semester oder um ein Ausbildungsjahr, wenn zum Zeitpunkt der Erreichung der Altersgrenze der Beginn oder die Fortsetzung des Studiums infolge der COVID-19-Krise nicht möglich ist.
+(10) Keinen Anspruch auf Familienbeihilfe haben Personen, die Leistungen aus der Grundversorgung erhalten. Kein Anspruch auf Familienbeihilfe besteht für Kinder, die Leistungen aus der Grundversorgung erhalten. Ausgenommen vom Ausschluss des Anspruchs auf Familienbeihilfe sind Personen, deren Kind gemäß § 8 Abs. 5 erheblich behindert ist.
 
 ## § 2a
 <!-- {"label":"§ 2a","id":"NOR12095458","since":"1995-07-01","amended_by":"BGBl. Nr. 367/1991"} -->
@@ -72,7 +73,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (Anm.: Abs. 3 aufgehoben durch § 50a Abs. 7 idF BGBl. Nr. 511/1994)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40280892","since":"2026-07-01","amended_by":"BGBl. I Nr. 84/2026"} -->
+<!-- {"label":"§ 3","id":"NOR40280893","since":"2026-10-17","amended_by":"BGBl. I Nr. 84/2026"} -->
 
 § 3. (1) Personen, die nicht österreichische Staatsbürger sind, haben nur dann Anspruch auf Familienbeihilfe, wenn sie sich nach §§ 8 und 9 des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, oder nach § 54 des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100/2005 idF BGBl. I Nr. 87/2012, rechtmäßig in Österreich aufhalten.
 (2) Anspruch auf Familienbeihilfe besteht für Kinder, die nicht österreichische Staatsbürger sind, sofern sie sich nach §§ 8 und 9 NAG oder nach § 54 AsylG 2005 rechtmäßig in Österreich aufhalten.
@@ -654,7 +655,7 @@ gewährleisten, auf Ansuchen fördern.
 (2) Die erstmalig anfallenden notwendigen Kosten der Hard- und Software für die Einbindung der Schüler- und Lehrlingsfreifahrten in die Verkehrsverbünde sind je zur Hälfte aus Mitteln des Ausgleichsfonds für Familienbeihilfen und aus Mitteln des Bundesministeriums für Verkehr, Innovation und Technologie zu ersetzen. Der Ersatz hat gegen Rechnungslegung innerhalb eines halben Jahres im Nachhinein zu erfolgen.
 
 ## § 39g
-<!-- {"label":"§ 39g","id":"NOR40209072","since":"2018-12-05","amended_by":"BGBl. I Nr. 83/2018"} -->
+<!-- {"label":"§ 39g","id":"NOR40280954","since":"2026-10-17","amended_by":"BGBl. I Nr. 84/2026"} -->
 
 § 39g. (1) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist dem Bund (Bundesminister für Finanzen) in den Jahren 2009 und 2010 jeweils bis zum 1. Juli ein Pauschalbetrag von 20 Millionen € sowie ab dem Jahr 2011 jeweils bis zum 1. Juli ein Pauschalbetrag von 10 Millionen € jährlich zu zahlen, der für den Verwaltungsaufwand bei Vollziehung dieses Bundesgesetzes durch die Finanzverwaltung zu verwenden ist.
 (2) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist dem Bund (Bundesministerium für Finanzen) bis zum 1. September 2013 einmalig ein Pauschalbetrag von 300 000 € für die technische Umsetzung der Direktauszahlung nach § 14 zu zahlen.
@@ -662,6 +663,7 @@ gewährleisten, auf Ansuchen fördern.
 (4) Die Kosten für die technische Umsetzung der automationsunterstützten Auszahlung der Familienbeihilfe nach § 10a werden aus Mitteln des Ausgleichsfonds für Familienbeihilfen als einmaliger Pauschalbetrag in Höhe von 784.540 € getragen. Die Auszahlung dieses Pauschalbetrages hat direkt an den vom Bundesministerium für Finanzen beauftragten IT-Dienstleister, nach Prüfung der Rechnung des IT-Dienstleisters durch das Bundesministerium für Finanzen, zu erfolgen.
 (5) Für die technische Umsetzung des neuen automationsunterstützten Familienbeihilfenverfahrens FABIAN werden die tatsächlichen Kosten bis maximal 13 Millionen € aus Mitteln des Ausgleichsfonds für Familienbeihilfen getragen. Die Auszahlung hat direkt an den vom Bundesministerium für Finanzen beauftragten IT-Dienstleister, nach Prüfung der Rechnungen des IT-Dienstleisters durch das Bundesministerium für Finanzen, zu erfolgen.
 (6) Für die technische Umsetzung der Anpassung der Beträge an Familienbeihilfe nach § 8a Abs. 1 bis 3 ist dem Bund (Bundesminister für Finanzen) einmalig ein Pauschalbetrag von 125 000 Euro aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu zahlen.
+(7) Für die technische Umsetzung der automatisierten Berücksichtigung der Daten von Grundversorgungsbeziehenden in Bezug auf den Anspruch auf Familienbeihilfe ist dem Bund (Bundesminister für Finanzen) einmalig ein Betrag von maximal 400 000 Euro aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu zahlen.
 
 ## § 39i
 <!-- {"label":"§ 39i","id":"NOR40073547","since":"2006-01-01","amended_by":"BGBl. I Nr. 3/2006"} -->
@@ -1108,7 +1110,7 @@ Anm. 1: Die automatisierte Datenübermittlung ist ab 16.1.2023 aufzunehmen (vgl.
 § 54. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40279690","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
+<!-- {"label":"§ 55","id":"NOR40280955","since":"2026-10-17","amended_by":"BGBl. I Nr. 84/2026"} -->
 
 § 55. (1) Die §§ 2 Abs. 8 erster Satz und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005, treten mit 1. Jänner 2006, nach Maßgabe der Übergangsbestimmungen des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, sowie des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100, in Kraft.
 (2) §§ 39i und 39m Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2006 treten mit 1. Jänner 2006 in Kraft.
@@ -1222,6 +1224,12 @@ Anm. 1: Die automatisierte Datenübermittlung ist ab 16.1.2023 aufzunehmen (vgl.
 - 1. § 41 Abs. 5 in der Fassung des genannten Bundesgesetzes tritt mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft und ist erstmals in Bezug auf das Kalenderjahr 2028 anzuwenden. Gleichzeitig tritt § 42a außer Kraft.
 - 2. § 39 Abs. 2 lit. b in der Fassung des genannten Bundesgesetzes tritt mit 1. Jänner 2028 in Kraft. Gleichzeitig tritt § 41 Abs. 4 lit. f außer Kraft.
 - 3. § 55 Abs. 68 in der Fassung des genannten Bundesgesetzes tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(73) Für das In- und Außerkrafttreten der vom Bundesgesetz BGBl. I Nr. 84/2026 erfassten Bestimmungen gilt Folgendes:
+- 1. § 2 Abs. 10 und § 39g Abs. 7 treten mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft.
+- 2. § 3 Abs. 4a und 6a tritt mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft; § 3 Abs. 6a tritt gleichzeitig mit der Beendigung des Aufenthaltsrechts nach § 4 VertriebenenVO außer Kraft.
+- 3. § 3 Abs. 4 tritt rückwirkend mit 12. Juni 2026 in Kraft und mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag außer Kraft.
+- 4. § 3 Abs. 6 tritt rückwirkend mit 1. Juli 2026 in Kraft und mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag außer Kraft.
+- 5. § 3 Abs. 7 tritt rückwirkend mit 30. Juni 2026 in Kraft und gleichzeitig mit der Beendigung des Aufenthaltsrechts nach § 4 VertriebenenVO außer Kraft.
 (__________
 Anm. 1: Art. 1 Z 5 des Budgetbegleitgesetzes 2027-2028, BGBl. I Nr. 62/2026 lautet: „In § 55 Abs. 68 wird [...] der Ausdruck „BGBl. I Nr. 25/2025“ durch den Ausdruck „BGBl. I Nr. 97/2024“ ersetzt.“. Diese Anordnung konnte nicht durchgeführt werden.)
 
