@@ -78,20 +78,22 @@ language_status: "official"
 (8) Gemäß § 92 Abs. 5 UG und § 71 Abs. 5 HG ist Studierenden, die auf Grund eines unvorhergesehenen und unabwendbaren Eintritts eines Beurlaubungsgrundes während des Semesters beurlaubt wurden, auf Antrag ein bereits bezahlter Studienbeitrag rückzuerstatten, sofern der Zeitraum der Beurlaubung mehr als die Hälfte des betreffenden Semesters umfasst, wobei die lehrveranstaltungsfreie Zeit nicht zu berücksichtigen ist. Für eine solche Rückerstattung hat daher eine Beurlaubung im Wintersemester bis spätestens 30. November und im Sommersemester bis spätestens 30. April zu erfolgen. Ein solcher Antrag auf Rückerstattung des Studienbeitrages ist für das Wintersemester bis 28. oder 29. Februar, ein Antrag auf Rückerstattung des Studienbeitrages für das Sommersemester ist bis 30. September zu stellen.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR40268493","since":"2025-02-22","amended_by":"BGBl. II Nr. 23/2025"} -->
+<!-- {"label":"§ 4a","id":"NOR40281337","since":"2026-10-23","amended_by":"BGBl. II Nr. 307/2026"} -->
 
 **Erlass und Rückerstattung des Studienbeitrags für ukrainische Staatsangehörige**
-§ 4a. Studierenden mit ukrainischer Staatsangehörigkeit ist der Studienbeitrag für das Wintersemester 2024/25, das Sommersemester 2025 und das Wintersemester 2025/2026 zu erlassen bzw. rückzuerstatten. Die ukrainische Staatsangehörigkeit ist durch eine Urkunde über die Angehörigeneigenschaft zu diesem Staat oder einen Reisepass nachzuweisen.
+§ 4a. Studierenden mit ukrainischer Staatsangehörigkeit ist der Studienbeitrag für das Wintersemester 2024/25, das Sommersemester 2025, das Wintersemester 2025/2026 und das Sommersemester 2026 zu erlassen bzw. rückzuerstatten. Die ukrainische Staatsangehörigkeit ist durch eine Urkunde über die Angehörigeneigenschaft zu diesem Staat oder einen Reisepass nachzuweisen. (Anm. 1)
+(_______
+Anm. 1: Z 1 der Novelle, BGBl. II Nr. 307/2026 lautet: „Im § 4a entfällt die Wort-, Zahlen- und Zeichenfolge „das Wintersemester 2024/2025,“. [...]“. Diese Novellierungsanordnung konnte nicht durchgeführt werden.)
 
 ## § 4b
-<!-- {"label":"§ 4b","id":"NOR40276198","since":"2026-02-19","amended_by":"BGBl. II Nr. 28/2026"} -->
+<!-- {"label":"§ 4b","id":"NOR40281338","since":"2026-10-23","amended_by":"BGBl. II Nr. 307/2026"} -->
 
-§ 4b. Studierenden mit ukrainischer Staatsangehörigkeit an Universitäten gemäß § 1 Z 1 ist der Studienbeitrag für das Sommersemester 2026 zu erlassen bzw. rückzuerstatten.
+§ 4b. Studierenden mit ukrainischer Staatsangehörigkeit an Universitäten gemäß § 1 Z 1 ist der Studienbeitrag für das Wintersemester 2026/2027 zu erlassen bzw. rückzuerstatten.
 
 ## § 4c
-<!-- {"label":"§ 4c","id":"NOR40276874","since":"2026-04-01","amended_by":"BGBl. II Nr. 76/2026"} -->
+<!-- {"label":"§ 4c","id":"NOR40281339","since":"2026-10-23","amended_by":"BGBl. II Nr. 307/2026"} -->
 
-§ 4c. Studierenden mit ukrainischer Staatsangehörigkeit an Pädagogischen Hochschulen gemäß § 1 Z 2 ist der Studienbeitrag für das Sommersemester 2026 zu erlassen bzw. rückzuerstatten. § 4a letzter Satz findet Anwendung.
+§ 4c. Studierenden mit ukrainischer Staatsangehörigkeit an Pädagogischen Hochschulen gemäß § 1 Z 2 ist der Studienbeitrag für das Wintersemester 2026/2027 zu erlassen bzw. rückzuerstatten. § 4a letzter Satz findet Anwendung.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40246756","since":"2022-08-09","amended_by":"BGBl. II Nr. 301/2022"} -->
@@ -110,7 +112,7 @@ language_status: "official"
 § 6. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der geltenden Fassung anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40276875","since":"2026-04-01","amended_by":"BGBl. II Nr. 76/2026"} -->
+<!-- {"label":"§ 7","id":"NOR40281340","since":"2026-10-23","amended_by":"BGBl. II Nr. 307/2026"} -->
 
 **Inkrafttreten**
 § 7. (1) Diese Verordnung tritt mit 1. Juli 2019 in Kraft und ist erstmals für die Einhebung des Studienbeitrages für das Sommersemester 2020 anzuwenden.
@@ -122,6 +124,7 @@ language_status: "official"
 (7) § 4a erster Satz in der Fassung der Verordnung BGBl. II Nr. 23/2025 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (8) § 4b in der Fassung der Verordnung BGBl. II Nr. 28/2026 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (9) Der Titel sowie § 4c in der Fassung der Verordnung BGBl. II Nr. 76/2026 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(10) Die §§ 4a bis 4c in der Fassung der Verordnung BGBl. II Nr. 307/2026 treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40216323","since":"2019-07-01"} -->
