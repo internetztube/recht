@@ -54,7 +54,7 @@ Bis zur Erreichung der Klimaneutralität kommt dem Ziel der Sicherung der Energi
 (2) Auf die Planungen und die für die Raumplanung bedeutsamen Maßnahmen des Bundes und der benachbarten Bundesländer ist Bedacht zu nehmen.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"LBG40028929","since":"2025-12-30","amended_by":"LGBl. Nr. 106/2025"} -->
+<!-- {"label":"§ 2a","id":"LBG40029735","since":"2026-10-29","amended_by":"LGBl. Nr. 72/2026"} -->
 
 **§ 2a**
 **Begriffsbestimmungen**
@@ -62,6 +62,10 @@ Bis zur Erreichung der Klimaneutralität kommt dem Ziel der Sicherung der Energi
 - 1. Beschleunigungsgebiet für erneuerbare Energie: einen bestimmten Standort oder ein bestimmtes Gebiet an Land oder in Binnengewässern, der oder das nach den Bestimmungen des Burgenländischen Raumplanungsgesetzes 2019 als für die Errichtung von Anlagen zur Erzeugung von Energie aus erneuerbaren Quellen besonders geeignet ausgewiesen wurde;
 - 2. Energie aus erneuerbaren Quellen oder erneuerbare Energie: Energie aus erneuerbaren, nichtfossilen Energiequellen, das heißt Wind, Sonne (Solarthermie und Fotovoltaik) und geothermische Energie, Salzgradient-Energie, Umgebungsenergie, Gezeiten-, Wellen- und sonstige Meeresenergie, Wasserkraft, Energie aus Biomasse, Deponiegas, Klärgas und Biogas;
 - 3. Energiespeicher am selben Standort: eine Kombination aus einer Energiespeicheranlage und einer Anlage zur Erzeugung von erneuerbarer Energie, die an denselben Netzanschlusspunkt angeschlossen sind;
+- 4. Batterie-Energiespeicheranlage: eine Anlage zur Speicherung elektrischer Energie mittels elektrochemischer Speichertechnologie einschließlich Batteriesystemen, Wechselrichtern, Transformatoren, Netzanschlussanlagen, Steuerungs-, Kühl-, Brand- und Sicherheitseinrichtungen sowie sonstiger für die Errichtung und den Betrieb erforderlicher technischer Nebenanlagen;
+- 5. Batterie-Energiespeicher-Hybridanlage: eine Batterie-Energiespeicheranlage, die in einem räumlichen und funktionellen Zusammenhang mit einer Anlage zur Erzeugung von Energie aus erneuerbaren Quellen steht; ein solcher Zusammenhang liegt vor, wenn zumindest ein gemeinsamer Netzanschlusspunkt, ein gemeinsames Betriebsmanagement und ein unmittelbarer technischer oder energiewirtschaftlicher Bezug zur Erzeugungsanlage bestehen;
+- 6. Stand-alone-Batterie-Energiespeicheranlage: eine Batterie-Energiespeicheranlage, die nicht in einem räumlichen und funktionellen Zusammenhang mit einer Anlage zur Erzeugung von Energie aus erneuerbaren Quellen steht;
+- 7. Anlagenfläche einer Batterie-Energiespeicheranlage: die von sämtlichen Anlagenkomponenten einschließlich Batteriecontainern, Batterieschränken, Wechselrichtern, Transformatoren, Umzäunungen, Zufahrten, Rangierflächen, Brandschutz- und Sicherheitseinrichtungen sowie sonstigen für den Betrieb erforderlichen Nebenanlagen in Anspruch genommene Fläche.
 (2) Auch sonstige in diesem Gesetz und in den darauf verweisenden Materiengesetzen des Landes verwendete Begriffe sind, soweit sie in der Richtlinie (EU) 2018/2001 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen, ABl. Nr. L 328 vom 21.12.2018 S. 82, in der Fassung der Richtlinie (EU) 2023/2413, ABl. Nr. L 77 vom 31.10.2023 S. 1, vorkommen, im Sinne dieser Richtlinie zu verstehen.
 
 ## § 3
@@ -155,7 +159,7 @@ Die Gemeinden und andere Planungsträger, insbesondere Elektrizitäts-, Verkehrs
 (3) Über die Sitzungen des Raumplanungsbeirates ist eine Verhandlungsschrift zu führen, in welche auch die Argumente der in der Minderheit gebliebenen Mitglieder des Raumplanungsbeirates aufzunehmen sind. Die Schriftführerin oder der Schriftführer ist vom Amt der Burgenländischen Landesregierung beizustellen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40027573","since":"2025-01-07","amended_by":"LGBl. Nr. 108/2024"} -->
+<!-- {"label":"§ 12","id":"LBG40029736","since":"2026-10-29","amended_by":"LGBl. Nr. 72/2026"} -->
 
 **§ 12**
 **Aufgaben**
@@ -163,7 +167,7 @@ Die Gemeinden und andere Planungsträger, insbesondere Elektrizitäts-, Verkehrs
 - 1. den Inhalt und die Zielsetzung der Entwürfe von Entwicklungsprogrammen und des Landesraumordnungsplanes,
 - 2. die Eignung von Örtlichen Entwicklungskonzepten und Flächenwidmungsplänen für die Genehmigung durch die Landesregierung,
 - 3. alle von der Landesregierung zur Vorberatung übermittelten und alle sonstigen wichtigen Angelegenheiten der Raumplanung.
-(2) Sofern in Angelegenheiten des Abs. 1 Z 2 die Erstellung und Änderung des Flächenwidmungsplanes vom Gemeinderat mit mindestens zwei Drittel der Stimmen beschlossen wurde und eine Erklärung im Sinne des § 42 Abs. 3 vorliegt oder die Erstellung und Änderung des Örtlichen Entwicklungskonzeptes vom Gemeinderat mit mindestens zwei Drittel der Stimmen beschlossen wurde und eine Erklärung im Sinne des § 29 Abs. 3 vorliegt, kann die Änderung des Flächenwidmungsplanes oder des Örtlichen Entwicklungskonzeptes den Mitgliedern des Raumplanungsbeirates von der Vorsitzenden oder dem Vorsitzenden auch auf schriftlichem Weg zur Kenntnis gebracht werden. Binnen einer Woche ab Zustellung kann jedes Mitglied des Raumplanungsbeirates bei der Vorsitzenden oder dem Vorsitzenden die Behandlung des konkreten Verfahrens in einer Sitzung gemäß § 11 Abs. 1 verlangen. Wenn dies nicht verlangt wird, gilt die Änderung des Flächenwidmungsplanes oder des Örtlichen Entwicklungskonzeptes vom Raumplanungsbeirat als zur Genehmigung empfohlen.
+(2) Sofern in Angelegenheiten des Abs. 1 Z 2 die Erstellung und Änderung des Flächenwidmungsplanes vom Gemeinderat mit mindestens zwei Drittel der Stimmen beschlossen wurde und eine Erklärung im Sinne des § 42 Abs. 3 zumindest zum Zeitpunkt der Beschlussfassung gemäß § 42 Abs. 5 vorliegt oder die Erstellung und Änderung des Örtlichen Entwicklungskonzeptes vom Gemeinderat mit mindestens zwei Drittel der Stimmen beschlossen wurde und eine Erklärung im Sinne des § 29 Abs. 3 zumindest zum Zeitpunkt der Beschlussfassung gemäß § 29 Abs. 5 vorliegt, kann die Änderung des Flächenwidmungsplanes oder des Örtlichen Entwicklungskonzeptes den Mitgliedern des Raumplanungsbeirates von der Vorsitzenden oder dem Vorsitzenden auch auf schriftlichem Weg zur Kenntnis gebracht werden. Binnen einer Woche ab Zustellung kann jedes Mitglied des Raumplanungsbeirates bei der Vorsitzenden oder dem Vorsitzenden die Behandlung des konkreten Verfahrens in einer Sitzung gemäß § 11 Abs. 1 verlangen. Wenn dies nicht verlangt wird, gilt die Änderung des Flächenwidmungsplanes oder des Örtlichen Entwicklungskonzeptes vom Raumplanungsbeirat als zur Genehmigung empfohlen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"LBG40024713","since":"2022-06-11","amended_by":"LGBl. Nr. 42/2022"} -->
@@ -458,6 +462,66 @@ bewirkte Belastung des Landschaftsbildes erhebt das Land eine Abgabe auf alle Wi
 (6) Die Landesregierung hat insbesondere im Rahmen der Aktualisierung des nationalen Energie- und Klimaplans (Art. 3 und Art. 14 der Verordnung (EU) 2018/1999) die Verordnung regelmäßig zu überprüfen und erforderlichenfalls zu aktualisieren.
 (7) Die Verordnung besteht aus dem Wortlaut und der planlichen Darstellung. Vor der Erlassung der Verordnung ist eine strategische Umweltprüfung durchzuführen. Die strategische Umweltprüfung ist dann nicht erforderlich, wenn für die im Beschleunigungsgebiet für erneuerbare Energie vorgesehene Nutzung des Gebietes bereits eine strategische Umweltprüfung durchgeführt wurde und die zugrundeliegende Verordnung die Anforderungen dieser Bestimmung erfüllt. Der Entwurf der Verordnung ist für die Dauer von vier Wochen zur Stellungnahme aufzulegen.
 
+## § 22h
+<!-- {"label":"§ 22h","id":"LBG40029754","since":"2026-10-29","amended_by":"LGBl. Nr. 72/2026"} -->
+
+**§ 22h**
+**Batterie-Energiespeicheranlagen**
+(1) Batterie-Energiespeicheranlagen auf Freiflächen sind nach Maßgabe der folgenden Bestimmungen zulässig. Batterie-Energiespeicheranlagen in, an oder auf Gebäuden bleiben von den Bestimmungen dieses Paragraphen unberührt.
+(2) Batterie-Energiespeicher-Hybridanlagen, die in einem räumlichen und funktionellen Zusammenhang mit einer Freiflächen-Photovoltaikanlage stehen, dürfen innerhalb einer gemäß § 22d Abs. 3 festgelegten Eignungszone und ohne gesonderte Widmung im Flächenwidmungsplan oder auf einer Grünfläche mit gesonderter Widmung gemäß § 40 Abs. 2 für Photovoltaik oder für Anlagen zur Erzeugung erneuerbarer Energie errichtet werden. Die Ausweisung einer Batterie-Energiespeicher-Eignungszone gemäß Abs. 9 ist in diesen Fällen nicht erforderlich. Die durch die Batterie-Energiespeicheranlage sowie die weiteren Anlagenkomponenten neu versiegelte Fläche darf 0,5 % der jeweiligen gemäß § 22d Abs. 3 festgelegten Eignungszonenfläche oder der jeweiligen Widmungsfläche nicht überschreiten.
+(3) Batterie-Energiespeicher-Hybridanlagen, die in einem räumlichen und funktionellen Zusammenhang mit einer Windkraftanlage stehen, dürfen nur innerhalb einer von der Landesregierung durch Verordnung festgelegten Batterie-Energiespeicher-Eignungszone gemäß Abs. 7 errichtet werden. Dies gilt für alle Batterie-Energiespeicheranlagen sowohl innerhalb von Windkraft-Eignungszonen gemäß § 22f als auch auf Grünflächen mit gesonderter Widmung gemäß § 40 Abs. 2 für Windkraftanlagen.
+(4) Stand-alone-Batterie-Energiespeicheranlagen dürfen ausschließlich innerhalb einer von der Landesregierung durch Verordnung festgelegten Batterie-Energiespeicher-Eignungszone gemäß Abs. 7 errichtet werden. Stand-alone-Batterie-Energiespeicheranlagen mit einer nutzbaren Speicherkapazität von höchstens 25 MWh sind überdies ausschließlich auf Flächen mit einer Grünflächen-Sonderwidmung gemäß § 40 Abs. 2 für Anlagen zur Erzeugung erneuerbarer Energie mit dem Zusatz Batterie-Energiespeicheranlagen zulässig. Bewilligungen auf Grund landesgesetzlicher Vorschriften sind nur zulässig, wenn sie der Verordnung nach Abs. 7 nicht widersprechen.
+(5) Batterie-Energiespeicheranlagen, die dem Betrieb einer Betriebsstätte oder einer kommunalen Einrichtung dienen und nicht in, an oder auf Gebäuden errichtet werden, dürfen außerhalb einer Eignungszone gemäß § 22d Abs. 3 nur innerhalb einer von der Landesregierung durch Verordnung festgelegten Batterie-Energiespeicher-Eignungszone gemäß Abs. 7 errichtet werden. Eine Batterie-Energiespeicheranlage dient einer Betriebsstätte oder kommunalen Einrichtung insbesondere dann, wenn sie überwiegend der Eigenversorgung, dem Lastmanagement, der Versorgungssicherheit oder der netzdienlichen Betriebsführung dieser Betriebsstätte oder kommunalen Einrichtung dient. Ein überwiegender Betrieb zu Zwecken des selbständigen Energiehandels begründet keinen funktionellen Zusammenhang im Sinne dieser Bestimmung.
+(6) Für die Beurteilung, ob eine Batterie-Energiespeicheranlage die Schwellenwerte gemäß Abs. 4 erreicht, sind räumlich zusammenhängende, in einem technischen, wirtschaftlichen und organisatorischen Zusammenhang stehende Anlagen und Flächen zusammenzurechnen.
+(7) Batterie-Energiespeicher-Eignungszonen sind von der Landesregierung durch Verordnung festzulegen. Dabei ist insbesondere Bedacht zu nehmen auf:
+- 1. die Ziele und Grundsätze gemäß § 1 Abs. 2,
+- 2. die Erfordernisse der Energieversorgung und der Netzstabilität,
+- 3. die Möglichkeiten aktueller sowie künftiger Netzanbindung und Netzeinspeisung,
+- 4. die Abstimmung mit bestehenden und geplanten Anlagen zur Erzeugung von Energie aus erneuerbaren Quellen,
+- 5. die Vermeidung einer ungeordneten Ansammlung von Batteriecontainern,
+- 6. die Erhaltung einer lebensfähigen Land- und Forstwirtschaft,
+- 7. den Schutz hochwertiger landwirtschaftlicher Böden,
+- 8. den Schutz von Natur sowie Landschafts- und Ortsbild,
+- 9. den Schutz vor Naturgefahren, insbesondere Hochwasser, Hangwasser und Hangrutschungen,
+- 10. den Schutz von Wasservorkommen, insbesondere Brunnen-, Quellen- und Grundwasserschutz- oder -schongebieten,
+- 11. die Nähe zu Siedlungsgebieten, Siedlungserweiterungsgebieten und sensiblen Nutzungen,
+- 12. die verkehrliche Erschließung,
+- 13. die technische Vorbelastung der Fläche,
+- 14. Sicherheits-, Brand- und Immissionsschutzbelange,
+- 15. Möglichkeiten der landschaftlichen Einbindung, Begrünung und Abschirmung.
+Die Verordnung besteht aus dem Wortlaut und der planlichen Darstellung. Ist vor Erlassung einer Verordnung eine Strategische Umweltprüfung durchzuführen (§ 16 Abs. 1 bis 3), ist der Entwurf für die Dauer von vier Wochen zur Stellungnahme aufzulegen.
+(8) In der Verordnung nach Abs. 7 können insbesondere festgelegt werden:
+- 1. die maximal zulässige nutzbare Speicherkapazität,
+- 2. die maximal zulässige Anlagenfläche,
+- 3. die räumliche Anordnung der Anlagenkomponenten,
+- 4. Mindestabstände zu Siedlungsgebieten und sensiblen Nutzungen,
+- 5. Anforderungen an Brandschutz, Sicherheitskonzept und Löschwasserrückhaltung,
+- 6. Anforderungen an Schallschutz, Beleuchtung und sonstige Immissionen,
+- 7. Höhenbeschränkungen,
+- 8. Vorgaben zur Farbgebung und Materialwahl,
+- 9. Vorgaben zur Minimierung der Bodenversiegelung,
+- 10. Vorgaben zur Einfriedung und Durchlässigkeit für Wildtiere,
+- 11. Verpflichtungen zur Vorlage eines Grünraum- und Landschaftskonzeptes,
+- 12. Begrünungs-, Ausgleichs- und Minderungsmaßnahmen,
+- 13. Vorgaben zur Rückbauverpflichtung und zur Sicherstellung des Rückbaus.
+(9) Batterie-Energiespeicher-Eignungszonen sind als Maßnahmen der überörtlichen Raumplanung im Flächenwidmungsplan gemäß § 32 Abs. 3 Z 1 kenntlich zu machen. Das Fehlen der Kenntlichmachung steht Bewilligungen nicht entgegen, sofern die Batterie-Energiespeicher-Eignungszone rechtswirksam verordnet wurde.
+(10) Die Errichtung und der Betrieb von Batterie-Energiespeicheranlagen gemäß Abs. 2 bis 5 stellen ein überwiegendes öffentliches Interesse dar, sofern sie der Erreichung der Klima- und Energieziele des Landes, der Versorgungssicherheit, der Netzstabilität oder der Integration von Energie aus erneuerbaren Quellen dienen und der jeweiligen Eignungszonenverordnung nicht widersprechen.
+
+## § 22i
+<!-- {"label":"§ 22i","id":"LBG40029755","since":"2026-10-29","amended_by":"LGBl. Nr. 72/2026"} -->
+
+**§ 22i**
+**Rückbau und Sicherheitsleistung bei Batterie-Energiespeicheranlagen**
+(1) Die Inhaberin oder der Inhaber einer Bewilligung zur Errichtung oder zum Betrieb einer Batterie-Energiespeicheranlage auf Freiflächen ist verpflichtet, die Anlage nach dauernder Einstellung des Betriebes vollständig rückzubauen und den vor Errichtung der Anlage bestehenden Zustand der betroffenen Fläche, soweit dies nach der Art der Vornutzung möglich und zweckmäßig ist, wiederherzustellen. Der Rückbau umfasst insbesondere die Entfernung sämtlicher Batteriecontainer, Batterieschränke, Wechselrichter, Transformatoren, Fundamente, befestigter oder versiegelter Flächen, Einfriedungen, Zufahrten, Leitungen und sonstiger technischer Nebenanlagen, soweit diese nicht für eine zulässige Nachnutzung erforderlich sind.
+(2) Eine dauernde Einstellung des Betriebes liegt jedenfalls vor, wenn die Batterie-Energiespeicheranlage über einen Zeitraum von mehr als zwei Jahren nicht betrieben wurde und nicht glaubhaft gemacht wird, dass der Betrieb innerhalb angemessener Frist wieder aufgenommen wird. Die Verpflichtung zum Rückbau ist von der zuständigen Behörde mit Bescheid festzustellen und unter Setzung einer angemessenen Frist aufzutragen.
+(3) Zuständige Behörde im Sinne dieser Bestimmung ist jene Behörde, die nach den für die Batterie-Energiespeicheranlage maßgeblichen landesgesetzlichen Vorschriften zur Bewilligung oder Genehmigung der Errichtung oder des Betriebs der Anlage zuständig ist. Ist für die Batterie-Energiespeicheranlage eine elektrizitätsrechtliche Genehmigung erforderlich, ist die nach den elektrizitätsrechtlichen Vorschriften zuständige Behörde zuständig. Ist keine elektrizitätsrechtliche Genehmigung erforderlich, jedoch eine baurechtliche Bewilligung oder Anzeige erforderlich, ist die Baubehörde zuständig. Besteht weder eine elektrizitätsrechtliche noch eine baurechtliche Zuständigkeit, ist die Bezirksverwaltungsbehörde zuständig.
+(4) Zur Sicherstellung der Verpflichtung gemäß Abs. 1 ist vor Beginn der Errichtung eine Sicherheitsleistung zu erbringen. Die Sicherheitsleistung ist grundsätzlich in Form einer unbefristeten, unwiderruflichen, abstrakten und auf erste schriftliche Anforderung zahlbaren Bankgarantie eines Kreditinstitutes mit Sitz in einem Mitgliedstaat der Europäischen Union oder einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum zugunsten der zuständigen Behörde vorzulegen. Die Bewilligung darf erst konsumiert werden, wenn die Sicherheitsleistung in der festgesetzten Höhe vorliegt.
+(5) Die Vorschreibung einer Sicherheitsleistung nach Abs. 4 hat insoweit zu unterbleiben, als für denselben Sicherungszweck bereits auf Grund anderer landesgesetzlicher Vorschriften, insbesondere gemäß § 49 Burgenländisches Naturschutz- und Landschaftspflegegesetz, eine gleichwertige Sicherheitsleistung zu erbringen ist.
+(6) Die zuständige Behörde kann auf Antrag eine andere Sicherheit zulassen, wenn diese der Bankgarantie nach Art, Umfang, Durchsetzbarkeit, Werthaltigkeit, Insolvenzfestigkeit und Verwertbarkeit gleichwertig ist. Eine Patronatserklärung ist nur dann als gleichwertige Sicherheit anzusehen, wenn sie eine unmittelbare, unbedingte, unwiderrufliche und unbefristete Zahlungsverpflichtung des Patrons gegenüber der zuständigen Behörde begründet, auf erste schriftliche Anforderung verwertbar ist und die Bonität des Patrons für die gesamte Dauer der Sicherstellung nachgewiesen ist.
+(7) Die Höhe der Sicherheitsleistung ist von der zuständigen Behörde unter Bedachtnahme auf die voraussichtlichen Kosten des Rückbaus, der ordnungsgemäßen Entfernung der Anlagenbestandteile, der Entsorgung sowie der Wiederherstellung des vorherigen Zustandes festzusetzen. Die zuständige Behörde kann die Vorlage einer fachkundigen Kostenschätzung verlangen. Die Sicherheitsleistung ist auf Verlangen der zuständigen Behörde anzupassen, wenn sich die voraussichtlichen Kosten wesentlich ändern oder die Werthaltigkeit der Sicherheit nicht mehr gegeben ist.
+(8) Kommt die Verpflichtete oder der Verpflichtete der Rückbau- oder Wiederherstellungsverpflichtung nicht, nicht vollständig oder nicht fristgerecht nach, kann die zuständige Behörde die erforderlichen Maßnahmen auf Kosten der Verpflichteten oder des Verpflichteten durchführen lassen und die Sicherheitsleistung zu diesem Zweck ganz oder teilweise in Anspruch nehmen. Nicht verbrauchte Teile der Sicherheitsleistung sind nach ordnungsgemäßer Erfüllung der Verpflichtungen freizugeben.
+(9) Die Verpflichtungen gemäß Abs. 1 bis 8 gehen auf die jeweilige Rechtsnachfolgerin oder den jeweiligen Rechtsnachfolger der Inhaberin oder des Inhabers der Bewilligung über. Im Fall des Überganges dieser Verpflichtungen hat die Rechtsnachfolgerin oder der Rechtsnachfolger vor Wirksamwerden der Übertragung der zuständigen Behörde nachzuweisen, dass eine den Anforderungen dieses Paragraphen entsprechende Sicherheitsleistung weiterhin besteht oder anstelle der bisherigen Sicherheitsleistung eine neue Sicherheitsleistung erbracht wird. Die zuständige Behörde hat die Fortführung der bisherigen Sicherheitsleistung oder die neue Sicherheitsleistung anzuerkennen, wenn dadurch der Rückbau sowie die Wiederherstellung des vorherigen Zustandes nach Art, Umfang, Höhe, Durchsetzbarkeit, Werthaltigkeit, Insolvenzfestigkeit und Verwertbarkeit zumindest gleichwertig und lückenlos sichergestellt sind. Mit Anerkennung einer neuen Sicherheitsleistung ist die bisherige Sicherheitsleistung freizugeben, soweit sie nicht bereits in Anspruch genommen wurde oder ihre weitere Aufrechterhaltung zur Sicherung bereits entstandener Ansprüche erforderlich ist. Wird die bisherige Sicherheitsleistung fortgeführt, bleibt sie nach Maßgabe der anerkannten Sicherungsbedingungen aufrecht.
+
 ## § 23
 <!-- {"label":"§ 23","id":"LBG40025544","since":"2023-05-03","amended_by":"LGBl. Nr. 34/2023"} -->
 
@@ -470,17 +534,27 @@ bewirkte Belastung des Landschaftsbildes erhebt das Land eine Abgabe auf alle Wi
 (3) Gemeinden können die Landesregierung um operative Unterstützung bei der Erarbeitung von Maßnahmen der örtlichen Raumplanung - insbesondere bei der Erarbeitung von Örtlichen Entwicklungskonzepten - ersuchen (Amtshilfe). Der Umfang der Unterstützung ist vorab in einer gemeinsamen Niederschrift festzuhalten. Die Landesregierung kann die Kosten dieser operativen Unterstützung von den der betroffenen Gemeinde zustehenden Ertragsanteilen an den gemeinschaftlichen Bundesabgaben einbehalten. Details zu den einzubehaltenden Beträgen sind in der gemeinsamen Niederschrift festzuhalten.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40027574","since":"2025-01-07","amended_by":"LGBl. Nr. 108/2024"} -->
+<!-- {"label":"§ 24","id":"LBG40029737","since":"2026-10-29","amended_by":"LGBl. Nr. 72/2026"} -->
 
 **§ 24**
 **Sparsamer Umgang mit Bauland und Maßnahmen zur Baulandmobilisierung**
 (1) Die Örtliche Raumplanung hat den sparsamen Umgang mit Bauland als besonders wichtiges Planungsziel zu berücksichtigen. Ein Baulandbestand, dessen Ausmaß den voraussichtlichen Bedarf in der Gemeinde in einem Zeitraum von fünf bis zehn Jahren übersteigt, ist zu vermeiden.
-(2) Bereits gewidmetes Bauland ist zu nutzen. Die Gemeinden haben im Rahmen der Örtlichen Raumplanung unter Berücksichtigung der vorhandenen Baulandreserven und des abschätzbaren Baulandbedarfes von fünf bis zehn Jahren Maßnahmen zur Mobilisierung des Baulandes, dies tunlichst zu leistbaren Preisen im Sinne des § 24b, zu treffen. Die Neuwidmung von Bauland ist nur zulässig, wenn geeignete Maßnahmen zur Mobilisierung, wie eine Befristung gemäß Abs. 3 oder privatwirtschaftliche Maßnahmen gemäß Abs. 4, getroffen werden.
+(2) Bereits gewidmetes Bauland ist zu nutzen. Die Gemeinden haben im Rahmen der Örtlichen Raumplanung unter Berücksichtigung der vorhandenen Baulandreserven und des abschätzbaren Baulandbedarfes von fünf bis zehn Jahren Maßnahmen zur Mobilisierung des Baulandes, dies tunlichst zu leistbaren Preisen im Sinne des § 24b, zu treffen.
+(2a) Die Neuwidmung von Bauland im Sinne des § 33 ist nur zulässig, wenn geeignete Maßnahmen zur Mobilisierung, wie eine Befristung gemäß Abs. 3 oder privatwirtschaftliche Maßnahmen gemäß Abs. 4, getroffen werden. Die Ausweisung von Siedlungserweiterungsgebieten (Entwicklungszonen) im Sinne des § 28 Abs. 2 ist nur zulässig, wenn privatwirtschaftliche Maßnahmen gemäß Abs. 4, getroffen werden. Können die von der Gemeinde im Rahmen ihrer Planungsabsichten getroffenen Festlegungen des Örtlichen Entwicklungskonzeptes oder des Flächenwidmungsplanes trotz Erfüllung der sonstigen gesetzlichen Voraussetzungen nur dann mit sämtlichen maßgebenden Zielen und Grundsätzen der örtlichen Raumplanung oder sonstigen übergeordneten Planungsinstrumenten, insbesondere der Schaffung von leistbarem Bauland, in Einklang gebracht werden, sofern Verträge im Sinne des Abs. 4 mit den betroffenen Grundeigentümern oder Grundeigentümerinnen abgeschlossen werden, so dürfen diese Festlegungen nur unter der Voraussetzung erfolgen, dass vor der Beschlussfassung darüber entsprechende Verträge zustande gekommen sind. Die Festlegungen des Örtlichen Entwicklungskonzeptes oder des Flächenwidmungsplanes dürfen einem solchen Vertrag nicht widersprechen.
 (3) Bei der Widmung von Bauland kann die Gemeinde eine Befristung von fünf bis zehn Jahren festlegen. Diese Befristung ist im Flächenwidmungsplan ersichtlich zu machen. Sofern damit nicht den Zielsetzungen dieses Gesetzes oder eines Entwicklungsprogrammes widersprochen wird, hat die Gemeinde für Grundstücke, die bei Ablauf der Frist der Baulandwidmung keine in Art und Umfang dem Zweck der Widmung entsprechende Bebauung oder eine mit einer Bebauung in funktionellem Zusammenhang stehenden Nutzung aufweisen, innerhalb eines Jahres die Widmung zu ändern, wobei ein allfälliger Entschädigungsanspruch gemäß § 53 nicht entsteht. Die Löschung von Befristungen ist erst zulässig, wenn eine in Art und Umfang dem Zweck der Widmung entsprechende Bebauung gegeben ist.
-(4) Die Gemeinden können im Sinne des Abs. 2 auch privatwirtschaftliche Maßnahmen setzen. Dazu zählen insbesondere
-- 1. Vereinbarungen zwischen Gemeinde und Grundstückseigentümerinnen oder Grundstückseigentümern über den Erwerb von Grundstücken zur Deckung des örtlichen Baubedarfes durch die Gemeinde oder von ihr namhaft gemachte Interessenten,
-- 2. Vereinbarungen zwischen Gemeinde und Grundstückseigentümerinnen oder Grundstückseigentümern, in denen sich die Grundstückseigentümerinnen oder Grundstückseigentümer verpflichten, ihre Grundstücke innerhalb einer bestimmten Frist zu bebauen und welche Rechtsfolgen bei Nichteinhaltung eintreten.
-In den Vereinbarungen kann festgelegt werden, dass die übernommenen Verpflichtungen auch für allfällige Rechtsnachfolgerinnen und Rechtsnachfolger gelten.
+(4) Zur Sicherstellung der in Abs. 1 und Abs. 2 genannten Zielsetzungen können insbesondere Gemeinden privatrechtliche Vereinbarungen abschließen.
+(4a) Beim Abschluss und bei der inhaltlichen Gestaltung von Vereinbarungen ist die Gleichbehandlung der in Betracht kommenden Vertragspartner der Gemeinde zu wahren. Eine unterschiedliche Behandlung von Vertragspartnern darf ihre Grundlage ausschließlich in unterschiedlichen tatsächlichen Verhältnissen, wie insbesondere der Größe oder der Lage der betroffenen Flächen, deren bisherigen oder künftigen Verwendung und dgl., haben.
+(4b) Die Vereinbarungen sind unter der aufschiebenden Bedingung abzuschließen, dass sie erst wirksam werden dürfen, wenn die in Aussicht genommene Festlegung für die Flächen, auf die sich die Vereinbarung bezieht, rechtswirksam geworden ist. In den Vereinbarungen ist ausdrücklich festzuhalten, dass ihr Abschluss keinen Rechtsanspruch auf die Erlassung oder Änderung des Örtlichen Entwicklungskonzeptes oder Flächenwidmungplanes begründet.
+(4c) In Vereinbarungen vorgesehene Fristen, innerhalb derer die vereinbarungsgemäßen Leistungspflichten der Grundstückseigentümerinnen oder Grundstückseigentümer zu erfüllen sind, haben längstens fünf Jahre zu betragen. Die Gesamtlaufzeit der Verträge darf 15 Jahre nicht übersteigen.
+(4d) In den Vereinbarungen ist für den Fall der Weitergabe jener Flächen, auf die sich die Vereinbarungen beziehen, durch die Vertragspartner der Gemeinde an Dritte sicherzustellen, dass die von den Vertragspartnern übernommenen Pflichten auf deren Rechtsnachfolgerinnen und Rechtsnachfolger überbunden werden.
+(4e) Die Inhalte der Vereinbarungen sind schriftlich festzuhalten. Sie haben jedenfalls zu beinhalten:
+- 1. die Bezeichnung der Vertragspartner;
+- 2. die Bezeichnung der Grundflächen samt Lageplan oder planlicher Darstellung, auf die sich die Vereinbarungen beziehen, ihr Flächenausmaß und ihre gegenwärtige Widmung;
+- 3. die in Aussicht genommene Ausweisung der Flächen, auf die sich die Vereinbarungen beziehen;
+- 4. gegebenenfalls die Festlegung der Leistungspflichten, zu deren Übernahme sich die Vertragspartner der Gemeinden verpflichten;
+- 5. die Fristen, innerhalb derer die vereinbarungsgemäßen Pflichten zu erfüllen sind;
+- 6. die Regelung der Tragung der mit dem Abschluss der Vereinbarungen verbundenen Kosten;
+- 7. die aufschiebende Bedingung für das Wirksamwerden der Vereinbarung.
 (5) Im Interesse der Baulandmobilisierung können auch Zusammenlegungsübereinkommen abgeschlossen werden. Zusammenlegungsübereinkommen sind Verträge zwischen Gemeinde und Grundstückseigentümerinnen oder Grundstückseigentümern mit dem Ziel einer Verbesserung der Grundstücksstruktur im Hinblick auf eine geordnete und flächensparende Bebauung sowie einer entsprechenden Erschließung. Das Zusammenlegungsübereinkommen hat insbesondere zu enthalten:
 - 1. das Zusammenlegungsgebiet und die Neueinteilung der Grundstücke (Zusammenlegungsplan)
 - 2. die Zuweisung der neuen Grundstücke
@@ -611,7 +685,7 @@ Zur Erreichung der Ziele der örtlichen Raumordnung kann die Gemeinde bei Vorhab
 (4) Bei der Erstellung des Örtlichen Entwicklungskonzeptes sind die bestehenden für die räumliche Entwicklung bedeutsamen technischen Infrastrukturen einschließlich solcher, für die rechtsverbindliche Planungen bestehen, die Rahmenbedingungen für die weitere Entwicklung dieser Infrastrukturen einschließlich allfälliger Defizite in der Entwicklung zu berücksichtigen. Dabei hat insbesondere eine Abstimmung mit Netzbetreibern zu erfolgen, damit berücksichtigt wird, wie sich Energieeffizienz- und Laststeuerungsprogramme sowie bestimmte Vorschriften auf die Eigenversorgung mit Elektrizität aus erneuerbaren Quellen und Erneuerbare-Energie-Gemeinschaften sowie auf die Pläne der Netzbetreiber für den Ausbau der Infrastruktur auswirken.
 
 ## § 29
-<!-- {"label":"§ 29","id":"LBG40027577","since":"2025-01-07","amended_by":"LGBl. Nr. 108/2024"} -->
+<!-- {"label":"§ 29","id":"LBG40029738","since":"2026-10-29","amended_by":"LGBl. Nr. 72/2026"} -->
 
 **§ 29**
 **Verfahren**
@@ -626,7 +700,7 @@ Zur Erreichung der Ziele der örtlichen Raumordnung kann die Gemeinde bei Vorhab
 (4) Innerhalb der Auflagefrist sind alle Gemeindebewohnerinnern und Gemeindebewohner, sonstige Eigentümerinnen und Eigentümer von innerhalb der Gemeinde gelegenen Grundstücken, natürliche und juristische Personen, die ein berechtigtes wirtschaftliches oder soziales Interesse glaubhaft machen können, und Vertreterinnen und Vertreter von Nachbargemeinden berechtigt, begründete schriftliche Erinnerungen vorzubringen. Auf die Bestimmungen dieses Absatzes ist in der Kundmachung (Abs. 2) ausdrücklich hinzuweisen.
 (5) Das Örtliche Entwicklungskonzept ist vom Gemeinderat zu erlassen, wobei der Gemeinderatsbeschluss frühestens nach Ablauf von zwei Wochen, gerechnet ab dem ersten Tag nach Ablauf der Kundmachungsfrist, gefasst werden darf. Die während der öffentlichen Auflage vorgebrachten Erinnerungen sind in die Beratungen einzubeziehen.
 (6) Wird das Örtliche Entwicklungskonzept nach Ablauf der öffentlichen Auflage auf Grund von Stellungnahmen gemäß Abs. 3 oder Erinnerungen gemäß Abs. 4 und ohne wesentliche Veränderung der Planungs- und Entwicklungsfestlegungen geändert, so ist dieses neuerlich entsprechend Abs. 2 und 4 durch zwei Wochen aufzulegen. Die Verständigung der Nachbargemeinden kann unterbleiben, wenn ihre örtlichen Raumordnungsinteressen durch die Änderungen nicht berührt werden.
-(7) Das vom Gemeinderat erlassene Örtliche Entwicklungskonzept und die erforderlichen Erläuterungen samt den vorgebrachten Erinnerungen und der Niederschrift über die Beschlussfassung des Gemeinderates sind sodann in digitaler Form der Landesregierung zur Genehmigung vorzulegen.
+(7) Das vom Gemeinderat beschlossene Örtliche Entwicklungskonzept des Gemeinderates ist der Landesregierung unter Anschluss sämtlicher für die aufsichtsbehördliche Genehmigung erforderlicher Unterlagen, insbesondere der Erläuterungen, der Erinnerungen sowie der Niederschrift zur Beschlussfassung des Gemeinderates, in digitaler Form zur Genehmigung vorzulegen.
 (8) Die Landesregierung entscheidet nach Anhörung des Raumplanungsbeirates über die Genehmigung des Örtlichen Entwicklungskonzeptes.
 (9) Die Genehmigung ist mit Bescheid zu versagen, wenn das Örtliche Entwicklungskonzept
 - 1. den Bestimmungen dieses Gesetzes, dem Landesraumordnungsplan oder dem Entwicklungsprogramm widerspricht oder sonst rechtswidrig ist oder
@@ -779,14 +853,15 @@ Als Baugebiete für Ferienwohnhäuser, Feriensiedlungen (Feriendörfer) und Feri
 (Anm.: entfallen mit LGBl. Nr. 107/2024)
 
 ## § 39
-<!-- {"label":"§ 39","id":"LBG40021148","since":"2019-08-01"} -->
+<!-- {"label":"§ 39","id":"LBG40029739","since":"2026-10-29","amended_by":"LGBl. Nr. 72/2026"} -->
 
 **§ 39**
 **Verkehrsflächen**
-Als Verkehrsflächen sind solche Flächen vorzusehen, die der Abwicklung des Verkehrs oder der Aufschließung des Baulandes und des Grünlandes dienen. Dazu gehören auch die für die Erhaltung und den Schutz der Verkehrsanlagen und Versorgungsleitungen erforderlichen Flächen.
+(1) Als Verkehrsflächen sind solche Flächen vorzusehen, die der Abwicklung des motorisierten und nicht motorisierten Verkehrs oder der Aufschließung des Baulandes und des Grünlandes dienen. Dazu gehören auch die für die Erhaltung und den Schutz der Verkehrsanlagen und Versorgungsleitungen erforderlichen Flächen.
+(2) Die Landesregierung kann durch Verordnung die einzelnen Verkehrsflächen sowie deren inhaltliche Bestimmung festlegen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"LBG40023590","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
+<!-- {"label":"§ 40","id":"LBG40029740","since":"2026-10-29","amended_by":"LGBl. Nr. 72/2026"} -->
 
 **§ 40**
 **Grünflächen**
@@ -798,6 +873,7 @@ Als Verkehrsflächen sind solche Flächen vorzusehen, die der Abwicklung des Ver
 - 3. Grünflächen, auf denen bestehende nicht landwirtschaftliche Gebäude oder bestehende nicht landwirtschaftliche Bauwerke mit Überdachung einer landwirtschaftlichen Nutzung zugeführt werden.
 Von dieser gesonderten Ausweispflicht sind geringfügige Bauvorhaben ausgenommen, denen keine baupolizeilichen Interessen gemäß § 3 Bgld. BauG entgegenstehen.
 (4) Im Fall der gesonderten Ausweisung von Grünflächen gemäß Abs. 2 und 3 kann die Gemeinde eine Befristung für einen Zeitraum von fünf bis zehn Jahren festlegen. Die Befristung ist im Flächenwidmungsplan ersichtlich zu machen. Die Gemeinde kann für den Fall, dass nach Ablauf der Frist eine der gesonderten Ausweisung entsprechende Nutzung nicht oder nicht mehr vorliegt, die gesonderte Ausweisung aufheben, wobei ein allfälliger Entschädigungsanspruch gemäß § 53 nicht besteht.
+(5) Die Landesregierung kann durch Verordnung die einzelnen gesonderten Widmungen gemäß Abs. 2 und Abs. 2a sowie deren inhaltliche Bestimmung festlegen.
 
 ## § 40a
 <!-- {"label":"§ 40a","id":"LBG40025552","since":"2023-05-03","amended_by":"LGBl. Nr. 34/2023"} -->
@@ -832,7 +908,7 @@ Vorbehaltsflächen ausgewiesen werden.
 (4) Für das weitere Verfahren ist § 4 Abs. 4 bis 9 anzuwenden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"LBG40027582","since":"2025-01-07","amended_by":"LGBl. Nr. 108/2024"} -->
+<!-- {"label":"§ 42","id":"LBG40029741","since":"2026-10-29","amended_by":"LGBl. Nr. 72/2026"} -->
 
 **§ 42**
 **Auflageverfahren**
@@ -847,14 +923,14 @@ Vorbehaltsflächen ausgewiesen werden.
 (4) Innerhalb der Auflagefrist ist jedermann berechtigt, begründete schriftliche Erinnerungen vorzubringen. Auf die Bestimmungen dieses Absatzes ist in der Kundmachung (Abs. 2) ausdrücklich hinzuweisen.
 (5) Der Flächenwidmungsplan ist vom Gemeinderat zu erlassen, wobei der Gemeinderatsbeschluss frühestens nach Ablauf von zwei Wochen, gerechnet ab dem ersten Tag nach Ablauf der Kundmachungsfrist, gefasst werden darf. Die während der öffentlichen Auflage vorgebrachten Erinnerungen sind in die Beratungen einzubeziehen.
 (6) Wird der Entwurf des Flächenwidmungsplanes nach Ablauf der öffentlichen Auflage auf Grund von Stellungnahmen gemäß Abs. 3 oder Erinnerungen gemäß Abs. 4 und ohne wesentliche Veränderung der Planungsabsichten im Vergleich zum aufgelegten Entwurf abgeändert, so ist dieser neuerlich entsprechend gemäß Abs. 2 und 4 durch zwei Wochen aufzulegen. Die Verständigung der Nachbargemeinden kann unterbleiben, wenn ihre örtlichen Raumordnungsinteressen durch die Änderungen nicht berührt werden.
-(7) Der vom Gemeinderat erlassene Flächenwidmungsplan und die erforderlichen Erläuterungen samt den vorgebrachten Erinnerungen und der Niederschrift über die Beschlussfassung des Gemeinderates sind sodann in digitaler Form der Landesregierung zur Genehmigung vorzulegen.
+(7) Der vom Gemeinderat beschlossene Flächenwidmungsplan ist der Landesregierung unter Anschluss sämtlicher für die aufsichtsbehördliche Genehmigung erforderlicher Unterlagen, insbesondere der Erläuterungen, der Erinnerungen sowie der Niederschrift zur Beschlussfassung des Gemeinderates, in digitaler Form zur Genehmigung vorzulegen.
 
 ## § 42a
-<!-- {"label":"§ 42a","id":"LBG40027593","since":"2025-01-07","amended_by":"LGBl. Nr. 108/2024"} -->
+<!-- {"label":"§ 42a","id":"LBG40029742","since":"2026-10-29","amended_by":"LGBl. Nr. 72/2026"} -->
 
 **§ 42a**
 **Aufsichtsbehördliches Genehmigungsverfahren**
-(1) Die Aufsichtsbehörde hat die Gemeinde unverzüglich, spätestens binnen zwei Wochen, nach Vorlage zur Genehmigung zu informieren, wenn die Unterlagen nicht ausreichend oder nicht vollständig sind. Es ist gegebenenfalls mitzuteilen, welche Unterlagen nachzureichen sind.
+(1) Die Aufsichtsbehörde hat die Gemeinde unverzüglich, spätestens binnen zwei Wochen, nach Vorlage zur Genehmigung zu informieren, wenn die Unterlagen nicht vollständig sind. Es ist gegebenenfalls mitzuteilen, welche Unterlagen nachzureichen sind.
 (2) Wenn die Erstellung des Flächenwidmungsplanes nicht innerhalb von zwölf Wochen nach vollständiger Vorlage der ausreichenden Unterlagen von der Landesregierung mit Bescheid versagt wird, gilt die Genehmigung der Landesregierung mit Ablauf dieser Frist als erteilt.
 (3) Die Genehmigung ist mit Bescheid zu versagen, wenn der Flächenwidmungsplan
 - 1. den Bestimmungen dieses Gesetzes, dem Landesraumordnungsplan, einem Entwicklungsprogramm oder dem Örtlichen Entwicklungskonzept widerspricht oder sonst rechtswidrig ist oder
@@ -886,7 +962,7 @@ Die Aufsichtsbehörde hat dem Aufhebungsbescheid einen Datensatz mit dem entspre
 (5) Die Gemeinde kann die Tragung der Kosten, die im Rahmen eines Verfahrens zur Flächenwidmungsplanänderung entstehen, zum Gegenstand einer privatrechtlichen Vereinbarung mit den betroffenen Grundeigentümerinnen oder Grundeigentümern machen, wenn die angestrebte Umwidmung im privaten Interesse gelegen ist.
 
 ## § 44
-<!-- {"label":"§ 44","id":"LBG40027584","since":"2025-01-07","amended_by":"LGBl. Nr. 108/2024"} -->
+<!-- {"label":"§ 44","id":"LBG40029743","since":"2026-10-29","amended_by":"LGBl. Nr. 72/2026"} -->
 
 **§ 44**
 **Vereinfachtes Verfahren vor Erlassung eines Örtlichen Entwicklungskonzeptes**
@@ -897,14 +973,14 @@ Die Aufsichtsbehörde hat dem Aufhebungsbescheid einen Datensatz mit dem entspre
 - 4. Rechte der Nachbarinnen und Nachbarn nicht verletzt werden und
 - 5. unzumutbare Beeinträchtigungen der Nachbarinnen und Nachbarn nicht zu befürchten sind.
 (2) Ein berücksichtigungswürdiger Einzelfall liegt insbesondere dann vor:
-- 1. Bei Neuwidmungen und Erweiterungen von Baulandflächen der Widmungskategorien § 33 Abs. 3 Z 1, 2, 3, 5 und 6 zur Deckung eines dringenden Wohnbedarfs oder eines konkreten Baubedarfs, sofern dadurch eine das örtlich zumutbare Maß übersteigende Beeinträchtigung oder Belästigung der Nachbarn nicht zu erwarten ist, wobei die Widmungsfläche ein Größenausmaß von 1 500 m2 nicht überschreiten darf.
+- 1. Bei Neuwidmungen und Erweiterungen von Baulandflächen der Widmungskategorien § 33 Abs. 3 Z 1, 2, 3, 5 und 6 zur Deckung eines dringenden Wohnbedarfs oder eines konkreten Baubedarfs, sofern dadurch eine das örtlich zumutbare Maß übersteigende Beeinträchtigung oder Belästigung der Nachbarn nicht zu erwarten ist, wobei die Widmungsfläche ein Größenausmaß von 1 500 m2 nicht überschreiten darf. Innerhalb dieses Größenausmaßes können auch jene Flächen gewidmet werden, die für die verkehrsmäßige Erschließung des zu widmenden Baulandes, sowie für erforderliche Zufahrten oder Wendemöglichkeiten erforderlich sind, sofern diese Flächen in einem unmittelbaren räumlichen und funktionalen Zusammenhang mit der Neuwidmung oder Erweiterung stehen.
 - 2. Bei Erweiterungen von Grünflächensonderausweisungen gemäß § 40 Abs. 2 und 3 auf Grund eines konkreten Bedarfs und nach Nachweis der entsprechenden Notwendigkeit gemäß § 45 Abs. 4 und 5, wobei die Widmungsfläche ein Größenausmaß von 500 m2 nicht überschreiten darf.
 - 3. In besonderen Ausnahmefällen - beispielsweise bei unverschuldet drohendem Förderverlust auf Grund der Dauer eines Verfahrens gemäß §§ 42 bis 42a. Jeder einzelne Fall, in welchem von diesem Ausnahmetatbestand Gebrauch gemacht wird, ist im Nachhinein dem Raumplanungsbeirat zu berichten.
 (3) Pro Widmungsverfahren können maximal drei Änderungsfälle im vereinfachten Verfahren umgewidmet werden.
 (4) Der Entwurf des Flächenwidmungsplanes ist vor Beschlussfassung zur allgemeinen Einsicht im Gemeindeamt zwei Wochen öffentlich aufzulegen. Die öffentliche Auflage ist durch ortsübliche Kundmachung und auf der Homepage der Gemeinde bekannt zu geben. Dem Amt der Burgenländischen Landesregierung ist die öffentliche Auflage, unter Anschluss des Entwurfs des Flächenwidmungsplanes samt den erforderlichen Erläuterungen und der Kundmachung unverzüglich mitzuteilen und digital zu übermitteln. Bei einer Umwidmung, welche zu einer Ausweisung gemäß § 40 Abs. 3 führt, sind auch die angrenzenden Gemeinden von der beabsichtigten Widmungsänderung in Kenntnis zu setzen. Diesen ist innerhalb einer mit zwei Wochen festzusetzenden Frist Gelegenheit zur Stellungnahme zu geben. Innerhalb der Auflagefrist ist jedermann berechtigt, begründete schriftliche Erinnerungen einzubringen.
 (5) Das vereinfachte Verfahren ist nicht bei Änderungen des Flächenwidmungsplanes anzuwenden, die dem Verfahren einer Umweltprüfung unterliegen.
 (6) Der Flächenwidmungsplan ist vom Gemeinderat zu erlassen. Die während der öffentlichen Auflage vorgebrachten Erinnerungen und Stellungnahmen sind in die Beratungen einzubeziehen.
-(7) Der vom Gemeinderat erlassene Flächenwidmungsplan und die erforderlichen Erläuterungen samt den vorgebrachten Erinnerungen und der Niederschrift über die Beschlussfassung des Gemeinderates sind sodann in digitaler Form der Landesregierung zur Genehmigung vorzulegen.
+(7) Der vom Gemeinderat beschlossene Flächenwidmungsplan ist der Landesregierung unter Anschluss sämtlicher für die aufsichtsbehördliche Genehmigung erforderlicher Unterlagen, insbesondere der Erläuterungen, der Erinnerungen sowie der Niederschrift zur Beschlussfassung des Gemeinderates, in digitaler Form zur Genehmigung vorzulegen.
 (8) Für das weitere Verfahren sind die Bestimmungen gemäß § 42a mit der Maßgabe anzuwenden, dass von der Befassung des Raumplanungsbeirates abgesehen werden kann und die Versagung innerhalb von sechs Wochen zu erfolgen hat.
 
 ## § 44a
@@ -946,14 +1022,14 @@ Die Aufsichtsbehörde hat dem Aufhebungsbescheid einen Datensatz mit dem entspre
 (4) Der Abgleich der digitalen Daten nach Abs. 4 hat auf der Grundlage von Verträgen zwischen dem Land und der jeweiligen Gemeinde zu erfolgen. Die Verträge haben einen angemessenen Ersatz der dem Land dafür entstehenden Kosten vorzusehen. Das Land hat alle Gemeinden gleich zu behandeln.
 
 ## § 45
-<!-- {"label":"§ 45","id":"LBG40027585","since":"2025-01-07","amended_by":"LGBl. Nr. 108/2024"} -->
+<!-- {"label":"§ 45","id":"LBG40029744","since":"2026-10-29","amended_by":"LGBl. Nr. 72/2026"} -->
 
 **§ 45**
 **Wirkung des Flächenwidmungsplanes**
 (1) Der genehmigte Flächenwidmungsplan hat neben der Wirkung auf den Bebauungsplan (Teilbebauungsplan) auch die Folge, dass Baubewilligungen nach dem Bgld. BauG sowie Bewilligungen von sonstigen sich auf das Gemeindegebiet auswirkenden Maßnahmen auf Grund landesgesetzlicher Vorschriften nur zulässig sind, wenn sie der nach § 32 Abs. 2 zu verordnenden Widmung oder der nach § 32 Abs. 3 zu verordnenden Kenntlichmachung nicht widersprechen. Das Fehlen von Kenntlichmachungen gemäß § 32 Abs. 3 steht Bewilligungen nicht entgegen.
 (2) In Aufschließungsgebieten (§ 33 Abs. 2 §§ 33a und 40a) sind Bewilligungen nach Abs. 1 erst zulässig, wenn der Gemeinderat durch Verordnung feststellt, dass die Erschließung durch Straßen und Versorgungsleitungen gesichert ist oder Mängel in der Grundstücksstruktur beseitigt wurden.
 (3) In Vorbehaltsflächen (§ 41) dürfen nur Maßnahmen bewilligt werden, die dem Zweck des Vorbehaltes entsprechen. Stützmauern und dafür notwendige bauliche Elemente sind auf Grünflächen auch zulässig, wenn sie für die widmungsgemäße Nutzung von angrenzenden Widmungsflächen erforderlich sind und deren Notwendigkeit nachgewiesen werden kann.
-(4) Baumaßnahmen in Verkehrsflächen, Grünflächen gemäß § 40 Abs. 3 und sonstigen Grünflächen sind zulässig, wenn sie für die der Flächenwidmung entsprechende Nutzung notwendig sind. Weiters ist in Grünflächen und in Verkehrsflächen die Errichtung von flächenmäßig nicht ins Gewicht fallenden im Zusammenhang mit der Wasser- und Energieversorgung, der Abwasserentsorgung, dem Fernmelde- und Sendewesen oder dem Sicherheitswesen erforderlichen Anlagen sowie von zeitlich befristet errichteten Bauten zulässig. Ebenso sind Maßnahmen zur Erhaltung oder Verbesserung des Naturhaushaltes (zB Biotope) zulässig.
+(4) Baumaßnahmen in Verkehrsflächen, Grünflächen gemäß § 40 Abs. 3 und sonstigen Grünflächen sind zulässig, wenn sie für die der Flächenwidmung entsprechende Nutzung notwendig sind. Weiters ist in Grünflächen und in Verkehrsflächen die Errichtung von flächenmäßig nicht ins Gewicht fallenden im Zusammenhang mit der Wasser- und Energieversorgung, der Abwasserentsorgung, dem Fernmelde- und Sendewesen oder dem Sicherheitswesen erforderlichen Anlagen sowie für eine vorübergehende Nutzung zeitlich befristet errichteter Bauten zulässig. Ebenso sind Maßnahmen zur Erhaltung oder Verbesserung des Naturhaushaltes (zB Biotope) zulässig. Batterie-Energiespeicheranlagen im Sinne des § 2a Abs. 1 Z 4 bis 7 gelten nicht als flächenmäßig nicht ins Gewicht fallende Anlagen im Sinne dieser Bestimmung, ihre Zulässigkeit richtet sich nach § 22h.
 (5) Die Notwendigkeit im Sinne des Abs. 4 ist dann anzunehmen, wenn nachgewiesen ist, dass
 - 1. die Baumaßnahme in einem sachlichen oder funktionellen Zusammenhang mit der widmungsgemäßen Nutzung steht,
 - 2. kein anderer Standort eine bessere Eignung im Hinblick auf die widmungsgemäße Nutzung bietet,
@@ -963,7 +1039,7 @@ Die Aufsichtsbehörde hat dem Aufhebungsbescheid einen Datensatz mit dem entspre
 (7) Genehmigungen zur Wiedererrichtung von Bauwerken, die sich nicht auf einer dafür erforderlichen Flächenwidmung befunden haben, aber ursprünglich rechtmäßig errichtet und durch Einwirkung von höherer Gewalt untergegangen sind, können in unveränderter Größe, Form, Ausgestaltung sowie mit demselben Verwendungszweck unabhängig von der aktuellen Flächenwidmung erteilt werden.
 
 ## § 46
-<!-- {"label":"§ 46","id":"LBG40025555","since":"2023-05-03","amended_by":"LGBl. Nr. 34/2023"} -->
+<!-- {"label":"§ 46","id":"LBG40029745","since":"2026-10-29","amended_by":"LGBl. Nr. 72/2026"} -->
 
 **§ 46**
 **Bebauungsplan und Teilbebauungsplan**
@@ -972,6 +1048,7 @@ Die Aufsichtsbehörde hat dem Aufhebungsbescheid einen Datensatz mit dem entspre
 (3) Der Bebauungsplan (Teilbebauungsplan) darf dem Flächenwidmungsplan nicht widersprechen und hat die Bebauung derart festzulegen, dass sie der jeweiligen Widmung des Flächenwidmungsplanes entspricht und den Bedürfnissen des Verkehrs Rechnung trägt. Ein Teilbebauungsplan muss mit den Teilbebauungsplänen der angrenzenden Gebiete in Einklang stehen.
 (4) Bei der Aufstellung der Bebauungspläne (Teilbebauungspläne) ist die räumliche Verteilung der Gebäude und Einrichtungen nach Möglichkeit so festzulegen, dass eine gegenseitige Beeinträchtigung vermieden wird. Auf ein ausreichendes Maß an Licht, Luft und Sonne ist Rücksicht zu nehmen. Gleichzeitig sind den Gedanken der Stärkung der Stadt- und Ortskerne, der Ressourcenschonung und dem Landschaftsschutz Rechnung zu tragen.
 (5) Der Bebauungsplan (Teilbebauungsplan) besteht aus dem Wortlaut der Verordnung und aus der graphischen Darstellung. Dem Bebauungsplan sind schriftliche Erläuterungen, denen jedoch keine rechtliche Verbindlichkeit zukommt, anzufügen.
+(6) Die Landesregierung hat die Form von Bebauungsplänen (Teilbebauungsplänen) und die Verwendung bestimmter Planzeichen durch Verordnung zu regeln.
 
 ## § 47
 <!-- {"label":"§ 47","id":"LBG40025556","since":"2023-05-03","amended_by":"LGBl. Nr. 34/2023"} -->
@@ -1020,16 +1097,17 @@ Die Aufsichtsbehörde hat dem Aufhebungsbescheid einen Datensatz mit dem entspre
 (3) Bei der Festsetzung der Baulinien ist darauf zu achten, dass bei Straßenkreuzungen und Straßeneinmündungen die Sichtverhältnisse für Verkehrsteilnehmer durch Bauwerke möglichst wenig beeinträchtigt werden.
 
 ## § 48
-<!-- {"label":"§ 48","id":"LBG40027586","since":"2025-01-07","amended_by":"LGBl. Nr. 108/2024"} -->
+<!-- {"label":"§ 48","id":"LBG40029746","since":"2026-10-29","amended_by":"LGBl. Nr. 72/2026"} -->
 
 **§ 48**
 **Verfahren**
 (1) Die Bürgermeisterin oder der Bürgermeister hat die Absicht der Aufstellung eines Bebauungsplanes (Teilbebauungsplanes) in der Gemeinde ortsüblich kundzumachen und gleichzeitig die Aufforderung ergehen zu lassen, geplante Grundteilungen und Bauvorhaben binnen Monatsfrist bekannt zu geben, damit diese nach Möglichkeit bei der Planerstellung berücksichtigt werden können. Sofern die Gemeinde über eine solche verfügt, ist die Absicht der Aufstellung eines Bebauungsplanes (Teilbebauungsplanes) auch auf der Homepage der Gemeinde bekannt zu geben. Gleichzeitig ist das Amt der Burgenländischen Landesregierung von der beabsichtigten Aufstellung eines Bebauungsplanes (Teilbebauungsplanes) in digitaler Form in Kenntnis zu setzen.
-(2) Der Entwurf des Bebauungsplanes (Teilbebauungsplanes) ist vor Beschlussfassung durch vier Wochen im Gemeindeamt (Magistrat) zur allgemeinen Einsicht aufzulegen. Die Auflage ist durch ortsübliche Kundmachung bekannt zu geben und dem Amt der Burgenländischen Landesregierung unter Anschluss einer Plandarstellung samt den erforderlichen Erläuterungen unverzüglich mitzuteilen und auf digitalem Wege zu übermitteln.
+(2) Der Entwurf des Bebauungsplanes (Teilbebauungsplanes) ist vor Beschlussfassung durch vier Wochen im Gemeindeamt (Magistrat) zur allgemeinen Einsicht aufzulegen. Die öffentliche Auflage ist durch ortsübliche Kundmachung sowie auf der Homepage der Gemeinde bekannt zu geben. Der Aufsichtsbehörde ist die öffentliche Auflage unter Anschluss des Entwurfs des Bebauungsplanes (Teilbebauungsplanes) samt den erforderlichen Erläuterungen und der Kundmachung unverzüglich mitzuteilen und digital zu übermitteln.
+(2a) Die im Rahmen des Verfahrens befassten Sachverständigen haben ihre Stellungnahmen oder Gutachten binnen vier Wochen abzugeben.
 (3) Jedermann ist berechtigt, innerhalb der Auflagefrist begründete schriftliche Erinnerungen vorzubringen. Auf die Bestimmungen dieses Absatzes ist in der Kundmachung (Abs. 2) ausdrücklich hinzuweisen.
 (4) Der Bebauungsplan (Teilbebauungsplan) ist vom Gemeinderat zu beschließen, wobei der Gemeinderatsbeschluss frühestens nach Ablauf von zwei Wochen, gerechnet ab dem ersten Tag nach Ablauf der Kundmachungsfrist, gefasst werden darf und die rechtzeitig vorgebrachten Erinnerungen in die Beratungen einzubeziehen sind.
-(5) Der Bebauungsplan (Teilbebauungsplan) kann nach Ablauf der öffentlichen Auflage auf Grund von Stellungnahmen von Sachverständigen geändert werden, sofern dadurch keine wesentlichen Beeinträchtigungen des örtlichen Planungs- und Entwicklungsinteresses der Gemeinde erfolgt.
-(6) Der vom Gemeinderat beschlossene Bebauungsplan (Teilbebauungsplan) samt den vorgebrachten Erinnerungen und der Niederschrift über die Beschlussfassung des Gemeinderates ist der Landesregierung in digitaler Form zur Genehmigung vorzulegen.
+(5) Wir der Bebauungsplan (Teilbebauungsplan) nach Ablauf der öffentlichen Auflage auf Grund von Stellungnahmen von Sachverständigen oder Erinnerungen gemäß Abs. 3 und ohne wesentliche Veränderung der Planungsabsichten im Vergleich zum aufgelegten Entwurf abgeändert, so ist dieser neuerlich entsprechend gemäß Abs. 2 durch zwei Wochen aufzulegen. Die neuerliche Auflage kann bei Tippfehlern und geringfügigen, punktuellen Planänderungen entfallen.
+(6) Der vom Gemeinderat beschlossene Bebauungsplan (Teilbebauungsplan) des Gemeinderates ist der Landesregierung unter Anschluss sämtlicher für die aufsichtsbehördliche Genehmigung erforderlicher Unterlagen, insbesondere der Erläuterungen, der Erinnerungen sowie der Niederschrift zur Beschlussfassung des Gemeinderates, in digitaler Form zur Genehmigung vorzulegen.
 
 ## § 48a
 <!-- {"label":"§ 48a","id":"LBG40027596","since":"2025-01-07","amended_by":"LGBl. Nr. 108/2024"} -->
@@ -1060,7 +1138,7 @@ Die Aufsichtsbehörde hat dem Aufhebungsbescheid einen Datensatz mit dem entspre
 (5) Der Gemeinderat kann den Bebauungsplan (Teilbebauungsplan) in begründeten Fällen (zB Widerspruch zum Baurecht, nicht mehr zeitgemäß, nicht bedarfsgerecht) mit Verordnung aufheben. Eine solche Verordnung ist der Landesregierung unverzüglich mitzuteilen. Eine ersatzlose Aufhebung ist im Hinblick auf die Bestimmung des § 46 in Verbindung mit § 50 Abs. 1 nicht zulässig.
 
 ## § 50
-<!-- {"label":"§ 50","id":"LBG40027588","since":"2025-01-07","amended_by":"LGBl. Nr. 108/2024"} -->
+<!-- {"label":"§ 50","id":"LBG40029747","since":"2026-10-29","amended_by":"LGBl. Nr. 72/2026"} -->
 
 **§ 50**
 **Bebauungsrichtlinien**
@@ -1072,9 +1150,9 @@ Die Aufsichtsbehörde hat dem Aufhebungsbescheid einen Datensatz mit dem entspre
 - 3. die maximalen Gebäudehöhen (Geschoßanzahl),
 - 4. allgemeine Bestimmungen über die äußere Gestaltung der Gebäude und im Hinblick auf Bebauungsrichtlinien für Grünflächen gemäß § 40 Abs. 2 und 3 ist hierbei die maximale verbaute Fläche festzulegen,
 - 5. die bauliche Ausnutzung der Bauplätze.
-(3a) Das Amt der Landesregierung ist von der beabsichtigten Erstellung einer Bebauungsrichtlinie unverzüglich in Kenntnis zu setzen.
-(4) Die vom Gemeinderat erlassenen Bebauungsrichtlinien sind der Landesregierung zur Genehmigung vorzulegen. Es sind die Bestimmungen der § 48 Abs. 4 und 6 sowie § 48a anzuwenden.
-(5) Für die Änderung und Aufhebung von Bebauungsrichtlinien ist § 49 anzuwenden. Bei der Erstellung, Änderung und Aufhebung der Bebauungsrichtlinien ist eine öffentliche Auflage nicht erforderlich.
+(3a) Das Amt der Landesregierung ist von der beabsichtigten Erstellung einer Bebauungsrichtlinie unverzüglich in Kenntnis zu setzen. Eine Auflage zur allgemeinen Einsicht ist nicht erforderlich.
+(4) Die Bebauungsrichtlinien sind vom Gemeinderat zu beschließen Die vom Gemeinderat beschlossenen Bebauungsrichtlinien sind der Landesregierung unter Anschluss sämtlicher für die aufsichtsbehördliche Genehmigung erforderlicher Unterlagen, insbesondere der Erläuterungen sowie der Niederschrift zur Beschlussfassung des Gemeinderates, in digitaler Form zur Genehmigung vorzulegen. Im Hinblick auf das aufsichtsbehördliche Genehmigungsverfahren sind die Bestimmungen des § 48a Abs. 1 bis 3 und 6 bis 8 anzuwenden.
+(5) Für die Änderung und Aufhebung von Bebauungsrichtlinien ist § 49 Abs. 1 bis 3 und 5 anzuwenden. Für das Verfahren sind die Bestimmungen von Abs. 3a und Abs. 4 anzuwenden.
 
 ## § 51
 <!-- {"label":"§ 51","id":"LBG40021160","since":"2019-08-01"} -->
@@ -1181,7 +1259,7 @@ Durch das vorliegende Gesetz werden folgende Richtlinien der Europäischen Gemei
 Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, der Kommission und der Bestimmungen der Richtlinie 2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom 27.12.2006 S. 36 des Europäischen Parlaments und des Rates notifiziert (Notifikationsnummer 2019/116/A).
 
 ## § 59
-<!-- {"label":"§ 59","id":"LBG40028928","since":"2025-12-30","amended_by":"LGBl. Nr. 106/2025"} -->
+<!-- {"label":"§ 59","id":"LBG40029748","since":"2026-10-29","amended_by":"LGBl. Nr. 72/2026"} -->
 
 **§ 59**
 **Inkrafttreten, Außerkrafttreten**
@@ -1210,3 +1288,4 @@ Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/E
 (15) § 9 und § 59 Abs. 13 und 14 in der Fassung des Gesetzes LGBl. Nr. 58/2025 treten mit 1. September 2025 in Kraft.
 (16) § 24a Abs. 1, 2 und 8 in der Fassung des Gesetzes LGBl. Nr. 60/2025 treten mit 1. Jänner 2024 in Kraft.
 (17) Das Inhaltsverzeichnis, §§ 2a und 22g in der Fassung des Gesetzes LGBl. Nr. 106/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(18) Das Inhaltsverzeichnis, § 2a Abs. 1 Z 4 bis 7, § 12 Abs. 2, §§ 22h, 22i, 24 Abs. 2, 2a und 4 bis 4e, § 29 Abs. 7, §§ 39, 40 Abs. 5, § 42 Abs. 7, § 42a Abs. 1, § 44 Abs. 2 und 7, § 45 Abs. 4, § 46 Abs. 4, § 48 Abs. 2, 2a, 5 und 6, § 50 Abs. 3a, 4 und 5 in der Fassung des Gesetzes LGBl. Nr. 72/2026 treten mit dem der Kundmachung folgenden Tag in Kraft.
