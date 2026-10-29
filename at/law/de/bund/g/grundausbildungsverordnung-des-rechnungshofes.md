@@ -67,7 +67,7 @@ language_status: "official"
 (2) Jede neue Mitarbeiterin und jeder neue Mitarbeiter hat zum nächstmöglichen Termin nach Dienstantritt die im Rahmen der Einführungsphase vorgesehenen IT-Schulungen zu absolvieren sowie die Einführungsveranstaltung des Rechnungshofes zu besuchen. Im Rahmen der Einführungsveranstaltung erfolgt insbesondere die Vorstellung der einzelnen Organisationseinheiten sowie der Aufgaben des Rechnungshofes.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40271151","since":"2025-10-01","amended_by":"BGBl. II Nr. 168/2025"} -->
+<!-- {"label":"§ 7","id":"NOR40281585","since":"2026-10-29","amended_by":"BGBl. II Nr. 311/2026"} -->
 
 **Theoretische Ausbildung**
 § 7. (1) Die theoretische Ausbildung für Prüferinnen und Prüfer der Verwendungs- bzw. Entlohnungsgruppe A1 bzw. v1 sowie der Verwendungsgruppe A2 in den Funktionsgruppen 7 und 8 bzw. der Entlohnungsgruppe v2 in den Bewertungsgruppen 5 und 6 setzt sich zusammen aus:
@@ -106,36 +106,28 @@ Der Studienplan für den Universitätslehrgang Public Auditing, Mitteilungsblatt
 | Grundzüge des Verfassungsrechts | 24 |
 | Erfolgreiche Arbeit im Team | 8 |
 | Dienstrecht und Compliance | 12 |
-| Der öffentliche Haushalt | 12 |
+| Haushaltsrecht | 12 |
 | Summe | 64 |
 (5) Die theoretische Ausbildung für Mitarbeiterinnen und Mitarbeiter der Verwendungs- bzw. Entlohnungsgruppen A4 und A5 bzw. v4 setzt sich zusammen aus:
 - 1. der Teilnahme am Modul Grundzüge des Haushalts- und Vergaberechts in der Praxis (im Ausmaß von 8 Unterrichtseinheiten) am Rechnungshof sowie
 - 2. der Teilnahme am Modul Dienst- und Besoldungsrecht (im Ausmaß von 16 Unterrichtseinheiten) am Rechnungshof.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40263802","since":"2024-07-17"} -->
+<!-- {"label":"§ 8","id":"NOR40281586","since":"2026-10-29","amended_by":"BGBl. II Nr. 311/2026"} -->
 
 **Praktische Ausbildung**
 § 8. (1) Die praktische Ausbildung für Prüferinnen und Prüfer der Verwendungs- bzw. Entlohnungsgruppe A1 bzw. v1 sowie der Verwendungsgruppe A2 in den Funktionsgruppen 7 und 8 bzw. der Entlohnungsgruppe v2 in den Bewertungsgruppen 5 und 6 setzt sich zusammen aus:
 - 1. der praktischen Verwendung am Stammarbeitsplatz in der Probezeit sowie
-- 2. der praktischen Verwendung auf vom Stammarbeitsplatz verschiedenen Arbeitsplätzen:
-  - a. Praxistage im Rechnungshof
-    - i. Praxistage Berichtsmanagement 10 Arbeitstage
-    - ii. Praxistag Kommunikation und Öffentlichkeitsarbeit 1 Arbeitstag
-    - iii. Praxistage Verbindungsdienst 5 Arbeitstage
-  - b. Absolvierung einer Gastprüfung und
-  - c. Mitwirkung an der Ordnungsmäßigkeits- und Belegprüfung gemäß § 9 Rechnungshofgesetz 1948, BGBl. Nr. 144/1948, in der geltenden Fassung.
-(2) Ist der Stammarbeitsplatz des bzw. der Bediensteten in einer Organisationseinheit angesiedelt, in deren Zuständigkeit eine der in Abs. 1 Z 2 lit. a genannten Aufgaben fällt, sind in Abweichung dazu die Praxistage in einer anderen Organisationseinheit des Rechnungshofes zu absolvieren.
-(3) Unter einer Gastprüfung gemäß Abs. 1 Z 2 lit. b ist die Mitwirkung an einer Gebarungsüberprüfung zu verstehen. Sie ist in einer anderen als der eigenen Organisationseinheit zu absolvieren. Nach budgetärer Maßgabe kann sie auch in einer anderen Institution der öffentlichen Finanzkontrolle absolviert werden.
-(4) Die praktische Ausbildung für Mitarbeiterinnen und Mitarbeiter der Verwendungsgruppe A2 in den Funktionsgruppen 1 bis 6 bzw. der Entlohnungsgruppe v2 in den Bewertungsgruppen 1 bis 4 sowie der Verwendungs- bzw. Entlohnungsgruppe A3 bzw. v3 setzt sich zusammen aus:
+- 2. der praktischen Verwendung auf Arbeitsplätzen, die einer anderen Organisationseinheit als der Stammarbeitsplatz zugeordnet sind:
+  - a. Praxistage im Ausmaß von 16 Arbeitstagen im Rechnungshof und
+  - b. Absolvierung einer Gastprüfung.
+- 3. Mitwirkung an der Ordnungsmäßigkeits- und Belegprüfung gemäß § 9 Rechnungshofgesetz 1948, BGBl. Nr. 144/1948, in der geltenden Fassung.
+(2) Die praktische Ausbildung für Mitarbeiterinnen und Mitarbeiter der Verwendungsgruppe A2 in den Funktionsgruppen 1 bis 6 bzw. der Entlohnungsgruppe v2 in den Bewertungsgruppen 1 bis 4 sowie der Verwendungs- bzw. Entlohnungsgruppe A3 bzw. v3 setzt sich zusammen aus:
 - 1. der praktischen Verwendung am Stammarbeitsplatz in der Probezeit sowie
-- 2. der praktischen Verwendung auf vom Stammarbeitsplatz verschiedenen Arbeitsplätzen im Rechnungshof:
-  - a. Praxistage Aktenwesen 2 Arbeitstage
-  - b. Praxistage Berichtsmanagement 5 Arbeitstage
-  - c. Praxistage Sonderaufgaben des Rechnungshofes 2 Arbeitstage
-  - d. Praxistag Wissensmanagement 1 Arbeitstag
-(5) Ist der Stammarbeitsplatz des bzw. der Bediensteten in einer Organisationseinheit angesiedelt, in deren Zuständigkeit eine der in Abs. 4 Z 2 genannten Aufgaben fällt, sind in Abweichung dazu die Praxistage in einer anderen Organisationseinheit des Rechnungshofes zu absolvieren.
-(6) Die praktische Ausbildung für Mitarbeiterinnen und Mitarbeiter der Verwendungs- bzw. Entlohnungsgruppen A4 und A5 bzw. v4 erfolgt im Rahmen der praktischen Verwendung am Stammarbeitsplatz in der Probezeit.
+- 2. der praktischen Verwendung auf einem Arbeitsplatz oder mehreren Arbeitsplätzen im Rechnungshof, der bzw. die einer anderen Organisationseinheit als der Stammarbeitsplatz zugeordnet ist bzw. sind, im Ausmaß von 10 Arbeitstagen (Praxistage).
+(3) Die Praxistage dienen dem abteilungsübergreifenden Wissenstransfer, dem interdisziplinären Kompetenzaufbau und dem ganzheitlichen Organisations- und Prozessverständnis.
+(4) Unter einer Gastprüfung gemäß Abs. 1 Z 2 lit. b ist die Mitwirkung an einer Gebarungsüberprüfung zu verstehen. Sie ist in einer anderen als der eigenen Organisationseinheit zu absolvieren. Nach budgetärer Maßgabe kann sie auch in einer anderen Institution der öffentlichen Finanzkontrolle absolviert werden.
+(5) Die praktische Ausbildung für Mitarbeiterinnen und Mitarbeiter der Verwendungs- bzw. Entlohnungsgruppen A4 und A5 bzw. v4 erfolgt im Rahmen der praktischen Verwendung am Stammarbeitsplatz in der Probezeit.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40263803","since":"2024-07-17"} -->
@@ -174,7 +166,7 @@ Der Studienplan für den Universitätslehrgang Public Auditing, Mitteilungsblatt
 § 12. Aus Gründen der Zweckmäßigkeit können auch von anderen Bundesdienststellen oder von Einrichtungen außerhalb des Bundes organisierte Ausbildungsmodule in Anspruch genommen werden. Der erfolgreiche Besuch solcher Ausbildungsmodule kann auf die Grundausbildung nach den Grundsätzen des § 30 BDG 1979 angerechnet werden. Anrechnungen sowie der Prüfungserfolg sind im Zeugnis festzuhalten.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40271153","since":"2025-10-01","amended_by":"BGBl. II Nr. 168/2025"} -->
+<!-- {"label":"§ 13","id":"NOR40281587","since":"2026-10-29","amended_by":"BGBl. II Nr. 311/2026"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 13. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt die Grundausbildungsverordnung des Rechnungshofes, BGBl. II Nr. 414/2003, außer Kraft.
@@ -182,3 +174,4 @@ Der Studienplan für den Universitätslehrgang Public Auditing, Mitteilungsblatt
 (3) § 7 Abs. 2 sowie § 13 Abs. 2 erster Satz in der Fassung der Verordnung BGBl. II Nr. 168/2025 treten mit 1. Oktober 2025 in Kraft.
 (4) Bedienstete des Rechnungshofes, die zum Zeitpunkt des In-Kraft-Tretens nach Abs. 3 den Universitätslehrgang Public Auditing gemäß der Verordnung über einen Studienplan für den Universitätslehrgang Public Auditing, Mitteilungsblatt der Wirtschaftsuniversität Wien, 27. Stück, Nr. 127 vom 5. April 2017, geändert durch Verordnung Mitteilungsblatt der Wirtschaftsuniversität Wien, 34. Stück, Nr. 206 vom 17. Mai 2023, aufgenommen haben, sind berechtigt, diesen Universitätslehrgang in der am 30. September 2025 geltenden Fassung bis Ende des Sommersemester 2027 abzuschließen. Wird das Studium nicht fristgerecht abgeschlossen, sind die Bediensteten für das weitere Studium dem Studienplan für den Universitätslehrgang Public Auditing, Mitteilungsblatt der Wirtschaftsuniversität Wien, 17. Stück, Nr. 101 vom 29. Jänner 2025 zu unterstellen.
 (5) Bedienstete des Rechnungshofes sind nach Zustimmung der Dienstbehörde berechtigt, sich während der Zulassungsfristen der zuständigen Universität freiwillig dem Studienplan des Universitätslehrganges Public Auditing, Mitteilungsblatt der Wirtschaftsuniversität Wien, 17. Stück, Nr. 101 vom 29. Jänner 2025 zu unterstellen.
+(6) § 7 Abs. 4 sowie § 8 in der Fassung der Verordnung BGBl. II Nr. 311/2026 treten mit dem auf die Kundmachung folgenden Tag in Kraft. Praxistage, welche aufgrund des § 8 Abs. 1 Z 2 lit. a bzw. Abs. 4 Z 2 in der Fassung der Verordnung BGBl. II Nr. 203/2024 absolviert wurden, werden als Praxistage gemäß § 8 Abs. 1 oder § 8 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 311/2026 angerechnet.
