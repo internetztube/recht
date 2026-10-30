@@ -5705,6 +5705,12 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 (2) § 27f Abs. 2 in der Fassung des Budgetbegleitgesetzes 2027-2028, BGBl. I Nr. 62/2026, tritt mit 1. Jänner 2027 in Kraft.
 (3) § 27f samt Überschrift in der Fassung des Budgetbegleitgesetzes 2027-2028, BGBl. I Nr. 62/2026, tritt mit Ablauf des 31. Dezember 2027 außer Kraft.
 
+## § 429
+<!-- {"label":"§ 429","id":"NOR40281492","since":"2026-10-30","amended_by":"BGBl. I Nr. 96/2026"} -->
+
+**Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 96/2026**
+§ 429. § 58 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2026 tritt mit 1. November 2026 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
