@@ -572,7 +572,7 @@ Die Änderungen in § 5 Abs. 1 Z 2, Z 3 lit. c und d und Z 3a sind auf Meldungen
 - 4. § 5 Abs. 1 Z 3c und § 9 Abs. 4 Z 6b und § 10 Abs. 1 Z 4 mit 1. Dezember 2025. § 5 Abs. 1 Z 3c ist auf Meldungen anzuwenden, die nach dem 30. November 2025 übermittelt werden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40266508","since":"2024-12-14","amended_by":"BGBl. I Nr. 151/2024"} -->
+<!-- {"label":"§ 20","id":"NOR40281684","since":"2026-10-30","amended_by":"BGBl. I Nr. 94/2026"} -->
 
 **Verweisungen**
 § 20. (1) Soweit in diesem Bundesgesetz auf folgende Gesetze verwiesen wird, sind diese, wenn nicht Anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden:
@@ -607,6 +607,8 @@ Die Änderungen in § 5 Abs. 1 Z 2, Z 3 lit. c und d und Z 3a sind auf Meldungen
 - 29. Gesetz vom 6. März 1906 über Gesellschaften mit beschränkter Haftung (GmbH-Gesetz – GmbHG), RGBl. Nr. 58/1906,
 - 30. Bundesgesetz über die Flexible Kapitalgesellschaft (Flexible-Kapitalgesellschafts-Gesetz – FlexKapGG), BGBl. I Nr. 179/2023;
 - 31. Verwaltungsvollstreckungsgesetz 1991 (VVG), BGBl. Nr. 53/1991.
+(Anm.: Z 32 tritt mit 5.11.2026 in Kraft)
+- 33. Investitionskontrollgesetz (InvKG), BGBl. I Nr. 87/2020.
 (1a) Soweit in diesem Bundesgesetz auf folgende Verordnungen verwiesen wird, sind diese, wenn nicht Anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden:
 - 1. WFA-Finanzielle-Auswirkungen-Verordnung (WFA-FinAV), BGBl. II Nr. 490/2012.
 (2) Soweit in diesem Bundesgesetz auf Richtlinien der Europäischen Union verwiesen wird, sind diese, wenn nicht Anderes angeordnet ist, in der nachfolgend genannten Fassung anzuwenden:
@@ -628,9 +630,9 @@ Die Änderungen in § 5 Abs. 1 Z 2, Z 3 lit. c und d und Z 3a sind auf Meldungen
 § 22. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40230909","since":"2021-01-23"} -->
+<!-- {"label":"Art. 1","id":"NOR40281473","since":"2026-10-30"} -->
 
 **Artikel 1**
 **Umsetzungshinweis**
-**(Anm.: aus BGBl. I Nr. 25/2021, zu den §§ 1, 3, 5a, 7, 9, 11, 15 und 20, BGBl. I Nr. 136/2017)**
-Mit diesem Bundesgesetz wird Art. 1 Nummer 19 die Richtlinie (EU) 2018/843 zur Änderung der Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung und zur Änderung der Richtlinien 2009/138/EG und 2013/36/EU, ABl. Nr. L 156 vom 19.06.2018 S. 43, Art. 4 bis 6 der Richtlinie (EU) 2019/1153 zur Festlegung von Vorschriften zur Erleichterung der Nutzung von Finanz- und sonstigen Informationen für die Verhütung, Aufdeckung, Untersuchung oder Verfolgung bestimmter Straftaten und zur Aufhebung des Beschlusses 2000/642/JI des Rates, ABl. Nr. L 186 vom 11.07.2019 S. 122 und Art. 3 der Richtlinie (EU) 2019/2177 zur Änderung der Richtlinie 2009/138/EG betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II), der Richtlinie 2014/65/EU über Märkte für Finanzinstrumente, und der Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, ABl. Nr. L 334 vom 27.12.2019 S. 161, umgesetzt.
+**(Anm.: aus BGBl. I Nr. 94/2026, zu den §§ 3, 4a, 5, 7, 9, 10, 10a, 10b, 11, 12, 13, 14, 14a, 17, 18 und 20, BGBl. I Nr. 136/2017)**
+Durch Art. 2 dieses Bundesgesetzes werden Art. 11 bis 14 der Richtlinie (EU) 2024/1640 über die von den Mitgliedstaaten einzurichtenden Mechanismen zur Verhinderung der Nutzung des Finanzsystems für Zwecke der Geldwäsche oder der Terrorismusfinanzierung, zur Änderung der Richtlinie (EU) 2019/1937 und zur Änderung und Aufhebung der Richtlinie (EU) 2015/849, ABl. Nr. L 1640 vom 19.06.2024 S. 1, umgesetzt.
