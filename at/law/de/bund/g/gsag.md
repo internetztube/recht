@@ -13,7 +13,7 @@ language_status: "official"
 # GeoSphere Austria-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40243781","since":"2022-04-15"} -->
+<!-- {"label":"§ 1","id":"NOR40281546","since":"2026-10-30","amended_by":"BGBl. I Nr. 95/2026"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -21,10 +21,7 @@ language_status: "official"
 § 1. (1) Gegenstand dieses Bundesgesetzes sind
 - 1. die Errichtung der GeoSphere Austria – Bundesanstalt für Geologie, Geophysik, Klimatologie und Meteorologie (in weiterer Folge „GSA“) sowie
 - 2. die rechtlichen Rahmenbedingungen für die Durchführung ihrer Aufgaben und wirtschaftlichen Tätigkeiten.
-(2) Soweit dieses Bundesgesetz keine abweichenden Bestimmungen enthält, sind
-- 1. die Bestimmungen des Auskunftspflichtgesetzes, BGBl. Nr. 287/1987, sowie
-- 2. der 1. und 2. Abschnitt des Forschungsorganisationsgesetzes (FOG), BGBl. Nr. 341/1981,
-auf die GSA sinngemäß anzuwenden.
+(2) Soweit dieses Bundesgesetz keine abweichenden Bestimmungen enthält, sind der 1. und 2. Abschnitt des Forschungsorganisationsgesetzes (FOG), BGBl. Nr. 341/1981, auf die GSA sinngemäß anzuwenden.
 (3) Die Tätigkeiten der GSA auf Grund dieses Bundesgesetzes unterliegen nicht den Bestimmungen der Gewerbeordnung 1994, BGBl. Nr. 194/1994.
 
 ## § 2
@@ -113,7 +110,7 @@ als Infrastrukturen für die GSA;
   - d) vergleichbaren nationalen und internationalen Einrichtungen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40243785","since":"2022-04-15"} -->
+<!-- {"label":"§ 5","id":"NOR40281547","since":"2026-10-30","amended_by":"BGBl. I Nr. 95/2026"} -->
 
 **Datennutzung**
 § 5. (1) § 7 des Urheberrechtsgesetzes, BGBl. Nr. 111/1936, ist nicht auf Fach-, Nachweis- oder Bewertungsdaten (§ 3 Z 8 bis 10) anzuwenden, die die GSA im Rahmen ihrer wirtschaftlichen Tätigkeiten gewinnt. Sofern die GSA im Wettbewerb mit privaten Anbietern am Markt tätig wird, gilt:
@@ -122,7 +119,7 @@ als Infrastrukturen für die GSA;
 (2) Die GSA hat staatliche Daten (§ 3 Z 15) der Öffentlichkeit ohne Personenbezug unentgeltlich zugänglich zu machen. Diese Veröffentlichungspflicht besteht nicht, wenn
 - 1. es sich bei diesen Daten um wissenschaftliche Veröffentlichungen handelt oder
 - 2. die Veröffentlichung dieser Daten Rechte des geistigen Eigentums, den Schutz personenbezogener Daten oder die Vertraulichkeit, Sicherheit oder legitime Geschäftsinteressen verletzen würde oder
-- 3. diese Daten gemäß § 12 bereitgestellt wurden und unter eine Ausnahme gemäß § 3 Abs. 1 oder 1a des Informationsweiterverwendungsgesetzes (IWG), BGBl. I Nr. 135/2005, fallen.
+- 3. diese Daten gemäß § 12 bereitgestellt wurden und unter eine Ausnahme gemäß § 3 des Informationsweiterverwendungsgesetzes (IWG), BGBl. I Nr. 135/2005, fallen.
 (3) Soweit dies für Zwecke gemäß Art. 89 Abs. 1 DSGVO erforderlich ist, darf die GSA Fach-, Nachweis- und Bewertungsdaten gemäß § 2d Abs. 5 FOG für Zwecke gemäß Art. 89 DSGVO zeitlich unbeschränkt speichern und sonst in der für Zwecke gemäß Art. 89 DSGVO erforderlichen Art und Weise verarbeiten.
 
 ## § 6
@@ -149,35 +146,35 @@ bereitgestellten Mitteln ausgeglichen werden,
 - 5. sind § 1 Abs. 3, § 9, der 2. Abschnitt sowie die §§ 21 bis 23 auf wirtschaftliche Tätigkeiten nicht anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40243787","since":"2022-04-15"} -->
+<!-- {"label":"§ 7","id":"NOR40281548","since":"2026-10-30","amended_by":"BGBl. I Nr. 95/2026"} -->
 
 **Leistungsvereinbarungen**
-§ 7. (1) Leistungsvereinbarungen mit der GSA sind zu veröffentlichen und haben – über die Anforderungen gemäß dem Forschungsfinanzierungsgesetz hinaus – eine Wertgrenze festzulegen, ab der die Realisierung oder Finanzierung von Immobilienprojekten von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung zu genehmigen ist. Immobilienprojekte der GSA, deren Kosten die vereinbarte Wertgrenze übersteigen, dürfen ohne Genehmigung durch die Bundesministerin oder den Bundesminister für Bildung, Wissenschaft und Forschung weder realisiert noch finanziert werden. Die Genehmigungen durch die Bundesministerin oder den Bundesminister für Bildung, Wissenschaft und Forschung haben dabei auf folgenden Kriterien zu beruhen:
+§ 7. (1) Leistungsvereinbarungen mit der GSA sind zu veröffentlichen und haben – über die Anforderungen gemäß dem Forschungsfinanzierungsgesetz hinaus – eine Wertgrenze festzulegen, ab der die Realisierung oder Finanzierung von Immobilienprojekten von der Bundesministerin oder dem Bundesminister zu genehmigen ist. Immobilienprojekte der GSA, deren Kosten die vereinbarte Wertgrenze übersteigen, dürfen ohne Genehmigung durch die Bundesministerin oder den Bundesminister weder realisiert noch finanziert werden. Die Genehmigungen durch die Bundesministerin oder den Bundesminister haben dabei auf folgenden Kriterien zu beruhen:
 - 1. Erforderlichkeit zur Erfüllung der Aufgaben gemäß § 4 Abs. 3,
 - 2. aktueller budgetärer Handlungsspielraum,
 - 3. Angemessenheit der finanziellen Bewertungen,
 - 4. Schwerpunktsetzung im Rahmen des Dreijahresprogrammes sowie
 - 5. allgemeine volkswirtschaftliche Lage.
 (2) Die GSA hat:
-- 1. die Bundesministerin oder den Bundesminister für Bildung, Wissenschaft und Forschung bei der Ausarbeitung von Entwürfen für einen FTIPakt gemäß § 2 FoFinaG zu unterstützen;
-- 2. bis zum 31. März des letzten Jahres der laufenden Leistungs- und Finanzierungsperiode (§ 5 Abs. 4 FoFinaG) der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung
+- 1. die Bundesministerin oder den Bundesminister bei der Ausarbeitung von Entwürfen für einen FTIPakt gemäß § 2 FoFinaG zu unterstützen;
+- 2. bis zum 31. März des letzten Jahres der laufenden Leistungs- und Finanzierungsperiode (§ 5 Abs. 4 FoFinaG) der Bundesministerin oder dem Bundesminister
   - a) ein Dreijahresprogramm, das das gesamte Budget der GSA zu umfassen hat, zur Kenntnis und
   - b) einen Vorschlag für eine Leistungsvereinbarung zur Verhandlung
 vorzulegen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40243788","since":"2022-04-15"} -->
+<!-- {"label":"§ 8","id":"NOR40281549","since":"2026-10-30","amended_by":"BGBl. I Nr. 95/2026"} -->
 
 **Rechnungswesen und Aufsicht**
 § 8. (1) In der GSA sind unter der Verantwortung der kaufmännischen Generaldirektorin oder des kaufmännischen Generaldirektors unter sinngemäßer Anwendung der §§ 189 bis 243 des Unternehmensgesetzbuches, dRGBl. S 219/1897, ein Rechnungswesen, einschließlich einer Kosten- und Leistungsrechnung, sowie ein Berichtswesen einzurichten, die
 - 1. den Aufgaben der GSA entsprechen,
 - 2. die Erfüllung der Berichterstattungspflichten nach der Verordnung gemäß § 67 Abs. 2 des Bundeshaushaltsgesetzes 2013 (BHG 2013), BGBl. I Nr. 139/2009, sichern und
 - 3. insbesondere auch die Einhaltung der wettbewerbsrechtlichen Regelungen sichern.
-(2) Die GSA unterliegt der Aufsicht der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung. Die Aufsicht erstreckt sich auf die Einhaltung der Gesetze und Verordnungen. Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung
+(2) Die GSA unterliegt der Aufsicht der Bundesministerin oder des Bundesministers. Die Aufsicht erstreckt sich auf die Einhaltung der Gesetze und Verordnungen. Die Bundesministerin oder der Bundesminister
 - 1. ist berechtigt, Überprüfungen vorzunehmen und jederzeit die von ihr oder ihm angeforderten Unterlagen einzusehen;
 - 2. kann durch Verordnung festlegen, dass die GSA ihr oder ihm laufend automationsunterstützt und in technisch geeigneter Form den Zugang zu den für die Planung, die Steuerung und die Statistik benötigten Daten (§ 2b Z 5 FOG) ermöglicht.
 (3) Das Geschäftsjahr der GSA entspricht dem Kalenderjahr.
-(4) Die GSA hat der zuständigen Bundesministerin oder dem zuständigen Bundesminister bis 30. Juni jeden Jahres einen Jahresabschluss über das abgelaufene Rechnungsjahr zusammen mit einem Bericht einer Abschlussprüferin oder eines Abschlussprüfers sowie einem Lagebericht zur Kenntnis vorzulegen. Der Jahresabschluss besteht aus Bilanz, Gewinn- und Verlustrechnung sowie Anhang. Die Abschlussprüferin oder der Abschlussprüfer muss eine von der GSA unabhängige beeidete Wirtschaftsprüferin oder ein unabhängiger beeideter Wirtschaftsprüfer oder eine Wirtschaftsprüfungsgesellschaft sein. Für die Auswahl und die Verantwortung der Abschlussprüferin oder des Abschlussprüfers sowie für die Durchführung der Prüfung gelten die Bestimmungen des Unternehmensgesetzbuches sinngemäß.
+(4) Die GSA hat der Bundesministerin oder dem Bundesminister bis 30. Juni jeden Jahres einen Jahresabschluss über das abgelaufene Rechnungsjahr zusammen mit einem Bericht einer Abschlussprüferin oder eines Abschlussprüfers sowie einem Lagebericht zur Kenntnis vorzulegen. Der Jahresabschluss besteht aus Bilanz, Gewinn- und Verlustrechnung sowie Anhang. Die Abschlussprüferin oder der Abschlussprüfer muss eine von der GSA unabhängige beeidete Wirtschaftsprüferin oder ein unabhängiger beeideter Wirtschaftsprüfer oder eine Wirtschaftsprüfungsgesellschaft sein. Für die Auswahl und die Verantwortung der Abschlussprüferin oder des Abschlussprüfers sowie für die Durchführung der Prüfung gelten die Bestimmungen des Unternehmensgesetzbuches sinngemäß.
 (5) Die GSA unterliegt der Kontrolle des Rechnungshofes.
 
 ## § 9
@@ -192,12 +189,12 @@ vorzulegen.
 (6) Die GSA kann für sich Rechte und Pflichten begründen. Für Verbindlichkeiten, die daraus entstehen, trifft den Bund keine Haftung.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40243790","since":"2022-04-15"} -->
+<!-- {"label":"§ 10","id":"NOR40281550","since":"2026-10-30","amended_by":"BGBl. I Nr. 95/2026"} -->
 
 **2. Abschnitt**
 **Befugnisse der GeoSphere Austria**
 **Betretungsrechte**
-§ 10. (1) Soweit die Betretung von Grundstücken für die Erfüllung von Aufgaben gemäß § 4 Abs. 3 Z 1, 2 oder 4 erforderlich ist, hat die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung diese Aufgaben durch besonders geschulte Organe mit einschlägigen Kenntnissen der Geologie, Geophysik, Klimatologie oder Meteorologie zu erfüllen. Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung kann sich dabei der GSA bedienen und insbesondere die genannten Organe aus dem Kreis der Beschäftigten der GSA bestellen.
+§ 10. (1) Soweit die Betretung von Grundstücken für die Erfüllung von Aufgaben gemäß § 4 Abs. 3 Z 1, 2 oder 4 erforderlich ist, hat die Bundesministerin oder der Bundesminister diese Aufgaben durch besonders geschulte Organe mit einschlägigen Kenntnissen der Geologie, Geophysik, Klimatologie oder Meteorologie zu erfüllen. Die Bundesministerin oder der Bundesminister kann sich dabei der GSA bedienen und insbesondere die genannten Organe aus dem Kreis der Beschäftigten der GSA bestellen.
 (2) Für die Betretung von Grundstücken durch Organe gemäß Abs. 1 gilt:
 - 1. Eigentümerinnen, Eigentümer und Nutzungsberechtigte sind verpflichtet, den Organen gemäß Abs. 1 die zur Vornahme von Untersuchungen (§ 3 Z 1, 3, 5 oder 6) notwendigen Grundflächen gegen angemessene Schadloshaltung (§ 365 des Allgemeinen bürgerlichen Gesetzbuches [ABGB], JGS Nr. 946/1811) zur Benützung zu überlassen.
 - 2. Die Organe gemäß Abs. 1 haben mit Bescheid die Art, den voraussichtlichen Umfang und die geplante Dauer von Untersuchungen (§ 3 Z 1, 3, 5 oder 6) mindestens vier Wochen vor Beginn der geplanten Untersuchungen (§ 3 Z 1, 3, 5 oder 6) vorzuschreiben, wenn die geplanten Untersuchungen (§ 3 Z 1, 3, 5 oder 6)
@@ -207,7 +204,7 @@ vorzulegen.
 (3) Für Beschwerden gegen Betretungen, die erfolgen, ohne mit Bescheid gemäß Abs. 2 Z 2 vorgeschrieben zu sein, ist das Bundesverwaltungsgericht zuständig.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40243791","since":"2022-04-15"} -->
+<!-- {"label":"§ 11","id":"NOR40281551","since":"2026-10-30","amended_by":"BGBl. I Nr. 95/2026"} -->
 
 **Anzeigepflicht bei Aufschluss- und Datenerhebungsarbeiten**
 § 11. Für Aufschluss- und Datenerhebungsarbeiten, die nicht von der GSA durchgeführt werden, gilt:
@@ -221,7 +218,7 @@ der GSA anzuzeigen. Den Organen gemäß § 10 Abs. 1 steht der Zutritt zu allen 
   - c) das Verfahren
 der geplanten Aufschluss- und Datenerhebungsarbeiten zu umfassen.
 - 3. Die Pflichten gemäß Z 1 bestehen nicht, wenn die zu erwartenden Daten den Organen gemäß § 10 Abs. 1 bereits aus anderen Gründen digital zugänglich sind.
-- 4. Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung
+- 4. Die Bundesministerin oder der Bundesminister
   - a) kann durch Verordnung von Z 1 lit. a abweichende Bohr- und Grabtiefen festlegen und
   - b) hat durch Verordnung die Bohr- und Grabtiefen, ab denen die Pflichten gemäß Z 1 lit. b bestehen, mit Verordnung festzulegen.
 - 5. Die Kriterien für die Festlegung der Bohr- und Grabtiefen gemäß Z 4 sind:
@@ -230,34 +227,22 @@ der geplanten Aufschluss- und Datenerhebungsarbeiten zu umfassen.
   - c) der aktuellen Stand der Wissenschaft und Technik.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40243792","since":"2022-04-15"} -->
+<!-- {"label":"§ 12","id":"NOR40281552","since":"2026-10-30","amended_by":"BGBl. I Nr. 95/2026"} -->
 
 **Datenbereitstellungspflicht**
-§ 12. (1) Organe des Bundes sowie Körperschaften öffentlichen Rechts, die durch Bundesgesetz eingerichtet sind, haben Fach-, Nachweis- oder Bewertungsdaten (§ 3 Z 8 bis 10), der GSA kostenfrei zur Verfügung zu stellen, wenn
-- 1. gesetzliche Verschwiegenheitspflichten den Anträgen der GSA nicht entgegenstehen,
-- 2. die beantragten Fach-, Nachweis- oder Bewertungsdaten (§ 3 Z 8 bis 10) zur Erfüllung von Aufgaben gemäß § 4 Abs. 3 erforderlich sind und
-- 3. die beantragten Fach-, Nachweis- oder Bewertungsdaten (§ 3 Z 8 bis 10) der GSA nicht bereits aus anderen Gründen digital zugänglich sind.
-Die Frist für die Zurverfügungstellung darf unbeschadet der Bestimmung des § 3 des Auskunftspflichtgesetzes sechs Monate nicht überschreiten.
+§ 12. (1) Organe des Bundes sowie Körperschaften öffentlichen Rechts, die durch Bundesgesetz eingerichtet sind, haben der GSA auf deren begründetes Ersuchen die bei ihnen bereits vorhandenen Fach-, Nachweis- oder Bewertungsdaten (§ 3 Z 8 bis 10) unentgeltlich und, soweit technisch möglich, elektronisch bereitzustellen, wenn
+- 1. gesetzliche Geheimhaltungspflichten den Anträgen der GSA nicht entgegenstehen,
+- 2. die beantragten Fach-, Nachweis- oder Bewertungsdaten (§ 3 Z 8 bis 10) zur Erfüllung von Aufgaben gemäß § 4 Abs. 3 erforderlich sind,
+- 3. die beantragten Fach-, Nachweis- oder Bewertungsdaten (§ 3 Z 8 bis 10) der GSA nicht bereits aus anderen Gründen digital zugänglich sind und
+- 4. die Bereitstellung keinen unverhältnismäßigen technischen oder organisatorischen Aufwand verursacht.
+Die Daten sind innerhalb von sechs Monaten ab Einlangen eines hinreichend bestimmten Ersuchens bereitzustellen. Die GSA hat bei der Verwendung der Daten auf die Datenquelle hinzuweisen. Produkte aus den Aufgaben gemäß § 4 Abs. 3 Z 1 bis 6 sowie Z 8 bis 10, die aus Mitteln gemäß § 6 Abs. 1 Z 1 finanziert wurden, sind den im ersten Satz genannten Stellen auf Verlangen unentgeltlich und in elektronischer Form zur Verfügung zu stellen.
 (2) Daten gemäß Abs. 1, die unter eine Ausnahme gemäß § 3 Abs. 1 oder 1a IWG fallen, sind als solche zu kennzeichnen.
 (3) Die Datenbereitstellung gemäß Abs. 1 hat, soweit möglich, elektronisch zu erfolgen. Liegen die gemäß Abs. 1 beantragten Daten nicht elektronisch vor, darf die GSA die Digitalisierung nur gegen Kostenersatz verlangen.
 (4) Die Verweigerung der Datenbereitstellung gemäß Abs. 1 hat durch Bescheid zu erfolgen.
-(5) (Grundsatzbestimmung) Die Auskunftspflicht gegenüber der GSA ist gemäß Art. 20 Abs. 4 BVG nach folgenden Grundsätzen zu regeln:
-- 1. Auskünfte sind von
-  - a) allen mit Aufgaben der Landes- und Gemeindeverwaltung betrauten Organen sowie
-  - b) den Organen anderer Körperschaften des öffentlichen Rechts, die durch Landesrecht eingerichtet sind,
-über Angelegenheiten ihres Wirkungsbereiches zu erteilen.
-- 2. Die Auskunftspflicht gemäß Z 1 bezieht sich nur auf Fach-, Nachweis- oder Bewertungsdaten (§ 3 Z 8 bis 10), die
-  - a) nicht unter eine gesetzliche Verschwiegenheitspflicht fallen,
-  - b) zur Erfüllung der Aufgaben der GSA gemäß § 4 Abs. 3 notwendig sind und
-  - c) nicht bereits aus anderen Gründen der GSA digital zugänglich sind.
-- 3. Daten gemäß Z 2, die unter eine Ausnahme gemäß § 3 Abs. 1 oder 1a IWG fallen, sind als solche zu kennzeichnen.
-- 4. Die Daten gemäß Z 2 sind kostenfrei und, soweit möglich, elektronisch zur Verfügung zu stellen.
-- 5. Für den Fall, dass gemäß Z 2 beantragte Daten nicht in elektronischer Form vorliegen, hat die Landesgesetzgebung einen Kostenersatz für die Digitalisierung festzulegen.
-- 6. Die Frist für die Zurverfügungstellung ist von der Landesgesetzgebung festzulegen und darf sechs Monate nicht überschreiten.
-- 7. Auskünfte gemäß Z 1 dürfen nur mit Bescheid verweigert werden.
+(Anm.: Abs. 5 aufgehoben durch Z 12, BGBl. I Nr. 95/2026)
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40243793","since":"2022-04-15"} -->
+<!-- {"label":"§ 13","id":"NOR40281564","since":"2026-10-30","amended_by":"BGBl. I Nr. 95/2026"} -->
 
 **3. Abschnitt**
 **Organisation**
@@ -266,22 +251,23 @@ Die Frist für die Zurverfügungstellung darf unbeschadet der Bestimmung des § 
 - 1. die Generaldirektion (§ 14),
 - 2. das Kuratorium (§ 15) und
 - 3. der wissenschaftliche Beirat (§ 16).
-(2) Dem Kuratorium und dem wissenschaftlichen Beirat haben jeweils mindestens 50 Prozent Frauen anzugehören. Bei einer ungeraden Zahl von Mitgliedern hat die Berechnung zu erfolgen, indem die Zahl der Mitglieder rechnerisch um ein Mitglied reduziert wird und der erforderliche Frauenanteil von dieser Zahl bestimmt wird.
+(2) Dem Kuratorium und dem wissenschaftlichen Beirat haben jeweils mindestens 50 Prozent Frauen anzugehören. Bei einer ungeraden Zahl von Mitgliedern hat die Berechnung zu erfolgen, indem die Zahl der Mitglieder rechnerisch um ein Mitglied reduziert wird und der erforderliche Frauenanteil von dieser Zahl bestimmt wird. Hat eine nominierungsberechtigte Stelle mehr als ein Mitglied eines Organs zu nominieren, hat sie bei der Nominierung die Frauenquote gemäß dem ersten Satz sinngemäß einzuhalten
 (3) Die Organe der GSA nehmen ihre Aufgaben auf der Basis der Geschäftsordnung der GSA wahr. Eine Beschlussfassung im Umlaufweg oder in einer Videokonferenz ist zulässig, sofern kein Mitglied diesem Beschlussweg widerspricht. In der Geschäftsordnung sind insbesondere
 - 1. die organisatorische Gliederung der GSA,
 - 2. der Dienstbetrieb der GSA sowie
 - 3. die Arbeitsweise der GSA
-zu regeln. Die Geschäftsordnung und ihre Änderungen sind der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung zur Genehmigung vorzulegen.
-(4) Mit Ausnahme der Tätigkeit der Organe gemäß § 14 ist die Tätigkeit der Organe der GSA ehrenamtlich. Für sie ist eine angemessene Aufwandsentschädigung von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung mit Verordnung vorzusehen.
+zu regeln. Die Geschäftsordnung und ihre Änderungen sind der Bundesministerin oder dem Bundesminister zur Genehmigung vorzulegen.
+(4) Mit Ausnahme der Tätigkeit der Organe gemäß § 14 ist die Tätigkeit der Organe der GSA ehrenamtlich. Für sie ist eine angemessene Aufwandsentschädigung von der Bundesministerin oder dem Bundesminister mit Verordnung vorzusehen.
 (5) Für die Organe gemäß Abs. 1 gilt die Reisegebührenvorschrift 1955 (RGV), BGBl. Nr. 133/1955, sinngemäß.
 (6) Die Mitglieder der Organe nach Abs. 1 haben
 - 1. ihre Aufgaben gewissenhaft und objektiv auszuüben;
 - 2. Informationen, die ihnen aufgrund ihrer Tätigkeit nach diesem Bundesgesetz zur Kenntnis gelangen und deren Geheimhaltung im berechtigten Interesse von Verpflichteten gemäß dem 2. Abschnitt oder der Bundesanstalt liegt, vertraulich zu behandeln;
 - 3. sich bei Vorliegen eines Befangenheitsgrundes im Sinne des § 7 AVG jeglicher Tätigkeit zu enthalten und insbesondere, soweit sie Mitglieder der in Abs. 1 angeführten Organe sind, an den betreffenden Abstimmungen nicht teilzunehmen.
-(7) Die Mitglieder der Generaldirektion und des Kuratoriums haben, über die in den Abs. 6 genannten Pflichten hinaus, die ihnen obliegenden Aufgaben mit der Sorgfalt ordentlicher Unternehmerinnen und Unternehmer sparsam, wirtschaftlich und zweckmäßig zu erfüllen und haften insbesondere nach den Bestimmungen der §§ 1299 f ABGB.
-(8) Der Generaldirektion, dem Kuratorium und dem wissenschaftlichen Beirat dürfen Mitglieder der Bundesregierung, Staatssekretärinnen und Staatssekretäre, Mitglieder einer Landesregierung, Mitglieder des Nationalrats, des Bundesrats oder eines sonstigen allgemeinen Vertretungskörpers und Funktionäre einer politischen Partei sowie Personen nicht angehören, die eine dieser Funktionen in den letzten vier Jahren ausgeübt haben.
-(9) Die Mitglieder des Kuratoriums oder des wissenschaftlichen Beirates dürfen – mit Ausnahme der Mitglieder des Betriebsrates – keine Arbeitnehmerinnen und Arbeitnehmer der GSA sein. Geschäftsbeziehungen zwischen Mitgliedern der genannten Organe und der GSA bedürfen der Genehmigung durch die Bundesministerin oder den Bundesminister für Bildung, Wissenschaft und Forschung, die nur dann erteilt werden darf, wenn keine Befangenheit vorliegt. Mitglieder eines Organs dürfen nicht in einem Weisungs- oder Kontrollverhältnis zu einem anderen Mitglied des jeweiligen Organs stehen.
-(10) Die für die Bestellung zuständige Bundesministerin oder der für die Bestellung zuständige Bundesminister kann ein Mitglied der Generaldirektion wegen
+(Anm.: Abs. 7 tritt mit 1.10.2027 in Kraft)
+(8) Die Mitglieder der Generaldirektion und des Kuratoriums haben, über die in den Abs. 6 genannten Pflichten hinaus, die ihnen obliegenden Aufgaben mit der Sorgfalt ordentlicher Unternehmerinnen und Unternehmer sparsam, wirtschaftlich und zweckmäßig zu erfüllen und haften insbesondere nach den Bestimmungen der §§ 1299 f ABGB.
+(9) Der Generaldirektion, dem Kuratorium und dem wissenschaftlichen Beirat dürfen Mitglieder der Bundesregierung, Staatssekretärinnen und Staatssekretäre, Mitglieder einer Landesregierung, Mitglieder des Nationalrats, des Bundesrats oder eines sonstigen allgemeinen Vertretungskörpers und Funktionäre einer politischen Partei sowie Personen nicht angehören, die eine dieser Funktionen in den letzten vier Jahren ausgeübt haben.
+(10) Die Mitglieder des Kuratoriums oder des wissenschaftlichen Beirates dürfen – mit Ausnahme der Mitglieder des Betriebsrates – keine Arbeitnehmerinnen und Arbeitnehmer der GSA sein. Geschäftsbeziehungen zwischen Mitgliedern der genannten Organe und der GSA bedürfen der Genehmigung durch die Bundesministerin oder den Bundesminister, die nur dann erteilt werden darf, wenn keine Befangenheit vorliegt. Mitglieder eines Organs dürfen nicht in einem Weisungs- oder Kontrollverhältnis zu einem anderen Mitglied des jeweiligen Organs stehen.
+(11) Die für die Bestellung zuständige Bundesministerin oder der für die Bestellung zuständige Bundesminister kann ein Mitglied der Generaldirektion wegen
 - 1. einer schweren Pflichtverletzung oder
 - 2. einer strafgerichtlichen Verurteilung oder
 - 3. begründeten Vertrauensverlusts oder
@@ -289,14 +275,14 @@ zu regeln. Die Geschäftsordnung und ihre Änderungen sind der Bundesministerin 
 abberufen. Für Beschwerden gegen Abberufungen von Mitgliedern der Generaldirektion ist das Bundesverwaltungsgericht zuständig. Die für die Entsendung zuständige Bundesministerin oder der für die Entsendung zuständige Bundesminister kann ein Mitglied des Kuratoriums oder des wissenschaftlichen Beirates jederzeit unter Angabe von Gründen von seiner Funktion abberufen. Ein Ersatzmitglied ist längstens bis zum Ende der laufenden Funktionsperiode zu bestellen bzw. zu entsenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40243794","since":"2022-04-15"} -->
+<!-- {"label":"§ 14","id":"NOR40281554","since":"2026-10-30","amended_by":"BGBl. I Nr. 95/2026"} -->
 
 **Generaldirektion**
-§ 14. (1) Für die GSA sind von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung
+§ 14. (1) Für die GSA sind von der Bundesministerin oder dem Bundesminister
 - 1. eine wissenschaftliche Generaldirektorin oder ein wissenschaftlicher Generaldirektor sowie
 - 2. eine kaufmännische Generaldirektorin oder ein kaufmännischer Generaldirektor
-für die Dauer von höchstens fünf Jahren mit der Leitungsfunktion zu betrauen, wobei das Stellenbesetzungsgesetz, BGBl. I Nr. 26/1998, anzuwenden ist. Das Arbeitsverhältnis wird mit der GSA eingegangen. Mehrmalige Betrauungen sind zulässig. Vor Betrauung und Abberufung ist eine schriftliche Stellungnahme des Kuratoriums (§ 15 Abs. 4 Z 6) einzuholen. Beamtinnen oder Beamte sowie Vertragsbedienstete, die mit der Leitungsfunktion der GSA betraut werden sollen, sind für die entsprechende Dauer gegen Entfall der Bezüge zu beurlauben. Die Zeit dieser Beurlaubung ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen.
-(2) Die Generaldirektorinnen bzw. Generaldirektoren gemäß Abs. 1 Z 1 und 2 bilden gemeinsam die Generaldirektion. Diese ist insbesondere bei hoheitlichen Aufgaben an die Weisungen der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung gebunden. Soweit in diesem Gesetz nicht anderes bestimmt ist, gelten für die Generaldirektion die §§ 16a bis 28 GmbHGesetzes (GmbHG), RGBl. Nr. 58/1906, sinngemäß mit der Maßgabe, dass
+für die Dauer von höchstens fünf Jahren mit der Leitungsfunktion zu betrauen, wobei das Stellenbesetzungsgesetz, BGBl. I Nr. 26/1998, anzuwenden ist. Das Auswahl- und Besetzungsverfahren wird von der Bundesministerin oder dem Bundesminister durchgeführt, wobei das Arbeitsverhältnis mit der GSA eingegangen wird. Mehrmalige Betrauungen sind zulässig. Vor Betrauung und Abberufung ist eine schriftliche Stellungnahme des Kuratoriums (§ 15 Abs. 4 Z 6) einzuholen. Beamtinnen oder Beamte sowie Vertragsbedienstete, die mit der Leitungsfunktion der GSA betraut werden sollen, sind für die entsprechende Dauer gegen Entfall der Bezüge zu beurlauben. Die Zeit dieser Beurlaubung ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen. Jede Ausschreibung hat die für die jeweilige Funktion erforderlichen fachlichen, wissenschaftlichen und wirtschaftlichen Qualifikationen sowie die persönliche Eignung und die erforderliche Führungserfahrung klar und nachvollziehbar auszuweisen.
+(2) Die Generaldirektorinnen bzw. Generaldirektoren gemäß Abs. 1 Z 1 und 2 bilden gemeinsam die Generaldirektion. Diese ist insbesondere bei hoheitlichen Aufgaben an die Weisungen der Bundesministerin oder des Bundesministers gebunden. Soweit in diesem Gesetz nichts anderes bestimmt ist, gelten für die Generaldirektion die §§ 16a bis 28 GmbHGesetzes (GmbHG), RGBl. Nr. 58/1906, sinngemäß mit der Maßgabe, dass
 - 1. an die Stelle des Gesellschaftsvertrages die Geschäftsordnung,
 - 2. an die Stelle der Gesellschaft die GSA und
 - 3. an die Stelle des Beschlusses der Gesellschafter der Beschluss des Kuratoriums
@@ -313,7 +299,7 @@ tritt.
 festzulegen, wobei der kaufmännischen Generaldirektorin oder dem kaufmännischen Generaldirektor bei der gemeinsamen Erstellung der Geschäftsordnung ein Dirimierungsrecht gegenüber der wissenschaftlichen Generaldirektorin oder dem wissenschaftlichen Generaldirektor zukommt und für sämtliche andere gemeinsame Aufgaben gemäß Z 3 ein Dirimierungsrecht eines Mitglieds der Generaldirektion in der Geschäftsordnung vorzusehen ist. Soweit die Mitglieder der Generaldirektion eine Entscheidung gemäß Z 3 nicht einvernehmlich treffen können, entscheidet das Mitglied der Generaldirektion dem nach der Geschäftsordnung das Dirimierungsrecht zukommt und hat das andere Mitglied der Generaldirektion das Kuratorium über die Ausübung des Dirimierungsrechtes ohne schuldhafte Verzögerung zu informieren.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40243795","since":"2022-04-15"} -->
+<!-- {"label":"§ 15","id":"NOR40281565","since":"2026-10-30","amended_by":"BGBl. I Nr. 95/2026"} -->
 
 **Kuratorium**
 § 15. (1) Das Kuratorium der GSA besteht aus zehn Mitgliedern, die jeweils für die Dauer von fünf Jahren zu bestellen bzw. zu entsenden sind, wobei
@@ -334,17 +320,17 @@ verfügen muss,
   - a) zum Abschluss von Kollektivverträgen sowie
   - b) zum Abschluss sonstiger Rechtsgeschäfte, deren Wert die gemäß Z 3 festgelegte Wertgrenze übersteigt,
 - 2. die Genehmigung
-  - a) von Entwürfen für Leistungsvereinbarungen und Dreijahresprogrammen (§ 7 Abs. 2 Z 2),
-  - b) von Jahresabschlüssen (§ 8 Abs. 4) sowie
-  - c) der Erteilung von Prokura oder Handelsvollmachten für Projekte, die die gemäß Z 3 festgelegte Wertgrenze übersteigen,
+  - a) von Entwürfen für Leistungsvereinbarungen und Dreijahresprogrammen (§ 7 Abs. 2 Z 2) sowie
+  - b) von Jahresabschlüssen (§ 8 Abs. 4),
+(Anm.: lit. c aufgehoben durch Z 22, BGBl. I Nr. 95/2026)
 - 3. die Festlegung der Wertgrenzen gemäß Z 1 lit. b sowie Z 2 lit. c, wobei die festgelegten Wertgrenzen nicht unter 500 000 € liegen dürfen,
 - 4. der Beschluss der Geschäftsordnung oder deren Abänderung,
-- 5. die Berichtspflicht an die Bundesministerin oder den Bundesminister für Bildung, Wissenschaft und Forschung bei schwerwiegenden Rechtsverstößen von Mitgliedern der Generaldirektion sowie bei begründetem Verdacht der Nichteinhaltung
+- 5. die Berichtspflicht an die Bundesministerin oder den Bundesminister bei schwerwiegenden Rechtsverstößen von Mitgliedern der Generaldirektion sowie bei begründetem Verdacht der Nichteinhaltung
   - a) der aktuellen Leistungsvereinbarung (§ 7) oder
   - b) des aktuellen Dreijahresprogrammes (§ 7 Abs. 2 Z 2 lit. a) oder
   - c) der der GSA nach diesem Bundesgesetz obliegenden Aufgaben oder
   - d) von Gesetzen und Verordnungen,
-- 6. die Stellungnahme zur Betrauung und Abberufung von Mitgliedern der Generaldirektion sowie der dieser unmittelbar nachgeordneten Führungsebene,
+- 6. die Stellungnahme zur Betrauung und Abberufung von Mitgliedern der Generaldirektion,
 - 7. die Bestellung der Abschlussprüferin oder des Abschlussprüfers sowie deren oder dessen Beauftragung längstens sechs Monate vor Ablauf des Rechnungsjahres mit der Prüfung des Rechnungswesens und des Jahresabschlusses sowie
 - 8. die Einrichtung von Ausschüssen, wobei
   - a) Aufgabe, Umfang und entsendungsberechtigte Institutionen des einzurichtenden Ausschusses festzulegen sind,
@@ -356,10 +342,10 @@ obliegt.
 (5) Das Kuratorium wählt mit einfacher Mehrheit aus dem Kreis der Kuratoriumsmitglieder eine Vorsitzende bzw. einen Vorsitzenden und eine stellvertretende Vorsitzende oder einen stellvertretenden Vorsitzenden. Die oder der Vorsitzende leitet die Sitzung und vertritt das Kuratorium nach außen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40243796","since":"2022-04-15"} -->
+<!-- {"label":"§ 16","id":"NOR40281556","since":"2026-10-30","amended_by":"BGBl. I Nr. 95/2026"} -->
 
 **Wissenschaftlicher Beirat**
-§ 16. (1) Der Wissenschaftliche Beirat besteht aus neun Mitgliedern, die von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung für drei Jahre zu bestellen sind, wobei die Bestellung
+§ 16. (1) Der Wissenschaftliche Beirat besteht aus neun Mitgliedern, die von der Bundesministerin oder dem Bundesminister für drei Jahre zu bestellen sind, wobei die Bestellung
 - 1. von sieben Mitgliedern auf Vorschlag der Generaldirektion und
 - 2. von zwei Mitgliedern auf Vorschlag der Universitätenkonferenz
 zu erfolgen hat und Wiederbestellungen zulässig sind.
@@ -392,17 +378,17 @@ zu erfolgen hat und Wiederbestellungen zulässig sind.
 (4) Die GSA hat für jedes Geschäftsjahr einen anonymisierten Einkommensbericht spätestens zum Ende des Folgequartals dem Betriebsrat zu übermitteln. Ferner ist sie zur Erstellung eines Frauenförderplanes verpflichtet.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40243798","since":"2022-04-15"} -->
+<!-- {"label":"§ 18","id":"NOR40281557","since":"2026-10-30","amended_by":"BGBl. I Nr. 95/2026"} -->
 
 **Ausschreibung und Aufnahmen**
-§ 18. (1) Jede zur Besetzung offenstehende Stelle ist von der kaufmännischen Generaldirektorin oder dem kaufmännischen Generaldirektor öffentlich auszuschreiben. Die Ausschreibungsfrist hat zumindest drei Wochen zu betragen.
+§ 18. (1) Jede zur Besetzung offenstehende Stelle ist von der kaufmännischen Generaldirektorin oder dem kaufmännischen Generaldirektor öffentlich auszuschreiben. Die Ausschreibungsfrist hat nicht weniger als zwei Wochen zu betragen.
 (2) Bei zu besetzenden Stellen in wissenschaftlicher Verwendung ist vor Besetzung das Einvernehmen mit der wissenschaftlichen Generaldirektorin oder dem wissenschaftlichen Generaldirektor herzustellen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40243799","since":"2022-04-15"} -->
+<!-- {"label":"§ 19","id":"NOR40281558","since":"2026-10-30","amended_by":"BGBl. I Nr. 95/2026"} -->
 
 **Amt der GeoSphere Austria**
-§ 19. Für den Bereich der GSA wird das „Amt der GeoSphere Austria“ (in weiterer Folge „Amt der GSA“) als Dienstbehörde eingerichtet. Diese Dienststelle ist der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung unmittelbar nachgeordnet und wird von der kaufmännischen Generaldirektorin oder dem kaufmännischen Generaldirektor geleitet. Die Dienstaufsicht einschließlich der Ausübung des diesbezüglichen Weisungsrechtes gegenüber den gemäß § 26 Abs. 1 zugewiesenen Beamtinnen und Beamten hat durch die kaufmännische Generaldirektorin oder den kaufmännischen Generaldirektor zu erfolgen.
+§ 19. Für den Bereich der GSA wird das „Amt der GeoSphere Austria“ (in weiterer Folge „Amt der GSA“) als Dienstbehörde eingerichtet. Diese Dienststelle ist der Bundesministerin oder dem Bundesminister unmittelbar nachgeordnet und wird von der kaufmännischen Generaldirektorin oder dem kaufmännischen Generaldirektor geleitet. Die Dienstaufsicht einschließlich der Ausübung des diesbezüglichen Weisungsrechtes gegenüber den gemäß § 26 Abs. 1 zugewiesenen Beamtinnen und Beamten hat durch die kaufmännische Generaldirektorin oder den kaufmännischen Generaldirektor zu erfolgen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40243800","since":"2022-04-15"} -->
@@ -461,7 +447,7 @@ Diese Objekte sind der GSA zu Zwecken der ihr übertragenen Aufgaben unentgeltli
 (6) Die GSA hat bis zum 30. April 2023 eine Eröffnungsbilanz zu erstellen. Die Wertansätze für das übergegangene Vermögen sind anlässlich der Eröffnungsbilanz festzulegen. Für die Bestimmung der Wertansätze in der Eröffnungsbilanz besteht keine Bindung an die Anschaffungs- und Herstellungskosten. Die Wertansätze der technischen Einrichtungen und Anlagen sind entsprechend ihrer Nutzungsmöglichkeit unter Berücksichtigung des gegenwärtigen Standes der Technik festzulegen. Die Eröffnungsbilanz hat als Anlage eine zusammenfassende Darstellung der Aktiven und Passiven der GSA zu enthalten, die nachvollziehbar und betriebsnotwendig diesem Bereich zuzuordnen und aus der die übergehenden Gläubiger- und Schuldnerpositionen erkennbar sind. Die Anlage hat darüber hinaus alle nicht aus der Bilanz ersichtlichen Vermögenswerte, Rechtsverhältnisse und Belastungen zu enthalten, die zu dem übergegangenen Betrieb gehören. Die Eröffnungsbilanz ist von der Abschlussprüferin oder dem Abschlussprüfer innerhalb von drei Monaten nach Fertigstellung der Eröffnungsbilanz entsprechend dem vierten Abschnitt des dritten Buches des Unternehmensgesetzbuches zu prüfen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40243805","since":"2022-04-15"} -->
+<!-- {"label":"§ 25","id":"NOR40281559","since":"2026-10-30","amended_by":"BGBl. I Nr. 95/2026"} -->
 
 **Übergangsbestimmungen zum 3. Abschnitt (Organisation)**
 § 25. (1) Bis zur ersten Betrauung einer Generaldirektion gemäß § 14
@@ -472,9 +458,10 @@ Diese Objekte sind der GSA zu Zwecken der ihr übertragenen Aufgaben unentgeltli
 - 1. ab dem in § 29 Z 2 genannten Zeitpunkt alle Maßnahmen im Namen und auf Rechnung der GSA zu treffen, die für die Errichtung der GSA erforderlich sind;
 - 2. unverzüglich nach dem in § 29 Z 2 genannten Zeitpunkt die GSA beim Handelsgericht Wien zur Eintragung ins Firmenbuch anzumelden.
 (3) Das Kuratorium (§ 15) ist bis spätestens sechs Monate nach dem in § 29 Z 2 genannten Zeitpunkt einzurichten.
+(4) Das zum Zeitpunkt des Inkrafttretens dieser Bestimmung bestehende Kuratorium bleibt bis zum Ablauf des 30. September 2027 im Amt. Mit 1. Oktober 2027 tritt das neu konstituierte Kuratorium seine Funktion an. Ab diesem Zeitpunkt gehen sämtliche Rechte und Pflichten auf das neu konstituierte Kuratorium über und dessen Funktionsperiode beginnt zu laufen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40243806","since":"2022-04-15"} -->
+<!-- {"label":"§ 26","id":"NOR40281560","since":"2026-10-30","amended_by":"BGBl. I Nr. 95/2026"} -->
 
 **Übergangsbestimmungen zum 4. Abschnitt (Personalrecht)**
 § 26. (1) Beamtinnen und Beamte, die am 31. Dezember 2022 im Planstellenbereich „Wissenschaft und Forschung“ (Planstellenverzeichnis 1a, Untergliederung 31) ernannt sind und überwiegend an der Geologischen Bundesanstalt oder der Zentralanstalt für Meteorologie und Geodynamik verwendet werden, gehören ab dem 1. Jänner 2023 für die Dauer ihres Dienststandes dem Amt der GSA an und sind der GSA zur dauernden Dienstleistung zugewiesen.
@@ -494,7 +481,7 @@ Diese Objekte sind der GSA zu Zwecken der ihr übertragenen Aufgaben unentgeltli
 (15) Abweichend vom Arbeitsverfassungsgesetz ist dieser gemeinsame Betriebsrat unverzüglich für seine erste konstituierende Sitzung bis spätestens 31. Jänner 2023 durch das älteste Mitglied einzuberufen und hat aus seiner Mitte eine Vorsitzende oder einem Vorsitzenden sowie die erforderlichen Funktionäre zu wählen. Der gemeinsame Betriebsrat hat für die Ausschreibung von Betriebsratswahlen so zeitgerecht Sorge zu tragen, dass der neugewählte Betriebsrat spätestens ein Jahr nach Errichtung der GSA seine Tätigkeit aufnehmen kann.
 (16) Im Übrigen gelten für die GSA die Bestimmungen des Arbeitsverfassungsgesetzes mit folgenden Maßgaben:
 - 1. Eine Unterteilung in Arbeiter- und Angestelltenbetriebsrat findet nicht statt.
-- 2. Für die zur Dienstleistung zugewiesenen Beamtinnen und Beamten hat der Betriebsrat gleichzeitig die Funktion des Dienststellenausschusses im Sinne des § 9 des Bundes–Personalvertretungsgesetzes (PVG), BGBl. Nr. 133/1967, wahrzunehmen und dabei die Bestimmungen des PVG anzuwenden. Die der GSA zugewiesenen Bundesbediensteten gehören darüber hinaus weiterhin dem Wirkungsbereich des zuständigen Zentralausschusses beim Bundesministerium für Bildung, Wissenschaft und Forschung an.
+- 2. Für die zur Dienstleistung zugewiesenen Beamtinnen und Beamten hat der Betriebsrat gleichzeitig die Funktion des Dienststellenausschusses im Sinne des § 9 des Bundes–Personalvertretungsgesetzes (PVG), BGBl. Nr. 133/1967, wahrzunehmen und dabei die Bestimmungen des PVG anzuwenden. Die der GSA zugewiesenen Bundesbediensteten gehören darüber hinaus weiterhin dem Wirkungsbereich des zuständigen Zentralausschusses beim Bundesministerium für Frauen, Wissenschaft und Forschung an.
 (17) Die am 31. Dezember 2022 an der Geologischen Bundesanstalt oder der Zentralanstalt für Meteorologie und Geodynamik geltende Betriebsvereinbarungen bleiben für den jeweils erfassten Personenkreis aufrecht und treten, sofern diese nicht einvernehmlich beendet oder ersetzt werden, spätestens mit Ablauf des 31. Dezember 2024 außer Kraft.
 (18) Sofern nicht bis zum Ablauf des 31. Dezember 2024 Betriebsvereinbarungen in den Regelungsgegenständen der Betriebsvereinbarungen nach Abs. 17 für die Gesamtheit der Arbeitnehmerinnen und Arbeitnehmer abgeschlossen und wirksam werden, sind die Betriebsvereinbarungen nach Abs. 17 ab 1. Jänner 2025 auf alle Arbeitnehmerinnen und Arbeitnehmer und Lehrlinge an der GSA anzuwenden. Im Fall – sich aus der Fortführung der Betriebsvereinbarungen gemäß Abs. 17 ergebender – unterschiedlicher Regelungen hat die Generaldirektion im Einvernehmen mit dem Betriebsrat die jeweils allgemein anzuwendende Regelung festzustellen und kundzumachen. Wird eine Einigung nicht erzielt, so entscheidet auf Antrag eines Streitteiles die Schlichtungsstelle gemäß § 144 ArbVG. Bis zur Entscheidung der Schlichtungsstelle sind die von der Generaldirektion festgestellten Regelungen einheitlich anzuwenden. Dies gilt nicht für Betriebsvereinbarungen gemäß § 96 ArbVG. Deren Anwendung über den 31. Dezember 2024 hinaus erfordert die Zustimmung des Betriebsrates, anderenfalls endet deren Wirksamkeit mit diesem Datum.
 (19) Die Generaldirektion hat mit der zuständigen kollektivvertragsfähigen Interessenvertretung der Arbeitnehmerinnen und Arbeitnehmer unverzüglich Verhandlungen zum Abschluss eines Kollektivvertrages mit dem Ziel aufzunehmen, diese bis 31. Dezember 2024 abzuschließen.
@@ -509,23 +496,27 @@ Diese Objekte sind der GSA zu Zwecken der ihr übertragenen Aufgaben unentgeltli
 § 27. Verweisungen auf andere bundesgesetzliche Vorschriften beziehen sich auf die jeweils geltende Fassung.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40243808","since":"2022-04-15"} -->
+<!-- {"label":"§ 28","id":"NOR40281561","since":"2026-10-30","amended_by":"BGBl. I Nr. 95/2026"} -->
 
 **Vollziehung**
 § 28. Mit der Vollziehung sind betraut:
-- 1. hinsichtlich des § 6 Abs. 1 Z 1 die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen;
+- 1. hinsichtlich des § 6 Abs. 1 Z 1 die Bundesministerin oder der Bundesminister für Frauen, Wissenschaft und Forschung im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen;
 - 2. hinsichtlich des § 6 Abs. 1 Z 2 die jeweils zuständige Bundesministerin oder der jeweils zuständige Bundesminister;
-- 3. hinsichtlich des § 13 Abs. 10 die für die Bestellung oder die Entsendung zuständige Bundesministerin oder der für die Bestellung oder Entsendung zuständige Bundesminister;
-- 4. hinsichtlich des § 15 Abs. 1 Z 4 sowie des § 22 die Bundesministerin oder der Bundesminister für Finanzen;
-- 5. hinsichtlich der übrigen Bestimmungen dieses Bundesgesetzes die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung.
+- 3. hinsichtlich des § 13 Abs. 11 die für die Bestellung zuständige Bundesministerin oder der für die Bestellung zuständige Bundesminister;
+- 4. hinsichtlich des § 15 Abs. 1 Z 3 sowie des § 22 die Bundesministerin oder der Bundesminister für Finanzen;
+- 5. hinsichtlich der übrigen Bestimmungen dieses Bundesgesetzes die Bundesministerin oder der Bundesminister für Frauen, Wissenschaft und Forschung.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40243809","since":"2022-04-15"} -->
+<!-- {"label":"§ 29","id":"NOR40281562","since":"2026-10-30","amended_by":"BGBl. I Nr. 95/2026"} -->
 
 **Inkraft- und Außerkrafttreten**
-§ 29. Dieses Bundesgesetz tritt wie folgt in Kraft:
+§ 29. (1) Dieses Bundesgesetz tritt wie folgt in Kraft:
 - 1. (Grundsatzbestimmung) § 12 Abs. 5 tritt gegenüber den Ländern mit Ablauf des Tages der Freigabe zur Abfrage im Rechtsinformationssystem des Bundes in Kraft; die Ausführungsgesetze sind bis spätestens 30. Juni 2023 zu erlassen und mit 1. Juli 2023 in Kraft zu setzen;
 - 2. alle übrigen Bestimmungen dieses Bundesgesetzes treten mit Ablauf des Tages der Freigabe zur Abfrage im Rechtsinformationssystem des Bundes in Kraft, wobei die GSA erst mit 1. Jänner 2023
   - a) die Aufgaben gemäß § 4 Abs. 3 Z 1 bis 6 und 8 bis 10 erfüllen sowie
   - b) die Dienstleistungen gemäß § 4 Abs. 3 Z 7 erbringen
 darf.
+(2) § 12 Abs. 5 tritt mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 95/2026 außer Kraft.
+(3) Das Inhaltsverzeichnis, § 1 Abs. 2, § 5 Abs. 2 Z 3, § 7 Abs. 1 und 2, § 8 Abs. 2 und 4, § 10 Abs. 1, § 11 Z 4, § 12 Abs. 1, § 13 Abs. 2 bis 4 und Abs. 8 bis 10, § 14 Abs. 1 und 2, § 15 Abs. 4, § 16 Abs. 1, § 18 Abs. 1, § 19, § 25 Abs. 4, § 26 Abs. 16 Z 2 und § 28 in der Fassung des Bundesgesetzes BGBl. I Nr. 95/2026 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(4) § 12a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 95/2026 tritt sechs Monate nach Ablauf des Tages der Kundmachung in Kraft. Maßnahmen zur technischen, organisatorischen und personellen Vorbereitung des Betriebs der UNDRR-Schadensdatenbank dürfen bereits mit dem auf die Kundmachung folgenden Tag getroffen werden.
+(5) § 13 Abs. 7 und 11 sowie § 15 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 95/2026 treten mit 1. Oktober 2027 in Kraft.
