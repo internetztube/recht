@@ -320,12 +320,12 @@ Die Auszahlung darf in Fällen gemäß Z 1, 2 und 5 bis zur Anerkennung des Ansp
 (5) Die dem Einlagensicherungsfonds zugeordneten Vermögenswerte bilden im Konkursverfahren eine Sondermasse (§ 48 Abs. 1 der Insolvenzordnung – IO, RGBl. Nr. 337/1914).
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40174316","since":"2015-08-15"} -->
+<!-- {"label":"§ 21","id":"NOR40281419","since":"2026-10-30","amended_by":"BGBl. I Nr. 93/2026"} -->
 
 **2. Abschnitt**
 **Aufbringung von Finanzmitteln**
 **Beiträge**
-§ 21. (1) Die Sicherungseinrichtungen haben ihren Mitgliedsinstituten jährliche Beiträge vorzuschreiben, solange die Zielausstattung noch nicht erreicht wurde und sobald die Zielausstattung nicht mehr erreicht wird.
+§ 21. (1) Die Sicherungseinrichtungen haben ihren Mitgliedsinstituten jährliche Beiträge vorzuschreiben, solange die Zielausstattung noch nicht erreicht wurde und sobald die Zielausstattung nicht mehr erreicht wird. Nach Erreichen der Zielausstattung ist die Vorschreibung von jährlichen Beiträgen zulässig, sofern dies die nach § 23 von der Sicherungseinrichtung festgelegte und von der FMA bewilligte Methode zur Ermittlung von Beiträgen und Sonderbeiträgen vorsieht.
 (2) Jedes Mitgliedsinstitut hat seinen Beitrag an die Sicherungseinrichtung in der festgelegten Höhe bis zum festgelegten Zeitpunkt zu entrichten.
 (3) Die Beiträge eines Mitgliedsinstituts können Zahlungsverpflichtungen umfassen, wobei sich der Gesamtbetrag der jährlich geleisteten Beiträge und der Gesamtbetrag der verfügbaren Finanzmittel aus Beiträgen zu höchstens 30 vH aus Zahlungsverpflichtungen zusammensetzen darf. Die Anerkennung von Zahlungsverpflichtungen ist an das Vorliegen einer zumindest jährlich zu erneuernden, schriftlichen Vereinbarung zwischen Sicherungseinrichtung und Mitgliedsinstitut geknüpft.
 (4) Fällt die Dotierung eines Einlagensicherungsfonds nach dem erstmaligen Erreichen der Zielausstattung unter 0,8 vH der gedeckten Einlagen der Mitgliedsinstitute, so hat die Sicherungseinrichtung von ihren Mitgliedsinstituten jährliche Beiträge zu erheben, um die Zielausstattung innerhalb der folgenden fünf Jahre erneut zu erreichen.
@@ -335,11 +335,11 @@ Die Auszahlung darf in Fällen gemäß Z 1, 2 und 5 bis zur Anerkennung des Ansp
 (8) CRR-Kreditinstitute, die ab dem 1. Jänner 2018 einer Sicherungseinrichtung neu beitreten, haben neben dem für das erste volle Geschäftsjahr anfallenden Jahresbeitrag gemäß Abs. 1 eine zusätzliche Zahlung in Höhe dieses Jahresbeitrags zu leisten. Auf diese zusätzliche Zahlung hat das CRR-Kreditinstitut unverzüglich nach Erhalt der Konzession eine Vorauszahlung zu leisten, deren Höhe von der Sicherungseinrichtung gemäß § 23 Abs. 1 auf Grund der Angaben und Prognosen im Geschäftsplan gemäß § 4 Abs. 3 Z 3 BWG für das erste volle Geschäftsjahr berechnet wird. Nach Übermittlung der Meldung gemäß § 33 Abs. 1 und sonstiger für die Beitragsberechnung relevanter Informationen für das erste volle Geschäftsjahr hat die Sicherungseinrichtung die Beitragsverpflichtung nach dem ersten Satz zu berechnen und dem Mitgliedsinstitut die Differenz zur Vorauszahlung vorzuschreiben oder gutzuschreiben.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40174317","since":"2015-08-15"} -->
+<!-- {"label":"§ 22","id":"NOR40281420","since":"2026-10-30","amended_by":"BGBl. I Nr. 93/2026"} -->
 
 **Sonderbeiträge**
 § 22. (1) Die Sicherungseinrichtungen haben ihren Mitgliedsinstituten pro Kalenderjahr Sonderbeiträge in der Höhe von maximal 0,5 vH der Summe der gedeckten Einlagen ihrer Mitgliedsinstitute vorzuschreiben und zeitgerecht einzuheben, falls die verfügbaren Finanzmittel einer Sicherungseinrichtung nicht ausreichen, um die Einleger im Sicherungsfall zu entschädigen oder Verpflichtungen aus Kreditoperationen zu bedienen. Die Mitgliedsinstitute haben ihre Sonderbeiträge in der festgelegten Höhe vorbehaltlich Abs. 4 bis zum festgelegten Zeitpunkt zu entrichten.
-(2) Die Höhe des Sonderbeitrags der Mitgliedsinstitute bemisst sich nach dem Verhältnis des zuletzt fälligen Jahresbeitrags des Mitgliedsinstituts zur Gesamtsumme der zuletzt fälligen Jahresbeiträge der Mitgliedsinstitute einer Sicherungseinrichtung.
+(2) Die Höhe des Sonderbeitrags der Mitgliedsinstitute wird gemäß der nach § 23 von der Sicherungseinrichtung festgelegten und von der FMA bewilligten Methode zur Ermittlung von Beiträgen und Sonderbeiträgen ermittelt.
 (3) Die FMA hat auf Antrag einer Sicherungseinrichtung die Erhebung von Sonderbeiträgen von mehr als 0,5 vH der Summe der gedeckten Einlagen der Mitgliedsinstitute zu bewilligen, falls
 - 1. die Fondsmittel der Sicherungseinrichtung und die Sonderbeiträge gemäß Abs. 1 nicht ausreichen, um die Einleger im Sicherungsfall zu entschädigen, oder
 - 2. diese Vorgehensweise sicherstellt, dass die Finanzmittel einer Sicherungseinrichtung in einem angemessenen Verhältnis zu ihren bestehenden und potentiellen Verbindlichkeiten stehen, oder
@@ -395,7 +395,7 @@ haben abweichend von § 24 alle Sicherungseinrichtungen unverzüglich der Sicher
 (2) Abs. 1 ist nicht anzuwenden, wenn die zuständige Sicherungseinrichtung beschließt, das Mitgliedsinstitut von der Anwendung der zehnjährigen Frist des Abs. 1 zu entbinden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40174323","since":"2019-01-01"} -->
+<!-- {"label":"§ 28","id":"NOR40281421","since":"2026-10-30","amended_by":"BGBl. I Nr. 93/2026"} -->
 
 **3. Abschnitt**
 **Verwendung von Finanzmitteln**
@@ -408,6 +408,7 @@ haben abweichend von § 24 alle Sicherungseinrichtungen unverzüglich der Sicher
 - 5. die Vergabe von Krediten nach Maßgabe des § 29 und
 - 6. Stützungsmaßnahmen innerhalb eines institutsbezogenen Sicherungssystems gemäß § 30.
 (2) Die Sicherungseinrichtung hat von ihren Mitgliedsinstituten eingehobene Sonderbeiträge, die nicht für einen der in Abs. 1 genannten Zwecke verwendet wurden, nach Abschluss des Entschädigungsverfahrens zurück zu erstatten.
+(3) Die Sicherungseinrichtung hat von ihren Mitgliedsinstituten eingehobene Beiträge, die aufgrund der nach § 23 von der Sicherungseinrichtung festgelegten und von der FMA bewilligten Methode zur Ermittlung von Beiträgen und Sonderbeiträgen zurück zu zahlen sind, dem jeweiligen Mitgliedinstitut nach Maßgabe der von der FMA bewilligten Methode durch Rückzahlung oder Anrechnung auf die nächste Beitragszahlung zurückzuerstatten, sofern es dadurch nicht zu einer Unterschreitung der Zielausstattung kommen würde.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40174324","since":"2015-08-15"} -->
@@ -826,7 +827,7 @@ Während der Übergangszeiträume gemäß lit. a bis c haben die Sicherungseinri
 § 60. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 16 der Bundesminister für Justiz, hinsichtlich des § 20 Abs. 5 der Bundesminister für Justiz gemeinsam mit dem Bundesminister für Finanzen und hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40280873","since":"2026-10-17","amended_by":"BGBl. I Nr. 88/2026"} -->
+<!-- {"label":"§ 61","id":"NOR40281422","since":"2026-10-30","amended_by":"BGBl. I Nr. 93/2026"} -->
 
 **Inkrafttreten**
 § 61. (1) § 1 Abs. 2 und § 59 Z 2 treten mit 1. Jänner 2018 in Kraft. § 1 Abs. 3, § 28 Abs. 1 Z 6, § 30 und § 34 Z 11 treten mit 1. Jänner 2019 in Kraft.
@@ -838,6 +839,7 @@ Während der Übergangszeiträume gemäß lit. a bis c haben die Sicherungseinri
 (7) § 7 Abs. 1 Z 3 lit. c in der Fassung des Bundesgesetzes BGBl. I Nr. 199/2021 tritt mit 8. Juli 2022 in Kraft.
 (8) Das Inhaltsverzeichnis hinsichtlich der §§ 59 bis 59b, § 45 Abs. 4 Z 5, § 48 Abs. 4, § 58 Abs. 3, 5 bis 7 und 9 und § 59b in der Fassung des Bundesgesetzes BGBl. I Nr. 237/2022 treten mit 1. Februar 2023 in Kraft. § 48 Abs. 3 tritt mit Ablauf des 31. Januar 2023 außer Kraft.
 (9) Die §§ 45 Abs. 4 Z 4, 50 Abs. 4 letzter Satz und 51 Abs. 2 treten mit Ablauf des 31. Dezember 2027 außer Kraft.
+(10) § 21 Abs. 1, § 22 Abs. 2 und § 28 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2026 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195172","since":"2017-07-27"} -->
