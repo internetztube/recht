@@ -6073,6 +6073,12 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 (2) § 24 Abs. 2 zweiter Satz in der Fassung des Budgetbegleitgesetzes 20272028, BGBl. I Nr. 62/2026, tritt mit 1. Jänner 2027 in Kraft.
 (3) § 24d samt Überschrift und § 363 Abs. 4 treten mit Ablauf des 31. Dezember 2026 außer Kraft.
 
+## § 423
+<!-- {"label":"§ 423","id":"NOR40281490","since":"2026-10-30","amended_by":"BGBl. I Nr. 96/2026"} -->
+
+**Schlussbestimmung zu Art. 3 des Bundesgesetzes BGBl. I Nr. 96/2026**
+§ 423. § 54 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2026 tritt mit 1. November 2026 in Kraft.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
