@@ -252,7 +252,7 @@ Steht ein Sachverständiger der Kinder- und Jugendpsychiatrie nicht oder nicht r
 (3) Gerichte haben ab der ersten Amtshandlung zu prüfen, ob die Informationen nach Abs. 1 tatsächlich erteilt wurden und gegebenenfalls Ergänzungen vorzunehmen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40271307","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 33","id":"NOR40281176","since":"2026-10-30","amended_by":"BGBl. I Nr. 91/2026"} -->
 
 **Verständigungen**
 § 33. (1) Die Staatsanwaltschaft hat den Kinder- und Jugendhilfeträger und das Pflegschaftsgericht von der Einleitung eines Strafverfahrens gegen einen Jugendlichen zu verständigen.
@@ -265,7 +265,7 @@ Steht ein Sachverständiger der Kinder- und Jugendpsychiatrie nicht oder nicht r
 - 3. daß der Beschuldigte verurteilt worden ist und entweder
   - a) die Verurteilung nicht der beschränkten Auskunft aus dem Strafregister unterliegt oder
   - b) der Verurteilte Angehöriger eines Wachkörpers des Bundes oder Vertragsbediensteter des Bundes ist, der zur Aufnahme in einen solchen Wachkörper ausgebildet wird.
-(6) Die §§ 407, 503 Abs. 1 und 4 StPO, die §§ 3 bis 5 des Strafregistergesetzes 1968, Art. III Abs. 4 des Einführungsgesetzes zu den Verwaltungsverfahrensgesetzen 2008 (EGVG), BGBl. I Nr. 87/2008, und Art. IV des Verkehrsrecht-Anpassungsgesetzes 1971 bleiben unberührt.
+(6) Die §§ 407, 503 Abs. 1 und 4 StPO, die §§ 3 bis 5 des Strafregistergesetzes 1968, Art. III Abs. 4 des Einführungsgesetzes zu den Verwaltungsverfahrensgesetzen 2008 (EGVG), BGBl. I Nr. 87/2008, § 56b Abs. 1 des Waffengesetzes 1996, BGBl. I 1997/12, und Art. IV des Verkehrsrecht-Anpassungsgesetzes 1971 bleiben unberührt.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40093029","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
@@ -398,11 +398,12 @@ kann die Strafsache gegen den Erwachsenen abgesondert geführt werden.
 (2) Die Rechte gemäß §§ 72, 195, 197c und 282 Abs. 2 StPO stehen Privatbeteiligten in Verfahren wegen einer Jugendstraftat nicht zu.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40093038","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"§ 45","id":"NOR40281177","since":"2026-10-30","amended_by":"BGBl. I Nr. 91/2026"} -->
 
 **Kosten des Strafverfahrens**
 § 45. (1) Das Gericht hat die vom Verurteilten zu ersetzenden Kosten des Strafverfahrens ganz oder teilweise auch dann für uneinbringlich zu erklären, wenn die Verpflichtung zum Kostenersatz das Fortkommen des Verurteilten erschweren würde.
 (2) Von einem Pauschalkostenbeitrag gemäß § 388 StPO ist abzusehen, wenn die Zahlung dieses Beitrags das Fortkommen des Jugendlichen erschweren würde.
+(3) Die durch eine Ton- und Bildaufnahme einer Vernehmung (§ 36a Abs. 2), eine medizinische Untersuchung (§ 37a) sowie durch Jugenderhebungen (§§ 43, 48 Z 2) verursachten Kosten sind bei der Bemessung der Kosten eines Strafverfahrens sowie des Pauschalkostenbeitrages (§§ 381, 388 StPO) nicht zu berücksichtigen.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40177409","since":"2012-07-01","amended_by":"BGBl. I Nr. 154/2015"} -->
@@ -566,7 +567,7 @@ kann die Strafsache gegen den Erwachsenen abgesondert geführt werden.
 (8) Im Strafregister sind Verurteilungen nach den §§ 12 und 13 dieses Bundesgesetzes sowie alle sich auf solche Verurteilungen beziehenden Entschließungen, Entscheidungen und Mitteilungen bis zum 31. Dezember 1989 unter den Bezeichnungen der §§ 12 und 13 des Jugendgerichtsgesetzes 1961 ersichtlich zu machen. Mit 1. Jänner 1990 sind alle Verurteilungen nach den §§ 12 und 13 des Jugendgerichtsgesetzes 1961 und den §§ 12 und 13 dieses Bundesgesetzes sowie alle sich auf solche Verurteilungen beziehenden Entschließungen, Entscheidungen und Mitteilungen unter den neuen Bezeichnungen der §§ 12 und 13 dieses Bundesgesetzes ersichtlich zu machen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40271308","since":"2025-07-25","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 63","id":"NOR40281180","since":"2026-10-30","amended_by":"BGBl. I Nr. 91/2026"} -->
 
 **Inkrafttretens- und Übergangsbestimmungen zu Novellen ab dem Jahr 2004**
 § 63. (1) § 24 und seine Überschrift treten mit Ablauf des 31. Dezember 2004 außer Kraft.
@@ -589,6 +590,7 @@ kann die Strafsache gegen den Erwachsenen abgesondert geführt werden.
 (18) § 19 Abs. 2, § 35 Abs. 4 und § 38 Abs. 1a und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (19) § 44 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2024 tritt mit 1. Jänner 2025 in Kraft.
 (20) § 33 Abs. 2 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit dem der Kundmachung folgenden Tag in Kraft. § 17c Abs. 1 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
+(21) § 52 und § 58 Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2026 treten mit 1. November 2026 in Kraft; § 33 Abs. 6 und § 45 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2026 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR40177424","since":"2015-12-29","amended_by":"BGBl. I Nr. 154/2015"} -->
