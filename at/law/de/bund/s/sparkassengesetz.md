@@ -37,11 +37,11 @@ language_status: "official"
 (2) Die Gründungsmitglieder des Sparkassenvereins haben ein ausreichendes Gründungskapital (§ 2 Abs. 2) unentgeltlich zur Verfügung zu stellen. Das Gründungskapital verbleibt der Sparkasse und ist nicht zurückzuzahlen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12046997","since":"1979-03-01"} -->
+<!-- {"label":"§ 4","id":"NOR40281325","since":"2026-10-30","amended_by":"BGBl. I Nr. 93/2026"} -->
 
 **Sparkassenverein**
 § 4. (1) Sparkassenvereine sind Vereine, deren Zweck die Gründung einer Sparkasse und die Erfüllung der im § 9 genannten Aufgaben ist. Auf sie sind andere vereinsrechtliche Vorschriften nicht anzuwenden.
-(2) Sparkassenvereine dürfen weder Mitgliedsbeiträge einheben noch irgendwelche Zuwendungen von Vereinsmitgliedern oder Dritten entgegennehmen. Der erforderliche Aufwand des Vereins ist von der Sparkasse zu decken.
+(2) Sparkassenvereine dürfen weder Mitgliedsbeiträge einheben noch irgendwelche Zuwendungen von Vereinsmitgliedern oder Dritten entgegennehmen. Der erforderliche Aufwand des Vereins ist von der Sparkasse zu decken. Bei Vereinssparkassen, die ihr Unternehmen oder ihren bankgeschäftlichen Teilbetrieb in eine Sparkassen Aktiengesellschaft eingebracht haben, kann der erforderliche Aufwand des Vereins durch die Sparkassen Aktiengesellschaft gedeckt werden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40020771","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
@@ -85,14 +85,14 @@ language_status: "official"
 (3) Der Vereinsvorsteher und seine Stellvertreter, die den Vereinsvorsteher im Fall dessen Verhinderung in festzusetzender Reihenfolge vertreten, sind von der Vereinsversammlung aus ihrer Mitte für sechs Jahre zu wählen; die Wiederwahl ist zulässig.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40020772","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 9","id":"NOR40281326","since":"2026-10-30","amended_by":"BGBl. I Nr. 93/2026"} -->
 
 **Aufgaben der Vereinsversammlung**
 § 9. (1) Die Vereinsversammlung hat die der FMA angezeigten Statuten unverändert festzustellen und die Gründung der Sparkasse zu beschließen. In der ersten Sitzung der Vereinsversammlung sind der Vereinsvorsteher und seine Stellvertreter zu wählen. Der Vereinsvorsteher hat als Zustellungsbevollmächtigter alle für die Gründung der Sparkasse erforderlichen Maßnahmen zu veranlassen.
 (2) Nach der Gründung der Sparkasse obliegt der Vereinsversammlung:
 - 1. die Beschlußfassung über die Änderung der Statuten;
 - 2. die Aufnahme und der Ausschluß von Vereinsmitgliedern;
-- 3. die Wahl des Vereinsvorstehers, seiner Stellvertreter und der weiteren Mitglieder des Sparkassenrats (§ 17 Abs. 7);
+- 3. die Wahl des Vereinsvorstehers, seiner Stellvertreter und der Mitglieder des Sparkassenrats (§ 17 Abs. 7);
 - 4. die Erstellung der Satzung der Sparkasse;
 - 5. die Entgegennahme des Berichts über den vom Sparkassenrat festgestellten Jahresabschluß, des gebilligten Lageberichts der Sparkasse sowie des Berichts über die Bildung von Rücklagen gemäß § 22 Abs. 2;
 - 6. die Zustimmung zu einem Beschluß des Sparkassenrats über die Verschmelzung oder Auflösung der Sparkasse;
@@ -119,10 +119,10 @@ language_status: "official"
 § 11. (1) Für alle Streitigkeiten aus dem Vereinsverhältnis ist ein Schiedsgericht, bestehend aus zwei Schiedsrichtern und einem Obmann, zuständig. Die Bestellung und die Geschäftsordnung des Schiedsgerichts sind in den Statuten festzulegen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40020774","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 12","id":"NOR40281327","since":"2026-10-30","amended_by":"BGBl. I Nr. 93/2026"} -->
 
 **Auflösung des Vereins**
-§ 12. (1) Die Vereinsversammlung kann die Auflösung des Vereins nur beschließen, wenn sie vorher der Auflösung oder Verschmelzung der Sparkasse zugestimmt hat und die Abwicklung oder Verschmelzung der Sparkasse durchgeführt worden ist. Wurde die Sparkasse gemäß § 27a Abs. 1 in eine Privatstiftung umgewandelt, kann ein Beschluss über die Auflösung des Vereins erst nach erfolgter Auflösung der Privatstiftung erfolgen.
+§ 12. (1) Die Vereinsversammlung kann die Auflösung des Vereins nur beschließen, wenn sie vorher der Auflösung oder Verschmelzung der Sparkasse zugestimmt hat und die Abwicklung oder Verschmelzung der Sparkasse durchgeführt worden ist. Wurde die Sparkasse gemäß § 27a Abs. 1 in eine Privatstiftung umgewandelt, kann ein Beschluss über die Auflösung des Vereins erst nach erfolgter Auflösung oder Verschmelzung der Privatstiftung erfolgen.
 (2) Die FMA kann den Verein auflösen, wenn trotz vorheriger schriftlicher Mahnung die Vereinsversammlung ihre gesetzlichen Aufgaben nicht erfüllt, der Verein seinen statutengemäßen Wirkungskreis überschreitet oder sonst die Voraussetzungen seines rechtlichen Bestandes innerhalb einer von der FMA gesetzten angemessenen Frist nicht wiederherstellt.
 (3) Bei Auflösung des Vereins gemäß Abs. 2 hat die FMA einen fachkundigen Abwickler zu bestellen, der dem Berufsstand der Rechtsanwälte oder der Wirtschaftsprüfer angehört. Dem Abwickler ist von der FMA eine Vergütung zu leisten, die in einem angemessenen Verhältnis zu der mit der Abwicklung verbundenen Arbeit und den Aufwendungen hiefür steht. Der Abwickler ist zur Rechnungslegung über das jeweils vorangegangene Quartal sowie nach Beendigung seiner Tätigkeit berechtigt. Die FMA hat die Vergütung unverzüglich nach Rechnungsprüfung zu leisten.
 (4) Die rechtskräftige Auflösung des Vereins gemäß Abs. 2 bewirkt die Auflösung der Sparkasse; wurde die Sparkasse gemäß § 27a Abs. 1 in eine Privatstiftung umgewandelt, bewirkt die rechtskräftige Auflösung des Vereins die Auflösung der Privatstiftung. Dies gilt nicht, wenn innerhalb von zwölf Monaten ein Sparkassenverein zum Zweck der Fortführung der Sparkasse oder der Privatstiftung neu gebildet wird.
@@ -147,15 +147,15 @@ language_status: "official"
 (5) Vor der Eintragung in das Firmenbuch besteht die Sparkasse nicht. Wird vorher im Namen der Sparkasse gehandelt, so haften die Handelnden persönlich als Gesamtschuldner.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12047007","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+<!-- {"label":"§ 14","id":"NOR40281328","since":"2026-10-30","amended_by":"BGBl. I Nr. 93/2026"} -->
 
 **Organe der Sparkasse**
 § 14. (1) Die Organe der Sparkasse sind der Vorstand und der Sparkassenrat.
-(2) Für die Tätigkeit der nicht auf Grund eines Dienstverhältnisses bei der Sparkasse beschäftigten Mitglieder der Organe ist ausschließlich der Ersatz von Auslagen und die Bezahlung von Sitzungsgeldern zulässig. Die Höhe des Sitzungsgeldes darf einen den Aufgaben der Organmitglieder und dem Geschäftsumfang der Sparkasse angemessenen Betrag nicht übersteigen. Arbeitnehmervertreter haben nur Anspruch auf Ersatz der angemessenen Barauslagen.
+(2) Für die Tätigkeit der nicht auf Grund eines Dienstverhältnisses bei der Sparkasse beschäftigten Mitglieder der Organe kann eine mit ihren Aufgaben und mit der Lage der Sparkasse in Einklang stehende Vergütung gewährt werden. Arbeitnehmervertreter haben nur Anspruch auf Ersatz der angemessenen Barauslagen.
 (3) Der Sparkassenrat und seine Ausschüsse dürfen höchstens zu einem Drittel aus Mitgliedern der Gemeindevertretung der Haftungsgemeinde(n) oder der Gemeinde am Sitz der Sparkasse bestehen; auf dieses Drittel sind vom Betriebsrat entsendete Mitglieder, die zugleich Mitglieder der Gemeindevertretung sind, nicht anzurechnen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12057122","since":"1999-01-01","amended_by":"BGBl. I Nr. 184/1998"} -->
+<!-- {"label":"§ 15","id":"NOR40281329","since":"2026-10-30","amended_by":"BGBl. I Nr. 93/2026"} -->
 
 **Persönliche Voraussetzungen für Organmitglieder**
 § 15. (1) Einem Organ einer Sparkasse dürfen nur eigenberechtigte natürliche Personen angehören.
@@ -164,14 +164,15 @@ language_status: "official"
 - 1. Arbeitnehmer der Sparkasse, ausgenommen die vom Zentralbetriebsrat (Betriebsrat) entsendeten Mitglieder des Sparkassenrats;
 - 2. Personen, die nach § 13 Abs. 1 bis 6 der Gewerbeordnung 1994 von der Ausübung eines Gewerbes ausgeschlossen sind.
 (4) Die Satzung kann weitere Ausschließungsgründe vorsehen.
+(5) Abweichend von Abs. 3 Z 1 können bei einbringenden Sparkassen (§ 92 BWG), die nicht in eine Privatstiftung umgewandelt wurden, auch Personen aus dem Kreis der Betriebsratsmitglieder der Sparkassen Aktiengesellschaft zu Sparkassenratsmitgliedern gewählt werden. Ihre Mitgliedschaft im Sparkassenrat erlischt ergänzend zu § 18 Abs. 2 auch mit dem Ende ihrer Mitgliedschaft zum Betriebsrat der Sparkassen Aktiengesellschaft. § 14 Abs. 2 letzter Satz gilt sinngemäß.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40020776","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 16","id":"NOR40281330","since":"2026-10-30","amended_by":"BGBl. I Nr. 93/2026"} -->
 
 **Vorstand**
 § 16. (1) Der Vorstand hat unter eigener Verantwortung die Geschäfte der Sparkasse zu führen. Er besteht aus zwei bis sieben Mitgliedern, die vom Sparkassenrat auf bestimmte Zeit, höchstens auf fünf Jahre, zu bestellen sind; wiederholte Bestellungen sind zulässig.
-(2) Die Mitglieder des Vorstands müssen bei der Sparkasse hauptberuflich tätig sein. Der Sparkassenrat kann bei der Sparkasse hauptberuflich tätige Personen zu stellvertretenden Vorstandsmitgliedern bestellen, die auf die in Abs. 1 festgelegte Anzahl der Mitglieder des Vorstandes anzurechnen sind. Die Vorschriften für die Vorstandsmitglieder gelten auch für die stellvertretenden Vorstandsmitglieder.
-(3) Die Stimme des Vorsitzenden des Vorstands, der vom Sparkassenrat zu bestellen ist, gibt, wenn die Satzung nichts anderes bestimmt, bei Stimmengleichheit den Ausschlag.
+(2) Die Mitglieder des Vorstands müssen bei der Sparkasse hauptberuflich tätig sein.
+(3) Werden mehrere Personen zu Vorstandsmitgliedern bestellt, so kann der Sparkassenrat ein Mitglied zum Vorsitzenden des Vorstands ernennen. Ist ein Vorstandsmitglied zum Vorsitzenden des Vorstands ernannt, so gibt, wenn die Satzung nichts Anderes bestimmt, seine Stimme bei Stimmengleichheit den Ausschlag.
 (4) Der Sparkassenrat kann die Bestellung zum Vorstandsmitglied aus wichtigen Gründen, insbesondere bei grober Pflichtverletzung, widerrufen. Der Widerruf ist wirksam, solange nicht über seine Unwirksamkeit durch Gericht (§ 14 des Aktiengesetzes 1965, BGBl. Nr. 98) rechtskräftig entschieden ist. Ansprüche aus dem Anstellungsvertrag werden hiedurch nicht berührt.
 (5) Der Vorstand hat eine Geschäftsordnung einschließlich einer Geschäftsverteilung zu erstellen, die dem Sparkassenrat zur Beschlußfassung vorzulegen ist.
 (6) Der Vorstand ist Dienstvorgesetzter aller Arbeitnehmer der Sparkasse. Er kann mit Zustimmung des Sparkassenrats Gesamtprokura erteilen.
@@ -338,17 +339,17 @@ bei Mitgliedern des Prüfungsverbandes (Abs. 1) und bei von Privatstiftungen gem
 (8) Nach Beendigung der Abwicklung haben die Abwickler dem Sparkassenrat Schlussrechnung zu legen und ihre Entlastung zu beantragen. Nach ihrer Entlastung haben sie der FMA einen Schlussbericht zu erstatten und nach dessen Genehmigung die Löschung der Sparkasse im Firmenbuch zu veranlassen. Die Abwickler haben die Löschung der Sparkasse im Firmenbuch der FMA anzuzeigen.
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR40181491","since":"2016-06-17","amended_by":"BGBl. I Nr. 43/2016"} -->
+<!-- {"label":"§ 27a","id":"NOR40281331","since":"2026-10-30","amended_by":"BGBl. I Nr. 93/2026"} -->
 
 **Formwechselnde Umwandlung in eine Privatstiftung**
-§ 27a. (1) Sparkassen, die ihr Unternehmen oder den bankgeschäftlichen Teilbetrieb in eine Sparkassen Aktiengesellschaft eingebracht haben, können durch Beschluß des Vorstandes der Sparkasse nach den folgenden Bestimmungen in eine Privatstiftung gemäß Privatstiftungsgesetz – PSG, BGBl. Nr. 694/1993 in der jeweils geltenden Fassung, umgewandelt werden (formwechselnde Umwandlung). Für solche Privatstiftungen gelten § 21, die §§ 27a bis 27c und § 41 weiter.
+§ 27a. (1) Sparkassen, die ihr Unternehmen oder den bankgeschäftlichen Teilbetrieb in eine Sparkassen Aktiengesellschaft eingebracht haben, können durch Beschluß des Vorstandes der Sparkasse nach den folgenden Bestimmungen in eine Privatstiftung gemäß Privatstiftungsgesetz – PSG, BGBl. Nr. 694/1993 in der jeweils geltenden Fassung, umgewandelt werden (formwechselnde Umwandlung). Für solche Privatstiftungen gelten die §§ 27a bis 27c weiter.
 (2) Die formwechselnde Umwandlung gemäß Abs. 1 bedarf der Zustimmung des Sparkassenrates, wobei ein gültiger Beschluß nur bei Anwesenheit von mindestens zwei Dritteln der Mitglieder und einer Zweidrittelmehrheit der abgegebenen Stimmen zustande kommt.
 (3) Der Vorstand hat die Stiftungserklärung zu errichten; diese ist der FMA unverzüglich anzuzeigen.
 (4) Für die Privatstiftung gilt:
 - 1. Als Stifter gilt die Sparkasse; sie kann sich das Recht auf Änderung der Stiftungserklärung, auf Errichtung einer Stiftungszusatzurkunde und auf Widerruf der Privatstiftung sowie sonstige Gestaltungsrechte nicht vorbehalten; bei einer Privatstiftung, die durch formwechselnde Umwandlung einer nach § 3 gegründeten Sparkasse entstanden ist, nimmt die Vereinsversammlung die Rechte des Stifters gemäß PSG wahr, soweit dieses Bundesgesetz nicht andere Regelungen vorsieht;
 - 2. die Privatstiftung ist auf unbestimmte Zeit zu errichten;
-- 3. die Stiftungserklärung hat einen oder mehrere Begünstigte namentlich oder einen Kreis von Begünstigten anzuführen, deren Aufgabenbereich ausschließlich die Verfolgung gemeinnütziger, mildtätiger oder kirchlicher Zwecke zum Gegenstand haben darf; für die Begriffsbestimmung der genannten Zwecke sind die §§ 34 bis 40 der Bundesabgabenordnung, BGBl. Nr. 194/1961 in der jeweils geltenden Fassung, mit der Maßgabe heranzuziehen, daß gemeinnützige Wohnbaugesellschaften nicht dem Kreis der Begünstigten angehören dürfen; der Vorstand hat Begünstigte, die nicht mehr die Verfolgung gemeinnütziger, mildtätiger oder kirchlicher Zwecke zum Gegenstand haben, auszuschließen; weiters kann die Stiftungserklärung Gebietskörperschaften als Begünstigte vorsehen, wobei Verfügungen der Gebietskörperschaften über Zuwendungen der Privatstiftung den vorgenannten Zwecken zu entsprechen haben; der Vorstand kann die Stiftungserklärung um weitere Begünstigte ergänzen, deren Aufgabenbereich jedenfalls den genannten Zwecken zu entsprechen hat; der Beschluß des Vorstandes über den Ausschluß von Begünstigten oder die Ergänzung um weitere Begünstigte bedarf bei Bestehen eines Aufsichtsrates (Abs. 5) dessen Zustimmung, wobei ein gültiger Beschluß nur bei Anwesenheit von mindestens zwei Dritteln der Mitglieder und einer Zweidrittelmehrheit der abgegebenen Stimmen zustande kommt;
-- 4. das sich aus der Schlußbilanz (Abs. 6) ergebende Vermögen der Sparkasse bleibt der Privatstiftung auf Dauer gewidmet und ist zu erhalten; Begünstigungen dürfen nur aus Erträgen der Privatstiftung zugewendet werden; ist in der Stiftungserklärung der Begünstigte nicht namentlich angeführt, hat der Vorstand der Privatstiftung den oder die Begünstigten im Sinne der Z 3 festzulegen; der Beschluß des Vorstandes bedarf bei Bestehen eines Aufsichtsrates (Abs. 5) dessen Zustimmung, wobei ein gültiger Beschluß nur bei Anwesenheit von mindestens zwei Dritteln der Mitglieder und einer Zweidrittelmehrheit der abgegebenen Stimmen zustande kommt;
+- 3. die Stiftungserklärung hat einen oder mehrere Begünstigte namentlich oder einen Kreis von Begünstigten anzuführen, die als Einrichtungen gemäß § 4a des Einkommensteuergesetzes 1988 (EStG 1988), BGBl. Nr. 400/1988, gelten oder deren Aufgabenbereich ausschließlich die Verfolgung gemeinnütziger, mildtätiger oder kirchlicher Zwecke zum Gegenstand haben darf; für die Begriffsbestimmung der genannten Zwecke sind die §§ 34 bis 40 der Bundesabgabenordnung, BGBl. Nr. 194/1961 in der jeweils geltenden Fassung, mit der Maßgabe heranzuziehen, daß gemeinnützige Wohnbaugesellschaften nicht dem Kreis der Begünstigten angehören dürfen; der Vorstand hat Begünstigte, die nicht mehr als Einrichtungen gemäß § 4a EStG 1998 gelten oder die nicht mehr die Verfolgung gemeinnütziger, mildtätiger oder kirchlicher Zwecke zum Gegenstand haben, auszuschließen; weiters kann die Stiftungserklärung Gebietskörperschaften als Begünstigte vorsehen, wobei Verfügungen der Gebietskörperschaften über Zuwendungen der Privatstiftung den vorgenannten Zwecken zu entsprechen haben; der Vorstand kann die Stiftungserklärung um weitere Begünstigte ergänzen, deren Aufgabenbereich jedenfalls den genannten Zwecken zu entsprechen hat; der Beschluß des Vorstandes über den Ausschluß von Begünstigten oder die Ergänzung um weitere Begünstigte bedarf bei Bestehen eines Aufsichtsrates (Abs. 5) dessen Zustimmung, wobei ein gültiger Beschluß nur bei Anwesenheit von mindestens zwei Dritteln der Mitglieder und einer Zweidrittelmehrheit der abgegebenen Stimmen zustande kommt;
+- 4. das sich aus der Schlußbilanz (Abs. 6) ergebende Vermögen der Sparkasse bleibt der Privatstiftung auf Dauer gewidmet; Begünstigungen dürfen ausschließlich aus Erträgen der Privatstiftung zugewendet werden; ist in der Stiftungserklärung der Begünstigte nicht namentlich angeführt, hat der Vorstand der Privatstiftung den oder die Begünstigten im Sinne der Z 3 festzulegen; der Beschluß des Vorstandes bedarf bei Bestehen eines Aufsichtsrates (Abs. 5) dessen Zustimmung, wobei ein gültiger Beschluß ausschließlich bei Anwesenheit von mindestens zwei Dritteln der Mitglieder und einer Zweidrittelmehrheit der abgegebenen Stimmen zustande kommt;
 - 5. der Letztbegünstigte hat dem Personenkreis der Z 3 zu entsprechen;
 - 6. die Privatstiftung kann in ihrem Namen (§ 2 PSG) auch die Bezeichnung „Sparkasse“ oder eine Bezeichnung, in der das Wort „Sparkasse“ enthalten ist, führen;
 - 7. Gründungsprüfer (§ 11 PSG) und Stiftungsprüfer (§ 20 PSG) ist die Prüfungsstelle des Sparkassen-Prüfungsverbandes, wobei es keiner gesonderten Bestellung bedarf; die Prüfungsstelle des Sparkassen-Prüfungsverbandes kann auch als Sonderprüfer (§ 31 PSG) bestellt werden; sie kann sich bei der Durchführung dieser Prüfungen auf Antrag der Privatstiftung der Mitwirkung eines Stiftungsprüfers im Sinne des § 20 PSG bedienen;
@@ -429,7 +430,7 @@ bei Mitgliedern des Prüfungsverbandes (Abs. 1) und bei von Privatstiftungen gem
 § 40. (1) Wird in den Rechtsvorschriften des Bundes auf Bestimmungen hingewiesen, an deren Stelle mit dem Inkrafttreten dieses Gesetzes neue Bestimmungen wirksam werden, so sind diese Hinweise auf die entsprechenden Bestimmungen dieses Gesetzes zu beziehen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40195739","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 42","id":"NOR40281332","since":"2026-10-30","amended_by":"BGBl. I Nr. 93/2026"} -->
 
 **Inkrafttreten**
 § 42. (1) Dieses Bundesgesetz tritt mit dem der Verlautbarung folgenden Monatsersten in Kraft.
@@ -446,13 +447,14 @@ bei Mitgliedern des Prüfungsverbandes (Abs. 1) und bei von Privatstiftungen gem
 (11) § 1 Abs. 1 und 2, § 17 Abs. 3, § 19 Abs. 1, § 22 Abs. 1 und 2, § 27a Abs. 6 und § 9 Abs. 1 bis 3 der Anlage zu § 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2014 in Kraft.
 (12) § 24, § 24a Abs. 1 und 2, § 27a Abs. 4 und § 44 Abs. 5 sowie § 1, § 3, § 4 Abs. 1 und 2, § 6, § 9 Abs. 3 § 10 und § 11 Abs. 2 der Anlage zu § 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016 treten mit 17. Juni 2016 in Kraft. § 24 Abs. 1 Z 6 ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 17.6.2016 beginnen.
 (13) § 31 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 tritt mit Ablauf des 2. Jänner 2018 außer Kraft.
+(14) § 4 Abs. 2, § 9 Abs. 2 Z 3, § 12 Abs. 1, § 14 Abs. 2, § 15 Abs. 5, § 16 Abs. 2 und 3, § 27a Abs. 1 und 4 Z 3 und 4 und § 43 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2026 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40020795","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 43","id":"NOR40281333","since":"2026-10-30","amended_by":"BGBl. I Nr. 93/2026"} -->
 
 **Vollziehung**
 § 43. Mit der Vollziehung dieses Bundesgesetzes ist
-- 1. hinsichtlich des § 1 Abs. 1, § 13 Abs. 5, § 21, § 25 Abs. 4, § 26 Abs. 1, 2 und 4, § 27 Abs. 4 und 8, §§ 27a bis 27c, § 30 sowie § 41 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz und
+- 1. hinsichtlich des § 1 Abs. 1, § 13 Abs. 5, § 25 Abs. 4, § 26 Abs. 1, 2 und 4, § 27 Abs. 4 und 8, §§ 27a bis 27c und § 30 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz und
 - 2. hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 44
