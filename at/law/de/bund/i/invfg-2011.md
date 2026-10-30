@@ -132,7 +132,7 @@ nach Maßgabe von § 69 mit Ausnahme der in § 73 genannten Techniken und Instru
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 115/2015)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40279185","since":"2026-07-29","amended_by":"BGBl. I Nr. 57/2026"} -->
+<!-- {"label":"§ 6","id":"NOR40281415","since":"2026-10-30","amended_by":"BGBl. I Nr. 93/2026"} -->
 
 **Konzessionsantrag und Konzessionserteilung**
 § 6. (1) Der Antragsteller hat dem Antrag auf Erteilung einer Konzession Folgendes anzuschließen:
@@ -168,7 +168,7 @@ nach Maßgabe von § 69 mit Ausnahme der in § 73 genannten Techniken und Instru
 - 10. sämtliche Geschäftsleiter aufgrund ihrer Vorbildung fachlich geeignet sind und Leitungserfahrung sowie die für den Betrieb einer Verwaltungsgesellschaft erforderliche Erfahrung haben, und ausreichend zuverlässig sind und mindestens zwei natürliche Personen als Geschäftsleiter auch in Bezug auf den Typ des von der Verwaltungsgesellschaft verwalteten OGAW über ausreichende praktische und theoretische Erfahrung verfügen, wobei diese entweder auf Vollzeitbasis bei dieser Verwaltungsgesellschaft beschäftigt oder leitende Mitglieder oder Mitglieder des Leitungsgremiums der Verwaltungsgesellschaft sind, die sich auf Vollzeitbasis der Führung der Geschäfte dieser Verwaltungsgesellschaft widmen, und in der Union ansässig sind;
 - 11. angemessene und wirksame Risikomanagement-Grundsätze, Vorkehrungen, Prozesse und Verfahren gemäß § 86 Abs. 3 vorgesehen sind;
 - 12. im Falle der Erbringung von Dienstleistungen gemäß § 5 Abs. 2 Z 3 oder 4 weiters über ausreichendes Anfangskapital gemäß Art. 15 der Richtlinie 2014/65/EU verfügt;
-- 13. sowie die Voraussetzungen des § 5 Abs. 1 Z 2 bis 4a, 6, 7 und 9 bis 14 BWG erfüllt sind.
+- 13. sowie die Voraussetzungen des § 5 Abs. 1 Z 2 bis 4a, 6, 7, 8a bis 14 BWG erfüllt sind.
 (3) Die FMA hat dem Antragsteller binnen sechs Monaten nach Eingang des Antrages oder, wenn dieser unvollständig ist, binnen sechs Monaten nach Übermittlung aller für den Bescheid erforderlichen Angaben entweder die Konzession zu erteilen oder die Ablehnung des Antrages mittels Bescheid schriftlich mitzuteilen. Die Konzession ist bei sonstiger Nichtigkeit schriftlich zu erteilen; sie kann mit entsprechenden Bedingungen und Auflagen versehen werden, wobei auch festzulegen ist, inwieweit die Verwaltungsgesellschaft zur Erbringung von Dienstleistungen gemäß § 5 Abs. 2 Z 2 bis 4 berechtigt ist und gegebenenfalls auf welche Arten von OGAW sich ihre Bewilligung zur kollektiven Portfolioverwaltung erstreckt.
 (4) Die §§ 5 Abs. 2 Satz 1 und 3 BWG und § 160 Abs. 1 dieses Bundesgesetzes sind auf das Verfahren zur Erteilung der Konzession anzuwenden.
 
@@ -2265,13 +2265,13 @@ Wird entschieden, eine Sanktion oder eine Maßnahme in anonymisierter Form bekan
 (6) Ist eine Veröffentlichung gemäß Abs. 1, 2 oder 3 nicht aufgrund einer Entscheidung gemäß Abs. 5 zu widerrufen oder aus dem Internetauftritt zu entfernen, so ist sie für mindestens fünf Jahre aufrecht zu erhalten. Dabei ist die Veröffentlichung personenbezogener Daten jedoch nur so lange aufrecht zu erhalten, so lange nicht eines der Kriterien gemäß Abs. 3 erster Satz erfüllt werden würde.
 
 ## § 151
-<!-- {"label":"§ 151","id":"NOR40279213","since":"2026-07-29","amended_by":"BGBl. I Nr. 57/2026"} -->
+<!-- {"label":"§ 151","id":"NOR40281416","since":"2026-10-30","amended_by":"BGBl. I Nr. 93/2026"} -->
 
 **Anzeigepflichten an die FMA**
 § 151. Die Verwaltungsgesellschaft hat der FMA unverzüglich und vor deren Anwendung jede für die Konzessionserteilung maßgebliche Änderung, insbesondere Änderungen der in § 6 Abs. 1 und 2 genannten Angaben, schriftlich mitzuteilen – wobei im Fall einer Beschlussfassung das Eintreten der Wirksamkeit des Beschlussgegenstandes nicht abzuwarten ist – und zwar:
 - 1. Jede Satzungsänderung und den Beschluss auf Auflösung;
 - 2. jede Änderung der Voraussetzungen gemäß § 5 Abs. 1 Z 6, 7, 9 und 13 BWG und § 6 Abs. 2 Z 8, bis 10 dieses Bundesgesetzes bei bestehenden Geschäftsleitern;
-- 3. jede Änderung in der Person der Geschäftsleiter sowie die Einhaltung von § 5 Abs. 1 Z 6, 7 und 9 bis 13 BWG und § 6 Abs. 2 Z 8 bis 10 dieses Bundesgesetzes;
+- 3. jede Änderung in der Person der Geschäftsleiter sowie die Einhaltung von § 5 Abs. 1 Z 6, 7 und 8a bis 13 BWG und § 6 Abs. 2 Z 8 bis 10 dieses Bundesgesetzes;
 - 3a. jede Änderung in der Person eines Aufsichtsratsmitgliedes unter Angabe der Erfüllung der Voraussetzungen nach § 28a Abs. 5 BWG sowie jede Änderung der Voraussetzungen gemäß § 28a Abs. 3 und 5 BWG bei bestehenden Mitgliedern des Aufsichtsrates;
 - 4. die beabsichtigte Eröffnung sowie die Verlegung, Schließung oder vorübergehende Einstellung des Geschäftsbetriebes der Hauptniederlassung;
 - 5. Umstände, die für einen ordentlichen Geschäftsleiter erkennen lassen, dass die Erfüllbarkeit der Verpflichtungen gefährdet ist;
@@ -2280,7 +2280,7 @@ Wird entschieden, eine Sanktion oder eine Maßnahme in anonymisierter Form bekan
 - 8. jede Herabsetzung des eingezahlten Kapitals (§ 6 Abs. 2 Z 5);
 - 9. den oder die Verantwortlichen für die interne Revision sowie Änderungen in deren Person;
 - 10. das Absinken der anrechenbaren Eigenmittel unter die in § 8 genannten Beträge;
-(Anm.: Z 11 tritt mit 31.12.2014 außer Kraft, vgl. § 200 Abs. 9)
+(Anm.: Z 11 mit 31.12.2014 außer Kraft getreten)
 - 11a. jede mehr als einen Monat andauernde Nichteinhaltung von Maßstäben gemäß Art. 89 bis 91 und Teil 2, 4 und 6 der Verordnung (EU) Nr. 575/2013 sowie auf deren Grundlage erlassener Verordnungen oder Bescheide;
 - 12. jede Bestellung eines Abschlussprüfers sowie Änderungen in der Person desselben;
 - 13. jede Übertragung gemäß § 28 sowie jede Beendigung der Übertragung;
@@ -2945,7 +2945,7 @@ geschaffen.
 - 3. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 200
-<!-- {"label":"§ 200","id":"NOR40279222","since":"2026-07-29","amended_by":"BGBl. I Nr. 57/2026"} -->
+<!-- {"label":"§ 200","id":"NOR40281417","since":"2026-10-30","amended_by":"BGBl. I Nr. 93/2026"} -->
 
 **Inkrafttreten**
 § 200. (1) Dieses Bundesgesetz tritt mit 1. September 2011 in Kraft.
@@ -2993,6 +2993,7 @@ geschaffen.
 (40) § 157 Abs. 6 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
 (41) Das Inhaltsverzeichnis hinsichtlich der §§ 7a und 143a, § 7a samt Überschrift, § 137 Abs. 3a und 3b, § 138 Abs. 9 und 10, § 143a samt Überschrift, die Überschrift zu § 150, § 150 Abs. 3a bis 3c, § 190 Abs. 2 Z 1, 19a, 19b, 20 und 21, § 196 Abs. 2 Z 1, 24, 31 bis 33 und § 196a Abs. 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 7a, § 138 Abs. 9 und 10, § 143a Abs. 1, § 150 Abs. 3a bis 3c und § 190 Abs. 2 Z 1, 19a, 19b und 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 sind ab dem 10. Jänner 2028 anzuwenden. § 143a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 ist ab dem 10. Jänner 2030 anzuwenden. Die FMA hat der ESMA bis zum 9. Jänner 2030 mitzuteilen, dass sie Sammelstelle gemäß Art. 3 Abs. 2 der Verordnung (EU) 2023/2859 für die Erhebung freiwillig übermittelter Informationen ist, die in der Richtlinie 2009/65/EG und der Verordnung (EU) 2019/2088 angeführt sind.
 (42) Das Inhaltsverzeichnis zu den §§ 55a, 56 und 100, § 3 Abs. 2 Z 20, 37 und 38, § 5 Abs. 2 Z 3, Z 4 lit b bis d, Abs. 2 Z 5 und Abs. 3, § 6 Abs. 1, Abs. 2 Z 10 und 12, § 10 Abs. 5, der Einleitungsteil des § 28 Abs. 1, § 28 Abs. 1 Z 1, 2, 7 bis 9, 9a, Abs. 2 bis 4, § 29 Abs. 6 und 7, § 36 Abs. 6 Z 2, § 42a Abs. 2 Z 3 und Abs. 6, § 53 Abs. 3 Z 8a, § 55a samt Überschrift, § 56 samt Überschrift, § 79 Abs. 2a, § 100 samt Überschrift, § 134 Abs. 2, § 145 Abs. 5, § 147 Abs. 4 und 5, § 150 Abs. 4, der Einleitungsteil des § 151, § 151 Z 2 und 3, § 153 Abs. 1, § 157 Abs. 2 Z 2 bis 5, § 164 Abs. 1, § 190 Abs. 2 Z 3 bis 5, Abs. 3 Z 2, 3 und 5, Abs. 4 Z 2, 3 und 5, § 195 Abs. 10, § 196 Abs. 2 Z 1 und 33 bis 36, § 196a Abs. 13, § 199 Z 2 sowie Anlage I Schema A und Anlage II zu § 55a in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2026 treten mit dem auf die Kundmachung folgenden Tag in Kraft. Das Inhaltsverzeichnis zu § 38a und § 38a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2026 treten mit 16. April 2027 in Kraft. Das Inhaltsverzeichnis zu § 65, § 5 Abs. 4, § 65 samt Überschrift, § 151 Z 15, § 190 Abs. 2 Z 11, Abs. 3 Z 6 und Abs. 4 Z 6 treten mit dem auf die Kundmachung folgenden Tag außer Kraft.
+(43) § 6 Abs. 2 Z 13 und § 151 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2026 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40200808","since":"2018-04-25"} -->
