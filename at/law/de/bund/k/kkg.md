@@ -321,7 +321,7 @@ hat bei Abschluss einer Vereinbarung über die Übertragung der Ansprüche des K
 (2) Der Vertreter gemäß Abs. 1 ist neben dem Kreditkäufer oder an dessen Stelle Ansprechpartner der zuständigen Behörden gemäß Art. 21 Abs. 3 der Richtlinie (EU) 2021/2167 in allen die laufende Einhaltung dieser Richtlinie betreffenden Fragen und vollumfänglich für die Erfüllung der Pflichten verantwortlich, die dem Kreditkäufer aus den Bestimmungen dieses Bundesgesetzes erwachsen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40268924","since":"2025-03-18"} -->
+<!-- {"label":"§ 19","id":"NOR40281409","since":"2026-10-30","amended_by":"BGBl. I Nr. 93/2026"} -->
 
 **Übertragung der Ansprüche eines Kreditgebers aus einem notleidenden Kreditvertrag oder des notleidenden Kreditvertrags selbst durch einen Kreditkäufer und Meldung an die zuständige Behörde**
 § 19. (1) Ein Kreditkäufer oder, falls vorhanden, sein Vertreter gemäß § 18, hat bei der Übertragung der Ansprüche eines Kreditgebers aus einem notleidenden Kreditvertrag oder des notleidenden Kreditvertrags selbst der FMA halbjährlich die Rechtsträgerkennung (LEI) des neuen Kreditkäufers und, falls vorhanden, dessen Vertreter gemäß § 18, oder bei fehlender Kennung Folgendes mitzuteilen:
@@ -332,7 +332,7 @@ hat bei Abschluss einer Vereinbarung über die Übertragung der Ansprüche des K
 - 1. den aggregierten offenen Betrag der übertragenen Ansprüche der Kreditgeber aus den notleidenden Kreditverträgen oder der übertragenen notleidenden Kreditverträge;
 - 2. die Anzahl und das Volumen der übertragenen Ansprüche der Kreditgeber aus den notleidenden Kreditverträgen oder der übertragenen notleidenden Kreditverträge;
 - 3. Angaben, ob die Übertragung die Ansprüche eines Kreditgebers aus den mit Verbrauchern abgeschlossenen notleidenden Kreditverträgen oder die notleidenden, mit Verbrauchern abgeschlossenen Kreditverträge selbst umfasst, und Angaben, durch welche Art von Vermögenswerten der notleidende Kreditvertrag gegebenenfalls besichert ist.
-(3) Die FMA kann nach ihrem Ermessen durch Verordnung Inhalt und Gliederung für die Informationen gemäß Abs. 1 und 2 sowie ein vierteljährliches Meldeintervall für die Übermittlung festlegen. Die FMA hat sich dabei unter Berücksichtigung der europäischen Gepflogenheiten in diesem Bereich an den Grundsätzen der Wirtschaftlichkeit und Zweckmäßigkeit zu orientieren.
+(3) Die FMA kann nach ihrem Ermessen durch Verordnung Inhalt und Gliederung für die Informationen gemäß Abs. 1 und 2 sowie ein vierteljährliches Meldeintervall für die Übermittlung festlegen, auch um eine hohe Zahl von Übertragungen, die unter Umständen während einer Krise erfolgen, besser überwachen zu können. Die FMA hat sich dabei unter Berücksichtigung der europäischen Gepflogenheiten in diesem Bereich an den Grundsätzen der Wirtschaftlichkeit und Zweckmäßigkeit zu orientieren.
 (4) Die FMA hat die Informationen gemäß Abs. 1 und 2 an die zuständigen Behörden des Aufnahmemitgliedstaats und an die zuständigen Behörden des Herkunftsmitgliedstaats des neuen Kreditkäufers ohne unangemessene Verzögerung weiterzuleiten.
 
 ## § 20
@@ -351,7 +351,7 @@ zu überwachen.
 (2) Die FMA hat bei der Vollziehung dieses Bundesgesetzes der europäischen Konvergenz der Aufsichtsinstrumente und Aufsichtsverfahren Rechnung zu tragen. Zu diesem Zweck hat die FMA die Leitlinien, Empfehlungen und andere von der Europäischen Bankenaufsichtsbehörde beschlossene Maßnahmen anzuwenden. Die FMA kann von diesen Leitlinien und Empfehlungen abweichen, sofern dafür ein berechtigter Grund, insbesondere Widerspruch zu bundesgesetzlichen Vorschriften, vorliegt.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40268926","since":"2025-03-18"} -->
+<!-- {"label":"§ 21","id":"NOR40281410","since":"2026-10-30","amended_by":"BGBl. I Nr. 93/2026"} -->
 
 **Aufsicht**
 § 21. (1) Die FMA ist im Rahmen der Überwachung der Einhaltung der Vorschriften dieses Bundesgesetzes unbeschadet der ihr auf Grund anderer bundesgesetzlicher Bestimmungen zustehenden Befugnisse jederzeit ermächtigt,
@@ -371,13 +371,13 @@ zu überwachen.
 - 10. die Anforderung weiterer Informationen über die Übertragung von Ansprüchen eines Kreditgebers aus einem notleidenden Kreditvertrag oder des notleidenden Kreditvertrags selbst;
 - 11. dem Kreditdienstleister, Kreditdienstleistungserbringer oder Kreditkäufer oder dessen Vertreter gemäß § 18 unter Androhung einer Zwangsstrafe aufzutragen, den rechtmäßigen Zustand binnen jener Frist herzustellen, die im Hinblick auf die Umstände angemessen ist.
 Die Befugnisse, die der FMA auf Grund anderer bundesgesetzlicher Bestimmungen zukommen, bleiben unberührt.
-(3) Im Rahmen eines risikobasierten Aufsichtsansatzes hat die FMA mindestens einmal jährlich zu bewerten, inwieweit ein von ihr als Herkunftsmitgliedstaatsbehörde beaufsichtigter Kreditdienstleister die Anforderungen des § 5 Abs. 1 Z 5 bis 8 erfüllt.
+(3) Im Rahmen eines risikobasierten Aufsichtsansatzes gemäß § 69 Abs. 2 BWG hat die FMA mindestens einmal jährlich zu bewerten, inwieweit ein von ihr als Herkunftsmitgliedstaatbehörde beaufsichtigter Kreditdienstleister die Anforderungen des § 5 Abs. 1 Z 5 bis 8 erfüllt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40268927","since":"2025-03-18"} -->
+<!-- {"label":"§ 22","id":"NOR40281411","since":"2026-10-30","amended_by":"BGBl. I Nr. 93/2026"} -->
 
 **Zusammenarbeit**
-§ 22. (1) Die FMA ist zur umfassenden wechselseitigen Zusammenarbeit mit den zuständigen Behörden gemäß Art. 21 Abs. 3 der Richtlinie (EU) 2021/2167 anderer Mitgliedstaaten berechtigt und verpflichtet, die zur Wahrnehmung der Aufsichtsaufgaben im Rahmen dieses Bundesgesetzes sowie der Richtlinie (EU) 2021/2167 erforderlich ist.
+§ 22. (1) Die FMA ist zur umfassenden wechselseitigen Zusammenarbeit mit den zuständigen Behörden gemäß Art. 21 Abs. 3 der Richtlinie (EU) 2021/2167 anderer Mitgliedstaaten berechtigt und verpflichtet, die zur Wahrnehmung der Aufsichtsaufgaben im Rahmen dieses Bundesgesetzes sowie der Richtlinie (EU) 2021/2167 erforderlich ist. Sie hat mit den zuständigen Behörden anderer Mitgliedstaaten gemäß Art. 21 Abs. 3 der Richtlinie (EU) 2021/2167 ihre Maßnahmen zu koordinieren, um zu vermeiden, dass es bei der grenzübergreifenden Wahrnehmung ihrer Aufsichtsbefugnisse und Verhängung von verwaltungsrechtlichen Sanktionen und Abhilfemaßnahmen zu Doppelarbeit und Überschneidungen kommt.
 (2) Die FMA hat auf Anfrage den zuständigen Behörden gemäß Art. 21 Abs. 3 der Richtlinie (EU) 2021/2167 anderer Mitgliedstaaten alle wesentlichen Informationen zur Verfügung zu stellen, die zur Wahrnehmung der Aufsichtsaufgaben im Rahmen dieses Bundesgesetzes sowie der Richtlinie (EU) 2021/2167 erforderlich sind. Unter denselben Bedingungen und zu denselben Zwecken kann die FMA auch auf eigene Initiative Informationen von den zuständigen Behörden gemäß Art. 21 Abs. 3 der Richtlinie (EU) 2021/2167 anderer Mitgliedstaaten anfragen.
 (3) Die Übermittlung von Informationen an Behörden von Drittländern, die den Aufgaben der FMA nach diesem Bundesgesetz entsprechende Aufgaben wahrzunehmen haben, ist soweit erforderlich für diese Aufgaben zulässig, soweit die übermittelten Informationen bei diesen Behörden einem dem Berufsgeheimnis gemäß § 14 FMABG entsprechenden Berufsgeheimnis unterliegen oder diese Behörden sich zur Einhaltung eines solchen Berufsgeheimnisses verpflichtet haben und die Übermittlung der Informationen im Einklang mit Kapitel V der Verordnung (EU) 2016/679 steht.
 (4) Die FMA kann für die Zwecke der Zusammenarbeit und des Informationsaustausches gemäß der vorstehenden Absätze, soweit dies für die Erfüllung von Aufgaben im Rahmen der Aufsicht über den Finanzmarkt, die den Aufgaben der FMA entsprechen, erforderlich ist und die ersuchende Behörde einem gleichartigen Ersuchen auf Zusammenarbeit und Informationsaustausch ebenso entsprechen würde, von ihren Befugnissen auch ausschließlich für Zwecke einer solchen Zusammenarbeit gegenüber juristischen und natürlichen Personen Gebrauch machen.
@@ -439,12 +439,12 @@ je nachdem welcher Betrag höher ist.
 (5) Die von der FMA gemäß Abs. 1 bis 3 verhängten Geldstrafen fließen dem Bund zu.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40268932","since":"2025-03-18"} -->
+<!-- {"label":"§ 27","id":"NOR40281412","since":"2026-10-30","amended_by":"BGBl. I Nr. 93/2026"} -->
 
 **Andere verwaltungsrechtliche Maßnahmen**
 § 27. Die FMA kann nach ihrem Ermessen bei einem der in § 25 genannten Verstöße unbeschadet sonstiger Befugnisse nach anderen Verwaltungsvorschriften folgende verwaltungsrechtliche Maßnahmen mit Bescheid ergreifen:
 - 1. den Entzug der Zulassung als Kreditdienstleister (§ 8);
-- 2. die Anordnung, dass der Kreditdienstleister oder Kreditkäufer oder dessen Vertreter gemäß § 18 das Verhalten einzustellen und von einer Wiederholung abzusehen hat.
+- 2. die Anordnung, dass der Kreditdienstleister oder Kreditkäufer oder dessen Vertreter gemäß § 18 den Verstoß abzustellen, das Verhalten einzustellen und von einer Wiederholung abzusehen hat.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40268933","since":"2025-03-18"} -->
@@ -461,12 +461,12 @@ je nachdem welcher Betrag höher ist.
 - 8. alle tatsächlichen oder potentiellen systemrelevanten Auswirkungen des Verstoßes.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40268934","since":"2025-03-18"} -->
+<!-- {"label":"§ 29","id":"NOR40281413","since":"2026-10-30","amended_by":"BGBl. I Nr. 93/2026"} -->
 
 **3. Abschnitt**
 **Schutzmaßnahmen**
 **Beschwerden**
-§ 29. (1) Die Kreditdienstleister haben wirkungsvolle, angemessene und transparente Verfahren zur Bearbeitung von Kreditnehmerbeschwerden einzurichten. Die Kreditdienstleister haben Beschwerden der Kreditnehmer in Papierform oder auf einem anderen dauerhaften Datenträger zu beantworten. Der Kreditdienstleister darf für die Bearbeitung von Kreditnehmerbeschwerden kein Entgelt einheben.
+§ 29. (1) Die Kreditdienstleister haben wirkungsvolle, angemessene und transparente Verfahren zur Bearbeitung von Kreditnehmerbeschwerden einzurichten. Die Kreditdienstleister haben Beschwerden der Kreditnehmer in Papierform oder auf einem anderen dauerhaften Datenträger zu beantworten und diese und die zu deren Beilegung getroffenen Maßnahmen zu dokumentieren. Der Kreditdienstleister darf für die Bearbeitung von Kreditnehmerbeschwerden kein Entgelt einheben.
 (2) Die Kreditnehmer können bei der FMA Beschwerde gegen Kreditkäufer, Kreditdienstleister oder Kreditdienstleistungserbringer wegen mutmaßlicher Verstöße gegen die Bestimmungen dieses Bundesgesetzes einreichen. Die Möglichkeit zur Einreichung der Beschwerde und das hierfür vorgesehene Verfahren für die zügige Bearbeitung hat die FMA auf ihrer Internetseite bekanntzugeben. Die FMA hat Kreditnehmer auf die Möglichkeit einer Beschwerde bei der Schlichtungsstelle gemäß § 4 Alternative-Streitbeilegung-Gesetz – AStG, BGBl. I Nr. 105/2015, zu verweisen.
 
 ## § 30
@@ -518,8 +518,9 @@ je nachdem welcher Betrag höher ist.
 - 2. hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40268940","since":"2025-03-18"} -->
+<!-- {"label":"§ 35","id":"NOR40281414","since":"2026-10-30","amended_by":"BGBl. I Nr. 93/2026"} -->
 
 **Inkrafttreten**
 § 35. (1) Dieses Bundesgesetz tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (2) Kreditdienstleister, die bereits vor Inkrafttreten dieses Bundesgesetzes Kreditdienstleistungen erbracht haben, sind zu dieser Tätigkeit im Inland ohne Zulassung gemäß § 4 längstens für fünf Monate ab Inkrafttreten dieses Bundesgesetzes berechtigt, wenn sie binnen zweier Wochen ab Inkrafttreten dieses Bundesgesetzes einen Zulassungsantrag stellen und soweit über ihren Antrag nicht vor Ablauf von fünf Monaten ab Inkrafttreten dieses Bundesgesetzes rechtskräftig entschieden wurde.
+(3) § 19 Abs. 3 erster Satz, § 21 Abs. 3, § 22 Abs. 1, § 27 Z 2 und § 29 Abs. 1 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2026 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
