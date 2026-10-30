@@ -4774,7 +4774,7 @@ Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird d
 § 513. Bei den Erhebungen im Gnadenverfahren sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 sinngemäß anzuwenden. Dem Verurteilten ist auf Verlangen Einsicht in die Ergebnisse der Erhebungen zu gewähren.
 
 ## § 514
-<!-- {"label":"§ 514","id":"NOR40279851","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
+<!-- {"label":"§ 514","id":"NOR40281256","since":"2026-10-30","amended_by":"BGBl. I Nr. 91/2026"} -->
 
 **6. TEIL**
 **Schlussbestimmungen**
@@ -4853,6 +4853,7 @@ Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird d
 (57) § 47a Abs. 4, § 76 Abs. 2, § 115l Abs. 2, § 127 Abs. 1 und § 155 Abs. 1 Z 2 und Abs. 2 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
 (58) § 516 Abs. 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (59) § 31 Abs. 3 Z 6a und § 32 Abs. 1a Z 6 und 7 in der Fassung des Budgetbegleitgesetzes 20272028, BGBl. I Nr. 62/2026, treten mit 1. August 2026 in Kraft.
+(60) § 173 Abs. 1 und § 176 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2026 treten mit 1. November 2026 in Kraft.
 
 ## § 515
 <!-- {"label":"§ 515","id":"NOR40050676","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
