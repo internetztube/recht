@@ -13,7 +13,7 @@ language_status: "official"
 # Wertpapierfirmengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40270437","since":"2025-07-25","amended_by":"BGBl. I Nr. 49/2025"} -->
+<!-- {"label":"§ 1","id":"NOR40281334","since":"2026-10-30","amended_by":"BGBl. I Nr. 93/2026"} -->
 
 **1. Abschnitt**
 **Anwendungsbereich und Begriffe**
@@ -26,7 +26,7 @@ language_status: "official"
 (2) Dieses Bundesgesetz gilt für Wertpapierfirmen mit Sitz oder Tätigkeit im Bundesgebiet, die
 - 1. gemäß § 3 des Wertpapieraufsichtsgesetzes 2018 – WAG 2018, BGBl. I Nr. 107/2017, konzessioniert sind und beaufsichtigt werden, sowie
 - 2. natürliche und juristische Personen, die in ihrem Herkunftsmitgliedstaat zur Erbringung von Wertpapierdienstleistungen oder Anlagetätigkeiten als Wertpapierfirma im Sinne von Art. 4 Abs. 1 Nr. 1 der Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, zugelassen sind und Tätigkeiten über eine Zweigstelle im Inland ausüben.
-(3) Abweichend von Abs. 2 sind die §§ 7 bis 31, 33 bis 35 und 38 bis 51 auf die in Art. 1 Abs. 2 und Abs. 5 der Verordnung (EU) 2019/2033 genannten Wertpapierfirmen nicht anzuwenden; stattdessen werden die genannten Wertpapierfirmen gemäß Bankwesengesetz – BWG, BGBl. Nr. 532/1993, beaufsichtigt.
+(3) Abweichend von Abs. 2 sind die §§ 7 bis 31, 33 bis 35 und 38 bis 51 auf die in Art. 1 Abs. 2 und Abs. 5 der Verordnung (EU) 2019/2033 genannten Wertpapierfirmen nicht anzuwenden; stattdessen werden die genannten Wertpapierfirmen gemäß Bankwesengesetz – BWG, BGBl. Nr. 532/1993, beaufsichtigt. Die §§ 30, 30d, 70 Abs. 4 bis 4d, 77 Abs. 5, 77a, 77b und 77c BWG sind auf Wertpapierfirmengruppen anzuwenden, wenn zumindest ein Mitglied der Wertpapierfirmengruppe eine Wertpapierfirma ist, die gemäß Art. 1 Abs. 2 oder 5 der Verordnung (EU) 2019/2033 die Verordnung (EU) Nr. 575/2013 anzuwenden hat; die §§ 30, 30d, 70 Abs. 4 bis 4d, 77 Abs. 5, 77a, 77b und 77c BWG sind nicht auf Wertpapierfirmengruppen anzuwenden, wenn keines der Mitglieder der Wertpapierfirmengruppe eine Wertpapierfirma ist, die gemäß Art. 1 Abs. 2 oder 5 der Verordnung (EU) 2019/2033 die Verordnung (EU) Nr. 575/2013 anzuwenden hat.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40275817","since":"2026-06-25","amended_by":"BGBl. I Nr. 5/2026"} -->
@@ -762,13 +762,14 @@ innehaben, gegen die in Abs. 1 angeführten Verpflichtungen verstoßen haben.
 (3) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40275837","since":"2026-06-25","amended_by":"BGBl. I Nr. 5/2026"} -->
+<!-- {"label":"§ 54","id":"NOR40281335","since":"2026-10-30","amended_by":"BGBl. I Nr. 93/2026"} -->
 
 **Umsetzungshinweis**
 § 54. (1) Mit dem Bundesgesetz BGBl. I Nr. 237/2022 wird die Richtlinie (EU) 2019/2034 über die Beaufsichtigung von Wertpapierfirmen und zur Änderung der Richtlinien 2002/87/EG, 2009/65/EG, 2011/61/EU, 2013/36/EU, 2014/59/EU und 2014/65/EU, ABl. Nr. L 314 vom 05.12.2019 S. 64, in der Fassung der Berichtigung ABl. Nr. L 214 vom 17.06.2021 S. 74 umgesetzt.
 (2) Dieses Bundesgesetz dient dem Wirksamwerden der Verordnung (EU) 2019/2033 über Aufsichtsanforderungen an Wertpapierfirmen und zur Änderung der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 575/2013, (EU) Nr. 600/2014 und (EU) Nr. 806/2014, ABl. Nr. L 314 vom 05.12.2019 S. 1, in der Fassung der Berichtigung ABl. Nr. L 261 vom 22.07.2021 S. 60.
 (3) Das Bundesgesetz BGBl. I Nr. 49/2025 dient der Umsetzung der Richtlinie (EU) 2024/2994 zur Änderung der Richtlinien 2009/65/EG, 2013/36/EU und (EU) 2019/2034 hinsichtlich der Behandlung des Konzentrationsrisikos, das aus Risikopositionen gegenüber zentralen Gegenparteien erwächst, und des Ausfallrisikos bei zentral geclearten Derivategeschäften, ABl. Nr. L 2024/2994 vom 04.12.2024.
 (4) Das Bundesgesetz BGBl. I Nr. 5/2026 dient der Umsetzung der Richtlinie (EU) 2023/2864 und dem wirksamen Vollzug der Verordnung (EU) 2023/2859.
+(5) Mit dem Bundesgesetz BGBl. I Nr. 93/2026 wird die Richtlinie (EU) 2024/1619 zur Änderung der Richtlinie 2013/36/EU im Hinblick auf Aufsichtsbefugnisse, Sanktionen, Zweigstellen aus Drittländern sowie Umwelt-, Sozial- und Unternehmensführungsrisiken, ABl. Nr. L 2024/1619 vom 19.06.2024, und die Richtlinie (EU) 2024/2994 zur Änderung der Richtlinien 2009/65/EG, 2013/36/EU und (EU) 2019/2034 hinsichtlich der Behandlung des Konzentrationsrisikos, das aus Risikopositionen gegenüber zentralen Gegenparteien erwächst, und des Ausfallrisikos bei zentral geclearten Derivategeschäften, ABl. Nr. L 2024/2994 vom 04.12.2024, umgesetzt.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR40250310","since":"2023-02-01"} -->
@@ -777,12 +778,13 @@ innehaben, gegen die in Abs. 1 angeführten Verpflichtungen verstoßen haben.
 § 55. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40275839","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
+<!-- {"label":"§ 56","id":"NOR40281336","since":"2026-10-30","amended_by":"BGBl. I Nr. 93/2026"} -->
 
 **Inkrafttreten**
 § 56. (1) Dieses Bundesgesetz tritt mit dem 01.02.2023 in Kraft.
 (2) § 2 Z 35, 36 und 37, § 16 Abs. 1 Z 2, § 20 Abs. 1 Z 4 und 5, § 20 Abs. 6a, § 25 Abs. 2a, Einleitungsteil des § 28 Abs. 2, § 28 Abs. 2 Z 13 und 14, § 53 Abs. 2 Z 11 sowie § 54 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2025 treten mit 25. Juni 2026 in Kraft.
 (3) § 2 Z 37 bis 39, § 3 Abs. 5 und 6, § 34, § 50 Abs. 9 bis 11, § 53 Abs. 2 Z 11 bis 13 und § 54 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 3 Abs. 5 und 6, § 34, § 50 Abs. 9 bis 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 sind ab dem 10. Jänner 2030 anzuwenden. Die FMA hat der ESMA bis zum 9. Jänner 2030 mitzuteilen, dass sie Sammelstelle gemäß Art. 44a Abs. 3 erster Unterabsatz der Richtlinie (EU) 2019/2034 und Sammelstelle gemäß Art. 3 Abs. 2 der Verordnung (EU) 2023/2859 für die Erhebung freiwillig übermittelter Informationen ist, die in der Verordnung (EU) 2019/2033 und der Richtlinie (EU) 2019/2034 angeführt sind.
+(4) § 1 Abs. 3 und § 54 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2026 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40270448","since":"2025-07-25","amended_by":"BGBl. I Nr. 49/2025"} -->
