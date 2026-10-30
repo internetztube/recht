@@ -130,11 +130,11 @@ geregelt und der FMA zugewiesen sind.
 - 2. der Aufsichtsrat.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40094691","since":"2008-01-01","amended_by":"BGBl. I Nr. 108/2007"} -->
+<!-- {"label":"§ 5","id":"NOR40281299","since":"2026-10-30","amended_by":"BGBl. I Nr. 93/2026"} -->
 
 **Vorstand**
 § 5. (1) Der Vorstand der FMA besteht aus zwei Mitgliedern.
-(2) Die Mitglieder des Vorstandes werden auf Vorschlag der Bundesregierung vom Bundespräsidenten bestellt; die Wiederbestellung ist zulässig. Die Funktionsperiode beträgt fünf Jahre.
+(2) Die Mitglieder des Vorstandes werden auf Vorschlag der Bundesregierung vom Bundespräsidenten bestellt; die Wiederbestellung ist zulässig. Die Funktionsperiode beträgt fünf Jahre. Im Fall einer wiederholten Wiederbestellung derselben Person ist die letzte Funktionsperiode entsprechend zu kürzen, wenn dies notwendig ist, um den Vorgaben des § 15a Abs. 2 zu entsprechen.
 (3) Vor der Bestellung von Mitgliedern des Vorstandes hat der Bundesminister für Finanzen eine Ausschreibung zu veranlassen; das Stellenbesetzungsgesetz 1998, BGBl. I Nr. 26/1998, ist anzuwenden. Auf Grund der Ergebnisse des Ausschreibungsverfahrens haben für den Vorschlag der Bundesregierung gemäß Abs. 2 aus dem Kreis der Bewerber namhaft zu machen:
 - 1. Bei der Bestellung des ersten Vorstandes der FMA der Bundesminister für Finanzen und die Oesterreichische Nationalbank je eine Person,
 - 2. bei jeder weiteren Bestellung von Mitgliedern des Vorstandes jene Institution, die das Mitglied des Vorstandes namhaft gemacht hat, dessen Funktionsbeendigung (§ 7 Abs. 1) die Bestellung eines neuen Vorstandsmitglieds erfordert, eine Person.
@@ -151,7 +151,7 @@ Die Einbringung des Antrags zur Beschlussfassung der Bundesregierung über die v
 (5) Der Vorstand hat dem Aufsichtsrat vierteljährlich einen Bericht über die allgemeine Entwicklung des Finanzmarktes und über die Aufsichtsführung im Berichtszeitraum zu geben. Weiters ist dem Aufsichtsrat über die geplante Aufsichtspolitik und die für die folgende Berichtsperiode zu setzenden Tätigkeitsschwerpunkte zu berichten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40020492","since":"2001-08-08"} -->
+<!-- {"label":"§ 7","id":"NOR40281300","since":"2026-10-30","amended_by":"BGBl. I Nr. 93/2026"} -->
 
 § 7. (1) Die Funktion eines Mitgliedes des Vorstandes der FMA endet
 - 1. mit Ablauf der Funktionsperiode,
@@ -164,7 +164,7 @@ Die Einbringung des Antrags zur Beschlussfassung der Bundesregierung über die v
 - 3. grobe Pflichtverletzung oder
 - 4. dauernde Dienstunfähigkeit oder wenn das betreffende Mitglied infolge Krankheit, Unfall oder eines Gebrechens länger als ein halbes Jahr vom Dienst abwesend ist oder
 - 5. wenn trotz gemäß § 11 Abs. 2 durchgeführter Aufsichtsmaßnahmen Pflichtverletzungen nicht oder nicht nachhaltig beseitigt wurden.
-Der Bundesminister für Finanzen hat die Oesterreichische Nationalbank vor der Abberufung eines von ihr namhaft gemachten Mitglieds anzuhören; bei Gefahr in Verzug ist jedoch unter gleichzeitiger Verständigung der Oesterreichischen Nationalbank das betreffende Mitglied des Vorstandes sofort abzuberufen.
+Der Bundesminister für Finanzen hat die Oesterreichische Nationalbank vor der Abberufung eines von ihr namhaft gemachten Mitglieds anzuhören; bei Gefahr in Verzug ist jedoch unter gleichzeitiger Verständigung der Oesterreichischen Nationalbank das betreffende Mitglied des Vorstandes sofort abzuberufen. Der Bundesminister für Finanzen hat die Gründe für die Abberufung eines Mitglieds des Vorstandes zu veröffentlichen, sofern das betreffende Mitglied keine Einwände gegen eine solche Veröffentlichung erhebt.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40275742","since":"2026-02-19","amended_by":"BGBl. I Nr. 5/2026"} -->
@@ -303,6 +303,29 @@ In jenen Fällen, in denen der Vorstand der FMA von der Veranlassung einer Aussc
 (9) Die FMA ist verpflichtet, dem Bundesministerium für Finanzen alle Unterlagen zur Verfügung zu stellen, die für die Erstellung des Bundesvoranschlages und des Bundesrechnungsabschlusses bezüglich des Beitrages nach Abs. 4 erforderlich sind.
 (10) Die FMA ist als Dienstgeber für ihre Arbeitnehmer kollektivvertragsfähig.
 
+## § 15a
+<!-- {"label":"§ 15a","id":"NOR40281305","since":"2026-10-30","amended_by":"BGBl. I Nr. 93/2026"} -->
+
+**Ergänzende Vorgaben betreffend die Unabhängigkeit der FMA**
+§ 15a. (1) Die FMA hat alle erforderlichen Vorkehrungen zur Vermeidung von Interessenkonflikten der Mitglieder ihres Vorstands und ihrer Bediensteten zu ergreifen.
+(2) Die maximal zulässige Höchstdauer in der Funktion als Mitglied des Vorstands der FMA beträgt für dieselbe Person 14 Jahre.
+(3) Mitgliedern des Vorstands und Bediensteten der FMA ist ihrer Rolle und Zuständigkeit entsprechend der Handel mit Finanzinstrumenten, die von der FMA beaufsichtigte Kreditinstitute und direkte oder indirekte Mutterunternehmen, Tochterunternehmen oder verbundene Unternehmen dieser Institute begeben haben oder die sich auf sie beziehen, untersagt.
+(4) Abweichend von Abs. 3 sind für Mitglieder des Vorstands und Bedienstete der FMA
+- 1. der Handel mit Finanzinstrumenten, die von Dritten verwaltet werden, sofern die Inhaber dieser Finanzinstrumente von Eingriffen in die Portfolioverwaltung ausgeschlossen sind und
+- 2. Anlagen in Organismen für gemeinsame Anlagen
+zulässig, sofern die Dritten und Organismen für gemeinsame Anlagen nicht überwiegend in Instrumente anlegen, die von den in Abs. 3 genannten Unternehmen begeben wurden oder sich auf diese beziehen.
+(5) Mitgliedern des Vorstands und Bediensteten der FMA ist die Anstellung bei oder das Eingehen einer vertraglichen Vereinbarung über die Erbringung freiberuflicher Dienstleistungen während eines bestimmten Zeitraumes (Abkühlungsphase) mit
+- 1. Kreditinstituten, an denen das Mitglied des Vorstands oder der Bedienstete der FMA für die Zwecke der Beaufsichtigung oder Entscheidungsfindung unmittelbar beteiligt war, einschließlich der direkten oder indirekten Mutterunternehmen, Tochterunternehmen oder verbundenen Unternehmen dieser Kreditinstitute;
+- 2. Unternehmen, die Dienstleistungen für in Z 1 genannte Unternehmen erbringen, es sei denn, das Mitglied des Vorstands oder der Bedienstete der FMA ist während dieses Zeitraumes streng von der Mitwirkung an der Erbringung solcher Dienstleistungen ausgeschlossen;
+- 3. Unternehmen, die an die FMA gerichtete Lobbying oder Interessenvertretungstätigkeiten in Angelegenheiten ausüben, für die das Mitglied des Vorstands oder der Bedienstete der FMA während der Funktionsperiode als Mitglied des Vorstands oder Beschäftigung als Bediensteter zuständig war
+untersagt.
+(6) Die Abkühlungsphase beginnt an dem Tag, an dem die unmittelbare Beteiligung des betroffenen Mitglieds des Vorstands oder Bediensteten an der Beaufsichtigung der in Abs. 5 Z 1 genannten Unternehmen eingestellt wurde. Die FMA hat sicherzustellen, dass Mitglieder des Vorstands und Bedienstete der FMA während der Abkühlungsphase keinen Zugang zu vertraulichen oder sensiblen Informationen im Zusammenhang mit den in Abs. 5 Z 1 genannten Unternehmen haben.
+(7) Im Falle von Einstellungen durch in Abs. 5 Z 1 und 2 genannte Unternehmen beträgt die Abkühlungsphase mindestens sechs Monate für unmittelbar an der Beaufsichtigung der in Abs. 5 Z 1 genannten Unternehmen beteiligte Bedienstete der FMA und mindestens zwölf Monate für die Mitglieder des Vorstands der FMA. Im Falle von Einstellungen durch in Abs. 5 Z 3 genannte Unternehmen beträgt die Abkühlungsphase mindestens drei Monate für Mitglieder des Vorstands und Bedienstete der FMA.
+(8) Die FMA kann abweichend von Abs. 7 für unmittelbar an der Beaufsichtigung beteiligte Bedienstete eine kürzere Abkühlungsphase von mindestens drei Monaten vorsehen, sofern eine längere Abkühlungsphase die Fähigkeit der FMA, neue Bedienstete mit den angemessenen oder erforderlichen Qualifikationen für die Ausübung ihrer Aufsichtsfunktionen anzustellen, unter Berücksichtigung der geringen Größe des nationalen Arbeitsmarkts, übermäßig einschränken würde.
+(9) Mitglieder des Vorstands und Bedienstete der FMA, letztere nur soweit sie während ihrer Abkühlungsphase nicht mit anderen Aufgaben in der FMA im Einklang mit den Vorgaben des Abs. 5 bis 8 betraut werden können, sind für den Zeitraum ihrer Abkühlungsphase gemäß Abs. 5 bis 8 angemessen zu entschädigen, wobei sich die Höhe der angemessenen Entschädigung nach den diesbezüglich geltenden Vorgaben des österreichischen Arbeitsrechts und vertraglicher Vereinbarungen zu richten hat.
+(10) Mitglieder des Vorstands und Bedienstete der FMA haben eine Interessenerklärung abzugeben. Die Interessenerklärung hat Angaben zu den Beteiligungen der Mitglieder des Vorstands und der Bediensteten der FMA in Form von Aktien, Beteiligungspositionen, Anleihen und Fonds, die Anlass zu Bedenken wegen eines Interessenkonflikts geben könnten, zu enthalten. Die Mitglieder des Vorstands und Bediensteten der FMA haben die Interessenerklärung vor ihrer Bestellung oder Anstellung und danach mindestens jährlich vorzulegen.
+(11) Wenn ein Mitglied des Vorstands oder ein Bediensteter der FMA zum Zeitpunkt seiner Bestellung oder Anstellung oder zu einem späteren Zeitpunkt Finanzinstrumente besitzt, die zu Interessenkonflikten führen können, kann die FMA im Einzelfall verlangen, dass diese Finanzinstrumente innerhalb einer angemessenen Frist verkauft oder abgegeben werden. Die FMA kann im Einzelfall gestatten, dass Mitglieder des Vorstands oder Bedienstete der FMA Finanzinstrumente, die sich zum Zeitpunkt ihrer Bestellung oder Anstellung in ihrem Besitz befanden, verkaufen oder abgeben.
+
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40155646","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
@@ -402,7 +425,7 @@ erreicht haben, ist abweichend vom ersten Satzteil jeweils dieser Teilbetrag in 
 (4) Im Finanzplan ist die Rücklage und deren Dotierung entsprechend vorzusehen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40230851","since":"2021-01-23","amended_by":"BGBl. I Nr. 25/2021"} -->
+<!-- {"label":"§ 21","id":"NOR40281301","since":"2026-10-30","amended_by":"BGBl. I Nr. 93/2026"} -->
 
 **Amtshilfe**
 § 21. (1) Alle Organe des Bundes, der Länder und der Gemeinden sind im Rahmen ihres gesetzlichen Wirkungsbereiches zur Hilfeleistung an die FMA verpflichtet. Dies gilt auch für den Hauptverband der Sozialversicherungsträger (Anm. 1), soweit die von diesem erteilten Auskünfte für die von der FMA zu führenden Verwaltungsverfahren und Verwaltungsstrafverfahren erforderlich sind. Amtshilfeleistungen nach dieser Bestimmung haben auch ohne vorhergehendes Ersuchen zu erfolgen.
@@ -420,7 +443,7 @@ erreicht haben, ist abweichend vom ersten Satzteil jeweils dieser Teilbetrag in 
 (3) Eine Amtshilfeleistung der FMA an Abgabenbehörden des Bundes hat durch Erteilung von Auskünften zu erfolgen und nur in folgenden Fällen stattzufinden:
 - 1. bei Vorliegen substantiierter Hinweise auf Praktiken, Modelle oder Szenarien, die steuerschädliche Verhaltensweisen indizieren, ermöglichen oder vereinfachen und im Zusammenhang mit konkreten Finanzinstrumenten oder -dienstleistungen sowie deren Emittenten, Anbietern, Intermediären und sonstigen Finanzdienstleistern stehen;
 - 2. bei Rechtsfragen im Zusammenhang mit Bundesgesetzen, welche in § 2 Abs. 1 bis 4 angeführt sind.
-Im Rahmen der Amtshilfe nach Z 1 sind neben einer Zusammenfassung des Sachverhalts möglichst genaue und umfassende Angaben über die betroffenen natürlichen und juristischen Personen sowie die Finanzinstrumente oder -dienstleistungen zu übermitteln.
+Im Rahmen der Amtshilfe nach Z 1 sind neben einer Zusammenfassung des Sachverhalts möglichst genaue und umfassende Angaben über die betroffenen natürlichen und juristischen Personen sowie die Finanzinstrumente oder -dienstleistungen zu übermitteln. Soweit die FMA Informationen von Behörden anderer Mitgliedstaaten im Rahmen der Anwendung des BWG oder der Richtlinie 2013/36/EU erhalten hat, so darf sie diese nur mit ausdrücklicher Zustimmung dieser Behörden an die Abgabenbehörden des Bundes weitergeben.
 (3a) Die gemäß § 194a Finanzstrafgesetz – FinStrG, BGBl. Nr. 129/1958, zuständige Behörde ist verpflichtet, der FMA im Einzelfall Auskünfte aus dem Finanzstrafregister über rechtskräftige, noch nicht getilgte Bestrafungen zu erteilen. Auskünfte können von der FMA ausschließlich im Zusammenhang mit der Prüfung geordneter wirtschaftlicher Verhältnisse im Rahmen der Eignungsprüfung von Geschäftsleitern, Aufsichtsratsmitgliedern und Inhabern von Schlüsselfunktionen („Fit Proper Verfahren“) oder Eigentümerkontrollverfahren angefordert werden. Die Daten sind unverzüglich zu löschen, wenn sie für die Erfüllung des konkreten Zwecks nicht mehr benötigt werden.
 (4) Die Organe des öffentlichen Sicherheitsdienstes haben der FMA über deren Ersuchen zur Sicherung der Aufsichtsbefugnisse gemäß § 2 im Rahmen ihres gesetzlichen Wirkungsbereiches Hilfe zu leisten, wenn ansonsten die Vereitelung der angeordneten Maßnahmen droht.
 (5) Die Finanzprokuratur kann die FMA über deren Ersuchen entgeltlich vertreten.
@@ -505,9 +528,9 @@ berechtigt und verpflichtet.
 nicht rechtzeitig nach, so kann die FMA dem Unternehmen oder der sonstigen Person oder Einrichtung gleichzeitig mit der Aufforderung zur Nachholung für den Fall, dass sie erfolglos bleibt, oder nach vorangegangener erfolgloser Aufforderung die Zahlung einer Säumnisgebühr bis 7 000 Euro an den Bund vorschreiben. Hiebei ist auf das Ausmaß der Verspätung sowie auf die Behinderung der Überwachung der Geschäftsgebarung und die Mehrkosten Bedacht zu nehmen, die durch die verspätete Vorlage verursacht werden. Der Vorgang der Vorschreibung der Säumnisgebühr kann bis zum Wegfall der Säumnis mehrmals wiederholt werden.
 
 ## § 22b
-<!-- {"label":"§ 22b","id":"NOR40268771","since":"2025-03-18","amended_by":"BGBl. I Nr. 6/2025"} -->
+<!-- {"label":"§ 22b","id":"NOR40281302","since":"2026-10-30","amended_by":"BGBl. I Nr. 93/2026"} -->
 
-**Unerlaubter Geschäftsbetrieb und Verstöße im Zusammenhang mit der Bekämpfung von Geldwäscherei und Terrorismusfinanzierung**
+**Unerlaubter Geschäftsbetrieb**
 § 22b. (1) Zur Verfolgung der in § 98 Abs. 1 und 1a BWG, § 99 Abs. 1 ZaDiG 2018, § 29 Abs. 1 E-Geldgesetz 2010, § 60 Abs. 1 Z 1 AIFMG, § 94 WAG 2018, § 105 Abs. 1 Z 1 und 2 und § 107 Abs. 8 BörseG 2018, § 4 Abs. 1 Z 1 ZvVG, § 47 PKG, § 23 Abs. 2 Z 1 WKFG, § 11 Z 2 und 3 MiCA-VVG, § 4 Abs. 2 Schwarmfinanzierung-Vollzugsgesetz, § 4 Abs. 1 RW-VG, § 25 Abs. 5 KKG und § 329 VAG 2016 genannten Übertretungen ist die FMA berechtigt, von natürlichen und juristischen Personen sowie von sonstigen Einrichtungen mit Rechtspersönlichkeit die erforderlichen Auskünfte einzuholen und die erforderlichen Daten zu verarbeiten; dieses Recht umfasst auch die Befugnis, in Bücher, Schriftstücke und EDV-Datenträger vor Ort Einsicht zu nehmen und sich Auszüge davon herstellen zu lassen.
 (2) Nach anderen als in Abs. 1 genannten Bundesgesetzen bestehende Vorschriften über das Berufsgeheimnis bleiben von den Bestimmungen dieses Bundesgesetzes unberührt.
 
@@ -524,12 +547,10 @@ nicht rechtzeitig nach, so kann die FMA dem Unternehmen oder der sonstigen Perso
 (2) Der von der Veröffentlichung oder Beauskunftung Betroffene kann eine Überprüfung der Rechtmäßigkeit der Veröffentlichung oder Beauskunftung gemäß Abs. 1 in einem bescheidmäßig zu erledigenden Verfahren bei der FMA beantragen. Die FMA hat diesfalls die Einleitung eines solchen Verfahrens in gleicher Weise bekannt zu machen. Wird im Rahmen der Überprüfung die Rechtswidrigkeit der Veröffentlichung oder Beauskunftung festgestellt, so hat die FMA die Veröffentlichung oder Beauskunftung richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen. Wird einer Beschwerde gegen einen Bescheid, der gemäß Abs. 1 bekannt gemacht worden ist, in einem Verfahren vor den Gerichtshöfen öffentlichen Rechts aufschiebende Wirkung zuerkannt, so hat die FMA dies in gleicher Weise bekannt zu machen. Die Veröffentlichung oder Beauskunftung ist richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen, wenn der Bescheid aufgehoben wird.
 
 ## § 22d
-<!-- {"label":"§ 22d","id":"NOR40263594","since":"2024-07-20","amended_by":"BGBl. I Nr. 111/2024"} -->
+<!-- {"label":"§ 22d","id":"NOR40281303","since":"2026-10-30","amended_by":"BGBl. I Nr. 93/2026"} -->
 
-§ 22d. (1) Besteht der Verdacht einer Übertretung gemäß § 98 Abs. 1 und 1a BWG, § 99 Abs. 1 ZaDiG 2018, § 29 Abs. 1 E-Geldgesetz 2010, § 60 Abs. 1 Z 1 AIFMG, § 94 WAG 2018, § 105 Abs. 1 Z 1 und 2 BörseG 2018, § 4 Abs. 1 Z 1 ZvVG, § 47 PKG, § 23 Abs. 2 Z 1 WKFG, § 11 Z 2 und 3 MiCA-VVG, § 4 Abs. 2 Schwarmfinanzierung-Vollzugsgesetz, § 4 Abs. 1 RW-VG oder § 329 VAG 2016 (Anm. 1), so hat die FMA unabhängig von der Einleitung eines Strafverfahrens die den verdächtigen Geschäftsbetrieb ausübenden Unternehmen mit Verfahrensanordnung zur Herstellung des der Rechtsordnung entsprechenden Zustandes innerhalb einer angemessenen, von der FMA zu bestimmenden Frist aufzufordern. Kommt ein aufgefordertes Unternehmen dieser Aufforderung innerhalb der gesetzten Frist nicht nach, so hat die FMA mit Bescheid die zur Herstellung des der Rechtsordnung entsprechenden Zustandes jeweils notwendigen Maßnahmen, wie die Schließung von Teilen des Betriebes oder die Schließung des gesamten Betriebes zu verfügen.
+§ 22d. (1) Besteht der Verdacht einer Übertretung gemäß § 98 Abs. 1 und 1a BWG, § 99 Abs. 1 ZaDiG 2018, § 29 Abs. 1 E-Geldgesetz 2010, § 60 Abs. 1 Z 1 AIFMG, § 94 WAG 2018, § 105 Abs. 1 Z 1 und 2 BörseG 2018, § 4 Abs. 1 Z 1 ZvVG, § 47 PKG, § 23 Abs. 2 Z 1 WKFG, § 11 Z 2 und 3 MiCA-VVG, § 4 Abs. 2 Schwarmfinanzierung-Vollzugsgesetz, § 4 Abs. 1 RWVG, § 24 Abs. 5 KKG oder § 329 VAG 2016, so hat die FMA unabhängig von der Einleitung eines Strafverfahrens die den verdächtigen Geschäftsbetrieb ausübenden Unternehmen mit Verfahrensanordnung zur Herstellung des der Rechtsordnung entsprechenden Zustandes innerhalb einer angemessenen, von der FMA zu bestimmenden Frist aufzufordern. Kommt ein aufgefordertes Unternehmen dieser Aufforderung innerhalb der gesetzten Frist nicht nach, so hat die FMA mit Bescheid die zur Herstellung des der Rechtsordnung entsprechenden Zustandes jeweils notwendigen Maßnahmen, wie die Schließung von Teilen des Betriebes oder die Schließung des gesamten Betriebes zu verfügen.
 (2) Liegen die Voraussetzungen für die Erlassung eines Bescheides gemäß Abs. 1 zweiter Satz nicht mehr vor und ist zu erwarten, dass in Hinkunft jene konzessionsrechtlichen Vorschriften, deren Nichteinhaltung für die Maßnahmen nach Abs. 1 zweiter Satz bestimmend waren, von dem Unternehmen eingehalten werden, das die Tätigkeit ausüben will, so hat die FMA auf Antrag dieses Unternehmens die mit Bescheid gemäß Abs. 1 zweiter Satz getroffenen Maßnahmen ehestens zu widerrufen.
-(_________
-Anm. 1: Art. 3 Z 2 der Novelle BGBl. I Nr. 6/2025 lautet: „In § 22b Abs. 1 und § 22d Abs. 1 wird jeweils der Ausdruck „§ 4 Abs. 1 RW-VG und § 329 VAG 2016“ durch den Ausdruck „§ 4 Abs. 1 RW-VG, § 25 Abs. 5 KKG und § 329 VAG 2016“ ersetzt.“. Die Novellierungsanweisung konnte nicht durchgeführt werden.)
 
 ## § 22e
 <!-- {"label":"§ 22e","id":"NOR40076168","since":"2006-03-31","amended_by":"BGBl. I Nr. 48/2006"} -->
@@ -712,7 +733,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 § 27. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40277201","since":"2026-04-24","amended_by":"BGBl. I Nr. 28/2026"} -->
+<!-- {"label":"§ 28","id":"NOR40281304","since":"2026-10-30","amended_by":"BGBl. I Nr. 93/2026"} -->
 
 **In-Kraft-Treten und Vollziehung**
 § 28. (1) Die Bestimmungen der § 2, § 12, § 13, § 15 Abs. 1 Z 1 und Abs. 2 bis 9, § 18, § 19, § 20, § 21, § 22 und § 23 dieses Bundesgesetzes samt Überschriften treten mit 1. April 2002 in Kraft.
@@ -772,6 +793,14 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 (56) § 13 Abs. 8, § 14 Abs. 2, § 17 Abs. 7 zweiter Satz und § 23a Abs. 3 Schlussteil in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
 (57) § 2 Abs 3 Z 26, § 8 Abs. 1, § 17a samt Überschrift, § 18 Abs. 1, § 19 Abs. 5f, § 26f und § 26g in der Fassung des Bundesgesetzes BGBl. Nr. 5/2026 (Anm.: BGBl. I Nr. 5/2026) treten mit Ablauf des Tages der Kundmachung in Kraft.
 (58) § 2 Abs. 3 Z 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2026 tritt mit 2. Juli 2026 in Kraft.
+(59) § 5 Abs. 2, § 7 Abs. 3, § 15a samt Überschrift, § 21 Abs. 3, die Überschrift zu § 22b, § 22d Abs. 1 und § 28a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2026 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+
+## § 28a
+<!-- {"label":"§ 28a","id":"NOR40281306","since":"2026-10-30","amended_by":"BGBl. I Nr. 93/2026"} -->
+
+**Umsetzungshinweis**
+§ 28a. (1) Mit dem Bundesgesetz BGBl. I Nr. 6/2025 wird die Richtlinie (EU) 2021/2167 über Kreditdienstleister und Kreditkäufer sowie zur Änderung der Richtlinien 2008/48/EG und 2014/17/EU, ABl. Nr. L 438 vom 08.12.2021 S. 1, umgesetzt.
+(2) Mit dem Bundesgesetz BGBl. I Nr. 93/2026 wird die Richtlinie (EU) 2024/1619 zur Änderung der Richtlinie 2013/36/EU im Hinblick auf Aufsichtsbefugnisse, Sanktionen, Zweigstellen aus Drittländern sowie Umwelt-, Sozial- und Unternehmensführungsrisiken, ABl. Nr. L 2024/1619 vom 19.06.2024, und die Richtlinie (EU) 2024/2994 zur Änderung der Richtlinien 2009/65/EG, 2013/36/EU und (EU) 2019/2034 hinsichtlich der Behandlung des Konzentrationsrisikos, das aus Risikopositionen gegenüber zentralen Gegenparteien erwächst, und des Ausfallrisikos bei zentral geclearten Derivategeschäften, ABl. Nr. L 2024/2994 vom 04.12.2024, umgesetzt.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40020515","since":"2001-08-08"} -->
