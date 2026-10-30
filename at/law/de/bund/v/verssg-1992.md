@@ -196,7 +196,7 @@ Für jedes Mitglied ist ein Ersatzmitglied zu bestellen.
 § 20. Die auf Grund des Versorgungssicherungsgesetzes, BGBl. Nr. 282/1980, in der Fassung BGBl. Nr. 334/1988 eingerichteten Versorgungssicherungsausschüsse gelten nach Maßgabe der §§ 4 und 16 als Versorgungssicherungsausschüsse im Sinne dieses Bundesgesetzes.
 
 ## Art. 2 § 21
-<!-- {"label":"Art. 2 § 21","id":"NOR40187117","since":"2017-01-01","amended_by":"BGBl. I Nr. 94/2016"} -->
+<!-- {"label":"Art. 2 § 21","id":"NOR40281580","since":"2026-10-30","amended_by":"BGBl. I Nr. 99/2026"} -->
 
 **Geltungsdauer und Vollziehung**
 § 21. (1) Artikel II tritt mit 1. Juli 1992 in Kraft.
@@ -208,6 +208,7 @@ Für jedes Mitglied ist ein Ersatzmitglied zu bestellen.
 (7) Dieses Bundesgesetz tritt mit Ablauf des 31. Dezember 2026 außer Kraft.
 (8) § 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
 (9) Die § 1 Abs. 1, § 2 Z 1 und 3, § 4 Abs. 1, 2 und 3, § 5 Abs. 1 und 2, § 6, § 7 Abs. 1, 3 und 4, § 8 Abs. 1 und 4, § 9 Abs. 1, § 14 Abs. 1 Z 1 und Abs. 2 Z 1 und Abs. 3, § 15 Abs. 1 und 2, § 16 Abs. 1 Z 1 und Z 2, § 18 Abs. 1a, § 21 Abs. 7, § 22 Z 2 und 6 und § 23 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2016 treten mit 1. Jänner 2017 in Kraft.
+(10) § 1 Abs. 1 und 5, § 3, die Überschrift des § 4, § 4 Abs. 1, Abs. 2 Z 1 und Abs. 3, § 5, § 6, § 7 Abs. 1, 3, 4 und 5, § 8 samt Überschrift, § 9 Abs. 1, § 10, § 14 Abs. 1, Abs. 2 Z 1, 4, 5 und 6 und Abs. 3, § 15 Abs. 1 und 2, § 16 Abs. 1 Z 1, § 19, § 21 Abs. 7, § 22 und § 23 sowie die Anlage in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2026 treten mit 1. Jänner 2027 in Kraft. Zugleich tritt § 9 Abs. 3 außer Kraft.
 
 ## Art. 2 § 22
 <!-- {"label":"Art. 2 § 22","id":"NOR40187116","since":"2017-01-01","amended_by":"BGBl. I Nr. 94/2016"} -->
