@@ -968,7 +968,7 @@ mit dem Anpassungsfaktor (§ 45) zu vervielfachen. Lit. b ist nicht anzuwenden, 
 (3) Das Erfordernis eines rechtskräftigen Strafurteils entfällt, wenn ein solches wegen des Todes, der Abwesenheit oder eines anderen, in der betreffenden Person liegenden Grundes nicht gefällt werden kann.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40264415","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
+<!-- {"label":"§ 54","id":"NOR40281489","since":"2026-11-01","amended_by":"BGBl. I Nr. 96/2026"} -->
 
 **Ruhen der Leistungsansprüche bei Haft und Auslandsaufenthalt**
 § 54. (1) Die Leistungsansprüche ruhen
@@ -984,6 +984,10 @@ mit dem Anpassungsfaktor (§ 45) zu vervielfachen. Lit. b ist nicht anzuwenden, 
 (4) Hat ein Versicherter, dessen Leistungsanspruch in der Krankenversicherung ruht, im Inland Angehörige gemäß § 78, so sind die für diese Angehörigen vorgesehenen Leistungen zu gewähren.
 (5) Hat ein Versicherter, dessen Leistungsanspruch in der Unfallversicherung und in der Pensionsversicherung ruht, im Inland Angehörige, so gebührt diesen im Inland sich aufhaltenden Angehörigen, die im Falle des Todes des Versicherten – in der Unfallversicherung im Falle des Todes infolge des Arbeitsunfalles (der Berufskrankheit) – Anspruch auf Hinterbliebenenrente (Pension) haben, eine Rente (Pension) in der Höhe der halben ruhenden Rente (Pension) mit Ausnahme allfälliger zu einer Pension gebührender Kinderzuschüsse. Zur Pension gebühren allfällige Kinderzuschüsse in der Höhe, wie sie zu der ruhenden Pension gebühren. Der Anspruch steht in folgender Reihenfolge zu: Ehegatte/Ehegattin oder eingetragener Partner/eingetragene Partnerin, Kinder, Eltern, Geschwister.
 (6) Leistungen gemäß Abs. 4 und 5 gebühren Angehörigen nicht, deren Beteiligung an der strafbaren Handlung, die die Freiheitsstrafe oder die Anhaltung (Abs. 1 Z. 1) verursacht hat, durch rechtskräftiges Erkenntnis des Strafgerichtes oder durch rechtskräftigen Bescheid einer Verwaltungsbehörde festgestellt ist. § 53 Abs. 3 gilt entsprechend.
+(7) Die nach § 11 Strafvollzugsgesetz (StVG), BGBl. Nr. 144/1969 zuständige Vollzugsbehörde hat dem Dachverband der Sozialversicherungsträger jeweils Beginn, Unterbrechung und Ende der Untersuchungshaft, der vorläufigen Anhaltung nach § 431 Abs. 1 StPO, der Verbüßung einer Freiheitsstrafe oder im Fall des § 21 Abs. 2 StGB der Unterbringung in einem forensisch-therapeutischen Zentrum oder in den Fällen der §§ 22 und 23 StGB der Unterbringung in einer der dort genannten Anstalten mitzuteilen. Ebenso ist dem Dachverband mitzuteilen,
+- 1. wenn die Freiheitsstrafe oder die Untersuchungshaft durch Anhaltung im elektronisch überwachten Hausarrest vollzogen wird, oder
+- 2. eine Unterbringung in einem forensisch-therapeutischen Zentrum im Fall des § 21 Abs. 1 StGB
+erfolgt.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR40125266","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
