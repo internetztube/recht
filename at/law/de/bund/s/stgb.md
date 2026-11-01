@@ -310,7 +310,7 @@ language_status: "official"
 (3) Im allgemeinen ist die Strafe umso strenger zu bemessen, je größer die Schädigung oder Gefährdung ist, die der Täter verschuldet hat oder die er zwar nicht herbeigeführt, aber auf die sich sein Verschulden erstreckt hat, je mehr Pflichten er durch seine Handlung verletzt, je reiflicher er seine Tat überlegt, je sorgfältiger er sie vorbereitet oder je rücksichtsloser er sie ausgeführt hat und je weniger Vorsicht gegen die Tat hat gebraucht werden können.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40235979","since":"2021-09-01","amended_by":"BGBl. I Nr. 159/2021"} -->
+<!-- {"label":"§ 33","id":"NOR40281260","since":"2026-11-01","amended_by":"BGBl. I Nr. 92/2026"} -->
 
 **Besondere Erschwerungsgründe**
 § 33. (1) Ein Erschwerungsgrund ist es insbesondere, wenn der Täter
@@ -323,7 +323,7 @@ language_status: "official"
 - 6. heimtückisch, grausam oder in einer für das Opfer qualvollen Weise gehandelt hat;
 - 7. bei Begehung der Tat die Wehr- oder Hilflosigkeit eines anderen ausgenützt hat;
 - 8. die Tat unter Missbrauch der personenbezogenen Daten einer anderen Person begangen hat, um das Vertrauen eines Dritten zu gewinnen, wodurch dem rechtmäßigen Identitätseigentümer ein Schaden zugefügt wird.
-(2) Ein Erschwerungsgrund ist es auch, wenn der Täter eine vorsätzliche strafbare Handlung nach dem ersten bis dritten oder zehnten Abschnitt des Besonderen Teils oder eine sonstige strafbare Handlung unter Anwendung von Gewalt oder gefährlicher Drohung
+(2) Ein Erschwerungsgrund ist es auch, wenn der Täter eine vorsätzliche strafbare Handlung nach dem ersten bis dritten, 3a. oder zehnten Abschnitt des Besonderen Teils oder eine sonstige strafbare Handlung unter Anwendung von Gewalt oder gefährlicher Drohung
 - 1. als Volljähriger gegen eine minderjährige Person oder für diese wahrnehmbar gegen eine ihr nahestehende Person
 - 2. gegen eine Angehörige oder einen Angehörigen (§ 72), einschließlich einer früheren Ehefrau, eingetragenen Partnerin oder Lebensgefährtin oder eines früheren Ehemanns, eingetragenen Partners oder Lebensgefährten oder als mit dem Opfer zusammenlebende Person;
 - 3. unter Missbrauch einer Autoritätsstellung;
@@ -332,6 +332,7 @@ language_status: "official"
 - 6. unter Einsatz oder Drohung mit einer Waffe
 begangen hat.
 (3) Ein Erschwerungsgrund ist es ferner auch, wenn der Täter einer strafbaren Handlung nach § 165 ein Verpflichteter im Sinne des Art. 2 der Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, ABl. Nr. L 141 vom 05.06.2015 S 73, in der Fassung der Richtlinie (EU) 2018/843, ABl. Nr. L 156 vom 19.06.2018 S 43, ist und die Straftat in Ausübung seiner beruflichen Tätigkeit, die unter diese Richtlinie fällt, begangen hat.
+(4) Ein Erschwerungsgrund ist es ferner auch, wenn der Täter einer strafbaren Handlung nach § 104a im Wege einer Telekommunikation oder unter Verwendung eines Computersystems eine sexualbezogene Bildaufnahme, auf der das Opfer der Tat dargestellt ist, eine vergleichbare bearbeitete Bildaufnahme oder vergleichbares künstlich erstelltes Material verbreitet oder deren Verbreitung erleichtert hat.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40017123","since":"2001-07-01","amended_by":"BGBl. I Nr. 19/2001"} -->
@@ -567,9 +568,9 @@ zu einer Freiheitsstrafe verurteilt oder gegen den wegen einer solchen Handlung 
 (3) Die Organe des öffentlichen Sicherheitsdienstes sind zur Erfüllung der den Sicherheitsbehörden gemäß Abs. 2 übertragenen Aufgaben zur Feststellung der Identität einer Person nach den Vorschriften des Sicherheitspolizeigesetzes ermächtigt, wenn aufgrund bestimmter Tatsachen anzunehmen ist, sie stehe unter gerichtlicher Aufsicht und habe die ihr erteilten Weisungen nicht befolgt oder sonst ein Verhalten gesetzt, das mit den Zwecken der gerichtlichen Aufsicht nicht vereinbar ist.
 
 ## § 52b
-<!-- {"label":"§ 52b","id":"NOR40270788","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 52b","id":"NOR40281261","since":"2026-11-01","amended_by":"BGBl. I Nr. 92/2026"} -->
 
-**Gerichtliche Aufsicht bei staatsfeindlichen und terroristischen Strafsachen sowie Völkermord, Verbrechen gegen die Menschlichkeit, Kriegsverbrechen**
+**Gerichtliche Aufsicht bei staatsfeindlichen und terroristischen Strafsachen sowie Völkerstraftaten**
 § 52b. (1) Wird ein Rechtsbrecher, der
 - 1. wegen einer strafbaren Handlung nach dem Verbotsgesetz oder wegen staatsfeindlicher Verbindung (§ 246), staatsfeindlicher Bewegung (247a) oder religiös motivierter extremistischer Verbindung (§ 247b),
 - 2. wegen terroristischer Vereinigung (§ 278b), terroristischer Straftaten (§ 278c), Terrorismusfinanzierung (§ 278d), Ausbildung für terroristische Zwecke (§ 278e), Anleitung zur Begehung einer terroristischen Straftat (§ 278f), Reisen für terroristische Zwecke (§ 278g) oder Aufforderung zu terroristischen Straftaten und Gutheißung terroristischer Straftaten (§ 282a) („terroristische Strafsachen“) oder
@@ -704,7 +705,7 @@ in allen übrigen Fällen.
 § 63. Die österreichischen Strafgesetze gelten auch für Taten, die auf einem österreichischen Schiff oder Luftfahrzeug begangen worden sind, unabhängig davon, wo sich dieses befindet.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40256404","since":"2023-12-01","amended_by":"BGBl. I Nr. 135/2023"} -->
+<!-- {"label":"§ 64","id":"NOR40281262","since":"2026-11-01","amended_by":"BGBl. I Nr. 92/2026"} -->
 
 **Strafbare Handlungen im Ausland, die ohne Rücksicht auf die Gesetze des Tatorts bestraft werden**
 § 64. (1) Die österreichischen Strafgesetze gelten unabhängig von den Strafgesetzen des Tatorts für folgende im Ausland begangene Taten:
@@ -715,7 +716,7 @@ in allen übrigen Fällen.
   - b) die Tat zugunsten eines österreichischen Amtsträgers oder österreichischen Schiedsrichters begangen wurde;
 - 3. falsche Beweisaussage (§ 288) und unter Eid abgelegte oder mit einem Eid bekräftigte falsche Beweisaussage vor einer Verwaltungsbehörde (§ 289) in einem Ermittlungsverfahren nach der Strafprozessordnung oder nach der Verordnung (EU) 2017/1939 zur Durchführung einer Verstärkten Zusammenarbeit zur Errichtung der Europäischen Staatsanwaltschaft (EUStA), ABl. Nr. L 283 vom 31.10.2017 S. 1, sowie in einem Verfahren, das bei einem österreichischen Gericht oder einer österreichischen Verwaltungsbehörde anhängig ist;
 - 4. Geldfälschung (§ 232), Weitergabe und Besitz nachgemachten oder verfälschten Geldes (§ 233), die nach § 232 strafbare Fälschung besonders geschützter Wertpapiere (§ 237), kriminelle Organisation (§ 278a) und die nach den §§ 28a, 31a sowie 32 Abs. 3 des Suchtmittelgesetzes strafbaren Handlungen, wenn durch die Tat österreichische Interessen verletzt worden sind oder der Täter nicht ausgeliefert werden kann;
-- 4a. Genitalverstümmelung (§ 85 Abs. 1 Z 2a), erpresserische Entführung (§ 102), Überlieferung an eine ausländische Macht (§ 103), Sklavenhandel (§ 104), Menschenhandel (§ 104a), schwere Nötigung nach § 106 Abs. 1 Z 3, Zwangsheirat (§ 106a), verbotene Adoptionsvermittlung (§ 194), Vergewaltigung (§ 201), geschlechtliche Nötigung (§ 202), sexueller Missbrauch einer wehrlosen oder psychisch beeinträchtigten Person (§ 205), schwerer sexueller Missbrauch von Unmündigen (§ 206), sexueller Missbrauch von Unmündigen (§ 207), bildliches sexualbezogenes Kindesmissbrauchsmaterial und bildliche sexualbezogene Darstellungen minderjähriger Personen nach § 207a Abs. 1, 1a, 2 und 2a, sexueller Missbrauch von Jugendlichen (§ 207b), Missbrauch eines Autoritätsverhältnisses nach § 212 Abs. 1, Förderung der Prostitution und pornographischer Darbietungen Minderjähriger (§ 215a), grenzüberschreitender Prostitutionshandel (§ 217), wenn
+- 4a. Genitalverstümmelung (§ 85 Abs. 1 Z 2a), strafbare Handlungen gegen Leib und Leben, soweit sie in der Entnahme eines Organs ohne Einwilligung des lebenden Spenders bestehen, erpresserische Entführung (§ 102), Überlieferung an eine ausländische Macht (§ 103), Sklaverei (§ 104), Menschenhandel (§ 104a), schwere Nötigung nach § 106 Abs. 1 Z 3, Zwangsheirat (§ 106a), finanziell motivierte Organentnahmen und Vermittlungstätigkeiten (§ 110b), Handel mit oder Verwendung von unerlaubt entnommenen Organen (§ 110c), verbotene Adoptionsvermittlung (§ 194), Vergewaltigung (§ 201), geschlechtliche Nötigung (§ 202), sexueller Missbrauch einer wehrlosen oder psychisch beeinträchtigten Person (§ 205), schwerer sexueller Missbrauch von Unmündigen (§ 206), sexueller Missbrauch von Unmündigen (§ 207), bildliches sexualbezogenes Kindesmissbrauchsmaterial und bildliche sexualbezogene Darstellungen minderjähriger Personen nach § 207a Abs. 1, 1a, 2 und 2a, sexueller Missbrauch von Jugendlichen (§ 207b), Missbrauch eines Autoritätsverhältnisses nach § 212 Abs. 1, Förderung der Prostitution und pornographischer Darbietungen Minderjähriger (§ 215a), grenzüberschreitender Prostitutionshandel (§ 217), wenn
   - a) der Täter oder das Opfer Österreicher ist oder seinen gewöhnlichen Aufenthalt im Inland hat,
   - b) durch die Tat sonstige österreichische Interessen verletzt worden sind oder
   - c) der Täter zur Zeit der Tat Ausländer war, sich in Österreich aufhält und nicht ausgeliefert werden kann;
@@ -729,6 +730,9 @@ in allen übrigen Fällen.
   - b) das Luftfahrzeug in Österreich landet und der Täter sich noch an Bord befindet,
   - c) das Luftfahrzeug ohne Besatzung an jemanden vermietet ist, der seinen Geschäftssitz oder in Ermangelung eines solchen Sitzes seinen ständigen Aufenthalt in Österreich hat, oder
   - d) sich der Täter in Österreich aufhält und nicht ausgeliefert werden kann;
+- 5a. strafbare Handlungen an Bord eines Luftfahrzeugs, wenn
+  - a) das Luftfahrzeug, das seinen letzten Abflugpunkt oder seinen nächsten planmäßigen Landepunkt in Österreich hat, in Österreich landet und der Täter sich noch an Bord befindet, oder
+  - b) das Luftfahrzeug ohne Besatzung an jemanden vermietet ist, der seinen Geschäftssitz oder in Ermangelung eines solchen Geschäftssitzes seinen ständigen Aufenthalt in Österreich hat;
 - 6. sonstige strafbare Handlungen, zu deren Verfolgung Österreich, auch wenn sie im Ausland begangen worden sind, unabhängig von den Strafgesetzen des Tatorts verpflichtet ist;
 - 7. strafbare Handlungen, die ein Österreicher gegen einen Österreicher begeht, wenn beide ihren Wohnsitz oder gewöhnlichen Aufenthalt im Inland haben;
 - 8. Beteiligung (§ 12) an einer strafbaren Handlung, die der unmittelbare Täter im Inland begangen hat, sowie Hehlerei (§ 164) und Geldwäscherei (§ 165) in bezug auf eine im Inland begangene Tat;
@@ -983,12 +987,13 @@ so ist der Täter nach Abs. 1 nicht zu bestrafen.
 § 89. Wer vorsätzlich, grob fahrlässig (§ 6 Abs. 3) oder fahrlässig unter den in § 81 Abs. 2 umschriebenen Umständen, eine Gefahr für das Leben, die Gesundheit oder die körperliche Sicherheit eines anderen herbeiführt, ist mit Freiheitsstrafe bis zu drei Monaten oder mit Geldstrafe bis zu 180 Tagessätzen zu bestrafen.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40217851","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
+<!-- {"label":"§ 90","id":"NOR40281263","since":"2026-11-01","amended_by":"BGBl. I Nr. 92/2026"} -->
 
 **Einwilligung des Verletzten**
 § 90. (1) Eine Körperverletzung oder Gefährdung der körperlichen Sicherheit ist nicht rechtswidrig, wenn der Verletzte oder Gefährdete in sie einwilligt und die Verletzung oder Gefährdung als solche nicht gegen die guten Sitten verstößt.
 (2) Die von einem Arzt an einer Person mit deren Einwilligung vorgenommene Sterilisation ist nicht rechtswidrig, wenn entweder die Person bereits das fünfundzwanzigste Lebensjahr vollendet hat oder der Eingriff aus anderen Gründen nicht gegen die guten Sitten verstößt.
 (3) In eine Genitalverstümmelung (§ 85 Abs. 1 Z 2a) kann nicht eingewilligt werden.
+(4) In die Entnahme eines Organs im Sinn des § 3 Z 6 des Bundesgesetzes über die Transplantation von menschlichen Organen (Organtransplantationsgesetz – OTPG), BGBl. I Nr. 108/2012, einer Person, die das 18. Lebensjahr noch nicht vollendet hat, kann nicht eingewilligt werden.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR40173621","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
@@ -1114,14 +1119,20 @@ während der Ausübung ihrer Tätigkeit tätlich angreift, ist mit Freiheitsstra
 (2) Ebenso ist zu bestrafen, wer bewirkt, daß ein anderer versklavt oder in eine sklavereiähnliche Lage gebracht wird oder daß sich ein anderer in Sklaverei oder eine sklavereiähnliche Lage begibt.
 
 ## § 104a
-<!-- {"label":"§ 104a","id":"NOR40173626","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
+<!-- {"label":"§ 104a","id":"NOR40281264","since":"2026-11-01","amended_by":"BGBl. I Nr. 92/2026"} -->
 
 **Menschenhandel**
 § 104a. (1) Wer eine volljährige Person mit dem Vorsatz, dass sie ausgebeutet werde (Abs. 3), unter Einsatz unlauterer Mittel (Abs. 2) gegen diese Person anwirbt, beherbergt oder sonst aufnimmt, befördert oder einem anderen anbietet oder weitergibt, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 (2) Unlautere Mittel sind der Einsatz von Gewalt oder gefährlicher Drohung, die Täuschung über Tatsachen, die Ausnützung einer Autoritätsstellung, einer Zwangslage, einer Geisteskrankheit oder eines Zustands, der die Person wehrlos macht, die Einschüchterung und die Gewährung oder Annahme eines Vorteils für die Übergabe der Herrschaft über die Person.
-(3) Ausbeutung umfasst die sexuelle Ausbeutung, die Ausbeutung durch Organentnahme, die Ausbeutung der Arbeitskraft, die Ausbeutung zur Bettelei sowie die Ausbeutung zur Begehung mit Strafe bedrohter Handlungen.
+(3) Ausbeutung umfasst die sexuelle Ausbeutung, die Ausbeutung durch Entnahme eines Organs im Sinn des § 3 Z 6 OTPG, von Gewebe, Zellen, Blut oder Blutbestandteilen, die Ausbeutung der Arbeitskraft, die Ausbeutung zur Bettelei, die Ausbeutung zur Begehung mit Strafe bedrohter Handlungen, die Ausbeutung durch Zwangsheirat (§ 106a), die Ausbeutung durch Leihmutterschaft sowie die Ausbeutung durch eine rechtsmissbräuchliche Adoption.
 (4) Wer die Tat im Rahmen einer kriminellen Vereinigung, unter Anwendung schwerer Gewalt oder so begeht, dass durch die Tat das Leben der Person vorsätzlich oder grob fahrlässig (§ 6 Abs. 3) gefährdet wird oder die Tat einen besonders schweren Nachteil für die Person zur Folge hat, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 (5) Mit Freiheitsstrafe von einem bis zu zehn Jahren ist auch zu bestrafen, wer eine minderjährige Person mit dem Vorsatz, dass sie ausgebeutet werde (Abs. 3), anwirbt, beherbergt oder sonst aufnimmt, befördert oder einem anderen anbietet oder weitergibt.
+
+## § 104b
+<!-- {"label":"§ 104b","id":"NOR40281273","since":"2026-11-01","amended_by":"BGBl. I Nr. 92/2026"} -->
+
+**Inanspruchnahme von Dienstleistungen eines Opfers von Menschenhandel**
+§ 104b. Wer eine Dienstleistung einer Person, die zur Erbringung solcher Dienstleistungen ausgebeutet wird, in Anspruch nimmt, und weiß, dass die Person ein Opfer von Menschenhandel (§ 104a) ist, ist, wenn die Tat nicht nach einer anderen Bestimmung mit gleicher oder strengerer Strafe bedroht ist, mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 
 ## § 105
 <!-- {"label":"§ 105","id":"NOR40173627","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
@@ -1222,6 +1233,38 @@ ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 720 Tagess�
 § 110. (1) Wer einen anderen ohne dessen Einwilligung, wenn auch nach den Regeln der medizinischen Wissenschaft, behandelt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (2) Hat der Täter die Einwilligung des Behandelten in der Annahme nicht eingeholt, daß durch den Aufschub der Behandlung das Leben oder die Gesundheit des Behandelten ernstlich gefährdet wäre, so ist er nach Abs. 1 nur zu bestrafen, wenn die vermeintliche Gefahr nicht bestanden hat und er sich dessen bei Aufwendung der nötigen Sorgfalt (§ 6) hätte bewußt sein können.
 (3) Der Täter ist nur auf Verlangen des eigenmächtig Behandelten zu verfolgen.
+
+## § 110a
+<!-- {"label":"§ 110a","id":"NOR40281274","since":"2026-11-01","amended_by":"BGBl. I Nr. 92/2026"} -->
+
+**3a. Abschnitt**
+**Organhandel und verwandte strafbare Handlungen**
+**Geltungsbereich**
+§ 110a. (1) Die Bestimmungen dieses Abschnitts gelten für menschliche Organe im Sinn von § 3 Z 6 OTPG.
+(2) Der Organspender ist nach den Bestimmungen dieses Abschnitts nicht zu bestrafen.
+
+## § 110b
+<!-- {"label":"§ 110b","id":"NOR40281275","since":"2026-11-01","amended_by":"BGBl. I Nr. 92/2026"} -->
+
+**Finanziell motivierte Organentnahmen und Vermittlungstätigkeiten**
+§ 110b. (1) Wer einer lebenden oder verstorbenen Person ein Organ entnimmt, für das dem Organspender oder einem Dritten ein Vermögensvorteil angeboten, versprochen oder gewährt wurde, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(2) Wer mit dem Vorsatz, sich oder einem Dritten einen Vermögensvorteil zu verschaffen, einen Spender oder Empfänger eines Organs anwirbt, ist, wenn er nicht als an einer Handlung nach Abs. 1 oder nach § 110c Abs. 1 Beteiligter (§ 12) mit strengerer Strafe bedroht ist, mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(3) Entschädigungen
+- 1. lebender Spender für Verdienstentgang und andere berechtigte Aufwendungen, die durch die Organentnahme oder die damit verbundenen medizinischen Untersuchungen verursacht werden,
+- 2. im Fall des Eintritts eines Schadens, der nicht unausweichlich mit der Organentnahme verbunden ist,
+sind kein Vermögensvorteil nach Abs. 1 und 2.
+(4) Wer die Tat nach Abs. 1 als Mitglied einer kriminellen Vereinigung begeht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+(5) Wer die Tat nach Abs. 2 als Mitglied einer kriminellen Vereinigung begeht, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+
+## § 110c
+<!-- {"label":"§ 110c","id":"NOR40281276","since":"2026-11-01","amended_by":"BGBl. I Nr. 92/2026"} -->
+
+**Handel mit oder Verwendung von unerlaubt entnommenen Organen**
+§ 110c. (1) Wer ein Organ, das ohne Einwilligung des lebenden Spenders entnommen wurde oder das aus einer nach § 110b oder § 190 Abs. 1a mit Strafe bedrohten Handlung herrührt, auf einen anderen transplantiert oder das Organ zu anderen Zwecken als für eine Transplantation verwendet, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(2) Ebenso ist zu bestrafen, wer ein im Abs. 1 bezeichnetes Organ für die Zwecke einer Tat nach Abs. 1
+- 1. präpariert, konserviert oder aufbewahrt,
+- 2. befördert, einführt oder ausführt, annimmt oder einem anderen überträgt.
+(3) Wer die Tat (Abs. 1 oder 2) als Mitglied einer kriminellen Vereinigung begeht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 
 ## § 111
 <!-- {"label":"§ 111","id":"NOR40173633","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
@@ -2247,10 +2290,12 @@ ist, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedr
 auf eine Weise Unfug treibt, die geeignet ist, berechtigtes Ärgernis zu erregen, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 
 ## § 190
-<!-- {"label":"§ 190","id":"NOR12029739","since":"1975-01-01"} -->
+<!-- {"label":"§ 190","id":"NOR40281265","since":"2026-11-01","amended_by":"BGBl. I Nr. 92/2026"} -->
 
 **Störung der Totenruhe**
 § 190. (1) Wer einen Leichnam oder Teile eines Leichnams oder die Asche eines Toten einem Verfügungsberechtigten entzieht oder aus einer Beisetzungs- oder Aufbahrungsstätte wegschafft, ferner wer einen Leichnam mißhandelt oder einen Leichnam, die Asche eines Toten oder eine Beisetzungs-, Aufbahrungs- oder Totengedenkstätte verunehrt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(1a) Wer einer verstorbenen Person ein Organ entnimmt, obwohl eine Erklärung vorliegt, mit der diese oder vor deren Tod ihr gesetzlicher Vertreter eine Organspende ausdrücklich abgelehnt hat, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(1b) Wer die Tat nach Abs. 1a als Mitglied einer kriminellen Vereinigung begeht, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (2) Wer Schmuck von einer Beisetzungs-, Aufbahrungs- oder Totengedenkstätte entfernt, ist mit Freiheitsstrafe bis zu drei Monaten oder mit Geldstrafe bis zu 180 Tagessätzen zu bestrafen.
 
 ## § 191
@@ -3068,11 +3113,11 @@ so ist der Täter mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu b
 (2) Nach Abs. 1 ist nicht zu bestrafen, wer freiwillig durch eine Mitteilung an die Behörde (§ 151 Abs. 3) oder an den Bedrohten oder auf andere Art die beabsichtigte strafbare Handlung verhindert. Unterbleibt die strafbare Handlung ohne Zutun des Täters, so ist er nicht zu bestrafen, wenn er sich in Unkenntnis dessen freiwillig und ernstlich bemüht, die strafbare Handlung zu verhindern.
 
 ## § 278
-<!-- {"label":"§ 278","id":"NOR40235983","since":"2021-09-01","amended_by":"BGBl. I Nr. 159/2021"} -->
+<!-- {"label":"§ 278","id":"NOR40281266","since":"2026-11-01","amended_by":"BGBl. I Nr. 92/2026"} -->
 
 **Kriminelle Vereinigung**
 § 278. (1) Wer eine kriminelle Vereinigung gründet oder sich an einer solchen als Mitglied beteiligt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
-(2) Eine kriminelle Vereinigung ist ein auf längere Zeit angelegter Zusammenschluss von mehr als zwei Personen, der darauf ausgerichtet ist, dass von einem oder mehreren Mitgliedern der Vereinigung ein oder mehrere Verbrechen, andere erhebliche Gewalttaten gegen Leib und Leben, nicht nur geringfügige Sachbeschädigungen, Diebstähle oder Betrügereien, Vergehen nach den §§ 177b, 233 bis 239, 241a bis 241c, 241e, 241f, 283, 304 oder 307, in § 278d Abs. 1 genannte andere Vergehen oder Vergehen nach den §§ 114 Abs. 1 oder 116 des Fremdenpolizeigesetzes ausgeführt werden.
+(2) Eine kriminelle Vereinigung ist ein auf längere Zeit angelegter Zusammenschluss von mehr als zwei Personen, der darauf ausgerichtet ist, dass von einem oder mehreren Mitgliedern der Vereinigung ein oder mehrere Verbrechen, andere erhebliche Gewalttaten gegen Leib und Leben, nicht nur geringfügige Sachbeschädigungen, Diebstähle oder Betrügereien, Vergehen nach den §§ 110b, 110c, 177b, 190 Abs. 1a, 233 bis 239, 241a bis 241c, 241e, 241f, 283, 304 oder 307, in § 278d Abs. 1 genannte andere Vergehen oder Vergehen nach den §§ 114 Abs. 1 oder 116 des Fremdenpolizeigesetzes ausgeführt werden.
 (3) Als Mitglied beteiligt sich an einer kriminellen Vereinigung, wer im Rahmen ihrer kriminellen Ausrichtung eine strafbare Handlung begeht oder sich an ihren Aktivitäten durch die Bereitstellung von Informationen oder Vermögenswerten oder auf andere Weise in dem Wissen beteiligt, dass er dadurch die Vereinigung oder deren strafbare Handlungen fördert.
 (4) Hat die Vereinigung zu keiner strafbaren Handlung der geplanten Art geführt, so ist kein Mitglied zu bestrafen, wenn sich die Vereinigung freiwillig auflöst oder sich sonst aus ihrem Verhalten ergibt, dass sie ihr Vorhaben freiwillig aufgegeben hat. Ferner ist wegen krimineller Vereinigung nicht zu bestrafen, wer freiwillig von der Vereinigung zurücktritt, bevor eine Tat der geplanten Art ausgeführt oder versucht worden ist; wer an der Vereinigung führend teilgenommen hat, jedoch nur dann, wenn er freiwillig durch Mitteilung an die Behörde (§ 151 Abs. 3) oder auf andere Art bewirkt, dass die aus der Vereinigung entstandene Gefahr beseitigt wird.
 
@@ -3546,10 +3591,10 @@ ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 durchgeführt wird.
 
 ## § 321
-<!-- {"label":"§ 321","id":"NOR40166563","since":"2015-01-01","amended_by":"BGBl. I Nr. 106/2014"} -->
+<!-- {"label":"§ 321","id":"NOR40281267","since":"2026-11-01","amended_by":"BGBl. I Nr. 92/2026"} -->
 
 **Fünfundzwanzigster Abschnitt**
-**Völkermord, Verbrechen gegen die Menschlichkeit, Kriegsverbrechen**
+**Völkerstraftaten**
 **Völkermord**
 § 321. (1) Wer in der Absicht, eine durch ihre Zugehörigkeit zu einer Kirche oder Religionsgesellschaft, zu einer Rasse, einem Volk, einem Volksstamm oder einem Staat bestimmte Gruppe als solche ganz oder teilweise zu vernichten, Mitglieder der Gruppe tötet, ihnen schwere körperliche (§ 84 Abs. 1) oder seelische Schäden zufügt, die Gruppe Lebensbedingungen unterwirft, die geeignet sind, den Tod aller Mitglieder oder eines Teiles der Gruppe herbeizuführen, Maßnahmen verhängt, die auf die Geburtenverhinderung innerhalb der Gruppe gerichtet sind, oder Kinder der Gruppe mit Gewalt oder durch Drohung mit Gewalt in eine andere Gruppe überführt, ist mit lebenslanger Freiheitsstrafe zu bestrafen.
 (2) Wer mit einem anderen die gemeinsame Ausführung einer der im Abs. 1 bezeichneten strafbaren Handlungen verabredet, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
@@ -3606,11 +3651,11 @@ ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 (6) Nach dem humanitären Völkerrecht zu schützende Personen sind geschützte Personen im Sinne der Genfer Abkommen zum Schutze der Opfer des Krieges, BGBl. Nr. 155/1953, und deren Zusatzprotokolle I und II (Zusatzprotokoll zu den Genfer Abkommen über den Schutz der Opfer internationaler bewaffneter Konflikte (Protokoll I) samt Anhängen und Zusatzprotokoll zu den Genfer Abkommen über den Schutz der Opfer nicht internationaler bewaffneter Konflikte (Protokoll II) samt Erklärung und Vorbehalten, BGBl. Nr. 527/1982) insbesondere Verwundete, Kranke, Schiffbrüchige, Angehörige der Streitkräfte und Kämpfer der gegnerischen Partei, die sich bedingungslos ergeben haben oder sonst außer Gefecht sind, Kriegsgefangene und Zivilpersonen, sofern und solange letztere nicht unmittelbar an Feindseligkeiten teilnehmen.
 
 ## § 321c
-<!-- {"label":"§ 321c","id":"NOR40166567","since":"2015-01-01","amended_by":"BGBl. I Nr. 106/2014"} -->
+<!-- {"label":"§ 321c","id":"NOR40281268","since":"2026-11-01","amended_by":"BGBl. I Nr. 92/2026"} -->
 
 **Kriegsverbrechen gegen Eigentum und sonstige Rechte**
 § 321c. Wer im Zusammenhang mit einem bewaffneten Konflikt
-- 1. plündert oder, ohne dass dies durch die Erfordernisse des bewaffneten Konflikts geboten ist, sonst in erheblichem Umfang völkerrechtswidrig Sachen der gegnerischen Partei oder von deren Angehörigen zerstört, sich aneignet oder beschlagnahmt,
+- 1. plündert oder, ohne dass dies durch die Erfordernisse des bewaffneten Konflikts geboten ist, sonst in großem Ausmaß völkerrechtswidrig Sachen der gegnerischen Partei oder von deren Angehörigen zerstört, sich aneignet oder beschlagnahmt,
 - 2. Kulturgut im Sinne der Konvention zum Schutz von Kulturgut bei bewaffneten Konflikten, BGBl. Nr. 58/1964, in großem Ausmaß zerstört oder sich aneignet, oder
 - 3. völkerrechtswidrig anordnet, dass Rechte und Forderungen aller oder eines Teils der Angehörigen der gegnerischen Partei aufgehoben oder ausgesetzt werden oder vor Gericht nicht einklagbar sind,
 ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
@@ -3645,13 +3690,15 @@ ist in den Fällen der Z 1 bis 10 mit Freiheitsstrafe von einem bis zu zehn Jahr
 (2) Hat eine Tat nach Abs. 1 Z 1 bis 10 die schwere Verletzung (§ 84 Abs. 1) einer nach dem humanitären Völkerrecht zu schützenden Person (§ 321b Abs. 6) zur Folge, so ist der Täter mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren, hat sie den Tod einer solchen Person zur Folge, mit Freiheitsstrafe von zehn bis zu zwanzig Jahren zu bestrafen.
 
 ## § 321f
-<!-- {"label":"§ 321f","id":"NOR40166570","since":"2015-01-01","amended_by":"BGBl. I Nr. 106/2014"} -->
+<!-- {"label":"§ 321f","id":"NOR40281269","since":"2026-11-01","amended_by":"BGBl. I Nr. 92/2026"} -->
 
 **Kriegsverbrechen des Einsatzes verbotener Mittel der Kriegsführung**
 § 321f. (1) Wer im Zusammenhang mit einem bewaffneten Konflikt
 - 1. Gift oder vergiftete Kampfmittel verwendet,
-- 2. biologische oder chemische Kampfmittel verwendet oder
+- 2. biologische oder chemische Kampfmittel verwendet,
 - 3. Geschosse verwendet, die sich leicht im Körper des Menschen ausdehnen oder flachdrücken, insbesondere Geschosse mit einem harten Mantel, der den Kern nicht ganz umschließt oder mit Einschnitten versehen ist,
+- 4. Waffen verwendet, deren Hauptwirkung darin besteht, durch Splitter zu verletzen, die im menschlichen Körper durch Röntgenstrahlen nicht entdeckt werden können, oder
+- 5. Laserwaffen verwendet, die eigens dazu entworfen sind, die dauerhafte Erblindung zu verursachen,
 ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 (2) Hat die Tat die schwere Körperverletzung einer Person (§ 84 Abs. 1) zur Folge, so ist der Täter mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren, hat sie den Tod einer Person zur Folge oder sind die verwendeten Mittel (Abs. 1) zur Massenvernichtung bestimmt und geeignet, mit Freiheitsstrafe von zehn bis zu zwanzig Jahren zu bestrafen.
 
@@ -3690,31 +3737,68 @@ ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 (3) Im Sinne des Abs. 1 bedeutet „Angriffshandlung“ eine gegen die Souveränität, die territoriale Unversehrtheit oder die politische Unabhängigkeit eines Staates gerichtete oder sonst mit der Satzung der Vereinten Nationen unvereinbare Anwendung von Waffengewalt durch einen anderen Staat.
 
 ## § 322
-<!-- {"label":"§ 322","id":"NOR12029872","since":"1975-01-01"} -->
+<!-- {"label":"§ 322","id":"NOR40281277","since":"2026-11-01","amended_by":"BGBl. I Nr. 92/2026"} -->
 
-**Schlußteil**
-**Inkrafttreten**
-§ 322. (1) Dieses Bundesgesetz tritt mit dem 1. Jänner 1975 in Kraft.
+**Schlußteil (Anm. 1)**
+**Verweisungen**
+§ 322. Verweisungen in diesem Bundesgesetz auf andere Rechtsvorschriften des Bundes oder unmittelbar anwendbare Rechtsakte der Europäischen Union sind als Verweisungen auf die jeweils geltende Fassung zu verstehen. Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
+(________________
+Anm. 1: Z 16 des Strafrechtsänderungsgesetzes 2026, BGBl. I Nr. 92/2026, lautet: „Die Abschnittsüberschrift „Schlussteil“ wird durch folgende Überschrift ersetzt: „Schluss-, Inkrafttretens- und Übergangsbestimmungen“.“ Diese Anordnung konnte nicht durchgeführt werden.)
+
+## § 323
+<!-- {"label":"§ 323","id":"NOR40281278","since":"2026-11-01","amended_by":"BGBl. I Nr. 92/2026"} -->
+
+**Sprachliche Gleichbehandlung**
+§ 323. Soweit sich die in diesem Bundesgesetz verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für alle Geschlechter. Bei der Anwendung dieser Bezeichnungen auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
+
+## § 324
+<!-- {"label":"§ 324","id":"NOR40281270","since":"2026-11-01","amended_by":"BGBl. I Nr. 92/2026"} -->
+
+**Inkrafttreten der Stammfassung**
+§ 324. (1) Dieses Bundesgesetz tritt mit dem 1. Jänner 1975 in Kraft.
 (2) § 23 und die damit zusammenhängenden Bestimmungen über die Unterbringung in einer Anstalt für gefährliche Rückfallstäter sind auf Taten (§ 23 Abs. 1 Z 1), die vor dem Inkrafttreten dieses Bundesgesetzes begangen worden sind, mit folgender Maßgabe anzuwenden:
 - 1. Die Unterbringung in einer Anstalt für gefährliche Rückfallstäter ist nur anzuordnen, wenn zugleich mit den Voraussetzungen nach § 23 auch die Voraussetzungen für die Unterbringung in einem Arbeitshaus nach § 1 Abs. 2 des Arbeitshausgesetzes 1951, BGBl. Nr. 211, vorliegen.
 - 2. Die Unterbringung darf nicht länger als fünf Jahre dauern.
 (3) Die §§ 50 und 52 Abs. 3 sind bis zum 31. Dezember 1978 auf Personen, die zur Tatzeit zwar das einundzwanzigste, nicht aber das achtundzwanzigste Lebensjahr vollendet haben, mit der Maßgabe anzuwenden, daß diesen Personen ein Bewährungshelfer nur zu bestellen ist, wenn dies aus besonderen Gründen geboten ist, um den Rechtsbrecher von weiteren mit Strafe bedrohten Handlungen abzuhalten. Das Entsprechende gilt bis zum 31. Dezember 1982 für Personen, die zur Tatzeit bereits das achtundzwanzigste Lebensjahr vollendet haben.
 (4) Welche Bundesgesetze mit dem Tag des Inkrafttretens dieses Bundesgesetzes aufgehoben oder an die Bestimmungen dieses Bundesgesetzes angepaßt werden, bestimmen besondere Bundesgesetze.
 
-## § 323
-<!-- {"label":"§ 323","id":"NOR40105146","since":"2009-04-09","amended_by":"BGBl. I Nr. 40/2009"} -->
+## § 325
+<!-- {"label":"§ 325","id":"NOR40281279","since":"2026-11-01","amended_by":"BGBl. I Nr. 92/2026"} -->
+
+**Inkrafttretensbestimmungen zu den Novellen ab 2026**
+§ 325. § 33 Abs. 2 und 4, die Überschrift des § 52b, § 64 Abs. 1 Z 4a und 5a, § 90 Abs. 4, § 104a Abs. 3, § 104b samt Überschrift, der 3a. Abschnitt des Besonderen Teils, § 190 Abs. 1a und 1b, § 278 Abs. 2, die Überschrift des fünfundzwanzigsten Abschnitts des Besonderen Teils, § 321c Z 1, § 321f Abs. 1 Z 2, 4 und 5, die Überschrift nach § 321k sowie die §§ 322 bis 328 samt Überschriften in der Fassung des Strafrechtsänderungsgesetzes 2026, BGBl. I Nr. 92/2026 treten mit 1. November 2026 in Kraft.
+
+## § 326
+<!-- {"label":"§ 326","id":"NOR40281271","since":"2026-11-01","amended_by":"BGBl. I Nr. 92/2026"} -->
 
 **Übergangsbestimmungen**
-§ 323. (1) Die §§ 27, 28, 31 bis 38 und 40 bis 56 sind auch auf Taten anzuwenden, auf die im übrigen die Gesetze anzuwenden sind, die vor dem Inkrafttreten dieses Bundesgesetzes gegolten haben.
+§ 326. (1) Die §§ 27, 28, 31 bis 38 und 40 bis 56 sind auch auf Taten anzuwenden, auf die im übrigen die Gesetze anzuwenden sind, die vor dem Inkrafttreten dieses Bundesgesetzes gegolten haben.
 (2) Dieses Bundesgesetz ist in Strafsachen nicht anzuwenden, in denen vor seinem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines solchen Urteiles infolge einer Nichtigkeitsbeschwerde, Berufung oder Wiederaufnahme des Strafverfahrens oder eines Einspruches ist jedoch im Sinne der §§ 1 und 61 in Verbindung mit Abs. 1 vorzugehen.
 (3) Die Bestimmungen dieses Bundesgesetzes darüber, daß der Täter einer strafbaren Handlung nur auf Verlangen, auf Antrag oder mit Ermächtigung einer Person zu verfolgen ist, gelten auch für strafbare Handlungen, die vor dem Inkrafttreten dieses Bundesgesetzes begangen worden sind, es sei denn, daß im Zeitpunkt des Inkrafttretens bereits die Anklageschrift oder der Antrag auf Bestrafung eingebracht sind.
 (4) Bei einer Tat, wegen der zum Zeitpunkt des Inkrafttretens des Strafprozessreformgesetzes, BGBl. I Nr. 19/2004, bereits gerichtliche Fahndungsmaßnahmen gegen den Beschuldigten eingeleitet waren oder Anklage eingebracht worden ist, wird die Zeit, während der wegen dieser Tat Fahndungsmaßnahmen aufrecht sind oder ein Hauptverfahren anhängig ist, nicht in die Verjährungsfrist eingerechnet.
 
-## § 324
-<!-- {"label":"§ 324","id":"NOR12029874","since":"1975-01-01"} -->
+## § 327
+<!-- {"label":"§ 327","id":"NOR40281280","since":"2026-11-01","amended_by":"BGBl. I Nr. 92/2026"} -->
+
+**Umsetzung von Richtlinien der Europäischen Union**
+§ 327. Dieses Bundesgesetz dient der Umsetzung
+- 1. der Richtlinie 2011/36/EU zur Verhütung und Bekämpfung des Menschenhandels und zum Schutz seiner Opfer sowie zur Ersetzung des Rahmenbeschlusses 2002/629/JI, ABl. Nr. L 101 vom 15.4.2011 S. 1,
+- 2. der Richtlinie 2011/93/EU zur Bekämpfung des sexuellen Missbrauchs und der sexuellen Ausbeutung von Kindern sowie der Kinderpornografie sowie zur Ersetzung des Rahmenbeschlusses 2004/68/JI, ABl. Nr. L 335 vom 17.12.2011 S. 1,
+- 3. der Richtlinie 2013/40/EU über Angriffe auf Informationssysteme und zur Aufhebung des Rahmenbeschlusses 2005/222/JI des Rates, ABl. Nr. L 218 vom 14.08.2013 S. 8,
+- 4. der Richtlinie 2014/42/EU über die Sicherstellung und Einziehung von Erträgen aus Straftaten in der Europäischen Union, ABl. Nr. L 127 vom 29.04.2014 S 39,
+- 5. der Richtlinie 2014/62/EU zum strafrechtlichen Schutz des Euro und anderer Währungen gegen Geldfälschung und zur Ersetzung des Rahmenbeschlusses 2000/383/JI des Rates, ABl. Nr. L 151 vom 21.05.2014 S. 1,
+- 6. der Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Aufhebung der Richtlinie 2005/60/EG und der Richtlinie 2006/70/EG, ABl. Nr. L 141 vom 5.6.2015 S. 73,
+- 7. der Richtlinie 2017/541/EU zur Terrorismusbekämpfung und zur Ersetzung des Rahmenbeschlusses 2002/475/JI des Rates und zur Änderung des Beschlusses 2005/671/JI des Rates, ABl. Nr. L 88 vom 31.03.2017 S. 6,
+- 8. der Richtlinie (EU) 2017/1371 über die strafrechtliche Bekämpfung von gegen die finanziellen Interessen der Union gerichtetem Betrug, ABl. Nr. L 198 vom 28.07.2017 S. 29,
+- 9. der Richtlinie (EU) 2018/1673 über die strafrechtliche Bekämpfung der Geldwäsche, ABl. Nr. L 284 vom 12.11.2018 S. 22,
+- 10. der Richtlinie (EU) 2019/713 zur Bekämpfung von Betrug und Fälschung im Zusammenhang mit unbaren Zahlungsmitteln und zur Ersetzung des Rahmenbeschlusses 2001/413/JI des Rates, ABl. Nr. L 123 vom 10.05.2019 S. 18 und
+- 11. der Richtlinie (EU) 2024/1712 zur Änderung der Richtlinie 2011/36/EU zur Verhütung und Bekämpfung des Menschenhandels und zum Schutz seiner Opfer, ABl. Nr. L 2024/1712 vom 24.06.2024.
+
+## § 328
+<!-- {"label":"§ 328","id":"NOR40281272","since":"2026-11-01","amended_by":"BGBl. I Nr. 92/2026"} -->
 
 **Vollzugsklausel**
-§ 324. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+§ 328. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40059242","since":"2005-01-01"} -->
