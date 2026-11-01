@@ -65,12 +65,12 @@ Brunnenmeisterbetriebe.
 (2) Die Bauarbeiter-Urlaubs- und Abfertigungskasse hat Kriterien festzulegen, die das Vorliegen von Schlechtwetter im Sinne des Abs. 1 lit. a näher bestimmen (Schlechtwetterkriterien), und dies in geeigneter Weise kundzumachen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40163641","since":"2014-11-01","amended_by":"BGBl. I Nr. 68/2014"} -->
+<!-- {"label":"§ 4","id":"NOR40279685","since":"2026-11-01","amended_by":"BGBl. I Nr. 66/2026"} -->
 
 **Schlechtwetterentschädigung.**
 § 4. (1) Die Arbeitgeber haben den Arbeitnehmern die wegen Schlechtwetters einen Arbeitsausfall erleiden, der mit einem Lohnausfall verbunden ist, eine Schlechtwetterentschädigung nach den folgenden Bestimmungen zu gewähren.
 (2) Die Schlechtwetterentschädigung ist, soweit Abs. 3 nicht anderes bestimmt, für ausgefallene Arbeitsstunden zu leisten, in denen ohne Störung durch Schlechtwetter nach der für die Arbeitsstelle geltenden betrieblichen Arbeitszeit gearbeitet worden wäre. Teile angefangener Stunden sind jeweils in vollen halben Stunden anzugeben und zu vergüten. Betriebliche Arbeitszeit im Sinne dieser Bestimmung ist die für die gesamte Arbeitsstelle oder für eine bestimmte Arbeitnehmergruppe für einen längeren Zeitraum befristet oder unbefristet vereinbarte und bekanntgemachte regelmäßige Arbeitszeit.
-(3) Ein Anspruch auf Schlechtwetterentschädigung besteht in der Zeit vom 1. November bis 30. April (Winterperiode) für höchstens 200 und in der Zeit vom 1. Mai bis 31. Oktober (Sommerperiode) für höchstens 120 ausfallende Arbeitsstunden. Die von einem Arbeitnehmer in der Sommerperiode für eine Entschädigung gemäß Abs. 1 von dem Höchstausmaß von 120 ausfallenden Arbeitsstunden nicht in Anspruch genommenen Stunden können in der nachfolgenden Winterperiode für die Gewährung einer Schlechtwetterentschädigung herangezogen werden.
+(3) Ein Anspruch auf Schlechtwetterentschädigung besteht in der Zeit vom 1. November bis 31. Oktober für höchstens 320 ausfallende Arbeitsstunden.
 (4) Für Arbeiten auf Baustellen im Ausland sind Abs. 3, § 6 Abs. 3, § 8 sowie § 10 Abs. 1 und 2 nicht anzuwenden.
 
 ## § 5
