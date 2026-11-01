@@ -465,10 +465,10 @@ kann die Strafsache gegen den Erwachsenen abgesondert geführt werden.
 § 51. Soweit sich aus den Bestimmungen dieses Bundesgesetzes nichts anderes ergibt, gelten für den Vollzug von Freiheitsstrafen an Jugendlichen die allgemeinen Vorschriften für den Strafvollzug.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40250214","since":"2023-09-01","amended_by":"BGBl. I Nr. 223/2022"} -->
+<!-- {"label":"§ 52","id":"NOR40281178","since":"2026-11-01","amended_by":"BGBl. I Nr. 91/2026"} -->
 
 **Aufschub des Strafvollzuges, um den Abschluß einer Berufsausbildung zu ermöglichen**
-§ 52. Einem Jugendlichen oder einem Erwachsenen vor Vollendung des einundzwanzigsten Lebensjahres ist unter den allgemeinen Voraussetzungen des § 6 des Strafvollzugsgesetzes- StVG, BGBl. Nr. 144/1969, ein Aufschub des Vollzuges einer Freiheitsstrafe, deren Ausmaß drei Jahre nicht übersteigt, zur Förderung des späteren Fortkommens (§ 6 Abs. 1 Z 2 lit. a StVG) auch für die Dauer von mehr als einem Jahr zu gestatten, wenn dies notwendig ist, um dem Verurteilten den Abschluss seiner Berufsausbildung zu ermöglichen. Für die Dauer des Aufschubes kann Bewährungshilfe angeordnet werden.
+§ 52. Einem Jugendlichen oder einem Erwachsenen vor Vollendung des einundzwanzigsten Lebensjahres ist unter den allgemeinen Voraussetzungen des § 6 des Strafvollzugsgesetzes- StVG, BGBl. Nr. 144/1969, ein Aufschub des Vollzuges einer Freiheitsstrafe, deren Ausmaß drei Jahre nicht übersteigt, zur Förderung des späteren Fortkommens (§ 6 Abs. 1 Z 2 StVG) auch für die Dauer von mehr als einem Jahr zu gestatten, wenn dies notwendig ist, um dem Verurteilten den Abschluss seiner Berufsausbildung zu ermöglichen. Für die Dauer des Aufschubes kann Bewährungshilfe angeordnet werden.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12034476","since":"1989-01-01"} -->
@@ -519,7 +519,7 @@ kann die Strafsache gegen den Erwachsenen abgesondert geführt werden.
 (4) § 55 Abs. 2 bis 6 gilt sinngemäß hinsichtlich der Trennung der im Vollzug dieser vorbeugenden Maßnahme untergebrachten Jugendlichen von Erwachsenen.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40177416","since":"2016-01-01","amended_by":"BGBl. I Nr. 154/2015"} -->
+<!-- {"label":"§ 58","id":"NOR40281179","since":"2026-11-01","amended_by":"BGBl. I Nr. 91/2026"} -->
 
 **Behandlung jugendlicher Strafgefangener**
 § 58. (1) Bei Ausführungen und Überstellungen ist darauf Bedacht zu nehmen, daß der Strafgefangene möglichst nicht vor der Öffentlichkeit bloßgestellt wird. Wenn nicht im einzelnen Fall Bedenken bestehen, sind Ausführungen und Überstellungen von Beamten in Zivilkleidung durchzuführen. Weibliche Gefangene sind nach Möglichkeit von Beamtinnen zu begleiten.
@@ -530,7 +530,7 @@ kann die Strafsache gegen den Erwachsenen abgesondert geführt werden.
 (6) § 91 StVG ist auf jugendliche Strafgefangene mit der Maßgabe anzuwenden, dass sie einmal im Vierteljahr eine Sendung von Nahrungs- und Genussmitteln im Gewicht von drei Kilogramm oder mehrere solche Sendungen erhalten dürfen, die dieses Gesamtgewicht nicht übersteigen. Die Sendungen dürfen keine Gegenstände enthalten, von denen eine Gefahr für die Gesundheit des jugendlichen Strafgefangenen oder sonst für die Sicherheit und Ordnung in der Anstalt zu befürchten wäre. Diese Sendungen dürfen auch in Abwesenheit des jugendlichen Strafgefangenen geöffnet und geprüft werden. Der zulässige Inhalt solcher Sendungen ist in der Hausordnung (§ 25 StVG) festzulegen. Der Anstaltsleiter kann den betroffenen jugendlichen Strafgefangenen vom Empfang dieser Sendungen im Fall des Missbrauchs ausschließen. In diesem Fall ist § 91 Abs. 2 zweiter Satz StVG sinngemäß anzuwenden.
 (7) Jugendliche Strafgefangene dürfen wenigstens jede Woche einen Besuch in der Dauer von einer Stunde empfangen. Einem jugendlichen Strafgefangenen ist, soweit die zum Zeitpunkt des Strafantrittes zu verbüßende Strafzeit vier Wochen übersteigt, bei Bedarf zum Zweck des Besuchsempfangs Gelegenheit zum Aufenthalt in einer seinem Wohnsitz nahe gelegenen, zur Anhaltung jugendlicher Strafgefangener geeigneten Justizanstalt in angemessener Dauer zu gewähren, wenn eine Transportmöglichkeit und ein Haftplatz in der gewünschten Vollzugseinrichtung zur Verfügung steht; ein derartiger Besuchsempfang ist bei Strafzeiten bis sechs Monate mindestens einmal, bei längeren Strafzeiten mindestens halbjährlich zu gewähren. Von der besonderen Anstaltseignung kann im Hinblick auf das Alter und den Reifezustand des jugendlichen Strafgefangenen abgesehen werden. § 98 Abs. 2 zweiter bis vierter Satz StVG sind im Falle eines Einzeltransportes sinngemäß anzuwenden.
 (8) Jedem in Einzelhaft angehaltenen jugendlichen Strafgefangenen ist täglich mindestens zweimal Gelegenheit zu einem Gespräch zu geben.
-(9) Die Ordnungsstrafe des Hausarrestes darf nur für die Dauer von höchstens einer Woche verhängt werden.
+(9) Die Ordnungsstrafe des Hausarrests darf über jugendliche Strafgefangene nicht verhängt werden.
 (10) Für die Behandlung Jugendlicher, an denen eine mit Freiheitsentziehung verbundene vorbeugende Maßnahme vollzogen wird, gelten die Abs. 1 bis 9 dem Sinne nach.
 
 ## § 59
