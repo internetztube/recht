@@ -2093,12 +2093,12 @@ Ist die schriftliche Belehrung in einer Sprache, die der Beschuldigten versteht,
 (4) Die Sicherheit ist vom Gericht auf Antrag der Staatsanwaltschaft oder von Amts wegen mit Beschluss für verfallen zu erklären, wenn sich der Beschuldigte dem Verfahren oder der Vollstreckung der Strafe und der Kosten des Verfahrens oder der Zahlung der Entschädigung an den Privatbeteiligten entzieht, insbesondere dadurch, dass er eine Ladung oder die Aufforderung zum Strafantritt oder Zahlung der Geldstrafe oder der Kosten des Verfahrens nicht befolgt. § 180 Abs. 4 letzter Satz und Abs. 5 gelten sinngemäß.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR40250709","since":"2023-01-21","amended_by":"BGBl. I Nr. 1/2023"} -->
+<!-- {"label":"§ 173","id":"NOR40281254","since":"2026-11-01","amended_by":"BGBl. I Nr. 91/2026"} -->
 
 **3. Abschnitt**
 **Untersuchungshaft**
 **Zulässigkeit**
-§ 173. (1) Verhängung und Fortsetzung der Untersuchungshaft sind nur auf Antrag der Staatsanwaltschaft und nur dann zulässig, wenn der Beschuldigte einer bestimmten Straftat dringend verdächtig, vom Gericht zur Sache und zu den Voraussetzungen der Untersuchungshaft vernommen worden ist und einer der im Abs. 2 angeführten Haftgründe vorliegt. Sie darf nicht angeordnet oder fortgesetzt werden, wenn sie zur Bedeutung der Sache oder zu der zu erwartenden Strafe außer Verhältnis steht oder ihr Zweck durch Anwendung gelinderer Mittel (Abs. 5) erreicht werden kann.
+§ 173. (1) Verhängung und Fortsetzung der Untersuchungshaft sind nur auf Antrag der Staatsanwaltschaft und nur dann zulässig, wenn der Beschuldigte einer bestimmten Straftat dringend verdächtig, vom Gericht zur Sache und zu den Voraussetzungen der Untersuchungshaft vernommen worden ist und einer der im Abs. 2 angeführten Haftgründe vorliegt. Von der Vernehmung des Beschuldigten ist abzusehen, soweit sie wegen seines Zustandes nicht oder nur unter erheblicher Gefährdung seiner Gesundheit möglich ist; sie ist nach Wiedereintritt der Vernehmungsfähigkeit ehestmöglich nachzuholen. Die Untersuchungshaft darf nicht angeordnet oder fortgesetzt werden, wenn sie zur Bedeutung der Sache oder zu der zu erwartenden Strafe außer Verhältnis steht oder ihr Zweck durch Anwendung gelinderer Mittel (Abs. 5) erreicht werden kann.
 (2) Ein Haftgrund liegt vor, wenn auf Grund bestimmter Tatsachen die Gefahr besteht, der Beschuldigte werde auf freiem Fuß
 - 1. wegen Art und Ausmaß der ihm voraussichtlich bevorstehenden Strafe oder aus anderen Gründen flüchten oder sich verborgen halten,
 - 2. Zeugen, Sachverständige oder Mitbeschuldigte zu beeinflussen, Spuren der Tat zu beseitigen oder sonst die Ermittlung der Wahrheit zu erschweren versuchen,
@@ -2162,7 +2162,7 @@ Ist die schriftliche Belehrung in einer Sprache, die der Beschuldigten versteht,
 (5) Nach Einbringen der Anklage ist die Wirksamkeit eines Beschlusses auf Verhängung oder Fortsetzung der Untersuchungshaft durch die Haftfrist nicht mehr begrenzt; Haftverhandlungen finden nach diesem Zeitpunkt nur statt, wenn der Angeklagte seine Enthaftung beantragt und darüber nicht ohne Verzug in einer Hauptverhandlung entschieden werden kann. Die §§ 233 bis 237 gelten in diesem Fall sinngemäß.
 
 ## § 176
-<!-- {"label":"§ 176","id":"NOR40221362","since":"2020-03-16","amended_by":"BGBl. I Nr. 14/2020"} -->
+<!-- {"label":"§ 176","id":"NOR40281255","since":"2026-11-01","amended_by":"BGBl. I Nr. 91/2026"} -->
 
 **Haftverhandlung**
 § 176. (1) Eine Haftverhandlung hat das Gericht von Amts wegen anzuberaumen:
@@ -2170,7 +2170,7 @@ Ist die schriftliche Belehrung in einer Sprache, die der Beschuldigten versteht,
 - 2. ohne Verzug, wenn der Beschuldigte seine Freilassung beantragt und sich die Staatsanwaltschaft dagegen ausspricht oder die Anordnung des Hausarrests (§ 173a) beantragt wird,
 - 3. sofern das Gericht Bedenken gegen die Fortsetzung der Untersuchungshaft hegt.
 (2) Die Haftverhandlung leitet das Gericht; sie ist nicht öffentlich. Die Staatsanwaltschaft, der Beschuldigte, sein gesetzlicher Vertreter, sein Verteidiger, die Kriminalpolizei, soweit sie darum ersucht hat, und der Bewährungshelfer sind vom Termin zu verständigen.
-(3) Der Beschuldigte ist zur Verhandlung vorzuführen, es sei denn, dass dies wegen Krankheit nicht möglich ist. Er muss durch einen Verteidiger vertreten sein. Anstelle der Vorführung kann in den in § 174 Abs. 1 geregelten Fällen sowie bei Beschuldigten, die in einer Außenstelle der Justizanstalt des zuständigen Gerichts oder in einer anderen als der Justizanstalt des zuständigen Gerichts (§ 183) angehalten werden, gemäß § 153 Abs. 4 vorgegangen werden.
+(3) Der Beschuldigte ist zur Verhandlung vorzuführen, es sei denn, dass dies wegen Krankheit nicht möglich ist oder dies wegen seines Zustandes nicht oder nur unter erheblicher Gefährdung seiner Gesundheit möglich ist. Er muss durch einen Verteidiger vertreten sein. Anstelle der Vorführung kann in den in § 174 Abs. 1 geregelten Fällen sowie bei Beschuldigten, die in einer Außenstelle der Justizanstalt des zuständigen Gerichts oder in einer anderen als der Justizanstalt des zuständigen Gerichts (§ 183) angehalten werden, gemäß § 153 Abs. 4 vorgegangen werden.
 (4) Zunächst trägt die Staatsanwaltschaft ihren Antrag auf Fortsetzung der Untersuchungshaft vor und begründet ihn. Der Beschuldigte, sein gesetzlicher Vertreter und sein Verteidiger haben das Recht zu erwidern. Der Bewährungshelfer kann sich zur Haftfrage äußern. Staatsanwaltschaft und Beschuldigter können ergänzende Feststellungen aus dem Akt begehren. Das Gericht kann von Amts wegen oder auf Anregung Zeugen vernehmen oder andere Beweise aufnehmen, soweit dies für die Beurteilung der Haftfrage erforderlich ist. Dem Beschuldigten oder seinem Verteidiger gebührt das Recht der letzten Äußerung. Sodann entscheidet das Gericht über die Aufhebung oder Fortsetzung der Untersuchungshaft. § 174 Abs. 3 Z 1 bis 5 und 8 gilt sinngemäß.
 (5) Eine Beschwerde gegen einen Beschluss nach Abs. 4 ist binnen drei Tagen nach Verkündung des Beschlusses einzubringen; § 174 Abs. 4 zweiter Satz ist anzuwenden.
 
