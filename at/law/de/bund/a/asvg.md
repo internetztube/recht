@@ -2386,7 +2386,7 @@ zu entsenden. Bei der Entsendung ist das Verhältnis der Finanzierungsverantwort
 (3) Das Erfordernis eines rechtskräftigen Strafurteiles entfällt, wenn ein solches wegen des Todes, der Abwesenheit oder eines anderen in der betreffenden Person liegenden Grundes nicht gefällt werden kann.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40264342","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
+<!-- {"label":"§ 89","id":"NOR40281493","since":"2026-11-01","amended_by":"BGBl. I Nr. 96/2026"} -->
 
 **Ruhen der Leistungsansprüche bei Haft und Auslandsaufenthalt**
 § 89. (1) Die Leistungsansprüche ruhen
@@ -2401,6 +2401,9 @@ zu entsenden. Bei der Entsendung ist das Verhältnis der Finanzierungsverantwort
 (4) Hat ein Versicherter, dessen Leistungsanspruch in der Krankenversicherung ruht, im Inland Angehörige (§ 123), so gebühren ihm die für diese Angehörigen vorgesehenen Leistungen.
 (5) Hat ein Versicherter, dessen Leistungsanspruch in der Unfallversicherung und in der Pensionsversicherung ruht, im Inland Angehörige, so gebührt diesen im Inland sich aufhaltenden Angehörigen, die im Falle des Todes des Versicherten – in der Unfallversicherung im Falle des Todes infolge des Arbeitsunfalles (der Berufskrankheit) – Anspruch auf Hinterbliebenenrente (Pension) haben, eine Rente (Pension) in der Höhe der halben ruhenden Rente (Pension) mit Ausnahme allfälliger Kinderzuschüsse. Zu dieser Rente (Pension) gebühren allfällige Kinderzuschüsse in der Höhe, wie sie zu der ruhenden Rente (Pension) gebühren. Der Anspruch steht in folgender Reihenfolge zu: Ehegatte/Ehegattin oder eingetragene PartnerIn, Kinder, Eltern, Geschwister.
 (6) Leistungen nach Abs. 4 und 5 gebühren Angehörigen nicht, deren Beteiligung an der strafbaren Handlung, die die Freiheitsstrafe oder die Anhaltung (Abs. 1 Z. 1) verursacht hat, durch rechtskräftiges Erkenntnis des Strafgerichtes oder durch rechtskräftigen Bescheid einer Verwaltungsbehörde festgestellt ist. § 88 Abs. 3 gilt entsprechend.
+(7) Die nach § 11 Strafvollzugsgesetz (StVG), BGBl. Nr. 144/1969 zuständige Vollzugsbehörde hat dem Dachverband der Sozialversicherungsträger jeweils Beginn, Unterbrechung und Ende der Untersuchungshaft, der vorläufigen Anhaltung nach § 431 Abs. 1 StPO, der Verbüßung einer Freiheitsstrafe oder im Fall des § 21 Abs. 2 StGB der Unterbringung in einem forensisch-therapeutischen Zentrum oder in den Fällen der §§ 22 und 23 StGB der Unterbringung in einer der dort genannten Anstalten mitzuteilen. Ebenso ist dem Dachverband mitzuteilen,
+- 1. wenn die Freiheitsstrafe oder die Untersuchungshaft durch Anhaltung im elektronisch überwachten Hausarrest vollzogen wird, oder
+- 2. eine Unterbringung in einem forensisch-therapeutischen Zentrum im Fall des § 21 Abs. 1 StGB erfolgt.
 
 ## § 89a
 <!-- {"label":"§ 89a","id":"NOR40124972","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
