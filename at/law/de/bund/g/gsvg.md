@@ -978,7 +978,7 @@ erforderlich, es sei denn, der (die) Versicherte bezieht ein Pflegegeld ab Stufe
 (4) Das Erfordernis eines rechtskräftigen Strafurteiles entfällt, wenn ein solches wegen des Todes, der Abwesenheit oder eines anderen in der betreffenden Person liegenden Grundes nicht gefällt werden kann.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40264395","since":"2024-07-20","amended_by":"BGBl. I Nr. 106/2024"} -->
+<!-- {"label":"§ 58","id":"NOR40281491","since":"2026-11-01","amended_by":"BGBl. I Nr. 96/2026"} -->
 
 **Ruhen der Leistungsansprüche bei Haft und Auslandsaufenthalt**
 § 58. (1) Die Leistungsansprüche ruhen
@@ -991,6 +991,9 @@ erforderlich, es sei denn, der (die) Versicherte bezieht ein Pflegegeld ab Stufe
 (4) Hat ein Versicherter, dessen Leistungsanspruch in der Krankenversicherung ruht, im Inland mitversicherte Familienangehörige (§ 10) oder Angehörige gemäß § 83, so sind die für diese Angehörigen vorgesehenen Leistungen zu gewähren.
 (5) Hat ein Versicherter, dessen Leistungsanspruch in der Pensionsversicherung ruht, im Inland einen Ehegatten/eine Ehegattin oder einen eingetragenen Partner/eine eingetragene Partnerin oder Kinder im Sinne des § 128, so gebührt diesen im Inland sich aufhaltenden Angehörigen, die im Falle des Todes des Versicherten Anspruch auf Hinterbliebenenpension hätten, eine Pension in der Höhe der halben ruhenden Pension mit Ausnahme allfälliger Kinderzuschüsse. Zu dieser Pension gebühren allfällige Kinderzuschüsse in der Höhe, wie sie zu der ruhenden Pension gebühren. Der Anspruch steht dem Ehegatten/der Ehegattin oder dem/der eingetragenen PartnerIn vor den Kindern zu.
 (6) Leistungen gemäß Abs. 4 und 5 gebühren Angehörigen nicht, deren Beteiligung an der strafbaren Handlung, die die Freiheitsstrafe oder die Anhaltung (Abs. 1 Z. 1) verursacht hat, durch rechtskräftiges Erkenntnis des Strafgerichtes oder durch rechtskräftigen Bescheid einer Verwaltungsbehörde festgestellt ist. § 57 Abs. 4 gilt entsprechend.
+(7) Die nach § 11 Strafvollzugsgesetz (StVG), BGBl. Nr. 144/1969 zuständige Vollzugsbehörde hat dem Dachverband der Sozialversicherungsträger jeweils Beginn, Unterbrechung und Ende der Untersuchungshaft, der vorläufigen Anhaltung nach § 431 Abs. 1 StPO, der Verbüßung einer Freiheitsstrafe oder im Fall des § 21 Abs. 2 StGB der Unterbringung in einem forensisch-therapeutischen Zentrum oder in den Fällen der §§ 22 und 23 StGB der Unterbringung in einer der dort genannten Anstalten mitzuteilen. Ebenso ist dem Dachverband mitzuteilen,
+- 1. wenn die Freiheitsstrafe oder die Untersuchungshaft durch Anhaltung im elektronisch überwachten Hausarrest vollzogen wird, oder
+- 2. eine Unterbringung in einem forensisch-therapeutischen Zentrum im Fall des § 21 Abs. 1 StGB erfolgt.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR40125178","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
