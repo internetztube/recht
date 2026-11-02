@@ -182,7 +182,7 @@ In die Zulassungsakten sind jedenfalls folgende Unterlagen aufzunehmen:
 (4) Die Formblätter gemäß Abs. 1 und 3 sind auch bei den den Behörden vorbehaltenen Verfahren zu verwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40276482","since":"2026-03-09","amended_by":"BGBl. II Nr. 38/2026"} -->
+<!-- {"label":"§ 13","id":"NOR40276483","since":"2026-11-02","amended_by":"BGBl. II Nr. 38/2026"} -->
 
 **Zulassungsbescheinigung**
 § 13. (1) Die von den Zulassungsstellen ausgestellte Zulassungsbescheinigung entspricht funktionell dem bisherigen Zulassungsschein. Die Zulassungsbescheinigung hat nach Form und Inhalt dem Muster der Anlage 6 zu entsprechen; ihre Farbe ist gelb, wobei auf der Außenseite jeweils der untere Bereich bei Teil I rot und bei Teil II blau gefärbt ist; ihre Gesamtabmessungen haben zu betragen:
@@ -325,3 +325,10 @@ Im Falle der Beantragung einer Zulassungsbescheinigung Teil I im Chipkartenforma
 **Anlage 7a (§ 13 Abs. 1a)**
 **Felddefinitionen für die Zulassungsbescheinigung Teil I im Chipkartenformat**
 (Anm.: Anlage 7a als PDF dokumentiert)
+
+## Anl. 8
+<!-- {"label":"Anl. 8","id":"NOR40276475","since":"2026-11-02","amended_by":"BGBl. II Nr. 38/2026"} -->
+
+**Anlage 8**
+**(§ 13)**
+(Anm.: Anlage 8 als PDF dokumentiert)
