@@ -334,69 +334,209 @@ Alle Bauteile, insbesondere Außen- und Trennbauteile sowie begehbare Flächen i
 Haustechnische Anlagen, ortsfeste Maschinen und technische Einrichtungen, bei deren Betrieb Schall übertragen wird oder Erschütterungen auftreten können, sind so einzubauen und aufzustellen, dass die Erfüllung der Anforderungen des § 31 Abs. 1 gewährleistet ist.
 
 ## § 34
-<!-- {"label":"§ 34","id":"LBG40025722","since":"2023-06-08","amended_by":"LGBl. Nr. 44/2023"} -->
+<!-- {"label":"§ 34","id":"LBG40029763","since":"2026-11-05","amended_by":"LGBl. Nr. 75/2026"} -->
 
 **6. Abschnitt**
-**Energieeinsparung und Wärmeschutz**
+**Energieeffizienz**
 **§ 34**
-**Anforderungen**
-(1) Bauwerke und all ihre Teile müssen so geplant und ausgeführt sein, dass die bei der Verwendung benötigte Energiemenge nach dem Stand der Technik begrenzt wird. Auszugehen ist von der bestimmungsgemäßen Verwendung des Bauwerks; die damit verbundenen Bedürfnisse (insbesondere Heizung, Warmwasserbereitung, Kühlung, Lüftung, Beleuchtung) sind zu berücksichtigen.
-(2) Bei der Beurteilung, ob die Energiemenge gemäß Abs. 1 nach dem Stand der Technik begrenzt wird, ist insbesondere Bedacht zu nehmen auf
-- 1. Art und Verwendungszweck des Bauwerks,
-- 2. Gewährleistung eines dem Verwendungszweck entsprechenden Raumklimas; insbesondere sind ungünstige Auswirkungen, wie unzureichende Belüftung oder sommerliche Überwärmung, zu vermeiden,
-- 3. die Verhältnismäßigkeit von Aufwand und Nutzen hinsichtlich der Energieeinsparung.
-(3) Beim Neubau und bei größerer Renovierung von Gebäuden muss vor Baubeginn die technische, ökologische und wirtschaftliche Realisierbarkeit des Einsatzes von hocheffizienten alternativen Systemen sofern verfügbar, unter Berücksichtigung eines gesunden Raumklimas, von Brandschutz und von Risiken im Zusammenhang mit intensiven seismischen Aktivitäten in Betracht gezogen, berücksichtigt und dokumentiert werden.
-Hocheffiziente alternative Energiesysteme sind insbesondere
-- 1. dezentrale Energieversorgungssysteme auf der Grundlage von Energie aus erneuerbaren Quellen,
-- 2. Kraft-Wärme-Koppelung,
-- 3. Fern-/Nahwärme oder Fern-/Nahkälte, insbesondere, wenn sie ganz oder teilweise auf Energie aus erneuerbaren Quellen beruht oder aus hocheffizienter Kraft-Wärme-Koppelung stammt,
-- 4. Wärmepumpen (Jahresarbeitszahl JAZ 3,0 berechnet gemäß OIB-Leitfaden).
-(4) Bei einer größeren Renovierung gelten die Abs. 1 und 2 nicht nur für die Bauteile, die Gegenstand der Sanierung sind, sondern für das gesamte bereits rechtmäßig bestehende Bauwerk.
-(5) Für alle Nicht-Wohngebäude der Gebäudekategorien 1 bis 12 gemäß der OIB-Richtlinie 6, Punkt 3., mit einer konditionierten Bruttogrundfläche von mehr als 500 m², die starken Publikumsverkehr aufweisen, sind die beiden ersten Seiten des Energieausweises an einer gut sichtbaren Stelle im Bereich des Haupteinganges auszuhängen, sofern ein Energieausweis vorhanden ist.
-Für alle Nicht-Wohngebäude der Gebäudekategorien 1 bis 12 gemäß der OIB-Richtlinie 6, Punkt 3., mit einer konditionierten Bruttogrundfläche von mehr als 250 m², die starken Publikumsverkehr aufweisen und von Behörden genutzt werden, sind die beiden ersten Seiten des Energieausweises an einer gut sichtbaren Stelle im Bereich des Haupteinganges auszuhängen.
-(6) Niedrigstenergiegebäude sind Gebäude, die eine sehr hohe, nach Anhang I der Richtlinie 2010/31/EU zu bestimmende Gesamtenergieeffizienz aufweisen. Der fast bei null liegende oder sehr geringe Energiebedarf wird nach Möglichkeit zu einem ganz wesentlichen Teil durch erneuerbare Energien gedeckt. Im Übrigen ist der in den Anlagen angeschlossene nationale Plan zu berücksichtigen.
-(7) Neubauten von konditionierten Gebäuden sind ab dem 1. Jänner 2021 (Datum der Bewilligung) als Niedrigstenergiegebäude auszuführen. Davon ausgenommen sind die von der Energieausweispflicht ausgenommenen Neubauten gemäß § 17 Abs. 2 und § 18 Abs. 2 des Burgenländischen Baugesetzes 1997, LGBl. Nr. 10/1998, in der Fassung des Gesetzes LGBl. Nr. 79/2013, und solche, bei denen die Kosten-Nutzen-Analyse über die wirtschaftliche Lebensdauer des Gebäudes negativ ausfällt.
-(8) Neubauten von konditionierten Gebäuden, die von Behörden als Eigentümer benutzt werden, sind ab dem 1. Jänner 2019 (Datum der Bewilligung) als Niedrigstenergiegebäude auszuführen. Davon ausgenommen sind die von der Energieausweispflicht ausgenommenen Neubauten gemäß § 17 Abs. 2 und § 18 Abs. 2 des Burgenländischen Baugesetzes 1997, LGBl. Nr. 10/1998, in der Fassung des Gesetzes LGBl. Nr. 79/2013, und solche, bei denen die Kosten-Nutzen-Analyse über die wirtschaftliche Lebensdauer des Gebäudes negativ ausfällt.
-(9) Bei Neubauten und größeren Renovierungen von Einfamilien-, Zweifamilien-, Mehrfamilien- und Reihenhäuser, sind bauliche sowie elektrotechnische Maßnahmen für das nachträgliche Anbringen von Sonnenkollektoren oder Photovoltaikanlagen vorzusehen.
-(10) Neubauten von Wohnhausanlagen im Sinne des § 40 Abs. 2 sind unter Einsatz von Photovoltaikanlagen auf Gebäudeoberflächen mit einer Nennleistung von mindestens 2 kWp je 100 m2 konditionierter Brutto-Grundfläche zu errichten.
-Die Verpflichtung zum Einsatz des oben genannten technischen Systems entfällt, wenn dadurch das Ortsbild beeinträchtigt wird oder der geplanten Ausführung andere Bauvorschriften bzw. sonstige Vorschriften des Bundes- oder Landesrechtes entgegenstehen. Auf Antrag hat die Behörde für einzelne Bauvorhaben von der Verpflichtung zum Einsatz der oben genannten technischen Systeme abzusehen, wenn ein solcher Einsatz aus technischen oder wirtschaftlichen Gründen nicht zweckmäßig ist. Diese Gründe sind im Antrag nachvollziehbar darzulegen.
+**Erfordernisse der Energieeffizienz**
+(1) Die Erfordernisse der Gesamtenergieeffizienz sind zu erfüllen bei:
+- 1. bewilligungspflichtigen Neubauten von Gebäuden;
+- 2. größeren Renovierungen von Gebäuden;
+- 3. bewilligungspflichtigen Zubauten von Gebäuden, sofern dadurch Räume mit einer konditionierten Netto-Grundfläche von mehr als 50 m² neu geschaffen werden, dies technisch funktionell möglich und wirtschaftlich vertretbar ist und es sich um keine größere Renovierung eines Gebäudes handelt;
+- 4. bewilligungspflichtigen Umbauten, sonstigen Änderungen und Änderungen des Verwendungszweckes von Gebäuden, sofern dadurch konditionierte Räume neu geschaffen werden, dies technisch funktionell möglich und wirtschaftlich vertretbar ist und es sich um keine größere Renovierung eines Gebäudes handelt;
+- 5. bewilligungspflichtigen Umbauten und sonstigen Änderungen von Gebäuden, sofern diese Gebäudekomponenten umfassen, die Teil der Gebäudehülle sind und sich erheblich auf deren Gesamtenergieeffizienz auswirken, sofern dies technisch funktionell möglich und wirtschaftlich vertretbar ist;
+- 6. umfassenden Renovierungen von Gebäuden in mehreren Stufen.
+(2) Gebäude nach Abs. 1 Z 1 müssen zumindest als Niedrigstenergiegebäude ausgeführt sein. Sofern nach dem 31. Dezember 2029 um die Baubewilligung angesucht wird, müssen Gebäude nach Abs. 1 Z 1 als Nullemissionsgebäude ausgeführt sein.
+(3) Bei Gebäuden gemäß Abs. 1 Z 1 ist ab dem 1. Jänner 2030 das Lebenszyklus-Treibhauspotenzial gemäß Anhang III der Richtlinie (EU) 2024/1275 über die Gesamtenergieeffizienz von Gebäuden (Neufassung), ABl. L 2024/1275, 8.4.2024, zu berechnen und im Energieausweis anzuführen. Bei Gebäuden gemäß Abs. 1 Z 1 mit einer Nutzfläche von mehr als 1 000 m² gilt diese Verpflichtung bereits ab dem 1. Jänner 2028.
+(4) Soweit sie nicht bereits den Erfordernissen nach Abs. 1 unterliegen, haben Nichtwohngebäude bei Überschreitung des festgelegten maximalen Schwellenwerts für die Gesamtenergieeffizienz im Fall genehmigungspflichtiger Zubauten, Umbauten, sonstiger Änderungen oder Änderungen des Verwendungszweckes ab dem in Pkt. 5 der OIB-RL 6 genannten Zeitpunkt Mindesterfordernisse der Energieeffizienz zu erfüllen. Die Einhaltung der Schwellenwerte ist anhand des Energieausweises oder gegebenenfalls mit anderen verfügbaren Mitteln zu überprüfen.
+(5) Bei größeren Renovierungen ist die technische, ökologische und wirtschaftliche Realisierbarkeit des Einsatzes von hocheffizienten alternativen Systemen zu prüfen (Alternativenprüfung); dies gilt nicht für den Fall, dass Renovierungsmaßnahmen als Schritte im Rahmen einer umfassenden Renovierung in mehreren Stufen durchgeführt werden.
 
 ## § 34a
-<!-- {"label":"§ 34a","id":"LBG40025723","since":"2023-06-08","amended_by":"LGBl. Nr. 44/2023"} -->
+<!-- {"label":"§ 34a","id":"LBG40029764","since":"2026-11-05","amended_by":"LGBl. Nr. 75/2026"} -->
 
 **§ 34a**
-**Energieausweisdatenbank**
-(1) Die Landesregierung hat eine Datenbank einzurichten und zu führen, die alle Energieausweise für Gebäude und Nutzungseinheiten in Burgenland umfasst (Energieausweisdatenbank) und eine geeignete Online-Applikation für die unentgeltliche Registrierung, Dateneinbringung und -abfrage zur Verfügung zu stellen.
-(2) Jeder Aussteller von Energieausweisen ist verpflichtet, bestimmte Indikatoren (Abs. 7) sowie eine elektronische Fassung des Energieausweises in Dateiformat einschließlich der Berechnung in der Energieausweisdatenbank einzugeben und zu registrieren, wobei die technische Nachvollziehbarkeit der Berechnung gegeben sein muss.
-(3) Die Bestimmungen des Bundesgesetzes über das Gebäude- und Wohnungsregister (GWR-Gesetz), BGBl. I Nr. 9/2004, in der Fassung des Gesetzes BGBl. I Nr. 1/2013, sind zu berücksichtigen.
-(4) Der Aussteller von Energieausweisen und der Eigentümer des betreffenden Gebäudes oder der betreffenden Nutzungseinheit haben das Recht auf Online-Zugriff auf alle Daten des Energieausweises dieses Gebäudes bzw. dieser Nutzungseinheit.
-(5) Die Landesregierung hat unter Berücksichtigung der Vorgaben nach Anhang II der Richtlinie 2010/31/EU, in der Fassung der Richtlinie 2018/844/EU, stichprobenartig die Energieausweise, die in der Energieausweisdatenbank registriert wurden, zu überprüfen. Die Aussteller von Energieausweisen und die Eigentümer der Gebäude oder Nutzungseinheiten, auf die sich der Energieausweis bezieht, haben den von der Landesregierung beauftragten Organen sowie den zugezogenen Sachverständigen auf Verlangen die zur Überprüfung der Energieausweise und den zugrunde liegenden Berichten erforderlichen Auskünfte zu erteilen.
-(6) Die Landesregierung kann mit der Überprüfung nach Abs. 5 geeignete und befugte Dritte als Dienstleister heranziehen.
-(7) Die in der Anlage 9 angeführten Indikatoren sind in der Energieausweisdatenbank zu registrieren.
-(8) Jeder Aussteller von Energieausweisen ist verpflichtet, zusätzlich zu den in der Anlage 9 angeführten Indikatoren, Berechnungen des Ökoindex OI3 basierend auf der IBO Richtwerte-Tabelle für Baumaterialien mit der Bezugsgrenze BG1 in die Energieausweisdatenbank einzugeben und zu registrieren.
+**Ausnahme von den Erfordernissen der Gesamtenergieeffizienz**
+(1) Von den Erfordernissen der Gesamtenergieeffizienz ausgenommen sind:
+- 1. Gebäude, die nur frostfrei gehalten werden, dh. mit einer Raumtemperatur von nicht mehr als + 5°, sowie nichtkonditionierte Gebäude;
+- 2. provisorische Gebäude mit einer Nutzungsdauer bis einschließlich zwei Jahren;
+- 3. Wohngebäude, die nach ihrer Art nur für die Benutzung während eines begrenzten Zeitraumes je Kalenderjahr bestimmt sind und deren voraussichtlicher Energiebedarf wegen dieser eingeschränkten Nutzungszeit unter einem Viertel des Energiebedarfs bei ganzjähriger Benutzung liegt;
+- 4. Gebäude für Industrieanlagen und Werkstätten sowie landwirtschaftlichen Nutzgebäuden, bei denen jeweils der überwiegende Anteil der Energie für die Raumheizung und Raumkühlung jeweils durch Abwärme abgedeckt wird, die unmittelbar im Gebäude entsteht;
+- 5. Gebäude, die für Gottesdienst und religiöse Zwecke genutzt werden;
+- 6. Gebäude sowie Aus-, Auf- und Zubauten mit einer konditionierten Netto-Grundfläche von weniger als 50 m²;
+- 7. Umbauten im Inneren eines Gebäudes;
+- 8. Baudenkmäler und Gebäude, die als Teil eines ausgewiesenen Umfelds oder auf Grund ihres besonderen architektonischen oder historischen Werts offiziell geschützt sind, wenn die Einhaltung der Anforderungen eine unannehmbare Veränderung ihrer Eigenart oder ihrer äußeren Erscheinung bedeuten würde.
+(2) Bei Gebäuden nach § 34 Abs. 1 Z 6 müssen die Erfordernisse der Gesamtenergieeffizienz erst nach Abschluss aller Schritte erfüllt sein.
+(3) Von der Einhaltung der Mindesterfordernisse an die Energieeffizienz nach § 34 Abs. 3 ist in den in Abs. 1 angeführten Fällen abzusehen.
 
 ## § 34b
-<!-- {"label":"§ 34b","id":"LBG40018835","since":"2017-04-07","amended_by":"LGBl. Nr. 17/2017"} -->
+<!-- {"label":"§ 34b","id":"LBG40029765","since":"2026-11-05","amended_by":"LGBl. Nr. 75/2026"} -->
 
 **§ 34b**
-**Verwendung der Daten**
-(1) Die Landesregierung ist ermächtigt, Daten von Energieausweisen automationsunterstützt zu verwenden.
-(2) Insbesondere darf die Landesregierung personenbezogene Daten des Energieausweises betreffend den Namen, die Anschrift und die Befugnis des Ausstellers zum Zweck der stichprobenartigen Kontrolle automationsunterstützt verwenden. Die nicht personenbezogenen Daten des Energieausweises dürfen automationsunterstützt verwendet werden, soweit dies zur Verfolgung statistischer, energiepolitischer oder förderungspolitischer Zwecke erforderlich ist.
+**Erstellung, Inhalt und Registrierung von Energieausweisen**
+(1) Ein Energieausweis ist zu erstellen:
+- 1. bei bewilligungspflichtigen Neubauten von Gebäuden;
+- 2. bei bewilligungspflichtigen Zubauten, sofern dadurch Räume mit einer konditionierten Netto- Grundfläche von mehr als 50 m² neu geschaffen werden;
+- 3. bei bewilligungspflichtigen Umbauten, sonstigen Änderungen und Änderungen des Verwendungszweckes von Gebäuden, sofern dadurch konditionierte Räume neu geschaffen werden;
+- 4. für Gebäude, die sich im Eigentum von Trägern öffentlicher Einrichtungen befinden oder von diesen genutzt werden;
+- 5. bei größeren Renovierungen von Gebäuden;
+- 6. bei der Erstellung eines Renovierungspasses, sofern nicht bereits zu diesem Zeitpunkt ein Energieausweis vorliegt, der nicht älter als zehn Jahre ist.
+Die Verpflichtung zur Ausstellung eines Energieausweises gilt nicht, wenn und solange ein im Einklang mit der Richtlinie 2010/31/EU oder der Richtlinie (EU) 2024/1275 ausgestellter gültiger Energieausweis des betreffenden Gebäudes oder des betreffenden Gebäudeteils vorliegt.
+(2) In den Fällen des Abs. 1 Z 2 und 3 genügt es, wenn der Energieausweis für den von der Baumaßnahme betroffenen Teil erstellt wird. Für Gebäudeeinheiten kann der Energieausweis auf Grundlage eines gemeinsamen Energieausweises für das gesamte Gebäude oder auf Grundlage der Bewertung eines vergleichbaren Gebäudeteils mit den gleichen energiebezogenen Merkmalen in demselben Gebäude erstellt werden. Für Einfamilienhäuser kann der Energieausweis auf Grundlage der Bewertung eines anderen repräsentativen Gebäudes von ähnlicher Gestaltung, Größe und tatsächlicher Energieeffizienz erstellt werden, sofern diese Ähnlichkeit von einer befugten Person nach § 34c Abs. 1 garantiert wird.
+(3) Ein Energieausweis ist nicht zu erstellen für Gebäude nach § 34a Abs. 1 Z 1 bis 7.
+(4) Der Energieausweis hat jedenfalls zu enthalten:
+- 1. die maßgebenden Grundstücks- und Adressdaten;
+- 2. die maßgebenden Gebäude- und Klimadaten und Energiekennzahlen;
+- 3. das Ausstellungsdatum und die Gültigkeitsdauer;
+- 4. den Namen und die Unterschrift des Ausstellers;
+- 5. das Lebenszyklus-Treibhauspotenzial, sofern das Bauansuchen für ein Gebäude nach Abs. 1 Z 1 nach dem 31. Dezember 2029 eingebracht wurde. Davon abweichend gilt dies für Gebäude nach Abs. 1 Z 1 mit einer Nutzfläche von mehr als 1 000 m², sofern das Bauansuchen nach dem 31. Dezember 2027 eingebracht wurde.
+(5) Der Energieausweis ist im Fall von Gebäuden nach Abs. 1 Z 4 alle zehn Jahre zu erneuern.
+(6) Der Aussteller eines Energieausweises hat den nach diesem Gesetz erstellten Energieausweis gemäß den Bestimmungen des Bundesgesetzes über das Gebäude- und Wohnungsregister (GWR-Gesetz), BGBl. I Nr. 9/2004, in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2018, in der Energieausweisdatenbank zu registrieren. Der Aussteller eines Energieausweises ist im Umfang des § 1 Abs. 4 Z 2 und 5 und § 7 Abs. 2 Z 7 des GWR-Gesetzes zu Online-Zugriffen auf das Gebäude- und Wohnungsregister berechtigt.
+(7) Der Energieausweis ist digital zu erstellen und auszustellen. Auf Antrag ist eine Papierfassung des Energieausweises auszustellen. Nähere Bestimmungen über den Inhalt und die Form von Energieausweisen sind in der OIB-RL 6 geregelt. Der Energieausweis ist gültig, sofern das OIB-Dokument „Unabhängiges Kontrollsystem für Energieausweise“ (§ 36 Abs. 1 Z 9) eingehalten ist.
 
 ## § 34c
-<!-- {"label":"§ 34c","id":"LBG40027840","since":"2025-05-10","amended_by":"LGBl. Nr. 18/2025"} -->
+<!-- {"label":"§ 34c","id":"LBG40029766","since":"2026-11-05","amended_by":"LGBl. Nr. 75/2026"} -->
 
 **§ 34c**
+**Befugnis zur Erstellung von Energieausweisen, Widerruf**
+(1) Energieausweise dürfen nur von Personen und Stellen erstellt werden, die nach den berufsrechtlichen Vorschriften hierzu befugt sind.
+(2) Die Landesregierung hat Personen oder Stellen die Befugnis zur Erstellung von Energieausweisen nach diesem Gesetz mit schriftlichem Bescheid zu entziehen, wenn sich im Zug der Kontrolle nach § 34e ergibt, dass sie Energieausweise in wesentlichen Belangen vorsätzlich oder wiederholt fehlerhaft erstellt haben.
+
+## § 34d
+<!-- {"label":"§ 34d","id":"LBG40029773","since":"2026-11-05","amended_by":"LGBl. Nr. 75/2026"} -->
+
+**§ 34d**
+**Aushang von Energieausweisen**
+In Nichtwohngebäuden und in Gebäuden nach § 34b Abs. 1 Z 4 ist der Energieausweis hinsichtlich seines wesentlichen Inhalts über die zentralen Energiekennzahlen an einer auffälligen und für die Öffentlichkeit gut sichtbaren Stelle auszuhängen.
+
+## § 34e
+<!-- {"label":"§ 34e","id":"LBG40029774","since":"2026-11-05","amended_by":"LGBl. Nr. 75/2026"} -->
+
+**§ 34e**
+**Energieausweisdatenbank**
+(1) Die Landesregierung hat zur Etablierung eines unabhängigen Kontrollsystems für Energieausweise nach diesem Gesetz eine Datenbank für die Gesamtenergieeffizienz einzurichten. Die Datenbank dient der Kontrolle der Energieausweise durch die Landesregierung. Die Landesregierung hat die Energieausweise nach den Kriterien des Anhanges VI der Richtlinie (EU) 2024/1275 über die Gesamtenergieeffizienz von Gebäuden zu überprüfen. Ergibt die Kontrolle eines Energieausweises Mängel, so hat die Landesregierung den Ersteller zur Behebung der Mängel innerhalb einer angemessenen Frist aufzufordern. Kommt der Ersteller trotz wiederholter Aufforderung der Mängelbehebung nicht nach, so hat die Landesregierung dem Ersteller die Behebung der Mängel mit schriftlichem Bescheid aufzutragen.
+(2) Der Ersteller eines Energieausweises nach § 34c Abs. 1 hat die Daten des Energieausweises der Landesregierung zur Verarbeitung in dieser Datenbank in elektronischer Form zu übermitteln. Die Übermittlung hat neben dem vollständigen Energieausweis alle für die Berechnung der Gesamtenergieeffizienz erforderlichen Daten und Unterlagen zu enthalten. Die Übermittlung kann weiters einen Renovierungspass umfassen.
+(3) Nach der Übermittlung der Daten nach Abs. 2 sind diese nach Maßgabe des § 1 Abs. 4 GWR-Gesetz mit den dort gespeicherten Daten abzugleichen.
+(4) Die Behörde darf im Rahmen ihres jeweiligen Zuständigkeitsbereiches auf die in der Energieausweisdatenbank erfassten Daten zugreifen, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist. Der Ersteller eines Energieausweises darf auf die in der Energieausweisdatenbank erfassten Daten hinsichtlich der von ihm erstellten und übermittelten Dokumente zugreifen, soweit ihn der Eigentümer des jeweiligen Gebäudes oder der sonst hierüber Verfügungsberechtigte dazu ermächtigt hat. Den für die Erstellung von Heiz- und Klimaplänen zuständigen Stellen ist Zugang zu allen in der Energieausweisdatenbank enthaltenen Daten betreffend die Gesamtenergieeffizienz von Gebäuden unter Einbeziehung betrieblicher Informationssysteme entsprechender Datenbanken gemäß der Verordnung (EU) 2016/679 zu ermöglichen.
+(5) Die Landesregierung hat folgenden natürlichen und juristischen Personen auf Verlangen gebührenfrei Daten des Energieausweises zur Verfügung zu stellen:
+- 1. Eigentümern eines Gebäudes oder eines Gebäudeteils oder sonst hierüber dinglich Verfügungsberechtigten;
+- 2. Verwaltern betreffend das von ihnen verwaltete Gebäude;
+- 3. Finanzinstituten in Bezug auf Gebäude in ihrem Anlage- und Darlehensportfolio;
+- 4. unabhängigen Sachverständigen mit Zustimmung des Eigentümers eines Gebäudes oder eines Gebäudeteils.
+Personen nach Z 1 haben Anspruch auf den vollständigen Energieausweis, jene nach Z 2, 3 und 4 auf jenen Teil über die zentralen Energiekennzahlen. Das Verlangen hat einen Nachweis über das Vorliegen der Eigenschaft nach Z 1 bis 4 zu enthalten. § 13 Abs. 3 AVG ist sinngemäß anzuwenden.
+(6) Die Landesregierung hat unter Bedachtnahme auf den Anhang VI der Richtlinie (EU) 2024/1275 über die Gesamtenergieeffizienz von Gebäuden, stichprobenartig die Energieausweise, die in der Energieausweisdatenbank registriert wurden, zu überprüfen. Die Landesregierung kann zur Erfüllung ihrer Aufgaben nach Abs. 1 geeignete Dritte beauftragen, diese sind dabei an die Weisungen der Landesregierung gebunden. Die Aussteller von Energieausweisen und die Eigentümer der Gebäude oder Nutzungseinheiten, auf die sich der Energieausweis bezieht, haben der Landesregierung oder den von der Landesregierung beauftragten Organen sowie den zugezogenen Sachverständigen auf Verlangen die zur Überprüfung der Energieausweise erforderlichen Auskünfte zu erteilen.
+(7) Die Landesregierung hat die aggregierten und anonymisierten Daten zum Gebäudebestand auf der Internetseite des Landes zu veröffentlichen. Die gespeicherten Daten müssen maschinenlesbar und über eine geeignete Schnittstelle zugänglich sein. Die aggregierten anonymisierten Daten sind auf Antrag für statistische Zwecke oder Forschungszwecke zur Verfügung zu stellen. Dem Eigentümer des Gebäudes sind auf Antrag die Daten für sein Gebäude zur Verfügung zu stellen.
+
+## § 34f
+<!-- {"label":"§ 34f","id":"LBG40029775","since":"2026-11-05","amended_by":"LGBl. Nr. 75/2026"} -->
+
+**§ 34f**
+**Solarenergie in Gebäuden**
+(1) Im Fall eines Neubaus sind Gebäude so zu planen und auszuführen, dass ihr Potenzial zur Erzeugung von Solarenergie auf der Grundlage der Sonneneinstrahlung am Standort optimiert wird, um die anschließende kosteneffiziente Installation von Solartechnologien zu ermöglichen.
+(2) Sofern dies technisch geeignet sowie wirtschaftlich und funktional realisierbar ist, sind
+- 1. ab dem 1. Jänner 2027 auf oder an allen neuen Nichtwohngebäuden mit einer Gesamtnutzfläche von mehr als 250 m²,
+- 2. ab dem 1. Jänner 2028 auf oder an allen bestehenden Nichtwohngebäuden mit einer Gesamtnutzfläche von mehr als 500 m², wenn das Gebäude
+  - a) einer größeren Renovierung oder
+  - b) einer bewilligungspflichtigen Maßnahme für Renovierungen oder Arbeiten auf dem Dach oder zur Installation eines gebäudetechnischen Systems
+unterzogen wird,
+- 3. ab dem 1. Jänner 2030 auf oder an allen neuen Wohngebäuden,
+- 4. ab dem 1. Jänner 2030 auf oder an allen neuen überdachten Parkplätzen, die physisch an Gebäude angrenzen,
+geeignete Solarenergieanlagen zu errichten.
+(3) Die Verpflichtungen nach Abs. 2 bestehen nicht für
+- 1. denkmalgeschützte Gebäude, Gebäude für die in rechtskräftigen Bebauungsplänen, Teilbebauungsplänen sowie Bebauungsrichtlinien der Gemeinden aus Gründen des Orts- oder Landschaftsbildes keine Anlagen zur Erzeugung von Solarenergie zulässig sind,
+- 2. den Fall, dass die größere Renovierung als Schritt einer umfassenden Renovierung in mehreren Stufen durchgeführt wird,
+- 3. freistehende Gebäude mit einer konditionierten Netto-Grundfläche von weniger als 50 m².
+
+## § 34g
+<!-- {"label":"§ 34g","id":"LBG40029776","since":"2026-11-05","amended_by":"LGBl. Nr. 75/2026"} -->
+
+**§ 34g**
 **Gebäudetechnische Systeme**
-(1) Bei der Installation neuer gebäudetechnischer Systeme sowie bei der Ersetzung und Modernisierung von gebäudetechnischen Systemen sind die Systemanforderungen nach Punkt 4.11 in Verbindung mit Punkt 8 der Anlage 9 des § 36 Abs. 1 Z 9 (OIB-Richtlinie 6 „Energieeinsparung und Wärmeschutz“, Ausgabe April 2019), betreffend die Gesamtenergieeffizienz, die ordnungsgemäße Installation und angemessene Dimensionierung, Einstellung und Steuerung einzuhalten. Dies gilt nur, sofern diese Anforderungen technisch, funktionell und wirtschaftlich realisierbar sind.
-(2) Neue Gebäude sind, sofern technisch und wirtschaftlich realisierbar, mit selbstregulierenden Einrichtungen zur separaten Regelung der Temperatur in jedem Raum oder, sofern gerechtfertigt, in einem bestimmten beheizten Bereich des Gebäudeteils auszustatten. Bei bestehenden Gebäuden sind selbstregulierende Einrichtungen bei einem Austausch des Wärmeerzeugers, sofern technisch und wirtschaftlich realisierbar, zu installieren.
-(3) Nichtwohngebäude mit einer Nennleistung für eine Heizungsanlage oder Klimaanlage von mehr als 290 kW sind bis zum Jahr 2025, sofern technisch und wirtschaftlich realisierbar, mit Systemen für die Gebäudeautomatisierung auszurüsten. Diese Systeme müssen in der Lage sein,
-- 1. den Energieverbrauch kontinuierlich zu überwachen, zu protokollieren, zu analysieren und dessen Anpassung zu ermöglichen;
-- 2. Benchmarks in Bezug auf die Energieeffizienz des Gebäudes aufzustellen, Effizienzverluste von gebäudetechnischen Systemen zu erkennen und die für die Einrichtungen oder das gebäudetechnische Management zuständige Person über mögliche Verbesserungen der Energieeffizienz zu informieren; und
-- 3. die Kommunikation zwischen miteinander verbundenen gebäudetechnischen Systemen und anderen Anwendungen innerhalb des Gebäudes zu ermöglichen und gemeinsam mit anderen Typen gebäudetechnischer Systeme betrieben zu werden, auch bei unterschiedlichen herstellereigenen Technologien, Geräten und Herstellerinnen bzw. Herstellern.
-(4) Bei Installation, Ersatz oder Modernisierung eines heizungsanlagenbezogenen oder klimaanlagenbezogenen Teils eines gebäudetechnischen Systems in einem bestehenden Gebäude ist die Energieeffizienz des veränderten Teils neu zu bewerten und sind die Ergebnisse zu dokumentieren, sofern ohnehin kein neuer Energieausweis zu erstellen ist.
-(5) Gebäudetechnische Systeme, die ausdrücklich unter ein vereinbartes Kriterium für die Gesamtenergieeffizienz oder eine vertragliche Abmachung mit einem vereinbarten Niveau der Energieeffizienzverbesserung wie Energieleistungsverträge im Sinne des § 37 Z 19 des Bundes-Energieeffizienzgesetz - EEffG, BGBl. I Nr. 72/2014, in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2024, fallen oder die von einem Versorgungsunternehmen oder einem Netzbetreiber betrieben werden und demnach systemseitigen Maßnahmen zur Überwachung der Effizienz unterliegen, sind von den Anforderungen einer regelmäßigen Inspektion gemäß §§ 25 und 35 Burgenländisches Heizungs- und Klimaanlagengesetz - Bgld. HKG, LGBl. Nr. 33/2019, in der Fassung des Gesetzes LGBl. Nr. 83/2024, ausgenommen, falls die Gesamtauswirkungen eines solchen Ansatzes denen, die bei Anwendung von regelmäßigen Inspektionen, gleichwertig sind.
-(6) Ein System für die Gebäudeautomatisierung und -steuerung ist ein System, das sämtliche Produkte, Software und Engineering-Leistungen umfasst, mit denen ein energieeffizienter, wirtschaftlicher und sicherer Betrieb gebäudetechnischer Systeme durch automatische Steuerungen sowie durch die Erleichterung des manuellen Managements dieser gebäudetechnischen Systeme unterstützt werden kann.
+(1) Im Sinne der Richtlinie (EU) 2024/1275 über die Gesamtenergieeffizienz von Gebäuden ist:
+- 1. ein Gebäudetechnisches System die technische Ausrüstung eines Gebäudes oder Gebäudeteils für Raumheizung, Raumkühlung, Lüftung, Warmwasserbereitung für den häuslichen Gebrauch, eingebaute Beleuchtung, Gebäudeautomatisierung und -steuerung, Erzeugung von erneuerbarer Energie und Speicherung von Energie am Gebäudestandort oder für eine Kombination derselben, einschließlich Systemen, die Energie aus erneuerbaren Quellen nutzen,
+- 2. ein System für die Gebäudeautomatisierung und -steuerung ein System, das sämtliche Produkte, Software und Engineering-Leistungen umfasst, mit denen ein energieeffizienter, wirtschaftlicher und sicherer Betrieb gebäudetechnischer Systeme durch automatische Steuerungen sowie durch die Erleichterung des manuellen Managements dieser gebäudetechnischen Systeme unterstützt werden kann,
+- 3. ein Energieleistungsvertrag ein Vertrag gemäß der Definition in Artikel 2 Nummer 33 der Richtlinie (EU) 2023/1791,
+- 4. die Raumklimaqualität das Ergebnis einer Bewertung der Bedingungen im Innern eines Gebäudes, die die Gesundheit und das Wohlbefinden der Bewohner beeinflussen, auf der Grundlage von Parametern wie Temperatur, Feuchtigkeit, Luftwechselzahl und Vorhandensein von Kontaminanten.
+(2) Bei der Installation neuer gebäudetechnischer Systeme sowie bei der Ersetzung und Modernisierung von gebäudetechnischen Systemen sind die Systemanforderungen nach Punkt 4.9.1 in Verbindung mit Punkt 8 der OIB-Richtlinie 6, Ausgabe September 2025 (§ 36 Abs. 1 Z 9), betreffend die Gesamt-energieeffizienz, die ordnungsgemäße Installation und angemessene Dimensionierung, Einstellung und Steuerung einzuhalten. Dies gilt nur, sofern diese Anforderungen technisch, funktionell und wirtschaftlich realisierbar sind.
+(3) Neue Gebäude sind, sofern technisch und wirtschaftlich realisierbar, mit selbstregulierenden Einrichtungen zur separaten Regelung der Temperatur in jedem Raum oder, sofern gerechtfertigt, in einem bestimmten beheizten oder gekühlten Bereich des Gebäudeteils, oder, sofern dies möglich ist, mit einem hydraulischen Abgleichsystem, auszustatten. Bei bestehenden Gebäuden sind selbstregulierende Einrichtungen und gegebenenfalls eines hydraulischen Abgleichsystems bei einem Austausch des Wärme- oder Kälteerzeugers, sofern technisch und wirtschaftlich realisierbar, zu installieren.
+(4) Bei der Installation eines gebäudetechnischen Systems ist die Gesamtenergieeffizienz des veränderten Teils oder, sofern relevant, des gesamten veränderten Systems vom Verfügungsberechtigten der Anlage durch eine nach den berufsrechtlichen Vorschriften hierzu befugte Person bewerten zu lassen. Ausgenommen davon sind Wartungs- und Instandsetzungsarbeiten sowie die Ersetzung kleinerer Systemkomponenten, welche keinen erheblichen Einfluss auf die Gesamtenergieeffizienz haben. Als relevant im Sinne des ersten Satzes gilt, wenn
+- 1. ein neues gebäudetechnisches System installiert wird, oder
+- 2. das gesamte gebäudetechnische System ausgetauscht wird, oder
+- 3. ein Teil oder mehrere Teile eines gebäudetechnischen Systems einer größeren Modernisierung unterzogen werden, die die Gesamtenergieeffizienz dieses Systems wesentlich beeinflussen können.
+(5) Die Ergebnisse der Bewertung gemäß Abs. 3 sind zu dokumentieren und an den Eigentümer und den Verfügungsberechtigten des Gebäudes zu übermitteln, sodass sie weiter zur Verfügung stehen und für die Überprüfung der Einhaltung der Mindestanforderungen gemäß Abs. 2 und für die Erstellung eines Energieausweises verwendet werden können. Der Eigentümer hat die Ergebnisse der Bewertung aufzubewahren.
+(6) Nichtwohngebäude mit einer Nennleistung für eine Heizungsanlage oder eine kombinierte Raumheizungs- und Lüftungsanlage und für eine Klimaanlage oder eine kombinierte Klima- und Lüftungsanlage
+- 1. von mehr als 290 kW, oder
+- 2. ab 31. Dezember 2029 von mehr als 70 kW,
+sind, sofern technisch und wirtschaftlich realisierbar, mit Systemen für die Gebäudeautomatisierung und -steuerung auszurüsten.
+(7) Die Systeme für die Gebäudeautomatisierung und -steuerung müssen in der Lage sein,
+- 1. den Energieverbrauch kontinuierlich zu überwachen, zu protokollieren, zu analysieren und dessen Anpassung zu ermöglichen,
+- 2. Benchmarks in Bezug auf die Energieeffizienz des Gebäudes aufzustellen, Effizienzverluste von gebäudetechnischen Systemen zu erkennen und die für die Einrichtungen oder das gebäudetechnische Management zuständige Person über mögliche Verbesserungen der Energieeffizienz zu informieren,
+- 3. die Kommunikation zwischen miteinander verbundenen gebäudetechnischen Systemen und anderen Anwendungen innerhalb des Gebäudes zu ermöglichen und gemeinsam mit anderen Typen gebäudetechnischer Systeme betrieben zu werden, auch bei unterschiedlichen herstellereigenen Technologien, Geräten und Herstellern, sowie
+- 4. die Raumklimaqualität zu überwachen.
+(8) Nichtwohngebäude mit einer Nennleistung für Heizungsanlagen, Klimaanlagen, kombinierte Raumheizungsanlagen und Lüftungsanlagen oder kombinierte Klima- und Lüftungsanlagen
+- 1. von mehr als 290 kW ab dem 31. Dezember 2027 oder
+- 2. von mehr als 70 kW ab dem 31. Dezember 2029
+sind mit automatischen Beleuchtungssteuerungen auszustatten. Die automatischen Beleuchtungssteuerungen müssen angemessen zoniert sein und über eine Belegungserkennung verfügen.
+(9) Neue Wohngebäude und Wohngebäude, die einer größeren Renovierung unterzogen werden, sind, sofern technisch, funktionell und wirtschaftlich realisierbar, mit Folgendem auszustatten:
+- 1. einer kontinuierlichen elektronischen Überwachungsfunktion, welche die Effizienz des Systems misst und den Eigentümer oder Verwalter des Gebäudes darüber informiert, wenn sich die Effizienz erheblich geändert hat und eine Wartung des Systems erforderlich ist;
+- 2. wirksamen Steuerungsfunktionen zur Gewährleistung der optimalen Erzeugung, Verteilung, Speicherung und Nutzung der Energie und des optimalen hydraulischen Abgleichs;
+- 3. der Fähigkeit, auf externe Signale zu reagieren und den Energieverbrauch anzupassen.
+
+## § 34h
+<!-- {"label":"§ 34h","id":"LBG40029777","since":"2026-11-05","amended_by":"LGBl. Nr. 75/2026"} -->
+
+**6a. Abschnitt**
+**Renovierungspass**
+**§ 34h**
+**Erstellung und Inhalt von Renovierungspässen**
+(1) Ein Renovierungspass ist auf Wunsch des Eigentümers des jeweiligen Gebäudes oder der jeweiligen Gebäudeeinheit zu erstellen.
+(2) Ein Renovierungspass kann gleichzeitig mit einem Energieausweis nach § 34b erstellt werden.
+(3) Bei Erstellung von Renovierungspässen ist dem Eigentümer des Gebäudes oder der Gebäudeeinheit vom Ersteller des Renovierungspasses ein Gespräch vorzuschlagen, um das bestmögliche Vorgehen hinsichtlich des Umbaus des Gebäudes in ein Nullemissionsgebäude deutlich vor 2050 zu erläutern.
+(4) Der Renovierungspass hat jedenfalls zu enthalten:
+- 1. Angaben zur derzeitigen Gesamtenergieeffizienz des Gebäudes;
+- 2. eine grafische Darstellung oder grafische Darstellungen des Fahrplans und der darin vorgesehenen Schritte für eine umfassende Renovierung in mehreren Stufen;
+- 3. Angaben zu den Erfordernissen an die Gesamtenergieeffizienz von Gebäuden und Mindesterfordernisse für die Energieeffizienz;
+- 4. eine kurze Erläuterung der optimalen Abfolge der Schritte;
+- 5. Informationen über die einzelnen Schritte;
+- 6. Angaben zu einem möglichen Anschluss an ein effizientes Fernwärme- und Fernkältesystem;
+- 7. Anteil der individuellen oder kollektiven Erzeugung und des Eigenverbrauchs an erneuerbarer Energie, der nach der Renovierung erzielt werden soll;
+- 8. allgemeine Informationen zu den verfügbaren Optionen für die Verbesserung der Kreislauffähigkeit von Bauprodukten und für die Verringerung ihrer Lebenszyklus- Treibhausgasemissionen, sowie zu weiter reichenden Vorteilen in Bezug auf Gesundheit und Komfort, Raumklimaqualität und verbesserte Anpassungsfähigkeit des Gebäudes an den Klimawandel;
+- 9. Angaben zu verfügbaren Finanzmitteln und Links zu den entsprechenden Webseiten mit der Angabe der einschlägigen Finanzierungsquellen;
+- 10. Angaben zu technischer Beratung und Beratungsdiensten, einschließlich Kontaktdaten von und Links zu den Webseiten der zentralen Anlaufstellen.
+(5) Der Inhalt und die Form von Renovierungspässen ergibt sich unter Bedachtnahme auf den Anhang VIII der Richtlinie (EU) 2024/1275.
+
+## § 34i
+<!-- {"label":"§ 34i","id":"LBG40029778","since":"2026-11-05","amended_by":"LGBl. Nr. 75/2026"} -->
+
+**§ 34i**
+**Befugnis zur Erstellung von Renovierungspässen**
+(1) Renovierungspässe dürfen nur von einer nach § 34c Abs. 1 hierzu befugten Person oder Stelle nach Durchführung eines Lokalaugenscheins erstellt werden.
+(2) Die Landesregierung hat Personen oder Stellen die Befugnis zur Erstellung von Renovierungspässen nach diesem Gesetz mit schriftlichem Bescheid zu entziehen, wenn sich im Zuge der Kontrolle nach § 34j ergibt, dass sie Renovierungspässe in wesentlichen Belangen vorsätzlich oder wiederholt fehlerhaft erstellt haben.
+
+## § 34j
+<!-- {"label":"§ 34j","id":"LBG40029779","since":"2026-11-05","amended_by":"LGBl. Nr. 75/2026"} -->
+
+**§ 34j**
+**Renovierungspassdatenbank**
+(1) Die Landesregierung hat zur Etablierung eines unabhängigen Kontrollsystems für Renovierungspässe eine Datenbank einzurichten. Die Datenbank dient der Kontrolle der Renovierungspässe durch die Landesregierung. Die Landesregierung hat die Renovierungspässe nach den Kriterien des Anhanges VIII der Richtlinie (EU) 2024/1275 zu überprüfen. Ergibt die Kontrolle eines Renovierungspasses Mängel, so hat die Landesregierung den Ersteller zur Behebung der Mängel innerhalb einer angemessenen Frist aufzufordern. Kommt der Ersteller trotz wiederholter Aufforderung der Mängelbehebung nicht nach, so hat die Landesregierung dem Ersteller die Behebung der Mängel mit schriftlichem Bescheid aufzutragen.
+(2) Der Ersteller eines Renovierungspasses nach § 34h Abs. 1 hat die Daten des Renovierungspasses der Landesregierung zur Verarbeitung in einer Datenbank in elektronischer Form zu übermitteln. Der Renovierungspass kann gleichzeitig mit dem Energieausweis übermittelt werden. Die Übermittlung hat neben dem vollständigen Energieausweis alle für die Berechnung der Gesamtenergieeffizienz erforderlichen Daten zu enthalten.
+(3) Die Behörde darf im Rahmen ihres jeweiligen Zuständigkeitsbereiches auf die in der Datenbank erfassten Daten zugreifen, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist. Der Ersteller eines Renovierungspasses darf auf die in der Datenbank erfassten Daten hinsichtlich der von ihm erstellten und übermittelten Dokumente zugreifen, soweit ihn der Eigentümer des jeweiligen Gebäudes oder der jeweiligen Gebäudeeinheit dazu ermächtigt hat.
+(4) Ein unabhängiges Kontrollsystem für Renovierungspässe hat die Landesregierung unter Bedachtnahme auf den Anhang VIII der Richtlinie (EU) 2024/1275 einzurichten. Die Landesregierung kann zur Erfüllung ihrer Aufgaben nach Abs. 1 geeignete Dritte beauftragen, diese sind dabei an die Weisungen der Landesregierung gebunden. Die Aussteller von Renovierungspässen und die Eigentümer der Gebäude oder Nutzungseinheiten, auf die sich der Renovierungspass bezieht, haben der Landesregierung oder den von der Landesregierung beauftragten Organen sowie den zugezogenen Sachverständigen auf Verlangen die zur Überprüfung der Renovierungspässe erforderlichen Auskünfte zu erteilen.
+
+## § 34k
+<!-- {"label":"§ 34k","id":"LBG40029780","since":"2026-11-05","amended_by":"LGBl. Nr. 75/2026"} -->
+
+**§ 34k**
+**Informationspflichten der Landesregierung**
+Die Landesregierung hat - soweit nicht vom Bund, gesetzlichen beruflichen Interessenvertretungen oder sonstigen Dritten Vorsorge getroffen wird - dafür zu sorgen, dass
+- 1. Eigentümer oder Mieter von Gebäuden oder Gebäudeteilen auf geeignete Weise über die verschiedenen Methoden und praktischen Verfahren zur Verbesserung der Gesamtenergieeffizienz eines Gebäudes informiert werden; dabei ist mittels zugänglicher und transparenter Beratungsinstrumente auch über Energieausweise einschließlich ihres Zweckes und ihrer Ziele, über kosteneffiziente Maßnahmen sowie gegebenenfalls zur Verfügung stehende Finanzinstrumente für die Verbesserung der Gesamtenergieeffizienz des Gebäudes und über den Austausch von mit fossilen Brennstoffen betriebenen Heizkesseln gegen nachhaltigere Alternativen zu informieren, sowie schutzbedürftigen Haushalten maßgeschneiderte Informationen bereitzustellen;
+- 2. Informationen über die Nettovorteile, die Kosten und die Energieeffizienz von Anlagen und Systemen für die Nutzung von Wärme, Kälte und Elektrizität aus erneuerbaren Energiequellen bereitgestellt werden;
+- 3. zur Ausstellung von Energieausweisen und Renovierungspässe befugten Personen entsprechende Anleitungen und Schulungen zur Verfügung stehen; auf die Bedeutung der Verbesserung der Gesamtenergieeffizienz, die Berücksichtigung einer optimalen Kombination von Verbesserungen der Energieeffizienz, der Verwendung erneuerbarer Energien und des Einsatzes von Fernwärme und Fernkühlung bei der Planung, dem Entwurf, dem Bau und der Renovierung ist dabei besonders zu achten;
+- 4. den mit der Planung, Errichtung und Renovierung von Gebäuden befassten Berufsgruppen erforderlichenfalls Leitlinien zur Verfügung stehen, damit diese bei ihrer Tätigkeit die optimale Kombination von Energie aus erneuerbaren Quellen, hocheffizienten Technologien und Fernwärme und -kühlung sachgerecht in Erwägung ziehen können;
+- 5. der Öffentlichkeit auf der Internetseite des Landes regelmäßig aktualisierte Listen von zur Ausstellung von Energieausweisen und Renovierungspässe befugten Stellen sowie für die wiederkehrenden Überprüfungen von Heizungs- und Klimaanlagen Prüfberechtigten zur Verfügung stehen;
+- 6. in jeder Region zumindest eine zentrale Anlaufstelle zur ganzheitlichen Unterstützung für alle Fragen in Zusammenhang mit der Gesamtenergieeffizienz in Gebäuden zur Verfügung steht;
+- 7. Informationskampagnen und Schulungen in Zusammenhang mit der Gesamtenergieeffizienz in Gebäuden durchgeführt werden.
+Die Landesregierung kann sich bei der Erfüllung der Informationspflichten eines beauftragten Dritten bedienen.
 
 ## § 35
 <!-- {"label":"§ 35","id":"LBG40014199","since":"2013-02-08","amended_by":"LGBl. Nr. 12/2013"} -->
@@ -408,11 +548,11 @@ Die Verpflichtung zum Einsatz des oben genannten technischen Systems entfällt, 
 Für Bauwerke, die aufgrund ihres besonderen Verwendungszwecks nur vorübergehend Bestand haben, sowie für land- oder forstwirtschaftliche Betriebsbauten untergeordneter Bedeutung und Glashäuser sind Ausnahmen von den Abschnitten 1 bis 6 zulässig, sofern Gefährdungen der Sicherheit und der Gesundheit von Personen ausgeschlossen bleiben. Die wirksame Einschränkung der Brandausbreitung im Brandfall muss auch bei diesen Bauwerken gewährleistet sein.
 
 ## § 36
-<!-- {"label":"§ 36","id":"LBG40023526","since":"2021-04-10","amended_by":"LGBl. Nr. 22/2021"} -->
+<!-- {"label":"§ 36","id":"LBG40029767","since":"2026-11-05","amended_by":"LGBl. Nr. 75/2026"} -->
 
 **§ 36**
 **Richtlinien**
-(1) Den in dieser Verordnung festgelegten Anforderungen wird entsprochen, wenn nachstehende in den Anlagen angeschlossene Richtlinien des Österreichischen Instituts für Bautechnik in der Fassung 2019 eingehalten werden:
+(1) Den in dieser Verordnung festgelegten Anforderungen wird entsprochen, wenn nachstehende in der Anlage angeschlossene Richtlinien 1 bis 5, Begriffsbestimmungen und Zitierten Normen und sonstige technische Regelwerke des Österreichischen Instituts für Bautechnik, in der Fassung 2019, Richtlinie 6, Nationaler Plan, des Österreichischen Instituts für Bautechnik, in der Fassung 2018, sowie Richtlinie 6, Energieeinsparung und Wärmeschutz, des Österreichischen Instituts für Bautechnik, in der Fassung 2025, eingehalten werden:
 - 1. OIB-Richtlinie 1, Mechanische Festigkeit und Standsicherheit, Anlage 1,
 - 2. OIB-Richtlinie 2, Brandschutz, Anlage 2,
 - 3. OIB-Richtlinie 2.1, Brandschutz bei Betriebsbauten, Anlage 3,
@@ -421,7 +561,11 @@ Für Bauwerke, die aufgrund ihres besonderen Verwendungszwecks nur vorübergehen
 - 6. OIB-Richtlinie 3, Hygiene, Gesundheit und Umweltschutz, Anlage 6,
 - 7. OIB-Richtlinie 4, Nutzungssicherheit und Barrierefreiheit, Anlage 7,
 - 8. OIB-Richtlinie 5, Schallschutz, Anlage 8,
-- 9. OIB-Richtlinie 6, Energieeinsparung und Wärmeschutz, Anlage 9,
+- 9. OIB-Richtlinie 6, Energieeinsparung und Wärmeschutz, Ausgabe 2025, Anlage 9
+  - a) einschließlich des Leitfadens Energietechnisches Verhalten von Gebäuden (Ausgabe September 2025),
+  - b) einschließlich der Berechnung des kostenoptimalen Anforderungsniveaus (Ausgabe März 2023, Fassung Juni 2026),
+  - c) einschließlich des OIB-Dokuments Nationales Begleitdokument zu ISO-Anhängen (Ausgabe Juli 2026),
+  - d) einschließlich des OIB-Dokuments Unabhängiges Kontrollsystem für Energieausweise (Ausgabe April 2026),
 - 10. OIB-Richtlinie 6, Energieeinsparung und Wärmeschutz, Nationaler Plan, Anlage 10,
 - 11. OIB-Richtlinien, Begriffsbestimmungen, Anlage 11,
 - 12. OIB-Richtlinien, Zitierte Normen und sonstige technische Regelwerke, Anlage 12.
@@ -466,10 +610,21 @@ Für jeden Bau muss eine seinem Verwendungszweck entsprechende rechtlich gesiche
 Für öffentliche Gebäude sowie Gaststätten udgl. ist eine dem Verwendungszweck entsprechende Anzahl von Toilettenanlagen vorzusehen. Die Toilettenanlagen sind nach Geschlechtern getrennt einzurichten und mit Vorräumen auszustatten. Für je 50 Frauen und je 100 Männer müssen mindestens ein Klosett und für je 50 Männer überdies mindestens ein Pißstand vorhanden sein; für diese Berechnung ist der Fassungsraum zu gleichen Teilen auf Männer und Frauen aufzuschlüsseln. Ein Abweichen davon ist unter Berücksichtigung des Verwendungszwecks des Gebäudes zulässig.
 
 ## § 39
-<!-- {"label":"§ 39","id":"LBG40018245","since":"2016-10-25","amended_by":"LGBl. Nr. 72/2016"} -->
+<!-- {"label":"§ 39","id":"LBG40029768","since":"2026-11-05","amended_by":"LGBl. Nr. 75/2026"} -->
 
 **§ 39**
-(Anm.: entfallen mit LGBl. Nr. 72/2016)
+**Abstellmöglichkeiten für Fahrräder**
+(1) Beim Neubau sowie der größeren Renovierung von Nichtwohngebäuden mit mehr als fünf Abstellmöglichkeiten für Kraftfahrzeuge oder von Wohngebäuden mit mehr als drei Abstellmöglichkeiten für Kraftfahrzeuge sind geeignete Abstellmöglichkeiten für Fahrräder in angemessener Anzahl und Größe einschließlich der erforderlichen Zugänge nachzuweisen.
+(2) Als angemessene Anzahl an Fahrradabstellplätzen gilt in Bezug auf
+- 1. Nichtwohngebäude mit mehr als fünf Abstellmöglichkeiten für Kraftfahrzeuge, die Bereitstellung von Fahrradabstellplätzen, die mindestens 15% der durchschnittlichen oder mindestens 10% der gesamten Nutzerkapazität von Nichtwohngebäuden ausmachen, unter Berücksichtigung des erforderlichen Platzes auch für Fahrräder mit größeren Abmessungen als Standardfahrräder,
+- 2. Wohngebäude mit mehr als drei Abstellmöglichkeiten für Kraftfahrzeuge, die Bereitstellung von mindestens zwei Fahrradabstellplätzen für jede Wohneinheit. Ist bei einer größeren Renovierung die Sicherstellung von zwei Fahrradabstellplätzen je Wohneinheit nicht realisierbar, so ist eine angemessene Anzahl zu errichten.
+(3) Die Anzahl der zu schaffenden Fahrradabstellplätze oder die Größe der zu schaffenden Stellfläche für Fahrräder ist in der Baubewilligung unter Berücksichtigung lokaler Merkmale, einschließlich demografischer, geografischer und klimatischer Bedingungen, festzulegen. Soweit die Mindestanzahl der erforderlichen Stellplätze oder die Stellfläche in der erforderlichen Mindestgröße nicht bereits besteht oder Gegenstand eines Bauverfahrens ist, hat der Bauwerber glaubhaft zu machen, dass diese spätestens bis zum voraussichtlichen Zeitpunkt der Vollendung der betreffenden baulichen Anlage geschaffen wird.
+(4) Die Gemeinde kann durch Verordnung bestimmen, dass im Fall
+- 1. des Neubaus von Gebäuden und der Errichtung sonstiger baulicher Anlagen sowie
+- 2. des Zu- und Umbaus von Gebäuden, der sonstigen Änderung von Gebäuden, der Änderung des Verwendungszweckes von Gebäuden oder der Änderung sonstiger baulicher Anlagen, soweit dadurch ein zusätzlicher Bedarf an Stellplätzen oder Stellflächen für Fahrräder entsteht,
+außerhalb von öffentlichen Verkehrsflächen Abstellmöglichkeiten für Fahrräder in ausreichender Anzahl oder Stellflächen für Fahrräder in ausreichender Größe zu schaffen sind. Diese Verordnung kann für das gesamte Gemeindegebiet oder für bestimmte Teile des Gemeindegebietes erlassen werden.
+(5) Die Behörde hat den Bauwerber bzw. den Eigentümer der baulichen Anlage auf dessen Antrag von der Verpflichtung zur Schaffung von Abstellmöglichkeiten oder Stellflächen für Fahrräder auf Grundlage einer Verordnung nach Abs. 4 ganz oder teilweise zu befreien, wenn diese nicht oder nur mit einem wirtschaftlich nicht vertretbaren Aufwand geschaffen werden können. Dabei ist festzulegen, für welche Anzahl von Abstellmöglichkeiten für Fahrräder bzw. für welchen Teil der Stellfläche die Befreiung erteilt wird.
+(6) In Bezug auf alle Nichtwohngebäude mit mehr als 20 Abstellmöglichkeiten für Kraftfahrzeuge sind bis zum 1. Jänner 2027 Fahrradabstellplätze im Ausmaß von mindestens 15% der durchschnittlichen oder mindestens 10% der gesamten Nutzerkapazität von Nichtwohngebäuden bereit zu stellen; dies unter Berücksichtigung des erforderlichen Platzes auch für Fahrräder mit größeren Abmessungen als Standardfahrräder.
 
 ## § 40
 <!-- {"label":"§ 40","id":"LBG40025724","since":"2023-06-08","amended_by":"LGBl. Nr. 44/2023"} -->
@@ -484,26 +639,28 @@ ab zehn PKW-Abstellplätzen ist für je 50 angefangene PKW-Abstellplätze (unter
 - 3. bei Wohnhausanlagen sind abschließbare, stufenlos oder mittels Rollhilfe zugängliche Abstellanlagen für Fahrräder in ausreichender Zahl je Wohneinheit herzustellen.
 
 ## § 40a
-<!-- {"label":"§ 40a","id":"LBG40025725","since":"2023-06-08","amended_by":"LGBl. Nr. 44/2023"} -->
+<!-- {"label":"§ 40a","id":"LBG40029769","since":"2026-11-05","amended_by":"LGBl. Nr. 75/2026"} -->
 
 **§ 40a**
-**Ladestationen für Elektrofahrzeuge**
-(1) Beim Neubau von Nicht-Wohngebäuden, die über mehr als zehn Stellplätze verfügen, sind für mindestens jeden fünften Stellplatz, Vorkehrungen für eine nachträgliche Installation von Ladestationen für Elektrofahrzeuge, bestehend aus Leerverrohrung in ausreichender Dimensionierung, Platzreserven für Stromzähler und Stromverteiler sowie gegebenenfalls ein Lastmanagement vorzusehen. Darüber hinaus sind folgende Vorkehrungen zu treffen:
-| Anzahl bewilligter Parkplätze | Mindestanzahl Ladepunkte | min. Gesamtleistung aller Ladepunkte | min. Leistung* erster Ladepunkt |
-| 10 bis 20 | 1 | 22 kW | 22 kW |
-| ab 20 bis 50 | 2 | 47 kW | 22 kW |
-| ab 50 bis 100 | 3 | 58 kW | 22 kW |
-| ab 100 bis 200 | 4 | 69 kW | 22 kW |
-| 200 bis 400 | 8 | 138 kW | 50 kW |
-| 400 | 12 | 182 kW | 50 kW |
-| *Es muss mindestens ein Ladepunkt mit der angegebenen Leistung ausgeführt werden. |
-Dies gilt auch bei größeren Renovierungen von solchen Nicht-Wohngebäuden, sofern
-- 1. sich die Stellplätze innerhalb des Gebäudes befinden oder an das Gebäude angrenzen und
-- 2. die Renovierungsmaßnahmen einen dieser Stellplätze oder die elektrische Infrastruktur des Gebäudes umfassen.
-(2) Beim Neubau von Wohngebäuden, die über Stellplätze verfügen, sind für einen Stellplatz pro Wohneinheit, unabhängig von anders lautenden Stellplatzbestimmungen der Gemeinden, Vorkehrungen für eine nachträgliche Installation von Ladestationen für Elektrofahrzeuge, bestehend aus Leerverrohrung in ausreichender Dimensionierung, Platzreserven für Stromzähler und Stromverteiler sowie gegebenenfalls ein Lastmanagement vorzusehen.
-Dies gilt auch bei größeren Renovierungen von solchen Wohngebäuden, sofern
-- 1. sich die Stellplätze innerhalb des Gebäudes befinden oder an das Gebäude angrenzen und
-- 2. die Renovierungsmaßnahmen einen dieser Stellplätze oder die elektrische Infrastruktur des Gebäudes umfassen.
+**Infrastruktur für Elektromobilität**
+(1) Beim Neubau und der größeren Renovierung von Nichtwohngebäuden die über mehr als fünf Abstellmöglichkeiten für Kraftfahrzeuge verfügen, ist
+- 1. für jede fünfte Abstellmöglichkeit für Kraftfahrzeuge ein Ladepunkt zu errichten sowie
+- 2. die Installation von Vorverkabelung für mindestens 50% der Abstellmöglichkeiten für Kraftfahrzeuge und der Leitungsinfrastruktur um die späte Errichtung von Ladepunkten für Elektrofahrzeug, elektromotorisch unterstützte Fahrräder und andere Fahrzeugtypen der Klasse L zu ermöglichen. Die Infrastruktur ist so zu dimensionieren, dass die vorgeschriebene Anzahl von Ladepunkten gleichzeitig und effizient genutzt werden kann und gegebenenfalls die Installation eines Belastungs- oder Lademanagementsystems unterstützt wird, soweit dies technisch und wirtschaftlich realisierbar und vertretbar ist.
+(2) Im Fall der größeren Renovierung eines Gebäudes besteht die Verpflichtung nach Abs. 1 nur, wenn
+- 1. die Renovierungsmaßnahmen den Parkplatz oder die elektrische Infrastruktur des Parkplatzes umfassen und sich der Parkplatz innerhalb des Gebäudes befindet, an das Gebäude angrenzt oder sich in unmittelbarer Nähe des Gebäudes befindet, und
+- 2. die Kosten für die Errichtung der erforderlichen Lade- und Leitungsinstallationen 10% der Gesamtkosten der größeren Renovierung des Gebäudes nicht übersteigen.
+(3) Bei neuen Bürogebäuden und Bürogebäuden, die einer größeren Renovierung unterzogen werden, ist mindestens ein Ladepunkt je zwei Stellplätze zu errichten, sofern das Gebäude über mehr als fünf Stellplätze verfügt.
+(4) In Bezug auf alle Nichtwohngebäude mit mehr als 20 Abstellmöglichkeiten für Kraftfahrzeuge ist bis
+  - 1. 1. Jänner 2027, oder
+  - 2. 1. Jänner 2029, sofern bei dem Gebäude in den zwei Jahren vor dem 28. Mai 2024 nachträglich zumindest ein Ladepunkt für Elektrofahrzeuge geschaffen wurde,
+zumindest ein Ladepunkt je zehn Abstellmöglichkeiten für Kraftfahrzeuge oder eine Leitungsinfrastruktur in Form von Schutzrohren für Elektrokabel zur Ermöglichung der späteren Errichtung von Ladepunkten für Elektrofahrzeuge für mindestens 50% der Abstellmöglichkeiten für Kraftfahrzeuge zu errichten. Bei öffentlich zugänglichen Abstellmöglichkeiten kann die Verpflichtung auch dadurch erfüllt werden, dass die Ladeleistung der öffentliche zugänglichen Abstellmöglichkeiten und der Ladeleistung von 1,1 kW entspricht.
+(5) In Bezug auf neue Wohngebäude, die über mehr als drei Autostellplätze verfügen, und Wohngebäude, die einer größeren Renovierung unterzogen werden und über mehr als drei Autostellplätze verfügen, ist
+- 1. mindestens ein Ladepunkt zu errichten, und
+- 2. die Vorverkabelung für mindestens 50% der Autostellplätze und die Leitungsinfrastruktur, nämlich Schutzrohre für Elektrokabel, für die restlichen Autostellplätze, um die spätere Errichtung von Ladepunkten für Elektrofahrzeuge, elektromotorisch unterstützte Fahrräder und andere Fahrzeugtypen der Klasse L zu ermöglichen, zu installieren. Die Auslegung der Vorverkabelung muss die gleichzeitige Nutzung von Ladepunkten auf allen Stellplätzen ermöglichen.
+(6) Im Fall der größeren Renovierung eines Gebäudes besteht die Verpflichtung nach Abs. 5 nur, wenn
+- 1. die Renovierungsmaßnahmen den Parkplatz oder die elektrische Infrastruktur des Parkplatzes umfassen und sich der Parkplatz innerhalb des Gebäudes befindet, an das Gebäude angrenzt oder sich in unmittelbarer Nähe des Gebäudes befindet, und
+- 2. die Kosten für die Errichtung der erforderlichen Lade- und Leitungsinstallationen 10% der Gesamtkosten der größeren Renovierung des Gebäudes nicht übersteigen
+(7) Die Ladepunkte ermöglichen intelligentes Laden im Sinne des Artikels 2 Nummer 14m der Richtlinie (EU) 2018/2001, sowie bidirektionales Laden im Sinne des Artikels 2 Nummer 11 der Richtlinie (EU) 2023/1804, sofern dies technisch, funktionell und wirtschaftlich realisierbar ist.
 
 ## § 41
 <!-- {"label":"§ 41","id":"LBG40008723","since":"2008-07-01"} -->
@@ -514,8 +671,40 @@ Dies gilt auch bei größeren Renovierungen von solchen Wohngebäuden, sofern
 (2) Bei Einfriedungen dürfen als oberer Abschluss keine spitzen oder verletzungsgefährdenden Materialien verwendet werden.
 (3) Im Interesse der Sicherheit, des Anrainerinnen- oder Anrainerschutzes oder der Straßenansicht sind Ausnahmen von den Bestimmungen der Abs. 1 und 2 zulässig.
 
+## § 41a
+<!-- {"label":"§ 41a","id":"LBG40029781","since":"2026-11-05","amended_by":"LGBl. Nr. 75/2026"} -->
+
+**§ 41a**
+**Datenverarbeitung**
+(1) Folgende Stellen sind datenschutzrechtlich Verantwortliche nach Art. 4 Z 7 Datenschutz-Grundverordnung:
+- 1. das Amt der Landesregierung in den in die Zuständigkeit der Landesregierung fallenden Angelegenheiten;
+- 2. die Gemeinden in den in die Zuständigkeit der Gemeinde, des Bürgermeisters oder des Stadtsenates fallenden Angelegenheiten;
+- 3. die Bezirksverwaltungsbehörden in den in die Zuständigkeit der Bezirksverwaltungsbehörde fallenden Angelegenheiten.
+(2) Für die Vollziehung dieses Gesetzes sind folgende Arten von personenbezogenen Daten erforderlich:
+- 1. Identifikationsdaten, Adressdaten, Erreichbarkeitsdaten von:
+  - a) Bauwerbern, Grund- und Miteigentümern oder sonst dinglich Berechtigten und Inhabern des Baurechtes,
+  - b) Nachbarn und Verfahrensbeteiligten,
+  - c) Verfassern von Projektunterlagen, Sachverständigen und Bauführern;
+  - d) Aussteller von Energieausweisen und Renovierungspässen;
+- 2. Bescheide, zivilrechtliche Vereinbarungen und sonstige Rechtstitel;
+- 3. Gutachten und Stellungnahmen;
+- 4. grundstücks- und gebäudebezogene Daten;
+- 5. anlagenbezogene Daten;
+- 6. umweltbezogene Daten;
+- 7. nutzungsbezogene Daten.
+(3) Das Amt der Landesregierung ist ermächtigt, personenbezogene Daten gemäß Abs. 2 zu verarbeiten, sofern dies für folgende Zwecke jeweils erforderlich ist:
+- 1. zur Erlassung von Verordnungen auf Grundlage dieses Gesetzes, einschließlich der damit zusammenhängenden Vorverfahren und Erhebungen;
+- 2. zur Umsetzung der Energieausweisdatenbank gemäß § 34e Bgld. BauVO 2008 und der Renovierungspassdatenbank gemäß § 34j Bgld. BauVO 2008 einschließlich der Verarbeitung in der zentralen Datenbank des Landes und der Kontrolle und Mängelbehebung sowie der Bescheiderlassung.
+(4) Die Gemeinden und Bezirksverwaltungsbehörden sind ermächtigt, personenbezogene Daten gemäß Abs. 2 zu verarbeiten, sofern dies für folgende Zwecke jeweils erforderlich ist:
+- 1. zur Erlassung von Bescheiden und Verordnungen auf Grundlage dieses Gesetzes, einschließlich der damit zusammenhängenden Vorverfahren, Ermittlungsverfahren und Erhebungen;
+- 2. zur Beurteilung von meldepflichtigen Vorhaben;
+- 3. für die Überprüfung der Baudurchführung und der Fertigstellungsanzeige;
+- 4. für die Anordnung baupolizeilicher Maßnahmen;
+- 5. für den Abschluss von zivilrechtlichen Vereinbarungen auf Grundlage dieses Gesetzes;
+- 6. für die Bemessung von Abgaben auf Grundlage dieses Gesetzes.
+
 ## § 42
-<!-- {"label":"§ 42","id":"LBG40023528","since":"2021-04-10","amended_by":"LGBl. Nr. 22/2021"} -->
+<!-- {"label":"§ 42","id":"LBG40029770","since":"2026-11-05","amended_by":"LGBl. Nr. 75/2026"} -->
 
 **9. Abschnitt**
 **Schlussbestimmungen**
@@ -528,7 +717,8 @@ Dies gilt auch bei größeren Renovierungen von solchen Wohngebäuden, sofern
 - 4. Richtlinie 2014/33/EU zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Aufzüge und Sicherheitsbauteile für Aufzüge, ABl. Nr. L 96 vom 29.03.2014 S. 251;
 - 5. Richtlinie 2014/94/EU über den Aufbau der Infrastruktur für alternative Kraftstoffe, ABl. Nr. L 307 vom 28.10.2014 S. 1;
 - 6. Richtlinie 2010/31/EU über die Gesamtenergieeffizienz von Gebäuden, ABl. Nr. L 153 vom 18.06.2010 S. 13, in der Fassung der Richtlinie 2018/844/EU, ABl. Nr. L 156 vom 30.05.2018 S. 75;
-- 7. Richtlinie 2013/59/Euratom für den Schutz vor den Gefahren einer Explosion gegenüber ionisierender Strahlung und zur Aufhebung der Richtlinie 89/618/Euratom, 90/641/Euratom, 96/29/Euratom, 97/43/Euratom und 2003/122/Euratom, ABl. Nr. L 13 vom 17.01.2014 S. 1.
+- 7. Richtlinie 2013/59/Euratom für den Schutz vor den Gefahren einer Explosion gegenüber ionisierender Strahlung und zur Aufhebung der Richtlinie 89/618/Euratom, 90/641/Euratom, 96/29/Euratom, 97/43/Euratom und 2003/122/Euratom, ABl. Nr. L 13 vom 17.01.2014 S. 1;
+- 8. Richtlinie (EU) 2024/1275 über die Gesamtenergieeffizienz von Gebäuden, ABl. L 2024/1275, 8.5.2024.
 (2) Soweit in dieser Verordnung auf Richtlinien der Europäischen Union verwiesen wird, sind diese, wenn nicht eine bestimmte Fassung angeführt ist, in der in Abs. 1 angeführten Fassung anzuwenden.
 (3) Diese Rechtsvorschrift wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S. 37, in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 05.08.1998 S. 18, und 2006/96/EG, ABl. Nr. L 363 vom 20.12.2006 S. 81, notifiziert:
 - 1. LGBl. Nr. 63/2008 (Notifikationsnummer 2008/088/A);
@@ -537,7 +727,7 @@ Dies gilt auch bei größeren Renovierungen von solchen Wohngebäuden, sofern
 (5) Diese Novelle, LGBl. Nr. 22/2021, wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, der Kommission notifiziert (Notifikationsnummer 2020/843/A).
 
 ## § 43
-<!-- {"label":"§ 43","id":"LBG40027841","since":"2025-05-10","amended_by":"LGBl. Nr. 18/2025"} -->
+<!-- {"label":"§ 43","id":"LBG40029771","since":"2026-11-05","amended_by":"LGBl. Nr. 75/2026"} -->
 
 **§ 43**
 **Inkrafttreten und Übergangsbestimmungen**
@@ -550,3 +740,4 @@ Dies gilt auch bei größeren Renovierungen von solchen Wohngebäuden, sofern
 (7) § 34 Abs. 3, § 34a Abs. 5 und § 34c treten mit dem der Kundmachung folgenden Tag in Kraft.
 (8) § 34 Abs. 9 und 10, § 34a Abs. 8, § 40 Abs. 2 und § 40a treten mit dem der Kundmachung folgenden Tag in Kraft.
 (9) § 34c in der Fassung der Verordnung LGBl. Nr. 18/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(10) Der Abschnitt 6 mit den §§ 34 bis 34g und der Abschnitt 6a mit den §§ 34h bis 34k, § 36 Abs. 1, §§ 39, 40a, 41a und 42 Abs. 1 in der Fassung der Verordnung LGBl. Nr. 75/2026 treten mit dem der Kundmachung folgenden Tag in Kraft.
