@@ -23,16 +23,17 @@ language_status: "official"
 § 2. Sofern hinsichtlich der im Anhang angeführten Suchtgifte das Bestehen von Salzen möglich ist, beziehen sich die Grenzmengen auf die Base des jeweiligen Suchtgiftes.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40264892","since":"2024-08-31","amended_by":"BGBl. II Nr. 233/2024"} -->
+<!-- {"label":"§ 3","id":"NOR40281712","since":"2026-11-06","amended_by":"BGBl. II Nr. 320/2026"} -->
 
 § 3. (1) Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 (2) Der Anhang in der Fassung der Verordnung BGBl. II Nr. 371/2014 tritt mit 1. Jänner 2015 in Kraft.
 (3) Der Anhang in der Fassung der Verordnung BGBl. II Nr. 211/2019 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (4) Der Anhang in der Fassung der Verordnung BGBl. II Nr. 6/2024 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (5) Der Anhang in der Fassung der Verordnung BGBl. II Nr. 233/2024 tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(6) Der Anhang in der Fassung der Verordnung BGBl. II Nr. 320/2026 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40264893","since":"2024-08-31","amended_by":"BGBl. II Nr. 233/2024"} -->
+<!-- {"label":"Anl. 1","id":"NOR40281713","since":"2026-11-06","amended_by":"BGBl. II Nr. 320/2026"} -->
 
 **Anhang**
 | 1. Suchtgifte gemäß Anhang I der Suchtgiftverordnung, BGBl. II Nr. 374/1997: |
@@ -62,6 +63,7 @@ language_status: "official"
 | Betaprodin | 24,0 |
 | Bezitramid | 3,0 |
 | Brorphin | 3,0 |
+| Butonitazen | 3,0 |
 | Butyrfentanyl | 0,7 |
 | Carfentanil | 0,005 |
 | Clonitazen | 3,0 |
@@ -197,6 +199,7 @@ language_status: "official"
 | CUMYL-PeGACLONE | 0,5 |
 | Dexamphetamin | 10,0 |
 | Delta-9-Tetrahydrocannabinol und dessen stereochemischen Varianten | 20,0 |
+| Dipentylon | 10,0 |
 | Diphenidin | 5,0 |
 | Ethylon | 30,0 |
 | Ethylphenidat | 10,0 |
@@ -205,6 +208,7 @@ language_status: "official"
 | 5F-APINACA, 5F-AKB-48 | 1,75 |
 | Fenetyllin | 25,0 |
 | 4-Fluoramphetamin, 4-FA | 30,0 |
+| 2-Fluorodeschloroketamin, 2-FDCK | 10,0 |
 | 4F-MDMB-BINACA | 0,5 |
 | 5F-MDMB-PICA, 5F-MDMB-2201 | 0,5 |
 | 5F-MDMB-PINACA, 5F-ADB | 0,75 |
