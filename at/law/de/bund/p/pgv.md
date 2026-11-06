@@ -23,15 +23,16 @@ language_status: "official"
 § 2. Sofern hinsichtlich der im Anhang angeführten psychotropen Stoffe das Bestehen von Salzen möglich ist, beziehen sich die Grenzmengen auf die Base des jeweiligen psychotropen Stoffes.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40259426","since":"2024-01-10","amended_by":"BGBl. II Nr. 7/2024"} -->
+<!-- {"label":"§ 3","id":"NOR40281714","since":"2026-11-06","amended_by":"BGBl. II Nr. 320/2026"} -->
 
 § 3. (1) Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 (2) Der Anhang in der Fassung der Verordnung BGBl. II Nr. 373/2014 tritt mit 1. Jänner 2015 in Kraft.
 (3) Der Anhang in der Fassung der Verordnung BGBl. II Nr. 210/2019 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (4) Der Anhang in der Fassung der Verordnung BGBl. II Nr. 7/2024 tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(5) Der Anhang in der Fassung der Verordnung BGBl. II Nr. 320/2026 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40259427","since":"2024-01-10","amended_by":"BGBl. II Nr. 7/2024"} -->
+<!-- {"label":"Anl. 1","id":"NOR40281715","since":"2026-11-06","amended_by":"BGBl. II Nr. 320/2026"} -->
 
 **Anhang**
 1. Stoffe des Anhangs III des Übereinkommens der Vereinten Nationen über psychotrope Stoffe (§ 3 Abs. 1 Suchtmittelgesetz):
@@ -52,6 +53,7 @@ language_status: "official"
 | Barbital | 200,0 |
 | Benzfetamin | 30,0 |
 | Bromazepam | 4,0 |
+| Bromazolam | 4,0 |
 | Brotizolam | 0,5 |
 | Butobarbital | 60,0 |
 | Camazepam | 12,0 |
