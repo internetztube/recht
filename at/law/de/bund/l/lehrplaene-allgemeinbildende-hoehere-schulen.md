@@ -55,7 +55,7 @@ Auf Grund des § 7 Abs. 1 des Bundeslehrer-Lehrverpflichtungsgesetzes, BGBl. Nr.
 (2) Soweit der Lehrstoff der im § 1 genannten Lehrpläne nicht auf bestimmte einzelne Klassen oder Kursjahre bezogen ist, sondern für die gesamte Dauer der Führung des betreffenden Unterrichtsgegenstandes gilt, treten die in diesen Lehrplänen enthaltenen Bestimmungen des betreffenden Unterrichtsgegenstandes für alle Klassen bzw. Kursjahre, für die dieser Unterrichtsgegenstand vorgesehen ist, mit 1. September 1985 in Kraft.
 
 ## Art. 3 § 2
-<!-- {"label":"Art. 3 § 2","id":"NOR40264236","since":"2024-07-18","amended_by":"BGBl. II Nr. 204/2024"} -->
+<!-- {"label":"Art. 3 § 2","id":"NOR40281735","since":"2026-11-07","amended_by":"BGBl. II Nr. 323/2026"} -->
 
 § 2. (1) Die Aufhebung des Artikel I § 2, Artikel II und die Änderungen der Anlagen dieser Verordnung durch die Verordnung BGBl. Nr. 555/1993 treten mit 1. September 1993 in Kraft.
 (2) Die Anlage A dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 699/1994 tritt wie folgt in Kraft:
@@ -150,6 +150,12 @@ Schularbeiten treten mit Ablauf des 31. August 2004 außer Kraft;
 - 6. die Anlagen B/m1 und B/sp, jeweils in der Fassung der Z 87, treten hinsichtlich der 5. Klassen mit 1. September 2025 und hinsichtlich der weiteren Klassen jeweils mit 1. September der Folgejahre klassenweise aufsteigend in Kraft und können von den genannten Zeitpunkten abweichend ab 1. September des jeweils vorangegangenen Jahres angewendet werden;
 - 7. Anlage A Fünfter Teil Z 12, Sechster Teil sowie Achter Teil Abschnitt A Z 2 und Abschnitt C, Anlage A/zbrgo Sechster Teil, Anlage A/w Sechster Teil, Anlage A/m2 Sechster Teil in der Fassung der Z 32 bis 35, Anlage A/m3 Sechster Teil, Anlage A/sp Sechster Teil in der Fassung der Z 40 bis 43, Anlage A/lF Sechster Teil, Anlage A/ThNa Sechster Teil, Anlage B Sechster Teil in der Fassung der Z 53, 55, 57 und 59 bis 65, Anlage B/m1 Sechster Teil in der Fassung der Z 66 bis 69, Anlage B/m2 Sechster Teil, Anlage B/sp Sechster Teil in der Fassung der Z 74 bis 77 sowie Anlage C Sechster Teil treten hinsichtlich der 5. Klassen mit 1. September 2026 und hinsichtlich der weiteren Klassen jeweils mit 1. September der Folgejahre klassenweise aufsteigend in Kraft;
 - 8. Anlage D Vierter Teil tritt hinsichtlich der 1. Semester mit 1. September 2026 und hinsichtlich der weiteren Semester mit 1. Februar bzw. 1. September der Folgejahre semesterweise aufsteigend in Kraft.
+(33) Für das In- und Außerkrafttreten der von der Verordnung BGBl. II Nr. 323/2026 erfassten Bestimmungen gilt Folgendes:
+- 1. Art. I § 2 Abs. 1 sowie die Anlagen A, A/zbrgo, A/w, A/m1, A/m3, A/e, A/sl, A/lF, A/ThNA treten hinsichtlich der 1. bis 5. Klassen mit 1. September 2027, hinsichtlich der 6. Klassen mit 1. September 2028 und hinsichtlich der weiteren Klassen jeweils mit 1. September der Folgejahre klassenweise aufsteigend in Kraft;
+- 2. die Anlagen A/m2 und A/sp treten hinsichtlich der 1., 2. 3. und 5. Klassen mit 1. September 2027, hinsichtlich der 4. und 6. Klassen mit 1. September 2028, hinsichtlich der 7. Klassen mit 1. September 2029 und hinsichtlich der 8. Klassen mit 1. September 2030 in Kraft;
+- 3. die Anlage B tritt hinsichtlich der Übergangsstufe und der 5. Klassen mit 1. September 2027, hinsichtlich der 6. Klassen mit 1. September 2028 und hinsichtlich der weiteren Klassen jeweils mit 1. September der Folgejahre klassenweise aufsteigend in Kraft;
+- 4. die Anlagen B/m1, B/m2 und B/sp treten hinsichtlich der 5. Klassen mit 1. September 2027, hinsichtlich der 6. Klassen mit 1. September 2028 und hinsichtlich der weiteren Klassen jeweils mit 1. September der Folgejahre klassenweise aufsteigend in Kraft;
+- 5. Art. I § 1 Z 15 sowie die Anlage C treten mit Ablauf des 31. August 2027 außer Kraft.
 
 ## Art. 3 § 3
 <!-- {"label":"Art. 3 § 3","id":"NOR40070508","since":"1993-02-27","amended_by":"BGBl. Nr. 146/1993"} -->
