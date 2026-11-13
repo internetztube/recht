@@ -39,7 +39,7 @@ im Einsatz nicht an die Bestimmungen der §§ 26 (Sturmwarnung), 90 Abs. 2 Z 1 (
 (4) Die Bestimmungen der §§ 10 Abs. 6 und 7 (Betriebsgeräusch, Abgas), 74 (Fahrgeschwindigkeit) und 102 (Uferzonen) gelten nicht für die Durchführung der Fahrtauglichkeitsüberprüfung (§ 110 des Schifffahrtsgesetzes).
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40253774","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
+<!-- {"label":"§ 3","id":"NOR40281774","since":"2026-11-13","amended_by":"BGBl. II Nr. 326/2026"} -->
 
 **2. Teil**
 **Grundsätzliche Bestimmungen für die Schifffahrt auf Seen und Flüssen**
@@ -89,7 +89,7 @@ im Einsatz nicht an die Bestimmungen der §§ 26 (Sturmwarnung), 90 Abs. 2 Z 1 (
 - 15. „zu Berg“: die Richtung zur Quelle; auf Kanälen wird die Richtung von der zuständigen Behörde festgelegt und der Begriff „von A nach B“ verwendet; „zu Tal“ bezeichnet die entgegengesetzte Richtung;
 - 16. „ADN“: die dem Europäischen Übereinkommen über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstraßen beigefügte Verordnung (www.unece.org);
 - 17. „Sportgerät“: Luftmatratzen, Schwimmreifen und andere ausschließlich Sport- oder Spielzwecken dienende Geräte ohne Maschinenantrieb sowie ferngesteuerte Modellschiffe mit einer Verdrängung von nicht mehr als 50 kg; Sportgeräte gelten nicht als Fahrzeuge oder Schwimmkörper;
-- 18. „Schiffskraftstoff“: jeder zur Verwendung auf einem Fahrzeug bestimmte bzw. auf einem Fahrzeug verwendete aus Erdöl gewonnene flüssige Kraft- oder Brennstoff, einschließlich eines Kraft- oder Brennstoffs, der der Definition in der ISO-Norm 8217 entspricht. Dieser Begriff schließt Mineralöl und Kraftstoff gemäß § 4 Abs. 1 Z 2 des Mineralölsteuergesetzes 1995, BGBl. Nr. 630/1994 zuletzt geändert durch BGBl. I Nr. 117/2016, ein.
+- 18. „Schiffskraftstoff“: jeder zur Verwendung auf einem Fahrzeug bestimmte bzw. auf einem Fahrzeug verwendete aus Erdöl gewonnene flüssige Kraft- oder Brennstoff, einschließlich eines Kraft- oder Brennstoffs, der der Definition in der ISO-Norm 8217 entspricht. Dieser Begriff schließt Mineralöl und Kraftstoff gemäß § 4 Abs. 1 Z 2 des Mineralölsteuergesetzes 1995, BGBl. Nr. 630/1994 zuletzt geändert durch BGBl. I Nr. 117/2016, ein;
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40212989","since":"2019-02-01","amended_by":"BGBl. II Nr. 32/2019"} -->
@@ -1462,12 +1462,13 @@ Als Übergangsmaßnahme kann der Schiffskörper bis zur vollständigen Entfernun
 § 126. Mit Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für öffentliche Wirtschaft und Verkehr über eine Schiffahrts-Verkehrsordnung für Seen und Flüsse (Seen- und Fluß-Verkehrsordnung), BGBl. Nr. 42/1990, zuletzt geändert durch BGBl. II Nr. 81/2012, außer Kraft.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR40253783","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
+<!-- {"label":"§ 127","id":"NOR40281796","since":"2026-11-13","amended_by":"BGBl. II Nr. 326/2026"} -->
 
 **Inkrafttreten**
 § 127. (1) § 34 Abs. 5 und 6, § 101 Abs. 3 und § 125 Abs. 2 treten mit dem auf die Kundmachung der Verordnung BGBl. II Nr. 46/2015 folgenden Tag in Kraft.
 (2) § 32 Abs. 1, § 77 Abs. 1 und 2, § 78 Abs. 6, § 87 Abs. 3, § 96 Abs. 6 und § 107 Abs. 1 in der Fassung des Bundesgesetzblattes BGBl. II Nr. 6/2017 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (3) Das Inhaltsverzeichnis, § 3 Abs. 3 Z 1 und 2, § 12 Abs. 3, § 30, § 46 Abs. 1 Z 4 bis 6, § 50 Abs. 3 Z 2, § 78 Abs. 1, 4 und 6, § 103 Abs. 10, § 108, die Überschrift zu § 109, § 109 Abs. 1 sowie die Anlagen 1, 2 und 3 in der Fassung des Bundesgesetzblattes BGBl. II Nr. 204/2023 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(4) Das Inhaltsverzeichnis, § 3 Abs. 2 Z 1, 4 und Abs. 4 Z 19 und 20, § 4 Abs. 4, § 6 Abs. 1 und 2 Z 2, § 9 Abs. 2, § 10 Abs. 2 und 6 bis 9, § 11 Abs. 1, § 18 Abs. 1, § 30, § 35 Abs. 3, § 37 Abs. 3 Z 5, § 39 Abs. 2, die Überschrift zu § 44, § 44 Abs. 2, § 45 Abs. 1 und 3, Die Überschrift zu § 52, § 63, § 64 Abs. 2, § 82 Abs. 1, § 86 Abs. 1 Z 5, § 87 Abs. 3, § 90 Abs. 2 Z 2 und § 96 Abs. 3 in der Fassung der Verordnung BGBl II Nr. 326/2026 treten drei Monate nach der Kundmachung in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40253784","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
