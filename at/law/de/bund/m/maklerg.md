@@ -299,13 +299,13 @@ sie haben die im § 21 Abs. 1 bezeichneten Angaben zu enthalten. Das Eingetragen
 § 33. Personalkreditvermittler ist, wer als Makler gewerbsmäßig für Kreditwerber Kreditgeschäfte (Geldkreditverträge und Gelddarlehen) im Sinn des § 1 Abs. 1 Z 3 des Bankwesengesetzes, BGBl. Nr. 532/1993 (BWG), vermittelt, die nicht durch Hypotheken sichergestellt sind.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40117824","since":"2010-06-11","amended_by":"BGBl. I Nr. 28/2010"} -->
+<!-- {"label":"§ 34","id":"NOR40278024","since":"2026-11-20","amended_by":"BGBl. I Nr. 36/2026"} -->
 
 **Wirksamkeit des Kreditvermittlungsvertrags**
 § 34. (1) Der Kreditvermittlungsvertrag ist nur rechtswirksam, wenn er schriftlich in ein und derselben Sprache verfaßt ist und ausdrücklich auf die Vermittlung eines Kredits oder eines Darlehens lautet. Eine durch den Kreditvermittler für den Kreditwerber hergestellte Übersetzung des Kreditvermittlungsvertrags oder sonstiger damit im Zusammenhang stehender Schriftstücke in eine andere Sprache muß den gesamten Text erfassen.
 (2) Der Kreditvermittlungsvertrag hat bei sonstiger Unwirksamkeit folgende Angaben zu enthalten:
 - 1. Die genaue Bezifferung der gewünschten Kredithöhe; dies ist jener Betrag, der ohne Abzüge tatsächlich an den Kreditnehmer ausbezahlt wird (Nettokredit); diese Bezifferung darf durch den ausdrücklichen Zusatz ergänzt werden, daß der Kreditwerber mit der Vermittlung des Kredits in einer geringeren als der genau bezifferten Höhe einverstanden ist; in diesem Fall ist jedoch die Kredithöhe, die zumindest vermittelt werden muß, genau zu beziffern;
-- 2. als Höchstbeträge die in § 9 Abs. 2 Z 4, 7 und 8 VKrG angeführten Angaben sowie die ziffernmäßig ausgedrückte Höchstprovision; die höchstmögliche Gesamtbelastung, aufgegliedert in die höchstmögliche Kreditbelastung und die höchstmögliche Provision;
+- 2. als Höchstbeträge die in § 20 Abs. 2 Z 3, 7 und 8 des Verbraucherkreditgesetzes 2026 – VKrG 2026, BGBl. I Nr. 36/2026, angeführten Angaben sowie die ziffernmäßig ausgedrückte Höchstprovision; die höchstmögliche Gesamtbelastung, aufgegliedert in die höchstmögliche Kreditbelastung und die höchstmögliche Provision;
 - 3. den spätesten Zeitpunkt für das Vorliegen der Kreditzusage, die Mindest- und Höchstlaufzeit des Kredits und sämtliche Bedingungen für die Kreditgewährung, die der Kreditwerber zu akzeptieren bereit ist, wie eine Zinsgleitklausel, die an objektive Maßstäbe zu binden ist (§ 6 Abs. 1 Z 5 KSchG), die Gehaltsverpfändung, die Bestellung eines Bürgen, die Ausstellung eines Blankowechsels und die Vereinbarung der Folgen des Zahlungsverzugs unter Angabe des höchstmöglichen Verzugszinssatzes.
 
 ## § 35
@@ -337,15 +337,15 @@ sie haben die im § 21 Abs. 1 bezeichneten Angaben zu enthalten. Das Eingetragen
 - 4. entgegen § 11 KSchG die Übergabe eines Orderwechsels vereinbart ist.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40117825","since":"2010-06-11","amended_by":"BGBl. I Nr. 28/2010"} -->
+<!-- {"label":"§ 39","id":"NOR40278025","since":"2026-11-20","amended_by":"BGBl. I Nr. 36/2026"} -->
 
 **Informationspflicht**
-§ 39. (1) Der Personalkreditvermittler ist verpflichtet, spätestens bei der Zuzählung des vermittelten Kredits dem Kreditwerber Namen und Anschrift des Kreditgebers mitzuteilen.
+§ 39. (1) Der Personalkreditvermittler ist verpflichtet, dem Kreditwerber Namen und Anschrift des Kreditgebers mitzuteilen, bevor der Kreditwerber durch einen Kreditvertrag oder ein Angebot gebunden ist.
 (2) Verletzt der Kreditvermittler diese Pflicht, so hat der Kreditnehmer
 - 1. dem Kreditvermittler keine Provision oder sonstigen Vergütungen und
 - 2. dem Kreditgeber die vereinbarten Zinsen und sonstigen Vergütungen nur soweit zu zahlen, als sie das Zweifache des im Zeitpunkt der Schließung des Kreditvertrages festgesetzten Basiszinssatzes nicht übersteigen.
 (3) Ist der Kreditvermittler nur auf Veranlassung des Kreditwerbers tätig geworden, so gilt der Abs. 2 Z 2 nicht. Hat infolgedessen der Kreditnehmer mehr zu zahlen, als er bei dessen Geltung zu zahlen hätte, so hat der Kreditvermittler den Kreditwerber von der Pflicht zur Zahlung dieser Mehrbeträge an den Kreditgeber zu befreien beziehungsweise dem Kreditnehmer bereits gezahlte Beträge zu vergüten.
-4) Im Übrigen treffen den Personalkreditvermittler die Informationspflichten gemäß § 136a Abs. 1a Gewerbeordnung 1994.
+(4) Weitergehende den Personalkreditvermittler treffende Informationspflichten bleiben unberührt.
 (5) Die Rechtsbeziehungen zwischen dem Kreditgeber und dem Kreditvermittler bleiben davon unberührt.
 
 ## § 40
