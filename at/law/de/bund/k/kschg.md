@@ -325,14 +325,14 @@ zu erfolgen.
 (2) Hat der Dienstgeber dem Unternehmer oder einem Dritten auf Grund einer entgegen dem Abs. 1 abgetretenen Lohn- oder Gehaltsforderung Beträge mit der Wirkung gezahlt, daß er von der Lohn- oder Gehaltsforderung des Verbrauchers befreit worden ist, so hat der Verbraucher an den Unternehmer einen Anspruch auf Ersatz dieses Betrages, soweit nicht der Unternehmer beweist, daß der Verbraucher durch die Abtretung oder die Bezahlung der Lohn- oder Gehaltsforderung von einer Schuld befreit worden ist.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR40279528","since":"2026-10-01","amended_by":"BGBl. I Nr. 59/2026"} -->
+<!-- {"label":"§ 13a","id":"NOR40279529","since":"2026-11-20","amended_by":"BGBl. I Nr. 59/2026"} -->
 
 **Verbraucherverträge mit Auslandsbezug**
 § 13a. (1) Haben die Parteien eines Verbrauchervertrags mit Auslandsbezug das Recht eines Staates gewählt, der nicht Vertragsstaat des EWR-Abkommens ist, so ist diese Rechtswahl für die Beurteilung
-- 1. der Gültigkeit und der Folgen der Ungültigkeit einer Vertragsbestimmung, die nicht eine der beiderseitigen Hauptleistungen festlegt,
-- 2. der Folgen einer unklar und unverständlich abgefaßten Vertragsbestimmung und
+- 1. der Gültigkeit und der Folgen der Ungültigkeit einer Vertragsbestimmung, die nicht eine der beiderseitigen Hauptleistungen festlegt und
+- 2. der Folgen einer unklar und unverständlich abgefaßten Vertragsbestimmung
 (Anm.: Z 3 aufgehoben durch Art. 2 Z 4, BGBl. I Nr. 59/2026)
-- 4. des Schutzes bei Verbraucherkreditverträgen und anderen Formen der Kreditierung im Sinn der Richtlinie 2008/48/EG
+(Anm.: Z 4 aufgehoben durch Art. 4 Z 1, BGBl. I Nr. 36/2026)
 insoweit unbeachtlich, als das gewählte Recht für den Verbraucher nachteiliger ist als das Recht, das ohne die Rechtswahl maßgebend wäre. Dies gilt nur, wenn ohne die Rechtswahl das Recht eines Staates anzuwenden wäre, der Vertragsstaat des EWR-Abkommens ist.
 (2) § 6 und die §§ 864a und 879 Abs. 3 ABGB sind zum Schutz des Verbrauchers ohne Rücksicht darauf anzuwenden, welchem Recht der Vertrag unterliegt, wenn dieser im Zusammenhang mit einer in Österreich entfalteten, auf die Schließung solcher Verträge gerichteten Tätigkeit des Unternehmers oder der von ihm hiefür verwendeten Personen zustande gekommen ist.
 
