@@ -45,12 +45,12 @@ language_status: "official"
 - 22. Werbe- und Ankündigungseinrichtungen von Wählergruppen, die sich an der Wahlwerbung für die Wahl zu einem allgemeinen Vertretungskörper oder zu den satzungsgebenden Organen einer gesetzlichen beruflichen Vertretung, für die Wahl zum Europäischen Parlament, des Bundespräsidenten oder für Volksabstimmungen, Volksbegehren und Volksbefragungen auf Grund landes- oder bundesgesetzlicher Vorschriften beteiligen, innerhalb von sechs Wochen vor dem Wahltag oder dem Tag der Volksabstimmung, der Volksbefragung oder des Volksbegehrens bis spätestens zwei Wochen danach.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40028941","since":"2025-12-30","amended_by":"LGBl. Nr. 106/2025"} -->
+<!-- {"label":"§ 2","id":"LBG40029790","since":"2026-11-24","amended_by":"LGBl. Nr. 79/2026"} -->
 
 **§ 2**
 **Begriffsbestimmungen**
 (1) Bauwerke oder Bauten sind Anlagen, die mit dem Boden in Verbindung stehen und zu deren fachgerechter Herstellung bautechnische Kenntnisse erforderlich sind.
-(2) Gebäude sind überdeckte, allseits oder überwiegend umschlossene Bauwerke, die von Personen betreten werden können. Folientunnel gelten nicht als Gebäude.
+(2) Gebäude sind überdeckte, allseits oder überwiegend umschlossene Bauwerke, die von Personen betreten werden können. Folientunnel gelten nicht als Gebäude. Davon abweichend gilt für die Bestimmungen des 6. und 6a. Abschnitts, sowie der §§ 39 und 40a der Burgenländischen Bauverordnung 2008 - Bgld. BauVO 2008, LGBl. Nr. 63/2008, in der Fassung der Verordnung LGBl. Nr. 75/2026, dass ein Gebäude eine Konstruktion mit Dach und Wänden ist, deren Raumklima unter Einsatz von Energie konditioniert wird.
 (3) (Anm: entfallen mit LGBl. Nr. 53/2008)
 (4) Bauvorhaben sind die Errichtung, die Änderung oder der Abbruch von Bauwerken und damit im Zusammenhang stehende Maßnahmen, die baupolizeiliche Interessen berühren, sowie Niveauänderungen im Bauland, wenn diese die Höhe von 1m und eine Fläche von 100 m² überschreiten.
 (5) Ein Baugrundstück besteht aus einem Grundstück oder mehreren Grundstücken, die für Bauvorhaben vorgesehen und geeignet sind.
@@ -71,6 +71,21 @@ language_status: "official"
 (17) Salzgradient-Energie ist Energie, die durch den Unterschied im Salzgehalt zwischen zwei Flüssigkeiten, beispielsweise Süßwasser und Salzwasser, erzeugt wird.
 (18) Beschleunigungsgebiet für erneuerbare Energie bezeichnet ein mit Verordnung gemäß § 22g Bgld. RPG 2019 ausgewiesenes Gebiet für erneuerbare Energien im Sinne des Art. 15c Abs. 1 der Richtlinie (EU) 2018/2001 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen, ABl. Nr. L 328 vom 21.12.2018 S. 82, in der Fassung der Richtlinie (EU) 2023/2413, ABl. Nr. L 77 vom 31.10.2023 S. 1.
 (19) Energiespeicher am selben Standort bezeichnet eine Kombination aus einer Energiespeicheranlage und einer Anlage zur Erzeugung von erneuerbarer Energie, die an denselben Netzanschlusspunkt angeschlossen sind.
+(20) Gebäudekomponente ist ein gebäudetechnisches System oder eine Komponente der Gebäudehülle, wobei die Gebäudehülle die integrierten Komponenten eines Gebäudes, die dessen Innenbereich von der Außenumgebung trennen, ist.
+(21) Gebäudeteil ist ein Gebäudeabschnitt, eine Etage oder eine Wohnung innerhalb eines Gebäudes, der oder die für eine gesonderte Nutzung ausgelegt ist oder hierfür umgebaut wurde.
+(22) Wohngebäude sind Gebäude, die ganz oder überwiegend zum ganzjährigen Wohnen bestimmt sind. Alle anderen Gebäude sind Nichtwohngebäude.
+(23) Renovierungspass ist ein maßgeschneiderter Fahrplan für die umfassende Renovierung eines bestimmten Gebäudes in einer Höchstzahl von Schritten, durch die die Gesamtenergieeffizienz des Gebäudes erheblich verbessert wird.
+(24) Umfassende Renovierung ist eine Renovierung im Einklang mit dem Grundsatz Energieeffizienz an erster Stelle und mit Schwerpunkt auf den wesentlichen Gebäudekomponenten, durch die ein Gebäude oder ein Gebäudeteil vor dem 1. Jänner 2030 zu einem Niedrigstenergiegebäude und ab dem 1. Jänner 2030 zu einem Nullemissionsgebäude umgebaut wird.
+(25) Umfassende Renovierung in mehreren Stufen ist eine umfassende Renovierung, die in einer Höchstzahl von Schritten gemäß einem Renovierungspass durchgeführt wird.
+(26) Niedrigstenergiegebäude ist ein Gebäude mit einer sehr hohen, nach Anhang I der Richtlinie (EU) 2024/1275 bestimmten Gesamtenergieeffizienz, die nicht schlechter ist als das nach Art. 6 Abs. 2 dieser Richtlinie gemeldete kostenoptimale Niveau, und bei dem der fast bei Null liegende oder sehr geringe Energiebedarf zu einem ganz wesentlichen Teil durch Energie aus erneuerbaren Quellen - einschließlich Energie aus erneuerbaren Quellen, die am Standort erzeugt wird oder Energie aus erneuerbaren Quellen, die in der Nähe erzeugt wird - gedeckt wird.
+(27) Nullemissionsgebäude ist ein Gebäude mit einer sehr hohen, nach Anhang I der Richtlinie (EU) 2024/1275 bestimmten Gesamtenergieeffizienz, das nach Art. 11 dieser Richtlinie keine Energie oder eine sehr geringe Energiemenge benötigt, keine CO2-Emissionen aus fossilen Brennstoffen am Standort verursacht und keine oder eine sehr geringe Menge an betriebsbedingten Treibhausgasemissionen verursacht.
+(28) Lebenszyklus-Treibhauspotenzial ist ein Indikator zur Quantifizierung des Treibhauspotenzials eines Gebäudes während seines gesamten Lebenszyklus.
+(29) Ladepunkt ist ein Ladepunkt im Sinne des Art. 2 Nr. 48 der Verordnung (EU) 2023/1804 des Europäischen Parlaments und des Rates.
+(30) Vorverkabelung sind alle Maßnahmen, die erforderlich sind, um die Errichtung von Ladepunkten zu ermöglichen, einschließlich Datenübertragung, Kabelwege und soweit erforderlich Stromzähler.
+(31) Gesamtenergieeffizienz eines Gebäudes ist die berechnete oder erfasste Energiemenge, die benötigt wird, um den Energiebedarf im Rahmen der üblichen Nutzung des Gebäudes wie Heizung, Kühlung, Lüftung, Warmwasserbereitung für den häuslichen Gebrauch und Beleuchtung zu decken.
+(32) Mindestvorgaben für die Gesamtenergieeffizienz sind Vorschriften, nach denen bestehende Gebäude im Rahmen eines größeren Renovierungsplans für einen Gebäudebestand oder bei einem Auslösepunkt auf dem Markt, wie etwa Verkauf, Vermietung, Schenkung oder Nutzungsänderung im Gebäude- oder Grundstückkataster, innerhalb eines Zeitraums oder zu einem bestimmten Zeitpunkt eine Anforderung an die Gesamtenergieeffizienz erfüllen müssen, wodurch die Renovierung bestehender Gebäude ausgelöst wird.
+(33) Größere Renovierung ist eine Renovierung, bei der mehr als 25% der Oberfläche der Gebäudehülle einer Renovierung unterzogen werden, es sei denn die Gesamtkosten der Renovierung der Gebäudehülle und der gebäudetechnischen Systeme betragen weniger als 25% des Gebäudewerts, wobei der Wert des Grundstücks, auf dem das Gebäude errichtet wurde, nicht mitgerechnet wird.
+(34) Auch sonstige in diesem Gesetz und in den darauf verweisenden Materiengesetzen des Landes verwendete Begriffe sind, soweit sie in der Richtlinie (EU) 2024/1275 über die Gesamtenergieeffizienz von Gebäuden, ABl. L 2024/1275, 8.5.2024, vorkommen, im Sinne dieser Richtlinie zu verstehen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"LBG40020727","since":"2019-04-11","amended_by":"LGBl. Nr. 29/2019"} -->
@@ -310,12 +325,12 @@ Im Bauverfahren werden folgende Arten von Bauvorhaben unterschieden:
 - 14. Vorhaben, die in Entsprechung eines behördlichen Auftrages ausgeführt werden und die Immissionen bei den Nachbarn nicht nachteilig beeinflussen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40027450","since":"2024-12-19","amended_by":"LGBl. Nr. 97/2024"} -->
+<!-- {"label":"§ 17","id":"LBG40029791","since":"2026-11-24","amended_by":"LGBl. Nr. 79/2026"} -->
 
 **§ 17**
 **Bewilligungsverfahren**
 (1) Für Bauvorhaben sowie Verwendungszweckänderungen, sofern sie nicht geringfügig sind (§ 16), ist vor Baubeginn bei der Baubehörde nach Maßgabe der folgenden Absätze um Baubewilligung anzusuchen.
-(2) Der Bauwerber hat bei der Baubehörde ein von ihm unterfertigtes schriftliches Ansuchen, um Baubewilligung einzubringen und gleichzeitig auf den Plänen die unterfertigten Zustimmungserklärungen (Angabe des Namens und Datums der Unterfertigung) der Eigentümer jener Grundstücke, die von den Fronten des Baues weniger als 15 m entfernt sind (§ 21 Abs. 1 Z 3), und die für die baupolizeiliche Beurteilung des Bauvorhabens erforderlichen Unterlagen vorzulegen. Dazu gehören jedenfalls Baupläne (Lageplan 1 : 200 oder 1 : 500; Grundrisse, Ansichten und Querschnitte 1 : 100 oder 1 : 50) und Baubeschreibung, in der der vorgesehene Verwendungszweck anzugeben ist, in jeweils dreifacher Ausfertigung, ein letztgültiger Grundbuchsauszug (nicht älter als sechs Monate), ein Verzeichnis der Eigentümer jener Grundstücke, die von den Fronten des Baues weniger als 15 m entfernt sind, ein ausgefülltes Datenblatt für das Gebäude- und Wohnungsregister im Sinne der Anlage zum Bundesgesetz über das Gebäude- und Wohnungsregister (GWR-Gesetz), BGBl. I Nr. 9/2004, in der Fassung des Bundesgesetzes BGBl. I Nr. 1/2013, und ein Energieausweis. Die Baubehörde kann erforderlichenfalls weitere Unterlagen abverlangen oder einfache Zeichnungen oder Beschreibungen für ausreichend befinden. Die Zustimmung der Miteigentümer ist dann nicht erforderlich, wenn es sich um Zu- oder Umbauten innerhalb eines Wohnungseigentumsobjekts im Sinne des § 2 Abs. 2 des Wohnungseigentumsgesetzes 2002, BGBl. I Nr. 70, in der Fassung des Gesetzes BGBl. I Nr. 124/2006, handelt.
+(2) Der Bauwerber hat bei der Baubehörde ein von ihm unterfertigtes schriftliches Ansuchen, um Baubewilligung einzubringen und gleichzeitig auf den Plänen die unterfertigten Zustimmungserklärungen (Angabe des Namens und Datums der Unterfertigung) der Eigentümer jener Grundstücke, die von den Fronten des Baues weniger als 15 m entfernt sind (§ 21 Abs. 1 Z 3), und die für die baupolizeiliche Beurteilung des Bauvorhabens erforderlichen Unterlagen vorzulegen. Dazu gehören jedenfalls Baupläne (Lageplan 1 : 200 oder 1 : 500; Grundrisse, Ansichten und Querschnitte 1 : 100 oder 1 : 50) und Baubeschreibung, in der der vorgesehene Verwendungszweck anzugeben ist, in jeweils dreifacher Ausfertigung, ein letztgültiger Grundbuchsauszug (nicht älter als sechs Monate), ein Verzeichnis der Eigentümer jener Grundstücke, die von den Fronten des Baues weniger als 15 m entfernt sind, ein ausgefülltes Datenblatt für das Gebäude- und Wohnungsregister im Sinne der Anlage zum Bundesgesetz über das Gebäude- und Wohnungsregister (GWR-Gesetz), BGBl. I Nr. 9/2004, in der Fassung des Bundesgesetzes BGBl. I Nr. 1/2013, und ein Energieausweis. Bei Bauvorhaben, die der Durchführung eines Schrittes einer umfassenden Renovierung in mehreren Stufen dienen, haben die Bauunterlagen den Renovierungspass zu umfassen. Die Pflicht zur Vorlage des Renovierungspasses entfällt, soweit dieser nach den Bestimmungen des 6a. Abschnittes der Bgld. BauVO 2008 in der Renovierungspassdatenbank enthalten ist. Die Baubehörde kann erforderlichenfalls weitere Unterlagen abverlangen oder einfache Zeichnungen oder Beschreibungen für ausreichend befinden. Die Zustimmung der Miteigentümer ist dann nicht erforderlich, wenn es sich um Zu- oder Umbauten innerhalb eines Wohnungseigentumsobjekts im Sinne des § 2 Abs. 2 des Wohnungseigentumsgesetzes 2002, BGBl. I Nr. 70, in der Fassung des Gesetzes BGBl. I Nr. 124/2006, handelt.
 Ein Energieausweis ist in folgenden Fällen nicht erforderlich:
 - 1. bei Gebäuden, die nur frostfrei gehalten werden, dh. mit einer Raumtemperatur von nicht mehr als + 5°, sowie nichtkonditionierte Gebäude,
 - 2. bei provisorischen Gebäuden mit einer Nutzungsdauer bis einschließlich zwei Jahren,
@@ -591,12 +606,12 @@ Eine Nichtigerklärung ist nur zulässig:
 - 2. in allen übrigen Fällen innerhalb von vier Wochen nach Baubeginn.
 
 ## § 34
-<!-- {"label":"§ 34","id":"LBG40020744","since":"2019-04-11","amended_by":"LGBl. Nr. 29/2019"} -->
+<!-- {"label":"§ 34","id":"LBG40029792","since":"2026-11-24","amended_by":"LGBl. Nr. 79/2026"} -->
 
 **§ 34**
 **Strafen**
 (1) Eine Verwaltungsübertretung begeht, wer
-- 1. als Bauwerber, Eigentümer bzw. Nutzungsberechtigter von Grundstücken oder Bauten oder als Planverfasser, Bausachverständiger, Bauführer oder Aussteller von Energieausweisen gegen dieses Gesetz verstößt, den auf Grund dieses Gesetzes erlassenen Verordnungen oder Entscheidungen zuwiderhandelt oder diesen rechtswidrigen Zustand aufrecht erhält oder
+- 1. als Bauwerber, Eigentümer bzw. Nutzungsberechtigter von Grundstücken oder Bauten oder als Planverfasser, Bausachverständiger, Bauführer, Aussteller von Energieausweisen oder Renovierungspässen gegen dieses Gesetz verstößt, den auf Grund dieses Gesetzes erlassenen Verordnungen oder Entscheidungen zuwiderhandelt oder diesen rechtswidrigen Zustand aufrecht erhält oder
 - 2. als Bauwerber, Eigentümer bzw. Nutzungsberechtigter von Grundstücken oder Bauten trotz Aufforderung der Baubehörde gemäß § 26 Abs. 2 ein bewilligungspflichtiges Bauvorhaben ohne Baubewilligung ausgeführt hat oder ausführt, von einer Baubewilligung wesentlich abgewichen ist oder abweicht, die Herstellung des rechtmäßigen Zustandes unterlässt oder diesen rechtswidrigen Zustand aufrecht erhält.
 (2) Diese Übertretungen werden mit Geldstrafe bis zu 22.000 Euro, im Falle der Uneinbringlichkeit mit Arrest bis zu sechs Wochen bestraft, sofern die Tat nicht mit strafgerichtlicher Strafe bedroht ist.
 (3) Hat der Täter vorsätzlich gehandelt oder ist er schon wiederholt wegen Übertretungen dieses Gesetzes bestraft worden, kann unter Berücksichtigung der Verhältnismäßigkeit mit der Strafe gleichzeitig der Verfall jener Baustoffe, Werkzeuge und Baueinrichtungen ausgesprochen werden, die Gegenstand oder Mittel der Übertretung waren.
@@ -605,7 +620,7 @@ Eine Nichtigerklärung ist nur zulässig:
 (6) Die Strafgelder fließen der Gemeinde zu, in der die Übertretung begangen wurde.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40029489","since":"2026-07-02","amended_by":"LGBl. Nr. 51/2026"} -->
+<!-- {"label":"§ 35","id":"LBG40029793","since":"2026-11-24","amended_by":"LGBl. Nr. 79/2026"} -->
 
 **§ 35**
 **Inkrafttreten und Übergangsbestimmungen**
@@ -631,17 +646,25 @@ Eine Nichtigerklärung ist nur zulässig:
 (17) Das Inhaltsverzeichnis, § 1 Abs. 2, § 2 Abs. 4 und 14 bis 17, §§ 18b, 18c und 36 Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 19/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (18) Das Inhaltsverzeichnis, § 2 Abs. 18 und 19, die Überschrift des § 18b, §§ 18c und 18d in der Fassung des Gesetzes LGBl. Nr. 106/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (19) § 4 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 51/2026 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(20) In der Fassung des Gesetzes LGBl. Nr. 79/2026 sind auf Bauverfahren, die bereits am
+- 1. 31. Dezember 2026 anhängig sind, die Bestimmungen des § 34f Abs. 2 Z 1 Bgld. BauVO 2008,
+- 2. 31. Dezember 2027 anhängig sind, die Bestimmungen des § 34f Abs. 2 Z 2 Bgld. BauVO 2008,
+- 3. 31. Dezember 2029 anhängig sind, die Bestimmungen des § 34f Abs. 2 Z 3 und 4 Bgld. BauVO 2008,
+nicht anzuwenden.
+(21) § 2 Abs. 2 und 20 bis 34, § 17 Abs. 2, § 34 Abs. 1 sowie § 36 Abs. 3, 3a und 6 in der Fassung des Gesetzes LGBl. Nr. 79/2026 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 36
-<!-- {"label":"§ 36","id":"LBG40027882","since":"2025-05-13","amended_by":"LGBl. Nr. 19/2025"} -->
+<!-- {"label":"§ 36","id":"LBG40029794","since":"2026-11-24","amended_by":"LGBl. Nr. 79/2026"} -->
 
 **§ 36**
 **Umsetzungs- und Informationsverfahrenshinweis**
 (1) Die Burgenländische Baugesetz-Novelle 2008, LGBl. Nr. 53/2008 dient der Umsetzung der Richtlinie 2002/91/EG über die Gesamtenergieeffizienz von Gebäuden, ABl. Nr. L 001 vom 16. 12. 2002 S. 65, und wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EWG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften, ABl. Nr. L 204 vom 21. 07. 1998 S. 37, in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 05. 08. 1998 S. 18, und der Richtlinie 2006/96/EG, ABl. Nr. L 363 vom 20. 12. 2006 S. 81, der Europäischen Kommission notifiziert (Notifikationsnummer 2007/0538/A).
 (2) Die Burgenländische Baugesetz-Novelle 2012, LGBl. Nr. 11/2013, dient der Umsetzung der Richtlinie 2010/31/EU des Europäischen Rates und des Rates vom 19. Mai 2010 über die Gesamtenergieeffizienz von Gebäuden (Neufassung), ABl. Nr. L 153 vom 18.06.2010 und wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EWG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften, ABl. Nr. L 204 vom 21.07.1998 S. 37, in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 05.08.1998 S. 18, und der Richtlinie 2006/96/EG, ABl. Nr. L 363 vom 20.12.2006 S. 81, der Europäischen Kommission notifiziert (Notifikationsnummer 2012/490/A).
-(3) Die Novelle zum Burgenländischen Baugesetz 1997, LGBl. Nr. 29/2019, wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, der Kommission notifiziert (Notifikationsnummer 2018/602/A).
+(3) Die Novelle zum Burgenländischen Baugesetz 1997, LGBl. Nr. 29/2019, dient der Umsetzung der Richtlinie 2018/844/EU zur Änderung der Richtlinie 2010/31/EU über die Gesamtenergieeffizienz von Gebäuden und der Richtlinie 2012/27/EU über Energieeffizienz, ABl. Nr. L 328 vom 19.06.2018 S. 75 und wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, der Kommission notifiziert (Notifikationsnummer 2018/602/A).
+(3a) Die Novelle zum Burgenländischen Baugesetz 1997, LGBl. Nr. 42/2022, dient der Umsetzung der Richtlinie (EU) 2018/2001/EU zur Förderung der Nutzung von Energie aus erneuerbaren Quellen, ABl. Nr. L 328 vom 21.12.2018 S. 82.
 (4) Die Novelle zum Burgenländischen Baugesetz 1997, LGBl. Nr. 11/2024, dient der Umsetzung der Richtlinie 2012/18/EU zur Beherrschung der Gefahren schwerer Unfälle mit gefährlichen Stoffen, zur Änderung und anschließenden Aufhebung der Richtlinie 96/82/EG, ABl. Nr. L 197 vom 24.07.2012 S. 1.
 (5) Die Novelle zum Burgenländischen Baugesetz 1997, LGBl. Nr. 19/2025, dient der Umsetzung der Richtlinie (EU) 2018/2001 des Europäischen Parlaments und des Rates zur Förderung der Nutzung von Energie aus erneuerbaren Quellen, ABl. Nr. L 328 vom 21.12.2018 S. 82, zuletzt geändert durch die Richtlinie (EU) 2023/2413, ABl. Nr. L 77 vom 31.10.2023 S. 1.
+(6) Die Novelle zum Burgenländischen Baugesetz 1997, LGBl. Nr. 79/2026, dient der Umsetzung der Richtlinie (EU) 2024/1275 über die Gesamtenergieeffizienz von Gebäuden, ABl. L 2024/1275, 8.5.2024.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40014194","since":"2013-01-01","amended_by":"LGBl. Nr. 11/2013"} -->

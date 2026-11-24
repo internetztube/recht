@@ -45,7 +45,7 @@ language_status: "official"
 (3) Bei Anlagen gemäß Abs. 2, die nach gewerberechtlichen, abfallrechtlichen oder elektrizitätsrechtlichen Vorschriften des Bundes einer Genehmigung unterliegen, beschränkt sich der Anwendungsbereich auf die Bestimmungen über das Inverkehrbringen von Feuerungsanlagen bis 400 kW Nennwärmeleistung und die Überprüfung von Heizungsanlagen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40024974","since":"2022-09-29","amended_by":"LGBl. Nr. 71/2022"} -->
+<!-- {"label":"§ 3","id":"LBG40029803","since":"2026-11-24","amended_by":"LGBl. Nr. 79/2026"} -->
 
 **§ 3**
 **Begriffsbestimmungen**
@@ -98,6 +98,7 @@ language_status: "official"
   - a) aus Erdöl gewonnene flüssige Kraft- oder Brennstoffe der KN-Codes 2710 19 25, 2710 19 29, 2710 19 47, 2710 19 48, 2710 20 17 oder 2710 20 19; oder
   - b) aus Erdöl gewonnene flüssige Kraft- oder Brennstoffe, bei deren Destillation bei 250°C nach der ASTM-D86-Methode weniger als 65 Volumenprozent (einschließlich Verluste) und bei 350°C mindestens 85 Volumenprozent (einschließlich Verluste) übergehen;
 - 23. Gasturbine: jede rotierende Maschine, die thermische Energie in mechanische Arbeit umwandelt und hauptsächlich aus einem Verdichter, aus einer Brennkammer, in der Brennstoff zur Erhitzung des Arbeitsmediums oxidiert wird, und aus einer Turbine besteht; darunter fallen Gasturbinen mit offenem Kreislauf, kombinierte Gas- und Dampfturbinen sowie Gasturbinen mit Kraft-Wärme-Kopplung, alle jeweils mit und ohne Zusatzfeuerung;
+- 23a. Gesamtenergieeffizienz eines Gebäudes: die berechnete oder erfasste Energiemenge, die benötigt wird, um den Energiebedarf im Rahmen der üblichen Nutzung des Gebäudes wie Heizung, Kühlung, Lüftung, Warmwasserbereitung für den häuslichen Gebrauch und Beleuchtung zu decken;
 - 24. Händlerin oder Händler: eine Einzelhändlerin oder ein Einzelhändler oder jede andere Person, die Feuerungsanlagen oder Klimaanlagen an Endverbraucherinnen oder Endverbraucher verkauft, vermietet, zum Ratenkauf anbietet oder ausstellt;
 - 24a. Heizgeräte: Geräte bestehend aus einem oder mehreren Wärmeerzeugern, womit Nutzwärme (Raumwärme oder Warmwasser) erzeugt wird; dazu zählen Einzelraumheizgerät, Raumheizgerät, Kombi-Heizgerät, Warmwasserbereiter oder Wärmepumpe;
 - 25. Heizkessel: die kombinierte Einheit aus Kessel und Brenner zur Abgabe der Verbrennungswärme an Wärmeträger;
@@ -108,15 +109,16 @@ language_status: "official"
 - 28b. Holzgas: ein aus Holz durch Pyrolyse oder Vergasung (Teilverbrennung unter Luftmangel) erzeugtes brennbares Gas;
 - 29. Inbetriebnahme: die erstmalige bestimmungsgemäße Verwendung einer von diesem Gesetz erfassten Heizungsanlage oder Klimaanlage in Österreich, einem anderen EU-Mitgliedstaat, einem anderen EWR-Vertragsstaat oder in der Schweiz oder einem anderen gleichgestellten Staat;
 - 30. Inverkehrbringen: die erstmalige entgeltliche oder unentgeltliche Bereitstellung eines Heizgeräts oder einer Klimaanlage oder eines jeweiligen Bauteils davon auf dem Gemeinschaftsmarkt zur Verteilung oder zur Verwendung in der Gemeinschaft, wobei die Vertriebsmethode ohne Belang ist;
-- 31. (Anm.: entfallen mit LGBl. Nr. 70/2021)
+- 31. Kälteerzeuger: der Teil einer Klimaanlage, der Nutzkälte erzeugt;
 - 32. Klimaanlagen: eine Kombination von Bauteilen, die für eine Form der Raumluftbehandlung erforderlich sind, durch die die Temperatur geregelt wird;
 - 32a. Kombi-Heizgeräte: Raumheizgeräte mit einem Wärmeerzeuger, die dazu entworfen sind, zusätzlich Wärme zur Bereitung von warmem Trink- oder Sanitärwasser mit einem bestimmten Temperaturniveau, in einer bestimmten Menge und einem bestimmten Durchfluss innerhalb bestimmter Zeiträume bereitzustellen, und die an eine externe Trink- oder Sanitärwasserzufuhr angeschlossen sind;
 - 33. Lieferantin oder Lieferant: die Herstellerin oder der Hersteller oder deren oder dessen Vertreterin oder Vertreter in der Europäischen Union oder die Importeurin oder der Importeur, die oder der die Heizungsanlage oder Klimaanlage in der Europäischen Union in Verkehr bringt oder in Betrieb nimmt; in Ermangelung dessen gilt jede natürliche oder juristische Person als Lieferantin oder Lieferant, die durch dieses Gesetz erfasste Heizungsanlagen oder Klimaanlagen in Verkehr bringt oder in Betrieb nimmt;
 - 34. Luftschadstoffe: Stoffe, die Veränderungen der natürlichen Zusammensetzung der Luft durch Partikel, Gase, Geruchstoffe oder Aerosole bewirken;
+- 34a. Lüftungsanlagen: gebäudetechnische Systeme, die auf natürliche oder mechanische Weise Außenluft in einen Raum einbringen;
 - 35. mittelgroße Feuerungsanlage: Feuerungsanlage mit einer Brennstoffwärmeleistung von mindestens 1 MW und weniger als 50 MW, unabhängig von der Art des verwendeten Brennstoffs;
 - 36. Motor: ein Gasmotor, Dieselmotor oder Zweistoffmotor;
 - 37. Nennlast: der Betrieb der Feuerungsanlage bei Nennwärmeleistung;
-- 38. Nennleistung: die maximale Wärmeleistung oder Kälteleistung eines Wärmeerzeugers (zB eines Heizkessels oder einer Wärmepumpe) oder einer Klimaanlage in Kilowatt (kW), welche von der Herstellerin oder vom Hersteller für den kontinuierlichen Betrieb, bei Einhaltung des von ihr oder ihm angegebenen Wirkungsgrads, berechnet, angegeben und garantiert wird;
+- 38. Nennleistung: die maximale Wärme- oder Kälteleistung in kW, die vom Hersteller für den kontinuierlichen Betrieb angegeben und garantiert wird, bei Einhaltung des von ihm vorgegebenen Wirkungsgrads;
 - 39. Nennwärmeleistung (Pn): die höchste für den Betrieb der Feuerungsanlage (Nennlast) vorgesehene Wärmeleistung (Höchstleistung bei Dauerbetrieb); dies entspricht der Nennleistung bei Wärmeerzeugern;
 - 40. Niedertemperatur-Heizkessel: ein Heizkessel, der kontinuierlich mit einer Eintrittstemperatur von 35° bis 40° Celsius funktionieren kann und in dem es unter bestimmten Umständen zur Kondensation kommen kann; hierunter fallen auch Brennwertkessel für flüssige Brennstoffe;
 - 41. NMHC-Emissionen: die Summe der Emissionen gasförmiger organischer Verbindungen, berechnet und angegeben als elementarer Kohlenstoff, abzüglich des Anteils an Methan;
@@ -643,18 +645,14 @@ Die Behörde hat zu prüfen, ob dem jeweiligen Auftrag oder Verbot entsprochen w
 (5) Die Überwachungsstelle hat die von der Betreiberin oder dem Betreiber der Anlage bekannt gegebenen oder von der Anlagenerrichterin oder vom Anlagenerrichter in Formularen erfassten Daten unter Angabe von Art und Standort der Anlage sowie Name und Anschrift der Betreiberin oder des Betreibers (Anlagendatenblatt) und die von ihr erhobenen Daten in der Anlagendatenbank zu erfassen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"LBG40023959","since":"2021-09-29","amended_by":"LGBl. Nr. 70/2021"} -->
+<!-- {"label":"§ 34","id":"LBG40029804","since":"2026-11-24","amended_by":"LGBl. Nr. 79/2026"} -->
 
 **§ 34**
 **Unabhängiges Kontrollsystem**
-(1) Die Landesregierung als Unabhängige Kontrollstelle hat ein unabhängiges Kontrollsystem zum Zweck der Beurteilung
-- 1. des Wirkungsgrades des Wärmeerzeugers im Verhältnis zum Heizbedarf des Gebäudes bei Heizungsanlagen mit mehr als 70 kW Nennleistung, die Wärmeerzeuger gemäß § 3 Z 56a beinhalten (§ 36a Abs. 1),
-- 2. des Wirkungsgrades und der Anlagendimensionierung im Verhältnis zum Kühlbedarf des Gebäudes bei Klimaanlagen mit mehr als 70 kW Nennleistung (§ 36a Abs. 2) und
-- 3. des Wirkungsgrades und der Anlagendimensionierung im Verhältnis zum Kühl- und Heizbedarf des Gebäudes bei Heizungs- und Klimaanlagen mit mehr als 70 kW Nennleistung, die Wärmepumpen beinhalten (§ 36a Abs. 3),
-einzurichten.
-(2) Die Prüfberechtigten gemäß § 37 haben der Unabhängigen Kontrollstelle bis zum 10. eines jeden Monats eine Ausfertigung der Inspektionsberichte für Feuerungsanlagen mit einer Nennleistung von mehr als 70 kW (§ 25) und Klimaanlagen und Wärmepumpen mit einer Nennleistung von jeweils mehr als 70 kW (§ 35) zu übermitteln, die im Vormonat erstellt wurden. Dies hat in elektronischer Form per E-Mail oder über die Anlagendatenbank zu erfolgen.
+(1) Die Landesregierung als Unabhängige Kontrollstelle hat ein unabhängiges Kontrollsystem zum Zweck der Beurteilung der Energieeffizienz von Heizungs-, Klima- und Lüftungsanlagen sowie Kombinationen daraus einzurichten.
+(2) Die Prüfberechtigten gemäß § 37 haben der Unabhängigen Kontrollstelle bis zum 10. eines jeden Monats eine Ausfertigung der Inspektionsberichte gemäß § 36a Abs. 5 für Heizungs-, Klima- und Lüftungsanlagen sowie Kombinationen daraus von jeweils mehr als 70 kW, die im Vormonat erstellt wurden, zu übermitteln. Dies hat in elektronischer Form per E-Mail oder über die Anlagendatenbank zu erfolgen.
 (3) Auf Verlangen der Unabhängigen Kontrollstelle haben die Überwachungsstelle und die Prüfberechtigten gemäß § 37 notwendige Informationen bekanntzugeben oder Unterlagen zu übermitteln.
-(4) Die Unabhängige Kontrollstelle hat im Rahmen von Stichproben mindestens 0,1% der jährlich gemäß Abs. 2 zu übermittelnden Prüfberichte einer Überprüfung zu unterziehen. Die Vorgaben nach Anhang II der Richtlinie 2010/31/EU sind zu beachten.
+(4) Die Unabhängige Kontrollstelle hat im Rahmen von Stichproben mindestens 0,1% der jährlich gemäß Abs. 2 zu übermittelnden Prüfberichte einer Überprüfung zu unterziehen. Die Vorgaben nach Anhang VI der Richtlinie (EU) 2024/1275 über die Gesamtenergieeffizienz von Gebäuden sind zu beachten.
 (5) Die Unabhängige Kontrollstelle kann sich für die Kontrollaufgaben (Stichprobenkontrollen) gemäß Abs. 4 auch nichtamtlicher Sachverständiger bedienen.
 (6) Der Unabhängigen Kontrollstelle ist zur Wahrnehmung der ihr übertragenen Aufgaben ein darauf beschränkter Online-Zugriff auf die Anlagendatenbank (§ 48) einzuräumen. Die Verarbeitung der Daten darf nur unter Einhaltung der datenschutzrechtlichen Bestimmungen erfolgen.
 
@@ -709,46 +707,37 @@ einzurichten.
 (2) § 32 Abs. 1 erster Satz, Abs. 2, 3, Abs. 5 bis 6, 8 Z 1, 2 und 4 und Abs. 9 gelten sinngemäß.
 
 ## § 36a
-<!-- {"label":"§ 36a","id":"LBG40023977","since":"2021-09-29","amended_by":"LGBl. Nr. 70/2021"} -->
+<!-- {"label":"§ 36a","id":"LBG40029805","since":"2026-11-24","amended_by":"LGBl. Nr. 79/2026"} -->
 
 **6a. Abschnitt**
 **Inspektion der Energieeffizienz von Anlagen**
 **§ 36a**
-**Inspektion der Energieeffizienz von Heizungs- und Klimaanlagen**
-(1) Bei Heizungsanlagen mit einer Nennleistung von mehr als 70 kW, die Wärmeerzeuger im Sinne des § 3 Z 56a beinhalten (beispielsweise Heizkessel oder elektrische Widerstandsheizungen), hat regelmäßig alle zwölf Jahre eine Beurteilung des Wirkungsgrades und der Dimensionierung des Wärmeerzeugers im Verhältnis zum Heizbedarf des Gebäudes zu erfolgen. Dabei ist gegebenenfalls die Fähigkeit der Heizungsanlage, ihre Leistung unter typischen oder durchschnittlichen Betriebsbedingungen zu optimieren, zu berücksichtigen.
-(2) Bei Klimaanlagen mit einer Nennleistung von mehr als 70 kW hat regelmäßig alle zwölf Jahre eine Beurteilung des Wirkungsgrades der Anlage und der Anlagendimensionierung im Verhältnis zum Kühlbedarf des Gebäudes zu erfolgen. Dabei ist gegebenenfalls die Fähigkeit der Anlage zu berücksichtigen, ihre Leistung unter typischen oder durchschnittlichen Betriebsbedingungen zu optimieren.
-(3) Bei Heizungs- oder Klimaanlagen mit einer Nennleistung von mehr als 70 kW, die Wärmepumpen im Sinne des § 3 Z 58a beinhalten, hat regelmäßig alle zwölf Jahre eine Beurteilung des Wirkungsgrades der Anlage und Anlagendimensionierung im Verhältnis zum Kühl- bzw. Heizbedarf des Gebäudes zu erfolgen. Dabei ist gegebenenfalls die Fähigkeit der Anlage, ihre Leistung unter typischen oder durchschnittlichen Betriebsbedingungen zu optimieren, zu berücksichtigen.
-(4) Die Inspektion gemäß Abs. 1 bis 3 kann auch im Zuge einer wiederkehrenden Überprüfung gemäß § 25 Abs. 1 oder § 35 Abs. 1 erfolgen und hat zumindest folgende Überprüfungsschritte zu umfassen:
-- 1. Messung der Stromaufnahme;
-- 2. Wirkungsgradermittlung der installierten Anlage unter Berücksichtigung des eingesetzten Systems;
-- 3. Beurteilung der Dimensionierung von Wärme- oder Kälteerzeugern im Verhältnis zum Wärme- oder Kühlbedarf des Gebäudes. Diese braucht nicht wiederholt zu werden, wenn in der Zwischenzeit an der betreffenden Anlage keine Änderungen vorgenommen wurden oder in Bezug auf den Wärme- oder Kühlbedarf des Gebäudes keine Änderungen eingetreten sind;
-- 4. Ausarbeitung von Vorschlägen zur Verringerung des Wärme- oder des Kühlbedarfs des Gebäudes oder des räumlich zusammenhängenden Verantwortungsbereiches;
-- 5. Ausarbeitung von Vorschlägen zur Verbesserung der Anlageneffizienz in den einzelnen Stufen:
-  - a) Bereitstellung der Energie,
-  - b) Verteilung,
-  - c) Abgabe.
-(5) Die Ergebnisse der Inspektion nach Abs. 1 bis 3 sind von der oder dem Prüfberechtigten in einem Inspektionsbericht sowie in der Anlagendatenbank zu erfassen. Der Inspektionsbericht hat in Bezug auf die Beurteilung des Wirkungsgrades bei Heizungs- und Klimaanlagen mit mehr als 70 kW neben dem Ergebnis der durchgeführten Inspektion Empfehlungen für kosteneffiziente Verbesserungen der Energieeffizienz der überprüften Anlage zu enthalten.
-(6) Bestehen Heizungs- oder Klimaanlagen aus mehr als einer Einheit, wobei die Einheiten zusammen betrieben werden, sind die Leistungen der einzelnen Einheiten zu summieren. Die Summe der Wärme- bzw. Kälteleistungen ist ausschlaggebend für die Beurteilung, ob eine Anlage den Schwellenwert von 70 kW erreicht.
-(7) Systeme, die aus einer Kombination von Heizungs-, Klima- oder Lüftungsanlagen bestehen (kombinierte Systeme), sind sinngemäß nach den Bestimmungen Abs. 1 bis 3 einer Inspektion der Energieeffizienz zu unterziehen. Bei kombinierten Systemen ist im Zuge der Inspektion sicherzustellen, dass der Heizungs- und der Kühlungszyklus in der Lüftungsanlage nicht gegeneinander wirken.
-(8) Bestehende Anlagen sind innerhalb von drei Jahren ab Inkrafttreten dieses Gesetzes einer Inspektion gemäß Abs. 1 bis 3 zu unterziehen.
+**Inspektion der Energieeffizienz von Heizungs-, Klima- und Lüftungsanlagen**
+(1) Heizungs- und Lüftungsanlagen sowie Kombinationen daraus mit einer Nennleistung von mehr als 70 kW sind von der Betreiberin oder dem Betreiber alle fünf Jahre, gerechnet vom Baujahr an, einer Inspektion nach dem Stand der Technik zu unterziehen. Anlagen mit einer Nennleistung von mehr als 290 kW sind davon abweichend alle drei Jahre einer Inspektion zu unterziehen. Die Nennleistung ergibt sich aus der Summe der Nennleistungen der Wärmeerzeuger.
+(2) Klimaanlagen oder kombinierte Klima- und Lüftungsanlagen mit einer Nennleistung von mehr als 70 kW sind von der Betreiberin oder dem Betreiber alle fünf Jahre, gerechnet vom Baujahr an, einer Inspektion nach dem Stand der Technik zu unterziehen. Anlagen mit einer Nennleistung von mehr als 290 kW sind davon abweichend alle drei Jahre einer Inspektion zu unterziehen. Die Nennleistung ergibt sich aus der Summe der Nennleistungen der Kälteerzeuger.
+(3) Die Inspektion nach Abs. 1 hat die zugänglichen Teile der betreffenden Anlage, insbesondere den Wärmeerzeuger, das Steuerungssystem, die Umwälzpumpe(n) sowie gegebenenfalls das Luft- und Wasserverteilungssystem und hydraulische Abgleichsysteme zu umfassen. Die Inspektion hat weiters jedenfalls die Prüfung des Wirkungsgrades und die Dimensionierung des Wärmeerzeugers im Verhältnis zur Gebäudegesamtheizlast zu umfassen. Dabei ist gegebenenfalls die Fähigkeit der Heizungsanlage, ihre Leistung unter typischen oder durchschnittlichen Betriebsbedingungen, unter Einsatz verfügbarer Energiespartechnologien und unter sich ändernden Bedingungen auf Grund von Nutzungsänderungen zu optimieren, zu berücksichtigen. Bei der Inspektion ist gegebenenfalls zu prüfen, ob es realisierbar ist, die Anlage mit anderen und effizienteren Temperatureinstellungen zu betreiben. Die Inspektion hat gegebenenfalls auch eine grundlegende Bewertung der Durchführbarkeit einer Verringerung der Nutzung fossiler Brennstoffe vor Ort zu umfassen. Ist ein Lüftungssystem installiert, so sind seine Größe und seine Fähigkeit zur Optimierung seiner Leistung unter typischen oder durchschnittlichen Betriebsbedingungen, die für die spezifische und aktuelle Nutzung des Gebäudes relevant sind, ebenfalls zu bewerten. Die Prüfung der Dimensionierung der Hauptbauteile (zB Wärmeerzeuger) kann entfallen, wenn in der Zwischenzeit an der betreffenden Heizungs- oder Lüftungsanlage keine Änderungen vorgenommen wurden oder in Bezug auf die Gebäudegesamtheizlast keine Änderungen eingetreten sind.
+(4) Die Inspektion nach Abs. 2 hat die zugänglichen Teile der betreffenden Anlage zu umfassen. Die Inspektion hat weiters jedenfalls die Prüfung des Wirkungsgrades und Dimensionierung der Klimaanlage oder der kombinierten Klima- und Lüftungsanlage im Verhältnis zum Kühlbedarf des Gebäudes zu umfassen. Dabei ist gegebenenfalls die Fähigkeit der Klimaanlage oder kombinierten Klima- und Lüftungsanlage, ihre Leistung unter typischen oder durchschnittlichen Betriebsbedingungen, unter Einsatz verfügbarer Energiespartechnologien und unter sich ändernden Bedingungen auf Grund von Nutzungsänderungen zu optimieren, zu berücksichtigen. Bei der Inspektion ist gegebenenfalls zu prüfen, ob es realisierbar ist, die Anlage mit anderen und effizienteren Temperatureinstellungen zu betreiben. Die Prüfung der Dimensionierung der Klimaanlage oder der kombinierten Klima- und Lüftungsanlage kann entfallen, wenn in der Zwischenzeit an der betreffenden Anlage keine Änderungen vorgenommen wurden oder in Bezug auf den Kühlbedarf des Gebäudes keine Änderungen eingetreten sind.
+(5) Die Inspektion hat nach den Regeln der Technik zu erfolgen und sind die Ergebnisse der Inspektion von der oder dem Prüfberechtigten in einem Inspektionsbericht festzuhalten sowie in der Anlagendatenbank zu erfassen. Der Inspektionsbericht ist der Betreiberin oder dem Betreiber der Anlage auszuhändigen. Im Inspektionsbericht sind alle bei der Inspektion festgestellten Sicherheitsprobleme anzugeben. Empfehlungen für kosteneffiziente Verbesserungen der Energieeffizienz der kontrollierten Anlage sind im Inspektionsbericht festzuhalten,
+(6) Die Landesregierung kann durch Verordnung nähere Regelungen über die Durchführung und den Umfang der Inspektion festlegen.
 
 ## § 36b
-<!-- {"label":"§ 36b","id":"LBG40023978","since":"2021-09-29","amended_by":"LGBl. Nr. 70/2021"} -->
+<!-- {"label":"§ 36b","id":"LBG40029806","since":"2026-11-24","amended_by":"LGBl. Nr. 79/2026"} -->
 
 **§ 36b**
 **Ausnahmen von der Inspektionspflicht**
-(1) Eine Inspektion gemäß § 36a kann unterbleiben für
-- 1. Anlagen in Nicht-Wohngebäuden mit einer Nennleistung von mehr als 290 kW, die nachweislich mit einem System für die Gebäudeautomatisierung und -steuerung nach dem 6. Abschnitt Bgld. BauVO 2008 ausgerüstet sind;
-- 2. Anlagen in Wohngebäuden, welche die Voraussetzungen des 6. Abschnitts der Bgld. BauVO 2008 erfüllen.
-(2) Kann die Inspektion auf Grund des Vorliegens der Voraussetzungen des Abs. 1 unterbleiben, hat die Betreiberin oder der Betreiber der Anlage alle Maßnahmen, die im Rahmen der Energieeffizienz getroffen werden, nachvollziehbar zu dokumentieren und solange der Betrieb der Anlage nicht dauerhaft eingestellt wird zu archivieren. Auf Verlangen der Behörde hat die Anlagenbetreiberin oder der Anlagenbetreiber diese Dokumentation über die Effektivität der Maßnahmen für die Energieeffizienz vorzulegen.
+Von der Inspektionsverpflichtung sind gemäß § 36a ausgenommen:
+- 1. Heizungs- Klima- und Lüftungsanlagen sowie Kombinationen daraus, die
+  - a) ausdrücklich unter ein vereinbartes Kriterium für die Gesamtenergieeffizienz in Form einer vertraglichen Abmachung mit einem vereinbarten Niveau der Energieeffizienzverbesserung, wie Energieleistungsverträge, fallen oder
+  - b) von einem Versorgungsunternehmen oder einem Netzbetreiber betrieben werden und demnach sofern die Gesamtauswirkungen eines solchen Ansatzes denen, die bei Anwendung des § 36a entstehen, gleichwertig sind;
+- 2. Gebäude, die mit Systemen für die Gebäudeautomatisierung gemäß § 34g Burgenländische Bauverordnung 2008 - Bgld. BauVO 2008, LGBl. Nr. 63/2008, in der Fassung der Verordnung LGBl. Nr. 75/2026, ausgestattet sind.
 
 ## § 37
-<!-- {"label":"§ 37","id":"LBG40023962","since":"2021-09-29","amended_by":"LGBl. Nr. 70/2021"} -->
+<!-- {"label":"§ 37","id":"LBG40029807","since":"2026-11-24","amended_by":"LGBl. Nr. 79/2026"} -->
 
 **7. Abschnitt**
-**Prüfberechtigte und Prüforgane für Feuerungsanlagen, Blockheizkraftwerke, Klimaanlagen und Wärmepumpen**
+**Prüfberechtigte und Prüforgane für Feuerungsanlagen, Blockheizkraftwerke, Klimaanlagen, Wärmepumpen und Lüftungsanlagen**
 **§ 37**
-**Prüfberechtigte für Feuerungsanlagen, Blockheizkraftwerke, Klimaanlagen und Wärmepumpen**
+**Prüfberechtigte**
 (1) Zur Durchführung von Überprüfungen nach diesem Gesetz können herangezogen werden:
 - 1. Amtssachverständige,
 - 2. facheinschlägige, staatlich befugte und beeidete Ziviltechnikerinnen und Ziviltechniker im Rahmen ihrer Befugnis,
@@ -767,10 +756,10 @@ einzurichten.
 (9) Auf Verlangen sind der Unabhängigen Kontrollstelle Unterlagen, aus denen die Erfüllung der fachlichen und qualitätssichernden Anforderungen für die Durchführung von Überprüfungen hervorgeht, vorzulegen und entsprechende Auskünfte zu erteilen. Bei festgestellten Verstößen hat die Unabhängige Kontrollstelle nach der Einräumung einer Möglichkeit zur Stellungnahme die erforderlichen Anordnungen zu treffen. Wurden Verpflichtungen nicht eingehalten, ist die für die betroffene Anlage zuständige Behörde davon in Kenntnis zu setzen, die erforderlichenfalls auch die Betreiberinnen und Betreiber der betreffenden Anlagen darüber zu verständigen hat. Bei einer wiederholten Verletzung von Verpflichtungen hat die Unabhängige Kontrollstelle entsprechende Schritte zu setzen (§ 38 Abs. 3).
 
 ## § 38
-<!-- {"label":"§ 38","id":"LBG40023963","since":"2021-09-29","amended_by":"LGBl. Nr. 70/2021"} -->
+<!-- {"label":"§ 38","id":"LBG40029808","since":"2026-11-24","amended_by":"LGBl. Nr. 79/2026"} -->
 
 **§ 38**
-**Endigung und Widerruf der Prüfberechtigung für Feuerungsanlagen, Blockheizkraftwerke, Klimaanlagen und Wärmepumpen**
+**Endigung und Widerruf der Prüfberechtigung**
 (1) Die Prüfberechtigung nach § 37 Abs. 1 endet durch
 - 1. den Tod der prüfberechtigten natürlichen oder durch den Untergang der prüfberechtigten juristischen Person;
 - 2. den Verlust der facheinschlägigen Befugnis;
@@ -789,15 +778,15 @@ einzurichten.
 und der Widerruf im Hinblick auf die Verwaltungsübertretung, die Heranziehung ungeeigneter Arbeitnehmerinnen oder Arbeitnehmer oder die fehlende Ausstattung mit den nötigen kalibrierten Geräten und Einrichtungen oder die Durchführung von Überprüfungen mit solchen Geräten nicht unverhältnismäßig ist. Der Widerruf ist der oder dem Prüfberechtigten schriftlich unter Anführung des Datums des Widerrufs mitzuteilen und hat die Löschung aus der Liste gemäß § 37 Abs. 2 zur Folge. Auf ihren oder seinen Antrag hat über den Widerruf und die damit verbundene Löschung aus der Liste gemäß § 37 Abs. 2 ein schriftlicher Bescheid zu ergehen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"LBG40023964","since":"2021-09-29","amended_by":"LGBl. Nr. 70/2021"} -->
+<!-- {"label":"§ 39","id":"LBG40029809","since":"2026-11-24","amended_by":"LGBl. Nr. 79/2026"} -->
 
 **§ 39**
-**Prüforgane für Feuerungsanlagen, Blockheizkraftwerke, Klimaanlagen und Wärmepumpen**
+**Prüforgane**
 (1) Prüfberechtigte gemäß § 37 können zur Erfüllung der ihnen übertragenen Aufgaben Arbeitnehmerinnen und Arbeitnehmer, die den Anforderungen nach §§ 40 oder 41 entsprechen, heranziehen (Prüforgane).
 (2) Prüfberechtigte bleiben auch im Fall des Abs. 1 für die sachgemäße Erfüllung dieser Aufgaben verantwortlich.
 
 ## § 40
-<!-- {"label":"§ 40","id":"LBG40023965","since":"2021-09-29","amended_by":"LGBl. Nr. 70/2021"} -->
+<!-- {"label":"§ 40","id":"LBG40029810","since":"2026-11-24","amended_by":"LGBl. Nr. 79/2026"} -->
 
 **§ 40**
 **Anforderungen an Prüfberechtigte und Prüforgane für Feuerungsanlagen und Blockheizkraftwerke**
@@ -805,9 +794,9 @@ und der Widerruf im Hinblick auf die Verwaltungsübertretung, die Heranziehung u
 - 1. besondere Kenntnisse über die Durchführung von Emissions- und Abgasmessungen,
 - 2. Grundkenntnisse über die Feuerungstechnik und Emissionsfragen,
 - 3. besondere Kenntnisse hinsichtlich Überprüfungen entsprechend den einschlägigen technischen Richtlinien einschließlich der Funktion und Wartungserfordernisse von Messgeräten,
-- 4. besondere Kenntnisse zur Beurteilung des Wirkungsgrades und der Dimensionierung eines Wärmeerzeugers im Verhältnis zum Heizbedarf des Gebäudes,
-- 5. Grundkenntnisse der einschlägigen Rechtsvorschriften einschließlich der Handhabung der zu verwendenden Formulare und
-- 6. einschlägige Kenntnisse auf dem Gebiet der Energieeffizienz von Heizungsanlagen sowie Grundkenntnisse über die energetische Sanierung von Gebäuden (zB Gebäudebeurteilungskurs).
+- 4. besondere Kenntnisse zur Beurteilung des Wirkungsgrades und der Dimensionierung eines Wärmeerzeugers im Verhältnis zum Heizbedarf des Gebäudes und
+- 5. Grundkenntnisse der einschlägigen Rechtsvorschriften einschließlich der Handhabung der zu verwendenden Formulare.
+Prüfberechtigte, die auch Inspektionen nach § 36a Abs. 1 durchführen, müssen überdies einschlägige Kenntnisse auf dem Gebiet der Energieeffizienz von Heizungsanlagen sowie Grundkenntnisse über die energetische Sanierung von Gebäuden (zB Gebäudebeurteilungskurs) nachweisen.
 (2) Für juristische Personen hat die gewerberechtliche Geschäftsführerin oder der gewerberechtliche Geschäftsführer oder eine leitende Angestellte oder ein leitender Angestellter im Sinne des § 36 Abs. 2 Z 3 ArbVG die für die Erlangung der Prüfberechtigung notwendigen Kenntnisse nachzuweisen.
 (3) Die Kenntnisse nach Abs. 1 sind aufgrund von Zeugnissen und Bestätigungen über die erfolgreiche Absolvierung einer entsprechenden Ausbildung oder Schulung oder aufgrund sonstiger vergleichbarer Unterlagen nachzuweisen.
 (4) Als Nachweis gemäß Abs. 3 kommen nur Zeugnisse und Bestätigungen in Betracht, die
@@ -820,15 +809,15 @@ ausgestellt worden sind. Das zeitliche Ausmaß der erstmaligen Schulung in Schul
 (8) Prüforgane sind verpflichtet, die Prüfnummer der oder des Prüfberechtigten auf allen Anlagendatenblättern und Prüfberichten, die sie erstellen, anzuführen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"LBG40023966","since":"2021-09-29","amended_by":"LGBl. Nr. 70/2021"} -->
+<!-- {"label":"§ 41","id":"LBG40029811","since":"2026-11-24","amended_by":"LGBl. Nr. 79/2026"} -->
 
 **§ 41**
 **Anforderungen an Prüfberechtigte und Prüforgane für Klimaanlagen und Wärmepumpen**
 (1) Prüfberechtigte und Prüforgane für Klimaanlagen und Wärmepumpen müssen nachweisen:
 - 1. Kenntnisse über Kälte- und Klimatechnik und Kühllastberechnungen,
-- 2. besondere Kenntnisse hinsichtlich Überprüfungen entsprechend den einschlägigen technischen Richtlinien für die Durchführung der erstmaligen und wiederkehrenden Überprüfung von Klimaanlagen und Wärmepumpen gemäß § 35 einschließlich der Funktion und Wartungserfordernisse von Messgeräten,
-- 3. Grundkenntnisse über die einschlägigen Rechtsvorschriften einschließlich der Handhabung der zu verwendenden Formulare und
-- 4. sofern auch Inspektionen gemäß § 36a durchgeführt werden, zusätzlich einschlägige Kenntnisse auf dem Gebiet der Energieeffizienz von Klimaanlagen und Wärmepumpen sowie Grundkenntnisse über die energetische Sanierung von Gebäuden (zB Gebäudebeurteilungskurs).
+- 2. besondere Kenntnisse hinsichtlich Überprüfungen entsprechend den einschlägigen technischen Richtlinien für die Durchführung der erstmaligen und wiederkehrenden Überprüfung von Klimaanlagen und Wärmepumpen gemäß § 35 einschließlich der Funktion und Wartungserfordernisse von Messgeräten und
+- 3. Grundkenntnisse über die einschlägigen Rechtsvorschriften einschließlich der Handhabung der zu verwendenden Formulare.
+Prüfberechtigte, die auch Inspektionen nach § 36a Abs. 2 durchführen, müssen überdies einschlägige Kenntnisse auf dem Gebiet der Energieeffizienz von Klimaanlagen und Wärmepumpen sowie Grundkenntnisse über die energetische Sanierung von Gebäuden (zB Gebäudebeurteilungskurs) nachweisen.
 (2) Für juristische Personen hat die gewerberechtliche Geschäftsführerin oder der gewerberechtliche Geschäftsführer oder eine leitende Angestellte oder ein leitender Angestellter im Sinne des § 36 Abs. 2 Z 3 ArbVG die für die Erlangung der Prüfberechtigung notwendigen Kenntnisse nachzuweisen.
 (3) Die Kenntnisse nach Abs. 1 sind aufgrund von Zeugnissen und Bestätigungen über die erfolgreiche Absolvierung einer entsprechenden Ausbildung oder Schulung oder aufgrund sonstiger vergleichbarer Unterlagen nachzuweisen.
 (4) Für Prüfberechtigte und Prüforgane von Klimaanlagen und Wärmepumpen kommen als Nachweise im Sinne des Abs. 1 und 3 Unterlagen in Betracht, die nach den Ausbildungsbestimmungen der Gewerbeordnung 1994 - GewO 1994 vorgesehen sind.
@@ -1055,7 +1044,7 @@ Als Erreichbarkeitsdaten gelten Telefonnummern und E-Mail-Adressen. Grundstücks
 - 7. Verordnung über belastete Gebiete (Luft) zum UVP-Gesetz 2000, BGBl. II Nr. 166/2015 in der Fassung der Bundesverordnung BGBl. II Nr. 101/2019.
 
 ## § 53
-<!-- {"label":"§ 53","id":"LBG40029287","since":"2026-05-13","amended_by":"LGBl. Nr. 40/2026"} -->
+<!-- {"label":"§ 53","id":"LBG40029812","since":"2026-11-24","amended_by":"LGBl. Nr. 79/2026"} -->
 
 **§ 53**
 **Umsetzungshinweise**
@@ -1071,7 +1060,8 @@ Als Erreichbarkeitsdaten gelten Telefonnummern und E-Mail-Adressen. Grundstücks
 - 9. Richtlinie 2015/2193/EU zur Begrenzung der Emissionen bestimmter Schadstoffe aus mittelgroßen Feuerungsanlagen in die Luft, ABl. Nr. L 313 vom 28.11.2015 S. 1;
 - 10. Richtlinie 2016/802/EU über eine Verringerung des Schwefelgehalts bestimmter flüssiger Kraft- oder Brennstoffe, ABl. Nr. L 132 vom 21.05.2016 S. 58;
 - 11. Richtlinie 2018/844/EU zur Änderung der Richtlinie 2010/31/EU über die Gesamtenergieeffizienz von Gebäuden und der Richtlinie 2012/27/EU über Energieeffizienz, ABl. Nr. L 156 vom 19.06.2018 S. 75;
-- 12. Richtlinie 2024/1233/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaates aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. L 2024/1233, 30.04.2024.
+- 12. Richtlinie 2024/1233/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaates aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. L 2024/1233, 30.04.2024;
+- 13. Richtlinie (EU) 2024/1275 über die Gesamtenergieeffizienz von Gebäuden, ABl. L 2024/1275, 8.5.2024.
 (2) Durch dieses Gesetz werden folgende Verordnungen der Europäischen Union durchgeführt:
 - 1. Verordnung (EG) 1221/2009 über die freiwillige Teilnahme von Organisationen an einem Gemeinschaftssystem für Umweltmanagement und Umweltbetriebsprüfung und zur Aufhebung der Verordnung (EG) Nr. 761/2001, sowie der Beschlüsse der Kommission 2001/681/EG und 2006/193/EG, ABl. Nr. L 342 vom 22.12.2009 S. 1;
 - 2. Verordnung 2016/679/EU zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1;
@@ -1100,7 +1090,7 @@ Als Erreichbarkeitsdaten gelten Telefonnummern und E-Mail-Adressen. Grundstücks
 (2) Das Gesetz in der Fassung LGBl. Nr. 70/2021 wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, notifiziert (Notifikationsnummer 2021/115/A).
 
 ## § 56
-<!-- {"label":"§ 56","id":"LBG40029288","since":"2026-05-13","amended_by":"LGBl. Nr. 40/2026"} -->
+<!-- {"label":"§ 56","id":"LBG40029813","since":"2026-11-24","amended_by":"LGBl. Nr. 79/2026"} -->
 
 **§ 56**
 **Inkrafttreten und Außerkrafttreten**
@@ -1115,3 +1105,4 @@ Als Erreichbarkeitsdaten gelten Telefonnummern und E-Mail-Adressen. Grundstücks
 - 1. § 46 Abs. 7 und § 47 Abs. 4 mit dem der Kundmachung folgenden Tag;
 - 2. § 6 Abs. 1a mit 1. Jänner 2025.
 (9) § 53 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 40/2026 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(10) Das Inhaltsverzeichnis, §§ 3 und 34 Abs. 1, 2 und 4, §§ 36a und 36b, die Überschrift des 7. Abschnitts, die Überschriften der §§ 37 bis 39, § 40 Abs. 1, § 41 Abs. 1 sowie § 53 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 79/2026 treten mit dem der Kundmachung folgenden Tag in Kraft.

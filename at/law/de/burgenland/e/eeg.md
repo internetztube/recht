@@ -25,7 +25,7 @@ language_status: "official"
 (2) Dieses Gesetz gilt weiters für Anlagen gemäß § 12 Abs. 1, soweit sie in die Zuständigkeit des Landesgesetzgebers oder in den Geltungsbereich der Gewerbeordnung 1994 fallen. Im Übrigen wird durch die Bestimmungen dieses Gesetz die Zuständigkeit des Bundes nicht berührt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40028918","since":"2025-12-30"} -->
+<!-- {"label":"§ 2","id":"LBG40029795","since":"2026-11-24","amended_by":"LGBl. Nr. 79/2026"} -->
 
 **§ 2**
 **Begriffsbestimmungen**
@@ -48,31 +48,41 @@ language_status: "official"
   - d) ab dem 1. Jänner 2040 mindestens 75% erneuerbare Energien, 75% Abwärme, 75% erneuerbare Energien und Abwärme nutzt oder mindestens zu 95% erneuerbare Energien, Abwärme und Wärme aus hocheffizienter KWK nutzt, wobei der Gesamtanteil erneuerbarer Energien oder der Abwärme mindestens 35% beträgt;
   - e) ab dem 1. Jänner 2045 mindestens 75% erneuerbare Energien, 75% Abwärme oder 75% erneuerbare Energien und Abwärme nutzt;
   - f) ab dem 1. Jänner 2050 nur erneuerbare Energien, Abwärme oder eine Kombination von erneuerbaren Energien und Abwärme nutzt;
-- 13. „effiziente individuelle Wärme- und Kälteversorgung“: eine Möglichkeit der individuellen Wärme- und Kälteversorgung, die gegenüber effizienter Fernwärme- und Fernkälteversorgung die Menge an Primärenergie aus nicht erneuerbaren Quellen, die zur Bereitstellung einer Einheit der gelieferten Energie benötigt wird, innerhalb einer maßgeblichen Systemgrenze messbar reduziert oder die gleiche Menge an Primärenergie aus nicht erneuerbaren Quellen, aber zu niedrigeren Kosten benötigt, wobei der für Gewinnung, Umwandlung, Beförderung und Verteilung erforderlichen Energie Rechnung getragen wird.
+- 13. „effiziente individuelle Wärme- und Kälteversorgung“: eine Möglichkeit der individuellen Wärme- und Kälteversorgung, die gegenüber effizienter Fernwärme- und Fernkälteversorgung die Menge an Primärenergie aus nicht erneuerbaren Quellen, die zur Bereitstellung einer Einheit der gelieferten Energie benötigt wird, innerhalb einer maßgeblichen Systemgrenze messbar reduziert oder die gleiche Menge an Primärenergie aus nicht erneuerbaren Quellen, aber zu niedrigeren Kosten benötigt, wobei der für Gewinnung, Umwandlung, Beförderung und Verteilung erforderlichen Energie Rechnung getragen wird;
+- 14. Primärenergie: Energie aus erneuerbaren und nicht erneuerbaren Quellen, die keinem Umwandlungsprozess unterzogen wurde;
+- 15. Vorverkabelung: alle Maßnahmen, die erforderlich sind, um die Errichtung von Ladepunkten zu ermöglichen, einschließlich Datenübertragung, Kabelwege und soweit erforderlich Stromzähler.
 (2) Auch sonstige in diesem Gesetz und in den darauf verweisenden Materiengesetzen des Landes verwendete Begriffe sind, soweit sie in der Erneuerbaren-Energien-Richtlinie und der Energieeffizienz-Richtlinie vorkommen, im Sinne dieser Richtlinien zu verstehen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40028917","since":"2025-12-30"} -->
+<!-- {"label":"§ 3","id":"LBG40029796","since":"2026-11-24","amended_by":"LGBl. Nr. 79/2026"} -->
 
 **§ 3**
 **Vorbildfunktion**
 (1) Öffentliche Einrichtungen haben eine Vorbildfunktion im Hinblick auf:
 - 1. die Verbesserung der Energieeffizienz nach Maßgabe dieses Gesetzes sowie
 - 2. die Integration und Nutzung von erneuerbarer Energie, insbesondere auch hinsichtlich des Anteils der genutzten erneuerbaren Energie in öffentlichen Gebäuden.
-(2) Öffentliche Einrichtungen erwerben nur Gebäude oder mieten Gebäude neu an, die den nach dem Burgenländischen Baugesetz 1997 - Bgld. BauG, LGBl. Nr. 10/1998, in der jeweils geltenden Fassung, und der Burgenländischen Bauverordnung 2008 - Bgld. BauVO 2008, LGBl. Nr. 63/2008, in der Fassung der Verordnung LGBl. Nr. 18/2025, geltenden Anforderungen an die Gesamtenergieeffizienz für eine größere Renovierung entsprechen. Dies gilt nicht, wenn der Erwerb einem der nachfolgenden Zwecke dient:
+(2) Öffentliche Einrichtungen erwerben nur Gebäude oder mieten Gebäude neu an, die den nach dem Burgenländischen Baugesetz 1997 - Bgld. BauG, LGBl. Nr. 10/1998, in der jeweils geltenden Fassung, und der Burgenländischen Bauverordnung 2008 - Bgld. BauVO 2008, LGBl. Nr. 63/2008, in der Fassung der Verordnung LGBl. Nr. 18/2025, geltenden Anforderungen an die Gesamtenergieeffizienz für eine größere Renovierung entsprechen. Diese Gebäude müssen zumindest dem Niveau eines Niedrigstenergiegebäudes und ab dem 1. Jänner 2028 dem Niveau eines Nullemissionsgebäudes entsprechen. Dies gilt nicht, wenn der Erwerb einem der nachfolgenden Zwecke dient:
 - 1. der Durchführung einer umfassenden Renovierung oder dem Abbruch des Gebäudes,
 - 2. dem Weiterverkauf des Gebäudes ohne Nutzung für Zwecke öffentlicher Einrichtungen,
 - 3. der Erhaltung als Gebäude, das als Teil eines ausgewiesenen Umfeldes oder aufgrund seines besonderen architektonischen oder historischen Wertes offiziell geschützt ist.
+(2a) Öffentliche Einrichtungen nutzen ein neues Gebäude, dass sich nicht in ihrem Eigentum befindet, möglichst nur dann, wenn es sich bei diesem Gebäude um ein Nullemissionsgebäude handelt.
 (3) Öffentliche Einrichtungen sollen, soweit dies möglich und von Nutzen sowie finanziell zumutbar ist, Dachflächen der in ihrem Eigentum stehenden Gebäude für Anlagen zur Erzeugung von Energie aus erneuerbaren Quellen zur Verfügung stellen.
 (4) Das Land fördert die Nutzung von mit erneuerbarer Energie betriebenen Wärme- und Kälteversorgungssystemen und -ausrüstungen in Gebäuden, einschließlich innovativer Technologien, wie intelligente und mit erneuerbarer Energie betriebene elektrische Wärme- und Kälteversorgungssysteme und die entsprechende Ausrüstung.
-(5) Die Landesregierung kann durch Verordnung nähere Bestimmungen zur Vorbildfunktion nach Abs. 1 Z 2 erlassen, soweit dies zur Umsetzung des Rechts der Europäischen Union erforderlich ist.
+(5) Öffentliche Einrichtungen haben, soweit dies technisch, wirtschaftlich und funktionell möglich ist, bis zum 31. Dezember 2026 auf allen neuen in ihrem Eigentum stehenden Gebäuden mit einer Gesamtnutzfläche von mehr als 250 m² geeignete Solarenergieanlagen zu errichten.
+(6) Öffentliche Einrichtungen haben, soweit dies technisch, wirtschaftlich und funktionell möglich ist, auf allen bestehenden öffentlichen Gebäuden
+- 1. bis 31. Dezember 2027, sofern die Gesamtnutzfläche des Gebäudes mehr als 2 000 m² beträgt, oder
+- 2. bis 31. Dezember 2028, sofern die Gesamtnutzfläche des Gebäudes mehr als 750 m² beträgt, oder
+- 3. bis 31. Dezember 2030, sofern die Gesamtnutzfläche des Gebäudes mehr als 250 m² beträgt,
+geeignete Solarenergieanlagen zu errichten.
+(7) Öffentliche Einrichtungen haben bis zum 1. Jänner 2033 für die in ihrem Eigentum stehenden oder von ihnen genutzten Gebäude für die Einrichtung der Vorverkabelung von mindestens 50% der Abstellmöglichkeiten für Kraftfahrzeuge zu sorgen.
+(8) Die Landesregierung kann durch Verordnung nähere Bestimmungen zur Vorbildfunktion nach Abs. 1 Z 2 erlassen, soweit dies zur Umsetzung des Rechts der Europäischen Union erforderlich ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40028916","since":"2025-12-30"} -->
+<!-- {"label":"§ 4","id":"LBG40029797","since":"2026-11-24","amended_by":"LGBl. Nr. 79/2026"} -->
 
 **§ 4**
 **Bewertung von Energieeffizienzlösungen**
-(1) Öffentliche Einrichtungen sind verpflichtet, bei Planungs-, Politik- und Investitionsentscheidungen mit einem Gesamtvolumen von mehr als 100 Millionen Euro im Einklang mit dem Grundsatz Energieeffizienz an erster Stelle (§ 2 Abs. 1 Z 2) in Betracht kommende Energieeffizienzlösungen in Bezug auf Energiesysteme und andere Sektoren mit Auswirkungen auf den Energieverbrauch (zB Gebäude, Verkehr usw.) zu bewerten; dabei sind erforderlichenfalls Kosten-Nutzen-Analysen gemäß § 12 einzusetzen. Bei Verkehrsinfrastrukturprojekten besteht diese Verpflichtung ab einem Gesamtvolumen von mehr als 175 Millionen Euro.
+(1) Öffentliche Einrichtungen sind verpflichtet, bei Planungs-, Politik- und Investitionsentscheidungen mit einem Gesamtvolumen von mehr als 100 Millionen Euro im Einklang mit dem Grundsatz Energieeffizienz an erster Stelle (§ 2 Abs. 1 Z 2) in Betracht kommende Energieeffizienzlösungen in Bezug auf Energiesysteme und andere Sektoren mit Auswirkungen auf den Energieverbrauch (zB Gebäude, Verkehr usw.) zu bewerten; dabei sind erforderlichenfalls Kosten-Nutzen-Analysen gemäß § 12 einzusetzen. Bei Verkehrsinfrastrukturprojekten besteht diese Verpflichtung ab einem Gesamtvolumen von mehr als 175 Millionen Euro. Die Kosten-Nutzen-Analysen sind im Sinne des Art. 3 Abs. 5 lit. a der Richtlinie (EU) 2023/1791 vorzunehmen und die Auswirkungen auf die Energiearmut sind zu berücksichtigen.
 (2) Die Landesregierung hat die Anwendung von Methoden für Kosten-Nutzen-Analysen, die eine angemessene Bewertung der weiterreichenden Vorteile von Energieeffizienzlösungen ermöglichen, zu fördern.
 (3) Zur Überwachung der Anwendung des Grundsatzes Energieeffizienz an erster Stelle bei Planungs-, Politik- und Investitionsentscheidungen nach Abs. 1 sowie deren Auswirkungen auf Energieverbrauch, Energieeffizienz und Energiesysteme, hat die betreffende öffentliche Einrichtung einen geeigneten Dritten zu beauftragen.
 
@@ -120,12 +130,12 @@ language_status: "official"
 (5) Kommt die Landesregierung im Zuge der Überwachung nach Abs. 1 bis 3 zum Ergebnis, dass die Energieeinsparungsverpflichtung nach § 5 in Summe nicht erreicht worden ist, die in Abs. 2 Z 1 oder Z 2 genannten öffentlichen Einrichtungen die Renovierungsquote nicht erreicht haben oder Verpflichtungen aus dem alternativen Ansatz nach § 6 Abs. 7 durch eine Gemeinde nicht erfüllt worden sind, hat sie diesen Umstand unter Anführung des Ausmaßes der Nicht-Erfüllung auf der Homepage des Landes im Internet zu veröffentlichen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40028912","since":"2025-12-30"} -->
+<!-- {"label":"§ 8","id":"LBG40029798","since":"2026-11-24","amended_by":"LGBl. Nr. 79/2026"} -->
 
 **§ 8**
 **Gebäudeinventar**
 (1) Jede öffentliche Einrichtung hat ein Inventar der jeweils in ihrem Eigentum stehenden oder von ihr genutzten Gebäude nach § 6 Abs. 1 und 6 zu erstellen (Gebäudeinventar). Sofern ein Gebäude im Sinne des § 6 Abs. 1 von einer anderen öffentlichen Einrichtung genutzt wird, ist dieses Gebäude ausschließlich im Gebäudeinventar jener öffentlichen Einrichtung zu erfassen, in deren Eigentum es steht; steht es im Eigentum mehrerer öffentlicher Einrichtungen, entscheiden diese darüber, in welches Inventar das betreffende Gebäude aufzunehmen ist. Das Inventar hat zu jedem Gebäude folgende Informationen zu enthalten:
-- 1. die Gesamtfläche in m²,
+- 1. die Gesamtnutzfläche in m²,
 - 2. soweit verfügbar, den gemessenen jährlichen Energieverbrauch für Wärme, Kühlung, Strom und Warmwasser sowie
 - 3. den Energieausweis.
 (2) Das Gebäudeinventar, das erstmals spätestens bis zum 11. Oktober 2025 zu erstellen ist, ist auf der Homepage der betreffenden öffentlichen Einrichtung im Internet oder, sofern sie über keine Homepage verfügt, sonst auf geeignete Weise zu veröffentlichen und alle zwei Jahre zu aktualisieren.
@@ -153,7 +163,7 @@ Die Landesregierung hat in Vollziehung des § 7 verarbeitete Daten dem Bund sowi
 Rechenzentren mit einem nominalen Gesamtenergieinput von mehr als 1 MW haben die Abwärme oder andere Anwendungen für die Wärmerückgewinnung zu nutzen. Dies gilt nicht, wenn nachgewiesen werden kann, dass dies im Einklang mit der Kosten-Nutzen-Analyse (§ 12) technisch oder wirtschaftlich nicht durchführbar ist.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40028908","since":"2025-12-30"} -->
+<!-- {"label":"§ 12","id":"LBG40029799","since":"2026-11-24","amended_by":"LGBl. Nr. 79/2026"} -->
 
 **§ 12**
 **Kosten-Nutzen-Analyse; Pläne für Fernwärme- und Fernkältesysteme**
@@ -162,7 +172,7 @@ Rechenzentren mit einem nominalen Gesamtenergieinput von mehr als 1 MW haben die
 - 2. Industrieanlagen mit einem durchschnittlichen jährlichen Gesamtenergieinput von mehr als 8 MW;
 - 3. Versorgungseinrichtungen mit einem durchschnittlichen jährlichen Gesamtenergieinput von mehr als 7 MW;
 - 4. Rechenzentren mit einem nominalen Gesamtenergieinput von mehr als 1 MW.
-Die Kosten-Nutzen-Analyse ist in Zusammenarbeit mit dem für den Betrieb der Anlage zuständigen Unternehmen durchzuführen.
+Die Kosten-Nutzen-Analyse ist in Zusammenarbeit mit dem für den Betrieb der Anlage zuständigen Unternehmen durchzuführen. Für Anlagen gemäß Z 2 und 3 gilt der Einbau von Ausrüstungen für die Abscheidung des von einer Verbrennungsanlage erzeugten CO2 im Hinblick auf seine geologische Speicherung gemäß der Richtlinie 2009/31/EG nicht als Modernisierung.
 (2) Zu bewerten sind bei Anlagen gemäß
 - 1. Abs. 1 Z 1: die Kosten und der Nutzen von Vorkehrungen für den Betrieb der Anlage als hocheffiziente KWK-Anlage;
 - 2. Abs. 1 Z 2 und 3: die Nutzung der Abwärme am Standort und außerhalb des Standortes;
@@ -181,6 +191,9 @@ Dabei ist anzustreben, dass Hemmnisse für die Nutzung der Abwärme beseitigt un
 - 2. die Anzahl der jährlich geplanten Betriebsstunden und
 - 3. die geografische Lage der Standorte.
 Die gemäß Abs. 4 zuständigen Behörden haben der Landesregierung die erforderlichen Daten nach Erlassung der Bescheide zu übermitteln.
+(8a) Fernwärme- und Fernkältesysteme gelten als effizient, wenn diese beim Bau oder bei der erheblichen Modernisierung seiner Versorgungseinheiten die Kriterien des Art. 26 Abs. 1 lit. a bis f der Richtlinie (EU) 2023/1791 (§ 2 Abs. 1 Z 12) erfüllen, die zu dem Zeitpunkt gelten, zu dem es in Betrieb geht oder nach der Modernisierung wieder in Betrieb genommen wird. Darüber hinaus ist bei der Errichtung der Systeme oder bei der erheblichen Modernisierung von Versorgungseinheiten der Systeme sicherzustellen, dass
+- 1. in bestehenden Wärmequellen die Nutzung anderer fossiler Brennstoffe als Erdgas gegenüber dem Jahresverbrauch, der über die vorangegangenen drei Kalenderjahre des vollen Betriebs vor der Modernisierung gemittelt wurde, nicht zunimmt und
+- 2. in allen neuen Wärmequellen in diesem System außer Erdgas keine fossilen Brennstoffe genutzt werden, wenn es bis 2030 gebaut oder erheblich modernisiert wird.
 (9) Betreiber eines bestehenden Fernwärme- und Fernkältesystems mit einer Gesamtwärme- oder kälteabgabe von mehr als 5 MW sind verpflichtet, ab dem 1. Jänner 2025 und danach alle fünf Jahre einen Plan zur Gewährleistung eines effizienteren Verbrauches von Primärenergie, zur Reduzierung von Verteilungsverlusten und zur Steigerung des Anteils erneuerbarer Energien bei der Wärme- und Kälteversorgung zu erstellen, wenn die betreffende Anlage nicht die Kriterien für eine effiziente Fernwärme- und Fernkälteversorgung nach § 2 Abs. 1 Z 12 lit. b bis e erfüllt.
 (10) Pläne nach Abs. 9 bedürfen der Bewilligung durch die Bezirksverwaltungsbehörde. Die Bewilligung ist bei der Behörde schriftlich unter Anschluss des entsprechenden Planes zu beantragen. Die Behörde kann die Vorlage weiterer Unterlagen verlangen. Die Bewilligung ist erforderlichenfalls unter Vorschreibung von Auflagen und Bedingungen zu erteilen, wenn mit den vorgesehenen Maßnahmen die Voraussetzungen für eine effiziente Fernwärme- oder Fernkälteversorgung erfüllt werden können.
 
@@ -212,20 +225,22 @@ Die in diesem Gesetz geregelten Aufgaben der Gemeinden sind solche des eigenen W
 (4) Für Gemeinden, die sich für den alternativen Ansatz nach § 6 Abs. 7 entschieden haben, gilt nach Ablauf des 31. Dezember 2030 ebenfalls die Renovierungsverpflichtung nach § 6 Abs. 1 bis 5 sowie die Mitteilungsverpflichtung nach § 7 Abs. 2. Davon sind jene Gebäude ausgenommen, für die bis zum genannten Zeitpunkt ein Renovierungspass nach § 6 Abs. 7 erstellt und der Landesregierung vorgelegt worden ist.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40028920","since":"2025-12-30"} -->
+<!-- {"label":"§ 16","id":"LBG40029800","since":"2026-11-24","amended_by":"LGBl. Nr. 79/2026"} -->
 
 **§ 16**
 **Umsetzungshinweis**
 Durch das Gesetz werden folgende Richtlinien der Europäischen Union umgesetzt:
 - 1. Richtlinie (EU) 2018/2001 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen, ABl. Nr. L 328 vom 21.12.2018 S. 82, in der Fassung der Richtlinie (EU) 2023/2413, ABl. Nr. L 77 vom 31.10.2023 S. 1;
-- 2. Richtlinie (EU) 2023/1791 zur Energieeffizienz und zur Änderung der Verordnung (EU) 2023/955, ABl. Nr. L 231 vom 20.09.2023 S. 1.
+- 2. Richtlinie (EU) 2023/1791 zur Energieeffizienz und zur Änderung der Verordnung (EU) 2023/955, ABl. Nr. L 231 vom 20.09.2023 S. 1;
+- 3. Richtlinie (EU) 2024/1275 über die Gesamtenergieeffizienz von Gebäuden, ABl. L 2024/1275, 8.5.2024.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40028921","since":"2025-12-30"} -->
+<!-- {"label":"§ 17","id":"LBG40029801","since":"2026-11-24","amended_by":"LGBl. Nr. 79/2026"} -->
 
 **§ 17**
 **Inkrafttreten**
-Dieses Gesetz tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(1) Dieses Gesetz tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(2) § 2 Abs. 1, § 3 Abs. 2, 2a und 5 bis 8, § 4 Abs. 1, § 8 Abs. 1, § 12 Abs. 1 und 8a sowie § 16 in der Fassung des Gesetzes LGBl. Nr. 79/2026 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40028923","since":"2025-12-30"} -->
