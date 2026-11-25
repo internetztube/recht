@@ -51,11 +51,11 @@ Werden weitere zusätzliche Informationen angefordert, so besteht der Anspruch a
 (11) Eine Säumnisabgeltung, die den Betrag von 50 Euro nicht erreicht, ist nicht festzusetzen.
 
 ## Art. 1 § 3a
-<!-- {"label":"Art. 1 § 3a","id":"NOR40230169","since":"2021-01-15","amended_by":"BGBl. II Nr. 16/2021"} -->
+<!-- {"label":"Art. 1 § 3a","id":"NOR40282010","since":"2026-11-25","amended_by":"BGBl. II Nr. 330/2026"} -->
 
 **Erstattungsverfahren für nicht im Gemeinschaftsgebiet ansässige Unternehmer**
 § 3a. (1) Der nicht im Gemeinschaftsgebiet ansässige Unternehmer hat die Erstattung mittels amtlich vorgeschriebenem Vordruck beim Finanzamt Österreich zu beantragen. Der Antrag ist binnen sechs Monaten nach Ablauf des Kalenderjahres zu stellen, in dem der Erstattungsanspruch entstanden ist. In dem Antrag hat der Unternehmer den zu erstattenden Betrag selbst zu berechnen. Dem Erstattungsantrag sind die Rechnungen und die Belege über die entrichtete Einfuhrumsatzsteuer im Original beizufügen.
-(2) Der zu erstattende Betrag muss mindestens 400 Euro betragen. Das gilt nicht, wenn der Erstattungszeitraum das Kalenderjahr oder der letzte Zeitraum eines Kalenderjahres ist. Für diese Erstattungszeiträume muss der zu erstattende Betrag mindestens 50 Euro betragen. Von der Erstattung ausgeschlossen sind die Vorsteuerbeträge, die auf den Bezug von Kraftstoffen entfallen.
+(2) Der zu erstattende Betrag muss mindestens 400 Euro betragen. Das gilt nicht, wenn der Erstattungszeitraum das Kalenderjahr oder der letzte Zeitraum eines Kalenderjahres ist. Für diese Erstattungszeiträume muss der zu erstattende Betrag mindestens 50 Euro betragen. Von der Erstattung ausgeschlossen sind die Vorsteuerbeträge, die auf den Bezug von Kraftstoffen entfallen, sofern dem nicht Art. 41 Abs. 1 des Zusatzprotokolls vom 23. November 1970 zum Assoziierungsabkommen EWG-Türkei vom 12. September 1963 (ABl. Nr. L 293 vom 29.12.1972 S. 4) entgegensteht.
 (3) Der Unternehmer muss dem Finanzamt Österreich in den Fällen des § 1 Abs. 1 Z 1 durch behördliche Bescheinigung des Staates, in dem er ansässig ist, nachweisen, dass er als Unternehmer unter einer Steuernummer eingetragen ist.
 
 ## Art. 1 § 4
