@@ -925,7 +925,7 @@ Diese Verpflichtungen gelten bis zum Ablauf des 31. Dezember 2023 nicht, wenn di
 (12) § 64 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2026 tritt mit 1. Oktober 2026 in Kraft und mit Ablauf des 30. November 2026 außer Kraft, ist aber auf Mineralöl weiter anzuwenden, für das die Steuerschuld vor dem 1. Dezember 2026 entsteht. Die Steuersätze gemäß § 64 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2026 finden auf Mineralöl Anwendung, für das die Steuerschuld während des Zeitraums entsteht, zu dem eine gemäß § 64 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2026 erlassene Verordnung Anwendung findet.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40280881","since":"2026-10-01","amended_by":"BGBl. I Nr. 82/2026"} -->
+<!-- {"label":"§ 64","id":"NOR40280882","since":"2026-12-01","amended_by":"BGBl. I Nr. 12/2026"} -->
 
 **15. Temporärer Mechanismus zur Abfederung von übermäßigen Preissteigerungen bei Treibstoffen**
 § 64. (1) Unter der Voraussetzung, dass die Bundesregierung eine Verordnung gemäß § 5aa Preisgesetz 1992, BGBl. Nr. 145/1992, für das betreffende Kalendermonat erlassen hat, hat der Bundesminister für Finanzen die Steuersätze für
@@ -935,7 +935,4 @@ für dieses Kalendermonat im Ausmaß der durch den Bundesminister für Finanzen 
 (2) Der Referenzzeitpunkt ist der 27. Februar 2026. Für die Ermittlung der Preise ist auf die das jeweilige Kalendermonat betreffenden Werte im von der Europäischen Kommission auf der Website der Generaldirektion Energie, Klimawandel, Umwelt veröffentlichten „Weekly Oil Bulletin“ abzustellen. Für den Referenzzeitpunkt sind die letztmalig davor veröffentlichten Werte heranzuziehen.
 (3) Verordnungen gemäß Abs. 1 sind jeweils auf einen Kalendermonat zu befristen.
 (4) Abweichend von Abs. 1 und 2 ist die Ermäßigung bei erstmaliger Erlassung einer Verordnung gemäß Abs. 1 mit jeweils 50 Euro je 1 000 l Benzin gemäß Abs. 1 lit. a und je 1 000 l Gasöl gemäß Abs. 1 lit. b festzulegen. Soweit die budgetären Kosten dieser besonderen Ermäßigung der Steuersätze das Ausmaß der Mehreinnahmen an Umsatzsteuer gemäß Abs. 1 übersteigen, ist die Differenz auf Ermäßigungen in den Folgemonaten bis 31. Dezember 2026 zu gleichen Teilen in Abzug zu bringen.
-(5) Abweichend von Abs. 1 und 2 kann der Bundesminister für Finanzen im Verordnungsweg die Steuersätze um höchstens
-  - a) 67 Euro je 1 000 l bei Benzin gemäß Abs. 1 lit. a
-  - b) 67 Euro je 1 000 l bei Gasöl gemäß Abs. 1 lit. b
-ermäßigen, sofern die Bundesregierung eine Verordnung gemäß § 5aa Preisgesetz 1992 erlassen hat. Eine solche Verordnung des Bundesministers für Finanzen ist jeweils auf einen Kalendermonat zu befristen.
+(Anm.: Abs. 5 mit Ablauf des 30.11.2026 außer Kraft getreten)
