@@ -1694,7 +1694,7 @@ zu übermitteln.
 (4) In den von der Österreichischen Notariatskammer nach § 140b Abs. 4 zu erlassenden Richtlinien ist auch der nach Maßgabe der technischen und personellen Möglichkeiten festzusetzende Zeitpunkt der Aufnahme des Betriebs des Zeitstempelregisters zu regeln.
 
 ## § 140h
-<!-- {"label":"§ 140h","id":"NOR40245819","since":"2023-07-01","amended_by":"BGBl. I Nr. 147/2022"} -->
+<!-- {"label":"§ 140h","id":"NOR40280251","since":"2026-12-01","amended_by":"BGBl. I Nr. 63/2026"} -->
 
 § 140h. (1) Das „Österreichische Zentrale Vertretungsverzeichnis“ (ÖZVV) dient der Eintragung einer
 - 1. Vorsorgevollmacht,
@@ -1718,6 +1718,7 @@ zu übermitteln.
 - 2. das Datum der Eintragung,
 - 3. das Datum der Erklärung, Vereinbarung oder gerichtlichen Entscheidung, auf die sich die Eintragung bezieht,
 - 4. Name, Geburtsdatum und Wohnanschrift der vertretenen oder zu vertretenden Person und anderer Personen, auf die sich die Eintragung bezieht, oder andere Angaben, um diese Personen eindeutig zu bestimmen,
+- 4a. Informationen zur telefonischen oder gegebenenfalls zur elektronischen Erreichbarkeit der Vertreterin oder des Vertreters;
 - 5. Bezeichnung oder Name sowie Anschrift der eintragenden Stelle oder Person,
 - 6. der Wirkungsbereich der gesetzlichen Erwachsenenvertretung und
 - 7. der Zeitpunkt, in dem die gesetzliche oder gerichtliche Erwachsenenvertretung endet.
