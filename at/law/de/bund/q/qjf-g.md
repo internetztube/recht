@@ -35,7 +35,7 @@ language_status: "official"
 - 5. „redaktioneller Teil“ und „redaktioneller Inhalt“ den nicht aus entgeltlichen Veröffentlichungen im Sinne von § 26 Mediengesetz – MedienG, BGBl. Nr. 314/1981, bestehenden Teil eines Mediums.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40258282","since":"2023-12-23"} -->
+<!-- {"label":"§ 3","id":"NOR40281967","since":"2026-12-01","amended_by":"BGBl. I Nr. 106/2026"} -->
 
 **Förderbereiche und Aufteilung**
 § 3. (1) Die vom Bund bereitgestellten Mittel sind wie folgt auf die nachfolgend angeführten Förderbereiche zu verteilen:
@@ -52,10 +52,11 @@ vorzusehen sind;
   - a) 50 vH für die Förderung der Tätigkeit repräsentativer Medienpädagogikeinrichtungen und
   - b) 50 vH für die Förderung der Verteilung kostenfreier Abonnements
 vorzusehen sind;
-- 5. Förderung von repräsentativen Selbstkontrolleinrichtungen im Print- und Online-Bereich sowie von Presseclubs: 292 500 Euro, wovon
-  - a) 230 000 Euro für die Förderung der Selbstkontrolle und
-  - b) 62 500 Euro für die Förderung von Presseclubs
-vorzusehen sind sowie
+- 5. Förderung repräsentativer Selbstkontrolleinrichtungen im Print- und Online-Bereich, von Presseclubs sowie der Tätigkeit unabhängiger Kontaktstellen zur Sicherheit von Journalistinnen und Journalisten: 392 500 Euro, wovon
+  - a) 230 000 Euro für die Förderung der Selbstkontrolle,
+  - b) 62 500 Euro für die Förderung von Presseclubs und
+  - c) 100 000 Euro für die Förderung der Tätigkeit einer unabhängigen Kontaktstelle
+vorzusehen sind, sowie
 - 6. Medienforschungs-Förderung: 50 000 Euro.
 (2) Übersteigt die aufgrund der zulässigen Förderansuchen errechnete Gesamtsumme an Förderungen die Dotierung für einen der in Abs. 1 genannten Förderbereiche oder Förderzwecke, so ist eine proportionale Kürzung der errechneten Beträge vorzunehmen. Die in einem Kalenderjahr bei einem der in Abs. 1 genannten Förderbereiche nicht ausgeschöpften Mittel können nach Einholung einer Empfehlung des Fachbeirates (§ 19) für andere Förderbereiche oder -zwecke nach diesem Bundesgesetz verwendet werden. Am Ende eines Kalenderjahres nicht ausgeschöpfte Mittel werden einer Rücklage zugeführt und sind im darauffolgenden Kalenderjahr unter Zugrundelegung der in Abs. 1 vorgesehenen Gewichtung der Mittel auf die einzelnen Förderbereiche aufzuteilen.
 
@@ -185,10 +186,10 @@ Unter mehreren um Förderung ansuchenden Einrichtungen, die diese Voraussetzunge
 § 13. Medieninhabern, die Schulen kostenfreie Abonnements von Zeitungen oder Magazinen oder von deren EPaper oder von deren Online-Abonnements bis zu einem Bezugszeitraum von vier Monaten im Schuljahr zur Verfügung stellen, kann nach Maßgabe der vorhandenen Mittel bis zu 20 vH des jeweiligen regulären Verkaufspreises erstattet werden. Voraussetzung für die Erstattung ist, dass der jeweilige Titel überwiegend im direkten Verkauf, als Abonnement oder im Einzelverkauf vertrieben wird.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40258293","since":"2023-12-23"} -->
+<!-- {"label":"§ 14","id":"NOR40281968","since":"2026-12-01","amended_by":"BGBl. I Nr. 106/2026"} -->
 
 **6. Abschnitt**
-**Förderung der Selbstkontrolle, von Presseclubs und von Medienforschungs-Projekten**
+**Förderung von Einrichtungen und Medienforschungsprojekten**
 **Selbstkontrolleinrichtungen im Print- und Online-Bereich**
 § 14. (1) Einer repräsentativen Einrichtung der Selbstkontrolle im Bereich der österreichischen Presse ist im Sinne der Gewährleistung der Unabhängigkeit dieser Einrichtung und zur Sicherstellung der Wahrnehmung ihrer satzungsgemäßen Aufgaben sowie einer wirksamen Durchsetzung ihrer Entscheidungen und Beschlüsse auf Ansuchen zur Deckung der anfallenden Kosten jährlich ein Zuschuss im Ausmaß von 230 000 Euro, zuzüglich allfälliger Rücklagen und Zinsen, zu gewähren. Das Ansuchen hat Aufstellungen über die in Erfüllung der Aufgaben anfallenden Kosten zu enthalten. Nicht widmungsgemäß verwendete Mittel sind zurückzuzahlen. Für den Fall mehrerer Ansuchen, die die Voraussetzungen nach dem ersten Satz erfüllen, kann der Zuschuss von insgesamt höchstens 230 000 Euro auch auf mehrere Einrichtungen verteilt werden. Für diesen Fall haben die Förderrichtlinien (§ 18) zur Verteilung der Mittel Kriterien wie insbesondere die Anzahl der an der jeweiligen Einrichtung teilnehmenden Print- und Online-Medien festzulegen.
 (2) Nicht durch Zahlungen in Anspruch genommene sowie durch Förderungszusage gebundene, aber noch nicht ausbezahlte Mittel nach Abs. 1 sind jährlich einer Rücklage zuzuführen. Die Rücklage wird gebildet aus vorhandenen Rücklagemitteln des Vorjahres und den sich jährlich bildenden Reserven einschließlich der anfallenden Nettozinsen.
@@ -199,6 +200,21 @@ Unter mehreren um Förderung ansuchenden Einrichtungen, die diese Voraussetzunge
 
 **Presseclubs**
 § 15. Nicht auf Gewinn gerichteten Vereinigungen, deren Hauptaufgabe die Veranstaltung oder Durchführung von Pressekonferenzen ist und die hiefür von repräsentativer Bedeutung sind, können zur Unterstützung ihrer Tätigkeit Mittel gewährt werden. Für den Fall mehrerer Ansuchen unterschiedlicher Vereinigungen haben die Förderrichtlinien (§ 18) zur Verteilung der Mittel Kriterien wie insbesondere die Anzahl und Häufigkeit der abgehaltenen Veranstaltungen, die Anzahl der Mitglieder der Vereinigung oder die Vielzahl unterschiedlicher Aktivitäten festzulegen.
+
+## § 15a
+<!-- {"label":"§ 15a","id":"NOR40281973","since":"2026-12-01","amended_by":"BGBl. I Nr. 106/2026"} -->
+
+**Unabhängige Kontaktstelle**
+§ 15a. (1) Einer repräsentativen, nicht auf Gewinn gerichteten Vereinigung, die eine insbesondere von wirtschaftlichen und politischen Interessen unabhängige Kontaktstelle zur Unterstützung von Initiativen zur Gewährleistung des Schutzes und der Sicherheit von Journalistinnen und Journalisten einrichtet, ist auf Ansuchen zur Deckung der zur Erfüllung der Aufgaben nach Abs. 2 und 3 anfallenden Kosten jährlich ein Zuschuss im Ausmaß von höchstens 100 000 Euro zu gewähren. Das Ansuchen hat Aufstellungen über die in Erfüllung der Aufgaben anfallenden Kosten zu enthalten. Nicht widmungsgemäß verwendete Mittel sind zurückzuzahlen.
+(2) Diese unabhängige Kontaktstelle hat jedenfalls
+- 1. Rechtsberatung für Journalistinnen und Journalisten im Zusammenhang mit einer Inanspruchnahme aus ihrer journalistischen Tätigkeit,
+- 2. Hilfestellung bei gezielter Einschüchterung von Journalistinnen und Journalisten sowie bei Angriffen und Gewalt gegen diese Personen,
+- 3. Schulungen oder Serviceleistungen zur Steigerung der Handlungskompetenz im Umgang mit derartigen Bedrohungen und
+- 4. eine evidenzbasierte kontinuierliche Erfassung und jährliche Dokumentation der Bedrohungen und Angriffe gegen Journalistinnen und Journalisten in vollständig anonymisierter Form
+wahrzunehmen.
+(3) Die unabhängige Kontaktstelle kann im Sinne des koordinierten Zusammenwirkens zum Schutz von Journalistinnen und Journalisten für eine Bereitstellung der im Zusammenhang mit der Tätigkeit nach Abs. 2 Z 4 erstellten Dokumentation und der aus der Erfassung der Bedrohungen und Angriffe gewonnenen Erkenntnisse an andere in ihrem Tätigkeitsbereich vergleichbare Rechtsträger sorgen. Die Weitergabe dieser Dokumentationsdaten an andere Rechtsträger darf ausschließlich in vollständig anonymisierter Form erfolgen.
+(4) Für den Fall mehrerer Ansuchen unterschiedlicher, die Kriterien nach den Abs. 1 und 2 erfüllender Vereinigungen ist der in § 3 Abs. 1 Z 5 lit. c genannte Betrag unter diesen aufzuteilen und haben die Förderrichtlinien gemäß § 18 dazu Kriterien wie insbesondere die Beurteilung der thematischen Vielfalt der von der jeweiligen Vereinigung in einer unabhängigen Kontaktstelle angebotenen Serviceleistungen festzulegen.
+(5) Nicht durch Zahlungen in Anspruch genommene sowie durch Förderungszusage gebundene, aber noch nicht ausbezahlte Mittel nach Abs. 1 sind jährlich einer Rücklage zuzuführen. Die Rücklage wird gebildet aus vorhandenen Rücklagemitteln des Vorjahres und den sich jährlich bildenden Reserven einschließlich der anfallenden Nettozinsen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40258295","since":"2023-12-23"} -->
@@ -259,21 +275,21 @@ Unter mehreren um Förderung ansuchenden Einrichtungen, die diese Voraussetzunge
 (8) Eine Wiederbestellung ist möglich. Scheidet ein Mitglied vorzeitig aus, ist für den Rest der Funktionsperiode unverzüglich ein neues Mitglied zu bestellen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40258299","since":"2023-12-23"} -->
+<!-- {"label":"§ 20","id":"NOR40281969","since":"2026-12-01","amended_by":"BGBl. I Nr. 106/2026"} -->
 
 **Fristen, Nachweise und Belege**
 § 20. (1) Ansuchen um Gewährung von Förderungen sind jeweils bis zum 31. März jedes Jahres bei der KommAustria über ein bereitgestelltes Online-Formular einzubringen. Auf die Gewährung einer Förderung besteht kein Rechtsanspruch. Für Rechtsstreitigkeiten im Zusammenhang mit Förderungen nach diesem Bundesgesetz sind die ordentlichen Gerichte zuständig.
-(2) Das Ansuchen hat das Vorliegen der jeweiligen Fördervoraussetzungen darzulegen. Die Details werden in den Förderrichtlinien (§ 18) geregelt. Abgesehen von Förderansuchen nach § 14 und § 16 sind Bescheinigungen für das dem Förderansuchen vorausgegangene Jahr (Beobachtungszeitraum) zu erbringen.
+(2) Das Ansuchen hat das Vorliegen der jeweiligen Fördervoraussetzungen darzulegen. Die Details werden in den Förderrichtlinien (§ 18) geregelt. Abgesehen von Förderansuchen nach den §§ 14, 15a und 16 sind Bescheinigungen für das dem Förderansuchen vorausgegangene Jahr (Beobachtungszeitraum) zu erbringen.
 (3) Medieninhaber haben der KommAustria die für die Beurteilung des Vorliegens der Fördervoraussetzungen nach § 4 und für die Berechnung der Höhe der Förderung erforderlichen Angaben in zum Nachweis geeigneter Form wie etwa durch Urkunden, Erklärungen, Daten und Belege zu übermitteln. Dies gilt insbesondere für Nachweise zum Vorliegen der Voraussetzungen für die Gewährung der Grund- und Zusatzbeträge nach § 6; in diesen Fällen hat ein Medieninhaber, wenn er nicht belegen kann, dass die bei ihm tätigen Journalistinnen und Journalisten nach einem der von § 2 Z 2 erfassten Kollektivverträgen beschäftigt sind, einen konkreten Beleg zu erbringen, dass für jede zur Berechnung der Förderung angegebene Person der monatliche Bezug den Tarifgehalt laut aktuellster Tariftabelle des zitierten Kollektivvertrages nicht unterschreitet oder deren Gehalt sonst marktüblich ist. Die Nachweise für die Erfüllung der Voraussetzungen nach §§ 7 und 8 sind von einer unabhängigen Wirtschaftsprüferin bzw. einem unabhängigen Wirtschaftsprüfer oder einer unabhängigen Wirtschaftsprüfungsgesellschaft zu bestätigen. Im Fall von Ansuchen um Zuschüsse zu den Kosten hat das Ansuchen Aufstellungen über die angefallenen, bei Ansuchen im Fall von zukünftigen Projekten über die voraussichtlich anfallenden Kosten zu enthalten.
 (4) Medieninhaber haben der KommAustria zur Prüfung der Ausschlussgründe nach § 5 Abs. 1 die zum Zeitpunkt der Einreichung des Ansuchens relevanten Eigentums-, Beteiligungs-, Stimmrechts- und Anteilsverhältnisse (§ 25 Abs. 2 MedienG) darzulegen und eine ausdrückliche Erklärung abzugeben, dass kein Grund für einen Entfall der Förderwürdigkeit nach § 5 Abs. 2 bis 4 vorliegt.
 (5) Die KommAustria kann Förderwerber im Zuge der Prüfung von Förderansuchen zur Ergänzung ihrer Angaben auffordern.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40258300","since":"2023-12-23"} -->
+<!-- {"label":"§ 21","id":"NOR40281970","since":"2026-12-01","amended_by":"BGBl. I Nr. 106/2026"} -->
 
 **Beobachtungszeitraum, Auszahlung**
-§ 21. (1) Die in diesem Bundesgesetz vorgesehenen Förderungen – mit Ausnahme der Förderung nach § 14 und § 16 – werden im Nachhinein für jenes Kalenderjahr gewährt, für das die Förderwerberin bzw. der Förderwerber die notwendigen Unterlagen und Nachweise beigebracht hat.
-(2) Die Auszahlung von nach dem 2. und 3. Abschnitt gewährten Förderungen erfolgt in zwei gleich hohen Teilbeträgen. Der erste Teilbetrag ist – vorausgesetzt, die KommAustria hat keinen Grund zu weiteren Nachfragen bei der Förderwerberin bzw. beim Förderwerber – bis spätestens 31. August, der zweite Teilbetrag bis spätestens 30. November des jeweiligen Jahres zur Auszahlung zu bringen. Die Auszahlung von nach dem 4. bis 6. Abschnitt gewährten Förderungen – ausgenommen die Förderung nach § 14 – erfolgt in einem Gesamtbetrag bis spätestens 30. Juni. Die Förderung nach § 14 ist in einem Gesamtbetrag bis spätestens 31. Mai auszuzahlen.
+§ 21. (1) Die in diesem Bundesgesetz vorgesehenen Förderungen – mit Ausnahme der Förderung nach den §§ 14, 15a und 16 – werden im Nachhinein für jenes Kalenderjahr gewährt, für das die Förderwerberin bzw. der Förderwerber die notwendigen Unterlagen und Nachweise beigebracht hat.
+(2) Die Auszahlung von nach dem 2. und 3. Abschnitt gewährten Förderungen erfolgt in zwei gleich hohen Teilbeträgen. Der erste Teilbetrag ist – vorausgesetzt, die KommAustria hat keinen Grund zu weiteren Nachfragen bei der Förderwerberin bzw. dem Förderwerber – bis spätestens 31. August, der zweite Teilbetrag bis spätestens 30. November des jeweiligen Jahres zur Auszahlung zu bringen. Die Auszahlung von nach dem 4. bis 6. Abschnitt gewährten Förderungen – ausgenommen die Förderungen nach den §§ 14 und 15a – erfolgt in einem Gesamtbetrag bis spätestens 30. Juni. Die Förderungen nach den §§ 14 und 15a sind in einem Gesamtbetrag bis spätestens 31. Mai auszuzahlen.
 (3) Über zugesagte Mittel kann weder durch Abtretung, Anweisung oder Verpfändung noch auf eine andere Weise verfügt werden.
 (4) Für den Fall, dass ein Medium zum Zeitpunkt der beabsichtigten Auszahlung eines Teilbetrages nicht mehr erscheint, ist von einer Auszahlung abzusehen. Der einbehaltene Betrag kann nach Maßgabe einer Empfehlung des Fachbeirats für andere Förderungen nach diesem Bundesgesetz verwendet werden. Diese Vorgangsweise gilt sinngemäß auch bei Förderungen für Förderwerberinnen bzw. Förderwerber nach dem 4. bis 6. Abschnitt, die im Zeitpunkt der beabsichtigten Auszahlung keine jener Tätigkeiten mehr entfalten, für die sie ein Förderansuchen eingebracht haben.
 
@@ -286,10 +302,10 @@ Unter mehreren um Förderung ansuchenden Einrichtungen, die diese Voraussetzunge
 § 22. Sofern in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze und nicht ausdrücklich auf eine bestimmte Fassung verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40258302","since":"2023-12-23"} -->
+<!-- {"label":"§ 23","id":"NOR40281971","since":"2026-12-01","amended_by":"BGBl. I Nr. 106/2026"} -->
 
 **Vollziehung**
-§ 23. Mit der Vollziehung dieses Bundesgesetzes ist der Bundeskanzler betraut.
+§ 23. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wohnen, Kunst, Kultur, Medien und Sport betraut.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40258303","since":"2023-12-23"} -->
