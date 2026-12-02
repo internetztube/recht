@@ -13,7 +13,7 @@ language_status: "official"
 # Mitteilungen gemäß § 109a EStG 1988
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40274882","since":"2025-12-31","amended_by":"BGBl. II Nr. 333/2025"} -->
+<!-- {"label":"§ 1","id":"NOR40282084","since":"2026-12-02","amended_by":"BGBl. II Nr. 336/2026"} -->
 
 § 1. (1) Unternehmer sowie Körperschaften des öffentlichen und privaten Rechts haben für folgende natürliche Personen und Personenvereinigungen (Personengemeinschaften) ohne eigene Rechtspersönlichkeit die in § 109a Abs. 1 Z 1 bis 4 EStG 1988 genannten Daten mitzuteilen, soweit diese die folgenden Leistungen außerhalb eines Dienstverhältnisses (§ 47 EStG 1988) erbringen:
 - 1. Leistungen als Mitglied des Aufsichtsrates, Verwaltungsrates und andere Leistungen von mit der Überwachung der Geschäftsführung beauftragten Personen (im Sinne des § 6 Abs. 1 Z 9 lit. b UStG 1994),
@@ -25,7 +25,7 @@ language_status: "official"
 - 7. Leistungen als Funktionär von öffentlich-rechtlichen Körperschaften, wenn die Tätigkeit zu Funktionsgebühren nach § 29 Z 4 EStG 1988 führt,
 - 8. sonstige Leistungen, die im Rahmen eines freien Dienstvertrages erbracht werden und der Versicherungspflicht gemäß § 4 Abs. 4 ASVG oder § 1 Abs. 6 B-KUVG unterliegen.
 - 9. Leistungen, die einen Anspruch auf Lizenzgebühren iSd § 99a Abs. 1 EStG 1988 begründen.
-(2) Eine Mitteilung gemäß Abs. 1 kann bei Leistungen gemäß Abs. 1 Z 1 bis 8 unterbleiben, wenn das einer Person oder Personenvereinigung (Personengemeinschaft) im Kalenderjahr insgesamt geleistete (Gesamt)Entgelt einschließlich allfälliger Reisekostenersätze nicht mehr als 900 Euro und das (Gesamt)Entgelt einschließlich allfälliger Reisekostenersätze für jede einzelne Leistung nicht mehr als 450 Euro beträgt.
+(2) Eine Mitteilung gemäß Abs. 1 kann bei Leistungen gemäß Abs. 1 Z 1 bis 8 unterbleiben, wenn das einer Person oder Personenvereinigung (Personengemeinschaft) im Kalenderjahr insgesamt geleistete (Gesamt)Entgelt einschließlich allfälliger Reisekostenersätze nicht mehr als 1 800 Euro und das (Gesamt)Entgelt einschließlich allfälliger Reisekostenersätze für jede einzelne Leistung nicht mehr als 900 Euro beträgt.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40025334","since":"2001-12-01"} -->
@@ -45,8 +45,9 @@ language_status: "official"
 § 4. Personen und Personenvereinigungen (Personengemeinschaften) ohne eigene Rechtspersönlichkeit, für die Mitteilungen gemäß § 3 Abs. 3 ausgestellt wurden, haben in der ihrer Einkommensteuer- oder Einkünftefeststellungserklärung beigeschlossenen Gewinn- und Verlustrechnung, Einnahmen-Ausgaben-Rechnung oder Überschussrechnung jene (Betriebs)Einnahmen, für die Mitteilungen gemäß § 3 Abs. 3 ausgestellt wurden, gesondert auszuweisen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40274883","since":"2025-12-31","amended_by":"BGBl. II Nr. 333/2025"} -->
+<!-- {"label":"§ 5","id":"NOR40282085","since":"2026-12-02","amended_by":"BGBl. II Nr. 336/2026"} -->
 
 § 5. (1) Die Verordnung ist erstmals auf Leistungen anzuwenden, für die das Entgelt ab dem 1. Jänner 2002 geleistet wird.
 (2) § 1 Abs. 1 Z 8 in der Fassung der Verordnung BGBl. II Nr. 215/2023 ist erstmals auf Leistungen anzuwenden, für die das Entgelt ab dem 1. August 2023 geleistet wird.
 (3) § 1 Abs. 1 Z 9 in der Fassung der Verordnung BGBl. II Nr. 333/2025 ist erstmals auf Leistungen anzuwenden, für die eine Lizenzgebühr ab dem 1. Jänner 2026 geleistet wird.
+(4) § 1 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 336/2026 ist erstmals auf Leistungen anzuwenden, für die das Entgelt ab dem 1. Jänner 2027 geleistet wird.
