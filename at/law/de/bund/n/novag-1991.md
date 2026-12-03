@@ -229,7 +229,7 @@ Ist der Vorgang gemäß § 3 Abs. 4 Z 3 befreit, darf eine Zulassung nur dann vo
 § 14. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40279855","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
+<!-- {"label":"§ 15","id":"NOR40281986","since":"2026-12-03","amended_by":"BGBl. I Nr. 104/2026"} -->
 
 **Inkrafttreten, Übergangsregelungen**
 § 15. (1) Dieses Bundesgesetz ist auf Vorgänge nach dem 31. Dezember 1991 anzuwenden.
@@ -262,6 +262,7 @@ Ist der Vorgang gemäß § 3 Abs. 4 Z 3 befreit, darf eine Zulassung nur dann vo
 Der Bundesminister für Finanzen hat im Jahr 2026 die Ausnahme bestimmter Kraftfahrzeuge gemäß § 2 Abs. 1 Z 4 vom Fahrzeugbegriff zu evaluieren. Auf Grundlage des Ergebnisses der Evaluierung hat die Bundesregierung zur Sicherstellung der Zielsetzung gegebenenfalls einen Vorschlag zur Anpassung der gesetzlichen Bestimmung dem Nationalrat vorzulegen.
 (28) § 1 Z 2, § 2 Abs. 1, § 3 Abs. 2 Z 3, § 3 Abs. 3, § 7 Abs. 3 und § 12, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2025, treten mit dem der Kundmachung folgenden Tag in Kraft. § 1 Z 4, § 4 Z 1, § 5 Abs. 1 und 2, § 7 Abs. 1 Z 1, § 9 Abs. 1 und 2, § 10 und § 11 Abs. 5, 6 und 7, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2025, treten mit 1. Jänner 2026 in Kraft. Ein Antrag auf Zuerkennung der Selbstberechnungsbefugnis (§ 11 Abs. 5) kann frühestens ab 1. Juli 2026 gestellt werden. § 1 Z 3, § 12a, § 12b, § 13 Abs. 1 und § 13 Abs. 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2025, treten mit 1. Juli 2026 in Kraft.
 (29) § 6 Abs. 6 Z 2 und Abs. 8 in der Fassung des Budgetbegleitgesetzes 20272028, BGBl. I Nr. 62/2026, tritt mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
+(30) § 3 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2026 tritt mit 1. Jänner 2027 in Kraft.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40218525","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
