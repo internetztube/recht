@@ -347,7 +347,7 @@ zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 d
 (4) Auf Privatschulen finden die vorstehenden Absätze mit der Maßgabe Anwendung, daß der Privatschulerhalter darüber hinausgehende Gründe für die Beendigung des Schulbesuches anläßlich der Aufnahme vereinbaren kann, soweit dadurch nicht § 4 Abs. 3 des Schulorganisationsgesetzes berührt wird.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40264640","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
+<!-- {"label":"§ 33","id":"NOR40282014","since":"2026-12-03","amended_by":"BGBl. I Nr. 105/2026"} -->
 
 **8. Abschnitt**
 **Abschließende Prüfungen; Externistenprüfungen**
@@ -363,10 +363,10 @@ zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 d
 - 2. einer Klausurprüfung, die schriftliche, grafische und/oder praktische Klausurarbeiten und allfällige mündliche Kompensationsprüfungen umfasst, und
 - 3. einer mündlichen Prüfung, die mündliche Teilprüfungen umfasst.
 (4) Das zuständige Regierungsmitglied hat für die betreffenden Schularten (Schulformen, Fachrichtungen) nach deren Aufgaben und Lehrplänen sowie unter Bedachtnahme auf die Gleichwertigkeit der Prüfung durch Verordnung nähere Festlegungen über die Prüfungsform zu treffen. Im Fall von Übergangslehrplänen oder -lehrplanabweichungen gemäß § 6 Abs. 1a des Schulorganisationsgesetzes sind entsprechend abgeänderte Prüfungsordnungen zu erlassen und gemäß § 66 an den betroffenen Schulen kundzumachen.
-(5) An allgemein bildenden höheren Schulen kann bis einschließlich des Schuljahres 2028/29 anstelle der abschließende Arbeit gemäß Abs. 3 Z 1 lit. b eine weitere Klausurarbeit gemäß Abs. 3 Z 1 oder eine weitere mündliche Teilprüfung gemäß Abs. 3 Z 2 abgelegt werden. In der Verordnung gemäß Abs. 4 ist ein Datum festzulegen, bis zu welchem die Prüfungskandidatin oder der -kandidat der Schulleitung schriftlich bekannt zu geben hat, ob sie oder er eine abschließende Arbeit verfassen oder eine weitere (zusätzliche) schriftliche Klausurarbeit oder mündliche Teilprüfung ablegen will. Die Anmeldezahlen sind an die Bildungsdirektionen zu melden.
+(5) An allgemein bildenden höheren Schulen kann anstelle der abschließenden Arbeit gemäß Abs. 3 Z 1 lit. b eine weitere Klausurarbeit gemäß Abs. 3 Z 1 oder eine weitere mündliche Teilprüfung gemäß Abs. 3 Z 2 abgelegt werden. In der Verordnung gemäß Abs. 4 ist ein Datum festzulegen, bis zu welchem die Prüfungskandidatin oder der -kandidat der Schulleitung schriftlich bekannt zu geben hat, ob sie oder er eine abschließende Arbeit verfassen oder eine weitere (zusätzliche) schriftliche Klausurarbeit oder mündliche Teilprüfung ablegen will. Die Anmeldezahlen sind an die Bildungsdirektionen zu melden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40275526","since":"2026-02-19","amended_by":"BGBl. I Nr. 2/2026"} -->
+<!-- {"label":"§ 34","id":"NOR40282015","since":"2026-12-03","amended_by":"BGBl. I Nr. 105/2026"} -->
 
 **Prüfungskommission**
 § 34. (1) Bei der Vorprüfung gehören den Prüfungskommissionen der einzelnen Prüfungsgebiete als Mitglieder an:
@@ -377,12 +377,13 @@ zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 d
 - 1. als von der Schulbehörde zu bestellender Vorsitzender
   - a) die Schulleiterin oder der Schulleiter (Schulleitung) oder
   - b) die Schulleitung einer anderen Schule oder
-  - c) eine Abteilungsvorständin oder ein Abteilungsvorstand,
+  - c) eine Abteilungsvorständin oder ein Abteilungsvorstand oder
+  - d) eine Person mit Expertise in der betreffenden Schulart,
 - 2. die Schulleitung oder ein von dieser zu bestellender Abteilungsvorstand, wenn weder die Schulleitung noch ein Abteilungsvorstand gemäß Z 1 lit. a oder c zum Vorsitz bestellt wurde, der Fachvorstand oder wenn kein Fachvorstand bestellt ist, eine vom Schulleiter zu bestellende fachkundige Lehrperson oder der Studienkoordinator oder die Studienkoordinatorin,
 - 3. jene Lehrperson, welche die abschließende Arbeit gemäß § 33 Abs. 3 Z 1 betreut hat oder den das jeweilige Prüfungsgebiet der Klausurprüfung oder der mündlichen Prüfung bildenden Unterrichtsgegenstand in der betreffenden Klasse unterrichtet hat (Prüfer), und
 - 4. bei Prüfungsgebieten der mündlichen Prüfung sowie bei mündlichen Kompensationsprüfungen der Klausurprüfung eine von der Schulleitung zu bestimmende fachkundige Lehrperson, beim Prüfungsgebiet „Religion“ eine Religionslehrperson (Beisitzender).
 Wenn für ein Prüfungsgebiet mehrere Lehrpersonen als Prüferin oder Prüfer gemäß Z 3 in Betracht kommen, hat die Schulleitung einen, wenn es die fachlichen Anforderungen erfordern jedoch höchstens zwei fachkundige Lehrpersonen als Prüferin oder Prüfer zu bestellen. Bei Bestellung von zwei Personen kommt diesen gemeinsam eine Stimme zu und erfolgt im Fall einer mündlichen Prüfung oder einer mündlichen Kompensationsprüfung keine Bestellung eines Beisitzers oder einer Beisitzerin gemäß Z 4. Wenn für ein Prüfungsgebiet keine fachkundige Lehrperson bzw. Religionslehrperson als Beisitzerin oder Beisitzer gemäß Z 4 zur Verfügung steht, hat die zuständige Schulbehörde eine fachkundige Lehrperson bzw. Religionslehrperson einer anderen Schule als Beisitzerin oder Beisitzer zu bestellen.
-(3) Für einen Beschluss der Prüfungskommission ist die Anwesenheit aller Kommissionsmitglieder und die unbedingte Mehrheit der abgegebenen Stimmen erforderlich. Stimmenthaltungen sind unzulässig. Bei Stimmengleichheit gibt die Stimme der vorsitzführenden Person den Ausschlag. Bei Prüfungsgebieten der mündlichen Prüfung sowie bei mündlichen Kompensationsprüfungen der Klausurprüfung kommt den Prüfern/Prüferinnen und dem Beisitzer/der Beisitzerin jeweils gemeinsam eine Stimme zu. Im Falle der Verhinderung des Vorsitzenden und erforderlichenfalls bei mündlichen Kompensationsprüfungen erfolgt die Vorsitzführung durch eine von der Schulleitung zu bestellende Lehrperson. Wenn ein anderes Mitglied der jeweiligen Prüfungskommission verhindert ist oder wenn die Funktion des Prüfers mit der Funktion eines anderen Kommissionsmitgliedes zusammenfällt, hat die Schulleitung für das betreffende Mitglied eine Stellvertretung zu bestellen.
+(3) Für einen Beschluss der Prüfungskommission ist die Anwesenheit aller Kommissionsmitglieder und die unbedingte Mehrheit der abgegebenen Stimmen erforderlich. Stimmenthaltungen sind unzulässig. Bei Stimmengleichheit gibt die Stimme der vorsitzführenden Person den Ausschlag. Bei Prüfungsgebieten der mündlichen Prüfung sowie bei mündlichen Kompensationsprüfungen der Klausurprüfung kommt den Prüfern/Prüferinnen und dem Beisitzer/der Beisitzerin jeweils gemeinsam eine Stimme zu. Im Falle der Verhinderung eines Mitgliedes der Prüfungskommission oder wenn die Funktion des Prüfers mit der Funktion eines anderen Kommissionsmitgliedes zusammenfällt, hat die Schulleitung jedenfalls für das betreffende Mitglied eine geeignete Stellvertretung zu bestellen.
 (4) An Höheren Lehranstalten für Pflege und Sozialbetreuung hat bei der fachlichen Prüfung in der Fachrichtung Pflege ein weiteres Mitglied der Prüfungskommission anzugehören. Dieses Mitglied muss über eine Ausbildung für Lehraufgaben gemäß § 65a des Gesundheits- und Krankenpflegegesetzes (GuKG), BGBl. I Nr. 108/1997, verfügen und ist von der Leitung der Sanitätsdirektion des Landes zu nominieren.
 
 ## § 35
@@ -422,10 +423,10 @@ Die Bestimmungen des § 35 Abs. 2 Z 1 und 2 sowie Abs. 3 bleiben unberührt. An 
 (2) Jede Zulassung zum Antreten zur abschließenden Prüfung (einschließlich der Wiederholung von Teilprüfungen) erfolgt auf Antrag des Prüfungskandidaten oder der Prüfungskandidatin. Bei negativer Beurteilung von schriftlichen Klausurarbeiten ist der Prüfungskandidat oder die Prüfungskandidatin auf Antrag im selben Prüfungstermin zu zusätzlichen mündlichen Kompensationsprüfungen zuzulassen. Ein nicht gerechtfertigtes Fernbleiben von einer Teilprüfung oder von einer Wiederholung einer Teilprüfung (ohne eine innerhalb der Anmeldefrist zulässige Zurücknahme des Antrages) führt zu einem Verlust einer Wiederholungsmöglichkeit (§ 40 Abs. 1) bzw. der mündlichen Kompensationsmöglichkeit.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40235386","since":"2021-09-01","amended_by":"BGBl. I Nr. 170/2021"} -->
+<!-- {"label":"§ 37","id":"NOR40282016","since":"2026-12-03","amended_by":"BGBl. I Nr. 105/2026"} -->
 
 **Prüfungsgebiete, Aufgabenstellungen, Prüfungsvorgang**
-§ 37. (1) Das zuständig Regierungsmitglied hat durch Verordnung nach den Aufgaben und dem Lehrplan der betreffenden Schulart (Schulform, Fachrichtung) unter Bedachtnahme auf die Gleichwertigkeit von abschließenden Prüfungen die näheren Bestimmungen über die Prüfungsgebiete, die Aufgabenstellungen und die Durchführung der Prüfungen festzulegen.
+§ 37. (1) Das zuständige Regierungsmitglied hat durch Verordnung nach den Aufgaben und dem Lehrplan der betreffenden Schulart (Schulform, Fachrichtung) unter Bedachtnahme auf die Gleichwertigkeit von abschließenden Prüfungen die näheren Bestimmungen über die Prüfungsgebiete, die Aufgabenstellungen und die Durchführung der Prüfungen festzulegen.
 (1a) Der zuständige Bundesminister kann durch Verordnung vorsehen, dass an höheren Schulen für fremdsprachige Prüfungsgebiete der dialogische Prüfungsteil in Form eines Gesprächs zwischen Prüfungskandidatinnen und Prüfungskandidaten erfolgen kann (alternative Prüfungsform). Die Festlegung der alternativen Prüfungsform auf Antrag der Lehrperson obliegt der Schulleitung nach Anhörung des Schulgemeinschaftsausschusses gemäß § 58 Abs. 2.
 (2) Die Aufgabenstellungen sind wie folgt zu bestimmen:
 - 1. für die einzelnen Prüfungsgebiete der Vorprüfung durch den Prüfer oder die Prüferin mit Zustimmung des oder der Vorsitzenden der Prüfungskommission,
@@ -439,11 +440,11 @@ Die Bestimmungen des § 35 Abs. 2 Z 1 und 2 sowie Abs. 3 bleiben unberührt. An 
 (5) Die mündliche Prüfung sowie die Präsentation und Diskussion im Rahmen der abschließenden Arbeit sind öffentlich vor der jeweiligen Prüfungskommission abzuhalten. Dem oder der Vorsitzenden obliegt die Leitung der Prüfung. Der Schulleiter oder die Schulleiterin hat einen Schriftführer oder eine Schriftführerin mit der Anfertigung eines Prüfungsprotokolls zu betrauen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40240079","since":"2021-12-31","amended_by":"BGBl. I Nr. 232/2021"} -->
+<!-- {"label":"§ 38","id":"NOR40282017","since":"2026-12-03","amended_by":"BGBl. I Nr. 105/2026"} -->
 
 **Beurteilung der Leistungen bei der Prüfung**
 § 38. (1) Die Leistungen des Prüfungskandidaten oder der Prüfungskandidatin bei den einzelnen Teilprüfungen sowie der Prüfungsgebiete der Vorprüfung sind auf Grund von begründeten Anträgen der Prüfer oder Prüferinnen von der jeweiligen Prüfungskommission der Vorprüfung (§ 34 Abs. 1 und 3) zu beurteilen (Teilbeurteilungen im Rahmen der Vorprüfung sowie Beurteilung der Prüfungsgebiete der Vorprüfung).
-(2) Die Leistungen des Prüfungskandidaten oder der Prüfungskandidatin bei der abschließenden Arbeit gemäß § 33 Abs. 3 Z 1 (einschließlich der Präsentation und Diskussion) sind auf Grund eines begründeten Antrages des Prüfers oder der Prüferin der abschließenden Arbeit von der jeweiligen Prüfungskommission der Hauptprüfung (§ 34 Abs. 2 und 3) zu beurteilen (Beurteilung der abschließenden Arbeit).
+(2) Die Leistungen des Prüfungskandidaten oder der Prüfungskandidatin bei der abschließenden Arbeit gemäß § 33 Abs. 3 Z 1 (einschließlich der Präsentation und Diskussion) sind auf Grund eines begründeten Antrages des Prüfers oder der Prüferin der abschließenden Arbeit von der jeweiligen Prüfungskommission der Hauptprüfung (§ 34 Abs. 2 und 3) zu beurteilen (Beurteilung der abschließenden Arbeit). Wenn die Abgabe bzw. Präsentation und Diskussion der abschließenden Arbeit nicht spätestens drei Jahre nach Ende des Prüfungstermins gemäß § 35 Abs. 2 Z 3, an dem die Prüfungskandidatin bzw. der Prüfungskandidat erstmalig zur Hauptprüfung angetreten ist, erfolgt, gilt die abschließende Arbeit als nicht beurteilt.
 (3) Die Leistungen des Prüfungskandidaten oder der Prüfungskandidatin bei den einzelnen Klausurarbeiten im Rahmen der Klausurprüfung sind auf Grund von begründeten Anträgen der Prüfer oder Prüferinnen der Klausurarbeiten von der jeweiligen Prüfungskommission der Hauptprüfung (§ 34 Abs. 2 und 3) zu beurteilen, wobei eine positive Beurteilung einer Klausurarbeit jedenfalls als Beurteilung im Prüfungsgebiet der Klausurprüfung gilt. Eine negative Beurteilung einer Klausurarbeit gilt dann als Beurteilung im Prüfungsgebiet, wenn der Prüfungskandidat oder die Prüfungskandidatin nicht im selben Prüfungstermin eine zusätzliche mündliche Kompensationsprüfung ablegt (Beurteilungen der Prüfungsgebiete der Klausurprüfung). Bei standardisierten Prüfungsgebieten der Klausurprüfung gemäß § 37 Abs. 2 Z 3, deren Aufgabenstellungen durch das zuständige Regierungsmitglied bestimmt werden, haben die Beurteilungsanträge der Prüfer und Prüferinnen sowie die Beurteilung durch die Prüfungskommission nach Maßgabe von zentralen Korrektur- und Beurteilungsanleitungen des zuständigen Regierungsmitglieds zu erfolgen. Der Bundesminister hat für abschließende Prüfungen durch Verordnung zu bestimmen, in welcher Art und in welchem Ausmaß die in den entsprechenden Unterrichtsgegenständen erbrachten Leistungen jener Schulstufe, auf welcher dieser oder diese lehrplanmäßig zuletzt unterrichtet wurden, bei der gesamthaften Beurteilung eines Prüfungsgebiets der schriftlichen, graphischen und praktischen Klausurprüfung, einschließlich einer allfälligen Kompensationsprüfung, zu berücksichtigen sind.
 (4) Die Leistungen des Prüfungskandidaten oder der Prüfungskandidatin bei den einzelnen Prüfungsgebieten der mündlichen Prüfung der Hauptprüfung sowie von mündlichen Kompensationsprüfungen der Klausurprüfung sind auf Grund von begründeten einvernehmlichen Anträgen der Prüfer oder Prüferinnen bzw. der Prüfer oder Prüferinnen und Beisitzer oder Beisitzerinnen von der jeweiligen Prüfungskommission der Hauptprüfung (§ 34 Abs. 2 und 3) zu beurteilen (Beurteilungen der Prüfungsgebiete der mündlichen Prüfung bzw. von mündlichen Kompensationsprüfungen). Bei mündlichen Kompensationsprüfungen zu standardisierten Prüfungsgebieten der Klausurprüfung gemäß § 37 Abs. 2 Z 3, deren Aufgabenstellungen durch den zuständigen Bundesminister bestimmt werden, haben die Beurteilungsanträge der Prüfer oder Prüferinnen bzw. der Prüfer oder Prüferinnen und Beisitzer oder Beisitzerinnen sowie die Beurteilung durch die Prüfungskommission nach Maßgabe von zentralen Korrektur- und Beurteilungsanleitungen des zuständigen Bundesministers zu erfolgen. Der zuständige Bundesminister hat für abschließende Prüfungen durch Verordnung zu bestimmen, in welcher Art und in welchem Ausmaß die im entsprechenden Unterrichtsgegenstand oder in den entsprechenden Unterrichtsgegenständen erbrachten Leistungen jener Schulstufe, auf welcher dieser oder diese zuletzt lehrplanmäßig unterrichtet wurden, bei der gesamthaften Beurteilung eines Prüfungsgebiets der mündlichen Prüfung zu berücksichtigen sind.
 (5) Sofern im Rahmen einer Vorprüfung Teilprüfungen abgelegt wurden, hat die Prüfungskommission der Vorprüfung auf Grund der gemäß Abs. 1 festgesetzten Teilbeurteilungen die Beurteilung der Leistungen des Prüfungskandidaten oder der Prüfungskandidatin in diesen Prüfungsgebieten festzusetzen. Sofern im Rahmen der Klausurprüfung bei negativer Beurteilung einer Klausurarbeit eine zusätzliche mündliche Kompensationsprüfung abgelegt wurde, hat die Prüfungskommission der Hauptprüfung auf Grund der Teilbeurteilung der Klausurarbeit mit „Nicht genügend“ und der Teilbeurteilung der mündlichen Kompensationsprüfung die Beurteilung der Leistungen des Prüfungskandidaten oder der Prüfungskandidatin im betreffenden Prüfungsgebiet mit „Befriedigend“, „Genügend“ oder „Nicht genügend“ festzusetzen.
@@ -488,7 +489,7 @@ Die Bestimmungen des § 35 Abs. 2 Z 1 und 2 sowie Abs. 3 bleiben unberührt. An 
 (3) Die §§ 34 bis 40 finden auf die Zusatzprüfungen zur Reifeprüfung sinngemäß Anwendung.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40235389","since":"2021-08-25","amended_by":"BGBl. I Nr. 170/2021"} -->
+<!-- {"label":"§ 42","id":"NOR40282019","since":"2026-12-03","amended_by":"BGBl. I Nr. 105/2026"} -->
 
 **Externistenprüfungen**
 § 42. (1) Externistenprüfungen können abgelegt werden
@@ -504,7 +505,7 @@ An Schulen und an Sonderformen für Berufstätige können Externistenprüfungen 
 (6) Externistenprüfungen gemäß
 - 1. Abs. 1 Z 1 sind vor einem vom Schulleiter zu bestimmenden Lehrer als Prüfer,
 - 2. Abs. 1 Z 2 und 3 sind vor einer Prüfungskommission unter Vorsitz des Schulleiters oder eines von ihm bestimmten Lehrers als Vorsitzenden, der als Prüfer je ein für jedes Prüfungsgebiet vom Schulleiter zu bestellender Lehrer angehört,
-- 3. Abs. 1 Z 4 sind vor einer Prüfungskommission, für deren Zusammensetzung § 34 mit der Maßgabe anzuwenden ist, dass § 34 Abs. 2 Z 2 und 4 nicht gelten und dass der Vorsitzende mit Stimmrecht ausgestattet ist,
+- 3. Abs. 1 Z 4 sind vor einer Prüfungskommission, für deren Zusammensetzung § 34 mit der Maßgabe anzuwenden ist, dass § 34 Abs. 2 Z 2 und 4 nicht gelten,
 abzulegen.
 (7) Voraussetzung für die Zulassung zu Externistenprüfungen sind die für die jeweilige Ausbildung schulorganisationsrechtlich vorgesehenen Aufnahmsvoraussetzungen.
 (8) Bei Externistenprüfungen nach Lehrplänen, die eine praktische Unterweisung in Fertigkeiten zum Inhalt haben, ist die Zulassung zur Externistenprüfung vom Nachweis der Erlernung der Fertigkeiten in jenem Ausmaß abhängig zu machen, das für die Erfassung des Prüfungsstoffes wesentlich ist.
@@ -758,7 +759,7 @@ Besondere Kategorien personenbezogener Daten im Sinne des Art. 9 Abs. 1 der Date
 (6) Nach Ablauf der Aufbewahrungsfrist gemäß Abs. 4 sind physische Aufzeichnungen zu vernichten und elektronisch gespeicherte Aufzeichnungen zu löschen.
 
 ## § 65a
-<!-- {"label":"§ 65a","id":"NOR40182212","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 65a","id":"NOR40282021","since":"2026-12-03","amended_by":"BGBl. I Nr. 105/2026"} -->
 
 **Aufbewahrung von Protokollen und Aufzeichnungen**
 § 65a. (1) Zum Zweck der Dokumentation für behördliche Verfahren sind Prüfungsprotokolle (samt Beilagen) über die Durchführung von Prüfungen aufzubewahren. In den Prüfungsprotokollen nachstehend genannter Prüfungen sind die Prüfungskommission (der oder die Prüfer, die Prüferin oder die Prüferinnen), die Daten des Prüfungskandidaten oder der Prüfungskandidatin, die Aufgabenstellungen, die Beschreibung der Leistungen und ihre Beurteilung, die Prüfungsergebnisse und die bei der Prüfung oder auf Grund der Prüfungsergebnisse getroffenen Entscheidungen und Verfügungen zu verzeichnen:
@@ -770,7 +771,7 @@ Besondere Kategorien personenbezogener Daten im Sinne des Art. 9 Abs. 1 der Date
 - 6. Reifeprüfungen (einschließlich Zusatzprüfungen zur Reifeprüfung), Reife- und Diplomprüfungen, Diplomprüfungen und Abschlussprüfungen (§§ 33 bis 41),
 - 7. Externistenprüfungen (§ 42) und
 - 8. Prüfungen im Widerspruchs- und Beschwerdeverfahren (§ 62 Abs. 3).
-Prüfungsprotokolle sind unter Beachtung der Zugriffsbeschränkungen und Datensicherheitsmaßnahmen gemäß § 65 Abs. 3 aufzubewahren. Prüfungsprotokolle von Prüfungen gemäß Z 6 und diesen Prüfungen entsprechenden Externistenprüfungen gemäß Z 7 sind sechzig Jahre, Prüfungsprotokolle von allen anderen Prüfungen drei Jahre, jeweils ab dem Jahr, in dem die Prüfung stattgefunden hat, aufzubewahren.
+Prüfungsprotokolle (samt Beilagen) sind unter Beachtung der Zugriffsbeschränkungen und Datensicherheitsmaßnahmen gemäß § 65 Abs. 3 aufzubewahren. Prüfungsprotokolle von Prüfungen gemäß Z 6 und diesen Prüfungen entsprechenden Externistenprüfungen gemäß Z 7 sind sechzig Jahre, Prüfungsprotokolle von allen anderen Prüfungen drei Jahre, jeweils ab dem Jahr, in dem die Prüfung stattgefunden hat, aufzubewahren. Beilagen zu Prüfungsprotokollen sind drei Jahre ab dem Jahr, in dem die Prüfung stattgefunden hat, aufzubewahren.
 (2) Zum Nachweis der Ordnungs- und Rechtmäßigkeit schulinterner Vorgänge sind Besprechungsprotokolle sowie Aufzeichnungen von Konferenzen und von Sitzungen schulpartnerschaftlicher Gremien zu dokumentieren. Sie haben insbesondere zu enthalten:
 - 1. Datum, Zeit, Ort, Namen der Anwesenden,
 - 2. Tagesordnungspunkte,
@@ -779,7 +780,7 @@ Prüfungsprotokolle sind unter Beachtung der Zugriffsbeschränkungen und Datensi
 - 5. gefasste Beschlüsse und Abstimmungsergebnisse sowie
 - 6. Name und Unterschrift der Protokollführerin oder des Protokollführers.
 Protokolle und Aufzeichnungen sind unter Beachtung der Zugriffsbeschränkungen und Datensicherheitsmaßnahmen gemäß § 65 Abs. 3 drei Jahre ab dem Jahr, in dem das Protokoll geführt oder die Aufzeichnung stattgefunden hat, aufzubewahren. Protokolle über Beschlüsse mit Wirksamkeit für die Zukunft sind drei Jahre über das Enden der Wirksamkeit des Beschlusses aufzubewahren.
-(3) § 65 Abs. 3, 5 und 6 ist auf Prüfungsprotokolle gemäß Abs. 1 sowie auf Besprechungsprotokolle und Aufzeichnungen gemäß Abs. 2 anzuwenden.
+(3) § 65 Abs. 3, 5 und 6 ist auf Prüfungsprotokolle (samt Beilagen) gemäß Abs. 1 sowie auf Besprechungsprotokolle und Aufzeichnungen gemäß Abs. 2 anzuwenden.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12126992","since":"1997-03-01"} -->
@@ -803,7 +804,7 @@ Protokolle und Aufzeichnungen sind unter Beachtung der Zugriffsbeschränkungen u
 (2) Die Bestimmungen des Religionsunterrichtsgesetzes bleiben unberührt.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40275528","since":"2026-02-19","amended_by":"BGBl. I Nr. 2/2026"} -->
+<!-- {"label":"§ 69","id":"NOR40282022","since":"2026-12-03","amended_by":"BGBl. I Nr. 105/2026"} -->
 
 **Inkrafttreten**
 § 69. (1) Dieses Bundesgesetz tritt mit 1. März 1997 in Kraft.
@@ -857,11 +858,16 @@ Anwendung. Mit Zustimmung des Schulgemeinschaftsausschusses können die Bestimmu
 - 2. § 33 Abs. 3 Z 1 und Abs. 5 sowie § 72a Abs. 1 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und finden auf abschließende Prüfungen ab dem Haupttermin 2026 Anwendung;
 - 3. § 34 Abs. 2 Z 2 tritt mit 1. März 2025 in Kraft;
 - 4. § 72a Abs. 2 samt Überschrift tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft;
-- 5. § 24 Abs. 4 sowie § 72b samt Überschrift treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes außer Kraft;
-- 6. § 33 Abs. 5 tritt mit 1. Jänner 2030 außer Kraft.
-(xx) Die nachstehend genannten Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2026 treten wie folgt in Kraft:
+- 5. § 24 Abs. 4 sowie § 72b samt Überschrift treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes außer Kraft.
+(Anm.: Z 6 aufgehoben durch Art. 2 Z 16, BGBl. I Nr. 105/2026)
+(24) Die nachstehend genannten Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2026 treten wie folgt in Kraft:
 - 1. Das Inhaltsverzeichnis, § 24 Abs. 4 und § 35 Abs. 4a treten mit Ablauf des Tages der Kundmachung in Kraft;
 - 2. § 34 Abs. 2 und 3 tritt mit Ablauf des Tages der Kundmachung in Kraft und findet auf abschließende Prüfungen ab dem Haupttermin 2026 Anwendung.
+(25) Für das Inkrafttreten der durch das Bundesgesetz BGBl. I Nr. 105/2026, geänderten oder eingefügten Bestimmungen sowie für den Übergang zur neuen Rechtslage gilt Folgendes:
+- 1. das Inhaltsverzeichnis, § 33 Abs. 5, § 37 Abs. 1 in der Fassung der Z 8, § 65a Abs. 1 und 3 sowie § 71 sam Überschrift treten mit Ablauf des Tages der Kundmachung in Kraft;
+- 2. § 34 Abs. 2 Z 1 lit. c und d sowie Abs. 3, § 38 Abs. 2 sowie § 42 Abs. 6 Z 3 treten mit Ablauf des Tages der Kundmachung in Kraft und finden auf abschließende Prüfungen ab dem Haupttermin 2027 Anwendung;
+- 3. § 20 Abs. 2 und 5, § 23 Abs. 7, § 37 Abs. 1 in der Fassung der Z 9, § 40 Abs. 1 sowie § 62 Abs. 3 treten mit 1. September 2027 in Kraft;
+- 4. § 34 Abs. 2 Z 1 und Abs. 3, § 38 Abs. 2 und § 42 Abs. 6 Z 3 in der Fassung vor der Novelle BGBl. I Nr. 105/2026 finden auf abschließende Prüfungen bis zum Wirksamwerden der korrespondierenden Bestimmungen gemäß Z 2 sowie auf die Wiederholung von solchen abschließenden Prüfungen auch über den Zeitpunkt dieses Wirksamwerdens hinaus weiterhin Anwendung.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40202561","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
@@ -870,10 +876,11 @@ Anwendung. Mit Zustimmung des Schulgemeinschaftsausschusses können die Bestimmu
 § 70. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 67 der Bundesminister oder die Bundesministerin für Finanzen, hinsichtlich des § 52 der Bundesminister oder die Bundesministerin für Bildung, Wissenschaft und Forschung im Einvernehmen mit dem Bundesminister oder der Bundesministerin für Finanzen, im Übrigen der Bundesminister oder die Bundesministerin für Bildung, Wissenschaft und Forschung betraut.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40196908","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 71","id":"NOR40282023","since":"2026-12-03","amended_by":"BGBl. I Nr. 105/2026"} -->
 
-**Übergangsbestimmung betreffend Protokolle und Aufzeichnungen, die bis 31. August 2016 angefertigt wurden**
-§ 71. § 65 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 56/2016 ist für Protokolle und Aufzeichnungen, die bis 31. August 2016 angefertigt wurden, weiter anzuwenden.
+**Übergangsbestimmungen betreffend Protokolle und Aufzeichnungen**
+§ 71. (1) § 65 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 56/2016 ist für Protokolle und Aufzeichnungen, die bis 31. August 2016 angefertigt wurden, weiter anzuwenden.
+(2) Beilagen zu Protokollen gemäß § 65a Abs. 1 Z 6 und 7, die zwischen dem 31. August 2016 und dem Tag des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 105/2026 angefertigt wurden, können drei Jahre ab dem Jahr, in dem die Prüfung stattgefunden hat, vernichtet bzw. gelöscht werden.
 
 ## § 72a
 <!-- {"label":"§ 72a","id":"NOR40264647","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
