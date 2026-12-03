@@ -994,7 +994,7 @@ haben abweichend von § 13 VwGVG keine aufschiebende Wirkung. Dies gilt auch fü
 § 43. Sämtliche in diesem Bundesgesetz verwendeten Funktionsbezeichnungen und personenbezogene Ausdrücke sind geschlechtsneutral zu verstehen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40277445","since":"2026-04-24","amended_by":"BGBl. I Nr. 21/2026"} -->
+<!-- {"label":"§ 44","id":"NOR40282089","since":"2026-12-03","amended_by":"BGBl. I Nr. 108/2026"} -->
 
 **In-Kraft-Treten**
 § 44. (1) Dieses Bundesgesetz tritt mit 1. April 2001 in Kraft.
@@ -1051,6 +1051,8 @@ Die für die Aufnahme der Tätigkeit der KommAustria und der RTRGmbH in den durc
 (38) § 6 Abs. 2 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
 (39) § 1 Abs. 5, § 2 Abs. 1, § 13 Abs. 4 Z 5, § 18 Abs. 3 Z 1, § 19 Abs. 4, § 35 Abs. 1, 1a, 1c, 1d und 1h, § 35a sowie § 39a in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2026 treten mit 1. Mai 2026 in Kraft. Für das Jahr 2026 ist § 35 Abs. 1h letzter Satz mit der Maßgabe anzuwenden, dass der erste Teilbetrag per 15. Mai zu überweisen ist. Die für die Aufnahme der Tätigkeit der KommAustria und der RTRGmbH in Angelegenheiten des Europäischen Medienfreiheitsgesetzes notwendigen organisatorischen und personellen Maßnahmen können bereits von dem auf die Kundmachung folgenden Tag an getroffen werden.
 (40) § 2 Abs. 1 Z 20 sowie Abs. 3 Z 10 bis 12, § 9 Abs. 1, § 13 Abs. 4 Z 1 lit. b und Z 6, § 19 Abs. 3 Z 7 und 8, § 35 Abs. 1 und 1g sowie § 39 Abs. 1 Z 4 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2026 treten mit 1. Mai 2026 in Kraft. Für das Jahr 2026 ist § 35 Abs. 1g letzter Satz mit der Maßgabe anzuwenden, dass der erste Teilbetrag per 15. Mai zu überweisen ist.
+(41) § 33a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2026 tritt mit 1. Jänner 2027 in Kraft. Der 3a. Abschnitt tritt mit Ablauf des 31. Oktober 2027 außer Kraft. Für die Abwicklung der bis 31. Oktober 2027 zugesagten Förderungen sind die Bestimmungen des 3a. Abschnitts in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2026 weiterhin anzuwenden und die dafür vom Bund zur Verfügung zu stellenden Mittel sind per 31. Jänner 2028 an die RTR GmbH zu überweisen.
+(42) § 2 Abs. 2 Z 4 und 5, § 13 Abs. 4 Z 2 lit. e und f sowie § 35 Abs. 1i in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2026 treten mit 1. Jänner 2027 in Kraft. Die für die Aufnahme der Tätigkeit der KommAustria und der RTR-GmbH in dem durch das genannte Bundesgesetz hinzutretenden Aufgabenbereich nach dem Zeitungszustellungs-Förderungsgesetz notwendigen organisatorischen und personellen Maßnahmen können bereits vor dem Inkrafttreten getroffen werden.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40263239","since":"2024-07-19","amended_by":"BGBl. I Nr. 90/2024"} -->
