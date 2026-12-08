@@ -63,7 +63,7 @@ den durchschnittlichen Garantiezinssatz eines Versicherungsunternehmens im Jahre
 § 4. Die Berechnung der versicherungstechnischen Rückstellungen in der Lebensversicherung unterliegt dem Grundsatz der Stetigkeit und hat die Beteiligung der Versicherten am Überschuss in angemessener Weise über die gesamte Laufzeit des Versicherungsvertrages zu berücksichtigen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40259160","since":"2023-12-29","amended_by":"BGBl. II Nr. 429/2023"} -->
+<!-- {"label":"§ 5","id":"NOR40282308","since":"2026-12-08","amended_by":"BGBl. II Nr. 361/2026"} -->
 
 **Inkrafttreten**
 § 5. (1) Diese Verordnung tritt mit 1. Jänner 2016 in Kraft.
@@ -72,3 +72,4 @@ den durchschnittlichen Garantiezinssatz eines Versicherungsunternehmens im Jahre
 (4) § 2 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 266/2016 tritt mit 1. Jänner 2017 in Kraft und ist auf Versicherungsverträge anzuwenden, die nach dem 31. Dezember 2016 abgeschlossen werden oder deren Versicherungsbeginn nach dem 31. März 2017 liegt.
 (5) § 2 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 354/2021 tritt mit 1. Juli 2022 in Kraft und ist auf Versicherungsverträge anzuwenden, die nach dem 30. Juni 2022 abgeschlossen werden oder deren Versicherungsbeginn nach dem 30. September 2022 liegt.
 (6) § 3 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 429/2023 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(7) § 3 Abs. 2 erster Satz in der Fassung der Verordnung BGBl. II Nr. 361/2026 tritt mit 15. Dezember 2026 in Kraft.
