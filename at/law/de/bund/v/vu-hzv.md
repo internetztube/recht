@@ -40,16 +40,16 @@ language_status: "official"
 Der für Verträge gemäß Z 1 bis 3 verwendete Zinssatz hat um einen angemessenen Wert niedriger zu sein als die durchschnittliche Nettorendite der Kapitalanlagen in der Lebensversicherung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40259159","since":"2023-12-29","amended_by":"BGBl. II Nr. 429/2023"} -->
+<!-- {"label":"§ 3","id":"NOR40282307","since":"2026-12-15","amended_by":"BGBl. II Nr. 361/2026"} -->
 
 **Zinszusatzrückstellung**
 § 3. (1) Versicherungsunternehmen haben eine Zinszusatzrückstellung für die gegenüber den Versicherten bestehenden Zinsverpflichtungen zu bilden, soweit die derzeitigen oder zu erwartenden Erträge aus der Finanzgebarung nicht zur Deckung dieser Verpflichtungen ausreichen. Die Zinszusatzrückstellung ist gemäß Abs. 2 zu berechnen und zu bilden, wenn die Berechnung einen Wert größer als 0 ergibt.
 (2) Die Zinszusatzrückstellung (ZZR) ist mindestens in folgender Höhe zu bilden:
-/Dokumente/Bundesnormen/NOR40259159/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40282307/hauptdokument.img1is.png
 Dabei bezeichnet t das Geschäftsjahr, DRt die Deckungsrückstellung der Bilanzabteilung Lebensversicherung (§ 144 Abs. 3 Posten D.II. VAG 2016) im Jahre t, ZZRt die Zinszusatzrückstellung im Jahre t und
-/Dokumente/Bundesnormen/NOR40259159/hauptdokument.img2is.png
+/Dokumente/Bundesnormen/NOR40282307/hauptdokument.img2is.png
 den durchschnittlichen Garantiezinssatz eines Versicherungsunternehmens im Jahre t. Der Referenzzinssatz RZSt-1 zum Zeitpunkt t-1 entspricht dem Durchschnitt der Jahreswerte der Umlaufgewichteten Durchschnittsrendite für Bundesanleihen (UDRB) oder eines an seine Stelle tretenden Indexes der Geschäftsjahre t-5 bis t-1. Der durchschnittliche Garantiezinssatz im Jahre t,
-/Dokumente/Bundesnormen/NOR40259159/hauptdokument.img3is.png
+/Dokumente/Bundesnormen/NOR40282307/hauptdokument.img3is.png
 , entspricht dem Quotienten aus dem gesamten garantierten Zinsertrag des Jahres t und der Deckungsrückstellung der Bilanzabteilung Lebensversicherung gemäß § 144 Abs. 3 Posten D.II. VAG 2016 zum Zeitpunkt t-1.
 (3) Die Zinszusatzrückstellung ist eine Pauschalrückstellung, die als Deckungsrückstellung auszuweisen und nicht den Deckungskapitalien der einzelnen Versicherungsverträge zuzurechnen ist.
 (4) Für Versicherungsverträge gemäß §§ 108g bis 108i EStG 1988 (prämienbegünstigte Zukunftsvorsorge), für die eine Zusatzrückstellung gemäß der Prämienbegünstigte Zukunftsvorsorge Zusatzrückstellungs-Verordnung, BGBl. II Nr. 297/2015, in der jeweils geltenden Fassung, gebildet wird, ist insoweit keine Zinszusatzrückstellung zu bilden.
