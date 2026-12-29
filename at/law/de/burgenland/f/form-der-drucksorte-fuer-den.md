@@ -36,7 +36,7 @@ Diese Verordnung tritt mit 1. Jänner 1972 in Kraft.
 **Anlage 1**
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"LBG40010320","since":"1985-12-01","amended_by":"LGBl. Nr. 39/1985"} -->
+<!-- {"label":"Anl. 2","id":"LBG40010321","since":"2005-11-10","amended_by":"LGBl. Nr. 90/2005"} -->
 
 **Anlage 2**
 

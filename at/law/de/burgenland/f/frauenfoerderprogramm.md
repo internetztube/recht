@@ -141,6 +141,6 @@ Die Umsetzung der in dieser Verordnung angeführten Frauenförderungsmaßnahmen 
 Die Umsetzung der in dieser Verordnung genannten Maßnahmen zählt zu den Dienstpflichten der dafür jeweils zuständigen Organwalter. Die Verletzung der in dieser Verordnung enthaltenen Bestimmungen ist entsprechend den dienstrechtlichen Bestimmungen zu ahnden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40008977","since":"2009-01-03","amended_by":"LGBl. Nr. 1/2009"} -->
+<!-- {"label":"Anl. 1","id":"LBG40017949","since":"2016-04-27","amended_by":"LGBl. Nr. 31/2016"} -->
 
 **Anlage**

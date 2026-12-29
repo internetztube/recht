@@ -45,6 +45,6 @@ Die in dieser Verordnung verwendeten geschlechtsspezifischen Begriffe und Bezeic
 (15) Die Anlage in der Fassung der Verordnung LGBl. Nr. 90/2025 tritt mit 1. Jänner 2026 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40026872","since":"2024-09-04","amended_by":"LGBl. Nr. 54/2024"} -->
+<!-- {"label":"Anl. 1","id":"LBG40028778","since":"2026-01-01","amended_by":"LGBl. Nr. 90/2025"} -->
 
 **Anlage**
