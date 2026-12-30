@@ -137,3 +137,16 @@ test("official XML becomes plain text with headings, paragraphs and list items",
   const xml = `<nutzdaten><ueberschrift typ="titel">Kurztitel</ueberschrift><absatz>Produkthaftungsgesetz</absatz><ueberschrift typ="titel" halign="j">Text</ueberschrift><ueberschrift typ="para" ct="text">Haftung</ueberschrift><absatz typ="abs"><gldsym>§ 1.</gldsym> (1) Wird ein Mensch getötet &amp; verletzt, so haftet</absatz><liste><aufzaehlung><listelem ct="text"><symbol stellen="2">1.</symbol>der Unternehmer,</listelem></aufzaehlung></liste><table><tr><td>A</td><td>B</td></tr></table><ueberschrift typ="titel">Anmerkung</ueberschrift><absatz>nicht Teil des Textes</absatz></nutzdaten>`;
   assert.equal(text(xml), "**Haftung**\n§ 1. (1) Wird ein Mensch getötet & verletzt, so haftet\n- 1. der Unternehmer,\nA | B");
 });
+
+test("EU judgments: case number, keywords, authentic language", async () => {
+  const { identify, convert } = await import("../src/cjeu.ts");
+  assert.deepEqual(identify("62012CJ0131"), { court: "Court of Justice", folder: "cjeu", docket: "C-131/12" });
+  assert.equal(identify("62022TJ0211")?.docket, "T-211/22");
+  assert.equal(identify("61978J0120")?.docket, "C-120/78");
+  const html = "<html><head><title>x</title></head><body><p>URTEIL DES GERICHTSHOFS</p><p>„Vorlage zur Vorabentscheidung – Personenbezogene Daten – Art. 82“</p><p>In der Rechtssache C‑300/21</p></body></html>";
+  const d = convert({ celex: "62021CJ0300", ecli: "ECLI:EU:C:2023:370", decided: "2023-05-04", language: "DEU", interprets: ["32016R0679"] }, html)!;
+  assert.equal(d.path, "eu/caselaw/de/cjeu/2023/05/62021CJ0300.md");
+  assert.match(d.text, /^summary: "Vorlage zur Vorabentscheidung – Personenbezogene Daten – Art. 82"$/m);
+  assert.match(d.text, /^language_status: "official"$/m);
+  assert.match(convert({ celex: "62012CJ0131", ecli: "", decided: "2014-05-13", language: "SPA", interprets: [] }, html)!.text, /^language_status: "translation"$/m);
+});

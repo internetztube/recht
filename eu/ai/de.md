@@ -2,6 +2,8 @@
 
 Language: de (official; all 24 official EU languages are equally authentic). Any other act: [EUR-Lex](https://eur-lex.europa.eu/homepage.html?locale=de)
 
+[Judgments of the EU courts by year](https://raw.githubusercontent.com/internetztube/recht/main/eu/ai/de/caselaw.md)
+
 Alphabetical, open the section you need:
 
 - [DSGVO: Verordnung (EU) 2016/679 des Euro … VO 1013/2006: Verordnung (EG) Nr. 1013/2](https://raw.githubusercontent.com/internetztube/recht/main/eu/ai/de/1.md)

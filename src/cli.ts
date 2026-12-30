@@ -12,6 +12,9 @@
  * Law book from the stored raw data, for the levels that have no other source (or the ones named):
  * node src/cli.ts import [--levels wien,tirol]
  *
+ * Judgments of the EU courts in German (fetches what is not stored yet, newest first):
+ * node src/cli.ts cjeu [--minutes 300] [--limit N] [--offline]
+ *
  * Once, to create the dated history the weekly update continues:
  * node src/cli.ts history --into <git repository> [--branch main]
  */
@@ -23,6 +26,7 @@ import { countries } from "./countries/index.ts";
 import { eu } from "./eu.ts";
 import { history } from "./history.ts";
 import { crawl } from "./ris.ts";
+import { cjeu } from "./cjeu.ts";
 import { importRaw } from "./risimport.ts";
 import { decisions } from "./decisions.ts";
 import { CACHE, saveJson } from "./store.ts";
@@ -47,6 +51,10 @@ if (step === "decisions" && values.into) {
 }
 if (step === "import") {
   for (const country of countries) importRaw(country, values.levels?.split(","));
+  process.exit(0);
+}
+if (step === "cjeu") {
+  await cjeu(Number(values.minutes ?? 300), Number(values.limit ?? Infinity), values.offline);
   process.exit(0);
 }
 if (step === "crawl") {

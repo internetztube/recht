@@ -8,10 +8,11 @@
  * - Every fetch costs time, so text, validity and case law of a provision are in one place.
  * - Every character costs tokens, so nothing is repeated and no link is without use.
  */
-import { existsSync, readdirSync, rmSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync, rmSync } from "node:fs";
 import { basename, join } from "node:path";
 import type { Caselaw } from "./caselaw.ts";
 import { countries, type Country, type PlannedItem } from "./countries/index.ts";
+import { identify, judgments, pathOf, type Judgment } from "./cjeu.ts";
 import type { EuAct } from "./eu.ts";
 import { CACHE, OUT, bucket, lawDir, loadJson, readAct, write, type Head, type Provision } from "./store.ts";
 
@@ -279,7 +280,31 @@ function buildEu(w: Writer): number {
   }
   rmSync(join(OUT, "eu", "ai"), { recursive: true, force: true });
   w.footer = `${w.link("eu/ai/de.md", "EU law")} · Source: EUR-Lex, © European Union. Consolidated texts are documentation tools; only the Official Journal is authentic.`;
+  // Judgments of the EU courts that are stored, with the court's own keywords as summary.
+  const stored: { j: Judgment; path: string; docket: string; court: string; summary: string }[] = [];
+  for (const j of judgments()) {
+    const path = pathOf(j);
+    if (!path || !existsSync(join(OUT, path))) continue;
+    const head = readFileSync(join(OUT, path), "utf8").slice(0, 3000);
+    const id = identify(j.celex)!;
+    stored.push({ j, path, docket: id.docket, court: id.court, summary: JSON.parse(head.match(/^summary: (".*")$/m)?.[1] ?? '""') });
+  }
+  const line = (s: (typeof stored)[number], length: number) =>
+    `- ${w.link(s.path, `${s.docket}`)} ${s.j.decided}${s.j.language === "DEU" ? "" : " (translation)"}${s.summary ? `: ${s.summary.length > length ? `${s.summary.slice(0, length)} …` : s.summary}` : ""}`;
+  const byYear = new Map<string, typeof stored>();
+  for (const s of stored) byYear.set(s.j.decided.slice(0, 4), [...(byYear.get(s.j.decided.slice(0, 4)) ?? []), s]);
+  for (const [year, list] of byYear) {
+    w.parts(`eu/ai/de/caselaw/${year}`, `Judgments of the EU courts, ${year}`, year, `${list.length} judgments, newest first. Text in German; "translation" means German was not the language of the case.`,
+      list.map((s): Block => [s.j.decided, `${line(s, 400)}\n`]));
+  }
+  if (stored.length) {
+    w.write("eu/ai/de/caselaw.md", "Judgments of the EU courts by year", [...byYear.keys()].sort().reverse().map((y) => `- ${w.link(`eu/ai/de/caselaw/${y}.md`, y)}: ${byYear.get(y)!.length} judgments`).join("\n"));
+  }
   for (const x of acts) {
+    const interpreting = stored.filter((s) => s.j.interprets.includes(x.celex));
+    const courts = interpreting.length
+      ? `\n\nJudgments of the EU courts interpreting this act (${Math.min(interpreting.length, 30)} of ${interpreting.length}, newest first):\n${interpreting.slice(0, 30).map((s) => line(s, 260)).join("\n")}`
+      : "";
     const blocks = x.articles.map(([label, text]): Block => {
       const t = [`## ${label} ${x.short}`, text];
       const c = cases[`eu/${x.celex.toLowerCase()}`]?.[label];
@@ -290,11 +315,11 @@ function buildEu(w: Writer): number {
       return [label, `${t.join("\n")}\n`];
     });
     w.parts(`eu/ai/de/${x.celex.toLowerCase()}`, x.title, x.short,
-      `CELEX ${x.celex}, consolidated version ${x.version}. [EUR-Lex, with recitals and annexes](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:${x.celex})`, blocks);
+      `CELEX ${x.celex}, consolidated version ${x.version}. [EUR-Lex, with recitals and annexes](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:${x.celex})${courts}`, blocks);
   }
   w.register("eu/ai/de", "EU law in German: the regulations and directives national courts cite most",
     acts.map((x) => [`${x.short}: ${x.title}`.slice(0, 220), `eu/ai/de/${x.celex.toLowerCase()}.md`]),
-    "Language: de (official; all 24 official EU languages are equally authentic). Any other act: [EUR-Lex](https://eur-lex.europa.eu/homepage.html?locale=de)");
+    `Language: de (official; all 24 official EU languages are equally authentic). Any other act: [EUR-Lex](https://eur-lex.europa.eu/homepage.html?locale=de)${stored.length ? `\n\n${w.link("eu/ai/de/caselaw.md", "Judgments of the EU courts by year")}` : ""}`);
   return acts.length;
 }
 

@@ -22,7 +22,7 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /*
-            !/*/caselaw/
+            !/at/caselaw/
             !/*/raw/
       - uses: actions/setup-node@v4
         with:
@@ -45,7 +45,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A -- . ':!*/caselaw' ':!*/raw'
+          git add -A -- . ':!at/caselaw' ':!*/raw'
           git commit -q -m "Law as of $(date +%F)" || echo "No change"
       - name: Commit new decisions in full text
         run: |

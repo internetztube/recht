@@ -26,15 +26,15 @@ The start file tells the assistant how to navigate: topic → act → provision 
 | Austria, Burgenland | `at/law/de/burgenland` | All 1,428 state acts and ordinances | as above | – |
 | Austria, other eight states | `at/law/de/<state>` | Being crawled from the official source, state by state; an act appears once all its provisions are stored | as above | – |
 | Austria, municipalities | – | Not included | – | – |
-| European Union | `eu/ai/de` | The in-force regulations and directives most cited by the covered courts (currently 113), consolidated German text | National decisions citing each article | – |
+| European Union | `eu/ai/de` | The in-force regulations and directives most cited by the covered courts (currently 113), consolidated German text | Court of Justice and General Court: judgments in German, being fetched newest first (26,194 in total); national decisions citing each article | – |
 
-Not covered: legal maxims (*Rechtssätze*), lower and administrative courts of first instance, CJEU decisions, collective agreements.
+Not covered: legal maxims (*Rechtssätze*), lower and administrative courts of first instance, orders and Advocate General opinions of the EU courts, collective agreements.
 
 Folders follow one rule: `<ISO country code>/<law|caselaw|ai|raw>/<language code>/…`, with `eu` for Union law. Adding a country means adding one module; see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ### Languages
 
-Texts stay in their original language; everything written by this project (navigation, guides, code) is in English. Each file states its `language` and a `language_status`: `official` for a version with legal force, `translation` for one without. Austria is German-only. All 24 EU language versions are equally authentic; recht currently carries German.
+Texts stay in their original language; everything written by this project (navigation, guides, code) is in English. Each file states its `language` and a `language_status`: `official` for a version with legal force, `translation` for one without. Austria is German-only. All 24 language versions of EU legislation are equally authentic; recht currently carries German. A judgment of the EU courts is authentic only in the language of the case: each file names that language and is marked `official` or `translation` accordingly.
 
 ## How it works
 

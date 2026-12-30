@@ -1,0 +1,42 @@
+name: EU case law
+
+# Fetches the judgments of the EU courts from the EU Publications Office, newest first, one request
+# every two seconds, until all are stored; after that a run only fetches what is new.
+
+on:
+  schedule:
+    - cron: "23 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: eu-caselaw
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/at/
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Fetch in four parts and save after each
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for part in 1 2 3 4; do
+            node src/cli.ts cjeu --minutes 75
+            git add -A eu/raw eu/caselaw
+            git commit -q -m "EU case law, $(date -u +%F\ %H:%M) UTC" || break
+            git push -q || (git pull -q --rebase && git push -q)
+          done
